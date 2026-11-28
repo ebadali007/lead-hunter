@@ -2,13 +2,13 @@
   "stats": {
     "date": "2026-11-28",
     "current_dow": 6,
-    "total_leads": 227,
-    "today_leads": 9,
-    "high_priority": 72,
+    "total_leads": 236,
+    "today_leads": 18,
+    "high_priority": 75,
     "hot_leads": 1,
-    "emails_today": 14,
+    "emails_today": 25,
     "daily_email_limit": 60,
-    "whatsapps_today": 4,
+    "whatsapps_today": 8,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 4,
@@ -19,7 +19,7 @@
       "3": 40,
       "4": 16,
       "5": 27,
-      "6": 23
+      "6": 32
     },
     "outreach_dow": {
       "0": 39,
@@ -28,24 +28,24 @@
       "3": 40,
       "4": 28,
       "5": 42,
-      "6": 38
+      "6": 53
     },
-    "lead_growth": "-14.8%",
-    "outreach_growth": "-9.5%",
+    "lead_growth": "+18.5%",
+    "outreach_growth": "+26.2%",
     "filter_counts": {
-      "all": 227,
-      "high_priority": 72,
+      "all": 236,
+      "high_priority": 75,
       "hot": 1,
-      "email_sent": 110,
-      "wa_sent": 67,
-      "high_score": 90
+      "email_sent": 115,
+      "wa_sent": 71,
+      "high_score": 94
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Melbourne, VIC, Australia",
-      "category": "Cosmetic Clinics & Dentists",
+      "location": "Dallas, TX, USA",
+      "category": "Roofing & Construction Contractors",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -111,6 +111,597 @@
         "issues_found": [
           "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "Slow website response time (5326 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 244,
+      "business_name": "Qualis Roofing & Construction",
+      "category": "Roofing contractor",
+      "location": "Dallas, TX, USA",
+      "phone": "(972) 200-4001",
+      "email": "",
+      "website": "https://qualisgc.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp-dallas",
+      "place_url": "https://www.google.com/maps/place/Qualis+Roofing+%26+Construction/data=!4m7!3m6!1s0x864e9d4c21014279:0xd2435cd30e8e9d0!8m2!3d32.8260564!4d-96.838539!16s%2Fg%2F11vj_3ylhm!19sChIJeUIBIUydToYR0OnoMM01JA0",
+      "address": "6115 Owens St, Dallas, TX 75235",
+      "rating": 5.0,
+      "reviews_count": 131,
+      "reviews_snippet": "Our experience was wonderful!! John and Christian showed up after a hail storm in our town to let us know they were working on the roof of one of our neighbors and there may be noise.  So many people came by following the storm and our town",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 474, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Roofing contractor\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Roofing Company in Dallas TX | Qualis Roofing & Construction\"}, \"screenshot_url\": \"/screenshots/lead_244_qualis_roofing_construction_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_244_qualis_roofing_construction_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_244_qualis_roofing_construction_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://qualisgc.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp-dallas) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Roofing contractor, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Roofing contractor\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on qualisgc.com",
+      "draft_email_body": "Hi Qualis Roofing & Construction team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Qualis Roofing & Construction in Dallas, TX, USA (5.0★ on Google!) and took a quick look at your website on mobile (qualisgc.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no direct commission-free online ordering or instant booking workflow found for roofing contractor, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Qualis Roofing & Construction's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Qualis Roofing & Construction team! 👋 Loved seeing your 5.0★ reviews in Dallas, TX, USA. I just ran a quick mobile audit on qualisgc.com and spotted 2 simple fixes (no direct commission-free online ordering or instant booking workflow found for roofing contractor) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-28 22:26:03",
+      "updated_at": "2026-11-28 22:30:33",
+      "screenshot_desktop": "/screenshots/lead_244_qualis_roofing_construction_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_244_qualis_roofing_construction_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 474,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Roofing contractor",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Roofing Company in Dallas TX | Qualis Roofing & Construction"
+        },
+        "screenshot_url": "/screenshots/lead_244_qualis_roofing_construction_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_244_qualis_roofing_construction_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_244_qualis_roofing_construction_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://qualisgc.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp-dallas) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Roofing contractor, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Roofing contractor",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 243,
+      "business_name": "Alpine Roofing Construction",
+      "category": "Roofing contractor",
+      "location": "Dallas, TX, USA",
+      "phone": "(214) 528-9897",
+      "email": "",
+      "website": "https://alpineroofingconstruction.com/?utm_source=google-business&utm_medium=organic",
+      "place_url": "https://www.google.com/maps/place/Alpine+Roofing+Construction/data=!4m7!3m6!1s0x864e992d5efaaff3:0xf3df05a830719818!8m2!3d32.9318484!4d-96.7441288!16s%2Fg%2F1vc6dtqj!19sChIJ86_6Xi2ZToYRGJhxMKgF3_M",
+      "address": "13528 Floyd Cir, Dallas, TX 75243",
+      "rating": 4.8,
+      "reviews_count": 74,
+      "reviews_snippet": "First let me say Alpine replaced my roof back in 2016.  They did a great job then.  Insurance adjuster for current claim says the roof looks great for 10 years old. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 172, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Dallas Commercial Roofing Contractors | Best Roofers in Texas\"}, \"screenshot_url\": \"/screenshots/lead_243_alpine_roofing_construction_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_243_alpine_roofing_construction_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_243_alpine_roofing_construction_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://alpineroofingconstruction.com/?utm_source=google-business&utm_medium=organic) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on alpineroofingconstruction.com",
+      "draft_email_body": "Hi Alpine Roofing Construction team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Alpine Roofing Construction in Dallas, TX, USA (4.8★ on Google!) and took a quick look at your website on mobile (alpineroofingconstruction.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Alpine Roofing Construction's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Alpine Roofing Construction team! 👋 Loved seeing your 4.8★ reviews in Dallas, TX, USA. I just ran a quick mobile audit on alpineroofingconstruction.com and spotted 2 simple fixes (no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-28 22:26:03",
+      "updated_at": "2026-11-28 22:30:04",
+      "screenshot_desktop": "/screenshots/lead_243_alpine_roofing_construction_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_243_alpine_roofing_construction_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 172,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Dallas Commercial Roofing Contractors | Best Roofers in Texas"
+        },
+        "screenshot_url": "/screenshots/lead_243_alpine_roofing_construction_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_243_alpine_roofing_construction_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_243_alpine_roofing_construction_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://alpineroofingconstruction.com/?utm_source=google-business&utm_medium=organic) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 242,
+      "business_name": "Lone Star Roofing & General Contractors",
+      "category": "Roofing contractor",
+      "location": "Dallas, TX, USA",
+      "phone": "(972) 469-1102",
+      "email": "mariom@lonestarroofinggc.com",
+      "website": "http://lonestarroofinggc.com/",
+      "place_url": "https://www.google.com/maps/place/Lone+Star+Roofing+%26+General+Contractors/data=!4m7!3m6!1s0xae57ccd69884313f:0x54e006db0f7d9ddf!8m2!3d32.8466679!4d-96.7715093!16s%2Fg%2F11khwxwwfc!19sChIJPzGEmNbMV64R3519D9sG4FQ",
+      "address": "4849 Greenville Ave Ste 144, Dallas, TX 75206",
+      "rating": 4.9,
+      "reviews_count": 56,
+      "reviews_snippet": "At Lone Star Roofing,  I worked with Brandon. Brandon was great to work with throughout my roof replacement. He was professional, responsive, and understanding, and he worked with me to make the process as smooth as possible. I truly …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 53,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 53, \"load_time_ms\": 444, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Roofing contractor\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"The Roofing Company Texans Rely On For Roof Restoration\"}, \"screenshot_url\": \"/screenshots/lead_242_lone_star_roofing_general_contractors_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_242_lone_star_roofing_general_contractors_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_242_lone_star_roofing_general_contractors_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://lonestarroofinggc.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Roofing contractor.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Roofing contractor\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on lonestarroofinggc.com",
+      "draft_email_body": "Hi Lone Star Roofing & General Contractors team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Lone Star Roofing & General Contractors in Dallas, TX, USA (4.9★ on Google!) and took a quick look at your website on mobile (lonestarroofinggc.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Lone Star Roofing & General Contractors's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Lone Star Roofing & General Contractors team! 👋 Loved seeing your 4.9★ reviews in Dallas, TX, USA. I just ran a quick mobile audit on lonestarroofinggc.com and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-28 22:26:03",
+      "updated_at": "2026-11-28 22:29:33",
+      "screenshot_desktop": "/screenshots/lead_242_lone_star_roofing_general_contractors_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_242_lone_star_roofing_general_contractors_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 53,
+          "load_time_ms": 444,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Roofing contractor",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "The Roofing Company Texans Rely On For Roof Restoration"
+        },
+        "screenshot_url": "/screenshots/lead_242_lone_star_roofing_general_contractors_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_242_lone_star_roofing_general_contractors_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_242_lone_star_roofing_general_contractors_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://lonestarroofinggc.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Roofing contractor.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Roofing contractor",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 241,
+      "business_name": "United Roofing & General Contractors",
+      "category": "Roofing contractor",
+      "location": "Dallas, TX, USA",
+      "phone": "(888) 863-8858",
+      "email": "info@unitedroofers.co",
+      "website": "http://unitedroofers.co/",
+      "place_url": "https://www.google.com/maps/place/United+Roofing+%26+General+Contractors/data=!4m7!3m6!1s0x864e9919fc302ebd:0xf098ccaa2c765a36!8m2!3d32.7832411!4d-96.7974278!16s%2Fg%2F11q1vgjmbf!19sChIJvS4w_BmZToYRNlp2LKrMmPA",
+      "address": "325 North St. Paul Street Apt 2100, Dallas, TX 75201",
+      "rating": 5.0,
+      "reviews_count": 63,
+      "reviews_snippet": "Outstanding service, continuous support, and true peace of mind!\nI cannot recommend this team highly enough. From day one, they made what could have been a overwhelming process completely stress-free. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 43,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 43, \"load_time_ms\": 824, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Roofing contractor\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"United Roofing & General Contractors\"}, \"screenshot_url\": \"/screenshots/lead_241_united_roofing_general_contractors_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_241_united_roofing_general_contractors_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_241_united_roofing_general_contractors_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://unitedroofers.co/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Roofing contractor.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Roofing contractor\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on unitedroofers.co",
+      "draft_email_body": "Hi United Roofing & General Contractors team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out United Roofing & General Contractors in Dallas, TX, USA (5.0★ on Google!) and took a quick look at your website on mobile (unitedroofers.co).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how United Roofing & General Contractors's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi United Roofing & General Contractors team! 👋 Loved seeing your 5.0★ reviews in Dallas, TX, USA. I just ran a quick mobile audit on unitedroofers.co and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-28 22:26:03",
+      "updated_at": "2026-11-28 22:28:59",
+      "screenshot_desktop": "/screenshots/lead_241_united_roofing_general_contractors_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_241_united_roofing_general_contractors_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 43,
+          "load_time_ms": 824,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Roofing contractor",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "United Roofing & General Contractors"
+        },
+        "screenshot_url": "/screenshots/lead_241_united_roofing_general_contractors_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_241_united_roofing_general_contractors_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_241_united_roofing_general_contractors_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://unitedroofers.co/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Roofing contractor.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Roofing contractor",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 240,
+      "business_name": "DTX Construction",
+      "category": "Roofing contractor",
+      "location": "Dallas, TX, USA",
+      "phone": "(469) 820-3830",
+      "email": "josh@dtxconstruction.net",
+      "website": "http://www.dtxroofing.com/",
+      "place_url": "https://www.google.com/maps/place/DTX+Construction/data=!4m7!3m6!1s0x864e99d9ac361ddd:0x86bbdf579418e3aa!8m2!3d32.7826453!4d-96.7954613!16s%2Fg%2F11pb3q8gw0!19sChIJ3R02rNmZToYRquMYlFffu4Y",
+      "address": "1910 Pacific Ave #8005, Dallas, TX 75201",
+      "rating": 4.9,
+      "reviews_count": 202,
+      "reviews_snippet": "DTX Construction and Roofing provided excellent service from start to finish. Their team was professional, responsive, and completed the work with great attention to detail. The quality of the roofing and construction exceeded my …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 246, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"DTX Construction & Roofing  - #1 roofing Company in Texas & Montana\"}, \"screenshot_url\": \"/screenshots/lead_240_dtx_construction_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_240_dtx_construction_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_240_dtx_construction_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.dtxroofing.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on dtxroofing.com",
+      "draft_email_body": "Hi DTX Construction team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out DTX Construction in Dallas, TX, USA (4.9★ on Google!) and took a quick look at your website on mobile (dtxroofing.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how DTX Construction's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi DTX Construction team! 👋 Loved seeing your 4.9★ reviews in Dallas, TX, USA. I just ran a quick mobile audit on dtxroofing.com and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-28 22:26:03",
+      "updated_at": "2026-11-28 22:28:32",
+      "screenshot_desktop": "/screenshots/lead_240_dtx_construction_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_240_dtx_construction_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 246,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "DTX Construction & Roofing  - #1 roofing Company in Texas & Montana"
+        },
+        "screenshot_url": "/screenshots/lead_240_dtx_construction_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_240_dtx_construction_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_240_dtx_construction_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.dtxroofing.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 239,
+      "business_name": "A1 Roofing & Construction",
+      "category": "Roofing contractor",
+      "location": "Dallas, TX, USA",
+      "phone": "(469) 779-0606",
+      "email": "james@a1roofingconstruction.com",
+      "website": "http://a1roofingdallas.com/",
+      "place_url": "https://www.google.com/maps/place/A1+Roofing+%26+Construction/data=!4m7!3m6!1s0x864ea081acdc9b97:0xaae194a1e6b5af12!8m2!3d32.897132!4d-96.704352!16s%2Fg%2F11bwkf8w0r!19sChIJl5vcrIGgToYREq-15qGU4ao",
+      "address": "10920 Switzer Ave #100, Dallas, TX 75238",
+      "rating": 4.9,
+      "reviews_count": 72,
+      "reviews_snippet": "Two of my clients needed their roofs replaced. A1 Roofing did a phenomenal job on both projects. They were very timely, reasonable and cleaned up after the installation. I highly recommend giving them a chance to quote your next roofing pro",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 425, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"#1 Roofing company in Dallas Texas\"}, \"screenshot_url\": \"/screenshots/lead_239_a1_roofing_construction_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_239_a1_roofing_construction_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_239_a1_roofing_construction_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://a1roofingdallas.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on a1roofingdallas.com",
+      "draft_email_body": "Hi A1 Roofing & Construction team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out A1 Roofing & Construction in Dallas, TX, USA (4.9★ on Google!) and took a quick look at your website on mobile (a1roofingdallas.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how A1 Roofing & Construction's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi A1 Roofing & Construction team! 👋 Loved seeing your 4.9★ reviews in Dallas, TX, USA. I just ran a quick mobile audit on a1roofingdallas.com and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-28 22:26:03",
+      "updated_at": "2026-11-28 22:27:50",
+      "screenshot_desktop": "/screenshots/lead_239_a1_roofing_construction_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_239_a1_roofing_construction_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 425,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "#1 Roofing company in Dallas Texas"
+        },
+        "screenshot_url": "/screenshots/lead_239_a1_roofing_construction_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_239_a1_roofing_construction_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_239_a1_roofing_construction_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://a1roofingdallas.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 238,
+      "business_name": "Hernandez & Sons Roofing & Construction",
+      "category": "Roofing contractor",
+      "location": "Dallas, TX, USA",
+      "phone": "(469) 460-9747",
+      "email": "",
+      "website": "https://hernandezroofing.online/dallas",
+      "place_url": "https://www.google.com/maps/place/Hernandez+%26+Sons+Roofing+%26+Construction/data=!4m7!3m6!1s0x864c211bda97e199:0x889f48103be137ff!8m2!3d32.9106237!4d-96.8043973!16s%2Fg%2F11w3bwwrgk!19sChIJmeGX2hshTIYR_zfhOxBIn4g",
+      "address": "11825 Preston Rd, Dallas, TX 75230",
+      "rating": 4.9,
+      "reviews_count": 98,
+      "reviews_snippet": "After calling a few roofing companies about replacing my parents’ roof in Dallas, we chose Hernandez & Sons Roofing & Construction. They were upfront, honest, and clear about the cost, with no surprise charges or pressure for extra money. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 303, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Roofing contractor\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Dallas Emergency Roof Repair Call (469) 460-9747\"}, \"screenshot_url\": \"/screenshots/lead_238_hernandez_sons_roofing_construction_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_238_hernandez_sons_roofing_construction_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_238_hernandez_sons_roofing_construction_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://hernandezroofing.online/dallas) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Roofing contractor, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Roofing contractor\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on hernandezroofing.online",
+      "draft_email_body": "Hi Hernandez & Sons Roofing & Construction team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Hernandez & Sons Roofing & Construction in Dallas, TX, USA (4.9★ on Google!) and took a quick look at your website on mobile (hernandezroofing.online).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no direct commission-free online ordering or instant booking workflow found for roofing contractor, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Hernandez & Sons Roofing & Construction's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Hernandez & Sons Roofing & Construction team! 👋 Loved seeing your 4.9★ reviews in Dallas, TX, USA. I just ran a quick mobile audit on hernandezroofing.online and spotted 2 simple fixes (no direct commission-free online ordering or instant booking workflow found for roofing contractor) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-28 22:26:03",
+      "updated_at": "2026-11-28 22:27:13",
+      "screenshot_desktop": "/screenshots/lead_238_hernandez_sons_roofing_construction_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_238_hernandez_sons_roofing_construction_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 303,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Roofing contractor",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Dallas Emergency Roof Repair Call (469) 460-9747"
+        },
+        "screenshot_url": "/screenshots/lead_238_hernandez_sons_roofing_construction_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_238_hernandez_sons_roofing_construction_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_238_hernandez_sons_roofing_construction_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://hernandezroofing.online/dallas) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Roofing contractor, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Roofing contractor",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 237,
+      "business_name": "Newhaus Roofing & Construction",
+      "category": "Roofing contractor",
+      "location": "Dallas, TX, USA",
+      "phone": "(945) 303-8133",
+      "email": "",
+      "website": "https://www.newhausroofing.com/",
+      "place_url": "https://www.google.com/maps/place/Newhaus+Roofing+%26+Construction/data=!4m7!3m6!1s0x864e7d68e55e5555:0x9ba0aee04e8bb406!8m2!3d32.736166!4d-97.130532!16s%2Fg%2F11ntf3bh52!19sChIJVVVe5Wh9ToYRBrSLTuCuoJs",
+      "address": "1615 W Abram St Ste 108, Arlington, TX 76013",
+      "rating": 4.8,
+      "reviews_count": 15,
+      "reviews_snippet": "I couldn’t be happier with the job this roofing company did on my roof. From start to finish, the team was very professional, knowledgeable, and clearly knew what they were doing. They completed the work with great attention to detail, kept",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 25,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": false, \"technical_score\": 25, \"load_time_ms\": 0, \"is_https\": true, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is broken, offline, or failing to load ([Errno -5] No address associated with hostname)\", \"Visitors clicking from Google Maps hit an error page\", \"Missing working online ordering or appointment booking system\"], \"page_title\": \"Unreachable Website\"}, \"screenshot_url\": \"/screenshots/lead_237_newhaus_roofing_construction_maps.png\", \"screenshot_desktop_url\": \"\", \"screenshot_mobile_url\": \"\", \"maps_screenshot_url\": \"/screenshots/lead_237_newhaus_roofing_construction_maps.png\", \"summary\": \"Website (https://www.newhausroofing.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is broken, offline, or failing to load ([Errno -5] No address associated with hostname), Visitors clicking from Google Maps hit an error page.\", \"issues_found\": [\"Website is broken, offline, or failing to load ([Errno -5] No address associated with hostname)\", \"Visitors clicking from Google Maps hit an error page\", \"Missing working online ordering or appointment booking system\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on newhausroofing.com",
+      "draft_email_body": "Hi Newhaus Roofing & Construction team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Newhaus Roofing & Construction in Dallas, TX, USA (4.8★ on Google!) and took a quick look at your website on mobile (newhausroofing.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is broken, offline, or failing to load ([errno -5] no address associated with hostname), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Newhaus Roofing & Construction's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Newhaus Roofing & Construction team! 👋 Loved seeing your 4.8★ reviews in Dallas, TX, USA. I just ran a quick mobile audit on newhausroofing.com and spotted 2 simple fixes (website is broken, offline, or failing to load ([errno -5] no address associated with hostname)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-28 22:26:03",
+      "updated_at": "2026-11-28 22:26:43",
+      "screenshot_desktop": "",
+      "screenshot_mobile": "",
+      "maps_screenshot": "/screenshots/lead_237_newhaus_roofing_construction_maps.png",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": false,
+          "technical_score": 25,
+          "load_time_ms": 0,
+          "is_https": true,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is broken, offline, or failing to load ([Errno -5] No address associated with hostname)",
+            "Visitors clicking from Google Maps hit an error page",
+            "Missing working online ordering or appointment booking system"
+          ],
+          "page_title": "Unreachable Website"
+        },
+        "screenshot_url": "/screenshots/lead_237_newhaus_roofing_construction_maps.png",
+        "screenshot_desktop_url": "",
+        "screenshot_mobile_url": "",
+        "maps_screenshot_url": "/screenshots/lead_237_newhaus_roofing_construction_maps.png",
+        "summary": "Website (https://www.newhausroofing.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is broken, offline, or failing to load ([Errno -5] No address associated with hostname), Visitors clicking from Google Maps hit an error page.",
+        "issues_found": [
+          "Website is broken, offline, or failing to load ([Errno -5] No address associated with hostname)",
+          "Visitors clicking from Google Maps hit an error page",
+          "Missing working online ordering or appointment booking system"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 236,
+      "business_name": "Lifetime Commercial Roofing",
+      "category": "Roofing contractor",
+      "location": "Dallas, TX, USA",
+      "phone": "(817) 369-3600",
+      "email": "cjm@roofgc.com",
+      "website": "http://www.roofgc.com/",
+      "place_url": "https://www.google.com/maps/place/Lifetime+Commercial+Roofing/data=!4m7!3m6!1s0x864e7f52eed28b91:0x19e2344025c2f491!8m2!3d32.840507!4d-97.215951!16s%2Fg%2F11b76f22qx!19sChIJkYvS7lJ_ToYRkfTCJUA04hk",
+      "address": "5109 Commercial Dr Ste B, North Richland Hills, TX 76180",
+      "rating": 5.0,
+      "reviews_count": 123,
+      "reviews_snippet": "I started working with Lifetime Roofing approximately 5 years ago.  Over this time frame they have completed multiple projects at our facility, ranging from minor gutter repairs to replacing over 125,000 sq ft of roofing.   Every job, no …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 372, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Lifetime Commercial Roofing\"}, \"screenshot_url\": \"/screenshots/lead_236_lifetime_commercial_roofing_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_236_lifetime_commercial_roofing_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_236_lifetime_commercial_roofing_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.roofgc.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on roofgc.com",
+      "draft_email_body": "Hi Lifetime Commercial Roofing team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Lifetime Commercial Roofing in Dallas, TX, USA (5.0★ on Google!) and took a quick look at your website on mobile (roofgc.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Lifetime Commercial Roofing's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Lifetime Commercial Roofing team! 👋 Loved seeing your 5.0★ reviews in Dallas, TX, USA. I just ran a quick mobile audit on roofgc.com and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-28 22:26:03",
+      "updated_at": "2026-11-28 22:26:13",
+      "screenshot_desktop": "/screenshots/lead_236_lifetime_commercial_roofing_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_236_lifetime_commercial_roofing_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 372,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Lifetime Commercial Roofing"
+        },
+        "screenshot_url": "/screenshots/lead_236_lifetime_commercial_roofing_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_236_lifetime_commercial_roofing_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_236_lifetime_commercial_roofing_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.roofgc.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -12819,7 +13410,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:43:09",
-      "updated_at": "2026-11-26 13:31:24",
+      "updated_at": "2026-11-28 22:23:23",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -12879,7 +13470,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:57",
-      "updated_at": "2026-11-26 13:31:22",
+      "updated_at": "2026-11-28 22:23:21",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -12941,7 +13532,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:33",
-      "updated_at": "2026-11-26 13:31:21",
+      "updated_at": "2026-11-28 22:23:20",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -13475,6 +14066,510 @@
   ],
   "logs": [
     {
+      "id": 1879,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Roofing & Construction Contractors' in 'Dallas, TX, USA'. Dispatched 9 outreach messages. Daily emails: 26/60.",
+      "created_at": "2026-11-28 22:30:59"
+    },
+    {
+      "id": 1878,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 9/9] Contacted 'Qualis Roofing & Construction' via WhatsApp/Phone at (972) 200-4001",
+      "created_at": "2026-11-28 22:30:33"
+    },
+    {
+      "id": 1877,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (972) 200-4001 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-28 22:30:33"
+    },
+    {
+      "id": 1876,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Qualis Roofing & Construction' -> Priority: MEDIUM (Score: 68/100)",
+      "created_at": "2026-11-28 22:30:33"
+    },
+    {
+      "id": 1875,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Qualis Roofing & Construction' -> Desktop: screenshots/lead_244_qualis_roofing_construction_desktop.png | Mobile: screenshots/lead_244_qualis_roofing_construction_mobile.png",
+      "created_at": "2026-11-28 22:30:33"
+    },
+    {
+      "id": 1874,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Qualis Roofing & Construction' (https://qualisgc.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp-dallas) & capturing screenshots...",
+      "created_at": "2026-11-28 22:30:24"
+    },
+    {
+      "id": 1873,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 8/9] Contacted 'Alpine Roofing Construction' via WhatsApp/Phone at (214) 528-9897",
+      "created_at": "2026-11-28 22:30:04"
+    },
+    {
+      "id": 1872,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (214) 528-9897 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-28 22:30:04"
+    },
+    {
+      "id": 1871,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Alpine Roofing Construction' -> Priority: MEDIUM (Score: 88/100)",
+      "created_at": "2026-11-28 22:30:04"
+    },
+    {
+      "id": 1870,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Alpine Roofing Construction' -> Desktop: screenshots/lead_243_alpine_roofing_construction_desktop.png | Mobile: screenshots/lead_243_alpine_roofing_construction_mobile.png",
+      "created_at": "2026-11-28 22:30:04"
+    },
+    {
+      "id": 1869,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Alpine Roofing Construction' (https://alpineroofingconstruction.com/?utm_source=google-business&utm_medium=organic) & capturing screenshots...",
+      "created_at": "2026-11-28 22:29:56"
+    },
+    {
+      "id": 1868,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Lone Star Roofing & General Contractors' at mariom@lonestarroofinggc.com",
+      "created_at": "2026-11-28 22:29:33"
+    },
+    {
+      "id": 1867,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to mariom@lonestarroofinggc.com",
+      "created_at": "2026-11-28 22:29:33"
+    },
+    {
+      "id": 1866,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Lone Star Roofing & General Contractors' -> Priority: HIGH (Score: 53/100)",
+      "created_at": "2026-11-28 22:29:32"
+    },
+    {
+      "id": 1865,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Lone Star Roofing & General Contractors' -> Desktop: screenshots/lead_242_lone_star_roofing_general_contractors_desktop.png | Mobile: screenshots/lead_242_lone_star_roofing_general_contractors_mobile.png",
+      "created_at": "2026-11-28 22:29:32"
+    },
+    {
+      "id": 1864,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Lone Star Roofing & General Contractors' (http://lonestarroofinggc.com/) & capturing screenshots...",
+      "created_at": "2026-11-28 22:29:25"
+    },
+    {
+      "id": 1863,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'United Roofing & General Contractors' at info@unitedroofers.co",
+      "created_at": "2026-11-28 22:28:59"
+    },
+    {
+      "id": 1862,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@unitedroofers.co",
+      "created_at": "2026-11-28 22:28:59"
+    },
+    {
+      "id": 1861,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'United Roofing & General Contractors' -> Priority: HIGH (Score: 43/100)",
+      "created_at": "2026-11-28 22:28:58"
+    },
+    {
+      "id": 1860,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'United Roofing & General Contractors' -> Desktop: screenshots/lead_241_united_roofing_general_contractors_desktop.png | Mobile: screenshots/lead_241_united_roofing_general_contractors_mobile.png",
+      "created_at": "2026-11-28 22:28:58"
+    },
+    {
+      "id": 1859,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'United Roofing & General Contractors' (http://unitedroofers.co/) & capturing screenshots...",
+      "created_at": "2026-11-28 22:28:50"
+    },
+    {
+      "id": 1858,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'DTX Construction' at josh@dtxconstruction.net",
+      "created_at": "2026-11-28 22:28:32"
+    },
+    {
+      "id": 1857,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to josh@dtxconstruction.net",
+      "created_at": "2026-11-28 22:28:32"
+    },
+    {
+      "id": 1856,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'DTX Construction' -> Priority: MEDIUM (Score: 73/100)",
+      "created_at": "2026-11-28 22:28:31"
+    },
+    {
+      "id": 1855,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'DTX Construction' -> Desktop: screenshots/lead_240_dtx_construction_desktop.png | Mobile: screenshots/lead_240_dtx_construction_mobile.png",
+      "created_at": "2026-11-28 22:28:31"
+    },
+    {
+      "id": 1854,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'DTX Construction' (http://www.dtxroofing.com/) & capturing screenshots...",
+      "created_at": "2026-11-28 22:28:24"
+    },
+    {
+      "id": 1853,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'A1 Roofing & Construction' at james@a1roofingconstruction.com",
+      "created_at": "2026-11-28 22:27:50"
+    },
+    {
+      "id": 1852,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to james@a1roofingconstruction.com",
+      "created_at": "2026-11-28 22:27:50"
+    },
+    {
+      "id": 1851,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'A1 Roofing & Construction' -> Priority: MEDIUM (Score: 73/100)",
+      "created_at": "2026-11-28 22:27:49"
+    },
+    {
+      "id": 1850,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'A1 Roofing & Construction' -> Desktop: screenshots/lead_239_a1_roofing_construction_desktop.png | Mobile: screenshots/lead_239_a1_roofing_construction_mobile.png",
+      "created_at": "2026-11-28 22:27:49"
+    },
+    {
+      "id": 1849,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'A1 Roofing & Construction' (http://a1roofingdallas.com/) & capturing screenshots...",
+      "created_at": "2026-11-28 22:27:42"
+    },
+    {
+      "id": 1848,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 3/9] Contacted 'Hernandez & Sons Roofing & Construction' via WhatsApp/Phone at (469) 460-9747",
+      "created_at": "2026-11-28 22:27:13"
+    },
+    {
+      "id": 1847,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (469) 460-9747 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-28 22:27:13"
+    },
+    {
+      "id": 1846,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Hernandez & Sons Roofing & Construction' -> Priority: MEDIUM (Score: 68/100)",
+      "created_at": "2026-11-28 22:27:13"
+    },
+    {
+      "id": 1845,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Hernandez & Sons Roofing & Construction' -> Desktop: screenshots/lead_238_hernandez_sons_roofing_construction_desktop.png | Mobile: screenshots/lead_238_hernandez_sons_roofing_construction_mobile.png",
+      "created_at": "2026-11-28 22:27:13"
+    },
+    {
+      "id": 1844,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Hernandez & Sons Roofing & Construction' (https://hernandezroofing.online/dallas) & capturing screenshots...",
+      "created_at": "2026-11-28 22:27:05"
+    },
+    {
+      "id": 1843,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 2/9] Contacted 'Newhaus Roofing & Construction' via WhatsApp/Phone at (945) 303-8133",
+      "created_at": "2026-11-28 22:26:43"
+    },
+    {
+      "id": 1842,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (945) 303-8133 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-28 22:26:43"
+    },
+    {
+      "id": 1841,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Newhaus Roofing & Construction' -> Priority: HIGH (Score: 25/100)",
+      "created_at": "2026-11-28 22:26:43"
+    },
+    {
+      "id": 1840,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "No website for 'Newhaus Roofing & Construction' -> Saved Digital Audit Card: screenshots/lead_237_newhaus_roofing_construction_maps.png",
+      "created_at": "2026-11-28 22:26:42"
+    },
+    {
+      "id": 1839,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Newhaus Roofing & Construction' (https://www.newhausroofing.com/) & capturing screenshots...",
+      "created_at": "2026-11-28 22:26:42"
+    },
+    {
+      "id": 1838,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Lifetime Commercial Roofing' at cjm@roofgc.com",
+      "created_at": "2026-11-28 22:26:13"
+    },
+    {
+      "id": 1837,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to cjm@roofgc.com",
+      "created_at": "2026-11-28 22:26:13"
+    },
+    {
+      "id": 1836,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Lifetime Commercial Roofing' -> Priority: MEDIUM (Score: 73/100)",
+      "created_at": "2026-11-28 22:26:11"
+    },
+    {
+      "id": 1835,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Lifetime Commercial Roofing' -> Desktop: screenshots/lead_236_lifetime_commercial_roofing_desktop.png | Mobile: screenshots/lead_236_lifetime_commercial_roofing_mobile.png",
+      "created_at": "2026-11-28 22:26:11"
+    },
+    {
+      "id": 1834,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Lifetime Commercial Roofing' (http://www.roofgc.com/) & capturing screenshots...",
+      "created_at": "2026-11-28 22:26:03"
+    },
+    {
+      "id": 1833,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Roofing & Construction Contractors' in 'Dallas, TX, USA': Saved 9 new unique leads to database.",
+      "created_at": "2026-11-28 22:26:03"
+    },
+    {
+      "id": 1832,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 14 new real businesses.",
+      "created_at": "2026-11-28 22:26:03"
+    },
+    {
+      "id": 1831,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: JUST ROOF GENERAL CONTRACTORS LLC | Roofing contractor | Phone: (469) 797-6747 | Address: 8330 Lyndon B Johnson Fwy Ste 678, Dallas, TX 75243 | Rating: 4.8 (79 reviews) | Website: https://roofremodelingsolution.com/",
+      "created_at": "2026-11-28 22:26:03"
+    },
+    {
+      "id": 1830,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Spartan Roofing and Construction | Roofing contractor | Phone: (214) 308-1131 | Address: 2626 Cole Ave suit 300, Dallas, TX 75204 | Rating: 4.8 (51 reviews) | Website: http://www.spartanroofs.com/",
+      "created_at": "2026-11-28 22:25:56"
+    },
+    {
+      "id": 1829,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Robinson Brothers Roofing & Construction | Roofing contractor | Phone: (469) 940-4602 | Address: 1122 W Camp Wisdom Rd, Dallas, TX 75232 | Rating: 4.8 (89 reviews) | Website: https://robinsonroofing.site/dallas",
+      "created_at": "2026-11-28 22:25:48"
+    },
+    {
+      "id": 1828,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Bold Roofing - DFW's Best Roofing Contractor | Roofing contractor | Phone: (972) 380-9300 | Address: 10720 Miller Rd #303, Dallas, TX 75238 | Rating: 4.7 (632 reviews) | Website: https://boldroofing.com/",
+      "created_at": "2026-11-28 22:25:39"
+    },
+    {
+      "id": 1827,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: New View Roofing | Roofing contractor | Phone: (469) 966-1196 | Address: 4722 Gaston Ave, Dallas, TX 75246 | Rating: 4.9 (707 reviews) | Website: https://newviewroofing.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+      "created_at": "2026-11-28 22:25:28"
+    },
+    {
+      "id": 1826,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Qualis Roofing & Construction | Roofing contractor | Phone: (972) 200-4001 | Address: 6115 Owens St, Dallas, TX 75235 | Rating: 5.0 (131 reviews) | Website: https://qualisgc.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp-dallas",
+      "created_at": "2026-11-28 22:25:17"
+    },
+    {
+      "id": 1825,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Alpine Roofing Construction | Roofing contractor | Phone: (214) 528-9897 | Address: 13528 Floyd Cir, Dallas, TX 75243 | Rating: 4.8 (74 reviews) | Website: https://alpineroofingconstruction.com/?utm_source=google-business&utm_medium=organic",
+      "created_at": "2026-11-28 22:25:10"
+    },
+    {
+      "id": 1824,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Lone Star Roofing & General Contractors | Roofing contractor | Phone: (972) 469-1102 | Address: 4849 Greenville Ave Ste 144, Dallas, TX 75206 | Rating: 4.9 (56 reviews) | Website: http://lonestarroofinggc.com/",
+      "created_at": "2026-11-28 22:25:01"
+    },
+    {
+      "id": 1823,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: United Roofing & General Contractors | Roofing contractor | Phone: (888) 863-8858 | Address: 325 North St. Paul Street Apt 2100, Dallas, TX 75201 | Rating: 5.0 (63 reviews) | Website: http://unitedroofers.co/",
+      "created_at": "2026-11-28 22:24:54"
+    },
+    {
+      "id": 1822,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: DTX Construction | Roofing contractor | Phone: (469) 820-3830 | Address: 1910 Pacific Ave #8005, Dallas, TX 75201 | Rating: 4.9 (202 reviews) | Website: http://www.dtxroofing.com/",
+      "created_at": "2026-11-28 22:24:43"
+    },
+    {
+      "id": 1821,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: A1 Roofing & Construction | Roofing contractor | Phone: (469) 779-0606 | Address: 10920 Switzer Ave #100, Dallas, TX 75238 | Rating: 4.9 (72 reviews) | Website: http://a1roofingdallas.com/",
+      "created_at": "2026-11-28 22:24:37"
+    },
+    {
+      "id": 1820,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Hernandez & Sons Roofing & Construction | Roofing contractor | Phone: (469) 460-9747 | Address: 11825 Preston Rd, Dallas, TX 75230 | Rating: 4.9 (98 reviews) | Website: https://hernandezroofing.online/dallas",
+      "created_at": "2026-11-28 22:24:30"
+    },
+    {
+      "id": 1819,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Newhaus Roofing & Construction | Roofing contractor | Phone: (945) 303-8133 | Address: 1615 W Abram St Ste 108, Arlington, TX 76013 | Rating: 4.8 (15 reviews) | Website: https://www.newhausroofing.com/",
+      "created_at": "2026-11-28 22:24:21"
+    },
+    {
+      "id": 1818,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Lifetime Commercial Roofing | Roofing contractor | Phone: (817) 369-3600 | Address: 5109 Commercial Dr Ste B, North Richland Hills, TX 76180 | Rating: 5.0 (123 reviews) | Website: http://www.roofgc.com/",
+      "created_at": "2026-11-28 22:24:15"
+    },
+    {
+      "id": 1817,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 42 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-11-28 22:24:07"
+    },
+    {
+      "id": 1816,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Roofing & Construction Contractors in Dallas, TX, USA' (target 14 new leads)",
+      "created_at": "2026-11-28 22:23:23"
+    },
+    {
+      "id": 1815,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #12: 'Roofing & Construction Contractors' in 'Dallas, TX, USA' (Batch Goal: 9 leads).",
+      "created_at": "2026-11-28 22:23:23"
+    },
+    {
+      "id": 1814,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Alo' at info@alorestaurant.com",
+      "created_at": "2026-11-28 22:23:23"
+    },
+    {
+      "id": 1813,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@alorestaurant.com",
+      "created_at": "2026-11-28 22:23:23"
+    },
+    {
+      "id": 1812,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'KŌST' at info@kosttoronto.com",
+      "created_at": "2026-11-28 22:23:21"
+    },
+    {
+      "id": 1811,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@kosttoronto.com",
+      "created_at": "2026-11-28 22:23:21"
+    },
+    {
+      "id": 1810,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Byblos Downtown' at info@byblosdowntown.com",
+      "created_at": "2026-11-28 22:23:20"
+    },
+    {
+      "id": 1809,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@byblosdowntown.com",
+      "created_at": "2026-11-28 22:23:20"
+    },
+    {
+      "id": 1808,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 14/60 emails sent.",
+      "created_at": "2026-11-28 22:22:51"
+    },
+    {
       "id": 1807,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -13669,520 +14764,16 @@
       "module": "WHATSAPP",
       "message": "[SIMULATED WA] Prepared WhatsApp message for +61 3 9998 2636 (Connect WhatsApp QR on Dashboard for live sending)",
       "created_at": "2026-11-28 12:45:54"
-    },
-    {
-      "id": 1779,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Dentist Melbourne Clinic' -> Priority: HIGH (Score: 25/100)",
-      "created_at": "2026-11-28 12:45:54"
-    },
-    {
-      "id": 1778,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "No website for 'Dentist Melbourne Clinic' -> Saved Digital Audit Card: screenshots/lead_230_dentist_melbourne_clinic_maps.png",
-      "created_at": "2026-11-28 12:45:54"
-    },
-    {
-      "id": 1777,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Dentist Melbourne Clinic' (https://www.dentistmelbourneclinic.com.au/index.php) & capturing screenshots...",
-      "created_at": "2026-11-28 12:45:39"
-    },
-    {
-      "id": 1776,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'MC Dental Melbourne Central Shopping Centre' at doncaster@mcdental.com.au",
-      "created_at": "2026-11-28 12:45:11"
-    },
-    {
-      "id": 1775,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to doncaster@mcdental.com.au",
-      "created_at": "2026-11-28 12:45:11"
-    },
-    {
-      "id": 1774,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'MC Dental Melbourne Central Shopping Centre' -> Priority: MEDIUM (Score: 88/100)",
-      "created_at": "2026-11-28 12:45:10"
-    },
-    {
-      "id": 1773,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'MC Dental Melbourne Central Shopping Centre' -> Desktop: screenshots/lead_229_mc_dental_melbourne_central_shopping_centre_desktop.png | Mobile: screenshots/lead_229_mc_dental_melbourne_central_shopping_centre_mobile.png",
-      "created_at": "2026-11-28 12:45:09"
-    },
-    {
-      "id": 1772,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'MC Dental Melbourne Central Shopping Centre' (https://www.mcdental.com.au/) & capturing screenshots...",
-      "created_at": "2026-11-28 12:45:04"
-    },
-    {
-      "id": 1771,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/9] Contacted 'Melbourne Dentist Clinic' via WhatsApp/Phone at +61 3 9999 9703",
-      "created_at": "2026-11-28 12:44:35"
-    },
-    {
-      "id": 1770,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +61 3 9999 9703 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-28 12:44:35"
-    },
-    {
-      "id": 1769,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Melbourne Dentist Clinic' -> Priority: HIGH (Score: 58/100)",
-      "created_at": "2026-11-28 12:44:35"
-    },
-    {
-      "id": 1768,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Melbourne Dentist Clinic' -> Desktop: screenshots/lead_228_melbourne_dentist_clinic_desktop.png | Mobile: screenshots/lead_228_melbourne_dentist_clinic_mobile.png",
-      "created_at": "2026-11-28 12:44:35"
-    },
-    {
-      "id": 1767,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Melbourne Dentist Clinic' (https://melbourne.dentist-clinic.com/) & capturing screenshots...",
-      "created_at": "2026-11-28 12:44:28"
-    },
-    {
-      "id": 1766,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 1/9] Contacted 'Balaclava Dental Care' via WhatsApp/Phone at +61 3 9527 7278",
-      "created_at": "2026-11-28 12:44:08"
-    },
-    {
-      "id": 1765,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +61 3 9527 7278 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-28 12:44:08"
-    },
-    {
-      "id": 1764,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Balaclava Dental Care' -> Priority: HIGH (Score: 25/100)",
-      "created_at": "2026-11-28 12:44:08"
-    },
-    {
-      "id": 1763,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "No website for 'Balaclava Dental Care' -> Saved Digital Audit Card: screenshots/lead_227_balaclava_dental_care_maps.png",
-      "created_at": "2026-11-28 12:44:08"
-    },
-    {
-      "id": 1762,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Balaclava Dental Care' (https://www.balaclavadentalcare.com.au/) & capturing screenshots...",
-      "created_at": "2026-11-28 12:44:07"
-    },
-    {
-      "id": 1761,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Cosmetic Clinics & Dentists' in 'Melbourne, VIC, Australia': Saved 9 new unique leads to database.",
-      "created_at": "2026-11-28 12:44:07"
-    },
-    {
-      "id": 1760,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 14 new real businesses.",
-      "created_at": "2026-11-28 12:44:07"
-    },
-    {
-      "id": 1759,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Dentists of East Melbourne | Dentist | Phone: +61 3 9663 8644 | Address: Suite 2, 5th Floor, 5th Floor/182 Victoria Parade, East Melbourne VIC 3002, Australia | Rating: 4.9 (152 reviews) | Website: https://doem.com.au/",
-      "created_at": "2026-11-28 12:44:07"
-    },
-    {
-      "id": 1758,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Dental & Skin Clinic Holistic Dentist | Dentist | Phone: +61 3 9088 1118 | Address: 778a Centre Rd, Bentleigh East VIC 3165, Australia | Rating: 5.0 (200 reviews) | Website: http://www.dentalandskin.com.au/",
-      "created_at": "2026-11-28 12:43:54"
-    },
-    {
-      "id": 1757,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Melbourne Smile Clinic | Dentist | Phone: +61 3 9078 4471 | Address: 184 High St, Northcote VIC 3070, Australia | Rating: 4.8 (97 reviews) | Website: https://www.melbournesmileclinic.com.au/",
-      "created_at": "2026-11-28 12:43:41"
-    },
-    {
-      "id": 1756,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Cosmetic and Laser Dentistry Centre - Dentist Caulfield | Cosmetic dentist | Phone: +61 3 9500 2084 | Address: 236 Balaclava Rd, Caulfield North VIC 3161, Australia | Rating: 4.9 (255 reviews) | Website: https://www.cldc.com.au/",
-      "created_at": "2026-11-28 12:43:33"
-    },
-    {
-      "id": 1755,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: The Affordable Dentist Melbourne | Dentist | Phone: +61 1300 721 184 | Address: GL/350 Collins St, Melbourne VIC 3000, Australia | Rating: 4.5 (292 reviews) | Website: https://affordabledentistcbd.melbourne/?utm_source=GMB&utm_medium=GMBprofile&utm_campaign=GMBprofile",
-      "created_at": "2026-11-28 12:43:21"
-    },
-    {
-      "id": 1754,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Melbourne Dentist | Dentist | Phone: +61 3 9867 1252 | Address: Ground Floor/517 St Kilda Rd, Melbourne VIC 3004, Australia | Rating: 4.9 (98 reviews) | Website: https://www.melbournedentist.com/",
-      "created_at": "2026-11-28 12:43:10"
-    },
-    {
-      "id": 1753,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Instant Cosmetic & Implant Dental Surgery | Dental implants provider | Phone: +61 3 9855 0702 | Address: Shop 3/183 High St, Kew VIC 3101, Australia | Rating: 4.8 (170 reviews) | Website: https://instantdentalcosmetic.com.au/",
-      "created_at": "2026-11-28 12:43:01"
-    },
-    {
-      "id": 1752,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Cosmetic Avenue | Plastic surgery clinic | Phone: +61 3 9111 0035 | Address: 1308 Malvern Rd, Malvern VIC 3144, Australia | Rating: 4.9 (1738 reviews) | Website: https://cosmeticavenue.com.au/",
-      "created_at": "2026-11-28 12:42:53"
-    },
-    {
-      "id": 1751,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Art De Dente - Dentist Melbourne CBD | Dentist | Phone: +61 3 9125 6201 | Address: Level 17/190 Queen St, Melbourne VIC 3000, Australia | Rating: 4.8 (501 reviews) | Website: https://artdedente.com.au/",
-      "created_at": "2026-11-28 12:42:43"
-    },
-    {
-      "id": 1750,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Smile Solutions | Dentist | Phone: +61 3 9650 4920 | Address: Level 1, 220 Collins Street, Manchester Unity Building, Melbourne VIC 3000, Australia | Rating: 4.9 (951 reviews) | Website: https://www.smilesolutions.com.au/",
-      "created_at": "2026-11-28 12:42:34"
-    },
-    {
-      "id": 1749,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Dentist Melbourne Clinic | Dental clinic | Phone: +61 3 9998 2636 | Address: 302/620 Bourke St, Melbourne VIC 3000, Australia | Rating: 4.8 (333 reviews) | Website: https://www.dentistmelbourneclinic.com.au/index.php",
-      "created_at": "2026-11-28 12:42:27"
-    },
-    {
-      "id": 1748,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: MC Dental Melbourne Central Shopping Centre | Dentist | Phone: +61 3 8608 8971 | Address: Central Shopping Centre, Shop 254, Level 2/211 La Trobe St, Melbourne VIC 3000, Australia | Rating: 4.8 (2314 reviews) | Website: https://www.mcdental.com.au/",
-      "created_at": "2026-11-28 12:42:20"
-    },
-    {
-      "id": 1747,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Melbourne Dentist Clinic | Dental clinic | Phone: +61 3 9999 9703 | Address: Neo200, 200 Spencer St, Melbourne VIC 3000, Australia | Rating: 4.8 (481 reviews) | Website: https://melbourne.dentist-clinic.com/",
-      "created_at": "2026-11-28 12:42:12"
-    },
-    {
-      "id": 1746,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Balaclava Dental Care | Dental clinic | Phone: +61 3 9527 7278 | Address: 322 Carlisle St, St Kilda East VIC 3183, Australia | Rating: 4.8 (215 reviews) | Website: https://www.balaclavadentalcare.com.au/",
-      "created_at": "2026-11-28 12:42:05"
-    },
-    {
-      "id": 1745,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 17 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-11-28 12:41:54"
-    },
-    {
-      "id": 1744,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Cosmetic Clinics & Dentists in Melbourne, VIC, Australia' (target 14 new leads)",
-      "created_at": "2026-11-28 12:41:32"
-    },
-    {
-      "id": 1743,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #11: 'Cosmetic Clinics & Dentists' in 'Melbourne, VIC, Australia' (Batch Goal: 9 leads).",
-      "created_at": "2026-11-28 12:41:31"
-    },
-    {
-      "id": 1742,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Canoe' at donations@oliverbonacini.com",
-      "created_at": "2026-11-28 12:41:31"
-    },
-    {
-      "id": 1741,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to donations@oliverbonacini.com",
-      "created_at": "2026-11-28 12:41:31"
-    },
-    {
-      "id": 1740,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Antler Kitchen & Bar' at info@antlerkitchenbar.com",
-      "created_at": "2026-11-28 12:41:29"
-    },
-    {
-      "id": 1739,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@antlerkitchenbar.com",
-      "created_at": "2026-11-28 12:41:29"
-    },
-    {
-      "id": 1738,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Lal Chand Cafe' at redmoonbakeryfdk@gmail.com",
-      "created_at": "2026-11-28 12:41:27"
-    },
-    {
-      "id": 1737,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to redmoonbakeryfdk@gmail.com",
-      "created_at": "2026-11-28 12:41:27"
-    },
-    {
-      "id": 1736,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 2/60 emails sent.",
-      "created_at": "2026-11-28 12:41:01"
-    },
-    {
-      "id": 1735,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Gyms & Fitness Centers' in 'Los Angeles, CA, USA'. Dispatched 9 outreach messages. Daily emails: 40/60.",
-      "created_at": "2026-11-28 00:02:09"
-    },
-    {
-      "id": 1734,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 9/9] Contacted 'Barbell Brigade Gym' via WhatsApp/Phone at (323) 225-2251",
-      "created_at": "2026-11-28 00:02:04"
-    },
-    {
-      "id": 1733,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (323) 225-2251 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-28 00:02:04"
-    },
-    {
-      "id": 1732,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Barbell Brigade Gym' -> Priority: MEDIUM (Score: 73/100)",
-      "created_at": "2026-11-28 00:02:04"
-    },
-    {
-      "id": 1731,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Barbell Brigade Gym' -> Desktop: screenshots/lead_226_barbell_brigade_gym_desktop.png | Mobile: screenshots/lead_226_barbell_brigade_gym_mobile.png",
-      "created_at": "2026-11-28 00:02:04"
-    },
-    {
-      "id": 1730,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Barbell Brigade Gym' (https://www.barbellbrigade.com/) & capturing screenshots...",
-      "created_at": "2026-11-28 00:01:21"
-    },
-    {
-      "id": 1729,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'EōS Fitness' at gmcalgc@eosfitness.com",
-      "created_at": "2026-11-28 00:00:49"
-    },
-    {
-      "id": 1728,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to gmcalgc@eosfitness.com",
-      "created_at": "2026-11-28 00:00:49"
-    },
-    {
-      "id": 1727,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'EōS Fitness' -> Priority: MEDIUM (Score: 68/100)",
-      "created_at": "2026-11-28 00:00:49"
-    },
-    {
-      "id": 1726,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'EōS Fitness' -> Desktop: screenshots/lead_225_e_s_fitness_desktop.png | Mobile: screenshots/lead_225_e_s_fitness_mobile.png",
-      "created_at": "2026-11-28 00:00:48"
-    },
-    {
-      "id": 1725,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'EōS Fitness' (https://eosfitness.com/gym/los-angeles-downtown-la-cesar-chavez/?utm_source=local&utm_medium=organic&utm_campaign=evergreen_gmb) & capturing screenshots...",
-      "created_at": "2026-11-28 00:00:40"
-    },
-    {
-      "id": 1724,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'The Lab Athletic Club' at info@thelabathleticclub.com",
-      "created_at": "2026-11-28 00:00:22"
-    },
-    {
-      "id": 1723,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@thelabathleticclub.com",
-      "created_at": "2026-11-28 00:00:22"
-    },
-    {
-      "id": 1722,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'The Lab Athletic Club' -> Priority: HIGH (Score: 53/100)",
-      "created_at": "2026-11-28 00:00:21"
-    },
-    {
-      "id": 1721,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Lab Athletic Club' -> Desktop: screenshots/lead_224_the_lab_athletic_club_desktop.png | Mobile: screenshots/lead_224_the_lab_athletic_club_mobile.png",
-      "created_at": "2026-11-28 00:00:21"
-    },
-    {
-      "id": 1720,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Lab Athletic Club' (http://thelabathleticclub.com/) & capturing screenshots...",
-      "created_at": "2026-11-28 00:00:14"
-    },
-    {
-      "id": 1719,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to '24 Hour Fitness' at ccpadr@24hourfit.com",
-      "created_at": "2026-11-27 23:59:48"
-    },
-    {
-      "id": 1718,
-      "level": "INFO",
-      "module": "EMAIL",
-      "message": "[SAFE SIMULATED] ccpadr@24hourfit.com (Bounce Guard: Demo/Unverified domain simulated to protect Gmail reputation)",
-      "created_at": "2026-11-27 23:59:48"
-    },
-    {
-      "id": 1717,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for '24 Hour Fitness' -> Priority: MEDIUM (Score: 68/100)",
-      "created_at": "2026-11-27 23:59:48"
-    },
-    {
-      "id": 1716,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for '24 Hour Fitness' -> Desktop: screenshots/lead_223_24_hour_fitness_desktop.png | Mobile: screenshots/lead_223_24_hour_fitness_mobile.png",
-      "created_at": "2026-11-27 23:59:48"
-    },
-    {
-      "id": 1715,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing '24 Hour Fitness' (https://www.24hourfitness.com/gyms/los-angeles-ca/mid-wilshire-sport?Adb_id=GGL_LOC_ACQ_CDP) & capturing screenshots...",
-      "created_at": "2026-11-27 23:59:38"
-    },
-    {
-      "id": 1714,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 5/9] Contacted 'Hybrid Gym Los Angeles' via WhatsApp/Phone at (213) 489-1014",
-      "created_at": "2026-11-27 23:59:03"
-    },
-    {
-      "id": 1713,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (213) 489-1014 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-27 23:59:03"
-    },
-    {
-      "id": 1712,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Hybrid Gym Los Angeles' -> Priority: HIGH (Score: 38/100)",
-      "created_at": "2026-11-27 23:59:03"
-    },
-    {
-      "id": 1711,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Hybrid Gym Los Angeles' -> Desktop: screenshots/lead_222_hybrid_gym_los_angeles_desktop.png | Mobile: screenshots/lead_222_hybrid_gym_los_angeles_mobile.png",
-      "created_at": "2026-11-27 23:59:03"
-    },
-    {
-      "id": 1710,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Hybrid Gym Los Angeles' (https://www.hybridgymla.com/) & capturing screenshots...",
-      "created_at": "2026-11-27 23:58:58"
-    },
-    {
-      "id": 1709,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Sleek Fitness' at sales@sleekfitness.us",
-      "created_at": "2026-11-27 23:58:37"
-    },
-    {
-      "id": 1708,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to sales@sleekfitness.us",
-      "created_at": "2026-11-27 23:58:37"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 11,
-    "current_city": "Melbourne, VIC, Australia",
-    "current_category": "Cosmetic Clinics & Dentists",
-    "total_cycles_completed": 11,
-    "last_run_at": "2026-11-28 12:50:08",
+    "rotation_index": 12,
+    "current_city": "Dallas, TX, USA",
+    "current_category": "Roofing & Construction Contractors",
+    "total_cycles_completed": 12,
+    "last_run_at": "2026-11-28 22:30:59",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
