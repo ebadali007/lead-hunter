@@ -1,19 +1,19 @@
 {
   "stats": {
-    "date": "2026-11-28",
-    "current_dow": 6,
-    "total_leads": 236,
-    "today_leads": 18,
-    "high_priority": 75,
+    "date": "2026-11-29",
+    "current_dow": 0,
+    "total_leads": 245,
+    "today_leads": 9,
+    "high_priority": 80,
     "hot_leads": 1,
-    "emails_today": 25,
+    "emails_today": 9,
     "daily_email_limit": 60,
-    "whatsapps_today": 8,
+    "whatsapps_today": 6,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 4,
     "leads_dow": {
-      "0": 27,
+      "0": 36,
       "1": 35,
       "2": 59,
       "3": 40,
@@ -22,7 +22,7 @@
       "6": 32
     },
     "outreach_dow": {
-      "0": 39,
+      "0": 54,
       "1": 33,
       "2": 28,
       "3": 40,
@@ -30,22 +30,22 @@
       "5": 42,
       "6": 53
     },
-    "lead_growth": "+18.5%",
-    "outreach_growth": "+26.2%",
+    "lead_growth": "+12.5%",
+    "outreach_growth": "+1.9%",
     "filter_counts": {
-      "all": 236,
-      "high_priority": 75,
+      "all": 245,
+      "high_priority": 80,
       "hot": 1,
-      "email_sent": 115,
-      "wa_sent": 71,
-      "high_score": 94
+      "email_sent": 118,
+      "wa_sent": 77,
+      "high_score": 96
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Dallas, TX, USA",
-      "category": "Roofing & Construction Contractors",
+      "location": "Montreal, QC, Canada",
+      "category": "Boutique Hotels & Restaurants",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -111,6 +111,601 @@
         "issues_found": [
           "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "Slow website response time (5326 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 253,
+      "business_name": "Hôtel Le Germain Montréal",
+      "category": "Boutique Hotels & Restaurants",
+      "location": "Montreal, QC, Canada",
+      "phone": "+1 514-849-2050",
+      "email": "reservations.legermaincharlevoix@germainhotels.com",
+      "website": "https://www.germainhotels.com/fr/hotel-le-germain/montreal",
+      "place_url": "https://www.google.com/maps/place/H%C3%B4tel+Le+Germain+Montr%C3%A9al/data=!4m10!3m9!1s0x4cc91a46c61eddd5:0xb45af8dec54f1c0e!5m2!4m1!1i2!8m2!3d45.5024884!4d-73.5744095!16s%2Fg%2F113hzrc5j!19sChIJ1d0exkYayUwRDhxPxd74WrQ",
+      "address": "2050 Rue Mansfield, Montréal, QC H3A 1Y9, Canada",
+      "rating": 4.7,
+      "reviews_count": 933,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 194, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Site officiel | Hôtel Le Germain Montréal (centre-ville)\"}, \"screenshot_url\": \"/screenshots/lead_253_h_tel_le_germain_montr_al_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_253_h_tel_le_germain_montr_al_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_253_h_tel_le_germain_montr_al_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.germainhotels.com/fr/hotel-le-germain/montreal) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on germainhotels.com",
+      "draft_email_body": "Hi Hôtel Le Germain Montréal team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Hôtel Le Germain Montréal in Montreal, QC, Canada (4.7★ on Google!) and took a quick look at your website on mobile (germainhotels.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Hôtel Le Germain Montréal's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Hôtel Le Germain Montréal team! 👋 Loved seeing your 4.7★ reviews in Montreal, QC, Canada. I just ran a quick mobile audit on germainhotels.com and spotted 2 simple fixes (no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 12:59:20",
+      "updated_at": "2026-11-29 13:04:13",
+      "screenshot_desktop": "/screenshots/lead_253_h_tel_le_germain_montr_al_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_253_h_tel_le_germain_montr_al_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 194,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Site officiel | Hôtel Le Germain Montréal (centre-ville)"
+        },
+        "screenshot_url": "/screenshots/lead_253_h_tel_le_germain_montr_al_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_253_h_tel_le_germain_montr_al_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_253_h_tel_le_germain_montr_al_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.germainhotels.com/fr/hotel-le-germain/montreal) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 252,
+      "business_name": "Hôtel Bonaparte",
+      "category": "Boutique Hotels & Restaurants",
+      "location": "Montreal, QC, Canada",
+      "phone": "+1 514-844-1448",
+      "email": "",
+      "website": "http://www.bonaparte.com/",
+      "place_url": "https://www.google.com/maps/place/H%C3%B4tel+Bonaparte/data=!4m10!3m9!1s0x4cc91a59c4f1007b:0x12fb11a2e69a14fc!5m2!4m1!1i2!8m2!3d45.5033309!4d-73.5561435!16s%2Fg%2F1hg4473df!19sChIJewDxxFkayUwR_BSa5qIR-xI",
+      "address": "447 R. Saint-François-Xavier, Montréal, QC H2Y 2T1, Canada",
+      "rating": 4.6,
+      "reviews_count": 489,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 315, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Home - Hôtel Bonaparte\"}, \"screenshot_url\": \"/screenshots/lead_252_h_tel_bonaparte_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_252_h_tel_bonaparte_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_252_h_tel_bonaparte_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.bonaparte.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on bonaparte.com",
+      "draft_email_body": "Hi Hôtel Bonaparte team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Hôtel Bonaparte in Montreal, QC, Canada (4.6★ on Google!) and took a quick look at your website on mobile (bonaparte.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Hôtel Bonaparte's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Hôtel Bonaparte team! 👋 Loved seeing your 4.6★ reviews in Montreal, QC, Canada. I just ran a quick mobile audit on bonaparte.com and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 12:59:20",
+      "updated_at": "2026-11-29 13:03:39",
+      "screenshot_desktop": "/screenshots/lead_252_h_tel_bonaparte_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_252_h_tel_bonaparte_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 315,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Home - Hôtel Bonaparte"
+        },
+        "screenshot_url": "/screenshots/lead_252_h_tel_bonaparte_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_252_h_tel_bonaparte_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_252_h_tel_bonaparte_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.bonaparte.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 251,
+      "business_name": "Le Saint-Sulpice Hotel Montreal",
+      "category": "Boutique Hotels & Restaurants",
+      "location": "Montreal, QC, Canada",
+      "phone": "+1 514-288-1000",
+      "email": "frontdesk@lesaintsulpice.com",
+      "website": "https://hotelsaintsulpice.com/fr?utm_source=google-local&utm_medium=organic&utm_campaign=gmb&utm_content=website&utm_term=saintsulpice",
+      "place_url": "https://www.google.com/maps/place/Le+Saint-Sulpice+Hotel+Montreal/data=!4m10!3m9!1s0x4cc91a577a30d4d3:0x45947dcf918ea17c!5m2!4m1!1i2!8m2!3d45.5043908!4d-73.5549874!16s%2Fg%2F11h1t93tk!19sChIJ09QwelcayUwRfKGOkc99lEU",
+      "address": "414 Rue Saint-Sulpice, Montréal, QC H2Y 2V5, Canada",
+      "rating": 4.5,
+      "reviews_count": 1163,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 149, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Séjournez au cœur du Vieux-Montréal à l'Hôtel Saint-Sulpice. | Hôtel Saint-Sulpice\"}, \"screenshot_url\": \"/screenshots/lead_251_le_saint_sulpice_hotel_montreal_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_251_le_saint_sulpice_hotel_montreal_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_251_le_saint_sulpice_hotel_montreal_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://hotelsaintsulpice.com/fr?utm_source=google-local&utm_medium=organic&utm_campaign=gmb&utm_content=website&utm_term=saintsulpice) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on hotelsaintsulpice.com",
+      "draft_email_body": "Hi Le Saint-Sulpice Hotel Montreal team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Le Saint-Sulpice Hotel Montreal in Montreal, QC, Canada (4.5★ on Google!) and took a quick look at your website on mobile (hotelsaintsulpice.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no direct commission-free online ordering or instant booking workflow found for boutique hotels & restaurants, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Le Saint-Sulpice Hotel Montreal's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Le Saint-Sulpice Hotel Montreal team! 👋 Loved seeing your 4.5★ reviews in Montreal, QC, Canada. I just ran a quick mobile audit on hotelsaintsulpice.com and spotted 2 simple fixes (no direct commission-free online ordering or instant booking workflow found for boutique hotels & restaurants) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 12:59:20",
+      "updated_at": "2026-11-29 13:02:36",
+      "screenshot_desktop": "/screenshots/lead_251_le_saint_sulpice_hotel_montreal_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_251_le_saint_sulpice_hotel_montreal_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 149,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Séjournez au cœur du Vieux-Montréal à l'Hôtel Saint-Sulpice. | Hôtel Saint-Sulpice"
+        },
+        "screenshot_url": "/screenshots/lead_251_le_saint_sulpice_hotel_montreal_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_251_le_saint_sulpice_hotel_montreal_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_251_le_saint_sulpice_hotel_montreal_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://hotelsaintsulpice.com/fr?utm_source=google-local&utm_medium=organic&utm_campaign=gmb&utm_content=website&utm_term=saintsulpice) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 250,
+      "business_name": "Hotel Nelligan",
+      "category": "Boutique Hotels & Restaurants",
+      "location": "Montreal, QC, Canada",
+      "phone": "+1 514-788-2040",
+      "email": "",
+      "website": "https://hotelnelligan.com/fr/nelligan-reouverture/?utm_source=gmb&utm_medium=organic",
+      "place_url": "https://www.google.com/maps/place/Hotel+Nelligan/data=!4m10!3m9!1s0x4cc91a5782e67adf:0xfceeba5dde88560e!5m2!4m1!1i2!8m2!3d45.5041088!4d-73.5544431!16s%2Fg%2F1ts1m7l_!19sChIJ33rmglcayUwRDlaI3l267vw",
+      "address": "106 Rue St-Paul Ouest, Montréal, QC H2Y 1Z3, Canada",
+      "rating": 4.5,
+      "reviews_count": 1503,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 38,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 38, \"load_time_ms\": 93, \"is_https\": true, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Business Website\"}, \"screenshot_url\": \"/screenshots/lead_250_hotel_nelligan_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_250_hotel_nelligan_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_250_hotel_nelligan_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://hotelnelligan.com/fr/nelligan-reouverture/?utm_source=gmb&utm_medium=organic) is live, but our technical audit found 4 conversion bottlenecks including Not mobile-friendly (Missing responsive mobile viewport optimization), No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants.\", \"issues_found\": [\"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on hotelnelligan.com",
+      "draft_email_body": "Hi Hotel Nelligan team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Hotel Nelligan in Montreal, QC, Canada (4.5★ on Google!) and took a quick look at your website on mobile (hotelnelligan.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: not mobile-friendly (missing responsive mobile viewport optimization), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Hotel Nelligan's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Hotel Nelligan team! 👋 Loved seeing your 4.5★ reviews in Montreal, QC, Canada. I just ran a quick mobile audit on hotelnelligan.com and spotted 2 simple fixes (not mobile-friendly (missing responsive mobile viewport optimization)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 12:59:20",
+      "updated_at": "2026-11-29 13:01:56",
+      "screenshot_desktop": "/screenshots/lead_250_hotel_nelligan_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_250_hotel_nelligan_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 38,
+          "load_time_ms": 93,
+          "is_https": true,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+            "No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Business Website"
+        },
+        "screenshot_url": "/screenshots/lead_250_hotel_nelligan_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_250_hotel_nelligan_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_250_hotel_nelligan_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://hotelnelligan.com/fr/nelligan-reouverture/?utm_source=gmb&utm_medium=organic) is live, but our technical audit found 4 conversion bottlenecks including Not mobile-friendly (Missing responsive mobile viewport optimization), No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants.",
+        "issues_found": [
+          "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+          "No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 249,
+      "business_name": "Maison Grinder - Hôtel boutique Montréal",
+      "category": "Boutique Hotels & Restaurants",
+      "location": "Montreal, QC, Canada",
+      "phone": "+1 514-533-0124",
+      "email": "info@maisongrinder.com",
+      "website": "https://maisongrinder.com/",
+      "place_url": "https://www.google.com/maps/place/Maison+Grinder+-+H%C3%B4tel+boutique+Montr%C3%A9al/data=!4m10!3m9!1s0x4cc91b89cb29aeed:0x436ee52c38f5ad7e!5m2!4m1!1i2!8m2!3d45.4887546!4d-73.5681696!16s%2Fg%2F11ydr85ry3!19sChIJ7a4py4kbyUwRfq31OCzlbkM",
+      "address": "1730 R. Notre Dame O, Montréal, QC H3J 1M3, Canada",
+      "rating": 4.7,
+      "reviews_count": 78,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 99, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Maison Grinder | Hôtel boutique| Griffintown | Montréal | Site Officiel\"}, \"screenshot_url\": \"/screenshots/lead_249_maison_grinder_h_tel_boutique_montr_al_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_249_maison_grinder_h_tel_boutique_montr_al_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_249_maison_grinder_h_tel_boutique_montr_al_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://maisongrinder.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on maisongrinder.com",
+      "draft_email_body": "Hi Maison Grinder - Hôtel boutique Montréal team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Maison Grinder - Hôtel boutique Montréal in Montreal, QC, Canada (4.7★ on Google!) and took a quick look at your website on mobile (maisongrinder.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no direct commission-free online ordering or instant booking workflow found for boutique hotels & restaurants, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Maison Grinder - Hôtel boutique Montréal's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Maison Grinder - Hôtel boutique Montréal team! 👋 Loved seeing your 4.7★ reviews in Montreal, QC, Canada. I just ran a quick mobile audit on maisongrinder.com and spotted 2 simple fixes (no direct commission-free online ordering or instant booking workflow found for boutique hotels & restaurants) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 12:59:20",
+      "updated_at": "2026-11-29 13:01:35",
+      "screenshot_desktop": "/screenshots/lead_249_maison_grinder_h_tel_boutique_montr_al_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_249_maison_grinder_h_tel_boutique_montr_al_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 99,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Maison Grinder | Hôtel boutique| Griffintown | Montréal | Site Officiel"
+        },
+        "screenshot_url": "/screenshots/lead_249_maison_grinder_h_tel_boutique_montr_al_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_249_maison_grinder_h_tel_boutique_montr_al_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_249_maison_grinder_h_tel_boutique_montr_al_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://maisongrinder.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 248,
+      "business_name": "Auberge du Vieux-Port par Gray Collection",
+      "category": "Boutique Hotels & Restaurants",
+      "location": "Montreal, QC, Canada",
+      "phone": "(888) 660-7678",
+      "email": "",
+      "website": "https://aubergeduvieuxport.com/?utm_source=gmb&utm_medium=organic",
+      "place_url": "https://www.google.com/maps/place/Auberge+du+Vieux-Port+par+Gray+Collection/data=!4m10!3m9!1s0x4cc91baa49a484bd:0x8837b36d241f628a!5m2!4m1!1i2!8m2!3d45.5063931!4d-73.5527947!16s%2Fg%2F11t0yl71ww!19sChIJvYSkSaobyUwRimIfJG2zN4g",
+      "address": "97 Rue de la Commune E, Montréal, QC H2Y 1J1, Canada",
+      "rating": 4.6,
+      "reviews_count": 695,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 38,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 38, \"load_time_ms\": 244, \"is_https\": true, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Business Website\"}, \"screenshot_url\": \"/screenshots/lead_248_auberge_du_vieux_port_par_gray_collection_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_248_auberge_du_vieux_port_par_gray_collection_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_248_auberge_du_vieux_port_par_gray_collection_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://aubergeduvieuxport.com/?utm_source=gmb&utm_medium=organic) is live, but our technical audit found 4 conversion bottlenecks including Not mobile-friendly (Missing responsive mobile viewport optimization), No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants.\", \"issues_found\": [\"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on aubergeduvieuxport.com",
+      "draft_email_body": "Hi Auberge du Vieux-Port par Gray Collection team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Auberge du Vieux-Port par Gray Collection in Montreal, QC, Canada (4.6★ on Google!) and took a quick look at your website on mobile (aubergeduvieuxport.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: not mobile-friendly (missing responsive mobile viewport optimization), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Auberge du Vieux-Port par Gray Collection's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Auberge du Vieux-Port par Gray Collection team! 👋 Loved seeing your 4.6★ reviews in Montreal, QC, Canada. I just ran a quick mobile audit on aubergeduvieuxport.com and spotted 2 simple fixes (not mobile-friendly (missing responsive mobile viewport optimization)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 12:59:20",
+      "updated_at": "2026-11-29 13:01:03",
+      "screenshot_desktop": "/screenshots/lead_248_auberge_du_vieux_port_par_gray_collection_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_248_auberge_du_vieux_port_par_gray_collection_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 38,
+          "load_time_ms": 244,
+          "is_https": true,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+            "No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Business Website"
+        },
+        "screenshot_url": "/screenshots/lead_248_auberge_du_vieux_port_par_gray_collection_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_248_auberge_du_vieux_port_par_gray_collection_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_248_auberge_du_vieux_port_par_gray_collection_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://aubergeduvieuxport.com/?utm_source=gmb&utm_medium=organic) is live, but our technical audit found 4 conversion bottlenecks including Not mobile-friendly (Missing responsive mobile viewport optimization), No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants.",
+        "issues_found": [
+          "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+          "No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 247,
+      "business_name": "Hôtel Épik Montréal",
+      "category": "Boutique Hotels & Restaurants",
+      "location": "Montreal, QC, Canada",
+      "phone": "+1 514-842-2634",
+      "email": "",
+      "website": "http://www.epikmontreal.com/",
+      "place_url": "https://www.google.com/maps/place/H%C3%B4tel+%C3%89pik+Montr%C3%A9al/data=!4m10!3m9!1s0x4cc91a5833022df1:0x694fd5293505402c!5m2!4m1!1i2!8m2!3d45.5031158!4d-73.5551571!16s%2Fg%2F1pw3yst54!19sChIJ8S0CM1gayUwRLEAFNSnVT2k",
+      "address": "171 Rue St-Paul Ouest, Montréal, QC H2Y 1Z5, Canada",
+      "rating": 4.7,
+      "reviews_count": 254,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 343, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"home - Epik Hotel Montreal\"}, \"screenshot_url\": \"/screenshots/lead_247_h_tel_pik_montr_al_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_247_h_tel_pik_montr_al_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_247_h_tel_pik_montr_al_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.epikmontreal.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on epikmontreal.com",
+      "draft_email_body": "Hi Hôtel Épik Montréal team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Hôtel Épik Montréal in Montreal, QC, Canada (4.7★ on Google!) and took a quick look at your website on mobile (epikmontreal.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Hôtel Épik Montréal's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Hôtel Épik Montréal team! 👋 Loved seeing your 4.7★ reviews in Montreal, QC, Canada. I just ran a quick mobile audit on epikmontreal.com and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 12:59:20",
+      "updated_at": "2026-11-29 13:00:39",
+      "screenshot_desktop": "/screenshots/lead_247_h_tel_pik_montr_al_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_247_h_tel_pik_montr_al_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 343,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "home - Epik Hotel Montreal"
+        },
+        "screenshot_url": "/screenshots/lead_247_h_tel_pik_montr_al_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_247_h_tel_pik_montr_al_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_247_h_tel_pik_montr_al_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.epikmontreal.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 246,
+      "business_name": "Embassy Suites by Hilton Montreal",
+      "category": "Boutique Hotels & Restaurants",
+      "location": "Montreal, QC, Canada",
+      "phone": "+1 514-288-8886",
+      "email": "",
+      "website": "https://www.hilton.com/en/hotels/yuldnes-embassy-suites-montreal/?SEO_id=GMB-AMER-ES-YULDNES",
+      "place_url": "https://www.google.com/maps/place/Embassy+Suites+by+Hilton+Montreal/data=!4m10!3m9!1s0x4cc91a5a05f4d0c9:0x5fa27da4503254c1!5m2!4m1!1i2!8m2!3d45.504108!4d-73.558891!16s%2Fg%2F1tgh2lls!19sChIJydD0BVoayUwRwVQyUKR9ol8",
+      "address": "208 Rue Saint-Antoine O, Montréal, QC H2Y 0A6, Canada",
+      "rating": 4.1,
+      "reviews_count": 2607,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 58,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 58, \"load_time_ms\": 174, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Hilton Page Reference Code\"}, \"screenshot_url\": \"/screenshots/lead_246_embassy_suites_by_hilton_montreal_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_246_embassy_suites_by_hilton_montreal_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_246_embassy_suites_by_hilton_montreal_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.hilton.com/en/hotels/yuldnes-embassy-suites-montreal/?SEO_id=GMB-AMER-ES-YULDNES) is live, but our technical audit found 3 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on hilton.com",
+      "draft_email_body": "Hi Embassy Suites by Hilton Montreal team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Embassy Suites by Hilton Montreal in Montreal, QC, Canada (4.1★ on Google!) and took a quick look at your website on mobile (hilton.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no direct commission-free online ordering or instant booking workflow found for boutique hotels & restaurants, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Embassy Suites by Hilton Montreal's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Embassy Suites by Hilton Montreal team! 👋 Loved seeing your 4.1★ reviews in Montreal, QC, Canada. I just ran a quick mobile audit on hilton.com and spotted 2 simple fixes (no direct commission-free online ordering or instant booking workflow found for boutique hotels & restaurants) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 12:59:20",
+      "updated_at": "2026-11-29 13:00:11",
+      "screenshot_desktop": "/screenshots/lead_246_embassy_suites_by_hilton_montreal_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_246_embassy_suites_by_hilton_montreal_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 58,
+          "load_time_ms": 174,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Hilton Page Reference Code"
+        },
+        "screenshot_url": "/screenshots/lead_246_embassy_suites_by_hilton_montreal_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_246_embassy_suites_by_hilton_montreal_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_246_embassy_suites_by_hilton_montreal_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.hilton.com/en/hotels/yuldnes-embassy-suites-montreal/?SEO_id=GMB-AMER-ES-YULDNES) is live, but our technical audit found 3 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Restaurants",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 245,
+      "business_name": "The Ritz-Carlton, Montreal",
+      "category": "Boutique Hotels & Restaurants",
+      "location": "Montreal, QC, Canada",
+      "phone": "+1 514-842-4212",
+      "email": "",
+      "website": "https://www.ritzcarlton.com/en/hotels/yulrm-the-ritz-carlton-montreal/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+      "place_url": "https://www.google.com/maps/place/The+Ritz-Carlton,+Montreal/data=!4m10!3m9!1s0x4cc91a40f9ae0b89:0x4955974bc6dae998!5m2!4m1!1i2!8m2!3d45.500186!4d-73.577806!16s%2Fm%2F0278x9j!19sChIJiQuu-UAayUwRmOnaxkuXVUk",
+      "address": "1228 Sherbrooke St W, Montreal, Quebec H3G 1W9, Canada",
+      "rating": 4.6,
+      "reviews_count": 2651,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 347, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"The Ritz-Carlton, Montréal | 5-Star Luxury Hotel in Quebec\"}, \"screenshot_url\": \"/screenshots/lead_245_the_ritz_carlton_montreal_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_245_the_ritz_carlton_montreal_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_245_the_ritz_carlton_montreal_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.ritzcarlton.com/en/hotels/yulrm-the-ritz-carlton-montreal/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on ritzcarlton.com",
+      "draft_email_body": "Hi The Ritz-Carlton, Montreal team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out The Ritz-Carlton, Montreal in Montreal, QC, Canada (4.6★ on Google!) and took a quick look at your website on mobile (ritzcarlton.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how The Ritz-Carlton, Montreal's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi The Ritz-Carlton, Montreal team! 👋 Loved seeing your 4.6★ reviews in Montreal, QC, Canada. I just ran a quick mobile audit on ritzcarlton.com and spotted 2 simple fixes (no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 12:59:20",
+      "updated_at": "2026-11-29 12:59:33",
+      "screenshot_desktop": "/screenshots/lead_245_the_ritz_carlton_montreal_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_245_the_ritz_carlton_montreal_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 347,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "The Ritz-Carlton, Montréal | 5-Star Luxury Hotel in Quebec"
+        },
+        "screenshot_url": "/screenshots/lead_245_the_ritz_carlton_montreal_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_245_the_ritz_carlton_montreal_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_245_the_ritz_carlton_montreal_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.ritzcarlton.com/en/hotels/yulrm-the-ritz-carlton-montreal/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -13221,7 +13816,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:17:24",
-      "updated_at": "2026-11-27 00:17:38",
+      "updated_at": "2026-11-29 12:56:25",
       "screenshot_desktop": "/screenshots/lead_23_eboni_ivory_desktop.png",
       "screenshot_mobile": "/screenshots/lead_23_eboni_ivory_mobile.png",
       "maps_screenshot": "",
@@ -13288,7 +13883,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 12:37:59",
-      "updated_at": "2026-11-27 00:17:37",
+      "updated_at": "2026-11-29 12:56:24",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -13348,7 +13943,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:43:20",
-      "updated_at": "2026-11-27 00:17:36",
+      "updated_at": "2026-11-29 12:56:22",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -14066,6 +14661,510 @@
   ],
   "logs": [
     {
+      "id": 1951,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Boutique Hotels & Restaurants' in 'Montreal, QC, Canada'. Dispatched 9 outreach messages. Daily emails: 12/60.",
+      "created_at": "2026-11-29 13:04:18"
+    },
+    {
+      "id": 1950,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Hôtel Le Germain Montréal' at reservations.legermaincharlevoix@germainhotels.com",
+      "created_at": "2026-11-29 13:04:13"
+    },
+    {
+      "id": 1949,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to reservations.legermaincharlevoix@germainhotels.com",
+      "created_at": "2026-11-29 13:04:13"
+    },
+    {
+      "id": 1948,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Hôtel Le Germain Montréal' -> Priority: MEDIUM (Score: 88/100)",
+      "created_at": "2026-11-29 13:04:12"
+    },
+    {
+      "id": 1947,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Hôtel Le Germain Montréal' -> Desktop: screenshots/lead_253_h_tel_le_germain_montr_al_desktop.png | Mobile: screenshots/lead_253_h_tel_le_germain_montr_al_mobile.png",
+      "created_at": "2026-11-29 13:04:11"
+    },
+    {
+      "id": 1946,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Hôtel Le Germain Montréal' (https://www.germainhotels.com/fr/hotel-le-germain/montreal) & capturing screenshots...",
+      "created_at": "2026-11-29 13:04:05"
+    },
+    {
+      "id": 1945,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 8/9] Contacted 'Hôtel Bonaparte' via WhatsApp/Phone at +1 514-844-1448",
+      "created_at": "2026-11-29 13:03:39"
+    },
+    {
+      "id": 1944,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 514-844-1448 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-29 13:03:39"
+    },
+    {
+      "id": 1943,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Hôtel Bonaparte' -> Priority: HIGH (Score: 63/100)",
+      "created_at": "2026-11-29 13:03:39"
+    },
+    {
+      "id": 1942,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Hôtel Bonaparte' -> Desktop: screenshots/lead_252_h_tel_bonaparte_desktop.png | Mobile: screenshots/lead_252_h_tel_bonaparte_mobile.png",
+      "created_at": "2026-11-29 13:03:39"
+    },
+    {
+      "id": 1941,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Hôtel Bonaparte' (http://www.bonaparte.com/) & capturing screenshots...",
+      "created_at": "2026-11-29 13:03:09"
+    },
+    {
+      "id": 1940,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Le Saint-Sulpice Hotel Montreal' at frontdesk@lesaintsulpice.com",
+      "created_at": "2026-11-29 13:02:36"
+    },
+    {
+      "id": 1939,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to frontdesk@lesaintsulpice.com",
+      "created_at": "2026-11-29 13:02:36"
+    },
+    {
+      "id": 1938,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Le Saint-Sulpice Hotel Montreal' -> Priority: MEDIUM (Score: 68/100)",
+      "created_at": "2026-11-29 13:02:35"
+    },
+    {
+      "id": 1937,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Le Saint-Sulpice Hotel Montreal' -> Desktop: screenshots/lead_251_le_saint_sulpice_hotel_montreal_desktop.png | Mobile: screenshots/lead_251_le_saint_sulpice_hotel_montreal_mobile.png",
+      "created_at": "2026-11-29 13:02:35"
+    },
+    {
+      "id": 1936,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Le Saint-Sulpice Hotel Montreal' (https://hotelsaintsulpice.com/fr?utm_source=google-local&utm_medium=organic&utm_campaign=gmb&utm_content=website&utm_term=saintsulpice) & capturing screenshots...",
+      "created_at": "2026-11-29 13:02:28"
+    },
+    {
+      "id": 1935,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 6/9] Contacted 'Hotel Nelligan' via WhatsApp/Phone at +1 514-788-2040",
+      "created_at": "2026-11-29 13:01:56"
+    },
+    {
+      "id": 1934,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 514-788-2040 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-29 13:01:56"
+    },
+    {
+      "id": 1933,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Hotel Nelligan' -> Priority: HIGH (Score: 38/100)",
+      "created_at": "2026-11-29 13:01:56"
+    },
+    {
+      "id": 1932,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Hotel Nelligan' -> Desktop: screenshots/lead_250_hotel_nelligan_desktop.png | Mobile: screenshots/lead_250_hotel_nelligan_mobile.png",
+      "created_at": "2026-11-29 13:01:56"
+    },
+    {
+      "id": 1931,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Hotel Nelligan' (https://hotelnelligan.com/fr/nelligan-reouverture/?utm_source=gmb&utm_medium=organic) & capturing screenshots...",
+      "created_at": "2026-11-29 13:01:50"
+    },
+    {
+      "id": 1930,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Maison Grinder - Hôtel boutique Montréal' at info@maisongrinder.com",
+      "created_at": "2026-11-29 13:01:35"
+    },
+    {
+      "id": 1929,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@maisongrinder.com",
+      "created_at": "2026-11-29 13:01:35"
+    },
+    {
+      "id": 1928,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Maison Grinder - Hôtel boutique Montréal' -> Priority: MEDIUM (Score: 68/100)",
+      "created_at": "2026-11-29 13:01:34"
+    },
+    {
+      "id": 1927,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Maison Grinder - Hôtel boutique Montréal' -> Desktop: screenshots/lead_249_maison_grinder_h_tel_boutique_montr_al_desktop.png | Mobile: screenshots/lead_249_maison_grinder_h_tel_boutique_montr_al_mobile.png",
+      "created_at": "2026-11-29 13:01:33"
+    },
+    {
+      "id": 1926,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Maison Grinder - Hôtel boutique Montréal' (https://maisongrinder.com/) & capturing screenshots...",
+      "created_at": "2026-11-29 13:01:27"
+    },
+    {
+      "id": 1925,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 4/9] Contacted 'Auberge du Vieux-Port par Gray Collection' via WhatsApp/Phone at (888) 660-7678",
+      "created_at": "2026-11-29 13:01:03"
+    },
+    {
+      "id": 1924,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (888) 660-7678 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-29 13:01:03"
+    },
+    {
+      "id": 1923,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Auberge du Vieux-Port par Gray Collection' -> Priority: HIGH (Score: 38/100)",
+      "created_at": "2026-11-29 13:01:03"
+    },
+    {
+      "id": 1922,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Auberge du Vieux-Port par Gray Collection' -> Desktop: screenshots/lead_248_auberge_du_vieux_port_par_gray_collection_desktop.png | Mobile: screenshots/lead_248_auberge_du_vieux_port_par_gray_collection_mobile.png",
+      "created_at": "2026-11-29 13:01:02"
+    },
+    {
+      "id": 1921,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Auberge du Vieux-Port par Gray Collection' (https://aubergeduvieuxport.com/?utm_source=gmb&utm_medium=organic) & capturing screenshots...",
+      "created_at": "2026-11-29 13:00:56"
+    },
+    {
+      "id": 1920,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 3/9] Contacted 'Hôtel Épik Montréal' via WhatsApp/Phone at +1 514-842-2634",
+      "created_at": "2026-11-29 13:00:39"
+    },
+    {
+      "id": 1919,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 514-842-2634 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-29 13:00:39"
+    },
+    {
+      "id": 1918,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Hôtel Épik Montréal' -> Priority: HIGH (Score: 63/100)",
+      "created_at": "2026-11-29 13:00:39"
+    },
+    {
+      "id": 1917,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Hôtel Épik Montréal' -> Desktop: screenshots/lead_247_h_tel_pik_montr_al_desktop.png | Mobile: screenshots/lead_247_h_tel_pik_montr_al_mobile.png",
+      "created_at": "2026-11-29 13:00:39"
+    },
+    {
+      "id": 1916,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Hôtel Épik Montréal' (http://www.epikmontreal.com/) & capturing screenshots...",
+      "created_at": "2026-11-29 13:00:31"
+    },
+    {
+      "id": 1915,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 2/9] Contacted 'Embassy Suites by Hilton Montreal' via WhatsApp/Phone at +1 514-288-8886",
+      "created_at": "2026-11-29 13:00:11"
+    },
+    {
+      "id": 1914,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 514-288-8886 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-29 13:00:11"
+    },
+    {
+      "id": 1913,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Embassy Suites by Hilton Montreal' -> Priority: HIGH (Score: 58/100)",
+      "created_at": "2026-11-29 13:00:11"
+    },
+    {
+      "id": 1912,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Embassy Suites by Hilton Montreal' -> Desktop: screenshots/lead_246_embassy_suites_by_hilton_montreal_desktop.png | Mobile: screenshots/lead_246_embassy_suites_by_hilton_montreal_mobile.png",
+      "created_at": "2026-11-29 13:00:11"
+    },
+    {
+      "id": 1911,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Embassy Suites by Hilton Montreal' (https://www.hilton.com/en/hotels/yuldnes-embassy-suites-montreal/?SEO_id=GMB-AMER-ES-YULDNES) & capturing screenshots...",
+      "created_at": "2026-11-29 13:00:03"
+    },
+    {
+      "id": 1910,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 1/9] Contacted 'The Ritz-Carlton, Montreal' via WhatsApp/Phone at +1 514-842-4212",
+      "created_at": "2026-11-29 12:59:33"
+    },
+    {
+      "id": 1909,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 514-842-4212 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-29 12:59:33"
+    },
+    {
+      "id": 1908,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'The Ritz-Carlton, Montreal' -> Priority: MEDIUM (Score: 88/100)",
+      "created_at": "2026-11-29 12:59:33"
+    },
+    {
+      "id": 1907,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'The Ritz-Carlton, Montreal' -> Desktop: screenshots/lead_245_the_ritz_carlton_montreal_desktop.png | Mobile: screenshots/lead_245_the_ritz_carlton_montreal_mobile.png",
+      "created_at": "2026-11-29 12:59:33"
+    },
+    {
+      "id": 1906,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'The Ritz-Carlton, Montreal' (https://www.ritzcarlton.com/en/hotels/yulrm-the-ritz-carlton-montreal/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0) & capturing screenshots...",
+      "created_at": "2026-11-29 12:59:20"
+    },
+    {
+      "id": 1905,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Boutique Hotels & Restaurants' in 'Montreal, QC, Canada': Saved 9 new unique leads to database.",
+      "created_at": "2026-11-29 12:59:20"
+    },
+    {
+      "id": 1904,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 14 new real businesses.",
+      "created_at": "2026-11-29 12:59:20"
+    },
+    {
+      "id": 1903,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Hôtel Gault | Boutique Hotels & Restaurants | Phone: +1 514-904-1616 | Address: 449 Rue Sainte-Hélène, Montréal, QC H2Y 2K9, Canada | Rating: 4.6 (582 reviews) | Website: http://www.hotelgault.com/",
+      "created_at": "2026-11-29 12:59:20"
+    },
+    {
+      "id": 1902,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Hotel Place d'Armes | Boutique Hotels & Restaurants | Phone: +1 514-842-1887 | Address: 55 Rue Saint-Jacques, Montréal, QC H2Y 1K9, Canada | Rating: 4.5 (1370 reviews) | Website: http://www.hotelplacedarmes.com/?utm_source=gmb&utm_medium=organic",
+      "created_at": "2026-11-29 12:59:13"
+    },
+    {
+      "id": 1901,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Le Petit Hotel Notre Dame | Boutique Hotels & Restaurants | Phone: +1 514-399-3411 | Address: 39 R. Notre Dame O, Montréal, QC H2Y 1S5, Canada | Rating: 4.9 (139 reviews) | Website: https://le-petit-hotel.com/notre-dame/",
+      "created_at": "2026-11-29 12:59:06"
+    },
+    {
+      "id": 1900,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Le Mount Stephen | Boutique Hotels & Restaurants | Phone: +1 514-313-1000 | Address: 1440 Rue Drummond, Montréal, QC H3G 1V9, Canada | Rating: 4.6 (934 reviews) | Website: https://www.lemountstephen.com/",
+      "created_at": "2026-11-29 12:59:00"
+    },
+    {
+      "id": 1899,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Warwick Le Crystal | Boutique Hotels & Restaurants | Phone: +1 514-657-8111 | Address: 1100 Rue de la Montagne, Montréal, QC H3G 0A1, Canada | Rating: 4.5 (1445 reviews) | Website: https://www.warwickhotels.com/warwick-le-crystal-montreal",
+      "created_at": "2026-11-29 12:58:54"
+    },
+    {
+      "id": 1898,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Hôtel Le Germain Montréal | Boutique Hotels & Restaurants | Phone: +1 514-849-2050 | Address: 2050 Rue Mansfield, Montréal, QC H3A 1Y9, Canada | Rating: 4.7 (933 reviews) | Website: https://www.germainhotels.com/fr/hotel-le-germain/montreal",
+      "created_at": "2026-11-29 12:58:47"
+    },
+    {
+      "id": 1897,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Hôtel Bonaparte | Boutique Hotels & Restaurants | Phone: +1 514-844-1448 | Address: 447 R. Saint-François-Xavier, Montréal, QC H2Y 2T1, Canada | Rating: 4.6 (489 reviews) | Website: http://www.bonaparte.com/",
+      "created_at": "2026-11-29 12:58:35"
+    },
+    {
+      "id": 1896,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Le Saint-Sulpice Hotel Montreal | Boutique Hotels & Restaurants | Phone: +1 514-288-1000 | Address: 414 Rue Saint-Sulpice, Montréal, QC H2Y 2V5, Canada | Rating: 4.5 (1163 reviews) | Website: https://hotelsaintsulpice.com/fr?utm_source=google-local&utm_medium=organic&utm_campaign=gmb&utm_content=website&utm_term=saintsulpice",
+      "created_at": "2026-11-29 12:58:08"
+    },
+    {
+      "id": 1895,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Hotel Nelligan | Boutique Hotels & Restaurants | Phone: +1 514-788-2040 | Address: 106 Rue St-Paul Ouest, Montréal, QC H2Y 1Z3, Canada | Rating: 4.5 (1503 reviews) | Website: https://hotelnelligan.com/fr/nelligan-reouverture/?utm_source=gmb&utm_medium=organic",
+      "created_at": "2026-11-29 12:58:01"
+    },
+    {
+      "id": 1894,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Maison Grinder - Hôtel boutique Montréal | Boutique Hotels & Restaurants | Phone: +1 514-533-0124 | Address: 1730 R. Notre Dame O, Montréal, QC H3J 1M3, Canada | Rating: 4.7 (78 reviews) | Website: https://maisongrinder.com/",
+      "created_at": "2026-11-29 12:57:54"
+    },
+    {
+      "id": 1893,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Auberge du Vieux-Port par Gray Collection | Boutique Hotels & Restaurants | Phone: (888) 660-7678 | Address: 97 Rue de la Commune E, Montréal, QC H2Y 1J1, Canada | Rating: 4.6 (695 reviews) | Website: https://aubergeduvieuxport.com/?utm_source=gmb&utm_medium=organic",
+      "created_at": "2026-11-29 12:57:44"
+    },
+    {
+      "id": 1892,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Hôtel Épik Montréal | Boutique Hotels & Restaurants | Phone: +1 514-842-2634 | Address: 171 Rue St-Paul Ouest, Montréal, QC H2Y 1Z5, Canada | Rating: 4.7 (254 reviews) | Website: http://www.epikmontreal.com/",
+      "created_at": "2026-11-29 12:57:39"
+    },
+    {
+      "id": 1891,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Embassy Suites by Hilton Montreal | Boutique Hotels & Restaurants | Phone: +1 514-288-8886 | Address: 208 Rue Saint-Antoine O, Montréal, QC H2Y 0A6, Canada | Rating: 4.1 (2607 reviews) | Website: https://www.hilton.com/en/hotels/yuldnes-embassy-suites-montreal/?SEO_id=GMB-AMER-ES-YULDNES",
+      "created_at": "2026-11-29 12:57:31"
+    },
+    {
+      "id": 1890,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: The Ritz-Carlton, Montreal | Boutique Hotels & Restaurants | Phone: +1 514-842-4212 | Address: 1228 Sherbrooke St W, Montreal, Quebec H3G 1W9, Canada | Rating: 4.6 (2651 reviews) | Website: https://www.ritzcarlton.com/en/hotels/yulrm-the-ritz-carlton-montreal/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+      "created_at": "2026-11-29 12:57:24"
+    },
+    {
+      "id": 1889,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 42 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-11-29 12:57:17"
+    },
+    {
+      "id": 1888,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Boutique Hotels & Restaurants in Montreal, QC, Canada' (target 14 new leads)",
+      "created_at": "2026-11-29 12:56:25"
+    },
+    {
+      "id": 1887,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #13: 'Boutique Hotels & Restaurants' in 'Montreal, QC, Canada' (Batch Goal: 9 leads).",
+      "created_at": "2026-11-29 12:56:25"
+    },
+    {
+      "id": 1886,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'EBONI & IVORY' at info@eihairextensions.co.uk",
+      "created_at": "2026-11-29 12:56:25"
+    },
+    {
+      "id": 1885,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@eihairextensions.co.uk",
+      "created_at": "2026-11-29 12:56:25"
+    },
+    {
+      "id": 1884,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'News Cafe' at hello@newscafesouthbeach.com",
+      "created_at": "2026-11-29 12:56:24"
+    },
+    {
+      "id": 1883,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@newscafesouthbeach.com",
+      "created_at": "2026-11-29 12:56:24"
+    },
+    {
+      "id": 1882,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'JOEY King St' at accessibility@joeyrestaurants.com",
+      "created_at": "2026-11-29 12:56:22"
+    },
+    {
+      "id": 1881,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to accessibility@joeyrestaurants.com",
+      "created_at": "2026-11-29 12:56:22"
+    },
+    {
+      "id": 1880,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
+      "created_at": "2026-11-29 12:56:15"
+    },
+    {
       "id": 1879,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -14260,520 +15359,16 @@
       "module": "EMAIL",
       "message": "High-deliverability personal outreach email sent via Gmail SMTP to james@a1roofingconstruction.com",
       "created_at": "2026-11-28 22:27:50"
-    },
-    {
-      "id": 1851,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'A1 Roofing & Construction' -> Priority: MEDIUM (Score: 73/100)",
-      "created_at": "2026-11-28 22:27:49"
-    },
-    {
-      "id": 1850,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'A1 Roofing & Construction' -> Desktop: screenshots/lead_239_a1_roofing_construction_desktop.png | Mobile: screenshots/lead_239_a1_roofing_construction_mobile.png",
-      "created_at": "2026-11-28 22:27:49"
-    },
-    {
-      "id": 1849,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'A1 Roofing & Construction' (http://a1roofingdallas.com/) & capturing screenshots...",
-      "created_at": "2026-11-28 22:27:42"
-    },
-    {
-      "id": 1848,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 3/9] Contacted 'Hernandez & Sons Roofing & Construction' via WhatsApp/Phone at (469) 460-9747",
-      "created_at": "2026-11-28 22:27:13"
-    },
-    {
-      "id": 1847,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (469) 460-9747 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-28 22:27:13"
-    },
-    {
-      "id": 1846,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Hernandez & Sons Roofing & Construction' -> Priority: MEDIUM (Score: 68/100)",
-      "created_at": "2026-11-28 22:27:13"
-    },
-    {
-      "id": 1845,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Hernandez & Sons Roofing & Construction' -> Desktop: screenshots/lead_238_hernandez_sons_roofing_construction_desktop.png | Mobile: screenshots/lead_238_hernandez_sons_roofing_construction_mobile.png",
-      "created_at": "2026-11-28 22:27:13"
-    },
-    {
-      "id": 1844,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Hernandez & Sons Roofing & Construction' (https://hernandezroofing.online/dallas) & capturing screenshots...",
-      "created_at": "2026-11-28 22:27:05"
-    },
-    {
-      "id": 1843,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/9] Contacted 'Newhaus Roofing & Construction' via WhatsApp/Phone at (945) 303-8133",
-      "created_at": "2026-11-28 22:26:43"
-    },
-    {
-      "id": 1842,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (945) 303-8133 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-28 22:26:43"
-    },
-    {
-      "id": 1841,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Newhaus Roofing & Construction' -> Priority: HIGH (Score: 25/100)",
-      "created_at": "2026-11-28 22:26:43"
-    },
-    {
-      "id": 1840,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "No website for 'Newhaus Roofing & Construction' -> Saved Digital Audit Card: screenshots/lead_237_newhaus_roofing_construction_maps.png",
-      "created_at": "2026-11-28 22:26:42"
-    },
-    {
-      "id": 1839,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Newhaus Roofing & Construction' (https://www.newhausroofing.com/) & capturing screenshots...",
-      "created_at": "2026-11-28 22:26:42"
-    },
-    {
-      "id": 1838,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Lifetime Commercial Roofing' at cjm@roofgc.com",
-      "created_at": "2026-11-28 22:26:13"
-    },
-    {
-      "id": 1837,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to cjm@roofgc.com",
-      "created_at": "2026-11-28 22:26:13"
-    },
-    {
-      "id": 1836,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Lifetime Commercial Roofing' -> Priority: MEDIUM (Score: 73/100)",
-      "created_at": "2026-11-28 22:26:11"
-    },
-    {
-      "id": 1835,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Lifetime Commercial Roofing' -> Desktop: screenshots/lead_236_lifetime_commercial_roofing_desktop.png | Mobile: screenshots/lead_236_lifetime_commercial_roofing_mobile.png",
-      "created_at": "2026-11-28 22:26:11"
-    },
-    {
-      "id": 1834,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Lifetime Commercial Roofing' (http://www.roofgc.com/) & capturing screenshots...",
-      "created_at": "2026-11-28 22:26:03"
-    },
-    {
-      "id": 1833,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Roofing & Construction Contractors' in 'Dallas, TX, USA': Saved 9 new unique leads to database.",
-      "created_at": "2026-11-28 22:26:03"
-    },
-    {
-      "id": 1832,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 14 new real businesses.",
-      "created_at": "2026-11-28 22:26:03"
-    },
-    {
-      "id": 1831,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: JUST ROOF GENERAL CONTRACTORS LLC | Roofing contractor | Phone: (469) 797-6747 | Address: 8330 Lyndon B Johnson Fwy Ste 678, Dallas, TX 75243 | Rating: 4.8 (79 reviews) | Website: https://roofremodelingsolution.com/",
-      "created_at": "2026-11-28 22:26:03"
-    },
-    {
-      "id": 1830,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Spartan Roofing and Construction | Roofing contractor | Phone: (214) 308-1131 | Address: 2626 Cole Ave suit 300, Dallas, TX 75204 | Rating: 4.8 (51 reviews) | Website: http://www.spartanroofs.com/",
-      "created_at": "2026-11-28 22:25:56"
-    },
-    {
-      "id": 1829,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Robinson Brothers Roofing & Construction | Roofing contractor | Phone: (469) 940-4602 | Address: 1122 W Camp Wisdom Rd, Dallas, TX 75232 | Rating: 4.8 (89 reviews) | Website: https://robinsonroofing.site/dallas",
-      "created_at": "2026-11-28 22:25:48"
-    },
-    {
-      "id": 1828,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Bold Roofing - DFW's Best Roofing Contractor | Roofing contractor | Phone: (972) 380-9300 | Address: 10720 Miller Rd #303, Dallas, TX 75238 | Rating: 4.7 (632 reviews) | Website: https://boldroofing.com/",
-      "created_at": "2026-11-28 22:25:39"
-    },
-    {
-      "id": 1827,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: New View Roofing | Roofing contractor | Phone: (469) 966-1196 | Address: 4722 Gaston Ave, Dallas, TX 75246 | Rating: 4.9 (707 reviews) | Website: https://newviewroofing.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
-      "created_at": "2026-11-28 22:25:28"
-    },
-    {
-      "id": 1826,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Qualis Roofing & Construction | Roofing contractor | Phone: (972) 200-4001 | Address: 6115 Owens St, Dallas, TX 75235 | Rating: 5.0 (131 reviews) | Website: https://qualisgc.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp-dallas",
-      "created_at": "2026-11-28 22:25:17"
-    },
-    {
-      "id": 1825,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Alpine Roofing Construction | Roofing contractor | Phone: (214) 528-9897 | Address: 13528 Floyd Cir, Dallas, TX 75243 | Rating: 4.8 (74 reviews) | Website: https://alpineroofingconstruction.com/?utm_source=google-business&utm_medium=organic",
-      "created_at": "2026-11-28 22:25:10"
-    },
-    {
-      "id": 1824,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Lone Star Roofing & General Contractors | Roofing contractor | Phone: (972) 469-1102 | Address: 4849 Greenville Ave Ste 144, Dallas, TX 75206 | Rating: 4.9 (56 reviews) | Website: http://lonestarroofinggc.com/",
-      "created_at": "2026-11-28 22:25:01"
-    },
-    {
-      "id": 1823,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: United Roofing & General Contractors | Roofing contractor | Phone: (888) 863-8858 | Address: 325 North St. Paul Street Apt 2100, Dallas, TX 75201 | Rating: 5.0 (63 reviews) | Website: http://unitedroofers.co/",
-      "created_at": "2026-11-28 22:24:54"
-    },
-    {
-      "id": 1822,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: DTX Construction | Roofing contractor | Phone: (469) 820-3830 | Address: 1910 Pacific Ave #8005, Dallas, TX 75201 | Rating: 4.9 (202 reviews) | Website: http://www.dtxroofing.com/",
-      "created_at": "2026-11-28 22:24:43"
-    },
-    {
-      "id": 1821,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: A1 Roofing & Construction | Roofing contractor | Phone: (469) 779-0606 | Address: 10920 Switzer Ave #100, Dallas, TX 75238 | Rating: 4.9 (72 reviews) | Website: http://a1roofingdallas.com/",
-      "created_at": "2026-11-28 22:24:37"
-    },
-    {
-      "id": 1820,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Hernandez & Sons Roofing & Construction | Roofing contractor | Phone: (469) 460-9747 | Address: 11825 Preston Rd, Dallas, TX 75230 | Rating: 4.9 (98 reviews) | Website: https://hernandezroofing.online/dallas",
-      "created_at": "2026-11-28 22:24:30"
-    },
-    {
-      "id": 1819,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Newhaus Roofing & Construction | Roofing contractor | Phone: (945) 303-8133 | Address: 1615 W Abram St Ste 108, Arlington, TX 76013 | Rating: 4.8 (15 reviews) | Website: https://www.newhausroofing.com/",
-      "created_at": "2026-11-28 22:24:21"
-    },
-    {
-      "id": 1818,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Lifetime Commercial Roofing | Roofing contractor | Phone: (817) 369-3600 | Address: 5109 Commercial Dr Ste B, North Richland Hills, TX 76180 | Rating: 5.0 (123 reviews) | Website: http://www.roofgc.com/",
-      "created_at": "2026-11-28 22:24:15"
-    },
-    {
-      "id": 1817,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 42 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-11-28 22:24:07"
-    },
-    {
-      "id": 1816,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Roofing & Construction Contractors in Dallas, TX, USA' (target 14 new leads)",
-      "created_at": "2026-11-28 22:23:23"
-    },
-    {
-      "id": 1815,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #12: 'Roofing & Construction Contractors' in 'Dallas, TX, USA' (Batch Goal: 9 leads).",
-      "created_at": "2026-11-28 22:23:23"
-    },
-    {
-      "id": 1814,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Alo' at info@alorestaurant.com",
-      "created_at": "2026-11-28 22:23:23"
-    },
-    {
-      "id": 1813,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@alorestaurant.com",
-      "created_at": "2026-11-28 22:23:23"
-    },
-    {
-      "id": 1812,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'KŌST' at info@kosttoronto.com",
-      "created_at": "2026-11-28 22:23:21"
-    },
-    {
-      "id": 1811,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@kosttoronto.com",
-      "created_at": "2026-11-28 22:23:21"
-    },
-    {
-      "id": 1810,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Byblos Downtown' at info@byblosdowntown.com",
-      "created_at": "2026-11-28 22:23:20"
-    },
-    {
-      "id": 1809,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@byblosdowntown.com",
-      "created_at": "2026-11-28 22:23:20"
-    },
-    {
-      "id": 1808,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 14/60 emails sent.",
-      "created_at": "2026-11-28 22:22:51"
-    },
-    {
-      "id": 1807,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Cosmetic Clinics & Dentists' in 'Melbourne, VIC, Australia'. Dispatched 9 outreach messages. Daily emails: 14/60.",
-      "created_at": "2026-11-28 12:50:08"
-    },
-    {
-      "id": 1806,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Melbourne Dentist' at info@melbournedentist.com",
-      "created_at": "2026-11-28 12:49:08"
-    },
-    {
-      "id": 1805,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@melbournedentist.com",
-      "created_at": "2026-11-28 12:49:08"
-    },
-    {
-      "id": 1804,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Melbourne Dentist' -> Priority: HIGH (Score: 38/100)",
-      "created_at": "2026-11-28 12:49:07"
-    },
-    {
-      "id": 1803,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Melbourne Dentist' -> Desktop: screenshots/lead_235_melbourne_dentist_desktop.png | Mobile: screenshots/lead_235_melbourne_dentist_mobile.png",
-      "created_at": "2026-11-28 12:49:07"
-    },
-    {
-      "id": 1802,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Melbourne Dentist' (https://www.melbournedentist.com/) & capturing screenshots...",
-      "created_at": "2026-11-28 12:48:53"
-    },
-    {
-      "id": 1801,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Instant Cosmetic & Implant Dental Surgery' at reception@instantdentalcosmetic.com.au",
-      "created_at": "2026-11-28 12:48:33"
-    },
-    {
-      "id": 1800,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to reception@instantdentalcosmetic.com.au",
-      "created_at": "2026-11-28 12:48:33"
-    },
-    {
-      "id": 1799,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Instant Cosmetic & Implant Dental Surgery' -> Priority: MEDIUM (Score: 78/100)",
-      "created_at": "2026-11-28 12:48:31"
-    },
-    {
-      "id": 1798,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Instant Cosmetic & Implant Dental Surgery' -> Desktop: screenshots/lead_234_instant_cosmetic_implant_dental_surgery_desktop.png | Mobile: screenshots/lead_234_instant_cosmetic_implant_dental_surgery_mobile.png",
-      "created_at": "2026-11-28 12:48:31"
-    },
-    {
-      "id": 1797,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Instant Cosmetic & Implant Dental Surgery' (https://instantdentalcosmetic.com.au/) & capturing screenshots...",
-      "created_at": "2026-11-28 12:48:23"
-    },
-    {
-      "id": 1796,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Cosmetic Avenue' at info@cosmeticavenue.com.au",
-      "created_at": "2026-11-28 12:47:55"
-    },
-    {
-      "id": 1795,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@cosmeticavenue.com.au",
-      "created_at": "2026-11-28 12:47:55"
-    },
-    {
-      "id": 1794,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Cosmetic Avenue' -> Priority: MEDIUM (Score: 88/100)",
-      "created_at": "2026-11-28 12:47:54"
-    },
-    {
-      "id": 1793,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Cosmetic Avenue' -> Desktop: screenshots/lead_233_cosmetic_avenue_desktop.png | Mobile: screenshots/lead_233_cosmetic_avenue_mobile.png",
-      "created_at": "2026-11-28 12:47:54"
-    },
-    {
-      "id": 1792,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Cosmetic Avenue' (https://cosmeticavenue.com.au/) & capturing screenshots...",
-      "created_at": "2026-11-28 12:47:47"
-    },
-    {
-      "id": 1791,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Art De Dente - Dentist Melbourne CBD' at reception@artdedente.com.au",
-      "created_at": "2026-11-28 12:47:20"
-    },
-    {
-      "id": 1790,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to reception@artdedente.com.au",
-      "created_at": "2026-11-28 12:47:20"
-    },
-    {
-      "id": 1789,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Art De Dente - Dentist Melbourne CBD' -> Priority: MEDIUM (Score: 73/100)",
-      "created_at": "2026-11-28 12:47:19"
-    },
-    {
-      "id": 1788,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Art De Dente - Dentist Melbourne CBD' -> Desktop: screenshots/lead_232_art_de_dente_dentist_melbourne_cbd_desktop.png | Mobile: screenshots/lead_232_art_de_dente_dentist_melbourne_cbd_mobile.png",
-      "created_at": "2026-11-28 12:47:19"
-    },
-    {
-      "id": 1787,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Art De Dente - Dentist Melbourne CBD' (https://artdedente.com.au/) & capturing screenshots...",
-      "created_at": "2026-11-28 12:47:06"
-    },
-    {
-      "id": 1786,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Smile Solutions' at example@mail.com",
-      "created_at": "2026-11-28 12:46:37"
-    },
-    {
-      "id": 1785,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to example@mail.com",
-      "created_at": "2026-11-28 12:46:37"
-    },
-    {
-      "id": 1784,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Smile Solutions' -> Priority: MEDIUM (Score: 88/100)",
-      "created_at": "2026-11-28 12:46:36"
-    },
-    {
-      "id": 1783,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Smile Solutions' -> Desktop: screenshots/lead_231_smile_solutions_desktop.png | Mobile: screenshots/lead_231_smile_solutions_mobile.png",
-      "created_at": "2026-11-28 12:46:36"
-    },
-    {
-      "id": 1782,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Smile Solutions' (https://www.smilesolutions.com.au/) & capturing screenshots...",
-      "created_at": "2026-11-28 12:46:28"
-    },
-    {
-      "id": 1781,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 4/9] Contacted 'Dentist Melbourne Clinic' via WhatsApp/Phone at +61 3 9998 2636",
-      "created_at": "2026-11-28 12:45:54"
-    },
-    {
-      "id": 1780,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +61 3 9998 2636 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-28 12:45:54"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 12,
-    "current_city": "Dallas, TX, USA",
-    "current_category": "Roofing & Construction Contractors",
-    "total_cycles_completed": 12,
-    "last_run_at": "2026-11-28 22:30:59",
+    "rotation_index": 13,
+    "current_city": "Montreal, QC, Canada",
+    "current_category": "Boutique Hotels & Restaurants",
+    "total_cycles_completed": 13,
+    "last_run_at": "2026-11-29 13:04:18",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
