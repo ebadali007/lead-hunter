@@ -2,18 +2,18 @@
   "stats": {
     "date": "2026-11-29",
     "current_dow": 0,
-    "total_leads": 245,
-    "today_leads": 9,
-    "high_priority": 80,
+    "total_leads": 254,
+    "today_leads": 18,
+    "high_priority": 87,
     "hot_leads": 1,
-    "emails_today": 9,
+    "emails_today": 19,
     "daily_email_limit": 60,
-    "whatsapps_today": 6,
+    "whatsapps_today": 11,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 4,
     "leads_dow": {
-      "0": 36,
+      "0": 45,
       "1": 35,
       "2": 59,
       "3": 40,
@@ -22,7 +22,7 @@
       "6": 32
     },
     "outreach_dow": {
-      "0": 54,
+      "0": 69,
       "1": 33,
       "2": 28,
       "3": 40,
@@ -30,22 +30,22 @@
       "5": 42,
       "6": 53
     },
-    "lead_growth": "+12.5%",
-    "outreach_growth": "+1.9%",
+    "lead_growth": "+40.6%",
+    "outreach_growth": "+30.2%",
     "filter_counts": {
-      "all": 245,
-      "high_priority": 80,
+      "all": 254,
+      "high_priority": 87,
       "hot": 1,
-      "email_sent": 118,
-      "wa_sent": 77,
-      "high_score": 96
+      "email_sent": 122,
+      "wa_sent": 82,
+      "high_score": 97
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Montreal, QC, Canada",
-      "category": "Boutique Hotels & Restaurants",
+      "location": "Birmingham, UK",
+      "category": "Auto Repair & Dealerships",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -111,6 +111,610 @@
         "issues_found": [
           "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "Slow website response time (5326 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 262,
+      "business_name": "ST PAUL AUTO REPAIRS LTD",
+      "category": "Auto body shop",
+      "location": "Birmingham, UK",
+      "phone": "+44 7853 800705",
+      "email": "info@stpaulautorepairsltd.co.uk",
+      "website": "https://stpaulautorepairs.co.uk/",
+      "place_url": "https://www.google.com/maps/place/ST+PAUL+AUTO+REPAIRS+LTD/data=!4m7!3m6!1s0x4870bc76ba7d514d:0xffd6a1e6a0ad1876!8m2!3d52.4590399!4d-1.8845283!16s%2Fg%2F11b_3cynck!19sChIJTVF9una8cEgRdhitoOah1v8",
+      "address": "unit 3 St Paul's Rd, Balsall Heath, Birmingham B12 8NG, United Kingdom",
+      "rating": 4.9,
+      "reviews_count": 169,
+      "reviews_snippet": "Ateeq has worked his magic on my BMW 4 Series Gran Coupe!!! I can always trust him to deliver an exceptional, top-tier job that leaves the bodywork looking brand new. His craftsmanship, attention to detail, and care for the car are second …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 83,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 83, \"load_time_ms\": 2004, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Car Body Repair Birmingham | St Paul Auto Repairs\"}, \"screenshot_url\": \"/screenshots/lead_262_st_paul_auto_repairs_ltd_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_262_st_paul_auto_repairs_ltd_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_262_st_paul_auto_repairs_ltd_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://stpaulautorepairs.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on stpaulautorepairs.co.uk",
+      "draft_email_body": "Hi ST PAUL AUTO REPAIRS LTD team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out ST PAUL AUTO REPAIRS LTD in Birmingham, UK (4.9★ on Google!) and took a quick look at your website on mobile (stpaulautorepairs.co.uk).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how ST PAUL AUTO REPAIRS LTD's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi ST PAUL AUTO REPAIRS LTD team! 👋 Loved seeing your 4.9★ reviews in Birmingham, UK. I just ran a quick mobile audit on stpaulautorepairs.co.uk and spotted 2 simple fixes (no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 22:31:27",
+      "updated_at": "2026-11-29 22:35:26",
+      "screenshot_desktop": "/screenshots/lead_262_st_paul_auto_repairs_ltd_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_262_st_paul_auto_repairs_ltd_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 83,
+          "load_time_ms": 2004,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Car Body Repair Birmingham | St Paul Auto Repairs"
+        },
+        "screenshot_url": "/screenshots/lead_262_st_paul_auto_repairs_ltd_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_262_st_paul_auto_repairs_ltd_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_262_st_paul_auto_repairs_ltd_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://stpaulautorepairs.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 261,
+      "business_name": "Auto Spot Birmingham Ltd",
+      "category": "Car inspection station",
+      "location": "Birmingham, UK",
+      "phone": "+44 121 786 2277",
+      "email": "",
+      "website": "",
+      "place_url": "https://www.google.com/maps/place/Auto+Spot+Birmingham+Ltd/data=!4m7!3m6!1s0x4870b12bb2e4c615:0xb624dc82d4350f88!8m2!3d52.4755312!4d-1.7746417!16s%2Fg%2F11jjkp_6ms!19sChIJFcbksiuxcEgRiA811ILcJLY",
+      "address": "Beaufort House, Bannerley Rd, Garrett's Green, Birmingham B33 0SL, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 90,
+      "reviews_snippet": "Just had my mot done, was able to have a walk in appointment and wait whilst its done. Very happy with service provided and price. Very honest and trustworthy, had my gas refilled too- feels amazing. Will be returning shortly for my service",
+      "has_website": 0,
+      "priority": "HIGH_PRIORITY",
+      "audit_score": 15,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": false, \"reachable\": false, \"technical_score\": 15, \"load_time_ms\": 0, \"is_https\": false, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No business website or web app exists on Google Maps (High Priority Lead)\", \"Missing direct commission-free online ordering / appointment booking system\", \"Invisible on organic Google Search outside Maps pack\", \"No mobile-friendly catalog/menu or instant WhatsApp lead capture\"], \"page_title\": \"No Website Found - High Priority Lead\"}, \"screenshot_url\": \"/screenshots/auto_spot_birmingham_ltd_4572e8_maps.png\", \"screenshot_desktop_url\": \"\", \"screenshot_mobile_url\": \"\", \"maps_screenshot_url\": \"/screenshots/auto_spot_birmingham_ltd_4572e8_maps.png\", \"summary\": \"Auto Spot Birmingham Ltd has a strong 4.8★ local reputation (90 reviews) in Birmingham, UK, but has no website or direct online booking/ordering system.\", \"issues_found\": [\"No official website linked on Google Maps listing\", \"No direct commission-free online ordering or appointment booking system\", \"Missing mobile web presence for customers searching on smartphones\"], \"recommended_solutions\": [\"Launch a fast, mobile-first website for Auto Spot Birmingham Ltd in 5–7 days\", \"Integrate direct commission-free online ordering / booking + WhatsApp order alerts\", \"Optimize Local SEO to capture top Google Maps & organic search traffic\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "quick question for Auto Spot Birmingham Ltd",
+      "draft_email_body": "Hi Auto Spot Birmingham Ltd team — quick question for the owner or whoever manages your customer orders:\n\nI came across Auto Spot Birmingham Ltd on Google Maps in Birmingham, UK and noticed your impressive 4.8★ rating across 90 reviews.\n\nHowever, I noticed there isn't a direct mobile website or online booking/ordering link attached to your profile—meaning customers searching on their smartphones can't view your full offerings or place direct orders.\n\nI actually put together a free 3-point visual concept preview tailored for Auto Spot Birmingham Ltd showing how a clean, mobile-first ordering site would look.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Auto Spot Birmingham Ltd team! 👋 Saw your awesome 4.8★ reviews on Google Maps in Birmingham, UK. Noticed you don't have a website or direct online ordering/booking link connected yet. I sketched a quick mobile concept preview specifically for Auto Spot Birmingham Ltd — mind if I share the link here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 22:31:27",
+      "updated_at": "2026-11-29 22:34:58",
+      "screenshot_desktop": "",
+      "screenshot_mobile": "",
+      "maps_screenshot": "/screenshots/auto_spot_birmingham_ltd_4572e8_maps.png",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": false,
+          "reachable": false,
+          "technical_score": 15,
+          "load_time_ms": 0,
+          "is_https": false,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No business website or web app exists on Google Maps (High Priority Lead)",
+            "Missing direct commission-free online ordering / appointment booking system",
+            "Invisible on organic Google Search outside Maps pack",
+            "No mobile-friendly catalog/menu or instant WhatsApp lead capture"
+          ],
+          "page_title": "No Website Found - High Priority Lead"
+        },
+        "screenshot_url": "/screenshots/auto_spot_birmingham_ltd_4572e8_maps.png",
+        "screenshot_desktop_url": "",
+        "screenshot_mobile_url": "",
+        "maps_screenshot_url": "/screenshots/auto_spot_birmingham_ltd_4572e8_maps.png",
+        "summary": "Auto Spot Birmingham Ltd has a strong 4.8★ local reputation (90 reviews) in Birmingham, UK, but has no website or direct online booking/ordering system.",
+        "issues_found": [
+          "No official website linked on Google Maps listing",
+          "No direct commission-free online ordering or appointment booking system",
+          "Missing mobile web presence for customers searching on smartphones"
+        ],
+        "recommended_solutions": [
+          "Launch a fast, mobile-first website for Auto Spot Birmingham Ltd in 5–7 days",
+          "Integrate direct commission-free online ordering / booking + WhatsApp order alerts",
+          "Optimize Local SEO to capture top Google Maps & organic search traffic"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 260,
+      "business_name": "Heartlands Auto Centre Limited",
+      "category": "Car inspection station",
+      "location": "Birmingham, UK",
+      "phone": "+44 121 786 2223",
+      "email": "info@heartlandautocentre.co.uk",
+      "website": "http://heartlandsautocentre.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Heartlands+Auto+Centre+Limited/data=!4m7!3m6!1s0x4870ba54b1c3f013:0x9547f72f37bdf423!8m2!3d52.4706362!4d-1.828503!16s%2Fg%2F1tf39zy7!19sChIJE_DDsVS6cEgRI_S9Ny_3R5U",
+      "address": "314 Hob Moor Rd, Small Heath, Birmingham B10 9HJ, United Kingdom",
+      "rating": 4.9,
+      "reviews_count": 338,
+      "reviews_snippet": "I recently moved to Birmingham and after three frustrating months of searching for a reliable car workshop, I finally stumbled upon Heartlands Auto Center. From the moment I walked in, the owner, T, provided a warm and friendly welcome. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 43,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 43, \"load_time_ms\": 993, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Car inspection station\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"heartlands – Just another WordPress site\"}, \"screenshot_url\": \"/screenshots/lead_260_heartlands_auto_centre_limited_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_260_heartlands_auto_centre_limited_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_260_heartlands_auto_centre_limited_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://heartlandsautocentre.co.uk/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Car inspection station.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Car inspection station\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on heartlandsautocentre.co.uk",
+      "draft_email_body": "Hi Heartlands Auto Centre Limited team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Heartlands Auto Centre Limited in Birmingham, UK (4.9★ on Google!) and took a quick look at your website on mobile (heartlandsautocentre.co.uk).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Heartlands Auto Centre Limited's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Heartlands Auto Centre Limited team! 👋 Loved seeing your 4.9★ reviews in Birmingham, UK. I just ran a quick mobile audit on heartlandsautocentre.co.uk and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 22:31:27",
+      "updated_at": "2026-11-29 22:34:27",
+      "screenshot_desktop": "/screenshots/lead_260_heartlands_auto_centre_limited_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_260_heartlands_auto_centre_limited_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 43,
+          "load_time_ms": 993,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Car inspection station",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "heartlands – Just another WordPress site"
+        },
+        "screenshot_url": "/screenshots/lead_260_heartlands_auto_centre_limited_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_260_heartlands_auto_centre_limited_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_260_heartlands_auto_centre_limited_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://heartlandsautocentre.co.uk/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Car inspection station.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Car inspection station",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 259,
+      "business_name": "B1 Autos Ltd",
+      "category": "Auto body shop",
+      "location": "Birmingham, UK",
+      "phone": "+44 7792 960029",
+      "email": "",
+      "website": "",
+      "place_url": "https://www.google.com/maps/place/B1+Autos+Ltd/data=!4m7!3m6!1s0x4870bc61d5eabaa5:0x8a2499c541ab1944!8m2!3d52.4732226!4d-1.9032917!16s%2Fg%2F1tqydyr3!19sChIJpbrq1WG8cEgRRBmrQcWZJIo",
+      "address": "Unit 20 Florence St, Birmingham B1 1NX, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 339,
+      "reviews_snippet": "this morning i made the appointment, drop there then. ask for changing clutch kit and inspect many parts. afternoon i got it. so fast, and so convient. this is the top 1 service i have seen and heard in birmingham. espacially close to city",
+      "has_website": 0,
+      "priority": "HIGH_PRIORITY",
+      "audit_score": 15,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": false, \"reachable\": false, \"technical_score\": 15, \"load_time_ms\": 0, \"is_https\": false, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No business website or web app exists on Google Maps (High Priority Lead)\", \"Missing direct commission-free online ordering / appointment booking system\", \"Invisible on organic Google Search outside Maps pack\", \"No mobile-friendly catalog/menu or instant WhatsApp lead capture\"], \"page_title\": \"No Website Found - High Priority Lead\"}, \"screenshot_url\": \"/screenshots/b1_autos_ltd_cbb9c0_maps.png\", \"screenshot_desktop_url\": \"\", \"screenshot_mobile_url\": \"\", \"maps_screenshot_url\": \"/screenshots/b1_autos_ltd_cbb9c0_maps.png\", \"summary\": \"B1 Autos Ltd has a strong 4.8★ local reputation (339 reviews) in Birmingham, UK, but has no website or direct online booking/ordering system.\", \"issues_found\": [\"No official website linked on Google Maps listing\", \"No direct commission-free online ordering or appointment booking system\", \"Missing mobile web presence for customers searching on smartphones\"], \"recommended_solutions\": [\"Launch a fast, mobile-first website for B1 Autos Ltd in 5–7 days\", \"Integrate direct commission-free online ordering / booking + WhatsApp order alerts\", \"Optimize Local SEO to capture top Google Maps & organic search traffic\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "quick question for B1 Autos Ltd",
+      "draft_email_body": "Hi B1 Autos Ltd team — quick question for the owner or whoever manages your customer orders:\n\nI came across B1 Autos Ltd on Google Maps in Birmingham, UK and noticed your impressive 4.8★ rating across 339 reviews.\n\nHowever, I noticed there isn't a direct mobile website or online booking/ordering link attached to your profile—meaning customers searching on their smartphones can't view your full offerings or place direct orders.\n\nI actually put together a free 3-point visual concept preview tailored for B1 Autos Ltd showing how a clean, mobile-first ordering site would look.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi B1 Autos Ltd team! 👋 Saw your awesome 4.8★ reviews on Google Maps in Birmingham, UK. Noticed you don't have a website or direct online ordering/booking link connected yet. I sketched a quick mobile concept preview specifically for B1 Autos Ltd — mind if I share the link here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 22:31:27",
+      "updated_at": "2026-11-29 22:33:56",
+      "screenshot_desktop": "",
+      "screenshot_mobile": "",
+      "maps_screenshot": "/screenshots/b1_autos_ltd_cbb9c0_maps.png",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": false,
+          "reachable": false,
+          "technical_score": 15,
+          "load_time_ms": 0,
+          "is_https": false,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No business website or web app exists on Google Maps (High Priority Lead)",
+            "Missing direct commission-free online ordering / appointment booking system",
+            "Invisible on organic Google Search outside Maps pack",
+            "No mobile-friendly catalog/menu or instant WhatsApp lead capture"
+          ],
+          "page_title": "No Website Found - High Priority Lead"
+        },
+        "screenshot_url": "/screenshots/b1_autos_ltd_cbb9c0_maps.png",
+        "screenshot_desktop_url": "",
+        "screenshot_mobile_url": "",
+        "maps_screenshot_url": "/screenshots/b1_autos_ltd_cbb9c0_maps.png",
+        "summary": "B1 Autos Ltd has a strong 4.8★ local reputation (339 reviews) in Birmingham, UK, but has no website or direct online booking/ordering system.",
+        "issues_found": [
+          "No official website linked on Google Maps listing",
+          "No direct commission-free online ordering or appointment booking system",
+          "Missing mobile web presence for customers searching on smartphones"
+        ],
+        "recommended_solutions": [
+          "Launch a fast, mobile-first website for B1 Autos Ltd in 5–7 days",
+          "Integrate direct commission-free online ordering / booking + WhatsApp order alerts",
+          "Optimize Local SEO to capture top Google Maps & organic search traffic"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 258,
+      "business_name": "Birmingham Auto Centre",
+      "category": "Car inspection station",
+      "location": "Birmingham, UK",
+      "phone": "+44 121 449 4799",
+      "email": "bookings@birminghamautocentre.co.uk",
+      "website": "https://www.birminghamautocentre.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Birmingham+Auto+Centre/data=!4m7!3m6!1s0x4870bc74eab1c563:0x2d5718b976379df5!8m2!3d52.4546972!4d-1.885647!16s%2Fg%2F1tl1mx3c!19sChIJY8Wx6nS8cEgR9Z03drkYVy0",
+      "address": "1B Brighton Rd, Balsall Heath, Birmingham B12 8PU, United Kingdom",
+      "rating": 4.4,
+      "reviews_count": 253,
+      "reviews_snippet": "Ive been using these guys for over 10 years. The brothers who run it has great customer service and never let you down. I recommend them to everyone.",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 1080, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Car inspection station\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Birmingham Auto Centre | MOT, Servicing & Repairs Birmingham\"}, \"screenshot_url\": \"/screenshots/lead_258_birmingham_auto_centre_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_258_birmingham_auto_centre_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_258_birmingham_auto_centre_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.birminghamautocentre.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Car inspection station, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Car inspection station\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on birminghamautocentre.co.uk",
+      "draft_email_body": "Hi Birmingham Auto Centre team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Birmingham Auto Centre in Birmingham, UK (4.4★ on Google!) and took a quick look at your website on mobile (birminghamautocentre.co.uk).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no direct commission-free online ordering or instant booking workflow found for car inspection station, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Birmingham Auto Centre's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Birmingham Auto Centre team! 👋 Loved seeing your 4.4★ reviews in Birmingham, UK. I just ran a quick mobile audit on birminghamautocentre.co.uk and spotted 2 simple fixes (no direct commission-free online ordering or instant booking workflow found for car inspection station) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 22:31:27",
+      "updated_at": "2026-11-29 22:33:32",
+      "screenshot_desktop": "/screenshots/lead_258_birmingham_auto_centre_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_258_birmingham_auto_centre_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 1080,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Car inspection station",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Birmingham Auto Centre | MOT, Servicing & Repairs Birmingham"
+        },
+        "screenshot_url": "/screenshots/lead_258_birmingham_auto_centre_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_258_birmingham_auto_centre_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_258_birmingham_auto_centre_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.birminghamautocentre.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Car inspection station, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Car inspection station",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 257,
+      "business_name": "J C Motors",
+      "category": "Auto repair shop",
+      "location": "Birmingham, UK",
+      "phone": "+44 121 359 8999",
+      "email": "",
+      "website": "",
+      "place_url": "https://www.google.com/maps/place/J+C+Motors/data=!4m7!3m6!1s0x4870bc9dc77b5771:0x4093c51aa2bab1a6!8m2!3d52.4896933!4d-1.8837704!16s%2Fg%2F1tk673ql!19sChIJcVd7x528cEgRprG6ohrFk0A",
+      "address": "257 Great Lister St, Birmingham B7 4DB, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 144,
+      "reviews_snippet": "Finding a trustworthy garage can be a nightmare, but J C Motors  is the real deal. I took my Merc C220  in for its MOT today and was blown away by the transparency. They identified a minor issue with a bulb and a worn wiper, fixed them on …",
+      "has_website": 0,
+      "priority": "HIGH_PRIORITY",
+      "audit_score": 15,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": false, \"reachable\": false, \"technical_score\": 15, \"load_time_ms\": 0, \"is_https\": false, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No business website or web app exists on Google Maps (High Priority Lead)\", \"Missing direct commission-free online ordering / appointment booking system\", \"Invisible on organic Google Search outside Maps pack\", \"No mobile-friendly catalog/menu or instant WhatsApp lead capture\"], \"page_title\": \"No Website Found - High Priority Lead\"}, \"screenshot_url\": \"/screenshots/j_c_motors_d78928_maps.png\", \"screenshot_desktop_url\": \"\", \"screenshot_mobile_url\": \"\", \"maps_screenshot_url\": \"/screenshots/j_c_motors_d78928_maps.png\", \"summary\": \"J C Motors has a strong 4.8★ local reputation (144 reviews) in Birmingham, UK, but has no website or direct online booking/ordering system.\", \"issues_found\": [\"No official website linked on Google Maps listing\", \"No direct commission-free online ordering or appointment booking system\", \"Missing mobile web presence for customers searching on smartphones\"], \"recommended_solutions\": [\"Launch a fast, mobile-first website for J C Motors in 5–7 days\", \"Integrate direct commission-free online ordering / booking + WhatsApp order alerts\", \"Optimize Local SEO to capture top Google Maps & organic search traffic\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "quick question for J C Motors",
+      "draft_email_body": "Hi J C Motors team — quick question for the owner or whoever manages your customer orders:\n\nI came across J C Motors on Google Maps in Birmingham, UK and noticed your impressive 4.8★ rating across 144 reviews.\n\nHowever, I noticed there isn't a direct mobile website or online booking/ordering link attached to your profile—meaning customers searching on their smartphones can't view your full offerings or place direct orders.\n\nI actually put together a free 3-point visual concept preview tailored for J C Motors showing how a clean, mobile-first ordering site would look.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi J C Motors team! 👋 Saw your awesome 4.8★ reviews on Google Maps in Birmingham, UK. Noticed you don't have a website or direct online ordering/booking link connected yet. I sketched a quick mobile concept preview specifically for J C Motors — mind if I share the link here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 22:31:27",
+      "updated_at": "2026-11-29 22:32:50",
+      "screenshot_desktop": "",
+      "screenshot_mobile": "",
+      "maps_screenshot": "/screenshots/j_c_motors_d78928_maps.png",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": false,
+          "reachable": false,
+          "technical_score": 15,
+          "load_time_ms": 0,
+          "is_https": false,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No business website or web app exists on Google Maps (High Priority Lead)",
+            "Missing direct commission-free online ordering / appointment booking system",
+            "Invisible on organic Google Search outside Maps pack",
+            "No mobile-friendly catalog/menu or instant WhatsApp lead capture"
+          ],
+          "page_title": "No Website Found - High Priority Lead"
+        },
+        "screenshot_url": "/screenshots/j_c_motors_d78928_maps.png",
+        "screenshot_desktop_url": "",
+        "screenshot_mobile_url": "",
+        "maps_screenshot_url": "/screenshots/j_c_motors_d78928_maps.png",
+        "summary": "J C Motors has a strong 4.8★ local reputation (144 reviews) in Birmingham, UK, but has no website or direct online booking/ordering system.",
+        "issues_found": [
+          "No official website linked on Google Maps listing",
+          "No direct commission-free online ordering or appointment booking system",
+          "Missing mobile web presence for customers searching on smartphones"
+        ],
+        "recommended_solutions": [
+          "Launch a fast, mobile-first website for J C Motors in 5–7 days",
+          "Integrate direct commission-free online ordering / booking + WhatsApp order alerts",
+          "Optimize Local SEO to capture top Google Maps & organic search traffic"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 256,
+      "business_name": "M-Brothers Automotive Ltd",
+      "category": "Auto repair shop",
+      "location": "Birmingham, UK",
+      "phone": "+44 121 753 0671",
+      "email": "",
+      "website": "",
+      "place_url": "https://www.google.com/maps/place/M-Brothers+Automotive+Ltd/data=!4m7!3m6!1s0x4870bb870f069eb9:0xf2a735764f3301fc!8m2!3d52.4667498!4d-1.8774317!16s%2Fg%2F1hc699dfl!19sChIJuZ4GD4e7cEgR_AEzT3Y1p_I",
+      "address": "4 Henley St, Birmingham B11 1JA, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 245,
+      "reviews_snippet": "I had a really great experience with this garage. The team were extremely professional, friendly, and clearly very knowledgeable. They know the M57 engines inside out and were able to point out straight away all the faults that needed …",
+      "has_website": 0,
+      "priority": "HIGH_PRIORITY",
+      "audit_score": 15,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": false, \"reachable\": false, \"technical_score\": 15, \"load_time_ms\": 0, \"is_https\": false, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No business website or web app exists on Google Maps (High Priority Lead)\", \"Missing direct commission-free online ordering / appointment booking system\", \"Invisible on organic Google Search outside Maps pack\", \"No mobile-friendly catalog/menu or instant WhatsApp lead capture\"], \"page_title\": \"No Website Found - High Priority Lead\"}, \"screenshot_url\": \"/screenshots/m_brothers_automotive_ltd_393751_maps.png\", \"screenshot_desktop_url\": \"\", \"screenshot_mobile_url\": \"\", \"maps_screenshot_url\": \"/screenshots/m_brothers_automotive_ltd_393751_maps.png\", \"summary\": \"M-Brothers Automotive Ltd has a strong 4.7★ local reputation (245 reviews) in Birmingham, UK, but has no website or direct online booking/ordering system.\", \"issues_found\": [\"No official website linked on Google Maps listing\", \"No direct commission-free online ordering or appointment booking system\", \"Missing mobile web presence for customers searching on smartphones\"], \"recommended_solutions\": [\"Launch a fast, mobile-first website for M-Brothers Automotive Ltd in 5–7 days\", \"Integrate direct commission-free online ordering / booking + WhatsApp order alerts\", \"Optimize Local SEO to capture top Google Maps & organic search traffic\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "quick question for M-Brothers Automotive Ltd",
+      "draft_email_body": "Hi M-Brothers Automotive Ltd team — quick question for the owner or whoever manages your customer orders:\n\nI came across M-Brothers Automotive Ltd on Google Maps in Birmingham, UK and noticed your impressive 4.7★ rating across 245 reviews.\n\nHowever, I noticed there isn't a direct mobile website or online booking/ordering link attached to your profile—meaning customers searching on their smartphones can't view your full offerings or place direct orders.\n\nI actually put together a free 3-point visual concept preview tailored for M-Brothers Automotive Ltd showing how a clean, mobile-first ordering site would look.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi M-Brothers Automotive Ltd team! 👋 Saw your awesome 4.7★ reviews on Google Maps in Birmingham, UK. Noticed you don't have a website or direct online ordering/booking link connected yet. I sketched a quick mobile concept preview specifically for M-Brothers Automotive Ltd — mind if I share the link here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 22:31:27",
+      "updated_at": "2026-11-29 22:32:22",
+      "screenshot_desktop": "",
+      "screenshot_mobile": "",
+      "maps_screenshot": "/screenshots/m_brothers_automotive_ltd_393751_maps.png",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": false,
+          "reachable": false,
+          "technical_score": 15,
+          "load_time_ms": 0,
+          "is_https": false,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No business website or web app exists on Google Maps (High Priority Lead)",
+            "Missing direct commission-free online ordering / appointment booking system",
+            "Invisible on organic Google Search outside Maps pack",
+            "No mobile-friendly catalog/menu or instant WhatsApp lead capture"
+          ],
+          "page_title": "No Website Found - High Priority Lead"
+        },
+        "screenshot_url": "/screenshots/m_brothers_automotive_ltd_393751_maps.png",
+        "screenshot_desktop_url": "",
+        "screenshot_mobile_url": "",
+        "maps_screenshot_url": "/screenshots/m_brothers_automotive_ltd_393751_maps.png",
+        "summary": "M-Brothers Automotive Ltd has a strong 4.7★ local reputation (245 reviews) in Birmingham, UK, but has no website or direct online booking/ordering system.",
+        "issues_found": [
+          "No official website linked on Google Maps listing",
+          "No direct commission-free online ordering or appointment booking system",
+          "Missing mobile web presence for customers searching on smartphones"
+        ],
+        "recommended_solutions": [
+          "Launch a fast, mobile-first website for M-Brothers Automotive Ltd in 5–7 days",
+          "Integrate direct commission-free online ordering / booking + WhatsApp order alerts",
+          "Optimize Local SEO to capture top Google Maps & organic search traffic"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 255,
+      "business_name": "Sakis Auto Centre",
+      "category": "Car repair and maintenance service",
+      "location": "Birmingham, UK",
+      "phone": "+44 121 773 7786",
+      "email": "",
+      "website": "",
+      "place_url": "https://www.google.com/maps/place/Sakis+Auto+Centre/data=!4m7!3m6!1s0x4870bb94d977e23f:0x4e8979eea6d59448!8m2!3d52.4526672!4d-1.8557976!16s%2Fg%2F1tt0qkpr!19sChIJP-J32ZS7cEgRSJTVpu55iU4",
+      "address": "Unit 2, Cole River Park, 285 Warwick Rd, Tyseley, Birmingham B11 2QX, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 2327,
+      "reviews_snippet": "I had a great experience with Sakis Auto Centre. They repaired my car with complete transparency, keeping me informed at every step of the process. Everything was explained clearly, and I really appreciated their honesty and communication.",
+      "has_website": 0,
+      "priority": "HIGH_PRIORITY",
+      "audit_score": 15,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": false, \"reachable\": false, \"technical_score\": 15, \"load_time_ms\": 0, \"is_https\": false, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No business website or web app exists on Google Maps (High Priority Lead)\", \"Missing direct commission-free online ordering / appointment booking system\", \"Invisible on organic Google Search outside Maps pack\", \"No mobile-friendly catalog/menu or instant WhatsApp lead capture\"], \"page_title\": \"No Website Found - High Priority Lead\"}, \"screenshot_url\": \"/screenshots/sakis_auto_centre_c97713_maps.png\", \"screenshot_desktop_url\": \"\", \"screenshot_mobile_url\": \"\", \"maps_screenshot_url\": \"/screenshots/sakis_auto_centre_c97713_maps.png\", \"summary\": \"Sakis Auto Centre has a strong 4.8★ local reputation (2327 reviews) in Birmingham, UK, but has no website or direct online booking/ordering system.\", \"issues_found\": [\"No official website linked on Google Maps listing\", \"No direct commission-free online ordering or appointment booking system\", \"Missing mobile web presence for customers searching on smartphones\"], \"recommended_solutions\": [\"Launch a fast, mobile-first website for Sakis Auto Centre in 5–7 days\", \"Integrate direct commission-free online ordering / booking + WhatsApp order alerts\", \"Optimize Local SEO to capture top Google Maps & organic search traffic\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "quick question for Sakis Auto Centre",
+      "draft_email_body": "Hi Sakis Auto Centre team — quick question for the owner or whoever manages your customer orders:\n\nI came across Sakis Auto Centre on Google Maps in Birmingham, UK and noticed your impressive 4.8★ rating across 2327 reviews.\n\nHowever, I noticed there isn't a direct mobile website or online booking/ordering link attached to your profile—meaning customers searching on their smartphones can't view your full offerings or place direct orders.\n\nI actually put together a free 3-point visual concept preview tailored for Sakis Auto Centre showing how a clean, mobile-first ordering site would look.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Sakis Auto Centre team! 👋 Saw your awesome 4.8★ reviews on Google Maps in Birmingham, UK. Noticed you don't have a website or direct online ordering/booking link connected yet. I sketched a quick mobile concept preview specifically for Sakis Auto Centre — mind if I share the link here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 22:31:27",
+      "updated_at": "2026-11-29 22:32:00",
+      "screenshot_desktop": "",
+      "screenshot_mobile": "",
+      "maps_screenshot": "/screenshots/sakis_auto_centre_c97713_maps.png",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": false,
+          "reachable": false,
+          "technical_score": 15,
+          "load_time_ms": 0,
+          "is_https": false,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No business website or web app exists on Google Maps (High Priority Lead)",
+            "Missing direct commission-free online ordering / appointment booking system",
+            "Invisible on organic Google Search outside Maps pack",
+            "No mobile-friendly catalog/menu or instant WhatsApp lead capture"
+          ],
+          "page_title": "No Website Found - High Priority Lead"
+        },
+        "screenshot_url": "/screenshots/sakis_auto_centre_c97713_maps.png",
+        "screenshot_desktop_url": "",
+        "screenshot_mobile_url": "",
+        "maps_screenshot_url": "/screenshots/sakis_auto_centre_c97713_maps.png",
+        "summary": "Sakis Auto Centre has a strong 4.8★ local reputation (2327 reviews) in Birmingham, UK, but has no website or direct online booking/ordering system.",
+        "issues_found": [
+          "No official website linked on Google Maps listing",
+          "No direct commission-free online ordering or appointment booking system",
+          "Missing mobile web presence for customers searching on smartphones"
+        ],
+        "recommended_solutions": [
+          "Launch a fast, mobile-first website for Sakis Auto Centre in 5–7 days",
+          "Integrate direct commission-free online ordering / booking + WhatsApp order alerts",
+          "Optimize Local SEO to capture top Google Maps & organic search traffic"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 254,
+      "business_name": "Individual Specialist Cars Birmingham",
+      "category": "Car repair and maintenance service",
+      "location": "Birmingham, UK",
+      "phone": "+44 121 236 2394",
+      "email": "ferrari@individualgroup.co.uk",
+      "website": "http://www.individualsc.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Individual+Specialist+Cars+Birmingham/data=!4m7!3m6!1s0x4870bcf053ee03a5:0x5ea03aecad4efb2b!8m2!3d52.4882125!4d-1.9279549!16s%2Fg%2F1ptz9l2hq!19sChIJpQPuU_C8cEgRK_tOrew6oF4",
+      "address": "43-59 Western Rd, Birmingham B18 7QD, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 361,
+      "reviews_snippet": "I had significant damage to the front passenger side of my car and chose Individual Specialist Cars (ISC) to carry out the repairs. From the moment my car was recovered, Shoaib oversaw the entire process and kept me updated throughout. He …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 53,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 53, \"load_time_ms\": 365, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Car repair and maintenance service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Individual Specialist Cars - Accident Repair Centre & Bodyshop, UK\"}, \"screenshot_url\": \"/screenshots/lead_254_individual_specialist_cars_birmingham_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_254_individual_specialist_cars_birmingham_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_254_individual_specialist_cars_birmingham_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.individualsc.co.uk/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Car repair and maintenance service.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Car repair and maintenance service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on individualsc.co.uk",
+      "draft_email_body": "Hi Individual Specialist Cars Birmingham team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Individual Specialist Cars Birmingham in Birmingham, UK (4.7★ on Google!) and took a quick look at your website on mobile (individualsc.co.uk).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Individual Specialist Cars Birmingham's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Individual Specialist Cars Birmingham team! 👋 Loved seeing your 4.7★ reviews in Birmingham, UK. I just ran a quick mobile audit on individualsc.co.uk and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-29 22:31:27",
+      "updated_at": "2026-11-29 22:31:36",
+      "screenshot_desktop": "/screenshots/lead_254_individual_specialist_cars_birmingham_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_254_individual_specialist_cars_birmingham_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 53,
+          "load_time_ms": 365,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Car repair and maintenance service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Individual Specialist Cars - Accident Repair Centre & Bodyshop, UK"
+        },
+        "screenshot_url": "/screenshots/lead_254_individual_specialist_cars_birmingham_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_254_individual_specialist_cars_birmingham_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_254_individual_specialist_cars_birmingham_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.individualsc.co.uk/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Car repair and maintenance service.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Car repair and maintenance service",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -13418,7 +14022,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:18:11",
-      "updated_at": "2026-11-27 13:28:08",
+      "updated_at": "2026-11-29 22:28:34",
       "screenshot_desktop": "/screenshots/lead_29_nicky_oliver_hairdressing_desktop.png",
       "screenshot_mobile": "/screenshots/lead_29_nicky_oliver_hairdressing_mobile.png",
       "maps_screenshot": "",
@@ -13481,7 +14085,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:18:04",
-      "updated_at": "2026-11-27 13:28:04",
+      "updated_at": "2026-11-29 22:28:32",
       "screenshot_desktop": "/screenshots/lead_28_dalton_salon_desktop.png",
       "screenshot_mobile": "/screenshots/lead_28_dalton_salon_mobile.png",
       "maps_screenshot": "",
@@ -13684,7 +14288,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:17:39",
-      "updated_at": "2026-11-27 13:28:03",
+      "updated_at": "2026-11-29 22:28:31",
       "screenshot_desktop": "/screenshots/lead_25_melissa_timperley_hair_salon_desktop.png",
       "screenshot_mobile": "/screenshots/lead_25_melissa_timperley_hair_salon_mobile.png",
       "maps_screenshot": "",
@@ -14661,6 +15265,524 @@
   ],
   "logs": [
     {
+      "id": 2025,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Auto Repair & Dealerships' in 'Birmingham, UK'. Dispatched 9 outreach messages. Daily emails: 21/60.",
+      "created_at": "2026-11-29 22:35:51"
+    },
+    {
+      "id": 2024,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'ST PAUL AUTO REPAIRS LTD' at info@stpaulautorepairsltd.co.uk",
+      "created_at": "2026-11-29 22:35:26"
+    },
+    {
+      "id": 2023,
+      "level": "INFO",
+      "module": "EMAIL",
+      "message": "[SAFE SIMULATED] info@stpaulautorepairsltd.co.uk (Bounce Guard: Demo/Unverified domain simulated to protect Gmail reputation)",
+      "created_at": "2026-11-29 22:35:26"
+    },
+    {
+      "id": 2022,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'ST PAUL AUTO REPAIRS LTD' -> Priority: MEDIUM (Score: 83/100)",
+      "created_at": "2026-11-29 22:35:26"
+    },
+    {
+      "id": 2021,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'ST PAUL AUTO REPAIRS LTD' -> Desktop: screenshots/lead_262_st_paul_auto_repairs_ltd_desktop.png | Mobile: screenshots/lead_262_st_paul_auto_repairs_ltd_mobile.png",
+      "created_at": "2026-11-29 22:35:26"
+    },
+    {
+      "id": 2020,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'ST PAUL AUTO REPAIRS LTD' (https://stpaulautorepairs.co.uk/) & capturing screenshots...",
+      "created_at": "2026-11-29 22:35:17"
+    },
+    {
+      "id": 2019,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 8/9] Contacted 'Auto Spot Birmingham Ltd' via WhatsApp/Phone at +44 121 786 2277",
+      "created_at": "2026-11-29 22:34:58"
+    },
+    {
+      "id": 2018,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 121 786 2277 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-29 22:34:58"
+    },
+    {
+      "id": 2017,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Auto Spot Birmingham Ltd' -> Priority: HIGH_PRIORITY (Score: 15/100)",
+      "created_at": "2026-11-29 22:34:58"
+    },
+    {
+      "id": 2016,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Auto Spot Birmingham Ltd' (NO WEBSITE) & capturing screenshots...",
+      "created_at": "2026-11-29 22:34:57"
+    },
+    {
+      "id": 2015,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Heartlands Auto Centre Limited' at info@heartlandautocentre.co.uk",
+      "created_at": "2026-11-29 22:34:27"
+    },
+    {
+      "id": 2014,
+      "level": "INFO",
+      "module": "EMAIL",
+      "message": "[SAFE SIMULATED] info@heartlandautocentre.co.uk (Bounce Guard: Demo/Unverified domain simulated to protect Gmail reputation)",
+      "created_at": "2026-11-29 22:34:27"
+    },
+    {
+      "id": 2013,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Heartlands Auto Centre Limited' -> Priority: HIGH (Score: 43/100)",
+      "created_at": "2026-11-29 22:34:27"
+    },
+    {
+      "id": 2012,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Heartlands Auto Centre Limited' -> Desktop: screenshots/lead_260_heartlands_auto_centre_limited_desktop.png | Mobile: screenshots/lead_260_heartlands_auto_centre_limited_mobile.png",
+      "created_at": "2026-11-29 22:34:27"
+    },
+    {
+      "id": 2011,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Heartlands Auto Centre Limited' (http://heartlandsautocentre.co.uk/) & capturing screenshots...",
+      "created_at": "2026-11-29 22:34:16"
+    },
+    {
+      "id": 2010,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 6/9] Contacted 'B1 Autos Ltd' via WhatsApp/Phone at +44 7792 960029",
+      "created_at": "2026-11-29 22:33:56"
+    },
+    {
+      "id": 2009,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 7792 960029 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-29 22:33:56"
+    },
+    {
+      "id": 2008,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'B1 Autos Ltd' -> Priority: HIGH_PRIORITY (Score: 15/100)",
+      "created_at": "2026-11-29 22:33:56"
+    },
+    {
+      "id": 2007,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'B1 Autos Ltd' (NO WEBSITE) & capturing screenshots...",
+      "created_at": "2026-11-29 22:33:56"
+    },
+    {
+      "id": 2006,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Birmingham Auto Centre' at bookings@birminghamautocentre.co.uk",
+      "created_at": "2026-11-29 22:33:32"
+    },
+    {
+      "id": 2005,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to bookings@birminghamautocentre.co.uk",
+      "created_at": "2026-11-29 22:33:32"
+    },
+    {
+      "id": 2004,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Birmingham Auto Centre' -> Priority: MEDIUM (Score: 68/100)",
+      "created_at": "2026-11-29 22:33:30"
+    },
+    {
+      "id": 2003,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Birmingham Auto Centre' -> Desktop: screenshots/lead_258_birmingham_auto_centre_desktop.png | Mobile: screenshots/lead_258_birmingham_auto_centre_mobile.png",
+      "created_at": "2026-11-29 22:33:30"
+    },
+    {
+      "id": 2002,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Birmingham Auto Centre' (https://www.birminghamautocentre.co.uk/) & capturing screenshots...",
+      "created_at": "2026-11-29 22:33:22"
+    },
+    {
+      "id": 2001,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 4/9] Contacted 'J C Motors' via WhatsApp/Phone at +44 121 359 8999",
+      "created_at": "2026-11-29 22:32:50"
+    },
+    {
+      "id": 2000,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 121 359 8999 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-29 22:32:50"
+    },
+    {
+      "id": 1999,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'J C Motors' -> Priority: HIGH_PRIORITY (Score: 15/100)",
+      "created_at": "2026-11-29 22:32:50"
+    },
+    {
+      "id": 1998,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'J C Motors' (NO WEBSITE) & capturing screenshots...",
+      "created_at": "2026-11-29 22:32:50"
+    },
+    {
+      "id": 1997,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 3/9] Contacted 'M-Brothers Automotive Ltd' via WhatsApp/Phone at +44 121 753 0671",
+      "created_at": "2026-11-29 22:32:22"
+    },
+    {
+      "id": 1996,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 121 753 0671 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-29 22:32:22"
+    },
+    {
+      "id": 1995,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'M-Brothers Automotive Ltd' -> Priority: HIGH_PRIORITY (Score: 15/100)",
+      "created_at": "2026-11-29 22:32:22"
+    },
+    {
+      "id": 1994,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'M-Brothers Automotive Ltd' (NO WEBSITE) & capturing screenshots...",
+      "created_at": "2026-11-29 22:32:22"
+    },
+    {
+      "id": 1993,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 2/9] Contacted 'Sakis Auto Centre' via WhatsApp/Phone at +44 121 773 7786",
+      "created_at": "2026-11-29 22:32:00"
+    },
+    {
+      "id": 1992,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 121 773 7786 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-11-29 22:32:00"
+    },
+    {
+      "id": 1991,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Sakis Auto Centre' -> Priority: HIGH_PRIORITY (Score: 15/100)",
+      "created_at": "2026-11-29 22:32:00"
+    },
+    {
+      "id": 1990,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Sakis Auto Centre' (NO WEBSITE) & capturing screenshots...",
+      "created_at": "2026-11-29 22:32:00"
+    },
+    {
+      "id": 1989,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Individual Specialist Cars Birmingham' at ferrari@individualgroup.co.uk",
+      "created_at": "2026-11-29 22:31:36"
+    },
+    {
+      "id": 1988,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to ferrari@individualgroup.co.uk",
+      "created_at": "2026-11-29 22:31:36"
+    },
+    {
+      "id": 1987,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Individual Specialist Cars Birmingham' -> Priority: HIGH (Score: 53/100)",
+      "created_at": "2026-11-29 22:31:34"
+    },
+    {
+      "id": 1986,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Individual Specialist Cars Birmingham' -> Desktop: screenshots/lead_254_individual_specialist_cars_birmingham_desktop.png | Mobile: screenshots/lead_254_individual_specialist_cars_birmingham_mobile.png",
+      "created_at": "2026-11-29 22:31:34"
+    },
+    {
+      "id": 1985,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Individual Specialist Cars Birmingham' (http://www.individualsc.co.uk/) & capturing screenshots...",
+      "created_at": "2026-11-29 22:31:27"
+    },
+    {
+      "id": 1984,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Auto Repair & Dealerships' in 'Birmingham, UK': Saved 9 new unique leads to database.",
+      "created_at": "2026-11-29 22:31:27"
+    },
+    {
+      "id": 1983,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 14 new real businesses.",
+      "created_at": "2026-11-29 22:31:27"
+    },
+    {
+      "id": 1982,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Edgbaston Auto Centre | Auto repair shop | Phone: +44 121 448 6050 | Address: Edgbaston Auto Centre, 36 Hallam St, Balsall Heath, Birmingham B12 9PR, United Kingdom | Rating: 4.5 (159 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-11-29 22:31:27"
+    },
+    {
+      "id": 1981,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Edgbaston Auto Centre' -> Google Maps listing screenshot saved: screenshots/edgbaston_auto_centre_63c339_maps.png",
+      "created_at": "2026-11-29 22:31:27"
+    },
+    {
+      "id": 1980,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Smart MOT & Service Centre Birmingham | Auto repair shop | Phone: +44 121 328 8302 | Address: Unit 2, 105 Adams St, Birmingham B7 4DE, United Kingdom | Rating: 4.8 (547 reviews) | Website: http://birmingham.smartmot.com/",
+      "created_at": "2026-11-29 22:31:22"
+    },
+    {
+      "id": 1979,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: A D H Automotive | Car repair and maintenance service | Phone: +44 121 753 5553 | Address: 65 Cheapside, Deritend, Birmingham B12 0PG, United Kingdom | Rating: 4.9 (92 reviews) | Website: http://www.adhautomotive.co.uk/",
+      "created_at": "2026-11-29 22:31:14"
+    },
+    {
+      "id": 1978,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Smallbone & Son Cars - UK Multi Award Winning Used Car Dealership EST 1929 | Used car dealer | Phone: +44 121 472 7139 | Address: 116 Raddlebarn Rd, Selly Oak, Birmingham B29 6HQ, United Kingdom | Rating: 4.9 (294 reviews) | Website: http://www.smallboneandson.co.uk/",
+      "created_at": "2026-11-29 22:31:09"
+    },
+    {
+      "id": 1977,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Sam Auto Centre | Auto repair shop | Phone: +44 121 440 3252 | Address: 292 Upper Balsall Heath Rd, Balsall Heath, Birmingham B12 9DR, United Kingdom | Rating: 4.9 (119 reviews) | Website: http://www.samautocentre.com/",
+      "created_at": "2026-11-29 22:31:00"
+    },
+    {
+      "id": 1976,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped 'Midland Motors The Garage' (blacklisted aggregator domain: www.facebook.com).",
+      "created_at": "2026-11-29 22:30:50"
+    },
+    {
+      "id": 1975,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: ST PAUL AUTO REPAIRS LTD | Auto body shop | Phone: +44 7853 800705 | Address: unit 3 St Paul's Rd, Balsall Heath, Birmingham B12 8NG, United Kingdom | Rating: 4.9 (169 reviews) | Website: https://stpaulautorepairs.co.uk/",
+      "created_at": "2026-11-29 22:30:43"
+    },
+    {
+      "id": 1974,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Auto Spot Birmingham Ltd | Car inspection station | Phone: +44 121 786 2277 | Address: Beaufort House, Bannerley Rd, Garrett's Green, Birmingham B33 0SL, United Kingdom | Rating: 4.8 (90 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-11-29 22:30:32"
+    },
+    {
+      "id": 1973,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Auto Spot Birmingham Ltd' -> Google Maps listing screenshot saved: screenshots/auto_spot_birmingham_ltd_4572e8_maps.png",
+      "created_at": "2026-11-29 22:30:32"
+    },
+    {
+      "id": 1972,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Heartlands Auto Centre Limited | Car inspection station | Phone: +44 121 786 2223 | Address: 314 Hob Moor Rd, Small Heath, Birmingham B10 9HJ, United Kingdom | Rating: 4.9 (338 reviews) | Website: http://heartlandsautocentre.co.uk/",
+      "created_at": "2026-11-29 22:30:26"
+    },
+    {
+      "id": 1971,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: B1 Autos Ltd | Auto body shop | Phone: +44 7792 960029 | Address: Unit 20 Florence St, Birmingham B1 1NX, United Kingdom | Rating: 4.8 (339 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-11-29 22:30:08"
+    },
+    {
+      "id": 1970,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'B1 Autos Ltd' -> Google Maps listing screenshot saved: screenshots/b1_autos_ltd_cbb9c0_maps.png",
+      "created_at": "2026-11-29 22:30:08"
+    },
+    {
+      "id": 1969,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Birmingham Auto Centre | Car inspection station | Phone: +44 121 449 4799 | Address: 1B Brighton Rd, Balsall Heath, Birmingham B12 8PU, United Kingdom | Rating: 4.4 (253 reviews) | Website: https://www.birminghamautocentre.co.uk/",
+      "created_at": "2026-11-29 22:30:03"
+    },
+    {
+      "id": 1968,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: J C Motors | Auto repair shop | Phone: +44 121 359 8999 | Address: 257 Great Lister St, Birmingham B7 4DB, United Kingdom | Rating: 4.8 (144 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-11-29 22:29:48"
+    },
+    {
+      "id": 1967,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'J C Motors' -> Google Maps listing screenshot saved: screenshots/j_c_motors_d78928_maps.png",
+      "created_at": "2026-11-29 22:29:48"
+    },
+    {
+      "id": 1966,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: M-Brothers Automotive Ltd | Auto repair shop | Phone: +44 121 753 0671 | Address: 4 Henley St, Birmingham B11 1JA, United Kingdom | Rating: 4.7 (245 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-11-29 22:29:43"
+    },
+    {
+      "id": 1965,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'M-Brothers Automotive Ltd' -> Google Maps listing screenshot saved: screenshots/m_brothers_automotive_ltd_393751_maps.png",
+      "created_at": "2026-11-29 22:29:43"
+    },
+    {
+      "id": 1964,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Sakis Auto Centre | Car repair and maintenance service | Phone: +44 121 773 7786 | Address: Unit 2, Cole River Park, 285 Warwick Rd, Tyseley, Birmingham B11 2QX, United Kingdom | Rating: 4.8 (2327 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-11-29 22:29:38"
+    },
+    {
+      "id": 1963,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Sakis Auto Centre' -> Google Maps listing screenshot saved: screenshots/sakis_auto_centre_c97713_maps.png",
+      "created_at": "2026-11-29 22:29:38"
+    },
+    {
+      "id": 1962,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Individual Specialist Cars Birmingham | Car repair and maintenance service | Phone: +44 121 236 2394 | Address: 43-59 Western Rd, Birmingham B18 7QD, United Kingdom | Rating: 4.7 (361 reviews) | Website: http://www.individualsc.co.uk/",
+      "created_at": "2026-11-29 22:29:33"
+    },
+    {
+      "id": 1961,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 50 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-11-29 22:29:27"
+    },
+    {
+      "id": 1960,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Auto Repair & Dealerships in Birmingham, UK' (target 14 new leads)",
+      "created_at": "2026-11-29 22:28:34"
+    },
+    {
+      "id": 1959,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #14: 'Auto Repair & Dealerships' in 'Birmingham, UK' (Batch Goal: 9 leads).",
+      "created_at": "2026-11-29 22:28:34"
+    },
+    {
+      "id": 1958,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Nicky Oliver Hairdressing' at info@nickyoliver.com",
+      "created_at": "2026-11-29 22:28:34"
+    },
+    {
+      "id": 1957,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@nickyoliver.com",
+      "created_at": "2026-11-29 22:28:34"
+    },
+    {
+      "id": 1956,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Dalton Salon' at hello@daltonstreetsalon.com",
+      "created_at": "2026-11-29 22:28:32"
+    },
+    {
+      "id": 1955,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@daltonstreetsalon.com",
+      "created_at": "2026-11-29 22:28:32"
+    },
+    {
+      "id": 1954,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Melissa Timperley Hair Salon' at appointments@melissa-salons.com",
+      "created_at": "2026-11-29 22:28:31"
+    },
+    {
+      "id": 1953,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to appointments@melissa-salons.com",
+      "created_at": "2026-11-29 22:28:31"
+    },
+    {
+      "id": 1952,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 9/60 emails sent.",
+      "created_at": "2026-11-29 22:27:58"
+    },
+    {
       "id": 1951,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -14841,534 +15963,16 @@
       "module": "AUDITOR",
       "message": "Auditing 'Maison Grinder - Hôtel boutique Montréal' (https://maisongrinder.com/) & capturing screenshots...",
       "created_at": "2026-11-29 13:01:27"
-    },
-    {
-      "id": 1925,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 4/9] Contacted 'Auberge du Vieux-Port par Gray Collection' via WhatsApp/Phone at (888) 660-7678",
-      "created_at": "2026-11-29 13:01:03"
-    },
-    {
-      "id": 1924,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (888) 660-7678 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-29 13:01:03"
-    },
-    {
-      "id": 1923,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Auberge du Vieux-Port par Gray Collection' -> Priority: HIGH (Score: 38/100)",
-      "created_at": "2026-11-29 13:01:03"
-    },
-    {
-      "id": 1922,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Auberge du Vieux-Port par Gray Collection' -> Desktop: screenshots/lead_248_auberge_du_vieux_port_par_gray_collection_desktop.png | Mobile: screenshots/lead_248_auberge_du_vieux_port_par_gray_collection_mobile.png",
-      "created_at": "2026-11-29 13:01:02"
-    },
-    {
-      "id": 1921,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Auberge du Vieux-Port par Gray Collection' (https://aubergeduvieuxport.com/?utm_source=gmb&utm_medium=organic) & capturing screenshots...",
-      "created_at": "2026-11-29 13:00:56"
-    },
-    {
-      "id": 1920,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 3/9] Contacted 'Hôtel Épik Montréal' via WhatsApp/Phone at +1 514-842-2634",
-      "created_at": "2026-11-29 13:00:39"
-    },
-    {
-      "id": 1919,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 514-842-2634 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-29 13:00:39"
-    },
-    {
-      "id": 1918,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Hôtel Épik Montréal' -> Priority: HIGH (Score: 63/100)",
-      "created_at": "2026-11-29 13:00:39"
-    },
-    {
-      "id": 1917,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Hôtel Épik Montréal' -> Desktop: screenshots/lead_247_h_tel_pik_montr_al_desktop.png | Mobile: screenshots/lead_247_h_tel_pik_montr_al_mobile.png",
-      "created_at": "2026-11-29 13:00:39"
-    },
-    {
-      "id": 1916,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Hôtel Épik Montréal' (http://www.epikmontreal.com/) & capturing screenshots...",
-      "created_at": "2026-11-29 13:00:31"
-    },
-    {
-      "id": 1915,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/9] Contacted 'Embassy Suites by Hilton Montreal' via WhatsApp/Phone at +1 514-288-8886",
-      "created_at": "2026-11-29 13:00:11"
-    },
-    {
-      "id": 1914,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 514-288-8886 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-29 13:00:11"
-    },
-    {
-      "id": 1913,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Embassy Suites by Hilton Montreal' -> Priority: HIGH (Score: 58/100)",
-      "created_at": "2026-11-29 13:00:11"
-    },
-    {
-      "id": 1912,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Embassy Suites by Hilton Montreal' -> Desktop: screenshots/lead_246_embassy_suites_by_hilton_montreal_desktop.png | Mobile: screenshots/lead_246_embassy_suites_by_hilton_montreal_mobile.png",
-      "created_at": "2026-11-29 13:00:11"
-    },
-    {
-      "id": 1911,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Embassy Suites by Hilton Montreal' (https://www.hilton.com/en/hotels/yuldnes-embassy-suites-montreal/?SEO_id=GMB-AMER-ES-YULDNES) & capturing screenshots...",
-      "created_at": "2026-11-29 13:00:03"
-    },
-    {
-      "id": 1910,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 1/9] Contacted 'The Ritz-Carlton, Montreal' via WhatsApp/Phone at +1 514-842-4212",
-      "created_at": "2026-11-29 12:59:33"
-    },
-    {
-      "id": 1909,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 514-842-4212 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-29 12:59:33"
-    },
-    {
-      "id": 1908,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'The Ritz-Carlton, Montreal' -> Priority: MEDIUM (Score: 88/100)",
-      "created_at": "2026-11-29 12:59:33"
-    },
-    {
-      "id": 1907,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Ritz-Carlton, Montreal' -> Desktop: screenshots/lead_245_the_ritz_carlton_montreal_desktop.png | Mobile: screenshots/lead_245_the_ritz_carlton_montreal_mobile.png",
-      "created_at": "2026-11-29 12:59:33"
-    },
-    {
-      "id": 1906,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Ritz-Carlton, Montreal' (https://www.ritzcarlton.com/en/hotels/yulrm-the-ritz-carlton-montreal/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0) & capturing screenshots...",
-      "created_at": "2026-11-29 12:59:20"
-    },
-    {
-      "id": 1905,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Boutique Hotels & Restaurants' in 'Montreal, QC, Canada': Saved 9 new unique leads to database.",
-      "created_at": "2026-11-29 12:59:20"
-    },
-    {
-      "id": 1904,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 14 new real businesses.",
-      "created_at": "2026-11-29 12:59:20"
-    },
-    {
-      "id": 1903,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Hôtel Gault | Boutique Hotels & Restaurants | Phone: +1 514-904-1616 | Address: 449 Rue Sainte-Hélène, Montréal, QC H2Y 2K9, Canada | Rating: 4.6 (582 reviews) | Website: http://www.hotelgault.com/",
-      "created_at": "2026-11-29 12:59:20"
-    },
-    {
-      "id": 1902,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Hotel Place d'Armes | Boutique Hotels & Restaurants | Phone: +1 514-842-1887 | Address: 55 Rue Saint-Jacques, Montréal, QC H2Y 1K9, Canada | Rating: 4.5 (1370 reviews) | Website: http://www.hotelplacedarmes.com/?utm_source=gmb&utm_medium=organic",
-      "created_at": "2026-11-29 12:59:13"
-    },
-    {
-      "id": 1901,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Le Petit Hotel Notre Dame | Boutique Hotels & Restaurants | Phone: +1 514-399-3411 | Address: 39 R. Notre Dame O, Montréal, QC H2Y 1S5, Canada | Rating: 4.9 (139 reviews) | Website: https://le-petit-hotel.com/notre-dame/",
-      "created_at": "2026-11-29 12:59:06"
-    },
-    {
-      "id": 1900,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Le Mount Stephen | Boutique Hotels & Restaurants | Phone: +1 514-313-1000 | Address: 1440 Rue Drummond, Montréal, QC H3G 1V9, Canada | Rating: 4.6 (934 reviews) | Website: https://www.lemountstephen.com/",
-      "created_at": "2026-11-29 12:59:00"
-    },
-    {
-      "id": 1899,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Warwick Le Crystal | Boutique Hotels & Restaurants | Phone: +1 514-657-8111 | Address: 1100 Rue de la Montagne, Montréal, QC H3G 0A1, Canada | Rating: 4.5 (1445 reviews) | Website: https://www.warwickhotels.com/warwick-le-crystal-montreal",
-      "created_at": "2026-11-29 12:58:54"
-    },
-    {
-      "id": 1898,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Hôtel Le Germain Montréal | Boutique Hotels & Restaurants | Phone: +1 514-849-2050 | Address: 2050 Rue Mansfield, Montréal, QC H3A 1Y9, Canada | Rating: 4.7 (933 reviews) | Website: https://www.germainhotels.com/fr/hotel-le-germain/montreal",
-      "created_at": "2026-11-29 12:58:47"
-    },
-    {
-      "id": 1897,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Hôtel Bonaparte | Boutique Hotels & Restaurants | Phone: +1 514-844-1448 | Address: 447 R. Saint-François-Xavier, Montréal, QC H2Y 2T1, Canada | Rating: 4.6 (489 reviews) | Website: http://www.bonaparte.com/",
-      "created_at": "2026-11-29 12:58:35"
-    },
-    {
-      "id": 1896,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Le Saint-Sulpice Hotel Montreal | Boutique Hotels & Restaurants | Phone: +1 514-288-1000 | Address: 414 Rue Saint-Sulpice, Montréal, QC H2Y 2V5, Canada | Rating: 4.5 (1163 reviews) | Website: https://hotelsaintsulpice.com/fr?utm_source=google-local&utm_medium=organic&utm_campaign=gmb&utm_content=website&utm_term=saintsulpice",
-      "created_at": "2026-11-29 12:58:08"
-    },
-    {
-      "id": 1895,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Hotel Nelligan | Boutique Hotels & Restaurants | Phone: +1 514-788-2040 | Address: 106 Rue St-Paul Ouest, Montréal, QC H2Y 1Z3, Canada | Rating: 4.5 (1503 reviews) | Website: https://hotelnelligan.com/fr/nelligan-reouverture/?utm_source=gmb&utm_medium=organic",
-      "created_at": "2026-11-29 12:58:01"
-    },
-    {
-      "id": 1894,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Maison Grinder - Hôtel boutique Montréal | Boutique Hotels & Restaurants | Phone: +1 514-533-0124 | Address: 1730 R. Notre Dame O, Montréal, QC H3J 1M3, Canada | Rating: 4.7 (78 reviews) | Website: https://maisongrinder.com/",
-      "created_at": "2026-11-29 12:57:54"
-    },
-    {
-      "id": 1893,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Auberge du Vieux-Port par Gray Collection | Boutique Hotels & Restaurants | Phone: (888) 660-7678 | Address: 97 Rue de la Commune E, Montréal, QC H2Y 1J1, Canada | Rating: 4.6 (695 reviews) | Website: https://aubergeduvieuxport.com/?utm_source=gmb&utm_medium=organic",
-      "created_at": "2026-11-29 12:57:44"
-    },
-    {
-      "id": 1892,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Hôtel Épik Montréal | Boutique Hotels & Restaurants | Phone: +1 514-842-2634 | Address: 171 Rue St-Paul Ouest, Montréal, QC H2Y 1Z5, Canada | Rating: 4.7 (254 reviews) | Website: http://www.epikmontreal.com/",
-      "created_at": "2026-11-29 12:57:39"
-    },
-    {
-      "id": 1891,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Embassy Suites by Hilton Montreal | Boutique Hotels & Restaurants | Phone: +1 514-288-8886 | Address: 208 Rue Saint-Antoine O, Montréal, QC H2Y 0A6, Canada | Rating: 4.1 (2607 reviews) | Website: https://www.hilton.com/en/hotels/yuldnes-embassy-suites-montreal/?SEO_id=GMB-AMER-ES-YULDNES",
-      "created_at": "2026-11-29 12:57:31"
-    },
-    {
-      "id": 1890,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: The Ritz-Carlton, Montreal | Boutique Hotels & Restaurants | Phone: +1 514-842-4212 | Address: 1228 Sherbrooke St W, Montreal, Quebec H3G 1W9, Canada | Rating: 4.6 (2651 reviews) | Website: https://www.ritzcarlton.com/en/hotels/yulrm-the-ritz-carlton-montreal/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
-      "created_at": "2026-11-29 12:57:24"
-    },
-    {
-      "id": 1889,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 42 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-11-29 12:57:17"
-    },
-    {
-      "id": 1888,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Boutique Hotels & Restaurants in Montreal, QC, Canada' (target 14 new leads)",
-      "created_at": "2026-11-29 12:56:25"
-    },
-    {
-      "id": 1887,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #13: 'Boutique Hotels & Restaurants' in 'Montreal, QC, Canada' (Batch Goal: 9 leads).",
-      "created_at": "2026-11-29 12:56:25"
-    },
-    {
-      "id": 1886,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'EBONI & IVORY' at info@eihairextensions.co.uk",
-      "created_at": "2026-11-29 12:56:25"
-    },
-    {
-      "id": 1885,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@eihairextensions.co.uk",
-      "created_at": "2026-11-29 12:56:25"
-    },
-    {
-      "id": 1884,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'News Cafe' at hello@newscafesouthbeach.com",
-      "created_at": "2026-11-29 12:56:24"
-    },
-    {
-      "id": 1883,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@newscafesouthbeach.com",
-      "created_at": "2026-11-29 12:56:24"
-    },
-    {
-      "id": 1882,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'JOEY King St' at accessibility@joeyrestaurants.com",
-      "created_at": "2026-11-29 12:56:22"
-    },
-    {
-      "id": 1881,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to accessibility@joeyrestaurants.com",
-      "created_at": "2026-11-29 12:56:22"
-    },
-    {
-      "id": 1880,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-11-29 12:56:15"
-    },
-    {
-      "id": 1879,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Roofing & Construction Contractors' in 'Dallas, TX, USA'. Dispatched 9 outreach messages. Daily emails: 26/60.",
-      "created_at": "2026-11-28 22:30:59"
-    },
-    {
-      "id": 1878,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 9/9] Contacted 'Qualis Roofing & Construction' via WhatsApp/Phone at (972) 200-4001",
-      "created_at": "2026-11-28 22:30:33"
-    },
-    {
-      "id": 1877,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (972) 200-4001 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-28 22:30:33"
-    },
-    {
-      "id": 1876,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Qualis Roofing & Construction' -> Priority: MEDIUM (Score: 68/100)",
-      "created_at": "2026-11-28 22:30:33"
-    },
-    {
-      "id": 1875,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Qualis Roofing & Construction' -> Desktop: screenshots/lead_244_qualis_roofing_construction_desktop.png | Mobile: screenshots/lead_244_qualis_roofing_construction_mobile.png",
-      "created_at": "2026-11-28 22:30:33"
-    },
-    {
-      "id": 1874,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Qualis Roofing & Construction' (https://qualisgc.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp-dallas) & capturing screenshots...",
-      "created_at": "2026-11-28 22:30:24"
-    },
-    {
-      "id": 1873,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 8/9] Contacted 'Alpine Roofing Construction' via WhatsApp/Phone at (214) 528-9897",
-      "created_at": "2026-11-28 22:30:04"
-    },
-    {
-      "id": 1872,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (214) 528-9897 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-28 22:30:04"
-    },
-    {
-      "id": 1871,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Alpine Roofing Construction' -> Priority: MEDIUM (Score: 88/100)",
-      "created_at": "2026-11-28 22:30:04"
-    },
-    {
-      "id": 1870,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Alpine Roofing Construction' -> Desktop: screenshots/lead_243_alpine_roofing_construction_desktop.png | Mobile: screenshots/lead_243_alpine_roofing_construction_mobile.png",
-      "created_at": "2026-11-28 22:30:04"
-    },
-    {
-      "id": 1869,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Alpine Roofing Construction' (https://alpineroofingconstruction.com/?utm_source=google-business&utm_medium=organic) & capturing screenshots...",
-      "created_at": "2026-11-28 22:29:56"
-    },
-    {
-      "id": 1868,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Lone Star Roofing & General Contractors' at mariom@lonestarroofinggc.com",
-      "created_at": "2026-11-28 22:29:33"
-    },
-    {
-      "id": 1867,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to mariom@lonestarroofinggc.com",
-      "created_at": "2026-11-28 22:29:33"
-    },
-    {
-      "id": 1866,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Lone Star Roofing & General Contractors' -> Priority: HIGH (Score: 53/100)",
-      "created_at": "2026-11-28 22:29:32"
-    },
-    {
-      "id": 1865,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Lone Star Roofing & General Contractors' -> Desktop: screenshots/lead_242_lone_star_roofing_general_contractors_desktop.png | Mobile: screenshots/lead_242_lone_star_roofing_general_contractors_mobile.png",
-      "created_at": "2026-11-28 22:29:32"
-    },
-    {
-      "id": 1864,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Lone Star Roofing & General Contractors' (http://lonestarroofinggc.com/) & capturing screenshots...",
-      "created_at": "2026-11-28 22:29:25"
-    },
-    {
-      "id": 1863,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'United Roofing & General Contractors' at info@unitedroofers.co",
-      "created_at": "2026-11-28 22:28:59"
-    },
-    {
-      "id": 1862,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@unitedroofers.co",
-      "created_at": "2026-11-28 22:28:59"
-    },
-    {
-      "id": 1861,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'United Roofing & General Contractors' -> Priority: HIGH (Score: 43/100)",
-      "created_at": "2026-11-28 22:28:58"
-    },
-    {
-      "id": 1860,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'United Roofing & General Contractors' -> Desktop: screenshots/lead_241_united_roofing_general_contractors_desktop.png | Mobile: screenshots/lead_241_united_roofing_general_contractors_mobile.png",
-      "created_at": "2026-11-28 22:28:58"
-    },
-    {
-      "id": 1859,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'United Roofing & General Contractors' (http://unitedroofers.co/) & capturing screenshots...",
-      "created_at": "2026-11-28 22:28:50"
-    },
-    {
-      "id": 1858,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'DTX Construction' at josh@dtxconstruction.net",
-      "created_at": "2026-11-28 22:28:32"
-    },
-    {
-      "id": 1857,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to josh@dtxconstruction.net",
-      "created_at": "2026-11-28 22:28:32"
-    },
-    {
-      "id": 1856,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'DTX Construction' -> Priority: MEDIUM (Score: 73/100)",
-      "created_at": "2026-11-28 22:28:31"
-    },
-    {
-      "id": 1855,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'DTX Construction' -> Desktop: screenshots/lead_240_dtx_construction_desktop.png | Mobile: screenshots/lead_240_dtx_construction_mobile.png",
-      "created_at": "2026-11-28 22:28:31"
-    },
-    {
-      "id": 1854,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'DTX Construction' (http://www.dtxroofing.com/) & capturing screenshots...",
-      "created_at": "2026-11-28 22:28:24"
-    },
-    {
-      "id": 1853,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'A1 Roofing & Construction' at james@a1roofingconstruction.com",
-      "created_at": "2026-11-28 22:27:50"
-    },
-    {
-      "id": 1852,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to james@a1roofingconstruction.com",
-      "created_at": "2026-11-28 22:27:50"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 13,
-    "current_city": "Montreal, QC, Canada",
-    "current_category": "Boutique Hotels & Restaurants",
-    "total_cycles_completed": 13,
-    "last_run_at": "2026-11-29 13:04:18",
+    "rotation_index": 14,
+    "current_city": "Birmingham, UK",
+    "current_category": "Auto Repair & Dealerships",
+    "total_cycles_completed": 14,
+    "last_run_at": "2026-11-29 22:35:51",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
