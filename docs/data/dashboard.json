@@ -1,20 +1,20 @@
 {
   "stats": {
-    "date": "2026-11-29",
-    "current_dow": 0,
-    "total_leads": 254,
-    "today_leads": 18,
-    "high_priority": 87,
+    "date": "2026-11-30",
+    "current_dow": 1,
+    "total_leads": 263,
+    "today_leads": 9,
+    "high_priority": 89,
     "hot_leads": 1,
-    "emails_today": 19,
+    "emails_today": 15,
     "daily_email_limit": 60,
-    "whatsapps_today": 11,
+    "whatsapps_today": 0,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 4,
     "leads_dow": {
       "0": 45,
-      "1": 35,
+      "1": 44,
       "2": 59,
       "3": 40,
       "4": 16,
@@ -23,29 +23,29 @@
     },
     "outreach_dow": {
       "0": 69,
-      "1": 33,
+      "1": 48,
       "2": 28,
       "3": 40,
       "4": 28,
       "5": 42,
       "6": 53
     },
-    "lead_growth": "+40.6%",
-    "outreach_growth": "+30.2%",
+    "lead_growth": "-2.2%",
+    "outreach_growth": "-30.4%",
     "filter_counts": {
-      "all": 254,
-      "high_priority": 87,
+      "all": 263,
+      "high_priority": 89,
       "hot": 1,
-      "email_sent": 122,
+      "email_sent": 131,
       "wa_sent": 82,
-      "high_score": 97
+      "high_score": 100
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Birmingham, UK",
-      "category": "Auto Repair & Dealerships",
+      "location": "Houston, TX, USA",
+      "category": "Accounting & Financial Services",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -111,6 +111,591 @@
         "issues_found": [
           "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "Slow website response time (5326 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 271,
+      "business_name": "Chery Finn CPAs",
+      "category": "Certified public accountant",
+      "location": "Houston, TX, USA",
+      "phone": "(713) 520-0010",
+      "email": "info@cheryfinncpas.com",
+      "website": "https://cheryfinncpas.com/",
+      "place_url": "https://www.google.com/maps/place/Chery+Finn+CPAs/data=!4m7!3m6!1s0x8640c6fe63caf491:0x414b8f1dc7c459ee!8m2!3d29.8230681!4d-95.4713561!16s%2Fg%2F1tdyg01_!19sChIJkfTKY_7GQIYR7lnExx2PS0E",
+      "address": "11500 Northwest Fwy Ste 100, Houston, TX 77092",
+      "rating": 4.8,
+      "reviews_count": 186,
+      "reviews_snippet": "I've had a few meetings with Vlad, and he has always been very open and enjoyable to be around. He's very knowledgeable and has a drive to be the best he can be for his clients.",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 994, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Houston CPA Firm for Tax, Accounting & IRS Help | Chery Finn CPAs\"}, \"screenshot_url\": \"/screenshots/lead_271_chery_finn_cpas_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_271_chery_finn_cpas_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_271_chery_finn_cpas_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://cheryfinncpas.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on cheryfinncpas.com",
+      "draft_email_body": "Hi Chery Finn CPAs team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Chery Finn CPAs in Houston, TX, USA (4.8★ on Google!) and took a quick look at your website on mobile (cheryfinncpas.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Chery Finn CPAs's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Chery Finn CPAs team! 👋 Loved seeing your 4.8★ reviews in Houston, TX, USA. I just ran a quick mobile audit on cheryfinncpas.com and spotted 2 simple fixes (no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-30 14:56:00",
+      "updated_at": "2026-11-30 15:01:07",
+      "screenshot_desktop": "/screenshots/lead_271_chery_finn_cpas_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_271_chery_finn_cpas_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 994,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Houston CPA Firm for Tax, Accounting & IRS Help | Chery Finn CPAs"
+        },
+        "screenshot_url": "/screenshots/lead_271_chery_finn_cpas_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_271_chery_finn_cpas_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_271_chery_finn_cpas_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://cheryfinncpas.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 270,
+      "business_name": "AKIF CPA",
+      "category": "Certified public accountant",
+      "location": "Houston, TX, USA",
+      "phone": "(713) 451-9700",
+      "email": "phil@philhogan.com",
+      "website": "https://akifcpa.com/",
+      "place_url": "https://www.google.com/maps/place/AKIF+CPA/data=!4m7!3m6!1s0x8640c10667016877:0xe9664033404421cc!8m2!3d29.7280727!4d-95.4442186!16s%2Fg%2F11bw472sr5!19sChIJd2gBZwbBQIYRzCFEQDNAZuk",
+      "address": "4151 SW Freeway Service Rd #630, Houston, TX 77027",
+      "rating": 4.9,
+      "reviews_count": 254,
+      "reviews_snippet": "I highly recommend Waqar for his professionalism, patience, and attention to detail. After my previous CPA was unable to complete my tax filing by the original deadline, I had to file an extension and find someone who could get everything …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 94, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Certified public accountant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"AKIF CPA - CPAs, CA and Advisors - Houston and Toronto\"}, \"screenshot_url\": \"/screenshots/lead_270_akif_cpa_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_270_akif_cpa_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_270_akif_cpa_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://akifcpa.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Certified public accountant, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Certified public accountant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on akifcpa.com",
+      "draft_email_body": "Hi AKIF CPA team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out AKIF CPA in Houston, TX, USA (4.9★ on Google!) and took a quick look at your website on mobile (akifcpa.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no direct commission-free online ordering or instant booking workflow found for certified public accountant, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how AKIF CPA's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi AKIF CPA team! 👋 Loved seeing your 4.9★ reviews in Houston, TX, USA. I just ran a quick mobile audit on akifcpa.com and spotted 2 simple fixes (no direct commission-free online ordering or instant booking workflow found for certified public accountant) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-30 14:56:00",
+      "updated_at": "2026-11-30 15:00:31",
+      "screenshot_desktop": "/screenshots/lead_270_akif_cpa_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_270_akif_cpa_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 94,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Certified public accountant",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "AKIF CPA - CPAs, CA and Advisors - Houston and Toronto"
+        },
+        "screenshot_url": "/screenshots/lead_270_akif_cpa_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_270_akif_cpa_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_270_akif_cpa_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://akifcpa.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Certified public accountant, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Certified public accountant",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 269,
+      "business_name": "Heights Financial Services",
+      "category": "Tax preparation service",
+      "location": "Houston, TX, USA",
+      "phone": "(713) 868-8093",
+      "email": "info@heightsfinancialservices.com",
+      "website": "http://www.heightsfinancialservices.com/",
+      "place_url": "https://www.google.com/maps/place/Heights+Financial+Services/data=!4m7!3m6!1s0x8640c76effd519f7:0xeba52dcc000c7c05!8m2!3d29.811552!4d-95.4410993!16s%2Fg%2F1tl0xqsj!19sChIJ9xnV_27HQIYRBXwMAMwtpes",
+      "address": "2050 N Loop W #115, Houston, TX 77018",
+      "rating": 4.4,
+      "reviews_count": 28,
+      "reviews_snippet": "Justin handled all of my family’s tax preparation and made the whole process super simple and straightforward. I would recommend heights financial services to anybody looking for a tax professional to file their return!",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 53,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 53, \"load_time_ms\": 409, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Tax preparation service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Houston Tax & Bookkeeping | Heights Financial\"}, \"screenshot_url\": \"/screenshots/lead_269_heights_financial_services_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_269_heights_financial_services_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_269_heights_financial_services_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.heightsfinancialservices.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Tax preparation service.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Tax preparation service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on heightsfinancialservices.com",
+      "draft_email_body": "Hi Heights Financial Services team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Heights Financial Services in Houston, TX, USA (4.4★ on Google!) and took a quick look at your website on mobile (heightsfinancialservices.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Heights Financial Services's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Heights Financial Services team! 👋 Loved seeing your 4.4★ reviews in Houston, TX, USA. I just ran a quick mobile audit on heightsfinancialservices.com and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-30 14:56:00",
+      "updated_at": "2026-11-30 14:59:58",
+      "screenshot_desktop": "/screenshots/lead_269_heights_financial_services_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_269_heights_financial_services_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 53,
+          "load_time_ms": 409,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Tax preparation service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Houston Tax & Bookkeeping | Heights Financial"
+        },
+        "screenshot_url": "/screenshots/lead_269_heights_financial_services_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_269_heights_financial_services_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_269_heights_financial_services_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.heightsfinancialservices.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Tax preparation service.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Tax preparation service",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 268,
+      "business_name": "Howard CPA, LLC",
+      "category": "Certified public accountant",
+      "location": "Houston, TX, USA",
+      "phone": "(713) 258-5512",
+      "email": "contact@howardcpallc.com",
+      "website": "http://www.howardcpallc.com/",
+      "place_url": "https://www.google.com/maps/place/Howard+CPA,+LLC/data=!4m7!3m6!1s0x8640c11223fe2c31:0xe04f843da0af9a87!8m2!3d29.7621199!4d-95.4620901!16s%2Fg%2F11lltl6xt4!19sChIJMSz-IxLBQIYRh5qvoD2ET-A",
+      "address": "2 Riverway Dr Ste 1260, Houston, TX 77056",
+      "rating": 4.8,
+      "reviews_count": 106,
+      "reviews_snippet": "I called early at 8am to ask a question about deductions when filing taxes. The friendly office administrator went above and beyond to ensure my question was answered and I could not be more impressed with the level of support I received. I",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 58,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 58, \"load_time_ms\": 2616, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (2616 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Houston CPA, Tax and Accounting Services - Howard CPA, LLC\"}, \"screenshot_url\": \"/screenshots/lead_268_howard_cpa_llc_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_268_howard_cpa_llc_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_268_howard_cpa_llc_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.howardcpallc.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (2616 ms) causing 40%+ mobile visitors to bounce.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (2616 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on howardcpallc.com",
+      "draft_email_body": "Hi Howard CPA, LLC team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Howard CPA, LLC in Houston, TX, USA (4.8★ on Google!) and took a quick look at your website on mobile (howardcpallc.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Howard CPA, LLC's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Howard CPA, LLC team! 👋 Loved seeing your 4.8★ reviews in Houston, TX, USA. I just ran a quick mobile audit on howardcpallc.com and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-30 14:56:00",
+      "updated_at": "2026-11-30 14:59:18",
+      "screenshot_desktop": "/screenshots/lead_268_howard_cpa_llc_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_268_howard_cpa_llc_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 58,
+          "load_time_ms": 2616,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "Slow website response time (2616 ms) causing 40%+ mobile visitors to bounce",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Houston CPA, Tax and Accounting Services - Howard CPA, LLC"
+        },
+        "screenshot_url": "/screenshots/lead_268_howard_cpa_llc_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_268_howard_cpa_llc_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_268_howard_cpa_llc_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.howardcpallc.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (2616 ms) causing 40%+ mobile visitors to bounce.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "Slow website response time (2616 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 267,
+      "business_name": "A & E Financial Services LLC",
+      "category": "Tax preparation service",
+      "location": "Houston, TX, USA",
+      "phone": "(832) 831-3907",
+      "email": "contact@aefinancialservicesllc.com",
+      "website": "https://www.aefinancialservicesllc.com/",
+      "place_url": "https://www.google.com/maps/place/A+%26+E+Financial+Services+LLC/data=!4m7!3m6!1s0x8640c259eaa844c5:0xc4625c4ba03a03f8!8m2!3d29.7020091!4d-95.5176134!16s%2Fg%2F1263cslft!19sChIJxUSo6lnCQIYR-AM6oEtcYsQ",
+      "address": "Arena Theatre, 7324 Southwest Fwy Ste 2-201, Houston, TX 77074",
+      "rating": 5.0,
+      "reviews_count": 111,
+      "reviews_snippet": "⭐⭐⭐⭐⭐\n\nI have had an excellent experience with this tax planning service over the …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 373, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Tax preparation service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"A&E Financial Services\"}, \"screenshot_url\": \"/screenshots/lead_267_a_e_financial_services_llc_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_267_a_e_financial_services_llc_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_267_a_e_financial_services_llc_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.aefinancialservicesllc.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Tax preparation service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Tax preparation service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on aefinancialservicesllc.com",
+      "draft_email_body": "Hi A & E Financial Services LLC team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out A & E Financial Services LLC in Houston, TX, USA (5.0★ on Google!) and took a quick look at your website on mobile (aefinancialservicesllc.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no direct commission-free online ordering or instant booking workflow found for tax preparation service, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how A & E Financial Services LLC's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi A & E Financial Services LLC team! 👋 Loved seeing your 5.0★ reviews in Houston, TX, USA. I just ran a quick mobile audit on aefinancialservicesllc.com and spotted 2 simple fixes (no direct commission-free online ordering or instant booking workflow found for tax preparation service) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-30 14:56:00",
+      "updated_at": "2026-11-30 14:58:40",
+      "screenshot_desktop": "/screenshots/lead_267_a_e_financial_services_llc_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_267_a_e_financial_services_llc_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 373,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Tax preparation service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "A&E Financial Services"
+        },
+        "screenshot_url": "/screenshots/lead_267_a_e_financial_services_llc_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_267_a_e_financial_services_llc_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_267_a_e_financial_services_llc_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.aefinancialservicesllc.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Tax preparation service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Tax preparation service",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 266,
+      "business_name": "FM Financial Services LLC",
+      "category": "Accounting firm",
+      "location": "Houston, TX, USA",
+      "phone": "(832) 788-2777",
+      "email": "info@fmfinancialservicesllc.com",
+      "website": "https://www.fmfinancialservicesllc.com/",
+      "place_url": "https://www.google.com/maps/place/FM+Financial+Services+LLC/data=!4m7!3m6!1s0x8640e75348f00239:0x88833f55dbbfb1a1!8m2!3d29.622743!4d-95.6078279!16s%2Fg%2F11w7ghgq6t!19sChIJOQLwSFPnQIYRobG_21U_g4g",
+      "address": "77 Sugar Creek Center Blvd Ste 600, Sugar Land, TX 77478",
+      "rating": 5.0,
+      "reviews_count": 34,
+      "reviews_snippet": "We had an excellent experience working with FM Financial Services and Fazia. She assisted us with filing our 990 and was exceptional throughout the entire process. Fazia is professional, knowledgeable, responsive, and committed to meeting d",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 1029, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"CPA & Accounting Firm in Sugar Land, TX | FM Financial Services\"}, \"screenshot_url\": \"/screenshots/lead_266_fm_financial_services_llc_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_266_fm_financial_services_llc_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_266_fm_financial_services_llc_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.fmfinancialservicesllc.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on fmfinancialservicesllc.com",
+      "draft_email_body": "Hi FM Financial Services LLC team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out FM Financial Services LLC in Houston, TX, USA (5.0★ on Google!) and took a quick look at your website on mobile (fmfinancialservicesllc.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how FM Financial Services LLC's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi FM Financial Services LLC team! 👋 Loved seeing your 5.0★ reviews in Houston, TX, USA. I just ran a quick mobile audit on fmfinancialservicesllc.com and spotted 2 simple fixes (no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-30 14:56:00",
+      "updated_at": "2026-11-30 14:58:11",
+      "screenshot_desktop": "/screenshots/lead_266_fm_financial_services_llc_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_266_fm_financial_services_llc_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 1029,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "CPA & Accounting Firm in Sugar Land, TX | FM Financial Services"
+        },
+        "screenshot_url": "/screenshots/lead_266_fm_financial_services_llc_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_266_fm_financial_services_llc_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_266_fm_financial_services_llc_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.fmfinancialservicesllc.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 265,
+      "business_name": "Houston Skyline Financial CPA",
+      "category": "Certified public accountant",
+      "location": "Houston, TX, USA",
+      "phone": "(713) 897-1727",
+      "email": "info@skylinefinancialcpa.com",
+      "website": "https://skylinefinancialcpa.com/",
+      "place_url": "https://www.google.com/maps/place/Houston+Skyline+Financial+CPA/data=!4m7!3m6!1s0x66bc33afc9184701:0xe48929bdf6e04d10!8m2!3d29.7441751!4d-95.3891764!16s%2Fg%2F11w7l4nqv1!19sChIJAUcYya8zvGYREE3g9r0pieQ",
+      "address": "601 Westheimer Rd, Houston, TX 77006",
+      "rating": 4.9,
+      "reviews_count": 166,
+      "reviews_snippet": "Zahra initially made me feel comfortable discussing my personal and business tax concerns. However, after creating a requested portal, I heard nothing for over a week. After two unanswered calls, I finally reached her on my third attempt, …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 1150, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Certified public accountant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Houston CPA | Tax, Accounting & Bookkeeping | Skyline\"}, \"screenshot_url\": \"/screenshots/lead_265_houston_skyline_financial_cpa_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_265_houston_skyline_financial_cpa_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_265_houston_skyline_financial_cpa_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://skylinefinancialcpa.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Certified public accountant, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Certified public accountant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on skylinefinancialcpa.com",
+      "draft_email_body": "Hi Houston Skyline Financial CPA team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Houston Skyline Financial CPA in Houston, TX, USA (4.9★ on Google!) and took a quick look at your website on mobile (skylinefinancialcpa.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no direct commission-free online ordering or instant booking workflow found for certified public accountant, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Houston Skyline Financial CPA's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Houston Skyline Financial CPA team! 👋 Loved seeing your 4.9★ reviews in Houston, TX, USA. I just ran a quick mobile audit on skylinefinancialcpa.com and spotted 2 simple fixes (no direct commission-free online ordering or instant booking workflow found for certified public accountant) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-30 14:56:00",
+      "updated_at": "2026-11-30 14:57:31",
+      "screenshot_desktop": "/screenshots/lead_265_houston_skyline_financial_cpa_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_265_houston_skyline_financial_cpa_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 1150,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Certified public accountant",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Houston CPA | Tax, Accounting & Bookkeeping | Skyline"
+        },
+        "screenshot_url": "/screenshots/lead_265_houston_skyline_financial_cpa_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_265_houston_skyline_financial_cpa_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_265_houston_skyline_financial_cpa_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://skylinefinancialcpa.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Certified public accountant, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Certified public accountant",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 264,
+      "business_name": "Frexito Management and Consulting Group LLC",
+      "category": "Tax consultant",
+      "location": "Houston, TX, USA",
+      "phone": "(832) 677-6414",
+      "email": "ejemplo@misitio.com",
+      "website": "http://frexitax.com/",
+      "place_url": "https://www.google.com/maps/place/Frexito+Management+and+Consulting+Group+LLC/data=!4m7!3m6!1s0x8640be8d57ba0a0d:0x955230325f863100!8m2!3d29.739567!4d-95.330465!16s%2Fg%2F11b6jbzvfj!19sChIJDQq6V42-QIYRADGGXzIwUpU",
+      "address": "4607 Park Dr, Houston, TX 77023",
+      "rating": 5.0,
+      "reviews_count": 43,
+      "reviews_snippet": "They helped me with my IRS online account, my Social Security retirement account, and several other services. We are very happy with their assistance and look forward to continuing to work with them. Their support has been excellent, and we",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 360, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Tax preparation/Enrolled Agent/Trust/NON-PROFIT, COLLECTIOS AND MORE\"}, \"screenshot_url\": \"/screenshots/lead_264_frexito_management_and_consulting_group_llc_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_264_frexito_management_and_consulting_group_llc_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_264_frexito_management_and_consulting_group_llc_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://frexitax.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on frexitax.com",
+      "draft_email_body": "Hi Frexito Management and Consulting Group LLC team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Frexito Management and Consulting Group LLC in Houston, TX, USA (5.0★ on Google!) and took a quick look at your website on mobile (frexitax.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Frexito Management and Consulting Group LLC's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Frexito Management and Consulting Group LLC team! 👋 Loved seeing your 5.0★ reviews in Houston, TX, USA. I just ran a quick mobile audit on frexitax.com and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-30 14:56:00",
+      "updated_at": "2026-11-30 14:56:46",
+      "screenshot_desktop": "/screenshots/lead_264_frexito_management_and_consulting_group_llc_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_264_frexito_management_and_consulting_group_llc_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 360,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Tax preparation/Enrolled Agent/Trust/NON-PROFIT, COLLECTIOS AND MORE"
+        },
+        "screenshot_url": "/screenshots/lead_264_frexito_management_and_consulting_group_llc_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_264_frexito_management_and_consulting_group_llc_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_264_frexito_management_and_consulting_group_llc_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://frexitax.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 263,
+      "business_name": "BDO",
+      "category": "Accountant",
+      "location": "Houston, TX, USA",
+      "phone": "(713) 960-1706",
+      "email": "security@bdo.com",
+      "website": "https://www.bdo.com/locations/bdo-houston-office?utm_source=google&utm_medium=organic&utm_campaign=gmb_content=houston",
+      "place_url": "https://www.google.com/maps/place/BDO/data=!4m7!3m6!1s0x8640c0a8842607b9:0xeb10af032ab43995!8m2!3d29.760754!4d-95.397464!16s%2Fg%2F11b7gt326d!19sChIJuQcmhKjAQIYRlTm0KgOvEOs",
+      "address": "2929 Allen Pkwy 20th Floor, Houston, TX 77019",
+      "rating": 3.0,
+      "reviews_count": 2,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 661, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Accountant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"BDO Houston Office | Assurance, Tax and Advisory Services in Texas | BDO\"}, \"screenshot_url\": \"/screenshots/lead_263_bdo_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_263_bdo_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_263_bdo_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.bdo.com/locations/bdo-houston-office?utm_source=google&utm_medium=organic&utm_campaign=gmb_content=houston) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Accountant, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Accountant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on bdo.com",
+      "draft_email_body": "Hi BDO team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out BDO in Houston, TX, USA (3.0★ on Google!) and took a quick look at your website on mobile (bdo.com).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no direct commission-free online ordering or instant booking workflow found for accountant, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how BDO's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi BDO team! 👋 Loved seeing your 3.0★ reviews in Houston, TX, USA. I just ran a quick mobile audit on bdo.com and spotted 2 simple fixes (no direct commission-free online ordering or instant booking workflow found for accountant) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-11-30 14:56:00",
+      "updated_at": "2026-11-30 14:56:09",
+      "screenshot_desktop": "/screenshots/lead_263_bdo_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_263_bdo_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 661,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Accountant",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "BDO Houston Office | Assurance, Tax and Advisory Services in Texas | BDO"
+        },
+        "screenshot_url": "/screenshots/lead_263_bdo_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_263_bdo_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_263_bdo_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.bdo.com/locations/bdo-houston-office?utm_source=google&utm_medium=organic&utm_campaign=gmb_content=houston) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Accountant, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Accountant",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -14791,7 +15376,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:24",
-      "updated_at": "2026-11-28 12:41:31",
+      "updated_at": "2026-11-30 14:53:13",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -14855,7 +15440,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:06",
-      "updated_at": "2026-11-28 12:41:29",
+      "updated_at": "2026-11-30 14:53:12",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -15041,7 +15626,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:41:18",
-      "updated_at": "2026-11-28 12:41:27",
+      "updated_at": "2026-11-30 14:53:10",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -15265,6 +15850,524 @@
   ],
   "logs": [
     {
+      "id": 2099,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Accounting & Financial Services' in 'Houston, TX, USA'. Dispatched 9 outreach messages. Daily emails: 12/60.",
+      "created_at": "2026-11-30 15:01:36"
+    },
+    {
+      "id": 2098,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Chery Finn CPAs' at info@cheryfinncpas.com",
+      "created_at": "2026-11-30 15:01:07"
+    },
+    {
+      "id": 2097,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@cheryfinncpas.com",
+      "created_at": "2026-11-30 15:01:07"
+    },
+    {
+      "id": 2096,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Chery Finn CPAs' -> Priority: MEDIUM (Score: 88/100)",
+      "created_at": "2026-11-30 15:01:05"
+    },
+    {
+      "id": 2095,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Chery Finn CPAs' -> Desktop: screenshots/lead_271_chery_finn_cpas_desktop.png | Mobile: screenshots/lead_271_chery_finn_cpas_mobile.png",
+      "created_at": "2026-11-30 15:01:05"
+    },
+    {
+      "id": 2094,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Chery Finn CPAs' (https://cheryfinncpas.com/) & capturing screenshots...",
+      "created_at": "2026-11-30 15:00:56"
+    },
+    {
+      "id": 2093,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'AKIF CPA' at phil@philhogan.com",
+      "created_at": "2026-11-30 15:00:31"
+    },
+    {
+      "id": 2092,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to phil@philhogan.com",
+      "created_at": "2026-11-30 15:00:31"
+    },
+    {
+      "id": 2091,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'AKIF CPA' -> Priority: MEDIUM (Score: 68/100)",
+      "created_at": "2026-11-30 15:00:30"
+    },
+    {
+      "id": 2090,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'AKIF CPA' -> Desktop: screenshots/lead_270_akif_cpa_desktop.png | Mobile: screenshots/lead_270_akif_cpa_mobile.png",
+      "created_at": "2026-11-30 15:00:30"
+    },
+    {
+      "id": 2089,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'AKIF CPA' (https://akifcpa.com/) & capturing screenshots...",
+      "created_at": "2026-11-30 15:00:23"
+    },
+    {
+      "id": 2088,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Heights Financial Services' at info@heightsfinancialservices.com",
+      "created_at": "2026-11-30 14:59:58"
+    },
+    {
+      "id": 2087,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@heightsfinancialservices.com",
+      "created_at": "2026-11-30 14:59:58"
+    },
+    {
+      "id": 2086,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Heights Financial Services' -> Priority: HIGH (Score: 53/100)",
+      "created_at": "2026-11-30 14:59:57"
+    },
+    {
+      "id": 2085,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Heights Financial Services' -> Desktop: screenshots/lead_269_heights_financial_services_desktop.png | Mobile: screenshots/lead_269_heights_financial_services_mobile.png",
+      "created_at": "2026-11-30 14:59:57"
+    },
+    {
+      "id": 2084,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Heights Financial Services' (http://www.heightsfinancialservices.com/) & capturing screenshots...",
+      "created_at": "2026-11-30 14:59:50"
+    },
+    {
+      "id": 2083,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Howard CPA, LLC' at contact@howardcpallc.com",
+      "created_at": "2026-11-30 14:59:18"
+    },
+    {
+      "id": 2082,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to contact@howardcpallc.com",
+      "created_at": "2026-11-30 14:59:18"
+    },
+    {
+      "id": 2081,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Howard CPA, LLC' -> Priority: HIGH (Score: 58/100)",
+      "created_at": "2026-11-30 14:59:17"
+    },
+    {
+      "id": 2080,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Howard CPA, LLC' -> Desktop: screenshots/lead_268_howard_cpa_llc_desktop.png | Mobile: screenshots/lead_268_howard_cpa_llc_mobile.png",
+      "created_at": "2026-11-30 14:59:17"
+    },
+    {
+      "id": 2079,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Howard CPA, LLC' (http://www.howardcpallc.com/) & capturing screenshots...",
+      "created_at": "2026-11-30 14:59:07"
+    },
+    {
+      "id": 2078,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'A & E Financial Services LLC' at contact@aefinancialservicesllc.com",
+      "created_at": "2026-11-30 14:58:40"
+    },
+    {
+      "id": 2077,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to contact@aefinancialservicesllc.com",
+      "created_at": "2026-11-30 14:58:40"
+    },
+    {
+      "id": 2076,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'A & E Financial Services LLC' -> Priority: MEDIUM (Score: 68/100)",
+      "created_at": "2026-11-30 14:58:39"
+    },
+    {
+      "id": 2075,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'A & E Financial Services LLC' -> Desktop: screenshots/lead_267_a_e_financial_services_llc_desktop.png | Mobile: screenshots/lead_267_a_e_financial_services_llc_mobile.png",
+      "created_at": "2026-11-30 14:58:39"
+    },
+    {
+      "id": 2074,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Discovered website email for 'A & E Financial Services LLC': contact@aefinancialservicesllc.com",
+      "created_at": "2026-11-30 14:58:36"
+    },
+    {
+      "id": 2073,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'A & E Financial Services LLC' (https://www.aefinancialservicesllc.com/) & capturing screenshots...",
+      "created_at": "2026-11-30 14:58:32"
+    },
+    {
+      "id": 2072,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'FM Financial Services LLC' at info@fmfinancialservicesllc.com",
+      "created_at": "2026-11-30 14:58:11"
+    },
+    {
+      "id": 2071,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@fmfinancialservicesllc.com",
+      "created_at": "2026-11-30 14:58:11"
+    },
+    {
+      "id": 2070,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'FM Financial Services LLC' -> Priority: MEDIUM (Score: 88/100)",
+      "created_at": "2026-11-30 14:58:10"
+    },
+    {
+      "id": 2069,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'FM Financial Services LLC' -> Desktop: screenshots/lead_266_fm_financial_services_llc_desktop.png | Mobile: screenshots/lead_266_fm_financial_services_llc_mobile.png",
+      "created_at": "2026-11-30 14:58:10"
+    },
+    {
+      "id": 2068,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'FM Financial Services LLC' (https://www.fmfinancialservicesllc.com/) & capturing screenshots...",
+      "created_at": "2026-11-30 14:58:02"
+    },
+    {
+      "id": 2067,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Houston Skyline Financial CPA' at info@skylinefinancialcpa.com",
+      "created_at": "2026-11-30 14:57:31"
+    },
+    {
+      "id": 2066,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@skylinefinancialcpa.com",
+      "created_at": "2026-11-30 14:57:31"
+    },
+    {
+      "id": 2065,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Houston Skyline Financial CPA' -> Priority: MEDIUM (Score: 68/100)",
+      "created_at": "2026-11-30 14:57:29"
+    },
+    {
+      "id": 2064,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Houston Skyline Financial CPA' -> Desktop: screenshots/lead_265_houston_skyline_financial_cpa_desktop.png | Mobile: screenshots/lead_265_houston_skyline_financial_cpa_mobile.png",
+      "created_at": "2026-11-30 14:57:29"
+    },
+    {
+      "id": 2063,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Houston Skyline Financial CPA' (https://skylinefinancialcpa.com/) & capturing screenshots...",
+      "created_at": "2026-11-30 14:57:20"
+    },
+    {
+      "id": 2062,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Frexito Management and Consulting Group LLC' at ejemplo@misitio.com",
+      "created_at": "2026-11-30 14:56:46"
+    },
+    {
+      "id": 2061,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to ejemplo@misitio.com",
+      "created_at": "2026-11-30 14:56:46"
+    },
+    {
+      "id": 2060,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Frexito Management and Consulting Group LLC' -> Priority: MEDIUM (Score: 73/100)",
+      "created_at": "2026-11-30 14:56:45"
+    },
+    {
+      "id": 2059,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Frexito Management and Consulting Group LLC' -> Desktop: screenshots/lead_264_frexito_management_and_consulting_group_llc_desktop.png | Mobile: screenshots/lead_264_frexito_management_and_consulting_group_llc_mobile.png",
+      "created_at": "2026-11-30 14:56:45"
+    },
+    {
+      "id": 2058,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Frexito Management and Consulting Group LLC' (http://frexitax.com/) & capturing screenshots...",
+      "created_at": "2026-11-30 14:56:38"
+    },
+    {
+      "id": 2057,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'BDO' at security@bdo.com",
+      "created_at": "2026-11-30 14:56:09"
+    },
+    {
+      "id": 2056,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to security@bdo.com",
+      "created_at": "2026-11-30 14:56:09"
+    },
+    {
+      "id": 2055,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'BDO' -> Priority: MEDIUM (Score: 68/100)",
+      "created_at": "2026-11-30 14:56:08"
+    },
+    {
+      "id": 2054,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'BDO' -> Desktop: screenshots/lead_263_bdo_desktop.png | Mobile: screenshots/lead_263_bdo_mobile.png",
+      "created_at": "2026-11-30 14:56:08"
+    },
+    {
+      "id": 2053,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'BDO' (https://www.bdo.com/locations/bdo-houston-office?utm_source=google&utm_medium=organic&utm_campaign=gmb_content=houston) & capturing screenshots...",
+      "created_at": "2026-11-30 14:56:00"
+    },
+    {
+      "id": 2052,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Accounting & Financial Services' in 'Houston, TX, USA': Saved 9 new unique leads to database.",
+      "created_at": "2026-11-30 14:56:00"
+    },
+    {
+      "id": 2051,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 14 new real businesses.",
+      "created_at": "2026-11-30 14:56:00"
+    },
+    {
+      "id": 2050,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: UNIVERSAL FINANCIAL SOLUTIONS | Tax preparation service | Phone: (713) 909-5601 | Address: 9900 Westpark Dr Ste 267, Houston, TX 77063 | Rating: 5.0 (37 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-11-30 14:56:00"
+    },
+    {
+      "id": 2049,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'UNIVERSAL FINANCIAL SOLUTIONS' -> Google Maps listing screenshot saved: screenshots/universal_financial_solutions_0317e0_maps.png",
+      "created_at": "2026-11-30 14:56:00"
+    },
+    {
+      "id": 2048,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Sabo Accounting & Tax Services | Accountant | Phone: (713) 337-4111 | Address: 1117 Heights Blvd, Houston, TX 77008 | Rating: 4.4 (27 reviews) | Website: https://saboaccounting.com/",
+      "created_at": "2026-11-30 14:55:55"
+    },
+    {
+      "id": 2047,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Ledgerment - Full Service Accounting & Tax | Accounting firm | Phone: (281) 400-2912 | Address: 2000 Edwards St, Houston, TX 77007 | Rating: 5.0 (15 reviews) | Website: https://www.ledgerment.com/",
+      "created_at": "2026-11-30 14:55:47"
+    },
+    {
+      "id": 2046,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: TS CPA | Certified public accountant | Phone: (832) 304-9959 | Address: 2500 Wilcrest Dr Ste 500, Houston, TX 77042 | Rating: 5.0 (39 reviews) | Website: https://tscpatax.com/houston?utm_source=google&utm_medium=organic&utm_campaign=gbp-houston",
+      "created_at": "2026-11-30 14:55:39"
+    },
+    {
+      "id": 2045,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: La Tax & Accounting LLC | Certified public accountant | Phone: (832) 979-9999 | Address: 9999 Bellaire Blvd Ste 999, Houston, TX 77036 | Rating: 5.0 (145 reviews) | Website: http://www.la-cpa.com/",
+      "created_at": "2026-11-30 14:55:32"
+    },
+    {
+      "id": 2044,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Chery Finn CPAs | Certified public accountant | Phone: (713) 520-0010 | Address: 11500 Northwest Fwy Ste 100, Houston, TX 77092 | Rating: 4.8 (186 reviews) | Website: https://cheryfinncpas.com/",
+      "created_at": "2026-11-30 14:55:26"
+    },
+    {
+      "id": 2043,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: AKIF CPA | Certified public accountant | Phone: (713) 451-9700 | Address: 4151 SW Freeway Service Rd #630, Houston, TX 77027 | Rating: 4.9 (254 reviews) | Website: https://akifcpa.com/",
+      "created_at": "2026-11-30 14:55:15"
+    },
+    {
+      "id": 2042,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Heights Financial Services | Tax preparation service | Phone: (713) 868-8093 | Address: 2050 N Loop W #115, Houston, TX 77018 | Rating: 4.4 (28 reviews) | Website: http://www.heightsfinancialservices.com/",
+      "created_at": "2026-11-30 14:55:07"
+    },
+    {
+      "id": 2041,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Howard CPA, LLC | Certified public accountant | Phone: (713) 258-5512 | Address: 2 Riverway Dr Ste 1260, Houston, TX 77056 | Rating: 4.8 (106 reviews) | Website: http://www.howardcpallc.com/",
+      "created_at": "2026-11-30 14:55:01"
+    },
+    {
+      "id": 2040,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: A & E Financial Services LLC | Tax preparation service | Phone: (832) 831-3907 | Address: Arena Theatre, 7324 Southwest Fwy Ste 2-201, Houston, TX 77074 | Rating: 5.0 (111 reviews) | Website: https://www.aefinancialservicesllc.com/",
+      "created_at": "2026-11-30 14:54:52"
+    },
+    {
+      "id": 2039,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: FM Financial Services LLC | Accounting firm | Phone: (832) 788-2777 | Address: 77 Sugar Creek Center Blvd Ste 600, Sugar Land, TX 77478 | Rating: 5.0 (34 reviews) | Website: https://www.fmfinancialservicesllc.com/",
+      "created_at": "2026-11-30 14:54:46"
+    },
+    {
+      "id": 2038,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Houston Skyline Financial CPA | Certified public accountant | Phone: (713) 897-1727 | Address: 601 Westheimer Rd, Houston, TX 77006 | Rating: 4.9 (166 reviews) | Website: https://skylinefinancialcpa.com/",
+      "created_at": "2026-11-30 14:54:34"
+    },
+    {
+      "id": 2037,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Frexito Management and Consulting Group LLC | Tax consultant | Phone: (832) 677-6414 | Address: 4607 Park Dr, Houston, TX 77023 | Rating: 5.0 (43 reviews) | Website: http://frexitax.com/",
+      "created_at": "2026-11-30 14:54:20"
+    },
+    {
+      "id": 2036,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: BDO | Accountant | Phone: (713) 960-1706 | Address: 2929 Allen Pkwy 20th Floor, Houston, TX 77019 | Rating: 3.0 (2 reviews) | Website: https://www.bdo.com/locations/bdo-houston-office?utm_source=google&utm_medium=organic&utm_campaign=gmb_content=houston",
+      "created_at": "2026-11-30 14:54:12"
+    },
+    {
+      "id": 2035,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 42 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-11-30 14:54:05"
+    },
+    {
+      "id": 2034,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Accounting & Financial Services in Houston, TX, USA' (target 14 new leads)",
+      "created_at": "2026-11-30 14:53:13"
+    },
+    {
+      "id": 2033,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #15: 'Accounting & Financial Services' in 'Houston, TX, USA' (Batch Goal: 9 leads).",
+      "created_at": "2026-11-30 14:53:13"
+    },
+    {
+      "id": 2032,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Canoe' at donations@oliverbonacini.com",
+      "created_at": "2026-11-30 14:53:13"
+    },
+    {
+      "id": 2031,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to donations@oliverbonacini.com",
+      "created_at": "2026-11-30 14:53:13"
+    },
+    {
+      "id": 2030,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Antler Kitchen & Bar' at info@antlerkitchenbar.com",
+      "created_at": "2026-11-30 14:53:12"
+    },
+    {
+      "id": 2029,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@antlerkitchenbar.com",
+      "created_at": "2026-11-30 14:53:12"
+    },
+    {
+      "id": 2028,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Lal Chand Cafe' at redmoonbakeryfdk@gmail.com",
+      "created_at": "2026-11-30 14:53:10"
+    },
+    {
+      "id": 2027,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to redmoonbakeryfdk@gmail.com",
+      "created_at": "2026-11-30 14:53:10"
+    },
+    {
+      "id": 2026,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
+      "created_at": "2026-11-30 14:52:44"
+    },
+    {
       "id": 2025,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -15445,534 +16548,16 @@
       "module": "WHATSAPP",
       "message": "[SIMULATED WA] Prepared WhatsApp message for +44 121 359 8999 (Connect WhatsApp QR on Dashboard for live sending)",
       "created_at": "2026-11-29 22:32:50"
-    },
-    {
-      "id": 1999,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'J C Motors' -> Priority: HIGH_PRIORITY (Score: 15/100)",
-      "created_at": "2026-11-29 22:32:50"
-    },
-    {
-      "id": 1998,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'J C Motors' (NO WEBSITE) & capturing screenshots...",
-      "created_at": "2026-11-29 22:32:50"
-    },
-    {
-      "id": 1997,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 3/9] Contacted 'M-Brothers Automotive Ltd' via WhatsApp/Phone at +44 121 753 0671",
-      "created_at": "2026-11-29 22:32:22"
-    },
-    {
-      "id": 1996,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 121 753 0671 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-29 22:32:22"
-    },
-    {
-      "id": 1995,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'M-Brothers Automotive Ltd' -> Priority: HIGH_PRIORITY (Score: 15/100)",
-      "created_at": "2026-11-29 22:32:22"
-    },
-    {
-      "id": 1994,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'M-Brothers Automotive Ltd' (NO WEBSITE) & capturing screenshots...",
-      "created_at": "2026-11-29 22:32:22"
-    },
-    {
-      "id": 1993,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/9] Contacted 'Sakis Auto Centre' via WhatsApp/Phone at +44 121 773 7786",
-      "created_at": "2026-11-29 22:32:00"
-    },
-    {
-      "id": 1992,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 121 773 7786 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-29 22:32:00"
-    },
-    {
-      "id": 1991,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Sakis Auto Centre' -> Priority: HIGH_PRIORITY (Score: 15/100)",
-      "created_at": "2026-11-29 22:32:00"
-    },
-    {
-      "id": 1990,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Sakis Auto Centre' (NO WEBSITE) & capturing screenshots...",
-      "created_at": "2026-11-29 22:32:00"
-    },
-    {
-      "id": 1989,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Individual Specialist Cars Birmingham' at ferrari@individualgroup.co.uk",
-      "created_at": "2026-11-29 22:31:36"
-    },
-    {
-      "id": 1988,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to ferrari@individualgroup.co.uk",
-      "created_at": "2026-11-29 22:31:36"
-    },
-    {
-      "id": 1987,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Individual Specialist Cars Birmingham' -> Priority: HIGH (Score: 53/100)",
-      "created_at": "2026-11-29 22:31:34"
-    },
-    {
-      "id": 1986,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Individual Specialist Cars Birmingham' -> Desktop: screenshots/lead_254_individual_specialist_cars_birmingham_desktop.png | Mobile: screenshots/lead_254_individual_specialist_cars_birmingham_mobile.png",
-      "created_at": "2026-11-29 22:31:34"
-    },
-    {
-      "id": 1985,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Individual Specialist Cars Birmingham' (http://www.individualsc.co.uk/) & capturing screenshots...",
-      "created_at": "2026-11-29 22:31:27"
-    },
-    {
-      "id": 1984,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Auto Repair & Dealerships' in 'Birmingham, UK': Saved 9 new unique leads to database.",
-      "created_at": "2026-11-29 22:31:27"
-    },
-    {
-      "id": 1983,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 14 new real businesses.",
-      "created_at": "2026-11-29 22:31:27"
-    },
-    {
-      "id": 1982,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Edgbaston Auto Centre | Auto repair shop | Phone: +44 121 448 6050 | Address: Edgbaston Auto Centre, 36 Hallam St, Balsall Heath, Birmingham B12 9PR, United Kingdom | Rating: 4.5 (159 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-11-29 22:31:27"
-    },
-    {
-      "id": 1981,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Edgbaston Auto Centre' -> Google Maps listing screenshot saved: screenshots/edgbaston_auto_centre_63c339_maps.png",
-      "created_at": "2026-11-29 22:31:27"
-    },
-    {
-      "id": 1980,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Smart MOT & Service Centre Birmingham | Auto repair shop | Phone: +44 121 328 8302 | Address: Unit 2, 105 Adams St, Birmingham B7 4DE, United Kingdom | Rating: 4.8 (547 reviews) | Website: http://birmingham.smartmot.com/",
-      "created_at": "2026-11-29 22:31:22"
-    },
-    {
-      "id": 1979,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: A D H Automotive | Car repair and maintenance service | Phone: +44 121 753 5553 | Address: 65 Cheapside, Deritend, Birmingham B12 0PG, United Kingdom | Rating: 4.9 (92 reviews) | Website: http://www.adhautomotive.co.uk/",
-      "created_at": "2026-11-29 22:31:14"
-    },
-    {
-      "id": 1978,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Smallbone & Son Cars - UK Multi Award Winning Used Car Dealership EST 1929 | Used car dealer | Phone: +44 121 472 7139 | Address: 116 Raddlebarn Rd, Selly Oak, Birmingham B29 6HQ, United Kingdom | Rating: 4.9 (294 reviews) | Website: http://www.smallboneandson.co.uk/",
-      "created_at": "2026-11-29 22:31:09"
-    },
-    {
-      "id": 1977,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Sam Auto Centre | Auto repair shop | Phone: +44 121 440 3252 | Address: 292 Upper Balsall Heath Rd, Balsall Heath, Birmingham B12 9DR, United Kingdom | Rating: 4.9 (119 reviews) | Website: http://www.samautocentre.com/",
-      "created_at": "2026-11-29 22:31:00"
-    },
-    {
-      "id": 1976,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped 'Midland Motors The Garage' (blacklisted aggregator domain: www.facebook.com).",
-      "created_at": "2026-11-29 22:30:50"
-    },
-    {
-      "id": 1975,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: ST PAUL AUTO REPAIRS LTD | Auto body shop | Phone: +44 7853 800705 | Address: unit 3 St Paul's Rd, Balsall Heath, Birmingham B12 8NG, United Kingdom | Rating: 4.9 (169 reviews) | Website: https://stpaulautorepairs.co.uk/",
-      "created_at": "2026-11-29 22:30:43"
-    },
-    {
-      "id": 1974,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Auto Spot Birmingham Ltd | Car inspection station | Phone: +44 121 786 2277 | Address: Beaufort House, Bannerley Rd, Garrett's Green, Birmingham B33 0SL, United Kingdom | Rating: 4.8 (90 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-11-29 22:30:32"
-    },
-    {
-      "id": 1973,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Auto Spot Birmingham Ltd' -> Google Maps listing screenshot saved: screenshots/auto_spot_birmingham_ltd_4572e8_maps.png",
-      "created_at": "2026-11-29 22:30:32"
-    },
-    {
-      "id": 1972,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Heartlands Auto Centre Limited | Car inspection station | Phone: +44 121 786 2223 | Address: 314 Hob Moor Rd, Small Heath, Birmingham B10 9HJ, United Kingdom | Rating: 4.9 (338 reviews) | Website: http://heartlandsautocentre.co.uk/",
-      "created_at": "2026-11-29 22:30:26"
-    },
-    {
-      "id": 1971,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: B1 Autos Ltd | Auto body shop | Phone: +44 7792 960029 | Address: Unit 20 Florence St, Birmingham B1 1NX, United Kingdom | Rating: 4.8 (339 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-11-29 22:30:08"
-    },
-    {
-      "id": 1970,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'B1 Autos Ltd' -> Google Maps listing screenshot saved: screenshots/b1_autos_ltd_cbb9c0_maps.png",
-      "created_at": "2026-11-29 22:30:08"
-    },
-    {
-      "id": 1969,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Birmingham Auto Centre | Car inspection station | Phone: +44 121 449 4799 | Address: 1B Brighton Rd, Balsall Heath, Birmingham B12 8PU, United Kingdom | Rating: 4.4 (253 reviews) | Website: https://www.birminghamautocentre.co.uk/",
-      "created_at": "2026-11-29 22:30:03"
-    },
-    {
-      "id": 1968,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: J C Motors | Auto repair shop | Phone: +44 121 359 8999 | Address: 257 Great Lister St, Birmingham B7 4DB, United Kingdom | Rating: 4.8 (144 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-11-29 22:29:48"
-    },
-    {
-      "id": 1967,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'J C Motors' -> Google Maps listing screenshot saved: screenshots/j_c_motors_d78928_maps.png",
-      "created_at": "2026-11-29 22:29:48"
-    },
-    {
-      "id": 1966,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: M-Brothers Automotive Ltd | Auto repair shop | Phone: +44 121 753 0671 | Address: 4 Henley St, Birmingham B11 1JA, United Kingdom | Rating: 4.7 (245 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-11-29 22:29:43"
-    },
-    {
-      "id": 1965,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'M-Brothers Automotive Ltd' -> Google Maps listing screenshot saved: screenshots/m_brothers_automotive_ltd_393751_maps.png",
-      "created_at": "2026-11-29 22:29:43"
-    },
-    {
-      "id": 1964,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Sakis Auto Centre | Car repair and maintenance service | Phone: +44 121 773 7786 | Address: Unit 2, Cole River Park, 285 Warwick Rd, Tyseley, Birmingham B11 2QX, United Kingdom | Rating: 4.8 (2327 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-11-29 22:29:38"
-    },
-    {
-      "id": 1963,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Sakis Auto Centre' -> Google Maps listing screenshot saved: screenshots/sakis_auto_centre_c97713_maps.png",
-      "created_at": "2026-11-29 22:29:38"
-    },
-    {
-      "id": 1962,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Individual Specialist Cars Birmingham | Car repair and maintenance service | Phone: +44 121 236 2394 | Address: 43-59 Western Rd, Birmingham B18 7QD, United Kingdom | Rating: 4.7 (361 reviews) | Website: http://www.individualsc.co.uk/",
-      "created_at": "2026-11-29 22:29:33"
-    },
-    {
-      "id": 1961,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 50 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-11-29 22:29:27"
-    },
-    {
-      "id": 1960,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Auto Repair & Dealerships in Birmingham, UK' (target 14 new leads)",
-      "created_at": "2026-11-29 22:28:34"
-    },
-    {
-      "id": 1959,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #14: 'Auto Repair & Dealerships' in 'Birmingham, UK' (Batch Goal: 9 leads).",
-      "created_at": "2026-11-29 22:28:34"
-    },
-    {
-      "id": 1958,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Nicky Oliver Hairdressing' at info@nickyoliver.com",
-      "created_at": "2026-11-29 22:28:34"
-    },
-    {
-      "id": 1957,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@nickyoliver.com",
-      "created_at": "2026-11-29 22:28:34"
-    },
-    {
-      "id": 1956,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Dalton Salon' at hello@daltonstreetsalon.com",
-      "created_at": "2026-11-29 22:28:32"
-    },
-    {
-      "id": 1955,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@daltonstreetsalon.com",
-      "created_at": "2026-11-29 22:28:32"
-    },
-    {
-      "id": 1954,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Melissa Timperley Hair Salon' at appointments@melissa-salons.com",
-      "created_at": "2026-11-29 22:28:31"
-    },
-    {
-      "id": 1953,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to appointments@melissa-salons.com",
-      "created_at": "2026-11-29 22:28:31"
-    },
-    {
-      "id": 1952,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 9/60 emails sent.",
-      "created_at": "2026-11-29 22:27:58"
-    },
-    {
-      "id": 1951,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Boutique Hotels & Restaurants' in 'Montreal, QC, Canada'. Dispatched 9 outreach messages. Daily emails: 12/60.",
-      "created_at": "2026-11-29 13:04:18"
-    },
-    {
-      "id": 1950,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Hôtel Le Germain Montréal' at reservations.legermaincharlevoix@germainhotels.com",
-      "created_at": "2026-11-29 13:04:13"
-    },
-    {
-      "id": 1949,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to reservations.legermaincharlevoix@germainhotels.com",
-      "created_at": "2026-11-29 13:04:13"
-    },
-    {
-      "id": 1948,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Hôtel Le Germain Montréal' -> Priority: MEDIUM (Score: 88/100)",
-      "created_at": "2026-11-29 13:04:12"
-    },
-    {
-      "id": 1947,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Hôtel Le Germain Montréal' -> Desktop: screenshots/lead_253_h_tel_le_germain_montr_al_desktop.png | Mobile: screenshots/lead_253_h_tel_le_germain_montr_al_mobile.png",
-      "created_at": "2026-11-29 13:04:11"
-    },
-    {
-      "id": 1946,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Hôtel Le Germain Montréal' (https://www.germainhotels.com/fr/hotel-le-germain/montreal) & capturing screenshots...",
-      "created_at": "2026-11-29 13:04:05"
-    },
-    {
-      "id": 1945,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 8/9] Contacted 'Hôtel Bonaparte' via WhatsApp/Phone at +1 514-844-1448",
-      "created_at": "2026-11-29 13:03:39"
-    },
-    {
-      "id": 1944,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 514-844-1448 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-29 13:03:39"
-    },
-    {
-      "id": 1943,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Hôtel Bonaparte' -> Priority: HIGH (Score: 63/100)",
-      "created_at": "2026-11-29 13:03:39"
-    },
-    {
-      "id": 1942,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Hôtel Bonaparte' -> Desktop: screenshots/lead_252_h_tel_bonaparte_desktop.png | Mobile: screenshots/lead_252_h_tel_bonaparte_mobile.png",
-      "created_at": "2026-11-29 13:03:39"
-    },
-    {
-      "id": 1941,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Hôtel Bonaparte' (http://www.bonaparte.com/) & capturing screenshots...",
-      "created_at": "2026-11-29 13:03:09"
-    },
-    {
-      "id": 1940,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Le Saint-Sulpice Hotel Montreal' at frontdesk@lesaintsulpice.com",
-      "created_at": "2026-11-29 13:02:36"
-    },
-    {
-      "id": 1939,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to frontdesk@lesaintsulpice.com",
-      "created_at": "2026-11-29 13:02:36"
-    },
-    {
-      "id": 1938,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Le Saint-Sulpice Hotel Montreal' -> Priority: MEDIUM (Score: 68/100)",
-      "created_at": "2026-11-29 13:02:35"
-    },
-    {
-      "id": 1937,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Le Saint-Sulpice Hotel Montreal' -> Desktop: screenshots/lead_251_le_saint_sulpice_hotel_montreal_desktop.png | Mobile: screenshots/lead_251_le_saint_sulpice_hotel_montreal_mobile.png",
-      "created_at": "2026-11-29 13:02:35"
-    },
-    {
-      "id": 1936,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Le Saint-Sulpice Hotel Montreal' (https://hotelsaintsulpice.com/fr?utm_source=google-local&utm_medium=organic&utm_campaign=gmb&utm_content=website&utm_term=saintsulpice) & capturing screenshots...",
-      "created_at": "2026-11-29 13:02:28"
-    },
-    {
-      "id": 1935,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 6/9] Contacted 'Hotel Nelligan' via WhatsApp/Phone at +1 514-788-2040",
-      "created_at": "2026-11-29 13:01:56"
-    },
-    {
-      "id": 1934,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 514-788-2040 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-11-29 13:01:56"
-    },
-    {
-      "id": 1933,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Hotel Nelligan' -> Priority: HIGH (Score: 38/100)",
-      "created_at": "2026-11-29 13:01:56"
-    },
-    {
-      "id": 1932,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Hotel Nelligan' -> Desktop: screenshots/lead_250_hotel_nelligan_desktop.png | Mobile: screenshots/lead_250_hotel_nelligan_mobile.png",
-      "created_at": "2026-11-29 13:01:56"
-    },
-    {
-      "id": 1931,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Hotel Nelligan' (https://hotelnelligan.com/fr/nelligan-reouverture/?utm_source=gmb&utm_medium=organic) & capturing screenshots...",
-      "created_at": "2026-11-29 13:01:50"
-    },
-    {
-      "id": 1930,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Maison Grinder - Hôtel boutique Montréal' at info@maisongrinder.com",
-      "created_at": "2026-11-29 13:01:35"
-    },
-    {
-      "id": 1929,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@maisongrinder.com",
-      "created_at": "2026-11-29 13:01:35"
-    },
-    {
-      "id": 1928,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Maison Grinder - Hôtel boutique Montréal' -> Priority: MEDIUM (Score: 68/100)",
-      "created_at": "2026-11-29 13:01:34"
-    },
-    {
-      "id": 1927,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Maison Grinder - Hôtel boutique Montréal' -> Desktop: screenshots/lead_249_maison_grinder_h_tel_boutique_montr_al_desktop.png | Mobile: screenshots/lead_249_maison_grinder_h_tel_boutique_montr_al_mobile.png",
-      "created_at": "2026-11-29 13:01:33"
-    },
-    {
-      "id": 1926,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Maison Grinder - Hôtel boutique Montréal' (https://maisongrinder.com/) & capturing screenshots...",
-      "created_at": "2026-11-29 13:01:27"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 14,
-    "current_city": "Birmingham, UK",
-    "current_category": "Auto Repair & Dealerships",
-    "total_cycles_completed": 14,
-    "last_run_at": "2026-11-29 22:35:51",
+    "rotation_index": 15,
+    "current_city": "Houston, TX, USA",
+    "current_category": "Accounting & Financial Services",
+    "total_cycles_completed": 15,
+    "last_run_at": "2026-11-30 15:01:36",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
