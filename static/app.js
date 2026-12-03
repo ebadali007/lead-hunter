@@ -542,14 +542,31 @@ function renderGeexLeadsList(leads) {
         : `<span class="text-emerald-500 font-extrabold text-sm">Score ${lead.audit_score}%</span>`;
 
       const handleText = lead.email || lead.phone || lead.website || "Local Prospect";
+      const demoUrl = lead.demo_url || (IS_STATIC_PAGES ? "" : `/preview/${lead.id}`);
+      const dmPitch =
+        lead.draft_dm_msg ||
+        lead.draft_whatsapp_msg ||
+        `Hey ${lead.business_name}! Saw your great reviews in ${lead.location}. I built a quick free mobile website preview for you: ${demoUrl} — zero pressure, let me know what you think!`;
+
       const cleanPhone = (lead.phone || "").replace(/\D/g, "");
-      const waText = encodeURIComponent(lead.draft_whatsapp_msg || `Hi ${lead.business_name} team, quick question regarding your mobile site.`);
+      const waText = encodeURIComponent(dmPitch);
       const waLink = cleanPhone ? `https://wa.me/${cleanPhone}?text=${waText}` : null;
+
+      const igUrl =
+        lead.instagram_url ||
+        `https://www.google.com/search?q=${encodeURIComponent(`site:instagram.com "${lead.business_name}" ${(lead.location || "").split(",")[0]}`)}`;
+      const fbUrl = lead.facebook_url || "";
+      const formUrl = lead.contact_form_url || lead.website || "";
+
+      const signalText = lead.buying_signal || (!lead.has_website ? "🔥 NO WEBSITE" : "");
+      const signalBadge = signalText
+        ? `<span class="inline-block mt-1 px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-[10px] font-extrabold">${escapeHtml(signalText)}</span>`
+        : "";
 
       return `
         <div class="py-3.5 px-2 hover:bg-[#faf9fd] rounded-2xl transition grid grid-cols-1 md:grid-cols-12 items-center gap-3">
-          <!-- Left: Pastel Square + Business Name & Location (5 cols) -->
-          <div class="md:col-span-5 flex items-center gap-3.5">
+          <!-- Left: Pastel Square + Business Name, Location & Buying Signal (4 cols) -->
+          <div class="md:col-span-4 flex items-center gap-3.5 min-w-0">
             <div class="w-11 h-11 rounded-2xl ${arrowBg} flex items-center justify-center font-extrabold text-sm shrink-0">
               ${arrowIcon}
             </div>
@@ -558,11 +575,12 @@ function renderGeexLeadsList(leads) {
               <div class="text-[11px] text-slate-400 truncate">
                 ★ ${lead.rating || "4.7"} (${lead.reviews_count || 0}) • ${escapeHtml(lead.location)}
               </div>
+              ${signalBadge}
             </div>
           </div>
 
-          <!-- Middle: Circular Avatar + Category & Contact Handle (4 cols) -->
-          <div class="md:col-span-4 flex items-center gap-3">
+          <!-- Middle: Circular Avatar + Category & Contact Handle (3 cols) -->
+          <div class="md:col-span-3 flex items-center gap-3 min-w-0">
             <div class="w-10 h-10 rounded-full bg-gradient-to-tr ${grad} text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">
               ${escapeHtml(initials)}
             </div>
@@ -572,27 +590,23 @@ function renderGeexLeadsList(leads) {
             </div>
           </div>
 
-          <!-- Right: Metric + Action Pills (3 cols) -->
-          <div class="md:col-span-4 flex items-center justify-end gap-1.5 flex-wrap">
-            <div class="text-right mr-1 hidden sm:block">
+          <!-- Right: 2026 Omnichannel Live Demo + 1-Click DM Action Kit (5 cols) -->
+          <div class="md:col-span-5 flex items-center justify-end gap-1.5 flex-wrap">
+            <div class="text-right mr-1 hidden xl:block">
               ${rightMetric}
               <div class="flex items-center justify-end gap-1 mt-0.5">
                 ${lead.email_sent ? '<span class="px-1.5 py-0.2 rounded bg-emerald-100 text-emerald-700 text-[9px] font-bold">✓ Email</span>' : ''}
                 ${lead.whatsapp_sent ? '<span class="px-1.5 py-0.2 rounded bg-teal-100 text-teal-700 text-[9px] font-bold">✓ WA</span>' : ''}
               </div>
             </div>
-            ${waLink ? `<a href="${waLink}" target="_blank" title="1-Click Direct WhatsApp Pitch to Client" class="px-2.5 py-1.5 rounded-xl bg-teal-50 hover:bg-teal-600 text-teal-700 hover:text-white text-[11px] font-bold transition">📲 WA</a>` : ''}
-            ${lead.website ? `<a href="${escapeHtml(lead.website)}" target="_blank" title="Visit Live Website" class="px-2 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] font-bold transition">🌐 Site</a>` : ''}
-            <a href="/api/leads/${lead.id}/email-preview" target="_blank" title="Preview Professional HTML Email + Screenshot"
-              class="px-2.5 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-600 text-indigo-700 hover:text-white text-[11px] font-bold transition">
-              📧 Email
-            </a>
-            <button onclick="openCustomerPortalForLead(${lead.id})" title="Open in Customer Panel"
-              class="px-2.5 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-500 text-emerald-700 hover:text-white text-[11px] font-bold transition">
-              👤 Client
-            </button>
+            ${demoUrl ? `<a href="${escapeHtml(demoUrl)}" target="_blank" title="Open Custom High-Quality Live Demo Website for Client" class="px-2.5 py-1.5 rounded-xl bg-gradient-to-r from-[#8e44ec] to-[#ec4899] text-white text-[11px] font-extrabold shadow-sm hover:opacity-90 transition">✨ Live Demo</a>` : ''}
+            <button onclick="copyDmPitch(${lead.id}, this)" title="Copy Personalized 2026 DM + Live Demo Link" class="px-2.5 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-500 text-amber-800 hover:text-white text-[11px] font-bold transition">📋 Copy DM</button>
+            <a href="${escapeHtml(igUrl)}" target="_blank" title="${lead.instagram_url ? 'Open Business Instagram Profile to Send DM' : 'Find Business Instagram Profile'}" class="px-2.5 py-1.5 rounded-xl bg-pink-50 hover:bg-pink-600 text-pink-700 hover:text-white text-[11px] font-bold transition">📸 IG</a>
+            ${fbUrl ? `<a href="${escapeHtml(fbUrl)}" target="_blank" title="Open Facebook Page" class="px-2 py-1.5 rounded-xl bg-blue-50 hover:bg-blue-600 text-blue-700 hover:text-white text-[11px] font-bold transition">📘 FB</a>` : ''}
+            ${waLink ? `<a href="${waLink}" target="_blank" title="1-Click Direct WhatsApp Pitch + Live Demo Link" class="px-2.5 py-1.5 rounded-xl bg-teal-50 hover:bg-teal-600 text-teal-700 hover:text-white text-[11px] font-bold transition">📲 WA</a>` : ''}
+            ${formUrl ? `<a href="${escapeHtml(formUrl)}" target="_blank" title="Open Website / Contact Form" class="px-2 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] font-bold transition">📝 Form</a>` : ''}
             <button onclick="openAuditModal(${lead.id})"
-              class="px-3 py-1.5 rounded-xl bg-[#efe5fc] hover:bg-[#9b51e0] text-[#9b51e0] hover:text-white text-[11px] font-bold transition">
+              class="px-2.5 py-1.5 rounded-xl bg-[#efe5fc] hover:bg-[#9b51e0] text-[#9b51e0] hover:text-white text-[11px] font-bold transition">
               🔍 Audit
             </button>
             <button onclick="deleteLeadDirect(${lead.id}, event)" title="Delete Lead"
@@ -604,6 +618,23 @@ function renderGeexLeadsList(leads) {
       `;
     })
     .join("");
+}
+
+function copyDmPitch(leadId, btnEl) {
+  const lead = currentLeads.find((l) => l.id === leadId);
+  if (!lead) return;
+  const demoUrl = lead.demo_url || `${window.location.origin}/preview/${lead.id}`;
+  const msg =
+    lead.draft_dm_msg ||
+    lead.draft_whatsapp_msg ||
+    `Hey ${lead.business_name}! Loved your reviews in ${lead.location}. I put together a free custom mobile website preview for you: ${demoUrl} — zero pressure, let me know what you think!`;
+  navigator.clipboard.writeText(msg).then(() => {
+    if (btnEl) {
+      const orig = btnEl.textContent;
+      btnEl.textContent = "✓ Copied!";
+      setTimeout(() => (btnEl.textContent = orig), 1800);
+    }
+  });
 }
 
 async function deleteLeadDirect(leadId, event) {
@@ -1143,7 +1174,7 @@ async function openAuditModal(leadId) {
   document.getElementById("modal-email-body").value = lead.draft_email_body || "";
   document.getElementById("modal-wa-body").value = lead.draft_whatsapp_msg || "";
 
-  document.getElementById("modal-mockup-link").href = `/preview/${lead.id}`;
+  document.getElementById("modal-mockup-link").href = lead.demo_url || `/preview/${lead.id}`;
   const emailPrevLink = document.getElementById("modal-email-preview-link");
   if (emailPrevLink) emailPrevLink.href = `/api/leads/${lead.id}/email-preview`;
 

@@ -50,8 +50,13 @@ class Settings:
             "CALENDAR_BOOKING_LINK", "https://calendly.com/your-agency/15min-discovery-call"
         ).strip()
         self.AGENCY_PORTFOLIO_URL: str = os.getenv(
-            "AGENCY_PORTFOLIO_URL", "https://your-agency-portfolio.com"
+            "AGENCY_PORTFOLIO_URL", "https://ebadali007.github.io/lead-hunter/"
         ).strip()
+        self.PUBLIC_PAGES_URL: str = os.getenv(
+            "PUBLIC_PAGES_URL", "https://ebadali007.github.io/lead-hunter"
+        ).strip().rstrip("/")
+        self.DEMOS_DIR: Path = BASE_DIR / "docs" / "demos"
+        self.DEMOS_DIR.mkdir(parents=True, exist_ok=True)
 
         # Anti-Spam & Safety Limits
         self.DAILY_EMAIL_LIMIT: int = int(os.getenv("DAILY_EMAIL_LIMIT", "60"))

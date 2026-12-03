@@ -62,7 +62,57 @@ IGNORED_EMAIL_PREFIXES = (
 )
 IGNORED_EMAIL_EXTENSIONS = (".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".css", ".js", ".woff", ".woff2", ".ttf")
 
+# Big corporate franchises & national chains (skip so 100% effort targets independent decision-makers)
+CORPORATE_CHAIN_BLOCKLIST = (
+    "24 hour fitness", "orangetheory", "planet fitness", "equinox", "la fitness", "gold's gym",
+    "mcdonald", "starbucks", "subway", "domino's", "pizza hut", "kfc", "burger king",
+    "tim hortons", "dunkin'", "wendy's", "chipotle", "panera bread", "taco bell",
+    "gordon ramsay", "the ivy ", "turtle bay", "thai express", "joey ", "cactus club",
+    "earls kitchen", "moxies", "the keg", "oliver & bonacini", "hilton", "marriott",
+    "hyatt", "sheraton", "four seasons", "walmart", "target", "costco", "cvs", "walgreens",
+    "sephora", "ulta beauty", "supercuts", "great clips", "roto-rooter", "servpro",
+    "mister sparky", "one hour heating", "sassoon", "trevor sorbie", "toni&guy",
+)
+
 CAPTCHA_MARKERS = ("unusual traffic", "/sorry/", "recaptcha", "not a robot")
+
+
+def is_corporate_chain(business_name: str) -> bool:
+    low = (business_name or "").strip().lower()
+    return any(chain in low for chain in CORPORATE_CHAIN_BLOCKLIST)
+
+
+def extract_social_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, str]:
+    """Extract clean Instagram profile, Facebook page, and Contact Form page URLs from a BeautifulSoup DOM."""
+    instagram_url = ""
+    facebook_url = ""
+    contact_form_url = ""
+    base_domain = urlparse(base_url).netloc.lower()
+
+    for a_tag in soup.find_all("a", href=True):
+        href = (a_tag.get("href") or "").strip()
+        if not href or href.startswith(("#", "javascript:", "tel:", "mailto:")):
+            continue
+        low = href.lower()
+
+        if not instagram_url and "instagram.com/" in low:
+            if not any(skip in low for skip in ("/p/", "/reel/", "/explore/", "/stories/", "sharer", "intent")):
+                instagram_url = href.split("?")[0].rstrip("/")
+
+        if not facebook_url and ("facebook.com/" in low or "fb.com/" in low):
+            if not any(skip in low for skip in ("sharer", "share.php", "/tr?", "plugins/", "events/", "groups/")):
+                facebook_url = href.split("?")[0].rstrip("/")
+
+        if not contact_form_url and (href.startswith("/") or base_domain in low):
+            if any(k in low for k in ("contact", "get-in-touch", "book", "appointment", "quote", "inquir", "reach-us")):
+                if not low.endswith(IGNORED_EMAIL_EXTENSIONS):
+                    contact_form_url = urljoin(base_url, href)
+
+    return {
+        "instagram_url": instagram_url,
+        "facebook_url": facebook_url,
+        "contact_form_url": contact_form_url,
+    }
 
 
 def make_slug(name: str, suffix: str = "") -> str:
@@ -159,23 +209,22 @@ class GoogleMapsScraper:
     # ------------------------------------------------------------------
     # Lightweight HTTP email crawler (backup for the Playwright crawler)
     # ------------------------------------------------------------------
-    async def extract_email_from_website(self, website_url: str) -> str:
+    async def extract_contact_channels(self, website_url: str) -> Dict[str, str]:
         """
-        Deep contact discovery crawler:
-        - Visits homepage and scans DOM, mailto: tags, and Cloudflare encoded strings
-        - Discovers internal links to contact, team, about, and staff pages
-        - Checks up to 8 high-probability subpaths
-        - Returns highest-quality decision-maker email
+        Deep omnichannel discovery crawler (single-pass HTTP, 0 extra LLM cost):
+        - Extracts best decision-maker email
+        - Extracts Instagram profile URL, Facebook page URL, and Website Contact Form URL
         """
+        result = {"email": "", "instagram_url": "", "facebook_url": "", "contact_form_url": ""}
         if not website_url:
-            return ""
+            return result
         url = website_url.strip()
         if not url.startswith(("http://", "https://")):
             url = "https://" + url
 
         domain = urlparse(url).netloc.lower()
         if any(bad in domain for bad in IGNORED_EMAIL_DOMAINS):
-            return ""
+            return result
 
         found: Set[str] = set()
         pages: List[str] = [url]
@@ -200,6 +249,10 @@ class GoogleMapsScraper:
                 if resp.status_code == 200 and resp.text:
                     found.update(EMAIL_REGEX.findall(resp.text))
                     soup = BeautifulSoup(resp.text, "html.parser")
+                    socials = extract_social_from_soup(soup, url)
+                    for k, v in socials.items():
+                        if v and not result[k]:
+                            result[k] = v
                     for a_tag in soup.find_all("a", href=True):
                         href = a_tag["href"].strip()
                         if href.lower().startswith("mailto:"):
@@ -216,14 +269,13 @@ class GoogleMapsScraper:
             except Exception:
                 pass
 
-            # 2. Add standard paths & discovered internal links (up to 7 additional pages)
+            # 2. Add standard paths & discovered internal links
             for std_path in standard_candidate_paths:
                 pages.append(urljoin(url, std_path))
             for disc in list(discovered_paths)[:4]:
                 if disc not in pages:
                     pages.append(disc)
 
-            # Deduplicate URLs while preserving order
             seen_urls = set()
             crawl_queue = []
             for p in pages:
@@ -231,14 +283,19 @@ class GoogleMapsScraper:
                     seen_urls.add(p)
                     crawl_queue.append(p)
 
-            # Skip homepage as it was already checked
-            for page_url in crawl_queue[1:8]:
+            for page_url in crawl_queue[1:7]:
                 try:
                     resp = await client.get(page_url)
                     if resp.status_code != 200 or not resp.text:
                         continue
+                    if not result["contact_form_url"] and any(k in page_url.lower() for k in ("contact", "touch")):
+                        result["contact_form_url"] = str(resp.url)
                     found.update(EMAIL_REGEX.findall(resp.text))
                     soup = BeautifulSoup(resp.text, "html.parser")
+                    socials = extract_social_from_soup(soup, page_url)
+                    for k, v in socials.items():
+                        if v and not result[k]:
+                            result[k] = v
                     for a_tag in soup.find_all("a", href=True):
                         if a_tag["href"].lower().startswith("mailto:"):
                             found.add(a_tag["href"][7:])
@@ -246,14 +303,20 @@ class GoogleMapsScraper:
                         found.add(decode_cloudflare_email(tag.get("data-cfemail", "")))
 
                     cleaned = clean_emails(found)
-                    # If high quality decision-maker email found, return early
-                    if cleaned and _email_quality_score(cleaned[0]) >= 25:
-                        return cleaned[0]
+                    if cleaned and _email_quality_score(cleaned[0]) >= 25 and result["instagram_url"]:
+                        result["email"] = cleaned[0]
+                        return result
                 except Exception:
                     continue
 
         cleaned = clean_emails(found)
-        return cleaned[0] if cleaned else ""
+        result["email"] = cleaned[0] if cleaned else ""
+        return result
+
+    async def extract_email_from_website(self, website_url: str) -> str:
+        """Backward-compatible wrapper returning best decision-maker email."""
+        channels = await self.extract_contact_channels(website_url)
+        return channels.get("email", "")
 
     # ------------------------------------------------------------------
     # Google Maps helpers
@@ -405,6 +468,10 @@ class GoogleMapsScraper:
         lower_name = name.lower()
         if any(bad in lower_name for bad in ("email list", "database", "contacts", "directory", "scraper", "leads list", "scrap.io", "bytescraper")):
             db.log_activity("INFO", "SCRAPER", f"Skipped '{name}' (identified as a database/directory aggregator).")
+            return None
+
+        if is_corporate_chain(name):
+            db.log_activity("INFO", "SCRAPER", f"Skipped '{name}' (large corporate franchise/chain — focusing on independent owners).")
             return None
 
         panel_text = (await self._text(page, 'div[role="main"]')).lower()

@@ -26,6 +26,7 @@ from workers.orchestrator import orchestrator
 from workers.website_auditor import website_auditor
 from workers.whatsapp_worker import whatsapp_worker
 from workers.autopilot import autopilot
+from workers.demo_generator import demo_generator
 
 BASE_DIR = Path(__file__).resolve().parent
 STATIC_DIR = BASE_DIR / "static"
@@ -283,101 +284,14 @@ async def api_delete_lead(lead_id: int):
 @app.get("/preview/{lead_id}", response_class=HTMLResponse)
 async def serve_dynamic_ai_mockup_preview(lead_id: int):
     """
-    Dynamic AI Visual Mockup & Proposal Generator:
-    Renders a live, responsive Landing Page Concept + Audit Upgrade Proposal tailored to the lead!
+    2026 Agency-Grade Niche Website Live Prototype Generator:
+    Renders a bespoke, responsive, interactive website preview tailored to the lead's niche & real Google data!
     """
     lead = db.get_lead_by_id(lead_id)
     if not lead:
         raise HTTPException(status_code=404, detail="Lead not found")
 
-    copy_data = await ai_engine.generate_visual_mockup_data(lead)
-    bname = lead.get("business_name", "Business")
-    cat = lead.get("category", "Local Business")
-    loc = lead.get("location", "")
-    rating = lead.get("rating") or 4.8
-    reviews = lead.get("reviews_count") or 50
-    audit = lead.get("audit_report") or {}
-    issues = audit.get("issues_found") or ["No direct commission-free mobile ordering/booking system"]
-    solutions = audit.get("recommended_solutions") or ["Custom Mobile-First Website & Direct Ordering Engine"]
-    features = copy_data.get("features") or []
-
-    features_html = "".join(
-        [
-            f"""
-            <div class="p-6 rounded-2xl bg-slate-900/90 border border-slate-800 shadow-xl">
-              <div class="w-10 h-10 rounded-xl bg-indigo-500/20 text-indigo-400 flex items-center justify-center font-bold mb-4">✦</div>
-              <h3 class="text-lg font-bold text-white mb-2">{f.get('title', 'Modern Upgrade')}</h3>
-              <p class="text-sm text-slate-400 leading-relaxed">{f.get('desc', '')}</p>
-            </div>
-            """
-            for f in features[:3]
-        ]
-    )
-
-    issues_html = "".join([f"<li class='text-rose-300 text-sm'>• {i}</li>" for i in issues[:4]])
-    solutions_html = "".join([f"<li class='text-emerald-300 text-sm'>✓ {s}</li>" for s in solutions[:4]])
-
-    html = f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{bname} — Custom Interactive Website Concept by {settings.AGENCY_NAME}</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body class="bg-slate-950 text-white font-sans antialiased">
-  <!-- Top Proposal Banner -->
-  <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-emerald-600 text-white text-xs py-2.5 px-4 text-center font-semibold">
-    ✨ LIVE INTERACTIVE CONCEPT MOCKUP PREPARED FOR <strong>{bname.upper()}</strong> BY {settings.AGENCY_NAME.upper()} ({settings.GMAIL_ADDRESS})
-  </div>
-
-  <!-- Hero Section -->
-  <header class="max-w-6xl mx-auto px-6 py-16 text-center">
-    <span class="inline-block px-4 py-1.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-bold mb-6">
-      {copy_data.get('hero_badge', f'★ {rating} Rated ({reviews} Reviews) in {loc}')}
-    </span>
-    <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-100 to-indigo-300 bg-clip-text text-transparent max-w-4xl mx-auto leading-tight">
-      {copy_data.get('hero_headline', f'Welcome to {bname}')}
-    </h1>
-    <p class="mt-6 text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
-      {copy_data.get('hero_subheadline', f'Order online or book your appointment directly from your phone with zero third-party commissions.')}
-    </p>
-    <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
-      <a href="mailto:{settings.GMAIL_ADDRESS}?subject=Approve%20Mockup%20for%20{bname}"
-         class="px-7 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm shadow-lg shadow-emerald-500/25 transition">
-        🚀 {copy_data.get('primary_cta', 'Order / Book Online Now')}
-      </a>
-      <a href="mailto:{settings.GMAIL_ADDRESS}?subject=Schedule%2010-Min%20Demo%20for%20{bname}"
-         class="px-7 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-bold text-sm transition">
-        💬 {copy_data.get('secondary_cta', 'Book 10-Min Discovery Call')}
-      </a>
-    </div>
-  </header>
-
-  <!-- 3 Value Pillars -->
-  <section class="max-w-6xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-6">
-    {features_html}
-  </section>
-
-  <!-- AI Audit Comparison Card -->
-  <section class="max-w-5xl mx-auto px-6 py-12">
-    <div class="rounded-3xl bg-slate-900/90 border border-slate-800 p-8 grid grid-cols-1 md:grid-cols-2 gap-8">
-      <div>
-        <h3 class="text-sm font-extrabold uppercase tracking-wider text-rose-400 mb-3">🔍 Current Digital Bottlenecks Found</h3>
-        <ul class="space-y-2">{issues_html}</ul>
-      </div>
-      <div>
-        <h3 class="text-sm font-extrabold uppercase tracking-wider text-emerald-400 mb-3">💡 Proposed {settings.AGENCY_NAME} Upgrade</h3>
-        <ul class="space-y-2">{solutions_html}</ul>
-      </div>
-    </div>
-  </section>
-
-  <footer class="border-t border-slate-900 py-8 text-center text-xs text-slate-500">
-    Designed & Audited Autonomously by <strong>{settings.SENDER_NAME}</strong> • {settings.AGENCY_NAME} • {settings.GMAIL_ADDRESS}
-  </footer>
-</body>
-</html>"""
+    html = demo_generator.render_demo_html(lead)
     return HTMLResponse(content=html)
 
 

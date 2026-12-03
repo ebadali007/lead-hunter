@@ -185,7 +185,7 @@ class DatabaseManager:
             cursor.execute("CREATE INDEX IF NOT EXISTS idx_conv_lead_id ON conversations(lead_id);")
             cursor.execute("CREATE INDEX IF NOT EXISTS idx_conv_ext_id ON conversations(external_msg_id);")
 
-            # Safe migration: add screenshot & owner-report columns to existing databases
+            # Safe migration: add screenshot, owner-report, buying-signal, social & live demo columns
             existing_cols = {row[1] for row in cursor.execute("PRAGMA table_info(leads)").fetchall()}
             new_columns = {
                 "screenshot_desktop": "TEXT DEFAULT ''",
@@ -193,6 +193,13 @@ class DatabaseManager:
                 "maps_screenshot": "TEXT DEFAULT ''",
                 "owner_report_sent": "INTEGER DEFAULT 0",
                 "owner_report_sent_at": "TEXT DEFAULT ''",
+                "instagram_url": "TEXT DEFAULT ''",
+                "facebook_url": "TEXT DEFAULT ''",
+                "contact_form_url": "TEXT DEFAULT ''",
+                "buying_signal": "TEXT DEFAULT ''",
+                "buying_signal_score": "INTEGER DEFAULT 0",
+                "demo_url": "TEXT DEFAULT ''",
+                "draft_dm_msg": "TEXT DEFAULT ''",
             }
             for col_name, col_def in new_columns.items():
                 if col_name not in existing_cols:
@@ -340,6 +347,46 @@ class DatabaseManager:
             conn.execute(
                 "UPDATE leads SET owner_report_sent = 1, owner_report_sent_at = ? WHERE id = ?",
                 (now, lead_id),
+            )
+
+    def update_lead_enrichment(
+        self,
+        lead_id: int,
+        instagram_url: str = "",
+        facebook_url: str = "",
+        contact_form_url: str = "",
+        buying_signal: str = "",
+        buying_signal_score: int = 0,
+        demo_url: str = "",
+        draft_dm_msg: str = "",
+    ):
+        """Persist 2026 Omnichannel social links, Buying Signal, Live Demo URL, and DM script."""
+        now = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        with self.get_conn() as conn:
+            conn.execute(
+                """
+                UPDATE leads
+                SET instagram_url = CASE WHEN ? != '' THEN ? ELSE instagram_url END,
+                    facebook_url = CASE WHEN ? != '' THEN ? ELSE facebook_url END,
+                    contact_form_url = CASE WHEN ? != '' THEN ? ELSE contact_form_url END,
+                    buying_signal = CASE WHEN ? != '' THEN ? ELSE buying_signal END,
+                    buying_signal_score = CASE WHEN ? > 0 THEN ? ELSE buying_signal_score END,
+                    demo_url = CASE WHEN ? != '' THEN ? ELSE demo_url END,
+                    draft_dm_msg = CASE WHEN ? != '' THEN ? ELSE draft_dm_msg END,
+                    updated_at = ?
+                WHERE id = ?
+                """,
+                (
+                    instagram_url or "", instagram_url or "",
+                    facebook_url or "", facebook_url or "",
+                    contact_form_url or "", contact_form_url or "",
+                    buying_signal or "", buying_signal or "",
+                    int(buying_signal_score or 0), int(buying_signal_score or 0),
+                    demo_url or "", demo_url or "",
+                    draft_dm_msg or "", draft_dm_msg or "",
+                    now,
+                    lead_id,
+                ),
             )
 
     def get_weekly_activity(self) -> Dict[str, Any]:

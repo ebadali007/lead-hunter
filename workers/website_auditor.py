@@ -17,16 +17,52 @@ except ImportError:
 from config import settings
 from database import db
 from workers.ai_engine import ai_engine
+from workers.demo_generator import demo_generator
 from workers.maps_scraper import (
     DESKTOP_USER_AGENT,
     MOBILE_USER_AGENT,
     EMAIL_REGEX,
     clean_emails,
     decode_cloudflare_email,
+    extract_social_from_soup,
     launch_browser,
     make_slug,
     maps_scraper,
 )
+
+
+def compute_buying_signal(lead: Dict[str, Any], tech_scan: Dict[str, Any]) -> tuple[str, int]:
+    """
+    2026 Signal-Based Lead Qualification:
+    Scores genuine high-intent pain points so outreach focuses on real buyers.
+    """
+    website = (lead.get("website") or "").strip()
+    rating = float(lead.get("rating") or 0.0)
+    snippet = (lead.get("reviews_snippet") or "").lower()
+
+    if not website:
+        return ("🔥 NO WEBSITE (HIGH BUYING INTENT)", 96 if rating >= 4.2 else 88)
+
+    if tech_scan and tech_scan.get("has_website") and tech_scan.get("reachable") is False:
+        return ("🚨 BROKEN / DOWN WEBSITE", 94)
+
+    pain_review_keywords = (
+        "no answer", "never answer", "pick up", "phone", "couldn't book", "can't book",
+        "no online booking", "website", "voicemail", "no menu", "broken link", "hard to reach",
+    )
+    if any(kw in snippet for kw in pain_review_keywords):
+        return ("💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)", 90)
+
+    if tech_scan and tech_scan.get("is_https") is False:
+        return ("🔓 NOT SECURE (NO SSL / HTTP)", 86)
+
+    if tech_scan and (tech_scan.get("is_mobile_friendly") is False or (tech_scan.get("load_time_ms") or 0) > 2500):
+        return ("📱 SLOW / NON-MOBILE WEBSITE", 82)
+
+    if tech_scan and tech_scan.get("has_online_ordering_or_booking") is False:
+        return ("🛒 MISSING DIRECT ONLINE BOOKING/ORDERING", 76)
+
+    return ("✨ UPGRADE OPPORTUNITY", 65)
 
 
 class WebsiteAuditor:
@@ -403,17 +439,44 @@ class WebsiteAuditor:
             maps_screenshot=shots.get("maps_screenshot", ""),
         )
 
-        extracted_email = shots.get("extracted_email") or ""
+        # 2026 Omnichannel Social & Contact Form Discovery (Instagram, Facebook, Contact Form, Decision-Maker Email)
+        channels = {"email": "", "instagram_url": "", "facebook_url": "", "contact_form_url": ""}
+        if website:
+            try:
+                channels = await maps_scraper.extract_contact_channels(website)
+            except Exception:
+                pass
+
+        extracted_email = shots.get("extracted_email") or channels.get("email") or ""
         if extracted_email and not lead.get("email"):
             lead["email"] = extracted_email
 
+        instagram_url = channels.get("instagram_url") or lead.get("instagram_url") or ""
+        facebook_url = channels.get("facebook_url") or lead.get("facebook_url") or ""
+        contact_form_url = channels.get("contact_form_url") or lead.get("contact_form_url") or ""
+
+        # Compute Buying Signal & Score
+        buying_signal, buying_signal_score = compute_buying_signal(lead, tech_scan)
+        lead["buying_signal"] = buying_signal
+        lead["buying_signal_score"] = buying_signal_score
+
+        # Generate Agency-Grade Niche Live Demo Website (docs/demos/<slug>.html -> 0 LLM cost!)
+        demo_url, _demo_path = demo_generator.generate_demo_for_lead(lead)
+        lead["demo_url"] = demo_url
+
         ai_result = await ai_engine.analyze_and_craft_outreach(lead, tech_scan)
 
-        priority = ai_result.get("priority", "HIGH_PRIORITY" if not website else "HIGH")
+        priority = ai_result.get("priority", "HIGH_PRIORITY" if (not website or buying_signal_score >= 86) else "HIGH")
         audit_score = int(ai_result.get("audit_score", tech_scan.get("technical_score", 50)))
 
         combined_report = {
             "technical_scan": tech_scan,
+            "buying_signal": buying_signal,
+            "buying_signal_score": buying_signal_score,
+            "demo_url": demo_url,
+            "instagram_url": instagram_url,
+            "facebook_url": facebook_url,
+            "contact_form_url": contact_form_url,
             "screenshot_url": shots.get("primary_screenshot") or shots.get("screenshot_desktop") or "",
             "screenshot_desktop_url": shots.get("screenshot_desktop", ""),
             "screenshot_mobile_url": shots.get("screenshot_mobile", ""),
@@ -426,9 +489,10 @@ class WebsiteAuditor:
             ),
         }
 
-        email_subject = ai_result.get("email_subject", f"Website & Digital Audit Report for {business_name}")
+        email_subject = ai_result.get("email_subject", f"built a quick website preview for {business_name}")
         email_body = ai_result.get("email_body", "")
         whatsapp_msg = ai_result.get("whatsapp_message", "")
+        dm_msg = ai_result.get("dm_message") or whatsapp_msg
 
         db.update_lead_audit_and_drafts(
             lead_id=lead_id,
@@ -441,10 +505,21 @@ class WebsiteAuditor:
             extracted_email=extracted_email or None,
         )
 
+        db.update_lead_enrichment(
+            lead_id=lead_id,
+            instagram_url=instagram_url,
+            facebook_url=facebook_url,
+            contact_form_url=contact_form_url,
+            buying_signal=buying_signal,
+            buying_signal_score=buying_signal_score,
+            demo_url=demo_url,
+            draft_dm_msg=dm_msg,
+        )
+
         db.log_activity(
             "SUCCESS",
             "AUDITOR",
-            f"Audit + Screenshots complete for '{business_name}' -> Priority: {priority} (Score: {audit_score}/100)",
+            f"Audit + Live Demo complete for '{business_name}' -> {buying_signal} | Demo: {demo_url}",
         )
 
         return db.get_lead_by_id(lead_id) or {}
