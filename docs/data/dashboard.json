@@ -1,14 +1,14 @@
 {
   "stats": {
-    "date": "2026-12-02",
-    "current_dow": 3,
-    "total_leads": 281,
+    "date": "2026-12-03",
+    "current_dow": 4,
+    "total_leads": 290,
     "today_leads": 9,
-    "high_priority": 91,
+    "high_priority": 95,
     "hot_leads": 1,
-    "emails_today": 11,
+    "emails_today": 13,
     "daily_email_limit": 60,
-    "whatsapps_today": 3,
+    "whatsapps_today": 2,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 4,
@@ -17,7 +17,7 @@
       "1": 44,
       "2": 68,
       "3": 49,
-      "4": 16,
+      "4": 25,
       "5": 27,
       "6": 32
     },
@@ -26,26 +26,26 @@
       "1": 48,
       "2": 42,
       "3": 54,
-      "4": 28,
+      "4": 43,
       "5": 42,
       "6": 53
     },
-    "lead_growth": "-27.9%",
-    "outreach_growth": "+28.6%",
+    "lead_growth": "-49.0%",
+    "outreach_growth": "-20.4%",
     "filter_counts": {
-      "all": 281,
-      "high_priority": 91,
+      "all": 290,
+      "high_priority": 95,
       "hot": 1,
-      "email_sent": 144,
-      "wa_sent": 85,
-      "high_score": 115
+      "email_sent": 151,
+      "wa_sent": 87,
+      "high_score": 119
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Seattle, WA, USA",
-      "category": "Coffee Shops & Roasters",
+      "location": "Brisbane, QLD, Australia",
+      "category": "Veterinary Clinics",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -111,6 +111,597 @@
         "issues_found": [
           "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "Slow website response time (5326 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 298,
+      "business_name": "Fortitude Valley Vet",
+      "category": "Veterinarian",
+      "location": "Brisbane, QLD, Australia",
+      "phone": "+61 7 3216 0045",
+      "email": "fortitudevalleyvet@gmail.com",
+      "website": "http://www.fortitudevalleyvet.com.au/",
+      "place_url": "https://www.google.com/maps/place/Fortitude+Valley+Vet/data=!4m7!3m6!1s0x6b12ae2040294157:0xbb52bc051657e62d!8m2!3d-27.452896!4d153.038614!16s%2Fg%2F11b6lmwzd9!19sChIJV0EpQCCuEmsRLeZXFgW8Urs",
+      "address": "Shop 15/1000 Ann St, Fortitude Valley QLD 4006, Australia",
+      "rating": 4.8,
+      "reviews_count": 621,
+      "reviews_snippet": "After having a less than desirable experience at another vet and running out of options for my feline friend, I decided to make use of Fortitude Valley Vet’s dental offer. Not only was my cat looked after, I was kept in the loop throughout",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 256, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Fortitude Valley Vet - Gold Standard Care at Budget-Friendly Prices\"}, \"screenshot_url\": \"/screenshots/lead_298_fortitude_valley_vet_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_298_fortitude_valley_vet_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_298_fortitude_valley_vet_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.fortitudevalleyvet.com.au/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on fortitudevalleyvet.com.au",
+      "draft_email_body": "Hi Fortitude Valley Vet team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Fortitude Valley Vet in Brisbane, QLD, Australia (4.8★ on Google!) and took a quick look at your website on mobile (fortitudevalleyvet.com.au).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Fortitude Valley Vet's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Fortitude Valley Vet team! 👋 Loved seeing your 4.8★ reviews in Brisbane, QLD, Australia. I just ran a quick mobile audit on fortitudevalleyvet.com.au and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-03 09:51:00",
+      "updated_at": "2026-12-03 09:55:44",
+      "screenshot_desktop": "/screenshots/lead_298_fortitude_valley_vet_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_298_fortitude_valley_vet_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 256,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Fortitude Valley Vet - Gold Standard Care at Budget-Friendly Prices"
+        },
+        "screenshot_url": "/screenshots/lead_298_fortitude_valley_vet_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_298_fortitude_valley_vet_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_298_fortitude_valley_vet_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.fortitudevalleyvet.com.au/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 297,
+      "business_name": "Animal Emergency Centre (AEC) Woolloongabba - 24/7 Emergency & After-Hours Vet",
+      "category": "Emergency veterinarian service",
+      "location": "Brisbane, QLD, Australia",
+      "phone": "+61 7 3456 0500",
+      "email": "aec.woolloongabba@aecvet.com.au",
+      "website": "https://www.emergencyvet.com.au/our-network/aec-home/aec-woolloongabba.html/?utm_source=google&utm_medium=organic&utm_campaign=local_seo&utm_term=aec_woolloongabba",
+      "place_url": "https://www.google.com/maps/place/Animal+Emergency+Centre+%28AEC%29+Woolloongabba+-+24%2F7+Emergency+%26+After-Hours+Vet/data=!4m7!3m6!1s0x6b915a6a852a9ae5:0x78d4979b0c26f6dc!8m2!3d-27.4988689!4d153.0439488!16s%2Fg%2F1tczw35k!19sChIJ5ZoqhWpakWsR3PYmDJuX1Hg",
+      "address": "14 Cleveland St, Stones Corner QLD 4120, Australia",
+      "rating": 4.2,
+      "reviews_count": 438,
+      "reviews_snippet": "Today we said goodbye to our beautiful and much beloved and adored Ellie Cat.\nWe adopted her 7+ years ago after her owner passed away after having her for 12 years. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 1422, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Animal Emergency Centre (AEC) Woolloongabba - 24/7 Emergency & After-Hours Vet\"}, \"screenshot_url\": \"/screenshots/lead_297_animal_emergency_centre_aec_woolloongabba_24_7_emergency_aft_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_297_animal_emergency_centre_aec_woolloongabba_24_7_emergency_aft_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_297_animal_emergency_centre_aec_woolloongabba_24_7_emergency_aft_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.emergencyvet.com.au/our-network/aec-home/aec-woolloongabba.html/?utm_source=google&utm_medium=organic&utm_campaign=local_seo&utm_term=aec_woolloongabba) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on emergencyvet.com.au",
+      "draft_email_body": "Hi Animal Emergency Centre (AEC) Woolloongabba - 24/7 Emergency & After-Hours Vet team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Animal Emergency Centre (AEC) Woolloongabba - 24/7 Emergency & After-Hours Vet in Brisbane, QLD, Australia (4.2★ on Google!) and took a quick look at your website on mobile (emergencyvet.com.au).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no direct commission-free online ordering or instant booking workflow found for emergency veterinarian service, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Animal Emergency Centre (AEC) Woolloongabba - 24/7 Emergency & After-Hours Vet's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Animal Emergency Centre (AEC) Woolloongabba - 24/7 Emergency & After-Hours Vet team! 👋 Loved seeing your 4.2★ reviews in Brisbane, QLD, Australia. I just ran a quick mobile audit on emergencyvet.com.au and spotted 2 simple fixes (no direct commission-free online ordering or instant booking workflow found for emergency veterinarian service) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-03 09:51:00",
+      "updated_at": "2026-12-03 09:55:15",
+      "screenshot_desktop": "/screenshots/lead_297_animal_emergency_centre_aec_woolloongabba_24_7_emergency_aft_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_297_animal_emergency_centre_aec_woolloongabba_24_7_emergency_aft_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 1422,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Animal Emergency Centre (AEC) Woolloongabba - 24/7 Emergency & After-Hours Vet"
+        },
+        "screenshot_url": "/screenshots/lead_297_animal_emergency_centre_aec_woolloongabba_24_7_emergency_aft_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_297_animal_emergency_centre_aec_woolloongabba_24_7_emergency_aft_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_297_animal_emergency_centre_aec_woolloongabba_24_7_emergency_aft_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.emergencyvet.com.au/our-network/aec-home/aec-woolloongabba.html/?utm_source=google&utm_medium=organic&utm_campaign=local_seo&utm_term=aec_woolloongabba) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 296,
+      "business_name": "Highgate Hill Veterinary Surgery",
+      "category": "Veterinarian",
+      "location": "Brisbane, QLD, Australia",
+      "phone": "+61 7 3844 8822",
+      "email": "highgatehillvet@gmail.com",
+      "website": "http://www.highgatehillvet.com.au/",
+      "place_url": "https://www.google.com/maps/place/Highgate+Hill+Veterinary+Surgery/data=!4m7!3m6!1s0x6b915a654020260d:0xda02b80476553f13!8m2!3d-27.4825336!4d153.0419058!16s%2Fg%2F1tqpzf0m!19sChIJDSYgQGVakWsREz9VdgS4Ato",
+      "address": "5 Manilla St, East Brisbane QLD 4169, Australia",
+      "rating": 4.8,
+      "reviews_count": 382,
+      "reviews_snippet": "Emil is an exceptional vet who truly takes the time to explain everything clearly and thoroughly. He is incredibly kind, compassionate, and caring towards both pets and their owners. My 10-year-old Cavoodle, Poppy, suffered a complete CCL …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 108, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Highgate Hill Veterinary Surgery\"}, \"screenshot_url\": \"/screenshots/lead_296_highgate_hill_veterinary_surgery_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_296_highgate_hill_veterinary_surgery_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_296_highgate_hill_veterinary_surgery_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.highgatehillvet.com.au/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on highgatehillvet.com.au",
+      "draft_email_body": "Hi Highgate Hill Veterinary Surgery team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Highgate Hill Veterinary Surgery in Brisbane, QLD, Australia (4.8★ on Google!) and took a quick look at your website on mobile (highgatehillvet.com.au).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Highgate Hill Veterinary Surgery's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Highgate Hill Veterinary Surgery team! 👋 Loved seeing your 4.8★ reviews in Brisbane, QLD, Australia. I just ran a quick mobile audit on highgatehillvet.com.au and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-03 09:51:00",
+      "updated_at": "2026-12-03 09:54:35",
+      "screenshot_desktop": "/screenshots/lead_296_highgate_hill_veterinary_surgery_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_296_highgate_hill_veterinary_surgery_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 108,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Highgate Hill Veterinary Surgery"
+        },
+        "screenshot_url": "/screenshots/lead_296_highgate_hill_veterinary_surgery_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_296_highgate_hill_veterinary_surgery_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_296_highgate_hill_veterinary_surgery_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.highgatehillvet.com.au/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 295,
+      "business_name": "QVS Queensland Veterinary Specialists",
+      "category": "Veterinarian",
+      "location": "Brisbane, QLD, Australia",
+      "phone": "+61 7 3359 0777",
+      "email": "",
+      "website": "https://www.qvs.com.au/",
+      "place_url": "https://www.google.com/maps/place/QVS+Queensland+Veterinary+Specialists/data=!4m7!3m6!1s0x6b9157f4f85ab2d7:0xc696b7c59344f8a9!8m2!3d-27.4147303!4d153.0135953!16s%2Fg%2F1tj2c52z!19sChIJ17Ja-PRXkWsRqfhEk8W3lsY",
+      "address": "45 Hayward St, Stafford QLD 4053, Australia",
+      "rating": 4.7,
+      "reviews_count": 701,
+      "reviews_snippet": "My little Romeo experienced an unexpected emergency that required him to be rushed to QVS late at night and stay overnight for treatment. During what was an incredibly stressful and emotional time, Dr David and his team were exceptional. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 25,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": false, \"technical_score\": 25, \"load_time_ms\": 0, \"is_https\": true, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is broken, offline, or failing to load (Server disconnected without sending a response.)\", \"Visitors clicking from Google Maps hit an error page\", \"Missing working online ordering or appointment booking system\"], \"page_title\": \"Unreachable Website\"}, \"screenshot_url\": \"/screenshots/lead_295_qvs_queensland_veterinary_specialists_maps.png\", \"screenshot_desktop_url\": \"\", \"screenshot_mobile_url\": \"\", \"maps_screenshot_url\": \"/screenshots/lead_295_qvs_queensland_veterinary_specialists_maps.png\", \"summary\": \"Website (https://www.qvs.com.au/) is live, but our technical audit found 3 conversion bottlenecks including Website is broken, offline, or failing to load (Server disconnected without sending a response.), Visitors clicking from Google Maps hit an error page.\", \"issues_found\": [\"Website is broken, offline, or failing to load (Server disconnected without sending a response.)\", \"Visitors clicking from Google Maps hit an error page\", \"Missing working online ordering or appointment booking system\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on qvs.com.au",
+      "draft_email_body": "Hi QVS Queensland Veterinary Specialists team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out QVS Queensland Veterinary Specialists in Brisbane, QLD, Australia (4.7★ on Google!) and took a quick look at your website on mobile (qvs.com.au).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is broken, offline, or failing to load (server disconnected without sending a response.), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how QVS Queensland Veterinary Specialists's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi QVS Queensland Veterinary Specialists team! 👋 Loved seeing your 4.7★ reviews in Brisbane, QLD, Australia. I just ran a quick mobile audit on qvs.com.au and spotted 2 simple fixes (website is broken, offline, or failing to load (server disconnected without sending a response.)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-03 09:51:00",
+      "updated_at": "2026-12-03 09:53:58",
+      "screenshot_desktop": "",
+      "screenshot_mobile": "",
+      "maps_screenshot": "/screenshots/lead_295_qvs_queensland_veterinary_specialists_maps.png",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": false,
+          "technical_score": 25,
+          "load_time_ms": 0,
+          "is_https": true,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is broken, offline, or failing to load (Server disconnected without sending a response.)",
+            "Visitors clicking from Google Maps hit an error page",
+            "Missing working online ordering or appointment booking system"
+          ],
+          "page_title": "Unreachable Website"
+        },
+        "screenshot_url": "/screenshots/lead_295_qvs_queensland_veterinary_specialists_maps.png",
+        "screenshot_desktop_url": "",
+        "screenshot_mobile_url": "",
+        "maps_screenshot_url": "/screenshots/lead_295_qvs_queensland_veterinary_specialists_maps.png",
+        "summary": "Website (https://www.qvs.com.au/) is live, but our technical audit found 3 conversion bottlenecks including Website is broken, offline, or failing to load (Server disconnected without sending a response.), Visitors clicking from Google Maps hit an error page.",
+        "issues_found": [
+          "Website is broken, offline, or failing to load (Server disconnected without sending a response.)",
+          "Visitors clicking from Google Maps hit an error page",
+          "Missing working online ordering or appointment booking system"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 294,
+      "business_name": "Brisbane Veterinary Emergency & Critical Care Service (BVECCS)",
+      "category": "Emergency veterinarian service",
+      "location": "Brisbane, QLD, Australia",
+      "phone": "+61 7 3264 9400",
+      "email": "contactus@bveccs.com.au",
+      "website": "http://www.bveccs.com.au/",
+      "place_url": "https://www.google.com/maps/place/Brisbane+Veterinary+Emergency+%26+Critical+Care+Service+%28BVECCS%29/data=!4m7!3m6!1s0x6b93fd7ed7b4bcdd:0x824b2345334fc555!8m2!3d-27.360521!4d152.970553!16s%2Fg%2F1tk1n4zl!19sChIJ3by01379k2sRVcVPM0UjS4I",
+      "address": "53 Old Northern Rd, Albany Creek QLD 4035, Australia",
+      "rating": 4.7,
+      "reviews_count": 250,
+      "reviews_snippet": "Everyone here is just so lovely and kind - my dog definitely picks up on this, as she relaxes a few minutes after we arrive. We have been here twice, and it's about a 40 minute drive, however it is 100% worth it. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 38,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 38, \"load_time_ms\": 3098, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (3098 ms) causing 40%+ mobile visitors to bounce\", \"No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Emergency Vet Brisbane | 24 Hour Vet | After Hours Pet Emergency\"}, \"screenshot_url\": \"/screenshots/lead_294_brisbane_veterinary_emergency_critical_care_service_bveccs_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_294_brisbane_veterinary_emergency_critical_care_service_bveccs_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_294_brisbane_veterinary_emergency_critical_care_service_bveccs_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.bveccs.com.au/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (3098 ms) causing 40%+ mobile visitors to bounce.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (3098 ms) causing 40%+ mobile visitors to bounce\", \"No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on bveccs.com.au",
+      "draft_email_body": "Hi Brisbane Veterinary Emergency & Critical Care Service (BVECCS) team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Brisbane Veterinary Emergency & Critical Care Service (BVECCS) in Brisbane, QLD, Australia (4.7★ on Google!) and took a quick look at your website on mobile (bveccs.com.au).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Brisbane Veterinary Emergency & Critical Care Service (BVECCS)'s mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Brisbane Veterinary Emergency & Critical Care Service (BVECCS) team! 👋 Loved seeing your 4.7★ reviews in Brisbane, QLD, Australia. I just ran a quick mobile audit on bveccs.com.au and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-03 09:51:00",
+      "updated_at": "2026-12-03 09:53:34",
+      "screenshot_desktop": "/screenshots/lead_294_brisbane_veterinary_emergency_critical_care_service_bveccs_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_294_brisbane_veterinary_emergency_critical_care_service_bveccs_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 38,
+          "load_time_ms": 3098,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "Slow website response time (3098 ms) causing 40%+ mobile visitors to bounce",
+            "No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Emergency Vet Brisbane | 24 Hour Vet | After Hours Pet Emergency"
+        },
+        "screenshot_url": "/screenshots/lead_294_brisbane_veterinary_emergency_critical_care_service_bveccs_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_294_brisbane_veterinary_emergency_critical_care_service_bveccs_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_294_brisbane_veterinary_emergency_critical_care_service_bveccs_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.bveccs.com.au/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (3098 ms) causing 40%+ mobile visitors to bounce.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "Slow website response time (3098 ms) causing 40%+ mobile visitors to bounce",
+          "No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 293,
+      "business_name": "Pawssum Mobile Vets Brisbane",
+      "category": "Veterinarian",
+      "location": "Brisbane, QLD, Australia",
+      "phone": "+61 480 030 580",
+      "email": "",
+      "website": "https://www.pawssum.com.au/brisbane-mobile-vet/",
+      "place_url": "https://www.google.com/maps/place/Pawssum+Mobile+Vets+Brisbane/data=!4m7!3m6!1s0x6b915bfe70f4eccf:0xd6b7e239b0561def!8m2!3d-27.4664406!4d153.0282915!16s%2Fg%2F11wj1xmrtj!19sChIJz-z0cP5bkWsR7x1WsDnit9Y",
+      "address": "97 Creek St, Brisbane City QLD 4000, Australia",
+      "rating": 4.6,
+      "reviews_count": 137,
+      "reviews_snippet": "I had such a wonderful experience with Dr Shagufta from Pawssum Mobile Vets Brisbane ❤️ …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 882, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Mobile Vet Brisbane | Vet Home Visits 7 Days | Pawssum\"}, \"screenshot_url\": \"/screenshots/lead_293_pawssum_mobile_vets_brisbane_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_293_pawssum_mobile_vets_brisbane_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_293_pawssum_mobile_vets_brisbane_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.pawssum.com.au/brisbane-mobile-vet/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on pawssum.com.au",
+      "draft_email_body": "Hi Pawssum Mobile Vets Brisbane team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Pawssum Mobile Vets Brisbane in Brisbane, QLD, Australia (4.6★ on Google!) and took a quick look at your website on mobile (pawssum.com.au).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Pawssum Mobile Vets Brisbane's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Pawssum Mobile Vets Brisbane team! 👋 Loved seeing your 4.6★ reviews in Brisbane, QLD, Australia. I just ran a quick mobile audit on pawssum.com.au and spotted 2 simple fixes (no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-03 09:51:00",
+      "updated_at": "2026-12-03 09:53:03",
+      "screenshot_desktop": "/screenshots/lead_293_pawssum_mobile_vets_brisbane_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_293_pawssum_mobile_vets_brisbane_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 882,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Mobile Vet Brisbane | Vet Home Visits 7 Days | Pawssum"
+        },
+        "screenshot_url": "/screenshots/lead_293_pawssum_mobile_vets_brisbane_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_293_pawssum_mobile_vets_brisbane_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_293_pawssum_mobile_vets_brisbane_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.pawssum.com.au/brisbane-mobile-vet/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 292,
+      "business_name": "Manly Road 24hr Veterinary Hospital",
+      "category": "Animal hospital",
+      "location": "Brisbane, QLD, Australia",
+      "phone": "+61 7 3396 9733",
+      "email": "info@manlyroadvet.com.au",
+      "website": "http://www.manlyroadvet.com.au/",
+      "place_url": "https://www.google.com/maps/place/Manly+Road+24hr+Veterinary+Hospital/data=!4m7!3m6!1s0x6b915e438476a37b:0xf5039ba4ea2a0554!8m2!3d-27.46752!4d153.172605!16s%2Fg%2F1tdwvw9k!19sChIJe6N2hENekWsRVAUq6qSbA_U",
+      "address": "219 Manly Rd, Manly West QLD 4179, Australia",
+      "rating": 4.5,
+      "reviews_count": 1020,
+      "reviews_snippet": "We recently had an emergency visit on a Sunday for our dog Tilly. The team were so quick to take her in, review her and get her comfortable and settled. The compassion and kindness that my family and I received from her vet still touches me",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 48,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 48, \"load_time_ms\": 1866, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Animal hospital\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Manly Road 24hr Veterinary Hospital\"}, \"screenshot_url\": \"/screenshots/lead_292_manly_road_24hr_veterinary_hospital_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_292_manly_road_24hr_veterinary_hospital_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_292_manly_road_24hr_veterinary_hospital_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.manlyroadvet.com.au/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Animal hospital.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Animal hospital\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on manlyroadvet.com.au",
+      "draft_email_body": "Hi Manly Road 24hr Veterinary Hospital team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Manly Road 24hr Veterinary Hospital in Brisbane, QLD, Australia (4.5★ on Google!) and took a quick look at your website on mobile (manlyroadvet.com.au).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Manly Road 24hr Veterinary Hospital's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Manly Road 24hr Veterinary Hospital team! 👋 Loved seeing your 4.5★ reviews in Brisbane, QLD, Australia. I just ran a quick mobile audit on manlyroadvet.com.au and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-03 09:51:00",
+      "updated_at": "2026-12-03 09:52:25",
+      "screenshot_desktop": "/screenshots/lead_292_manly_road_24hr_veterinary_hospital_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_292_manly_road_24hr_veterinary_hospital_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 48,
+          "load_time_ms": 1866,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Animal hospital",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Manly Road 24hr Veterinary Hospital"
+        },
+        "screenshot_url": "/screenshots/lead_292_manly_road_24hr_veterinary_hospital_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_292_manly_road_24hr_veterinary_hospital_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_292_manly_road_24hr_veterinary_hospital_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.manlyroadvet.com.au/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Animal hospital.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Animal hospital",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 291,
+      "business_name": "Animal Referral Hospital (ARH) Brisbane - 24 Hour Emergency & Specialist Vet",
+      "category": "Animal hospital",
+      "location": "Brisbane, QLD, Australia",
+      "phone": "+61 7 3172 0593",
+      "email": "brisbane@arhvets.com",
+      "website": "https://www.emergencyvet.com.au/our-network/arh-home/arh-brisbane.html/?utm_source=google&utm_medium=organic&utm_campaign=local_seo&utm_term=arh_brisbane",
+      "place_url": "https://www.google.com/maps/place/Animal+Referral+Hospital+%28ARH%29+Brisbane+-+24+Hour+Emergency+%26+Specialist+Vet/data=!4m7!3m6!1s0x6b914e2670bfffff:0x12cc748a4626fed6!8m2!3d-27.5405768!4d152.9537841!16s%2Fg%2F11d_1dmkpl!19sChIJ__-_cCZOkWsR1v4mRop0zBI",
+      "address": "Centenary Technology Park, 532 Seventeen Mile Rocks Rd, Sinnamon Park QLD 4073, Australia",
+      "rating": 4.6,
+      "reviews_count": 611,
+      "reviews_snippet": "We are beyond grateful for the incredible care Pepsi received at Animal Referral Hospital Brisbane. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 1659, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Animal hospital\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Animal Referral Hospital (ARH) Brisbane - 24 Hour Specialist Vet\"}, \"screenshot_url\": \"/screenshots/lead_291_animal_referral_hospital_arh_brisbane_24_hour_emergency_spec_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_291_animal_referral_hospital_arh_brisbane_24_hour_emergency_spec_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_291_animal_referral_hospital_arh_brisbane_24_hour_emergency_spec_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.emergencyvet.com.au/our-network/arh-home/arh-brisbane.html/?utm_source=google&utm_medium=organic&utm_campaign=local_seo&utm_term=arh_brisbane) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Animal hospital, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Animal hospital\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on emergencyvet.com.au",
+      "draft_email_body": "Hi Animal Referral Hospital (ARH) Brisbane - 24 Hour Emergency & Specialist Vet team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out Animal Referral Hospital (ARH) Brisbane - 24 Hour Emergency & Specialist Vet in Brisbane, QLD, Australia (4.6★ on Google!) and took a quick look at your website on mobile (emergencyvet.com.au).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: no direct commission-free online ordering or instant booking workflow found for animal hospital, and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how Animal Referral Hospital (ARH) Brisbane - 24 Hour Emergency & Specialist Vet's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi Animal Referral Hospital (ARH) Brisbane - 24 Hour Emergency & Specialist Vet team! 👋 Loved seeing your 4.6★ reviews in Brisbane, QLD, Australia. I just ran a quick mobile audit on emergencyvet.com.au and spotted 2 simple fixes (no direct commission-free online ordering or instant booking workflow found for animal hospital) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-03 09:51:00",
+      "updated_at": "2026-12-03 09:51:45",
+      "screenshot_desktop": "/screenshots/lead_291_animal_referral_hospital_arh_brisbane_24_hour_emergency_spec_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_291_animal_referral_hospital_arh_brisbane_24_hour_emergency_spec_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 1659,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Animal hospital",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Animal Referral Hospital (ARH) Brisbane - 24 Hour Specialist Vet"
+        },
+        "screenshot_url": "/screenshots/lead_291_animal_referral_hospital_arh_brisbane_24_hour_emergency_spec_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_291_animal_referral_hospital_arh_brisbane_24_hour_emergency_spec_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_291_animal_referral_hospital_arh_brisbane_24_hour_emergency_spec_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.emergencyvet.com.au/our-network/arh-home/arh-brisbane.html/?utm_source=google&utm_medium=organic&utm_campaign=local_seo&utm_term=arh_brisbane) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Animal hospital, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Animal hospital",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 290,
+      "business_name": "South Brisbane Vet",
+      "category": "Veterinarian",
+      "location": "Brisbane, QLD, Australia",
+      "phone": "+61 7 3846 0043",
+      "email": "southbrisbanevet@gmail.com",
+      "website": "http://www.southbrisbanevet.com.au/",
+      "place_url": "https://www.google.com/maps/place/South+Brisbane+Vet/data=!4m7!3m6!1s0x6b9151171ca1154b:0x655113f400b9db92!8m2!3d-27.4857024!4d153.0065356!16s%2Fg%2F11khrky21c!19sChIJSxWhHBdRkWsRktu5APQTUWU",
+      "address": "156 Hardgrave Rd, West End QLD 4101, Australia",
+      "rating": 4.9,
+      "reviews_count": 373,
+      "reviews_snippet": "Thank you to Dr Duval & the team for the great care of my Staffy. His teeth are looking great, and the follow up care is reassuring.\nWell worth the traffic & the 4 hour round trips to get it all done on my day …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 384, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"South Brisbane Vet | Veterinarian | 156 Hardgrave Road, West End QLD, Australia\"}, \"screenshot_url\": \"/screenshots/lead_290_south_brisbane_vet_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_290_south_brisbane_vet_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_290_south_brisbane_vet_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.southbrisbanevet.com.au/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "noticed something on southbrisbanevet.com.au",
+      "draft_email_body": "Hi South Brisbane Vet team — quick question for the owner or whoever manages your website & online orders:\n\nI was checking out South Brisbane Vet in Brisbane, QLD, Australia (4.9★ on Google!) and took a quick look at your website on mobile (southbrisbanevet.com.au).\n\nWhile your reputation is fantastic, I noticed a couple of simple things on the site that might be costing you customers—specifically: website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning), and the lack of a streamlined 1-click mobile booking/ordering flow.\n\nI actually sketched out a quick 3-point visual concept preview showing how South Brisbane Vet's mobile experience would look with these fixed.\n\nWould it be okay if I sent that preview link over?\n\nBest regards,\nZai Ebad\nIndependent Full-Stack Developer\nWhatsApp / Direct: +92 329 3246454 (03293246454)\nEmail: zaiebad56@gmail.com",
+      "draft_whatsapp_msg": "Hi South Brisbane Vet team! 👋 Loved seeing your 4.9★ reviews in Brisbane, QLD, Australia. I just ran a quick mobile audit on southbrisbanevet.com.au and spotted 2 simple fixes (website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning)) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free visual summary here?",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-03 09:51:00",
+      "updated_at": "2026-12-03 09:51:07",
+      "screenshot_desktop": "/screenshots/lead_290_south_brisbane_vet_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_290_south_brisbane_vet_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 384,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "South Brisbane Vet | Veterinarian | 156 Hardgrave Road, West End QLD, Australia"
+        },
+        "screenshot_url": "/screenshots/lead_290_south_brisbane_vet_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_290_south_brisbane_vet_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_290_south_brisbane_vet_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.southbrisbanevet.com.au/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -16534,7 +17125,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:24",
-      "updated_at": "2026-11-30 14:53:13",
+      "updated_at": "2026-12-03 09:48:02",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -16598,7 +17189,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:06",
-      "updated_at": "2026-11-30 14:53:12",
+      "updated_at": "2026-12-03 09:47:53",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -16784,7 +17375,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:41:18",
-      "updated_at": "2026-11-30 14:53:10",
+      "updated_at": "2026-12-03 09:47:52",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -17008,6 +17599,510 @@
   ],
   "logs": [
     {
+      "id": 2312,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Veterinary Clinics' in 'Brisbane, QLD, Australia'. Dispatched 9 outreach messages. Daily emails: 12/60.",
+      "created_at": "2026-12-03 09:55:48"
+    },
+    {
+      "id": 2311,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Fortitude Valley Vet' at fortitudevalleyvet@gmail.com",
+      "created_at": "2026-12-03 09:55:44"
+    },
+    {
+      "id": 2310,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to fortitudevalleyvet@gmail.com",
+      "created_at": "2026-12-03 09:55:44"
+    },
+    {
+      "id": 2309,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Fortitude Valley Vet' -> Priority: MEDIUM (Score: 73/100)",
+      "created_at": "2026-12-03 09:55:43"
+    },
+    {
+      "id": 2308,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Fortitude Valley Vet' -> Desktop: screenshots/lead_298_fortitude_valley_vet_desktop.png | Mobile: screenshots/lead_298_fortitude_valley_vet_mobile.png",
+      "created_at": "2026-12-03 09:55:43"
+    },
+    {
+      "id": 2307,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Fortitude Valley Vet' (http://www.fortitudevalleyvet.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-03 09:55:37"
+    },
+    {
+      "id": 2306,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Animal Emergency Centre (AEC) Woolloongabba - 24/7 Emergency & After-Hours Vet' at aec.woolloongabba@aecvet.com.au",
+      "created_at": "2026-12-03 09:55:15"
+    },
+    {
+      "id": 2305,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to aec.woolloongabba@aecvet.com.au",
+      "created_at": "2026-12-03 09:55:15"
+    },
+    {
+      "id": 2304,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Animal Emergency Centre (AEC) Woolloongabba - 24/7 Emergency & After-Hours Vet' -> Priority: MEDIUM (Score: 68/100)",
+      "created_at": "2026-12-03 09:55:14"
+    },
+    {
+      "id": 2303,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Animal Emergency Centre (AEC) Woolloongabba - 24/7 Emergency & After-Hours Vet' -> Desktop: screenshots/lead_297_animal_emergency_centre_aec_woolloongabba_24_7_emergency_aft_desktop.png | Mobile: screenshots/lead_297_animal_emergency_centre_aec_woolloongabba_24_7_emergency_aft_mobile.png",
+      "created_at": "2026-12-03 09:55:14"
+    },
+    {
+      "id": 2302,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Animal Emergency Centre (AEC) Woolloongabba - 24/7 Emergency & After-Hours Vet' (https://www.emergencyvet.com.au/our-network/aec-home/aec-woolloongabba.html/?utm_source=google&utm_medium=organic&utm_campaign=local_seo&utm_term=aec_woolloongabba) & capturing screenshots...",
+      "created_at": "2026-12-03 09:55:06"
+    },
+    {
+      "id": 2301,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Highgate Hill Veterinary Surgery' at highgatehillvet@gmail.com",
+      "created_at": "2026-12-03 09:54:35"
+    },
+    {
+      "id": 2300,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to highgatehillvet@gmail.com",
+      "created_at": "2026-12-03 09:54:35"
+    },
+    {
+      "id": 2299,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Highgate Hill Veterinary Surgery' -> Priority: MEDIUM (Score: 73/100)",
+      "created_at": "2026-12-03 09:54:34"
+    },
+    {
+      "id": 2298,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Highgate Hill Veterinary Surgery' -> Desktop: screenshots/lead_296_highgate_hill_veterinary_surgery_desktop.png | Mobile: screenshots/lead_296_highgate_hill_veterinary_surgery_mobile.png",
+      "created_at": "2026-12-03 09:54:34"
+    },
+    {
+      "id": 2297,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Highgate Hill Veterinary Surgery' (http://www.highgatehillvet.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-03 09:54:29"
+    },
+    {
+      "id": 2296,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 6/9] Contacted 'QVS Queensland Veterinary Specialists' via WhatsApp/Phone at +61 7 3359 0777",
+      "created_at": "2026-12-03 09:53:58"
+    },
+    {
+      "id": 2295,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +61 7 3359 0777 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-03 09:53:58"
+    },
+    {
+      "id": 2294,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'QVS Queensland Veterinary Specialists' -> Priority: HIGH (Score: 25/100)",
+      "created_at": "2026-12-03 09:53:58"
+    },
+    {
+      "id": 2293,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "No website for 'QVS Queensland Veterinary Specialists' -> Saved Digital Audit Card: screenshots/lead_295_qvs_queensland_veterinary_specialists_maps.png",
+      "created_at": "2026-12-03 09:53:58"
+    },
+    {
+      "id": 2292,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'QVS Queensland Veterinary Specialists' (https://www.qvs.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-03 09:53:57"
+    },
+    {
+      "id": 2291,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Brisbane Veterinary Emergency & Critical Care Service (BVECCS)' at contactus@bveccs.com.au",
+      "created_at": "2026-12-03 09:53:34"
+    },
+    {
+      "id": 2290,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to contactus@bveccs.com.au",
+      "created_at": "2026-12-03 09:53:34"
+    },
+    {
+      "id": 2289,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Brisbane Veterinary Emergency & Critical Care Service (BVECCS)' -> Priority: HIGH (Score: 38/100)",
+      "created_at": "2026-12-03 09:53:31"
+    },
+    {
+      "id": 2288,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Brisbane Veterinary Emergency & Critical Care Service (BVECCS)' -> Desktop: screenshots/lead_294_brisbane_veterinary_emergency_critical_care_service_bveccs_desktop.png | Mobile: screenshots/lead_294_brisbane_veterinary_emergency_critical_care_service_bveccs_mobile.png",
+      "created_at": "2026-12-03 09:53:31"
+    },
+    {
+      "id": 2287,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Brisbane Veterinary Emergency & Critical Care Service (BVECCS)' (http://www.bveccs.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-03 09:53:18"
+    },
+    {
+      "id": 2286,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 4/9] Contacted 'Pawssum Mobile Vets Brisbane' via WhatsApp/Phone at +61 480 030 580",
+      "created_at": "2026-12-03 09:53:03"
+    },
+    {
+      "id": 2285,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +61 480 030 580 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-03 09:53:03"
+    },
+    {
+      "id": 2284,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Pawssum Mobile Vets Brisbane' -> Priority: MEDIUM (Score: 88/100)",
+      "created_at": "2026-12-03 09:53:03"
+    },
+    {
+      "id": 2283,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Pawssum Mobile Vets Brisbane' -> Desktop: screenshots/lead_293_pawssum_mobile_vets_brisbane_desktop.png | Mobile: screenshots/lead_293_pawssum_mobile_vets_brisbane_mobile.png",
+      "created_at": "2026-12-03 09:53:03"
+    },
+    {
+      "id": 2282,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Pawssum Mobile Vets Brisbane' (https://www.pawssum.com.au/brisbane-mobile-vet/) & capturing screenshots...",
+      "created_at": "2026-12-03 09:52:52"
+    },
+    {
+      "id": 2281,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Manly Road 24hr Veterinary Hospital' at info@manlyroadvet.com.au",
+      "created_at": "2026-12-03 09:52:25"
+    },
+    {
+      "id": 2280,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@manlyroadvet.com.au",
+      "created_at": "2026-12-03 09:52:25"
+    },
+    {
+      "id": 2279,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Manly Road 24hr Veterinary Hospital' -> Priority: HIGH (Score: 48/100)",
+      "created_at": "2026-12-03 09:52:24"
+    },
+    {
+      "id": 2278,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Manly Road 24hr Veterinary Hospital' -> Desktop: screenshots/lead_292_manly_road_24hr_veterinary_hospital_desktop.png | Mobile: screenshots/lead_292_manly_road_24hr_veterinary_hospital_mobile.png",
+      "created_at": "2026-12-03 09:52:24"
+    },
+    {
+      "id": 2277,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Manly Road 24hr Veterinary Hospital' (http://www.manlyroadvet.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-03 09:52:10"
+    },
+    {
+      "id": 2276,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Animal Referral Hospital (ARH) Brisbane - 24 Hour Emergency & Specialist Vet' at brisbane@arhvets.com",
+      "created_at": "2026-12-03 09:51:45"
+    },
+    {
+      "id": 2275,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to brisbane@arhvets.com",
+      "created_at": "2026-12-03 09:51:45"
+    },
+    {
+      "id": 2274,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'Animal Referral Hospital (ARH) Brisbane - 24 Hour Emergency & Specialist Vet' -> Priority: HIGH (Score: 63/100)",
+      "created_at": "2026-12-03 09:51:44"
+    },
+    {
+      "id": 2273,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Animal Referral Hospital (ARH) Brisbane - 24 Hour Emergency & Specialist Vet' -> Desktop: screenshots/lead_291_animal_referral_hospital_arh_brisbane_24_hour_emergency_spec_desktop.png | Mobile: screenshots/lead_291_animal_referral_hospital_arh_brisbane_24_hour_emergency_spec_mobile.png",
+      "created_at": "2026-12-03 09:51:44"
+    },
+    {
+      "id": 2272,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Animal Referral Hospital (ARH) Brisbane - 24 Hour Emergency & Specialist Vet' (https://www.emergencyvet.com.au/our-network/arh-home/arh-brisbane.html/?utm_source=google&utm_medium=organic&utm_campaign=local_seo&utm_term=arh_brisbane) & capturing screenshots...",
+      "created_at": "2026-12-03 09:51:35"
+    },
+    {
+      "id": 2271,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'South Brisbane Vet' at southbrisbanevet@gmail.com",
+      "created_at": "2026-12-03 09:51:07"
+    },
+    {
+      "id": 2270,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to southbrisbanevet@gmail.com",
+      "created_at": "2026-12-03 09:51:07"
+    },
+    {
+      "id": 2269,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Screenshots complete for 'South Brisbane Vet' -> Priority: MEDIUM (Score: 73/100)",
+      "created_at": "2026-12-03 09:51:06"
+    },
+    {
+      "id": 2268,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'South Brisbane Vet' -> Desktop: screenshots/lead_290_south_brisbane_vet_desktop.png | Mobile: screenshots/lead_290_south_brisbane_vet_mobile.png",
+      "created_at": "2026-12-03 09:51:06"
+    },
+    {
+      "id": 2267,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'South Brisbane Vet' (http://www.southbrisbanevet.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-03 09:51:00"
+    },
+    {
+      "id": 2266,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Veterinary Clinics' in 'Brisbane, QLD, Australia': Saved 9 new unique leads to database.",
+      "created_at": "2026-12-03 09:51:00"
+    },
+    {
+      "id": 2265,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 14 new real businesses.",
+      "created_at": "2026-12-03 09:51:00"
+    },
+    {
+      "id": 2264,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: The Glen Veterinary Surgery - Brisbane | Veterinarian | Phone: +61 7 3300 9444 | Address: Unit 7/23 Glen Affric St, The Gap QLD 4061, Australia | Rating: 4.9 (144 reviews) | Website: http://theglenvet.com.au/",
+      "created_at": "2026-12-03 09:51:00"
+    },
+    {
+      "id": 2263,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Windsor Veterinary Surgery | Veterinarian | Phone: +61 7 3850 5080 | Address: 218 Lutwyche Rd, Windsor QLD 4030, Australia | Rating: 4.9 (72 reviews) | Website: http://windsorvetsurgery.com/",
+      "created_at": "2026-12-03 09:50:54"
+    },
+    {
+      "id": 2262,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Ashgrove Avenue Veterinary Clinic | Veterinarian | Phone: +61 7 3366 6666 | Address: 32 Ashgrove Ave, Ashgrove QLD 4060, Australia | Rating: 4.9 (309 reviews) | Website: https://www.ashgrovevet.com.au/?utm_source=google&utm_medium=organic&utm_campaign=listings",
+      "created_at": "2026-12-03 09:50:46"
+    },
+    {
+      "id": 2261,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Brisbane Pet Surgery | Veterinarian | Phone: +61 7 3064 1064 | Address: 50 Theodore St, Eagle Farm QLD 4009, Australia | Rating: 4.7 (413 reviews) | Website: https://www.brisbanepetsurgery.com.au/",
+      "created_at": "2026-12-03 09:50:30"
+    },
+    {
+      "id": 2260,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Brisbane Bird & Exotics Veterinary Service | Veterinarian | Phone: +61 7 3217 3533 | Address: 191 Cornwall St, Greenslopes QLD 4120, Australia | Rating: 4.7 (579 reviews) | Website: http://www.bbevs.com.au/",
+      "created_at": "2026-12-03 09:50:22"
+    },
+    {
+      "id": 2259,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Fortitude Valley Vet | Veterinarian | Phone: +61 7 3216 0045 | Address: Shop 15/1000 Ann St, Fortitude Valley QLD 4006, Australia | Rating: 4.8 (621 reviews) | Website: http://www.fortitudevalleyvet.com.au/",
+      "created_at": "2026-12-03 09:50:16"
+    },
+    {
+      "id": 2258,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Animal Emergency Centre (AEC) Woolloongabba - 24/7 Emergency & After-Hours Vet | Emergency veterinarian service | Phone: +61 7 3456 0500 | Address: 14 Cleveland St, Stones Corner QLD 4120, Australia | Rating: 4.2 (438 reviews) | Website: https://www.emergencyvet.com.au/our-network/aec-home/aec-woolloongabba.html/?utm_source=google&utm_medium=organic&utm_campaign=local_seo&utm_term=aec_woolloongabba",
+      "created_at": "2026-12-03 09:50:08"
+    },
+    {
+      "id": 2257,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Highgate Hill Veterinary Surgery | Veterinarian | Phone: +61 7 3844 8822 | Address: 5 Manilla St, East Brisbane QLD 4169, Australia | Rating: 4.8 (382 reviews) | Website: http://www.highgatehillvet.com.au/",
+      "created_at": "2026-12-03 09:49:59"
+    },
+    {
+      "id": 2256,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: QVS Queensland Veterinary Specialists | Veterinarian | Phone: +61 7 3359 0777 | Address: 45 Hayward St, Stafford QLD 4053, Australia | Rating: 4.7 (701 reviews) | Website: https://www.qvs.com.au/",
+      "created_at": "2026-12-03 09:49:52"
+    },
+    {
+      "id": 2255,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Brisbane Veterinary Emergency & Critical Care Service (BVECCS) | Emergency veterinarian service | Phone: +61 7 3264 9400 | Address: 53 Old Northern Rd, Albany Creek QLD 4035, Australia | Rating: 4.7 (250 reviews) | Website: http://www.bveccs.com.au/",
+      "created_at": "2026-12-03 09:49:42"
+    },
+    {
+      "id": 2254,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Pawssum Mobile Vets Brisbane | Veterinarian | Phone: +61 480 030 580 | Address: 97 Creek St, Brisbane City QLD 4000, Australia | Rating: 4.6 (137 reviews) | Website: https://www.pawssum.com.au/brisbane-mobile-vet/",
+      "created_at": "2026-12-03 09:49:32"
+    },
+    {
+      "id": 2253,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Manly Road 24hr Veterinary Hospital | Animal hospital | Phone: +61 7 3396 9733 | Address: 219 Manly Rd, Manly West QLD 4179, Australia | Rating: 4.5 (1020 reviews) | Website: http://www.manlyroadvet.com.au/",
+      "created_at": "2026-12-03 09:49:22"
+    },
+    {
+      "id": 2252,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Animal Referral Hospital (ARH) Brisbane - 24 Hour Emergency & Specialist Vet | Animal hospital | Phone: +61 7 3172 0593 | Address: Centenary Technology Park, 532 Seventeen Mile Rocks Rd, Sinnamon Park QLD 4073, Australia | Rating: 4.6 (611 reviews) | Website: https://www.emergencyvet.com.au/our-network/arh-home/arh-brisbane.html/?utm_source=google&utm_medium=organic&utm_campaign=local_seo&utm_term=arh_brisbane",
+      "created_at": "2026-12-03 09:49:03"
+    },
+    {
+      "id": 2251,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: South Brisbane Vet | Veterinarian | Phone: +61 7 3846 0043 | Address: 156 Hardgrave Rd, West End QLD 4101, Australia | Rating: 4.9 (373 reviews) | Website: http://www.southbrisbanevet.com.au/",
+      "created_at": "2026-12-03 09:48:50"
+    },
+    {
+      "id": 2250,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 50 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-03 09:48:43"
+    },
+    {
+      "id": 2249,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Veterinary Clinics in Brisbane, QLD, Australia' (target 14 new leads)",
+      "created_at": "2026-12-03 09:48:02"
+    },
+    {
+      "id": 2248,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #18: 'Veterinary Clinics' in 'Brisbane, QLD, Australia' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-03 09:48:02"
+    },
+    {
+      "id": 2247,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Canoe' at donations@oliverbonacini.com",
+      "created_at": "2026-12-03 09:48:02"
+    },
+    {
+      "id": 2246,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to donations@oliverbonacini.com",
+      "created_at": "2026-12-03 09:48:02"
+    },
+    {
+      "id": 2245,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Antler Kitchen & Bar' at info@antlerkitchenbar.com",
+      "created_at": "2026-12-03 09:47:53"
+    },
+    {
+      "id": 2244,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@antlerkitchenbar.com",
+      "created_at": "2026-12-03 09:47:53"
+    },
+    {
+      "id": 2243,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Lal Chand Cafe' at redmoonbakeryfdk@gmail.com",
+      "created_at": "2026-12-03 09:47:52"
+    },
+    {
+      "id": 2242,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to redmoonbakeryfdk@gmail.com",
+      "created_at": "2026-12-03 09:47:52"
+    },
+    {
+      "id": 2241,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
+      "created_at": "2026-12-03 09:47:47"
+    },
+    {
       "id": 2240,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -17202,520 +18297,16 @@
       "module": "AUDITOR",
       "message": "Live Website Screenshots captured for 'Seven Coffee Roasters Market & Cafe' -> Desktop: screenshots/lead_284_seven_coffee_roasters_market_cafe_desktop.png | Mobile: screenshots/lead_284_seven_coffee_roasters_market_cafe_mobile.png",
       "created_at": "2026-12-02 05:28:54"
-    },
-    {
-      "id": 2212,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Seven Coffee Roasters Market & Cafe' (https://sevencoffeeroasters.com/pages/seven-market-cafe) & capturing screenshots...",
-      "created_at": "2026-12-02 05:28:47"
-    },
-    {
-      "id": 2211,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 3/9] Contacted 'Olympia Coffee Roasting' via WhatsApp/Phone at (206) 644-5000",
-      "created_at": "2026-12-02 05:28:21"
-    },
-    {
-      "id": 2210,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (206) 644-5000 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-02 05:28:21"
-    },
-    {
-      "id": 2209,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Olympia Coffee Roasting' -> Priority: HIGH (Score: 25/100)",
-      "created_at": "2026-12-02 05:28:21"
-    },
-    {
-      "id": 2208,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "No website for 'Olympia Coffee Roasting' -> Saved Digital Audit Card: screenshots/lead_283_olympia_coffee_roasting_maps.png",
-      "created_at": "2026-12-02 05:28:21"
-    },
-    {
-      "id": 2207,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Olympia Coffee Roasting' (https://olympiacoffee.com/) & capturing screenshots...",
-      "created_at": "2026-12-02 05:28:05"
-    },
-    {
-      "id": 2206,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Overcast Coffee' at overcastcoffeeco@gmail.com",
-      "created_at": "2026-12-02 05:27:49"
-    },
-    {
-      "id": 2205,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to overcastcoffeeco@gmail.com",
-      "created_at": "2026-12-02 05:27:49"
-    },
-    {
-      "id": 2204,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Overcast Coffee' -> Priority: MEDIUM (Score: 73/100)",
-      "created_at": "2026-12-02 05:27:46"
-    },
-    {
-      "id": 2203,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Overcast Coffee' -> Desktop: screenshots/lead_282_overcast_coffee_desktop.png | Mobile: screenshots/lead_282_overcast_coffee_mobile.png",
-      "created_at": "2026-12-02 05:27:45"
-    },
-    {
-      "id": 2202,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Overcast Coffee' (http://www.overcastcoffee.co/) & capturing screenshots...",
-      "created_at": "2026-12-02 05:27:40"
-    },
-    {
-      "id": 2201,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'The Good Coffee Company' at orders@thegoodcoffee.company",
-      "created_at": "2026-12-02 05:27:13"
-    },
-    {
-      "id": 2200,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to orders@thegoodcoffee.company",
-      "created_at": "2026-12-02 05:27:13"
-    },
-    {
-      "id": 2199,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'The Good Coffee Company' -> Priority: MEDIUM (Score: 73/100)",
-      "created_at": "2026-12-02 05:27:12"
-    },
-    {
-      "id": 2198,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Good Coffee Company' -> Desktop: screenshots/lead_281_the_good_coffee_company_desktop.png | Mobile: screenshots/lead_281_the_good_coffee_company_mobile.png",
-      "created_at": "2026-12-02 05:27:11"
-    },
-    {
-      "id": 2197,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Good Coffee Company' (http://thegoodcoffee.company/) & capturing screenshots...",
-      "created_at": "2026-12-02 05:27:04"
-    },
-    {
-      "id": 2196,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Coffee Shops & Roasters' in 'Seattle, WA, USA': Saved 9 new unique leads to database.",
-      "created_at": "2026-12-02 05:27:04"
-    },
-    {
-      "id": 2195,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 14 new real businesses.",
-      "created_at": "2026-12-02 05:27:04"
-    },
-    {
-      "id": 2194,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Victrola Coffee Roasters | Cafe | Phone: (425) 322-4524 | Address: 108 Pine St, Seattle, WA 98101 | Rating: 4.4 (1421 reviews) | Website: https://www.victrolacoffee.com/",
-      "created_at": "2026-12-02 05:27:04"
-    },
-    {
-      "id": 2193,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Hagen Coffee Roasters | Coffee shop | Phone: N/A | Address: 1420 5th Ave, Seattle, WA 98101 | Rating: 4.2 (25 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-02 05:26:58"
-    },
-    {
-      "id": 2192,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Hagen Coffee Roasters' -> Google Maps listing screenshot saved: screenshots/hagen_coffee_roasters_534f62_maps.png",
-      "created_at": "2026-12-02 05:26:58"
-    },
-    {
-      "id": 2191,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Slow Day Coffee | Coffee shop | Phone: N/A | Address: 2103 3rd Ave, Seattle, WA 98121 | Rating: 4.8 (190 reviews) | Website: https://slowday.coffee/",
-      "created_at": "2026-12-02 05:26:51"
-    },
-    {
-      "id": 2190,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Coffee TAB | Coffee shop | Phone: (425) 243-7356 | Address: 211 Lenora St Suit A, Seattle, WA 98121 | Rating: 4.7 (650 reviews) | Website: http://coffeetab.org/",
-      "created_at": "2026-12-02 05:26:44"
-    },
-    {
-      "id": 2189,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: URL Coffee | Coffee shop | Phone: N/A | Address: 524 Broadway, Seattle, WA 98122 | Rating: 4.8 (479 reviews) | Website: http://urlcoffee.square.site/",
-      "created_at": "2026-12-02 05:26:34"
-    },
-    {
-      "id": 2188,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: gloom coffee | Coffee roastery | Phone: N/A | Address: 240 2nd Ave Ext S #103, Seattle, WA 98104 | Rating: 4.8 (100 reviews) | Website: http://gloom.coffee/",
-      "created_at": "2026-12-02 05:26:27"
-    },
-    {
-      "id": 2187,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Storyville Coffee Pike Place | Coffee shop | Phone: (206) 780-5777 | Address: 94 Pike St Top floor Suite 34, Seattle, WA 98101 | Rating: 4.6 (3258 reviews) | Website: https://storyville.com/pages/pike-place-market",
-      "created_at": "2026-12-02 05:26:18"
-    },
-    {
-      "id": 2186,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Victrola Coffee Roasters | Coffee shop | Phone: (800) 575-5282 | Address: 310 E Pike St, Seattle, WA 98122 | Rating: 4.5 (1236 reviews) | Website: http://www.victrolacoffee.com/",
-      "created_at": "2026-12-02 05:26:10"
-    },
-    {
-      "id": 2185,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Hello Em Việt Coffee & Roastery | Coffee shop | Phone: (206) 323-4387 | Address: 1227 S Weller St, Seattle, WA 98144 | Rating: 4.7 (778 reviews) | Website: https://www.helloem.coffee/",
-      "created_at": "2026-12-02 05:26:03"
-    },
-    {
-      "id": 2184,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Lighthouse Roasters | Coffee roastery | Phone: (206) 633-4775 | Address: 400 N 43rd St, Seattle, WA 98103 | Rating: 4.8 (1012 reviews) | Website: http://www.lighthouseroasters.com/",
-      "created_at": "2026-12-02 05:25:55"
-    },
-    {
-      "id": 2183,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Seven Coffee Roasters Market & Cafe | Cafe | Phone: N/A | Address: 2007 NE Ravenna Blvd, Seattle, WA 98105 | Rating: 4.8 (1504 reviews) | Website: https://sevencoffeeroasters.com/pages/seven-market-cafe",
-      "created_at": "2026-12-02 05:25:46"
-    },
-    {
-      "id": 2182,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Olympia Coffee Roasting | Coffee shop | Phone: (206) 644-5000 | Address: 1420 5th Ave Ste 103, Seattle, WA 98101 | Rating: 4.4 (481 reviews) | Website: https://olympiacoffee.com/",
-      "created_at": "2026-12-02 05:25:39"
-    },
-    {
-      "id": 2181,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Overcast Coffee | Coffee shop | Phone: (206) 588-2621 | Address: 1517 12th Ave Ste 100, Seattle, WA 98122 | Rating: 4.6 (322 reviews) | Website: http://www.overcastcoffee.co/",
-      "created_at": "2026-12-02 05:23:40"
-    },
-    {
-      "id": 2180,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: The Good Coffee Company | Coffee shop | Phone: (206) 622-5602 | Address: 818 Post Ave, Seattle, WA 98104 | Rating: 4.9 (164 reviews) | Website: http://thegoodcoffee.company/",
-      "created_at": "2026-12-02 05:23:33"
-    },
-    {
-      "id": 2179,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 47 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-02 05:23:25"
-    },
-    {
-      "id": 2178,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Coffee Shops & Roasters in Seattle, WA, USA' (target 14 new leads)",
-      "created_at": "2026-12-02 05:22:37"
-    },
-    {
-      "id": 2177,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #17: 'Coffee Shops & Roasters' in 'Seattle, WA, USA' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-02 05:22:37"
-    },
-    {
-      "id": 2176,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'EBONI & IVORY' at info@eihairextensions.co.uk",
-      "created_at": "2026-12-02 05:22:37"
-    },
-    {
-      "id": 2175,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@eihairextensions.co.uk",
-      "created_at": "2026-12-02 05:22:37"
-    },
-    {
-      "id": 2174,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'News Cafe' at hello@newscafesouthbeach.com",
-      "created_at": "2026-12-02 05:22:36"
-    },
-    {
-      "id": 2173,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@newscafesouthbeach.com",
-      "created_at": "2026-12-02 05:22:36"
-    },
-    {
-      "id": 2172,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'JOEY King St' at accessibility@joeyrestaurants.com",
-      "created_at": "2026-12-02 05:22:35"
-    },
-    {
-      "id": 2171,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to accessibility@joeyrestaurants.com",
-      "created_at": "2026-12-02 05:22:35"
-    },
-    {
-      "id": 2170,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-02 05:22:20"
-    },
-    {
-      "id": 2169,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Luxury Restaurants & Lounges' in 'Dubai, UAE'. Dispatched 8 outreach messages. Daily emails: 11/60.",
-      "created_at": "2026-12-01 06:33:22"
-    },
-    {
-      "id": 2168,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Highest View Lounge & Restaurant' at reservations@gevorahotels.com",
-      "created_at": "2026-12-01 06:33:06"
-    },
-    {
-      "id": 2167,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to reservations@gevorahotels.com",
-      "created_at": "2026-12-01 06:33:06"
-    },
-    {
-      "id": 2166,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Highest View Lounge & Restaurant' -> Priority: MEDIUM (Score: 68/100)",
-      "created_at": "2026-12-01 06:33:05"
-    },
-    {
-      "id": 2165,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Highest View Lounge & Restaurant' -> Desktop: screenshots/lead_280_highest_view_lounge_restaurant_desktop.png | Mobile: screenshots/lead_280_highest_view_lounge_restaurant_mobile.png",
-      "created_at": "2026-12-01 06:33:05"
-    },
-    {
-      "id": 2164,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Highest View Lounge & Restaurant' (http://www.gevorahotels.com/) & capturing screenshots...",
-      "created_at": "2026-12-01 06:32:50"
-    },
-    {
-      "id": 2163,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'ZEA' at reservations@zeadubai.com",
-      "created_at": "2026-12-01 06:32:25"
-    },
-    {
-      "id": 2162,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to reservations@zeadubai.com",
-      "created_at": "2026-12-01 06:32:25"
-    },
-    {
-      "id": 2161,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'ZEA' -> Priority: MEDIUM (Score: 78/100)",
-      "created_at": "2026-12-01 06:32:24"
-    },
-    {
-      "id": 2160,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'ZEA' -> Desktop: screenshots/lead_279_zea_desktop.png | Mobile: screenshots/lead_279_zea_mobile.png",
-      "created_at": "2026-12-01 06:32:24"
-    },
-    {
-      "id": 2159,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'ZEA' (https://zeadubai.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp) & capturing screenshots...",
-      "created_at": "2026-12-01 06:32:16"
-    },
-    {
-      "id": 2158,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Dinner In The Sky' at info@dinnerinthesky.ae",
-      "created_at": "2026-12-01 06:31:43"
-    },
-    {
-      "id": 2157,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@dinnerinthesky.ae",
-      "created_at": "2026-12-01 06:31:43"
-    },
-    {
-      "id": 2156,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Dinner In The Sky' -> Priority: MEDIUM (Score: 88/100)",
-      "created_at": "2026-12-01 06:31:42"
-    },
-    {
-      "id": 2155,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Dinner In The Sky' -> Desktop: screenshots/lead_278_dinner_in_the_sky_desktop.png | Mobile: screenshots/lead_278_dinner_in_the_sky_mobile.png",
-      "created_at": "2026-12-01 06:31:42"
-    },
-    {
-      "id": 2154,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Dinner In The Sky' (https://dinnerinthesky.ae/) & capturing screenshots...",
-      "created_at": "2026-12-01 06:31:33"
-    },
-    {
-      "id": 2153,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Level 43 Sky Lounge' at fp.dxbsf.fpdubai@fourpoints.com",
-      "created_at": "2026-12-01 06:31:00"
-    },
-    {
-      "id": 2152,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to fp.dxbsf.fpdubai@fourpoints.com",
-      "created_at": "2026-12-01 06:31:00"
-    },
-    {
-      "id": 2151,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Level 43 Sky Lounge' -> Priority: MEDIUM (Score: 78/100)",
-      "created_at": "2026-12-01 06:30:59"
-    },
-    {
-      "id": 2150,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Level 43 Sky Lounge' -> Desktop: screenshots/lead_277_level_43_sky_lounge_desktop.png | Mobile: screenshots/lead_277_level_43_sky_lounge_mobile.png",
-      "created_at": "2026-12-01 06:30:59"
-    },
-    {
-      "id": 2149,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Level 43 Sky Lounge' (https://www.level43skylounge.com/) & capturing screenshots...",
-      "created_at": "2026-12-01 06:30:50"
-    },
-    {
-      "id": 2148,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Soiree restaurant and lounge' -> Priority: HIGH (Score: 38/100)",
-      "created_at": "2026-12-01 06:30:29"
-    },
-    {
-      "id": 2147,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Soiree restaurant and lounge' -> Desktop: screenshots/lead_276_soiree_restaurant_and_lounge_desktop.png | Mobile: screenshots/lead_276_soiree_restaurant_and_lounge_mobile.png",
-      "created_at": "2026-12-01 06:30:28"
-    },
-    {
-      "id": 2146,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Soiree restaurant and lounge' (https://soireedxb.com/) & capturing screenshots...",
-      "created_at": "2026-12-01 06:30:19"
-    },
-    {
-      "id": 2145,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Amelia Lounge' at info@amelialounge.com",
-      "created_at": "2026-12-01 06:29:48"
-    },
-    {
-      "id": 2144,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@amelialounge.com",
-      "created_at": "2026-12-01 06:29:48"
-    },
-    {
-      "id": 2143,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Screenshots complete for 'Amelia Lounge' -> Priority: MEDIUM (Score: 78/100)",
-      "created_at": "2026-12-01 06:29:47"
-    },
-    {
-      "id": 2142,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Amelia Lounge' -> Desktop: screenshots/lead_275_amelia_lounge_desktop.png | Mobile: screenshots/lead_275_amelia_lounge_mobile.png",
-      "created_at": "2026-12-01 06:29:47"
-    },
-    {
-      "id": 2141,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Amelia Lounge' (https://amelialounge.com/ameliadubai/) & capturing screenshots...",
-      "created_at": "2026-12-01 06:29:41"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 17,
-    "current_city": "Seattle, WA, USA",
-    "current_category": "Coffee Shops & Roasters",
-    "total_cycles_completed": 17,
-    "last_run_at": "2026-12-02 05:31:51",
+    "rotation_index": 18,
+    "current_city": "Brisbane, QLD, Australia",
+    "current_category": "Veterinary Clinics",
+    "total_cycles_completed": 18,
+    "last_run_at": "2026-12-03 09:55:48",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
