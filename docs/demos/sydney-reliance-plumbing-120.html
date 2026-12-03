@@ -3,401 +3,448 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sydney Reliance Plumbing — Plumber in Sydney | Custom Website Preview</title>
+  <title>Sydney Reliance Plumbing — Plumber in Sydney</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body {
-      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-      background-color: #F4F6FA;
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #F6F7F8;
       color: #0F172A;
-      padding-bottom: 92px;
+      -webkit-font-smoothing: antialiased;
     }
-    .display-font { font-family: 'Space Grotesk', system-ui, sans-serif; }
-    .btn-primary {
-      background-color: #D97706;
-      color: #ffffff;
-      transition: all 0.2s ease;
+    .font-display { font-family: 'Instrument Sans', system-ui, sans-serif; }
+    .btn-solid {
+      background-color: #0F172A;
+      color: #FFFFFF;
+      transition: opacity 0.18s ease;
     }
-    .btn-primary:hover {
-      background-color: #B45309;
-      transform: translateY(-1px);
+    .btn-solid:hover { opacity: 0.86; }
+    .btn-outline {
+      border: 1px solid #0F172A28;
+      color: #0F172A;
+      transition: background-color 0.18s ease;
     }
+    .btn-outline:hover { background-color: #0F172A0A; }
   </style>
 </head>
-<body class="antialiased">
+<body>
 
-  <!-- TOP NAVIGATION -->
-  <nav class="sticky top-0 z-40 backdrop-blur-md bg-white/85 border-b border-black/5">
-    <div class="max-w-6xl mx-auto px-5 h-18 py-3.5 flex items-center justify-between gap-4">
-      <a href="#" class="flex items-center gap-2.5 min-w-0">
-        <span class="w-9 h-9 rounded-xl flex items-center justify-center font-extrabold text-white text-sm shrink-0 shadow-sm"
-              style="background:#D97706;">
-          SY
-        </span>
-        <div class="min-w-0">
-          <div class="font-extrabold text-base tracking-tight truncate" style="color:#0F172A;">Sydney Reliance Plumbing</div>
-          <div class="text-[11px] font-medium truncate" style="color:#475569;">Sydney • ★ 4.9</div>
-        </div>
+  <!-- MINIMAL ARCHITECTURAL HEADER -->
+  <header class="sticky top-0 z-40 backdrop-blur-md border-b" style="background:#F6F7F8EB;border-color:#E2E6EC;">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
+      <a href="#" class="font-display text-xl sm:text-[22px] font-semibold tracking-tight truncate" style="color:#0F172A;">
+        Sydney Reliance Plumbing
       </a>
 
-      <div class="hidden md:flex items-center gap-7" style="color:#0F172A;">
-        <a href="#offerings" class="text-sm font-semibold hover:opacity-75 transition">Services</a><a href="#why-us" class="text-sm font-semibold hover:opacity-75 transition">Instant Quote</a><a href="#reviews" class="text-sm font-semibold hover:opacity-75 transition">Reviews</a><a href="#location" class="text-sm font-semibold hover:opacity-75 transition">Emergency Call</a>
-      </div>
+      <nav class="hidden md:flex items-center gap-8" style="color:#0F172A;">
+        <a href="#services" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Services</a><a href="#about" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Standards</a><a href="#reviews" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Reviews</a><a href="#contact" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Request Quote</a>
+      </nav>
 
-      <div class="flex items-center gap-2.5 shrink-0">
-        <a href="tel:61498147205" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold border border-black/10 hover:bg-black/5 transition">
-          📞 +61 498 147 205
+      <div class="flex items-center gap-4 shrink-0">
+        <a href="tel:61498147205" class="hidden lg:inline-flex items-center gap-1.5 text-[13px] font-medium hover:opacity-65 transition" style="color:#525D6E;">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span>+61 498 147 205</span>
         </a>
-        <button onclick="openBookingModal('')" class="btn-primary px-4 py-2.5 rounded-xl text-xs font-extrabold shadow-sm">
-          Get Instant Free Quote
+        <button onclick="openDrawer('')" class="btn-solid px-4 py-2 text-[13px] font-medium rounded-sm">
+          Request a Quote
         </button>
-      </div>
-    </div>
-  </nav>
-
-  <!-- HERO SECTION -->
-  <header class="relative overflow-hidden" style="background:#0F172A;">
-    <div class="absolute inset-0">
-      <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=85" alt="Sydney Reliance Plumbing" class="w-full h-full object-cover opacity-35" />
-      <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/55 to-black/40"></div>
-    </div>
-
-    <div class="relative max-w-6xl mx-auto px-5 py-20 md:py-28 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-      <div class="lg:col-span-8 text-white">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-xs font-semibold text-amber-300 mb-6">
-          <span>★★★★★</span>
-          <span class="text-white">4.9 Rated on Google (106+ Verified Reviews) • Sydney</span>
-        </div>
-
-        <h1 class="display-font text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.08] tracking-tight text-white">
-          Sydney's Favorite <span style="color:#FBBF24;">Plumber</span> Experience — Now Effortless Online.
-        </h1>
-
-        <p class="mt-5 text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
-          Welcome to <strong class="text-white">Sydney Reliance Plumbing</strong>. Discover our full offerings, read verified local reviews, and book or order directly from your phone in seconds — with instant confirmation.
-        </p>
-
-        <div class="mt-8 flex flex-wrap items-center gap-3.5">
-          <button onclick="openBookingModal('')"
-                  class="btn-primary px-7 py-4 rounded-2xl text-sm font-extrabold shadow-lg">
-            Get Instant Free Quote →
-          </button>
-          <a href="#offerings"
-             class="px-7 py-4 rounded-2xl text-sm font-bold bg-white/10 hover:bg-white/20 text-white border border-white/20 backdrop-blur-md transition">
-            24/7 Emergency Dispatch
-          </a>
-        </div>
-
-        <div class="mt-10 grid grid-cols-3 gap-4 max-w-lg pt-6 border-t border-white/15">
-          <div>
-            <div class="text-2xl font-extrabold text-white">4.9★</div>
-            <div class="text-xs text-slate-300 mt-0.5">Google Rating</div>
-          </div>
-          <div>
-            <div class="text-2xl font-extrabold text-white">106+</div>
-            <div class="text-xs text-slate-300 mt-0.5">Happy Customers</div>
-          </div>
-          <div>
-            <div class="text-2xl font-extrabold text-white">&lt; 1.2s</div>
-            <div class="text-xs text-slate-300 mt-0.5">Mobile Load Speed</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- FLOATING QUICK ACTION CARD -->
-      <div class="lg:col-span-4">
-        <div class="rounded-3xl bg-white p-6 shadow-2xl border border-white/20">
-          <div class="text-xs font-extrabold uppercase tracking-wider mb-1" style="color:#D97706;">
-            INSTANT MOBILE ACCESS
-          </div>
-          <h2 class="display-font text-2xl font-bold mb-2" style="color:#0F172A;">
-            Quick Request for Sydney Reliance Plumbing
-          </h2>
-          <p class="text-xs mb-5" style="color:#475569;">
-            Experience how fast your customers can book or inquire on mobile:
-          </p>
-          <form onsubmit="handleDemoSubmit(event)" class="space-y-3">
-            <input type="text" required placeholder="Your Name"
-                   class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2" />
-            <input type="tel" required placeholder="Phone / WhatsApp Number"
-                   class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2" />
-            <select class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm">
-              <option>Same-Day Emergency Repair</option>
-              <option>Full System Upgrade &amp; Install</option>
-              <option>Preventative Inspection &amp; Tune-Up</option>
-            </select>
-            <button type="submit" class="btn-primary w-full py-3.5 rounded-xl text-sm font-extrabold shadow-md">
-              Request Fast Callback
-            </button>
-          </form>
-          <p class="text-[11px] text-center mt-3" style="color:#475569;">
-            🔒 Instant confirmation sent via SMS &amp; Email
-          </p>
-        </div>
       </div>
     </div>
   </header>
 
-  <!-- FEATURED OFFERINGS -->
-  <section id="offerings" class="max-w-6xl mx-auto px-5 py-20">
-    <div class="text-center max-w-2xl mx-auto mb-12">
-      <div class="text-xs font-extrabold uppercase tracking-[0.18em] mb-2" style="color:#D97706;">
-        LICENSED &amp; INSURED PROS
-      </div>
-      <h2 class="display-font text-3xl sm:text-4xl font-bold tracking-tight" style="color:#0F172A;">
-        Fast, Reliable Service Backed by Upfront Pricing
-      </h2>
-    </div>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
-      
-            <article class="group rounded-3xl overflow-hidden bg-white border border-black/5 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
-              <div class="relative h-52 overflow-hidden bg-slate-200">
-                <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80" alt="Same-Day Emergency Repair" loading="lazy"
-                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-[11px] font-bold tracking-wide bg-white/95 text-slate-900 shadow-sm">
-                  24/7 Available
-                </span>
-              </div>
-              <div class="p-6 flex-1 flex flex-col justify-between">
-                <div>
-                  <div class="flex items-start justify-between gap-3 mb-2">
-                    <h3 class="text-xl font-bold leading-snug" style="font-family:'Space Grotesk', system-ui, sans-serif;color:#0F172A;">
-                      Same-Day Emergency Repair
-                    </h3>
-                    <span class="shrink-0 text-sm font-extrabold px-2.5 py-1 rounded-lg" style="background:#FEF3C7;color:#D97706;">
-                      Fast Dispatch
-                    </span>
-                  </div>
-                  <p class="text-sm leading-relaxed" style="color:#475569;">
-                    Rapid local dispatch with fully stocked trucks and transparent upfront quotes.
-                  </p>
-                </div>
-                <button onclick="openBookingModal('Same-Day Emergency Repair')"
-                        class="mt-5 w-full py-2.5 px-4 rounded-xl text-xs font-bold transition border"
-                        style="border-color:#D9770633;color:#D97706;background:#FEF3C766;"
-                        onmouseover="this.style.background='#D97706';this.style.color='#fff';"
-                        onmouseout="this.style.background='#FEF3C766';this.style.color='#D97706';">
-                  Select &amp; Book →
-                </button>
-              </div>
-            </article>
-            
-            <article class="group rounded-3xl overflow-hidden bg-white border border-black/5 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
-              <div class="relative h-52 overflow-hidden bg-slate-200">
-                <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80" alt="Full System Upgrade &amp; Install" loading="lazy"
-                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-[11px] font-bold tracking-wide bg-white/95 text-slate-900 shadow-sm">
-                  Guaranteed
-                </span>
-              </div>
-              <div class="p-6 flex-1 flex flex-col justify-between">
-                <div>
-                  <div class="flex items-start justify-between gap-3 mb-2">
-                    <h3 class="text-xl font-bold leading-snug" style="font-family:'Space Grotesk', system-ui, sans-serif;color:#0F172A;">
-                      Full System Upgrade &amp; Install
-                    </h3>
-                    <span class="shrink-0 text-sm font-extrabold px-2.5 py-1 rounded-lg" style="background:#FEF3C7;color:#D97706;">
-                      Free Estimate
-                    </span>
-                  </div>
-                  <p class="text-sm leading-relaxed" style="color:#475569;">
-                    High-efficiency installations completed cleanly, on schedule, and warranty-backed.
-                  </p>
-                </div>
-                <button onclick="openBookingModal('Full System Upgrade &amp; Install')"
-                        class="mt-5 w-full py-2.5 px-4 rounded-xl text-xs font-bold transition border"
-                        style="border-color:#D9770633;color:#D97706;background:#FEF3C766;"
-                        onmouseover="this.style.background='#D97706';this.style.color='#fff';"
-                        onmouseout="this.style.background='#FEF3C766';this.style.color='#D97706';">
-                  Select &amp; Book →
-                </button>
-              </div>
-            </article>
-            
-            <article class="group rounded-3xl overflow-hidden bg-white border border-black/5 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
-              <div class="relative h-52 overflow-hidden bg-slate-200">
-                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80" alt="Preventative Inspection &amp; Tune-Up" loading="lazy"
-                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-[11px] font-bold tracking-wide bg-white/95 text-slate-900 shadow-sm">
-                  Most Popular
-                </span>
-              </div>
-              <div class="p-6 flex-1 flex flex-col justify-between">
-                <div>
-                  <div class="flex items-start justify-between gap-3 mb-2">
-                    <h3 class="text-xl font-bold leading-snug" style="font-family:'Space Grotesk', system-ui, sans-serif;color:#0F172A;">
-                      Preventative Inspection &amp; Tune-Up
-                    </h3>
-                    <span class="shrink-0 text-sm font-extrabold px-2.5 py-1 rounded-lg" style="background:#FEF3C7;color:#D97706;">
-                      Flat Rate
-                    </span>
-                  </div>
-                  <p class="text-sm leading-relaxed" style="color:#475569;">
-                    Catch expensive breakdowns early with our thorough multi-point safety check.
-                  </p>
-                </div>
-                <button onclick="openBookingModal('Preventative Inspection &amp; Tune-Up')"
-                        class="mt-5 w-full py-2.5 px-4 rounded-xl text-xs font-bold transition border"
-                        style="border-color:#D9770633;color:#D97706;background:#FEF3C766;"
-                        onmouseover="this.style.background='#D97706';this.style.color='#fff';"
-                        onmouseout="this.style.background='#FEF3C766';this.style.color='#D97706';">
-                  Select &amp; Book →
-                </button>
-              </div>
-            </article>
-            
-    </div>
-  </section>
+  <!-- ASYMMETRIC EDITORIAL HERO -->
+  <section class="max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-16 sm:pt-20 sm:pb-24">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
 
-  <!-- WHY CUSTOMERS LOVE THIS UPGRADE -->
-  <section id="why-us" class="py-16 border-y border-black/5 bg-white/60">
-    <div class="max-w-6xl mx-auto px-5">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
-        <div>
-          <div class="text-xs font-extrabold uppercase tracking-[0.18em] mb-2" style="color:#D97706;">
-            BUILT FOR CONVERSION
+      <!-- Left Column: Restraint & Strong Typography -->
+      <div class="lg:col-span-6">
+        <div class="flex items-center gap-2.5 text-[12px] font-medium uppercase tracking-[0.14em] mb-5" style="color:#525D6E;">
+          <span>Plumber</span>
+          <span>·</span>
+          <span>Sydney</span>
+        </div>
+
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-[56px] font-medium leading-[1.06] tracking-[-0.025em]" style="color:#0F172A;">
+          Dependable, licensed local specialists across Sydney.
+        </h1>
+
+        <p class="mt-6 text-[15px] sm:text-base leading-relaxed max-w-lg" style="color:#525D6E;">
+          Sydney Reliance Plumbing provides prompt repairs, clean installations, and straightforward upfront pricing — done right the first time by qualified local tradespeople.
+        </p>
+
+        <div class="mt-9 flex flex-wrap items-center gap-3.5">
+          <button onclick="openDrawer('')" class="btn-solid px-6 py-3.5 text-sm font-medium rounded-sm inline-flex items-center gap-2">
+            <span>Request a Quote</span>
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </button>
+          <a href="#services" class="btn-outline px-6 py-3.5 text-sm font-medium rounded-sm">
+            Our Services
+          </a>
+        </div>
+
+        <!-- Grounded Google Social Proof -->
+        <div class="mt-10 pt-6 border-t flex items-center gap-4" style="border-color:#E2E6EC;">
+          <span class="inline-flex items-center gap-0.5" style="color:#1D4ED8;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+          <div class="text-[13px]" style="color:#525D6E;">
+            <strong style="color:#0F172A;">4.9 out of 5</strong> · Based on 106+ verified Google reviews
           </div>
-          <h2 class="display-font text-3xl font-bold" style="color:#0F172A;">
-            Why Local Customers Choose Sydney Reliance Plumbing
-          </h2>
         </div>
-        <button onclick="openBookingModal('')" class="btn-primary px-5 py-3 rounded-xl text-xs font-extrabold self-start">
-          Try Interactive Booking Flow →
+      </div>
+
+      <!-- Right Column: Cleanly Framed Photography -->
+      <div class="lg:col-span-6">
+        <div class="relative overflow-hidden rounded-sm bg-neutral-200 aspect-[4/3] sm:aspect-[5/4]">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1400&q=85" alt="Sydney Reliance Plumbing in Sydney"
+               class="w-full h-full object-cover" />
+        </div>
+        <div class="mt-3 flex items-center justify-between text-[12px]" style="color:#525D6E;">
+          <span>Sydney Reliance Plumbing — Sydney</span>
+          <span>Mon – Sat · Emergency Callouts Available</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCHITECTURAL INFO BAR -->
+  <section class="border-y" style="border-color:#E2E6EC;background:#FFFFFF;">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x" style="border-color:#E2E6EC;">
+      <div class="py-6 md:pr-8 flex items-start gap-3">
+        <span class="mt-0.5" style="color:#525D6E;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <div>
+          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#525D6E;">Location</div>
+          <div class="text-sm font-medium" style="color:#0F172A;">Sydney, NSW, Australia</div>
+        </div>
+      </div>
+      <div class="py-6 md:px-8 flex items-start gap-3">
+        <span class="mt-0.5" style="color:#525D6E;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+        <div>
+          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#525D6E;">Opening Hours</div>
+          <div class="text-sm font-medium" style="color:#0F172A;">Mon – Sat · Emergency Callouts Available</div>
+        </div>
+      </div>
+      <div class="py-6 md:pl-8 flex items-start gap-3">
+        <span class="mt-0.5" style="color:#525D6E;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+        <div>
+          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#525D6E;">Direct Telephone</div>
+          <a href="tel:61498147205" class="text-sm font-medium underline underline-offset-4 hover:opacity-65 transition" style="color:#0F172A;">+61 498 147 205</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDITORIAL SERVICES LIST -->
+  <section id="services" class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-4 lg:sticky lg:top-24 self-start">
+        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#525D6E;">
+          WHAT WE DO
+        </div>
+        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#0F172A;">
+          Reliable workmanship backed by clear pricing
+        </h2>
+        <p class="mt-4 text-[14px] leading-relaxed" style="color:#525D6E;">
+          We arrive on time, protect your home while we work, and leave every space spotless once the job is complete.
+        </p>
+        <button onclick="openDrawer('')" class="mt-7 btn-solid px-5 py-3 text-[13px] font-medium rounded-sm inline-flex items-center gap-2">
+          <span>Request a Quote</span>
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
         </button>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <div class="lg:col-span-8 border-b" style="border-color:#E2E6EC;">
         
-            <div class="p-7 rounded-3xl bg-white border border-black/5 shadow-sm">
-              <div class="w-11 h-11 rounded-2xl flex items-center justify-center font-extrabold text-sm mb-5"
-                   style="background:#FEF3C7;color:#D97706;">
-                01
+            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
+                 style="border-color:#E2E6EC;">
+              <div class="flex items-start gap-5 max-w-xl">
+                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#525D6E;">01</span>
+                <div>
+                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Instrument Sans', system-ui, sans-serif;color:#0F172A;">
+                    Same-Day Fault Finding &amp; Repairs
+                  </h3>
+                  <p class="text-[14px] leading-relaxed" style="color:#525D6E;">
+                    Fast local response with well-stocked service vans to resolve urgent issues cleanly.
+                  </p>
+                </div>
               </div>
-              <h3 class="text-lg font-bold mb-2" style="color:#0F172A;">Instant Mobile Quote Capture</h3>
-              <p class="text-sm leading-relaxed" style="color:#475569;">Homeowners tap once to send job details + photos directly to your WhatsApp/SMS.</p>
+              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
+                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#EBEEF2;color:#0F172A;">
+                  Priority Dispatch
+                </span>
+                <button onclick="openDrawer('Same-Day Fault Finding &amp; Repairs')"
+                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
+                        style="color:#0F172A;">
+                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </button>
+              </div>
             </div>
             
-            <div class="p-7 rounded-3xl bg-white border border-black/5 shadow-sm">
-              <div class="w-11 h-11 rounded-2xl flex items-center justify-center font-extrabold text-sm mb-5"
-                   style="background:#FEF3C7;color:#D97706;">
-                02
+            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
+                 style="border-color:#E2E6EC;">
+              <div class="flex items-start gap-5 max-w-xl">
+                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#525D6E;">02</span>
+                <div>
+                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Instrument Sans', system-ui, sans-serif;color:#0F172A;">
+                    New Installations &amp; Upgrades
+                  </h3>
+                  <p class="text-[14px] leading-relaxed" style="color:#525D6E;">
+                    Modern, energy-efficient equipment installed to full local compliance standards.
+                  </p>
+                </div>
               </div>
-              <h3 class="text-lg font-bold mb-2" style="color:#0F172A;">Local Google Maps Domination</h3>
-              <p class="text-sm leading-relaxed" style="color:#475569;">Lightning-fast (&lt;1.2s) mobile site built to convert urgent local search traffic.</p>
+              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
+                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#EBEEF2;color:#0F172A;">
+                  Free Estimate
+                </span>
+                <button onclick="openDrawer('New Installations &amp; Upgrades')"
+                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
+                        style="color:#0F172A;">
+                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </button>
+              </div>
             </div>
             
-            <div class="p-7 rounded-3xl bg-white border border-black/5 shadow-sm">
-              <div class="w-11 h-11 rounded-2xl flex items-center justify-center font-extrabold text-sm mb-5"
-                   style="background:#FEF3C7;color:#D97706;">
-                03
+            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
+                 style="border-color:#E2E6EC;">
+              <div class="flex items-start gap-5 max-w-xl">
+                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#525D6E;">03</span>
+                <div>
+                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Instrument Sans', system-ui, sans-serif;color:#0F172A;">
+                    Annual Servicing &amp; Maintenance
+                  </h3>
+                  <p class="text-[14px] leading-relaxed" style="color:#525D6E;">
+                    Preventative safety checks that catch small wear early and prevent costly breakdowns.
+                  </p>
+                </div>
               </div>
-              <h3 class="text-lg font-bold mb-2" style="color:#0F172A;">Trust That Wins Bigger Jobs</h3>
-              <p class="text-sm leading-relaxed" style="color:#475569;">Prominent 5-star reviews, guarantees, and upfront pricing convert 2x more estimates.</p>
+              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
+                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#EBEEF2;color:#0F172A;">
+                  Scheduled
+                </span>
+                <button onclick="openDrawer('Annual Servicing &amp; Maintenance')"
+                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
+                        style="color:#0F172A;">
+                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </button>
+              </div>
+            </div>
+            
+            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
+                 style="border-color:#E2E6EC;">
+              <div class="flex items-start gap-5 max-w-xl">
+                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#525D6E;">04</span>
+                <div>
+                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Instrument Sans', system-ui, sans-serif;color:#0F172A;">
+                    Commercial &amp; Residential Support
+                  </h3>
+                  <p class="text-[14px] leading-relaxed" style="color:#525D6E;">
+                    Trusted ongoing maintenance for homeowners, landlords, and local businesses.
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
+                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#EBEEF2;color:#0F172A;">
+                  Fully Insured
+                </span>
+                <button onclick="openDrawer('Commercial &amp; Residential Support')"
+                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
+                        style="color:#0F172A;">
+                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </button>
+              </div>
             </div>
             
       </div>
     </div>
   </section>
 
-  <!-- VERIFIED GOOGLE REVIEW SPOTLIGHT -->
-  <section id="reviews" class="max-w-5xl mx-auto px-5 py-20">
-    <div class="rounded-[2rem] p-8 sm:p-12 text-center shadow-sm border border-black/5" style="background:#FFFFFF;">
-      <div class="text-amber-400 text-2xl tracking-widest mb-4">★★★★★</div>
-      <blockquote class="display-font text-2xl sm:text-3xl font-semibold leading-snug max-w-3xl mx-auto" style="color:#0F172A;">
-        “I highly recommend Chris and his team. He is prompt, honest and takes pride in his work. I am very happy with the work he has done to fix my leaking hot water system.”
-      </blockquote>
-      <div class="mt-6 text-sm font-bold" style="color:#D97706;">
-        Verified Google Customer • 4.9★ Average across 106+ Reviews
-      </div>
-    </div>
-  </section>
-
-  <!-- LOCATION & CONTACT CARD -->
-  <section id="location" class="max-w-6xl mx-auto px-5 pb-20">
-    <div class="rounded-[2rem] p-8 sm:p-12 text-white grid grid-cols-1 md:grid-cols-2 gap-8 items-center"
-         style="background:#0F172A;">
-      <div>
-        <div class="text-xs font-extrabold uppercase tracking-[0.18em] text-amber-300 mb-2">VISIT OR CONTACT US</div>
-        <h2 class="display-font text-3xl sm:text-4xl font-bold mb-4">Sydney Reliance Plumbing</h2>
-        <div class="space-y-3 text-sm text-slate-300">
-          <p>📍 <strong class="text-white">Address:</strong> Sydney, NSW, Australia</p>
-          <p>📞 <strong class="text-white">Phone:</strong> <a href="tel:61498147205" class="underline text-amber-300">+61 498 147 205</a></p>
-          <p>⭐ <strong class="text-white">Reputation:</strong> 4.9 Stars (106+ Verified Reviews)</p>
+  <!-- ABOUT & DETAIL PHOTOGRAPHY -->
+  <section id="about" class="border-t" style="border-color:#E2E6EC;background:#FFFFFF;">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 order-2 lg:order-1">
+        <div class="overflow-hidden rounded-sm bg-neutral-200 aspect-[16/11]">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1100&q=80" alt="Inside Sydney Reliance Plumbing" loading="lazy" class="w-full h-full object-cover" />
         </div>
       </div>
-      <div class="flex flex-col sm:flex-row md:flex-col lg:flex-row gap-3 md:justify-end">
-        <button onclick="openBookingModal('')" class="btn-primary px-6 py-4 rounded-2xl text-sm font-extrabold">
-          Get Instant Free Quote
-        </button>
-        <a href="tel:61498147205" class="px-6 py-4 rounded-2xl text-sm font-bold bg-white/10 hover:bg-white/20 text-white text-center border border-white/15 transition">
-          📞 Call Now
-        </a>
+      <div class="lg:col-span-6 order-1 lg:order-2">
+        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#525D6E;">
+          OUR STANDARD
+        </div>
+        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#0F172A;">
+          Showing up on time and standing behind every job.
+        </h2>
+        <p class="mt-5 text-[15px] leading-relaxed" style="color:#525D6E;">
+          Homeowners across Sydney call Sydney Reliance Plumbing because we communicate clearly, respect your property, and deliver lasting repairs instead of quick patches.
+        </p>
+        <ul class="mt-7 space-y-3.5 pt-6 border-t" style="border-color:#E2E6EC;">
+          
+            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#0F172A;">
+              <span class="mt-0.5" style="color:#1D4ED8;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span>Licensed, insured &amp; vetted local technicians</span>
+            </li>
+            
+            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#0F172A;">
+              <span class="mt-0.5" style="color:#1D4ED8;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span>Clear upfront quotes with zero surprise call-out charges</span>
+            </li>
+            
+            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#0F172A;">
+              <span class="mt-0.5" style="color:#1D4ED8;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span>Workmanship guarantee on every repair and installation</span>
+            </li>
+            
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- INTERACTIVE DEMO MODAL -->
-  <div id="book-modal" class="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm hidden items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-md w-full p-7 shadow-2xl relative">
-      <button onclick="closeBookingModal()" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold text-xs">✕</button>
-      <div class="text-[11px] font-extrabold uppercase tracking-wider mb-1" style="color:#D97706;">INTERACTIVE PREVIEW</div>
-      <h3 class="display-font text-2xl font-bold mb-1" style="color:#0F172A;">60-Second Instant Estimate &amp; Dispatch Request</h3>
-      <p class="text-xs mb-5" style="color:#475569;">Leads hit your phone via WhatsApp &amp; SMS in 2 seconds so you beat competitors to every job.</p>
-      <form onsubmit="handleDemoSubmit(event)" class="space-y-3">
-        <input id="modal-service" type="text" placeholder="Selected Service" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold" />
-        <input type="text" required placeholder="Customer Full Name" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm" />
-        <input type="tel" required placeholder="Mobile Number (for SMS Confirmation)" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm" />
-        <input type="date" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm" />
-        <button type="submit" class="btn-primary w-full py-3.5 rounded-xl text-sm font-extrabold">
-          Request Fast Callback
-        </button>
-      </form>
+  <!-- VERIFIED CUSTOMER TESTIMONIAL -->
+  <section id="reviews" class="max-w-4xl mx-auto px-5 sm:px-8 py-20 sm:py-28 text-center">
+    <div class="flex justify-center mb-6"><span class="inline-flex items-center gap-0.5" style="color:#1D4ED8;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+    <blockquote class="font-display text-2xl sm:text-[34px] font-normal leading-[1.32] tracking-tight" style="color:#0F172A;">
+      “I highly recommend Chris and his team. He is prompt, honest and takes pride in his work. I am very happy with the work he has done to fix my leaking hot water system.”
+    </blockquote>
+    <div class="mt-6 text-[13px] font-medium" style="color:#525D6E;">
+      Verified Google Review · 4.9★ Average (106+ Reviews in Sydney)
+    </div>
+  </section>
+
+  <!-- CONTACT & DIRECT BOOKING SECTION -->
+  <section id="contact" class="border-t" style="border-color:#E2E6EC;background:#FFFFFF;">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <div class="lg:col-span-5">
+        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#525D6E;">
+          GET IN TOUCH
+        </div>
+        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#0F172A;">
+          Visit Sydney Reliance Plumbing or book online in seconds.
+        </h2>
+        <div class="mt-7 space-y-4 text-sm" style="color:#525D6E;">
+          <p class="flex items-start gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span>Sydney, NSW, Australia</span></p>
+          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:61498147205" class="underline underline-offset-4" style="color:#0F172A;">+61 498 147 205</a></p>
+          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span>Mon – Sat · Emergency Callouts Available</span></p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 p-7 sm:p-9 border rounded-sm" style="background:#F6F7F8;border-color:#E2E6EC;">
+        <h3 class="font-display text-2xl font-medium mb-1" style="color:#0F172A;">Request a Free Estimate</h3>
+        <p class="text-[13px] mb-6" style="color:#525D6E;">Briefly describe the job and we will get back to you promptly.</p>
+        <form onsubmit="handleEnquiry(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <input type="text" required placeholder="Full Name"
+                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
+                 style="border-color:#E2E6EC;" />
+          <input type="tel" required placeholder="Phone Number"
+                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
+                 style="border-color:#E2E6EC;" />
+          <input type="text" placeholder="Brief Description of Work Needed"
+                 class="sm:col-span-2 px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
+                 style="border-color:#E2E6EC;" />
+          <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-4 pt-2">
+            <span class="text-[12px]" style="color:#525D6E;">We typically reply within 15 minutes during business hours.</span>
+            <button type="submit" class="btn-solid px-6 py-3 text-sm font-medium rounded-sm inline-flex items-center gap-2">
+              <span>Request Callback</span>
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLEAN PROFESSIONAL FOOTER -->
+  <footer class="border-t" style="border-color:#E2E6EC;background:#F6F7F8;">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[13px]" style="color:#525D6E;">
+      <div>
+        <span class="font-display font-semibold text-base mr-3" style="color:#0F172A;">Sydney Reliance Plumbing</span>
+        <span>Sydney</span>
+      </div>
+      <div>© 2026 Sydney Reliance Plumbing. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- SLIDE-OVER BOOKING DRAWER -->
+  <div id="booking-drawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="closeDrawer()" class="absolute inset-0 bg-black/35 backdrop-blur-[2px]"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl p-7 sm:p-9 flex flex-col justify-between overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b" style="border-color:#E2E6EC;">
+          <span class="text-xs font-semibold uppercase tracking-[0.14em]" style="color:#525D6E;">Sydney Reliance Plumbing</span>
+          <button onclick="closeDrawer()" class="text-sm font-medium px-2.5 py-1 hover:bg-neutral-100 rounded-sm">Close</button>
+        </div>
+        <h3 class="font-display text-3xl font-medium mt-6 mb-2" style="color:#0F172A;">Request a Free Estimate</h3>
+        <p class="text-[13px] mb-7" style="color:#525D6E;">Briefly describe the job and we will get back to you promptly.</p>
+
+        <form onsubmit="handleEnquiry(event)" class="space-y-4">
+          <div>
+            <label class="block text-xs font-medium mb-1.5" style="color:#0F172A;">Selected Service</label>
+            <input id="drawer-service" type="text" placeholder="Same-Day Fault Finding &amp; Repairs"
+                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
+                   style="border-color:#E2E6EC;" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium mb-1.5" style="color:#0F172A;">Your Name</label>
+            <input type="text" required placeholder="Alex Morgan"
+                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
+                   style="border-color:#E2E6EC;" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium mb-1.5" style="color:#0F172A;">Phone Number</label>
+            <input type="tel" required placeholder="+61 498 147 205"
+                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
+                   style="border-color:#E2E6EC;" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium mb-1.5" style="color:#0F172A;">Brief Description of Work Needed</label>
+            <input type="text" placeholder="Optional details or preferred day"
+                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
+                   style="border-color:#E2E6EC;" />
+          </div>
+          <button type="submit" class="btn-solid w-full py-3.5 text-sm font-medium rounded-sm mt-2">
+            Request Callback
+          </button>
+        </form>
+      </div>
+      <div class="pt-6 mt-8 border-t text-xs" style="border-color:#E2E6EC;color:#525D6E;">
+        Prefer to call directly? <a href="tel:61498147205" class="underline" style="color:#0F172A;">+61 498 147 205</a>
+      </div>
     </div>
   </div>
 
-  <!-- FLOATING CREATOR CLAIM BAR (CONVERTS BUSINESS OWNER INTO PAYING CLIENT!) -->
-  <div class="fixed bottom-0 inset-x-0 z-50 bg-slate-950/95 backdrop-blur-md border-t border-white/10 text-white px-4 py-3 shadow-2xl">
-    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
-      <div class="flex items-center gap-3 text-center sm:text-left">
-        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0 hidden sm:inline-block"></span>
-        <div class="text-xs sm:text-sm">
-          <span class="font-bold text-white">Custom Website Preview for Sydney Reliance Plumbing</span>
-          <span class="text-slate-400 hidden md:inline"> • Designed by Zai Ebad (Launch on your domain in 48h)</span>
-        </div>
-        <span class="hidden md:inline-flex items-center px-2.5 py-1 rounded-full bg-amber-400/20 text-amber-200 text-[11px] font-bold">📱 SLOW / NON-MOBILE WEBSITE</span>
-      </div>
-      <div class="flex items-center gap-2 shrink-0">
-        <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20demo%20you%20created%20for%20Sydney%20Reliance%20Plumbing%20and%20would%20love%20to%20discuss%20putting%20it%20live%20for%20our%20business." target="_blank"
-           class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs transition shadow-md">
-          💬 Claim This Website (WhatsApp)
-        </a>
-        <a href="mailto:zaiebad56@gmail.com?subject=Live%20Website%20Demo%20for%20Sydney%20Reliance%20Plumbing&body=Hi%20Zai%2C%20I%20checked%20out%20the%20custom%20demo%20for%20Sydney%20Reliance%20Plumbing%20and%20would%20like%20to%20talk%20about%20launching%20it%20on%20our%20domain."
-           class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs border border-white/15 transition">
-          📧 Email Zai
-        </a>
-      </div>
+  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW PILL (UNDERSTATED & PROFESSIONAL) -->
+  <div id="preview-pill" class="fixed bottom-4 right-4 z-40 max-w-sm bg-neutral-950 text-white px-4 py-3 rounded-sm shadow-xl border border-white/10 flex items-center gap-3.5 text-xs">
+    <div class="leading-snug">
+      <div class="font-medium text-white">Concept preview for Sydney Reliance Plumbing</div>
+      <div class="text-neutral-400 text-[11px] mt-0.5">Crafted by Zai Ebad · Ready to launch on your domain</div>
     </div>
+    <a href="https://wa.me/923293246454?text=Hi%20Zai%2C%20I%20saw%20the%20website%20design%20preview%20for%20Sydney%20Reliance%20Plumbing%20and%20would%20like%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank"
+       class="shrink-0 px-3 py-1.5 bg-white text-neutral-950 font-semibold rounded-sm hover:bg-neutral-200 transition">
+      Launch Site
+    </a>
+    <button onclick="document.getElementById('preview-pill').remove()" aria-label="Dismiss"
+            class="text-neutral-400 hover:text-white text-sm leading-none px-1">×</button>
   </div>
 
   <script>
-    function openBookingModal(serviceName) {
-      const modal = document.getElementById('book-modal');
-      const inp = document.getElementById('modal-service');
+    function openDrawer(serviceName) {
+      const d = document.getElementById('booking-drawer');
+      const inp = document.getElementById('drawer-service');
       if (inp && serviceName) inp.value = serviceName;
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
+      d.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
     }
-    function closeBookingModal() {
-      const modal = document.getElementById('book-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
+    function closeDrawer() {
+      document.getElementById('booking-drawer').classList.add('hidden');
+      document.body.style.overflow = '';
     }
-    function handleDemoSubmit(e) {
+    function handleEnquiry(e) {
       e.preventDefault();
-      closeBookingModal();
-      alert('✨ Demo Preview! When we launch this site on Sydney Reliance Plumbing\'s domain, every booking & order goes straight to your phone/email with 0% commission. Tap "Claim This Website" below to get started!');
+      closeDrawer();
+      const box = document.createElement('div');
+      box.className = 'fixed top-5 right-5 z-50 bg-neutral-950 text-white px-5 py-4 rounded-sm shadow-2xl max-w-sm text-xs leading-relaxed border border-white/10';
+      box.innerHTML = '<div class="font-semibold mb-1">Interactive Preview</div><div class="text-neutral-300">When launched on Sydney Reliance Plumbing\'s domain, enquiries go directly to your email & phone. Tap <strong>Launch Site</strong> below to make it yours.</div>';
+      document.body.appendChild(box);
+      setTimeout(() => box.remove(), 5500);
     }
   </script>
 </body>
