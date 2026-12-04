@@ -7,6 +7,7 @@ from config import settings
 from database import db
 from workers.ai_engine import ai_engine
 from workers.email_worker import email_worker
+from workers.github_publisher import github_publisher
 from workers.maps_scraper import maps_scraper
 from workers.orchestrator import orchestrator
 from workers.website_auditor import website_auditor
@@ -238,6 +239,7 @@ class AutoPilotEngine:
 
         # 6. Audit websites and dispatch personalized outreach
         dispatched_count = 0
+        repos_published_this_cycle = 0
         for idx, lead_id in enumerate(inserted_lead_ids):
             lead = db.get_lead_by_id(lead_id)
             if not lead:
@@ -245,6 +247,26 @@ class AutoPilotEngine:
 
             # Dual Viewport Website Audit & Screenshots
             audited_lead = await website_auditor.audit_lead_and_prepare_outreach(lead)
+
+            # Publish up to 2 High-Priority (No Website) leads per cycle as standalone PUBLIC GitHub repos (rate-limit safe)
+            if (
+                repos_published_this_cycle < 2
+                and not (audited_lead.get("website") or "").strip()
+                and int(audited_lead.get("buying_signal_score") or 0) >= 88
+            ):
+                try:
+                    pub = await asyncio.to_thread(github_publisher.publish_website_repo, audited_lead)
+                    if pub.get("ok") and pub.get("live_url"):
+                        repos_published_this_cycle += 1
+                        db.update_lead_enrichment(lead_id=lead_id, demo_url=pub["live_url"])
+                        audited_lead = db.get_lead_by_id(lead_id) or audited_lead
+                        db.log_activity(
+                            "SUCCESS",
+                            "GITHUB",
+                            f"Published public portfolio repo {pub['repo_url']} -> Live: {pub['live_url']}",
+                        )
+                except Exception as pub_exc:
+                    db.log_activity("WARN", "GITHUB", f"Repo publish skipped: {pub_exc}")
 
             lead_email = (audited_lead.get("email") or "").strip()
             lead_phone = (audited_lead.get("phone") or "").strip()

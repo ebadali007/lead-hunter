@@ -49,6 +49,7 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           MY_PERSONAL_EMAIL: ${{ secrets.MY_PERSONAL_EMAIL }}
           AGENCY_OWNER_WHATSAPP: ${{ secrets.AGENCY_OWNER_WHATSAPP }}
+          GH_REPO_TOKEN: ${{ secrets.GH_REPO_TOKEN }}
           DAILY_EMAIL_LIMIT: "60"
           AUTOPILOT_ENABLED: "true"
           SEND_LEAD_REPORTS_TO_OWNER: "false"
