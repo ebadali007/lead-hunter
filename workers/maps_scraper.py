@@ -82,8 +82,45 @@ def is_corporate_chain(business_name: str) -> bool:
     return any(chain in low for chain in CORPORATE_CHAIN_BLOCKLIST)
 
 
-def extract_social_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, str]:
-    """Extract clean Instagram profile, Facebook page, and Contact Form page URLs from a BeautifulSoup DOM."""
+INSTAGRAM_HANDLE_REGEX = re.compile(
+    r"https?://(?:www\.)?instagram\.com/([A-Za-z0-9._]{2,30})(?:/|\?|\"|'|\s|<|$)",
+    re.IGNORECASE,
+)
+INSTAGRAM_RESERVED_PATHS = {
+    "p", "reel", "reels", "explore", "stories", "accounts", "about", "legal",
+    "developer", "directory", "tv", "direct", "sharer", "share", "intent",
+    "privacy", "terms", "help", "press", "api", "oauth", "web", "static",
+    "graphql", "embed", "badges", "download", "lite", "instagram",
+}
+
+
+def normalize_instagram_url(raw_url_or_handle: str) -> str:
+    """Validate and normalize an Instagram profile URL to https://www.instagram.com/<handle>/."""
+    if not raw_url_or_handle:
+        return ""
+    s = raw_url_or_handle.strip()
+    m = INSTAGRAM_HANDLE_REGEX.search(s)
+    handle = m.group(1) if m else s.lstrip("@").strip("/")
+    handle = handle.split("?")[0].split("#")[0].strip("./")
+    if not handle or len(handle) < 2 or len(handle) > 30:
+        return ""
+    if handle.lower() in INSTAGRAM_RESERVED_PATHS:
+        return ""
+    if not re.match(r"^[A-Za-z0-9][A-Za-z0-9._]{0,28}[A-Za-z0-9]$", handle):
+        return ""
+    return f"https://www.instagram.com/{handle}/"
+
+
+def extract_instagram_handle(ig_url: str) -> str:
+    """Return clean @username from a normalized Instagram URL."""
+    norm = normalize_instagram_url(ig_url)
+    if not norm:
+        return ""
+    return "@" + norm.rstrip("/").split("/")[-1]
+
+
+def extract_social_from_soup(soup: BeautifulSoup, base_url: str, raw_html: str = "") -> Dict[str, str]:
+    """Extract clean Instagram profile (anchors + JSON-LD sameAs + raw HTML regex), Facebook page & Contact Form URL."""
     instagram_url = ""
     facebook_url = ""
     contact_form_url = ""
@@ -96,8 +133,9 @@ def extract_social_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, st
         low = href.lower()
 
         if not instagram_url and "instagram.com/" in low:
-            if not any(skip in low for skip in ("/p/", "/reel/", "/explore/", "/stories/", "sharer", "intent")):
-                instagram_url = href.split("?")[0].rstrip("/")
+            norm = normalize_instagram_url(href)
+            if norm:
+                instagram_url = norm
 
         if not facebook_url and ("facebook.com/" in low or "fb.com/" in low):
             if not any(skip in low for skip in ("sharer", "share.php", "/tr?", "plugins/", "events/", "groups/")):
@@ -107,6 +145,14 @@ def extract_social_from_soup(soup: BeautifulSoup, base_url: str) -> Dict[str, st
             if any(k in low for k in ("contact", "get-in-touch", "book", "appointment", "quote", "inquir", "reach-us")):
                 if not low.endswith(IGNORED_EMAIL_EXTENSIONS):
                     contact_form_url = urljoin(base_url, href)
+
+    # Fallback: scan raw HTML / JSON-LD sameAs scripts for Instagram URLs hidden in JS/schema
+    if not instagram_url and raw_html:
+        for match in INSTAGRAM_HANDLE_REGEX.finditer(raw_html):
+            norm = normalize_instagram_url(match.group(0))
+            if norm:
+                instagram_url = norm
+                break
 
     return {
         "instagram_url": instagram_url,
@@ -249,7 +295,7 @@ class GoogleMapsScraper:
                 if resp.status_code == 200 and resp.text:
                     found.update(EMAIL_REGEX.findall(resp.text))
                     soup = BeautifulSoup(resp.text, "html.parser")
-                    socials = extract_social_from_soup(soup, url)
+                    socials = extract_social_from_soup(soup, url, resp.text)
                     for k, v in socials.items():
                         if v and not result[k]:
                             result[k] = v
@@ -292,7 +338,7 @@ class GoogleMapsScraper:
                         result["contact_form_url"] = str(resp.url)
                     found.update(EMAIL_REGEX.findall(resp.text))
                     soup = BeautifulSoup(resp.text, "html.parser")
-                    socials = extract_social_from_soup(soup, page_url)
+                    socials = extract_social_from_soup(soup, page_url, resp.text)
                     for k, v in socials.items():
                         if v and not result[k]:
                             result[k] = v
@@ -317,6 +363,53 @@ class GoogleMapsScraper:
         """Backward-compatible wrapper returning best decision-maker email."""
         channels = await self.extract_contact_channels(website_url)
         return channels.get("email", "")
+
+    async def discover_instagram_by_search(self, business_name: str, location: str = "") -> str:
+        """
+        Lightweight search-based Instagram handle discovery for leads without websites
+        or websites that don't link their Instagram profile (uses DuckDuckGo HTML endpoint).
+        """
+        bname = (business_name or "").strip()
+        if not bname:
+            return ""
+        city = (location or "").split(",")[0].strip()
+        # Extract meaningful words from business name for verification
+        stop_words = {"the", "and", "ltd", "llc", "inc", "pty", "co", "of", "in", "at", "by", "for"}
+        name_tokens = [
+            w for w in re.findall(r"[a-z0-9]{3,}", bname.lower()) if w not in stop_words
+        ][:4]
+        if not name_tokens:
+            return ""
+
+        query = f'site:instagram.com "{bname}" {city}'.strip()
+        headers = {
+            "User-Agent": DESKTOP_USER_AGENT,
+            "Accept-Language": "en-US,en;q=0.9",
+        }
+        try:
+            async with httpx.AsyncClient(timeout=12.0, follow_redirects=True, headers=headers) as client:
+                resp = await client.post(
+                    "https://html.duckduckgo.com/html/",
+                    data={"q": query},
+                )
+                if resp.status_code != 200 or not resp.text:
+                    return ""
+                soup = BeautifulSoup(resp.text, "html.parser")
+                for a_tag in soup.select("a.result__a, a.result__url"):
+                    href = unquote_plus(a_tag.get("href", "") or "")
+                    text_ctx = (a_tag.get_text(" ", strip=True) or "").lower()
+                    if "instagram.com/" not in href.lower():
+                        continue
+                    norm = normalize_instagram_url(href)
+                    if not norm:
+                        continue
+                    handle_low = norm.rstrip("/").split("/")[-1].lower()
+                    # Verify handle or result title actually matches the business name
+                    if any(tok in handle_low or tok in text_ctx for tok in name_tokens[:2]):
+                        return norm
+        except Exception:
+            return ""
+        return ""
 
     # ------------------------------------------------------------------
     # Google Maps helpers

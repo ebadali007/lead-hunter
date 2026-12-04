@@ -452,6 +452,13 @@ class WebsiteAuditor:
             lead["email"] = extracted_email
 
         instagram_url = channels.get("instagram_url") or lead.get("instagram_url") or ""
+        if not instagram_url:
+            try:
+                instagram_url = await maps_scraper.discover_instagram_by_search(
+                    business_name, lead.get("location", "")
+                )
+            except Exception:
+                pass
         facebook_url = channels.get("facebook_url") or lead.get("facebook_url") or ""
         contact_form_url = channels.get("contact_form_url") or lead.get("contact_form_url") or ""
 

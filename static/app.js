@@ -552,8 +552,12 @@ function renderGeexLeadsList(leads) {
       const waText = encodeURIComponent(dmPitch);
       const waLink = cleanPhone ? `https://wa.me/${cleanPhone}?text=${waText}` : null;
 
+      const rawIg = (lead.instagram_url || "").trim();
+      const igHandle = rawIg
+        ? "@" + rawIg.replace(/\/+$/, "").split("/").pop()
+        : "";
       const igUrl =
-        lead.instagram_url ||
+        rawIg ||
         `https://www.google.com/search?q=${encodeURIComponent(`site:instagram.com "${lead.business_name}" ${(lead.location || "").split(",")[0]}`)}`;
       const fbUrl = lead.facebook_url || "";
       const formUrl = lead.contact_form_url || lead.website || "";
@@ -562,10 +566,13 @@ function renderGeexLeadsList(leads) {
       const signalBadge = signalText
         ? `<span class="inline-block mt-1 px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-[10px] font-extrabold">${escapeHtml(signalText)}</span>`
         : "";
+      const igBadge = igHandle
+        ? `<a href="${escapeHtml(rawIg)}" target="_blank" class="inline-block mt-1 ml-1 px-2 py-0.5 rounded-full bg-pink-50 border border-pink-200 text-pink-700 hover:bg-pink-600 hover:text-white text-[10px] font-extrabold transition">📸 ${escapeHtml(igHandle)}</a>`
+        : "";
 
       return `
         <div class="py-3.5 px-2 hover:bg-[#faf9fd] rounded-2xl transition grid grid-cols-1 md:grid-cols-12 items-center gap-3">
-          <!-- Left: Pastel Square + Business Name, Location & Buying Signal (4 cols) -->
+          <!-- Left: Pastel Square + Business Name, Location, Buying Signal & IG Handle (4 cols) -->
           <div class="md:col-span-4 flex items-center gap-3.5 min-w-0">
             <div class="w-11 h-11 rounded-2xl ${arrowBg} flex items-center justify-center font-extrabold text-sm shrink-0">
               ${arrowIcon}
@@ -575,7 +582,7 @@ function renderGeexLeadsList(leads) {
               <div class="text-[11px] text-slate-400 truncate">
                 ★ ${lead.rating || "4.7"} (${lead.reviews_count || 0}) • ${escapeHtml(lead.location)}
               </div>
-              ${signalBadge}
+              <div class="flex items-center flex-wrap gap-1">${signalBadge}${igBadge}</div>
             </div>
           </div>
 
@@ -586,7 +593,7 @@ function renderGeexLeadsList(leads) {
             </div>
             <div class="min-w-0">
               <div class="font-bold text-xs text-slate-800 truncate">${escapeHtml(lead.category)}</div>
-              <div class="text-[11px] text-slate-400 truncate">${escapeHtml(handleText)}</div>
+              <div class="text-[11px] text-slate-400 truncate">${escapeHtml(igHandle || handleText)}</div>
             </div>
           </div>
 
@@ -601,7 +608,7 @@ function renderGeexLeadsList(leads) {
             </div>
             ${demoUrl ? `<a href="${escapeHtml(demoUrl)}" target="_blank" title="Open Custom High-Quality Live Demo Website for Client" class="px-2.5 py-1.5 rounded-xl bg-gradient-to-r from-[#8e44ec] to-[#ec4899] text-white text-[11px] font-extrabold shadow-sm hover:opacity-90 transition">✨ Live Demo</a>` : ''}
             <button onclick="copyDmPitch(${lead.id}, this)" title="Copy Personalized 2026 DM + Live Demo Link" class="px-2.5 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-500 text-amber-800 hover:text-white text-[11px] font-bold transition">📋 Copy DM</button>
-            <a href="${escapeHtml(igUrl)}" target="_blank" title="${lead.instagram_url ? 'Open Business Instagram Profile to Send DM' : 'Find Business Instagram Profile'}" class="px-2.5 py-1.5 rounded-xl bg-pink-50 hover:bg-pink-600 text-pink-700 hover:text-white text-[11px] font-bold transition">📸 IG</a>
+            <a href="${escapeHtml(igUrl)}" target="_blank" title="${igHandle ? `Open Instagram ${igHandle} to Send DM` : 'Search Business Instagram Profile'}" class="px-2.5 py-1.5 rounded-xl ${igHandle ? 'bg-pink-600 text-white hover:bg-pink-700 shadow-sm' : 'bg-pink-50 text-pink-700 hover:bg-pink-600 hover:text-white'} text-[11px] font-bold transition">📸 ${igHandle ? escapeHtml(igHandle) : 'Find IG'}</a>
             ${fbUrl ? `<a href="${escapeHtml(fbUrl)}" target="_blank" title="Open Facebook Page" class="px-2 py-1.5 rounded-xl bg-blue-50 hover:bg-blue-600 text-blue-700 hover:text-white text-[11px] font-bold transition">📘 FB</a>` : ''}
             ${waLink ? `<a href="${waLink}" target="_blank" title="1-Click Direct WhatsApp Pitch + Live Demo Link" class="px-2.5 py-1.5 rounded-xl bg-teal-50 hover:bg-teal-600 text-teal-700 hover:text-white text-[11px] font-bold transition">📲 WA</a>` : ''}
             ${formUrl ? `<a href="${escapeHtml(formUrl)}" target="_blank" title="Open Website / Contact Form" class="px-2 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] font-bold transition">📝 Form</a>` : ''}
