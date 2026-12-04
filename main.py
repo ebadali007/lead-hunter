@@ -65,6 +65,10 @@ SCREENSHOTS_DIR = BASE_DIR / "screenshots"
 SCREENSHOTS_DIR.mkdir(parents=True, exist_ok=True)
 app.mount("/screenshots", StaticFiles(directory=str(SCREENSHOTS_DIR)), name="screenshots")
 
+THEME_ASSETS_DIR = BASE_DIR / "docs" / "assets"
+THEME_ASSETS_DIR.mkdir(parents=True, exist_ok=True)
+app.mount("/assets", StaticFiles(directory=str(THEME_ASSETS_DIR)), name="assets")
+
 
 # -----------------------------------------------------------------------------
 # REQUEST MODELS
@@ -291,7 +295,7 @@ async def serve_dynamic_ai_mockup_preview(lead_id: int):
     if not lead:
         raise HTTPException(status_code=404, detail="Lead not found")
 
-    html = demo_generator.render_demo_html(lead)
+    html = demo_generator.render_demo_html(lead, asset_prefix="/assets/themes")
     return HTMLResponse(content=html)
 
 

@@ -3,449 +3,337 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sakis Auto Centre — Car repair and maintenance service in Birmingham</title>
+  <title>Sakis Auto Centre — Automotive Servicing &amp; Diagnostics in Birmingham</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body {
-      font-family: 'Inter', system-ui, sans-serif;
-      background-color: #F7F7F5;
-      color: #121316;
-      -webkit-font-smoothing: antialiased;
+    * { transition-timing-function: cubic-bezier(0.645, 0.045, 0.355, 1); }
+    body { font-family: 'Roboto', sans-serif; color: #222222; background: #ffffff; }
+    .font-rajdhani { font-family: 'Rajdhani', sans-serif; }
+    /* Carserv Signature Button Flip with 2px Crimson Lip */
+    .car-btn {
+      background: #ee0f39; color: #ffffff; border-radius: 8px; height: 50px; padding: 0 28px;
+      font-family: 'Rajdhani', sans-serif; font-size: 18px; font-weight: 600;
+      border: 1px solid #ee0f39; border-bottom: 2px solid #ee0f39;
+      display: inline-flex; align-items: center; gap: 8px; transition: all 0.5s cubic-bezier(0.645, 0.045, 0.355, 1);
     }
-    .font-display { font-family: 'Instrument Sans', system-ui, sans-serif; }
-    .btn-solid {
-      background-color: #121316;
-      color: #FFFFFF;
-      transition: opacity 0.18s ease;
-    }
-    .btn-solid:hover { opacity: 0.86; }
-    .btn-outline {
-      border: 1px solid #12131628;
-      color: #121316;
-      transition: background-color 0.18s ease;
-    }
-    .btn-outline:hover { background-color: #1213160A; }
+    .car-btn:hover { background: #0046e2; border-color: #0046e2; border-bottom: 2px solid #ee0f39; color: #ffffff; }
+    /* Service Card Hover: Floating Shadow + 4px Crimson Bottom Border + Link Shift */
+    .car-card { transition: all 0.5s cubic-bezier(0.645, 0.045, 0.355, 1); }
+    .car-card:hover { background: #ffffff; border-bottom-color: #ee0f39; box-shadow: 0 18px 40px rgba(0,70,226,0.12); transform: translateY(-4px); }
+    .car-card:hover .car-link { color: #ee0f39; }
+    #car-nav-shell { transition: all 0.35s ease; }
+    #car-nav-shell.is-stuck { max-width: 100%; padding-left: 0; padding-right: 0; }
+    #car-nav-shell.is-stuck #car-nav-bar { border-radius: 0; }
+    .reveal { opacity: 0; transform: translateY(28px); transition: all 0.75s cubic-bezier(0.645, 0.045, 0.355, 1); }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
-<body>
+<body class="antialiased">
 
-  <!-- MINIMAL ARCHITECTURAL HEADER -->
-  <header class="sticky top-0 z-40 backdrop-blur-md border-b" style="background:#F7F7F5EB;border-color:#E4E4E0;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
-      <a href="#" class="font-display text-xl sm:text-[22px] font-semibold tracking-tight truncate" style="color:#121316;">
-        Sakis Auto Centre
-      </a>
+  <!-- TOP INFO STRIP -->
+  <div class="bg-[#e8f3fe] text-xs text-[#333333]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-3">
+        <span>Unit 2, Cole River Park, 285 Warwick Rd, Tyseley, Birmingham B11 2QX, United Kingdom</span>
+        <span class="text-[#0046e2] font-bold">||</span>
+        <span>Call us: <a href="tel:441217737786" class="font-bold text-[#ee0f39] hover:underline">+44 121 773 7786</a></span>
+      </div>
+      <div class="flex items-center gap-2 font-medium">
+        <span class="inline-flex items-center gap-0.5 text-[#ffba00]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span> <span>4.8★ (2327+ Verified Drivers)</span>
+      </div>
+    </div>
+  </div>
 
-      <nav class="hidden md:flex items-center gap-8" style="color:#121316;">
-        <a href="#services" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Services</a><a href="#about" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">About</a><a href="#reviews" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Reviews</a><a href="#contact" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Contact</a>
+  <!-- FLOATING ROUNDED COBALT NAVBAR -> FULL-WIDTH STICKY SNAP -->
+  <div id="car-nav-shell" class="sticky top-0 z-40 max-w-7xl mx-auto px-4 sm:px-8 bg-transparent">
+    <header id="car-nav-bar" class="bg-[#0046e2] text-white rounded-[10px] px-5 sm:px-8 h-[70px] flex items-center justify-between shadow-lg shadow-[#0046e2]/20 transition-all">
+      <a href="#" class="font-rajdhani text-xl sm:text-2xl font-bold"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M10 23l2.5-6.5A3 3 0 0 1 15.3 14.5h9.4a3 3 0 0 1 2.8 2L30 23v4h-2.5v-2h-15v2H10v-4z" fill="#0046e2"/><circle cx="14.5" cy="22" r="1.8" fill="#ee0f39"/><circle cx="25.5" cy="22" r="1.8" fill="#ee0f39"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Sakis Auto Centre</span></span></a>
+
+      <nav class="hidden lg:flex items-center gap-7 font-rajdhani text-[18px] font-semibold">
+        <a href="#" class="border-b-2 border-white pb-0.5">Home</a>
+        <a href="#about" class="hover:text-[#cde9ff] transition">About</a>
+        <a href="#services" class="hover:text-[#cde9ff] transition">Services</a>
+        <a href="#process" class="hover:text-[#cde9ff] transition">Process</a>
+        <a href="#reviews" class="hover:text-[#cde9ff] transition">Reviews</a>
       </nav>
 
-      <div class="flex items-center gap-4 shrink-0">
-        <a href="tel:441217737786" class="hidden lg:inline-flex items-center gap-1.5 text-[13px] font-medium hover:opacity-65 transition" style="color:#5C6068;">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span>+44 121 773 7786</span>
-        </a>
-        <button onclick="openDrawer('')" class="btn-solid px-4 py-2 text-[13px] font-medium rounded-sm">
-          Book a Service
-        </button>
-      </div>
-    </div>
-  </header>
+      <button onclick="openBookingModal('Car Service Appointment')" class="px-5 py-2.5 rounded-lg bg-[#ee0f39] hover:bg-white hover:text-[#0046e2] text-white font-rajdhani font-bold text-base transition">
+        Book Now
+      </button>
+    </header>
+  </div>
 
-  <!-- ASYMMETRIC EDITORIAL HERO -->
-  <section class="max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-16 sm:pt-20 sm:pb-24">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-
-      <!-- Left Column: Restraint & Strong Typography -->
+  <!-- AIRY SPLIT ICE-BLUE HERO -->
+  <section class="bg-gradient-to-b from-[#d6e6f5] via-[#e8f3fe] to-white pt-10 pb-20 -mt-[35px]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
       <div class="lg:col-span-6">
-        <div class="flex items-center gap-2.5 text-[12px] font-medium uppercase tracking-[0.14em] mb-5" style="color:#5C6068;">
-          <span>Car repair and maintenance service</span>
-          <span>·</span>
-          <span>Birmingham</span>
+        <div class="inline-flex items-center gap-2 text-xs font-rajdhani font-bold uppercase tracking-[0.2em] text-[#222222] mb-4">
+          <span class="text-[#ee0f39] text-base font-extrabold">|</span>
+          <span>A GARAGE FOR ALL MAKES &amp; MODELS</span>
         </div>
 
-        <h1 class="font-display text-4xl sm:text-5xl lg:text-[56px] font-medium leading-[1.06] tracking-[-0.025em]" style="color:#121316;">
-          Honest diagnostics, servicing &amp; repairs for Birmingham drivers.
+        <h1 class="font-rajdhani text-5xl sm:text-6xl lg:text-[74px] font-bold text-[#0046e2] leading-[1.02]">
+          Need to Service or Repair Your Car?
         </h1>
 
-        <p class="mt-6 text-[15px] sm:text-base leading-relaxed max-w-lg" style="color:#5C6068;">
-          Sakis Auto Centre delivers dealership-standard mechanical care with clear upfront quotes, genuine OEM-grade parts, and fast turnaround.
+        <p class="mt-5 text-base text-[#333333] leading-relaxed max-w-lg">
+          Sakis Auto Centre keeps Birmingham drivers safely on the road with accurate diagnostics, upfront quotes, and certified mechanical care.
         </p>
 
-        <div class="mt-9 flex flex-wrap items-center gap-3.5">
-          <button onclick="openDrawer('')" class="btn-solid px-6 py-3.5 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-            <span>Book a Service</span>
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <button onclick="openBookingModal('Diagnostic & Service')" class="car-btn">
+            <span>Book Service</span> <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </button>
-          <a href="#services" class="btn-outline px-6 py-3.5 text-sm font-medium rounded-sm">
-            View Services
+          <a href="tel:441217737786" class="inline-flex items-center gap-2 font-rajdhani font-bold text-lg text-[#0046e2] hover:text-[#ee0f39] px-4 py-2 transition">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +44 121 773 7786
           </a>
         </div>
-
-        <!-- Grounded Google Social Proof -->
-        <div class="mt-10 pt-6 border-t flex items-center gap-4" style="border-color:#E4E4E0;">
-          <span class="inline-flex items-center gap-0.5" style="color:#B45309;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
-          <div class="text-[13px]" style="color:#5C6068;">
-            <strong style="color:#121316;">4.8 out of 5</strong> · Based on 2327+ verified Google reviews
-          </div>
-        </div>
       </div>
 
-      <!-- Right Column: Cleanly Framed Photography -->
       <div class="lg:col-span-6">
-        <div class="relative overflow-hidden rounded-sm bg-neutral-200 aspect-[4/3] sm:aspect-[5/4]">
-          <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1400&q=85" alt="Sakis Auto Centre in Birmingham"
-               class="w-full h-full object-cover" />
-        </div>
-        <div class="mt-3 flex items-center justify-between text-[12px]" style="color:#5C6068;">
-          <span>Sakis Auto Centre — Birmingham</span>
-          <span>Mon – Sat · 8:00 AM – 6:00 PM</span>
-        </div>
+        <img src="../assets/themes/auto_hero.jpg" alt="Sakis Auto Centre Service Bay" class="w-full rounded-2xl shadow-xl border-4 border-white object-cover aspect-[16/10]" />
       </div>
     </div>
   </section>
 
-  <!-- ARCHITECTURAL INFO BAR -->
-  <section class="border-y" style="border-color:#E4E4E0;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x" style="border-color:#E4E4E0;">
-      <div class="py-6 md:pr-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#5C6068;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#5C6068;">Location</div>
-          <div class="text-sm font-medium" style="color:#121316;">Unit 2, Cole River Park, 285 Warwick Rd, Tyseley, Birmingham B11 2QX, United Kingdom</div>
-        </div>
+  <!-- STAGGERED 3x2 ICE-BLUE SERVICES GRID -->
+  <section id="services" class="max-w-7xl mx-auto px-5 sm:px-8 py-20 reveal">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <div class="inline-flex items-center gap-2 text-xs font-rajdhani font-bold uppercase tracking-[0.2em] text-[#333333] mb-2">
+        <span class="text-[#ee0f39] font-extrabold">|</span> WHAT WE DO
       </div>
-      <div class="py-6 md:px-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#5C6068;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#5C6068;">Opening Hours</div>
-          <div class="text-sm font-medium" style="color:#121316;">Mon – Sat · 8:00 AM – 6:00 PM</div>
-        </div>
-      </div>
-      <div class="py-6 md:pl-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#5C6068;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#5C6068;">Direct Telephone</div>
-          <a href="tel:441217737786" class="text-sm font-medium underline underline-offset-4 hover:opacity-65 transition" style="color:#121316;">+44 121 773 7786</a>
-        </div>
-      </div>
+      <h2 class="font-rajdhani text-4xl sm:text-5xl font-bold text-[#0046e2]">Our Services That We Provide</h2>
     </div>
-  </section>
 
-  <!-- EDITORIAL SERVICES LIST -->
-  <section id="services" class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-      <div class="lg:col-span-4 lg:sticky lg:top-24 self-start">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#5C6068;">
-          WORKSHOP SERVICES
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#121316;">
-          Comprehensive care for every make &amp; model
-        </h2>
-        <p class="mt-4 text-[14px] leading-relaxed" style="color:#5C6068;">
-          Every vehicle receives a transparent inspection report before any work begins — no hidden fees, no unnecessary upsells.
-        </p>
-        <button onclick="openDrawer('')" class="mt-7 btn-solid px-5 py-3 text-[13px] font-medium rounded-sm inline-flex items-center gap-2">
-          <span>Book a Service</span>
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-        </button>
-      </div>
-
-      <div class="lg:col-span-8 border-b" style="border-color:#E4E4E0;">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-7 pb-8">
+      
+        <article onclick="openBookingModal('Brake &amp; Clutch Service')" class="car-card  cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
+          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
+          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Brake &amp; Clutch Service</h3>
+          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">OEM discs, pads, hydraulic fluid flush, and full safety calibration for confident stopping power.</p>
+          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
+            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </article>
         
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E4E4E0;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#5C6068;">01</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Instrument Sans', system-ui, sans-serif;color:#121316;">
-                    Full &amp; Interim Servicing
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#5C6068;">
-                    Manufacturer-scheduled oil, filter, fluid, and multi-point safety inspection keeping your warranty intact.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#ECECE8;color:#121316;">
-                  Same-Day
-                </span>
-                <button onclick="openDrawer('Full &amp; Interim Servicing')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#121316;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E4E4E0;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#5C6068;">02</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Instrument Sans', system-ui, sans-serif;color:#121316;">
-                    Diagnostics &amp; Engine Repair
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#5C6068;">
-                    Dealer-level fault code scanning, electrical troubleshooting, timing belts, and engine rebuilds.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#ECECE8;color:#121316;">
-                  All Makes
-                </span>
-                <button onclick="openDrawer('Diagnostics &amp; Engine Repair')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#121316;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E4E4E0;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#5C6068;">03</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Instrument Sans', system-ui, sans-serif;color:#121316;">
-                    Brakes, Clutch &amp; Suspension
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#5C6068;">
-                    Precision replacement of discs, pads, calipers, shock absorbers, and steering components.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#ECECE8;color:#121316;">
-                  12-Month Warranty
-                </span>
-                <button onclick="openDrawer('Brakes, Clutch &amp; Suspension')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#121316;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E4E4E0;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#5C6068;">04</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Instrument Sans', system-ui, sans-serif;color:#121316;">
-                    MOT Preparation &amp; Exhausts
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#5C6068;">
-                    Thorough pre-inspection checks, emissions diagnostics, tyres, and battery replacement.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#ECECE8;color:#121316;">
-                  Fast Booking
-                </span>
-                <button onclick="openDrawer('MOT Preparation &amp; Exhausts')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#121316;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
+        <article onclick="openBookingModal('Engine Diagnostics')" class="car-card md:translate-y-6 cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
+          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
+          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Engine Diagnostics</h3>
+          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Dealer-grade OBD-II fault scanning, timing belts, cooling systems, and full engine repair.</p>
+          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
+            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </article>
+        
+        <article onclick="openBookingModal('Oil &amp; Full Servicing')" class="car-card  cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
+          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
+          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Oil &amp; Full Servicing</h3>
+          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Manufacturer-spec synthetic oil, filter replacements, and 40-point preventative servicing.</p>
+          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
+            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </article>
+        
+        <article onclick="openBookingModal('Tyres &amp; Wheel Alignment')" class="car-card  cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
+          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
+          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Tyres &amp; Wheel Alignment</h3>
+          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Precision laser alignment, balancing, puncture repair, and major-brand tyre fitting.</p>
+          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
+            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </article>
+        
+        <article onclick="openBookingModal('Battery &amp; Auto Electrical')" class="car-card md:translate-y-6 cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
+          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
+          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Battery &amp; Auto Electrical</h3>
+          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Alternator testing, starter motors, ECU diagnostics, and instant battery replacement.</p>
+          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
+            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </article>
+        
+        <article onclick="openBookingModal('MOT &amp; Pre-Inspection')" class="car-card  cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
+          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
+          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">MOT &amp; Pre-Inspection</h3>
+          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Comprehensive roadworthiness checks, emissions testing, and same-day repair sign-off.</p>
+          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
+            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </article>
+        
+    </div>
+  </section>
+
+  <!-- ROUNDED 50/50 EMERGENCY 24/7 SPLIT BANNER -->
+  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-8 py-12 reveal">
+    <div class="rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-2 shadow-xl">
+      <div class="bg-[#0046e2] text-white p-9 sm:p-14 flex flex-col justify-center">
+        <div class="inline-flex items-center gap-2 text-xs font-rajdhani font-bold uppercase tracking-[0.2em] text-[#cde9ff] mb-3">
+          <span class="text-[#ee0f39] font-extrabold">|</span> FAST TURNAROUND &amp; SUPPORT
+        </div>
+        <h2 class="font-rajdhani text-3xl sm:text-4xl font-bold leading-tight">Urgent Breakdown or Warning Light?</h2>
+        <a href="tel:441217737786" class="mt-4 font-rajdhani text-3xl sm:text-5xl font-bold text-white hover:text-[#ffba00] transition">
+          +44 121 773 7786
+        </a>
+        <p class="mt-3 text-sm text-white/80 max-w-md">Same-day diagnostic bays open across Birmingham with transparent pricing before we start.</p>
+        <div class="mt-7">
+          <button onclick="openBookingModal('Urgent Diagnostic Quote')" class="car-btn">Get A Free Quote</button>
+        </div>
+      </div>
+      <div class="min-h-[300px]">
+        <img src="../assets/themes/auto_bay.jpg" alt="Mechanic inspecting vehicle at Sakis Auto Centre" class="w-full h-full object-cover" />
       </div>
     </div>
   </section>
 
-  <!-- ABOUT & DETAIL PHOTOGRAPHY -->
-  <section id="about" class="border-t" style="border-color:#E4E4E0;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      <div class="lg:col-span-6 order-2 lg:order-1">
-        <div class="overflow-hidden rounded-sm bg-neutral-200 aspect-[16/11]">
-          <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1100&q=80" alt="Inside Sakis Auto Centre" loading="lazy" class="w-full h-full object-cover" />
-        </div>
+  <!-- 4-STEP WORKING PROCESS -->
+  <section id="process" class="max-w-7xl mx-auto px-5 sm:px-8 py-20 reveal">
+    <div class="text-center max-w-xl mx-auto mb-12">
+      <div class="inline-flex items-center gap-2 text-xs font-rajdhani font-bold uppercase tracking-[0.2em] text-[#333333] mb-2">
+        <span class="text-[#ee0f39] font-extrabold">|</span> WORKING PROCESS
       </div>
-      <div class="lg:col-span-6 order-1 lg:order-2">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#5C6068;">
-          THE WORKSHOP
+      <h2 class="font-rajdhani text-4xl font-bold text-[#0046e2]">How We Work</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+        <div class="p-6 rounded-[10px] bg-white border border-[#cde9ff] text-center hover:shadow-lg transition-all duration-500">
+          <div class="font-rajdhani text-5xl font-bold text-[#0046e2]/20 leading-none mb-3">01</div>
+          <h3 class="font-rajdhani text-xl font-bold text-[#222222] mb-1.5">Book Appointment</h3>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">Pick a convenient slot online or call our workshop desk directly.</p>
         </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#121316;">
-          Built on clear communication and dependable workmanship.
-        </h2>
-        <p class="mt-5 text-[15px] leading-relaxed" style="color:#5C6068;">
-          Finding a garage you genuinely trust shouldn&#x27;t be difficult. At Sakis Auto Centre, we explain what needs attention now, what can safely wait, and get you back on the road quickly.
-        </p>
-        <ul class="mt-7 space-y-3.5 pt-6 border-t" style="border-color:#E4E4E0;">
-          
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#121316;">
-              <span class="mt-0.5" style="color:#B45309;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Upfront written estimates before any wrench turns</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#121316;">
-              <span class="mt-0.5" style="color:#B45309;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>OEM-specification parts backed by a 12-month guarantee</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#121316;">
-              <span class="mt-0.5" style="color:#B45309;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Experienced local technicians trusted across Birmingham</span>
-            </li>
-            
-        </ul>
+        
+        <div class="p-6 rounded-[10px] bg-white border border-[#cde9ff] text-center hover:shadow-lg transition-all duration-500">
+          <div class="font-rajdhani text-5xl font-bold text-[#0046e2]/20 leading-none mb-3">02</div>
+          <h3 class="font-rajdhani text-xl font-bold text-[#222222] mb-1.5">Bring Your Vehicle</h3>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">Drop off your car for a transparent, upfront diagnostic inspection.</p>
+        </div>
+        
+        <div class="p-6 rounded-[10px] bg-white border border-[#cde9ff] text-center hover:shadow-lg transition-all duration-500">
+          <div class="font-rajdhani text-5xl font-bold text-[#0046e2]/20 leading-none mb-3">03</div>
+          <h3 class="font-rajdhani text-xl font-bold text-[#222222] mb-1.5">Expert Repair</h3>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">Certified technicians complete repairs using OEM-grade parts.</p>
+        </div>
+        
+        <div class="p-6 rounded-[10px] bg-white border border-[#cde9ff] text-center hover:shadow-lg transition-all duration-500">
+          <div class="font-rajdhani text-5xl font-bold text-[#0046e2]/20 leading-none mb-3">04</div>
+          <h3 class="font-rajdhani text-xl font-bold text-[#222222] mb-1.5">Ready to Drive</h3>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">Final road-safety check and spotless handover — back on the road.</p>
+        </div>
+        
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section id="reviews" class="bg-[#e8f3fe] py-20 reveal">
+    <div class="max-w-4xl mx-auto px-5 text-center">
+      <div class="mb-4"><span class="inline-flex items-center gap-0.5 text-[#ffba00]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+      <blockquote class="font-rajdhani text-2xl sm:text-3xl font-bold text-[#222222] leading-snug">“I had a great experience with Sakis Auto Centre. They repaired my car with complete transparency, keeping me informed at every step of the process. Everything was explained clearly, and I really appreciated their honesty and communication.”</blockquote>
+      <div class="mt-4 text-xs uppercase tracking-widest text-[#0046e2] font-bold">
+        Verified Birmingham Driver · 4.8★ (2327+ Reviews)
       </div>
     </div>
   </section>
 
-  <!-- VERIFIED CUSTOMER TESTIMONIAL -->
-  <section id="reviews" class="max-w-4xl mx-auto px-5 sm:px-8 py-20 sm:py-28 text-center">
-    <div class="flex justify-center mb-6"><span class="inline-flex items-center gap-0.5" style="color:#B45309;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-    <blockquote class="font-display text-2xl sm:text-[34px] font-normal leading-[1.32] tracking-tight" style="color:#121316;">
-      “I had a great experience with Sakis Auto Centre. They repaired my car with complete transparency, keeping me informed at every step of the process. Everything was explained clearly, and I really appreciated their honesty and communication.”
-    </blockquote>
-    <div class="mt-6 text-[13px] font-medium" style="color:#5C6068;">
-      Verified Google Review · 4.8★ Average (2327+ Reviews in Birmingham)
-    </div>
-  </section>
-
-  <!-- CONTACT & DIRECT BOOKING SECTION -->
-  <section id="contact" class="border-t" style="border-color:#E4E4E0;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-      <div class="lg:col-span-5">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#5C6068;">
-          GET IN TOUCH
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#121316;">
-          Visit Sakis Auto Centre or book online in seconds.
-        </h2>
-        <div class="mt-7 space-y-4 text-sm" style="color:#5C6068;">
-          <p class="flex items-start gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span>Unit 2, Cole River Park, 285 Warwick Rd, Tyseley, Birmingham B11 2QX, United Kingdom</span></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:441217737786" class="underline underline-offset-4" style="color:#121316;">+44 121 773 7786</a></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span>Mon – Sat · 8:00 AM – 6:00 PM</span></p>
-        </div>
-      </div>
-
-      <div class="lg:col-span-7 p-7 sm:p-9 border rounded-sm" style="background:#F7F7F5;border-color:#E4E4E0;">
-        <h3 class="font-display text-2xl font-medium mb-1" style="color:#121316;">Book a Workshop Appointment</h3>
-        <p class="text-[13px] mb-6" style="color:#5C6068;">Tell us your vehicle make and what you need — our desk will confirm your slot shortly.</p>
-        <form onsubmit="handleEnquiry(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <input type="text" required placeholder="Full Name"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E4E4E0;" />
-          <input type="tel" required placeholder="Phone Number"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E4E4E0;" />
-          <input type="text" placeholder="Vehicle Make, Model &amp; Reg / Year"
-                 class="sm:col-span-2 px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E4E4E0;" />
-          <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-4 pt-2">
-            <span class="text-[12px]" style="color:#5C6068;">We typically reply within 15 minutes during business hours.</span>
-            <button type="submit" class="btn-solid px-6 py-3 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-              <span>Request Appointment</span>
-              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-            </button>
-          </div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- CLEAN PROFESSIONAL FOOTER -->
-  <footer class="border-t" style="border-color:#E4E4E0;background:#F7F7F5;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[13px]" style="color:#5C6068;">
+  <!-- COBALT FOOTER + DEEP BLUE COPYRIGHT BAR -->
+  <footer class="bg-[#0046e2] text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-14 grid grid-cols-1 md:grid-cols-3 gap-8">
       <div>
-        <span class="font-display font-semibold text-base mr-3" style="color:#121316;">Sakis Auto Centre</span>
-        <span>Birmingham</span>
+        <div class="font-rajdhani text-2xl font-bold mb-3"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M10 23l2.5-6.5A3 3 0 0 1 15.3 14.5h9.4a3 3 0 0 1 2.8 2L30 23v4h-2.5v-2h-15v2H10v-4z" fill="#0046e2"/><circle cx="14.5" cy="22" r="1.8" fill="#ee0f39"/><circle cx="25.5" cy="22" r="1.8" fill="#ee0f39"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Sakis Auto Centre</span></span></div>
+        <p class="text-sm text-white/80 leading-relaxed">Dependable diagnostics, servicing, and repairs for all makes &amp; models in Birmingham.</p>
       </div>
-      <div>© 2026 Sakis Auto Centre. All rights reserved.</div>
+      <div class="text-sm space-y-2 text-white/85">
+        <div class="font-rajdhani text-lg font-bold text-white mb-2">Workshop Contact</div>
+        <p>Unit 2, Cole River Park, 285 Warwick Rd, Tyseley, Birmingham B11 2QX, United Kingdom</p>
+        <p><a href="tel:441217737786" class="font-bold hover:text-[#ffba00]">+44 121 773 7786</a></p>
+      </div>
+      <div class="text-sm space-y-1.5 text-white/85">
+        <div class="font-rajdhani text-lg font-bold text-white mb-2">Opening Hours</div>
+        <p>Mon – Fri: 8:00 AM – 6:00 PM</p>
+        <p>Saturday: 8:30 AM – 4:00 PM</p>
+      </div>
+    </div>
+    <div class="bg-[#0039bd] py-4 text-center text-xs text-white/80">
+      © 2026 Sakis Auto Centre. All Rights Reserved.
     </div>
   </footer>
 
-  <!-- SLIDE-OVER BOOKING DRAWER -->
-  <div id="booking-drawer" class="fixed inset-0 z-50 hidden">
-    <div onclick="closeDrawer()" class="absolute inset-0 bg-black/35 backdrop-blur-[2px]"></div>
-    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl p-7 sm:p-9 flex flex-col justify-between overflow-y-auto">
-      <div>
-        <div class="flex items-center justify-between pb-5 border-b" style="border-color:#E4E4E0;">
-          <span class="text-xs font-semibold uppercase tracking-[0.14em]" style="color:#5C6068;">Sakis Auto Centre</span>
-          <button onclick="closeDrawer()" class="text-sm font-medium px-2.5 py-1 hover:bg-neutral-100 rounded-sm">Close</button>
-        </div>
-        <h3 class="font-display text-3xl font-medium mt-6 mb-2" style="color:#121316;">Book a Workshop Appointment</h3>
-        <p class="text-[13px] mb-7" style="color:#5C6068;">Tell us your vehicle make and what you need — our desk will confirm your slot shortly.</p>
-
-        <form onsubmit="handleEnquiry(event)" class="space-y-4">
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#121316;">Selected Service</label>
-            <input id="drawer-service" type="text" placeholder="Full &amp; Interim Servicing"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E4E4E0;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#121316;">Your Name</label>
-            <input type="text" required placeholder="Alex Morgan"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E4E4E0;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#121316;">Phone Number</label>
-            <input type="tel" required placeholder="+44 121 773 7786"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E4E4E0;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#121316;">Vehicle Make, Model &amp; Reg / Year</label>
-            <input type="text" placeholder="Optional details or preferred day"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E4E4E0;" />
-          </div>
-          <button type="submit" class="btn-solid w-full py-3.5 text-sm font-medium rounded-sm mt-2">
-            Request Appointment
-          </button>
-        </form>
-      </div>
-      <div class="pt-6 mt-8 border-t text-xs" style="border-color:#E4E4E0;color:#5C6068;">
-        Prefer to call directly? <a href="tel:441217737786" class="underline" style="color:#121316;">+44 121 773 7786</a>
-      </div>
+  <script>
+    window.addEventListener('scroll', () => {
+      const s = document.getElementById('car-nav-shell');
+      if (s) s.classList.toggle('is-stuck', window.scrollY > 45);
+    });
+  </script>
+  
+  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
+    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
+      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
+      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#ee0f39;">Sakis Auto Centre</div>
+      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Book Your Service Bay</h3>
+      <p class="text-xs text-slate-500 mb-6">Share your vehicle model and preferred day — Sakis Auto Centre will confirm promptly.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
+        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#ee0f39;color:#ffffff;">
+          Confirm Request
+        </button>
+      </form>
     </div>
   </div>
 
-  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW PILL (UNDERSTATED & PROFESSIONAL) -->
-  <div id="preview-pill" class="fixed bottom-4 right-4 z-40 max-w-sm bg-neutral-950 text-white px-4 py-3 rounded-sm shadow-xl border border-white/10 flex items-center gap-3.5 text-xs">
-    <div class="leading-snug">
-      <div class="font-medium text-white">Concept preview for Sakis Auto Centre</div>
-      <div class="text-neutral-400 text-[11px] mt-0.5">Crafted by Zai Ebad · Ready to launch on your domain</div>
+  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
+  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
+    <div class="leading-snug min-w-0">
+      <div class="font-semibold text-white truncate">Preview for Sakis Auto Centre</div>
+      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
     </div>
-    <a href="https://wa.me/923293246454?text=Hi%20Zai%2C%20I%20saw%20the%20website%20design%20preview%20for%20Sakis%20Auto%20Centre%20and%20would%20like%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank"
-       class="shrink-0 px-3 py-1.5 bg-white text-neutral-950 font-semibold rounded-sm hover:bg-neutral-200 transition">
+    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20Sakis%20Auto%20Centre%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
       Launch Site
     </a>
-    <button onclick="document.getElementById('preview-pill').remove()" aria-label="Dismiss"
-            class="text-neutral-400 hover:text-white text-sm leading-none px-1">×</button>
+    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
   </div>
 
   <script>
-    function openDrawer(serviceName) {
-      const d = document.getElementById('booking-drawer');
-      const inp = document.getElementById('drawer-service');
+    function openBookingModal(serviceName) {
+      const m = document.getElementById('booking-modal');
+      const inp = document.getElementById('modal-service-input');
       if (inp && serviceName) inp.value = serviceName;
-      d.classList.remove('hidden');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
       document.body.style.overflow = 'hidden';
     }
-    function closeDrawer() {
-      document.getElementById('booking-drawer').classList.add('hidden');
+    function closeBookingModal() {
+      const m = document.getElementById('booking-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
       document.body.style.overflow = '';
     }
-    function handleEnquiry(e) {
+    function submitPreviewForm(e) {
       e.preventDefault();
-      closeDrawer();
-      const box = document.createElement('div');
-      box.className = 'fixed top-5 right-5 z-50 bg-neutral-950 text-white px-5 py-4 rounded-sm shadow-2xl max-w-sm text-xs leading-relaxed border border-white/10';
-      box.innerHTML = '<div class="font-semibold mb-1">Interactive Preview</div><div class="text-neutral-300">When launched on Sakis Auto Centre\'s domain, enquiries go directly to your email & phone. Tap <strong>Launch Site</strong> below to make it yours.</div>';
-      document.body.appendChild(box);
-      setTimeout(() => box.remove(), 5500);
+      closeBookingModal();
+      const t = document.createElement('div');
+      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
+      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on Sakis Auto Centre\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 5500);
     }
+    // Smooth Scroll-Reveal Observer
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          revObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
   </script>
+
 </body>
 </html>

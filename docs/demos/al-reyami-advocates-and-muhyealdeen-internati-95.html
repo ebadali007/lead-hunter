@@ -3,449 +3,285 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai — Law firm in Dubai</title>
+  <title>Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai — Legal Counsel &amp; Advisory in Dubai</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body {
-      font-family: 'Inter', system-ui, sans-serif;
-      background-color: #F8F8F7;
-      color: #141517;
-      -webkit-font-smoothing: antialiased;
+    body { font-family: 'Outfit', sans-serif; color: #5A5B6A; background: #ffffff; }
+    .font-playfair { font-family: 'Playfair Display', serif; }
+    .font-outfit { font-family: 'Outfit', sans-serif; }
+    .law-hero-bg { background: radial-gradient(circle at 50% 18%, #FFF1E5 0%, #FFF8F2 48%, #FBF7F2 100%); }
+    /* Lawsy Signature Lift Button (.casebtn1) */
+    .law-btn {
+      background: #FF7D00; color: #ffffff; border-radius: 4px; padding: 14px 28px;
+      font-weight: 600; font-size: 15px; display: inline-flex; align-items: center; gap: 8px;
+      transition: all 0.4s ease-in-out;
     }
-    .font-display { font-family: 'Newsreader', Georgia, serif; }
-    .btn-solid {
-      background-color: #141517;
-      color: #FFFFFF;
-      transition: opacity 0.18s ease;
+    .law-btn:hover { transform: translateY(-5px); background: #070812; color: #ffffff; box-shadow: 0 14px 28px rgba(7,8,18,0.18); }
+    .law-btn-out {
+      border: 1px solid #070812; color: #070812; border-radius: 4px; padding: 14px 26px;
+      font-weight: 600; font-size: 15px; display: inline-flex; align-items: center; gap: 8px;
+      transition: all 0.4s ease-in-out;
     }
-    .btn-solid:hover { opacity: 0.86; }
-    .btn-outline {
-      border: 1px solid #14151728;
-      color: #141517;
-      transition: background-color 0.18s ease;
-    }
-    .btn-outline:hover { background-color: #1415170A; }
+    .law-btn-out:hover { transform: translateY(-5px); background: #070812; color: #ffffff; }
+    /* Lawsy Dark Inversion Process Card Hover */
+    .law-proc:hover { background: #070812; transform: translateY(-6px); box-shadow: 0 20px 40px rgba(7,8,18,0.16); }
+    .law-proc:hover .law-proc-t { color: #ffffff; }
+    .law-proc:hover .law-proc-d { color: rgba(255,255,255,0.75); }
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .globe-spin { animation: spinSlow 45s linear infinite; }
+    .law-tab.active { background: #FF7D00; color: #ffffff; border-color: #FF7D00; }
+    .reveal { opacity: 0; transform: translateY(26px); transition: all 0.75s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
-<body>
+<body class="antialiased">
 
-  <!-- MINIMAL ARCHITECTURAL HEADER -->
-  <header class="sticky top-0 z-40 backdrop-blur-md border-b" style="background:#F8F8F7EB;border-color:#E5E6E8;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
-      <a href="#" class="font-display text-xl sm:text-[22px] font-semibold tracking-tight truncate" style="color:#141517;">
-        Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai
-      </a>
+  <!-- MINIMALIST STICKY HEADER -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-black/5">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#" class="text-base sm:text-lg"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="6" fill="#070812"/><path d="M20 10v20M12 15h16M13 30h14M10 22l2-7 2 7a2.5 2.5 0 0 1-4 0zM26 22l2-7 2 7a2.5 2.5 0 0 1-4 0z" stroke="#FF7D00" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#070812;">Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai</span></span></a>
 
-      <nav class="hidden md:flex items-center gap-8" style="color:#141517;">
-        <a href="#services" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Services</a><a href="#about" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Approach</a><a href="#reviews" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Clients</a><a href="#contact" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Contact</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-[#070812]">
+        <a href="#" class="text-[#FF7D00]">Home</a>
+        <a href="#about" class="hover:text-[#FF7D00] transition">About Us</a>
+        <a href="#practice" class="hover:text-[#FF7D00] transition">Practice Areas</a>
+        <a href="#process" class="hover:text-[#FF7D00] transition">Process</a>
+        <a href="#contact" class="hover:text-[#FF7D00] transition">Consultation</a>
       </nav>
 
-      <div class="flex items-center gap-4 shrink-0">
-        <a href="tel:97144534188" class="hidden lg:inline-flex items-center gap-1.5 text-[13px] font-medium hover:opacity-65 transition" style="color:#5A5D66;">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span>+971 4 453 4188</span>
-        </a>
-        <button onclick="openDrawer('')" class="btn-solid px-4 py-2 text-[13px] font-medium rounded-sm">
-          Schedule Consultation
-        </button>
-      </div>
+      <button onclick="openBookingModal('Confidential Case Evaluation')" class="law-btn !py-2.5 !px-5 !text-sm">
+        Case Evaluation
+      </button>
     </div>
   </header>
 
-  <!-- ASYMMETRIC EDITORIAL HERO -->
-  <section class="max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-16 sm:pt-20 sm:pb-24">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-
-      <!-- Left Column: Restraint & Strong Typography -->
-      <div class="lg:col-span-6">
-        <div class="flex items-center gap-2.5 text-[12px] font-medium uppercase tracking-[0.14em] mb-5" style="color:#5A5D66;">
-          <span>Law firm</span>
-          <span>·</span>
-          <span>Dubai</span>
+  <!-- CENTERED EDITORIAL SERIF HERO WITH FLANKING METRICS & 5-CIRCLE MEDALLIONS -->
+  <section class="law-hero-bg relative pt-16 pb-28 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <!-- Left Flank: Rotating Wireframe Globe -->
+      <div class="hidden lg:flex lg:col-span-2 flex-col items-start gap-6">
+        <svg class="globe-spin w-16 h-16 text-[#FF7D00]/75" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4">
+          <circle cx="32" cy="32" r="28"/><ellipse cx="32" cy="32" rx="13" ry="28"/><line x1="4" y1="32" x2="60" y2="32"/><path d="M9 18h46M9 46h46"/>
+        </svg>
+        <div class="text-xs font-medium text-[#070812]">
+          <div class="font-bold text-[#FF7D00]">Dubai</div>
+          <div>Senior Legal Counsel</div>
         </div>
+      </div>
 
-        <h1 class="font-display text-4xl sm:text-5xl lg:text-[56px] font-medium leading-[1.06] tracking-[-0.025em]" style="color:#141517;">
-          Experienced local guidance tailored to Dubai clients.
-        </h1>
-
-        <p class="mt-6 text-[15px] sm:text-base leading-relaxed max-w-lg" style="color:#5A5D66;">
-          Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai delivers thoughtful advice, responsive communication, and dedicated senior attention for individuals and businesses across Dubai.
-        </p>
-
-        <div class="mt-9 flex flex-wrap items-center gap-3.5">
-          <button onclick="openDrawer('')" class="btn-solid px-6 py-3.5 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-            <span>Schedule Consultation</span>
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      <!-- Center Editorial Hero -->
+      <div class="lg:col-span-8 text-center">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-[#FFF1E5] text-[#FF7D00] text-xs font-semibold uppercase tracking-widest mb-5">
+          Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai · Dubai
+        </span>
+        <h1 class="font-playfair text-4xl sm:text-6xl lg:text-[62px] font-medium text-[#070812] leading-[1.16]">
+          Dedicated Representation, Strongest
+          <button onclick="openBookingModal('Case Consultation')" class="inline-flex items-center gap-2 align-middle mx-1 px-4 py-1.5 rounded-full bg-[#FFF1E5] border border-[#FF7D00]/30 text-[#FF7D00] font-outfit text-xs font-bold uppercase tracking-wider hover:bg-[#FF7D00] hover:text-white transition">
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg> Consult
           </button>
-          <a href="#services" class="btn-outline px-6 py-3.5 text-sm font-medium rounded-sm">
-            Areas of Focus
+          Advocates.
+        </h1>
+        <p class="mt-5 text-base text-[#5A5B6A] max-w-xl mx-auto leading-relaxed">
+          Clear counsel, discreet handling, and vigorous advocacy protecting your rights, family, and business interests across Dubai.
+        </p>
+        <div class="mt-9 flex flex-wrap items-center justify-center gap-4">
+          <button onclick="openBookingModal('Request Case Evaluation')" class="law-btn">
+            <span>Request Case Evaluation</span> <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+          <a href="tel:97144534188" class="law-btn-out">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span>+971 4 453 4188</span>
           </a>
         </div>
-
-        <!-- Grounded Google Social Proof -->
-        <div class="mt-10 pt-6 border-t flex items-center gap-4" style="border-color:#E5E6E8;">
-          <span class="inline-flex items-center gap-0.5" style="color:#3730A3;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
-          <div class="text-[13px]" style="color:#5A5D66;">
-            <strong style="color:#141517;">4.6 out of 5</strong> · Based on 97+ verified Google reviews
-          </div>
-        </div>
       </div>
 
-      <!-- Right Column: Cleanly Framed Photography -->
-      <div class="lg:col-span-6">
-        <div class="relative overflow-hidden rounded-sm bg-neutral-200 aspect-[4/3] sm:aspect-[5/4]">
-          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=85" alt="Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai in Dubai"
-               class="w-full h-full object-cover" />
-        </div>
-        <div class="mt-3 flex items-center justify-between text-[12px]" style="color:#5A5D66;">
-          <span>Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai — Dubai</span>
-          <span>Mon – Fri · 9:00 AM – 5:30 PM</span>
-        </div>
+      <!-- Right Flank: Vertical Serif KPI Stats -->
+      <div class="lg:col-span-2 flex lg:flex-col justify-center gap-6 text-center lg:text-right border-t lg:border-t-0 lg:border-l border-black/10 pt-6 lg:pt-0 lg:pl-6">
+        <div><div class="font-playfair text-3xl font-bold text-[#070812]">98%</div><div class="text-[11px] uppercase tracking-wider">Client Satisfaction</div></div>
+        <div><div class="font-playfair text-3xl font-bold text-[#070812]">4.6★</div><div class="text-[11px] uppercase tracking-wider">97+ Reviews</div></div>
+        <div><div class="font-playfair text-3xl font-bold text-[#FF7D00]">24/7</div><div class="text-[11px] uppercase tracking-wider">Confidential Desk</div></div>
+      </div>
+    </div>
+
+    <!-- 5 Overlapping Circular Legal Medallions Straddling Hero Boundary -->
+    <div class="max-w-4xl mx-auto px-5 mt-14 flex items-center justify-center -space-x-4 sm:-space-x-3">
+      <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=700&q=80" alt="Law Library" class="w-20 h-20 sm:w-28 sm:h-28 rounded-full object-cover border-4 border-white shadow-lg grayscale hover:grayscale-0 transition" />
+      <img src="https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=700&q=80" alt="Strategy" class="w-24 h-24 sm:w-32 sm:h-32 rounded-full object-cover border-4 border-white shadow-lg" />
+      <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=85" alt="Advocacy" class="w-28 h-28 sm:w-36 sm:h-36 rounded-full object-cover border-4 border-[#FF7D00] shadow-xl z-10" />
+      <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=700&q=80" alt="Counsel" class="w-24 h-24 sm:w-32 sm:h-32 rounded-full object-cover border-4 border-white shadow-lg" />
+      <img src="https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=700&q=80" alt="Courthouse" class="w-20 h-20 sm:w-28 sm:h-28 rounded-full object-cover border-4 border-white shadow-lg grayscale hover:grayscale-0 transition" />
+    </div>
+  </section>
+
+  <!-- ABOUT & PRACTICE AREAS SPLIT -->
+  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-8 py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+    <div class="lg:col-span-5">
+      <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=85" alt="Counsel at Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai" class="w-full rounded-lg shadow-xl object-cover aspect-[4/3.6]" />
+    </div>
+    <div id="practice" class="lg:col-span-7">
+      <span class="inline-block px-3.5 py-1 rounded bg-[#FFF1E5] text-[#FF7D00] text-xs font-bold uppercase tracking-wider mb-3">PRACTICE FOCUS</span>
+      <h2 class="font-playfair text-3xl sm:text-5xl font-medium text-[#070812] leading-tight">Navigating Complex Legal Decisions With Clarity</h2>
+      <div class="mt-6 flex flex-wrap gap-2">
+        <button onclick="switchLawTab(0, this)" class="law-tab active px-4 py-2 text-xs font-semibold rounded border border-black/15 transition">Advisory &amp; Defense</button>
+        <button onclick="switchLawTab(1, this)" class="law-tab px-4 py-2 text-xs font-semibold rounded border border-black/15 transition">Business &amp; Contracts</button>
+        <button onclick="switchLawTab(2, this)" class="law-tab px-4 py-2 text-xs font-semibold rounded border border-black/15 transition">Family &amp; Estate</button>
+      </div>
+      <p id="law-tab-text" class="mt-5 text-base leading-relaxed">
+        Every case at Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai receives thorough preparation, direct partner communication, and strategic courtroom representation across Dubai.
+      </p>
+      <div class="mt-7">
+        <button onclick="openBookingModal('Private Legal Consultation')" class="law-btn">Book Private Consultation <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
       </div>
     </div>
   </section>
 
-  <!-- ARCHITECTURAL INFO BAR -->
-  <section class="border-y" style="border-color:#E5E6E8;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x" style="border-color:#E5E6E8;">
-      <div class="py-6 md:pr-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#5A5D66;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#5A5D66;">Location</div>
-          <div class="text-sm font-medium" style="color:#141517;">Grosvenor Business Tower - Suite 2406 - Al Thanyah First - Barsha Heights - Dubai - United Arab Emirates</div>
-        </div>
+  <!-- 3-STEP WORK PROCESS (DARK INVERSION HOVER CARDS) -->
+  <section id="process" class="bg-white py-20 reveal">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-xl mx-auto mb-20">
+        <span class="inline-block px-3.5 py-1 rounded bg-[#FFF1E5] text-[#FF7D00] text-xs font-bold uppercase tracking-wider mb-2">OUR WORK PROCESS</span>
+        <h2 class="font-playfair text-3xl sm:text-5xl font-medium text-[#070812]">How We Protect Your Interests</h2>
       </div>
-      <div class="py-6 md:px-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#5A5D66;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#5A5D66;">Opening Hours</div>
-          <div class="text-sm font-medium" style="color:#141517;">Mon – Fri · 9:00 AM – 5:30 PM</div>
-        </div>
-      </div>
-      <div class="py-6 md:pl-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#5A5D66;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#5A5D66;">Direct Telephone</div>
-          <a href="tel:97144534188" class="text-sm font-medium underline underline-offset-4 hover:opacity-65 transition" style="color:#141517;">+971 4 453 4188</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EDITORIAL SERVICES LIST -->
-  <section id="services" class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-      <div class="lg:col-span-4 lg:sticky lg:top-24 self-start">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#5A5D66;">
-          EXPERTISE
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#141517;">
-          Clear strategy, attentive execution
-        </h2>
-        <p class="mt-4 text-[14px] leading-relaxed" style="color:#5A5D66;">
-          We work directly with every client to understand their priorities and deliver practical, measurable outcomes without jargon.
-        </p>
-        <button onclick="openDrawer('')" class="mt-7 btn-solid px-5 py-3 text-[13px] font-medium rounded-sm inline-flex items-center gap-2">
-          <span>Schedule Consultation</span>
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-        </button>
-      </div>
-
-      <div class="lg:col-span-8 border-b" style="border-color:#E5E6E8;">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
         
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E5E6E8;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#5A5D66;">01</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#141517;">
-                    Initial Discovery &amp; Advisory
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#5A5D66;">
-                    A focused consultation to assess your situation and outline clear next steps.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#EFEFF1;color:#141517;">
-                  By Appointment
-                </span>
-                <button onclick="openDrawer('Initial Discovery &amp; Advisory')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#141517;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E5E6E8;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#5A5D66;">02</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#141517;">
-                    Dedicated Representation &amp; Delivery
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#5A5D66;">
-                    Senior-led execution managed closely from initial planning through completion.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#EFEFF1;color:#141517;">
-                  Tailored Scope
-                </span>
-                <button onclick="openDrawer('Dedicated Representation &amp; Delivery')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#141517;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E5E6E8;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#5A5D66;">03</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#141517;">
-                    Ongoing Client Support
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#5A5D66;">
-                    Direct access to an experienced team whenever questions or opportunities arise.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#EFEFF1;color:#141517;">
-                  Long-Term
-                </span>
-                <button onclick="openDrawer('Ongoing Client Support')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#141517;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E5E6E8;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#5A5D66;">04</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#141517;">
-                    Local Market Knowledge
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#5A5D66;">
-                    Deep familiarity with Dubai standards, regulations, and community expectations.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#EFEFF1;color:#141517;">
-                  Established
-                </span>
-                <button onclick="openDrawer('Local Market Knowledge')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#141517;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT & DETAIL PHOTOGRAPHY -->
-  <section id="about" class="border-t" style="border-color:#E5E6E8;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      <div class="lg:col-span-6 order-2 lg:order-1">
-        <div class="overflow-hidden rounded-sm bg-neutral-200 aspect-[16/11]">
-          <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=1100&q=80" alt="Inside Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai" loading="lazy" class="w-full h-full object-cover" />
-        </div>
-      </div>
-      <div class="lg:col-span-6 order-1 lg:order-2">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#5A5D66;">
-          OUR APPROACH
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#141517;">
-          Steady judgement and personal accountability.
-        </h2>
-        <p class="mt-5 text-[15px] leading-relaxed" style="color:#5A5D66;">
-          Clients choose Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai for our clarity, discretion, and commitment to getting every detail right from the very first conversation.
-        </p>
-        <ul class="mt-7 space-y-3.5 pt-6 border-t" style="border-color:#E5E6E8;">
-          
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#141517;">
-              <span class="mt-0.5" style="color:#3730A3;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Direct communication with senior specialists — never passed around</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#141517;">
-              <span class="mt-0.5" style="color:#3730A3;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Transparent scope, timelines, and straightforward fee structures</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#141517;">
-              <span class="mt-0.5" style="color:#3730A3;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Proven reputation built on client referrals across Dubai</span>
-            </li>
-            
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- VERIFIED CUSTOMER TESTIMONIAL -->
-  <section id="reviews" class="max-w-4xl mx-auto px-5 sm:px-8 py-20 sm:py-28 text-center">
-    <div class="flex justify-center mb-6"><span class="inline-flex items-center gap-0.5" style="color:#3730A3;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-    <blockquote class="font-display text-2xl sm:text-[34px] font-normal leading-[1.32] tracking-tight" style="color:#141517;">
-      “I&#x27;m definitely not a fan of cold emails, but sometimes the unexpected turns out to be exactly what you need! …”
-    </blockquote>
-    <div class="mt-6 text-[13px] font-medium" style="color:#5A5D66;">
-      Verified Google Review · 4.6★ Average (97+ Reviews in Dubai)
-    </div>
-  </section>
-
-  <!-- CONTACT & DIRECT BOOKING SECTION -->
-  <section id="contact" class="border-t" style="border-color:#E5E6E8;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-      <div class="lg:col-span-5">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#5A5D66;">
-          GET IN TOUCH
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#141517;">
-          Visit Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai or book online in seconds.
-        </h2>
-        <div class="mt-7 space-y-4 text-sm" style="color:#5A5D66;">
-          <p class="flex items-start gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span>Grosvenor Business Tower - Suite 2406 - Al Thanyah First - Barsha Heights - Dubai - United Arab Emirates</span></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:97144534188" class="underline underline-offset-4" style="color:#141517;">+971 4 453 4188</a></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span>Mon – Fri · 9:00 AM – 5:30 PM</span></p>
-        </div>
-      </div>
-
-      <div class="lg:col-span-7 p-7 sm:p-9 border rounded-sm" style="background:#F8F8F7;border-color:#E5E6E8;">
-        <h3 class="font-display text-2xl font-medium mb-1" style="color:#141517;">Schedule a Consultation</h3>
-        <p class="text-[13px] mb-6" style="color:#5A5D66;">Share a few details and our office will arrange a convenient time to speak.</p>
-        <form onsubmit="handleEnquiry(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <input type="text" required placeholder="Full Name"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E5E6E8;" />
-          <input type="tel" required placeholder="Phone Number"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E5E6E8;" />
-          <input type="text" placeholder="How Can We Help?"
-                 class="sm:col-span-2 px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E5E6E8;" />
-          <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-4 pt-2">
-            <span class="text-[12px]" style="color:#5A5D66;">We typically reply within 15 minutes during business hours.</span>
-            <button type="submit" class="btn-solid px-6 py-3 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-              <span>Request Consultation</span>
-              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-            </button>
+        <div onclick="openBookingModal('Confidential Case Evaluation')" class="law-proc group cursor-pointer relative bg-[#F7F5F0] rounded-lg p-8 pt-10 text-center transition-all duration-400">
+          <div class="w-14 h-14 mx-auto -mt-16 mb-5 rounded-full bg-[#FF7D00] text-white font-outfit font-bold text-lg flex items-center justify-center shadow-lg border-4 border-white">
+            01
           </div>
-        </form>
+          <h3 class="law-proc-t font-playfair text-2xl font-semibold text-[#070812] mb-3 transition-colors">Confidential Case Evaluation</h3>
+          <p class="law-proc-d text-sm text-[#5A5B6A] leading-relaxed transition-colors">Speak directly with a senior advisor to review facts, deadlines, and strategic options.</p>
+        </div>
+        
+        <div onclick="openBookingModal('Tailored Legal Strategy')" class="law-proc group cursor-pointer relative bg-[#F7F5F0] rounded-lg p-8 pt-10 text-center transition-all duration-400">
+          <div class="w-14 h-14 mx-auto -mt-16 mb-5 rounded-full bg-[#FF7D00] text-white font-outfit font-bold text-lg flex items-center justify-center shadow-lg border-4 border-white">
+            02
+          </div>
+          <h3 class="law-proc-t font-playfair text-2xl font-semibold text-[#070812] mb-3 transition-colors">Tailored Legal Strategy</h3>
+          <p class="law-proc-d text-sm text-[#5A5B6A] leading-relaxed transition-colors">We prepare airtight documentation, evidence, and transparent fee milestones.</p>
+        </div>
+        
+        <div onclick="openBookingModal('Decisive Representation')" class="law-proc group cursor-pointer relative bg-[#F7F5F0] rounded-lg p-8 pt-10 text-center transition-all duration-400">
+          <div class="w-14 h-14 mx-auto -mt-16 mb-5 rounded-full bg-[#FF7D00] text-white font-outfit font-bold text-lg flex items-center justify-center shadow-lg border-4 border-white">
+            03
+          </div>
+          <h3 class="law-proc-t font-playfair text-2xl font-semibold text-[#070812] mb-3 transition-colors">Decisive Representation</h3>
+          <p class="law-proc-d text-sm text-[#5A5B6A] leading-relaxed transition-colors">Relentless advocacy inside negotiations and the courtroom until resolution.</p>
+        </div>
+        
       </div>
     </div>
   </section>
 
-  <!-- CLEAN PROFESSIONAL FOOTER -->
-  <footer class="border-t" style="border-color:#E5E6E8;background:#F8F8F7;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[13px]" style="color:#5A5D66;">
-      <div>
-        <span class="font-display font-semibold text-base mr-3" style="color:#141517;">Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai</span>
-        <span>Dubai</span>
+  <!-- SOLID #FF7D00 FULL-BLEED CTA BANNER -->
+  <section id="contact" class="bg-[#FF7D00] text-white py-20 reveal">
+    <div class="max-w-5xl mx-auto px-5 text-center">
+      <div class="mb-4"><span class="inline-flex items-center gap-0.5 text-[#FF7D00]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+      <h2 class="font-playfair text-3xl sm:text-5xl font-semibold">Ready to Protect Your Future?</h2>
+      <p class="mt-4 text-sm sm:text-base text-white/90 max-w-2xl mx-auto">“I&#x27;m definitely not a fan of cold emails, but sometimes the unexpected turns out to be exactly what you need! …” — Verified Dubai Client</p>
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+        <button onclick="openBookingModal('Free Initial Evaluation')" class="px-7 py-3.5 rounded bg-white text-[#070812] font-bold text-sm hover:bg-[#070812] hover:text-white transition">
+          Request Consultation
+        </button>
+        <a href="tel:97144534188" class="px-7 py-3.5 rounded bg-[#070812] text-white font-bold text-sm hover:bg-white hover:text-[#070812] transition">
+          Call +971 4 453 4188
+        </a>
       </div>
-      <div>© 2026 Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai. All rights reserved.</div>
+    </div>
+  </section>
+
+  <!-- CLEAN EDITORIAL WHITE FOOTER -->
+  <footer class="bg-white border-t border-black/10 py-12 text-[#5A5B6A]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <div class="mb-2"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="6" fill="#070812"/><path d="M20 10v20M12 15h16M13 30h14M10 22l2-7 2 7a2.5 2.5 0 0 1-4 0zM26 22l2-7 2 7a2.5 2.5 0 0 1-4 0z" stroke="#FF7D00" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#070812;">Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai</span></span></div>
+        <div class="text-xs">Grosvenor Business Tower - Suite 2406 - Al Thanyah First - Barsha Heights - Dubai - United Arab Emirates · +971 4 453 4188</div>
+      </div>
+      <div class="text-xs">© 2026 Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai. Confidential Client Counsel.</div>
     </div>
   </footer>
 
-  <!-- SLIDE-OVER BOOKING DRAWER -->
-  <div id="booking-drawer" class="fixed inset-0 z-50 hidden">
-    <div onclick="closeDrawer()" class="absolute inset-0 bg-black/35 backdrop-blur-[2px]"></div>
-    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl p-7 sm:p-9 flex flex-col justify-between overflow-y-auto">
-      <div>
-        <div class="flex items-center justify-between pb-5 border-b" style="border-color:#E5E6E8;">
-          <span class="text-xs font-semibold uppercase tracking-[0.14em]" style="color:#5A5D66;">Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai</span>
-          <button onclick="closeDrawer()" class="text-sm font-medium px-2.5 py-1 hover:bg-neutral-100 rounded-sm">Close</button>
-        </div>
-        <h3 class="font-display text-3xl font-medium mt-6 mb-2" style="color:#141517;">Schedule a Consultation</h3>
-        <p class="text-[13px] mb-7" style="color:#5A5D66;">Share a few details and our office will arrange a convenient time to speak.</p>
-
-        <form onsubmit="handleEnquiry(event)" class="space-y-4">
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#141517;">Selected Service</label>
-            <input id="drawer-service" type="text" placeholder="Initial Discovery &amp; Advisory"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E5E6E8;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#141517;">Your Name</label>
-            <input type="text" required placeholder="Alex Morgan"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E5E6E8;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#141517;">Phone Number</label>
-            <input type="tel" required placeholder="+971 4 453 4188"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E5E6E8;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#141517;">How Can We Help?</label>
-            <input type="text" placeholder="Optional details or preferred day"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E5E6E8;" />
-          </div>
-          <button type="submit" class="btn-solid w-full py-3.5 text-sm font-medium rounded-sm mt-2">
-            Request Consultation
-          </button>
-        </form>
-      </div>
-      <div class="pt-6 mt-8 border-t text-xs" style="border-color:#E5E6E8;color:#5A5D66;">
-        Prefer to call directly? <a href="tel:97144534188" class="underline" style="color:#141517;">+971 4 453 4188</a>
-      </div>
+  <script>
+    const lawCopy = [
+      "Every case at Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai receives thorough preparation, direct partner communication, and strategic courtroom representation across Dubai.",
+      "From commercial agreements and corporate structuring to dispute resolution, we safeguard growing Dubai businesses with decisive legal clarity.",
+      "Discreet, compassionate counsel guiding families through complex transitions, wills, trusts, and asset protection with dignity."
+    ];
+    function switchLawTab(i, btn) {
+      document.querySelectorAll('.law-tab').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('law-tab-text').textContent = lawCopy[i];
+    }
+  </script>
+  
+  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
+    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
+      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
+      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#FF7D00;">Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai</div>
+      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Request Confidential Consultation</h3>
+      <p class="text-xs text-slate-500 mb-6">All enquiries to Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai are handled in strict confidence.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
+        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#FF7D00;color:#ffffff;">
+          Confirm Request
+        </button>
+      </form>
     </div>
   </div>
 
-  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW PILL (UNDERSTATED & PROFESSIONAL) -->
-  <div id="preview-pill" class="fixed bottom-4 right-4 z-40 max-w-sm bg-neutral-950 text-white px-4 py-3 rounded-sm shadow-xl border border-white/10 flex items-center gap-3.5 text-xs">
-    <div class="leading-snug">
-      <div class="font-medium text-white">Concept preview for Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai</div>
-      <div class="text-neutral-400 text-[11px] mt-0.5">Crafted by Zai Ebad · Ready to launch on your domain</div>
+  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
+  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
+    <div class="leading-snug min-w-0">
+      <div class="font-semibold text-white truncate">Preview for Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai</div>
+      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
     </div>
-    <a href="https://wa.me/923293246454?text=Hi%20Zai%2C%20I%20saw%20the%20website%20design%20preview%20for%20Al%20Reyami%20Advocates%20and%20Muhyealdeen%20International%20Legal%20Consultants%20%7C%20Lawyers%20in%20Dubai%20and%20would%20like%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank"
-       class="shrink-0 px-3 py-1.5 bg-white text-neutral-950 font-semibold rounded-sm hover:bg-neutral-200 transition">
+    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20Al%20Reyami%20Advocates%20and%20Muhyealdeen%20International%20Legal%20Consultants%20%7C%20Lawyers%20in%20Dubai%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
       Launch Site
     </a>
-    <button onclick="document.getElementById('preview-pill').remove()" aria-label="Dismiss"
-            class="text-neutral-400 hover:text-white text-sm leading-none px-1">×</button>
+    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
   </div>
 
   <script>
-    function openDrawer(serviceName) {
-      const d = document.getElementById('booking-drawer');
-      const inp = document.getElementById('drawer-service');
+    function openBookingModal(serviceName) {
+      const m = document.getElementById('booking-modal');
+      const inp = document.getElementById('modal-service-input');
       if (inp && serviceName) inp.value = serviceName;
-      d.classList.remove('hidden');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
       document.body.style.overflow = 'hidden';
     }
-    function closeDrawer() {
-      document.getElementById('booking-drawer').classList.add('hidden');
+    function closeBookingModal() {
+      const m = document.getElementById('booking-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
       document.body.style.overflow = '';
     }
-    function handleEnquiry(e) {
+    function submitPreviewForm(e) {
       e.preventDefault();
-      closeDrawer();
-      const box = document.createElement('div');
-      box.className = 'fixed top-5 right-5 z-50 bg-neutral-950 text-white px-5 py-4 rounded-sm shadow-2xl max-w-sm text-xs leading-relaxed border border-white/10';
-      box.innerHTML = '<div class="font-semibold mb-1">Interactive Preview</div><div class="text-neutral-300">When launched on Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai\'s domain, enquiries go directly to your email & phone. Tap <strong>Launch Site</strong> below to make it yours.</div>';
-      document.body.appendChild(box);
-      setTimeout(() => box.remove(), 5500);
+      closeBookingModal();
+      const t = document.createElement('div');
+      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
+      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on Al Reyami Advocates and Muhyealdeen International Legal Consultants | Lawyers in Dubai\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 5500);
     }
+    // Smooth Scroll-Reveal Observer
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          revObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
   </script>
+
 </body>
 </html>

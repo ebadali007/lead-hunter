@@ -3,449 +3,331 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>District Real Estate — Real estate agency in Dubai</title>
+  <title>District Real Estate — Luxury Boutique Stay in Dubai</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body {
-      font-family: 'Inter', system-ui, sans-serif;
-      background-color: #F8F8F7;
-      color: #141517;
-      -webkit-font-smoothing: antialiased;
+    body { font-family: 'Roboto', sans-serif; color: #585b6b; background: #ffffff; }
+    .font-playfair { font-family: 'Playfair Display', serif; }
+    /* Curtain Fill Hover (.thm-btn) */
+    .thm-btn {
+      position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: #b99c87; color: #ffffff; border-radius: 0; overflow: hidden; z-index: 1;
+      transition: color 0.5s ease;
     }
-    .font-display { font-family: 'Newsreader', Georgia, serif; }
-    .btn-solid {
-      background-color: #141517;
-      color: #FFFFFF;
-      transition: opacity 0.18s ease;
+    .thm-btn::before {
+      content: ""; position: absolute; inset: 0; background: #191628; z-index: -1;
+      transform: scaleX(0); transform-origin: right; transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .btn-solid:hover { opacity: 0.86; }
-    .btn-outline {
-      border: 1px solid #14151728;
-      color: #141517;
-      transition: background-color 0.18s ease;
+    .thm-btn:hover::before { transform: scaleX(1); transform-origin: left; }
+    /* Pulsing Ripple Play Keyframes */
+    @keyframes ripple {
+      0% { box-shadow: 0 0 0 0 rgba(255,255,255,0.45), 0 0 0 14px rgba(255,255,255,0.2); }
+      100% { box-shadow: 0 0 0 18px rgba(255,255,255,0.2), 0 0 0 42px rgba(255,255,255,0); }
     }
-    .btn-outline:hover { background-color: #1415170A; }
+    .ripple-play { animation: ripple 2s linear infinite; }
+    /* Diagonal Shine Sweep on Room Cards */
+    .room-img-wrap::after {
+      content: ""; position: absolute; top: 0; left: -85%; width: 55%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.32), transparent);
+      transform: skewX(-25deg); transition: left 0.75s ease;
+    }
+    .room-card:hover .room-img-wrap::after { left: 135%; }
+    /* Infinite Room Marquee */
+    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .hotel-marquee { display: flex; width: max-content; animation: marquee 24s linear infinite; }
+    .reveal { opacity: 0; transform: translateY(28px); transition: all 0.75s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
-<body>
+<body class="antialiased">
 
-  <!-- MINIMAL ARCHITECTURAL HEADER -->
-  <header class="sticky top-0 z-40 backdrop-blur-md border-b" style="background:#F8F8F7EB;border-color:#E5E6E8;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
-      <a href="#" class="font-display text-xl sm:text-[22px] font-semibold tracking-tight truncate" style="color:#141517;">
-        District Real Estate
+  <!-- DUAL-TONE ANGLED TOPBAR -->
+  <div class="hidden md:grid grid-cols-12 text-xs text-white overflow-hidden">
+    <div class="col-span-7 bg-[#191628] py-2.5 pl-8 pr-6 flex items-center gap-6">
+      <span class="inline-flex items-center gap-2 text-white/85"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +971 4 880 0373</span>
+      <span class="inline-flex items-center gap-2 text-white/85 truncate"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Vision tower, Level C office 46 - Business Bay - Dubai - United Arab Emirates</span>
+    </div>
+    <div class="col-span-5 bg-[#b99c87] py-2.5 px-8 flex items-center justify-end gap-5 -ml-6" style="clip-path: polygon(22px 0, 100% 0, 100% 100%, 0 100%);">
+      <span class="font-medium">Welcome to District Real Estate</span>
+      <span class="opacity-85">24/7 Concierge</span>
+    </div>
+  </div>
+
+  <!-- STICKY WHITE NAVBAR WITH FLUSH TAUPE LOGO TAB -->
+  <header class="sticky top-0 z-40 bg-white shadow-sm">
+    <div class="flex items-center justify-between pr-4 sm:pr-10 h-20">
+      <a href="#" class="bg-[#b99c87] h-full px-6 sm:px-9 flex items-center rounded-r-full text-base sm:text-lg max-w-[280px] sm:max-w-none">
+        <span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect x="1" y="1" width="38" height="38" stroke="#b99c87" stroke-width="1.5" fill="#191628"/><path d="M12 28V15l8-5 8 5v13M17 28v-6h6v6" stroke="#b99c87" stroke-width="1.8" stroke-linejoin="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">District Real Estate</span></span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-8" style="color:#141517;">
-        <a href="#services" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Services</a><a href="#about" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Approach</a><a href="#reviews" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Clients</a><a href="#contact" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Contact</a>
+      <nav class="hidden lg:flex items-center gap-8 font-playfair text-[17px] font-medium text-[#191628]">
+        <a href="#" class="border-b-2 border-[#b99c87] pb-0.5 text-[#b99c87]">Home</a>
+        <a href="#about" class="hover:text-[#b99c87] transition-colors duration-300">About</a>
+        <a href="#rooms" class="hover:text-[#b99c87] transition-colors duration-300">Suites</a>
+        <a href="#amenities" class="hover:text-[#b99c87] transition-colors duration-300">Facilities</a>
+        <a href="#reviews" class="hover:text-[#b99c87] transition-colors duration-300">Guests</a>
       </nav>
 
-      <div class="flex items-center gap-4 shrink-0">
-        <a href="tel:97148800373" class="hidden lg:inline-flex items-center gap-1.5 text-[13px] font-medium hover:opacity-65 transition" style="color:#5A5D66;">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span>+971 4 880 0373</span>
+      <div class="flex items-center gap-4">
+        <a href="tel:97148800373" class="hidden xl:flex items-center gap-2.5">
+          <span class="w-10 h-10 rounded-full bg-[#b99c87] text-white flex items-center justify-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span class="text-xs leading-tight"><span class="block text-[#585b6b]">Call Anytime</span><strong class="text-[#191628]">+971 4 880 0373</strong></span>
         </a>
-        <button onclick="openDrawer('')" class="btn-solid px-4 py-2 text-[13px] font-medium rounded-sm">
-          Schedule Consultation
+        <button onclick="openBookingModal('Direct Room Reservation')" class="thm-btn px-6 py-3.5 text-sm font-medium">
+          Booking Online
         </button>
       </div>
     </div>
   </header>
 
-  <!-- ASYMMETRIC EDITORIAL HERO -->
-  <section class="max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-16 sm:pt-20 sm:pb-24">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+  <!-- FULL-BLEED RESORT HERO -->
+  <section class="relative min-h-[640px] flex items-center bg-[#191628] text-white overflow-hidden">
+    <img src="../assets/themes/hotel_hero.jpg" alt="District Real Estate" class="absolute inset-0 w-full h-full object-cover opacity-55" />
+    <div class="absolute inset-0 bg-gradient-to-r from-[#191628]/90 via-[#191628]/55 to-transparent"></div>
 
-      <!-- Left Column: Restraint & Strong Typography -->
-      <div class="lg:col-span-6">
-        <div class="flex items-center gap-2.5 text-[12px] font-medium uppercase tracking-[0.14em] mb-5" style="color:#5A5D66;">
-          <span>Real estate agency</span>
-          <span>·</span>
-          <span>Dubai</span>
-        </div>
-
-        <h1 class="font-display text-4xl sm:text-5xl lg:text-[56px] font-medium leading-[1.06] tracking-[-0.025em]" style="color:#141517;">
-          Experienced local guidance tailored to Dubai clients.
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-10 py-24 w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-8">
+        <div class="font-playfair italic text-[#b99c87] text-lg mb-3">Welcome To Dubai's Finest Sanctuary</div>
+        <h1 class="font-playfair text-4xl sm:text-6xl lg:text-[66px] font-semibold leading-[1.15]">
+          Timeless Comfort &amp; <span class="text-[#b99c87]">Boutique Elegance</span>
         </h1>
-
-        <p class="mt-6 text-[15px] sm:text-base leading-relaxed max-w-lg" style="color:#5A5D66;">
-          District Real Estate delivers thoughtful advice, responsive communication, and dedicated senior attention for individuals and businesses across Dubai.
+        <p class="mt-5 text-white/75 text-base max-w-xl leading-relaxed">
+          Experience curated suites, serene hospitality, and effortless direct reservations at District Real Estate — right in the heart of Dubai.
         </p>
 
-        <div class="mt-9 flex flex-wrap items-center gap-3.5">
-          <button onclick="openDrawer('')" class="btn-solid px-6 py-3.5 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-            <span>Schedule Consultation</span>
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="mt-9 flex flex-wrap items-center gap-6">
+          <button onclick="openBookingModal('Discover & Book Suite')" class="thm-btn px-8 py-4 text-sm font-medium">
+            Discover More
           </button>
-          <a href="#services" class="btn-outline px-6 py-3.5 text-sm font-medium rounded-sm">
-            Areas of Focus
-          </a>
-        </div>
-
-        <!-- Grounded Google Social Proof -->
-        <div class="mt-10 pt-6 border-t flex items-center gap-4" style="border-color:#E5E6E8;">
-          <span class="inline-flex items-center gap-0.5" style="color:#3730A3;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
-          <div class="text-[13px]" style="color:#5A5D66;">
-            <strong style="color:#141517;">4.7 out of 5</strong> · Based on 57+ verified Google reviews
+          <div class="flex items-center gap-3">
+            <span class="inline-flex items-center gap-0.5 text-[#b99c87]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+            <span class="text-sm text-white/90 font-medium">4.7★ (57+ Guest Reviews)</span>
           </div>
         </div>
       </div>
 
-      <!-- Right Column: Cleanly Framed Photography -->
-      <div class="lg:col-span-6">
-        <div class="relative overflow-hidden rounded-sm bg-neutral-200 aspect-[4/3] sm:aspect-[5/4]">
-          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=85" alt="District Real Estate in Dubai"
-               class="w-full h-full object-cover" />
-        </div>
-        <div class="mt-3 flex items-center justify-between text-[12px]" style="color:#5A5D66;">
-          <span>District Real Estate — Dubai</span>
-          <span>Mon – Fri · 9:00 AM – 5:30 PM</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ARCHITECTURAL INFO BAR -->
-  <section class="border-y" style="border-color:#E5E6E8;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x" style="border-color:#E5E6E8;">
-      <div class="py-6 md:pr-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#5A5D66;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#5A5D66;">Location</div>
-          <div class="text-sm font-medium" style="color:#141517;">Vision tower, Level C office 46 - Business Bay - Dubai - United Arab Emirates</div>
-        </div>
-      </div>
-      <div class="py-6 md:px-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#5A5D66;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#5A5D66;">Opening Hours</div>
-          <div class="text-sm font-medium" style="color:#141517;">Mon – Fri · 9:00 AM – 5:30 PM</div>
-        </div>
-      </div>
-      <div class="py-6 md:pl-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#5A5D66;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#5A5D66;">Direct Telephone</div>
-          <a href="tel:97148800373" class="text-sm font-medium underline underline-offset-4 hover:opacity-65 transition" style="color:#141517;">+971 4 880 0373</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EDITORIAL SERVICES LIST -->
-  <section id="services" class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-      <div class="lg:col-span-4 lg:sticky lg:top-24 self-start">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#5A5D66;">
-          EXPERTISE
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#141517;">
-          Clear strategy, attentive execution
-        </h2>
-        <p class="mt-4 text-[14px] leading-relaxed" style="color:#5A5D66;">
-          We work directly with every client to understand their priorities and deliver practical, measurable outcomes without jargon.
-        </p>
-        <button onclick="openDrawer('')" class="mt-7 btn-solid px-5 py-3 text-[13px] font-medium rounded-sm inline-flex items-center gap-2">
-          <span>Schedule Consultation</span>
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      <!-- Pulsing Ripple Play Trigger -->
+      <div class="lg:col-span-4 flex lg:justify-center">
+        <button onclick="openBookingModal('Private Suite Tour')" class="ripple-play w-20 h-20 rounded-full bg-white text-[#191628] hover:bg-[#b99c87] hover:text-white transition flex items-center justify-center shadow-2xl" aria-label="Tour">
+          <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg>
         </button>
       </div>
-
-      <div class="lg:col-span-8 border-b" style="border-color:#E5E6E8;">
-        
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E5E6E8;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#5A5D66;">01</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#141517;">
-                    Initial Discovery &amp; Advisory
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#5A5D66;">
-                    A focused consultation to assess your situation and outline clear next steps.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#EFEFF1;color:#141517;">
-                  By Appointment
-                </span>
-                <button onclick="openDrawer('Initial Discovery &amp; Advisory')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#141517;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E5E6E8;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#5A5D66;">02</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#141517;">
-                    Dedicated Representation &amp; Delivery
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#5A5D66;">
-                    Senior-led execution managed closely from initial planning through completion.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#EFEFF1;color:#141517;">
-                  Tailored Scope
-                </span>
-                <button onclick="openDrawer('Dedicated Representation &amp; Delivery')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#141517;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E5E6E8;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#5A5D66;">03</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#141517;">
-                    Ongoing Client Support
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#5A5D66;">
-                    Direct access to an experienced team whenever questions or opportunities arise.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#EFEFF1;color:#141517;">
-                  Long-Term
-                </span>
-                <button onclick="openDrawer('Ongoing Client Support')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#141517;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E5E6E8;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#5A5D66;">04</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#141517;">
-                    Local Market Knowledge
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#5A5D66;">
-                    Deep familiarity with Dubai standards, regulations, and community expectations.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#EFEFF1;color:#141517;">
-                  Established
-                </span>
-                <button onclick="openDrawer('Local Market Knowledge')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#141517;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-      </div>
     </div>
   </section>
 
-  <!-- ABOUT & DETAIL PHOTOGRAPHY -->
-  <section id="about" class="border-t" style="border-color:#E5E6E8;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      <div class="lg:col-span-6 order-2 lg:order-1">
-        <div class="overflow-hidden rounded-sm bg-neutral-200 aspect-[16/11]">
-          <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=1100&q=80" alt="Inside District Real Estate" loading="lazy" class="w-full h-full object-cover" />
-        </div>
+  <!-- OVERLAPPING HORIZONTAL CHECK-AVAILABILITY BAR -->
+  <section class="relative z-20 max-w-6xl mx-auto px-5 -mt-12">
+    <form onsubmit="submitPreviewForm(event)" class="bg-white shadow-2xl border-t-4 border-[#b99c87] p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end">
+      <div>
+        <label class="block text-[11px] uppercase tracking-wider font-semibold text-[#585b6b] mb-1.5">Check In</label>
+        <input type="date" required class="w-full px-3.5 py-3 text-sm bg-[#f7f7f7] border border-black/10" />
       </div>
-      <div class="lg:col-span-6 order-1 lg:order-2">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#5A5D66;">
-          OUR APPROACH
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#141517;">
-          Steady judgement and personal accountability.
-        </h2>
-        <p class="mt-5 text-[15px] leading-relaxed" style="color:#5A5D66;">
-          Clients choose District Real Estate for our clarity, discretion, and commitment to getting every detail right from the very first conversation.
-        </p>
-        <ul class="mt-7 space-y-3.5 pt-6 border-t" style="border-color:#E5E6E8;">
-          
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#141517;">
-              <span class="mt-0.5" style="color:#3730A3;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Direct communication with senior specialists — never passed around</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#141517;">
-              <span class="mt-0.5" style="color:#3730A3;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Transparent scope, timelines, and straightforward fee structures</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#141517;">
-              <span class="mt-0.5" style="color:#3730A3;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Proven reputation built on client referrals across Dubai</span>
-            </li>
-            
-        </ul>
+      <div>
+        <label class="block text-[11px] uppercase tracking-wider font-semibold text-[#585b6b] mb-1.5">Check Out</label>
+        <input type="date" required class="w-full px-3.5 py-3 text-sm bg-[#f7f7f7] border border-black/10" />
       </div>
-    </div>
+      <div>
+        <label class="block text-[11px] uppercase tracking-wider font-semibold text-[#585b6b] mb-1.5">Suite Type</label>
+        <select class="w-full px-3.5 py-3 text-sm bg-[#f7f7f7] border border-black/10">
+          <option>Signature King Suite</option>
+          <option>Executive Terrace Room</option>
+          <option>Grand Heritage Suite</option>
+        </select>
+      </div>
+      <div>
+        <label class="block text-[11px] uppercase tracking-wider font-semibold text-[#585b6b] mb-1.5">Guests</label>
+        <select class="w-full px-3.5 py-3 text-sm bg-[#f7f7f7] border border-black/10">
+          <option>2 Adults</option>
+          <option>1 Adult</option>
+          <option>2 Adults, 1 Child</option>
+        </select>
+      </div>
+      <button type="submit" class="thm-btn h-[46px] text-sm font-medium w-full">Check Availability</button>
+    </form>
   </section>
 
-  <!-- VERIFIED CUSTOMER TESTIMONIAL -->
-  <section id="reviews" class="max-w-4xl mx-auto px-5 sm:px-8 py-20 sm:py-28 text-center">
-    <div class="flex justify-center mb-6"><span class="inline-flex items-center gap-0.5" style="color:#3730A3;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-    <blockquote class="font-display text-2xl sm:text-[34px] font-normal leading-[1.32] tracking-tight" style="color:#141517;">
-      “Had the worst experience with Agent Asad Riaz, the worst ever. We had to wait all the day in reception to enter the apartment. It’s been a week and we are not properly living in the apartment provided by him, no gas is here, he is not messa”
-    </blockquote>
-    <div class="mt-6 text-[13px] font-medium" style="color:#5A5D66;">
-      Verified Google Review · 4.7★ Average (57+ Reviews in Dubai)
-    </div>
-  </section>
-
-  <!-- CONTACT & DIRECT BOOKING SECTION -->
-  <section id="contact" class="border-t" style="border-color:#E5E6E8;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-      <div class="lg:col-span-5">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#5A5D66;">
-          GET IN TOUCH
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#141517;">
-          Visit District Real Estate or book online in seconds.
-        </h2>
-        <div class="mt-7 space-y-4 text-sm" style="color:#5A5D66;">
-          <p class="flex items-start gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span>Vision tower, Level C office 46 - Business Bay - Dubai - United Arab Emirates</span></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:97148800373" class="underline underline-offset-4" style="color:#141517;">+971 4 880 0373</a></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span>Mon – Fri · 9:00 AM – 5:30 PM</span></p>
-        </div>
+  <!-- ROOMS & SUITES CAROUSEL GRID -->
+  <section id="rooms" class="max-w-7xl mx-auto px-5 sm:px-10 py-24 reveal">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+      <div>
+        <div class="text-xs uppercase tracking-[0.2em] text-[#b99c87] font-semibold mb-2">OUR FAVORITE ROOMS</div>
+        <h2 class="font-playfair text-3xl sm:text-5xl font-semibold text-[#191628]">Curated Suites &amp; Stays</h2>
       </div>
-
-      <div class="lg:col-span-7 p-7 sm:p-9 border rounded-sm" style="background:#F8F8F7;border-color:#E5E6E8;">
-        <h3 class="font-display text-2xl font-medium mb-1" style="color:#141517;">Schedule a Consultation</h3>
-        <p class="text-[13px] mb-6" style="color:#5A5D66;">Share a few details and our office will arrange a convenient time to speak.</p>
-        <form onsubmit="handleEnquiry(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <input type="text" required placeholder="Full Name"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E5E6E8;" />
-          <input type="tel" required placeholder="Phone Number"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E5E6E8;" />
-          <input type="text" placeholder="How Can We Help?"
-                 class="sm:col-span-2 px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E5E6E8;" />
-          <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-4 pt-2">
-            <span class="text-[12px]" style="color:#5A5D66;">We typically reply within 15 minutes during business hours.</span>
-            <button type="submit" class="btn-solid px-6 py-3 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-              <span>Request Consultation</span>
-              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      <button onclick="openBookingModal('Direct Best-Rate Stay')" class="thm-btn px-7 py-3.5 text-sm font-medium self-start">
+        Book Best Direct Rate
+      </button>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+        <article class="room-card group bg-white border border-black/5 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+          <div class="room-img-wrap relative overflow-hidden aspect-[4/3]">
+            <img src="../assets/themes/hotel_room.jpg" alt="Signature King Suite" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <span class="absolute top-4 left-4 px-4 py-1.5 bg-[#191628] text-white text-xs font-medium tracking-wider">
+              <strong class="text-[#b99c87] text-sm">$245</strong> / night
+            </span>
+          </div>
+          <div class="p-7">
+            <div class="text-xs uppercase tracking-widest text-[#b99c87] font-medium mb-2">48 m² · 2 Guests · Balcony View</div>
+            <h3 class="font-playfair text-2xl font-semibold text-[#191628] group-hover:text-[#b99c87] transition-colors">Signature King Suite</h3>
+            <p class="mt-2.5 text-sm text-[#585b6b] leading-relaxed">Bespoke Italian linens, rainfall marble shower, curated mini-bar, and complimentary morning breakfast.</p>
+            <button onclick="openBookingModal('Signature King Suite')" class="mt-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#191628] hover:text-[#b99c87] transition">
+              Reserve Suite <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </button>
           </div>
-        </form>
-      </div>
+        </article>
+        
+        <article class="room-card group bg-white border border-black/5 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+          <div class="room-img-wrap relative overflow-hidden aspect-[4/3]">
+            <img src="../assets/themes/hotel_hero.jpg" alt="Executive Terrace Room" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <span class="absolute top-4 left-4 px-4 py-1.5 bg-[#191628] text-white text-xs font-medium tracking-wider">
+              <strong class="text-[#b99c87] text-sm">$310</strong> / night
+            </span>
+          </div>
+          <div class="p-7">
+            <div class="text-xs uppercase tracking-widest text-[#b99c87] font-medium mb-2">62 m² · 3 Guests · Lounge Access</div>
+            <h3 class="font-playfair text-2xl font-semibold text-[#191628] group-hover:text-[#b99c87] transition-colors">Executive Terrace Room</h3>
+            <p class="mt-2.5 text-sm text-[#585b6b] leading-relaxed">Bespoke Italian linens, rainfall marble shower, curated mini-bar, and complimentary morning breakfast.</p>
+            <button onclick="openBookingModal('Executive Terrace Room')" class="mt-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#191628] hover:text-[#b99c87] transition">
+              Reserve Suite <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </article>
+        
+        <article class="room-card group bg-white border border-black/5 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+          <div class="room-img-wrap relative overflow-hidden aspect-[4/3]">
+            <img src="../assets/themes/hotel_room.jpg" alt="Grand Heritage Suite" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <span class="absolute top-4 left-4 px-4 py-1.5 bg-[#191628] text-white text-xs font-medium tracking-wider">
+              <strong class="text-[#b99c87] text-sm">$420</strong> / night
+            </span>
+          </div>
+          <div class="p-7">
+            <div class="text-xs uppercase tracking-widest text-[#b99c87] font-medium mb-2">85 m² · 4 Guests · Private Concierge</div>
+            <h3 class="font-playfair text-2xl font-semibold text-[#191628] group-hover:text-[#b99c87] transition-colors">Grand Heritage Suite</h3>
+            <p class="mt-2.5 text-sm text-[#585b6b] leading-relaxed">Bespoke Italian linens, rainfall marble shower, curated mini-bar, and complimentary morning breakfast.</p>
+            <button onclick="openBookingModal('Grand Heritage Suite')" class="mt-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#191628] hover:text-[#b99c87] transition">
+              Reserve Suite <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </article>
+        
     </div>
   </section>
 
-  <!-- CLEAN PROFESSIONAL FOOTER -->
-  <footer class="border-t" style="border-color:#E5E6E8;background:#F8F8F7;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[13px]" style="color:#5A5D66;">
-      <div>
-        <span class="font-display font-semibold text-base mr-3" style="color:#141517;">District Real Estate</span>
-        <span>Dubai</span>
-      </div>
-      <div>© 2026 District Real Estate. All rights reserved.</div>
-    </div>
-  </footer>
-
-  <!-- SLIDE-OVER BOOKING DRAWER -->
-  <div id="booking-drawer" class="fixed inset-0 z-50 hidden">
-    <div onclick="closeDrawer()" class="absolute inset-0 bg-black/35 backdrop-blur-[2px]"></div>
-    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl p-7 sm:p-9 flex flex-col justify-between overflow-y-auto">
-      <div>
-        <div class="flex items-center justify-between pb-5 border-b" style="border-color:#E5E6E8;">
-          <span class="text-xs font-semibold uppercase tracking-[0.14em]" style="color:#5A5D66;">District Real Estate</span>
-          <button onclick="closeDrawer()" class="text-sm font-medium px-2.5 py-1 hover:bg-neutral-100 rounded-sm">Close</button>
-        </div>
-        <h3 class="font-display text-3xl font-medium mt-6 mb-2" style="color:#141517;">Schedule a Consultation</h3>
-        <p class="text-[13px] mb-7" style="color:#5A5D66;">Share a few details and our office will arrange a convenient time to speak.</p>
-
-        <form onsubmit="handleEnquiry(event)" class="space-y-4">
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#141517;">Selected Service</label>
-            <input id="drawer-service" type="text" placeholder="Initial Discovery &amp; Advisory"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E5E6E8;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#141517;">Your Name</label>
-            <input type="text" required placeholder="Alex Morgan"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E5E6E8;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#141517;">Phone Number</label>
-            <input type="tel" required placeholder="+971 4 880 0373"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E5E6E8;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#141517;">How Can We Help?</label>
-            <input type="text" placeholder="Optional details or preferred day"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E5E6E8;" />
-          </div>
-          <button type="submit" class="btn-solid w-full py-3.5 text-sm font-medium rounded-sm mt-2">
-            Request Consultation
-          </button>
-        </form>
-      </div>
-      <div class="pt-6 mt-8 border-t text-xs" style="border-color:#E5E6E8;color:#5A5D66;">
-        Prefer to call directly? <a href="tel:97148800373" class="underline" style="color:#141517;">+971 4 880 0373</a>
-      </div>
+  <!-- SCROLLING ROOM-TYPE MARQUEE STRIP -->
+  <div id="amenities" class="bg-[#191628] text-white py-5 overflow-hidden border-y border-[#b99c87]/30">
+    <div class="hotel-marquee font-playfair text-2xl sm:text-3xl tracking-wide text-white/90 gap-10">
+      <span>King Suite</span><span class="text-[#b99c87]">✦</span>
+      <span>Private Concierge</span><span class="text-[#b99c87]">✦</span>
+      <span>Fine Dining &amp; Terrace</span><span class="text-[#b99c87]">✦</span>
+      <span>Airport Transfers</span><span class="text-[#b99c87]">✦</span>
+      <span>Wellness &amp; Spa</span><span class="text-[#b99c87]">✦</span>
+      <span>King Suite</span><span class="text-[#b99c87]">✦</span>
+      <span>Private Concierge</span><span class="text-[#b99c87]">✦</span>
+      <span>Fine Dining &amp; Terrace</span><span class="text-[#b99c87]">✦</span>
+      <span>Airport Transfers</span><span class="text-[#b99c87]">✦</span>
+      <span>Wellness &amp; Spa</span><span class="text-[#b99c87]">✦</span>
     </div>
   </div>
 
-  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW PILL (UNDERSTATED & PROFESSIONAL) -->
-  <div id="preview-pill" class="fixed bottom-4 right-4 z-40 max-w-sm bg-neutral-950 text-white px-4 py-3 rounded-sm shadow-xl border border-white/10 flex items-center gap-3.5 text-xs">
-    <div class="leading-snug">
-      <div class="font-medium text-white">Concept preview for District Real Estate</div>
-      <div class="text-neutral-400 text-[11px] mt-0.5">Crafted by Zai Ebad · Ready to launch on your domain</div>
+  <!-- ABOUT & GUEST TESTIMONIAL -->
+  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-10 py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+    <div class="lg:col-span-6">
+      <img src="../assets/themes/hotel_room.jpg" alt="Suite at District Real Estate" class="w-full object-cover aspect-[4/3] shadow-xl" />
     </div>
-    <a href="https://wa.me/923293246454?text=Hi%20Zai%2C%20I%20saw%20the%20website%20design%20preview%20for%20District%20Real%20Estate%20and%20would%20like%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank"
-       class="shrink-0 px-3 py-1.5 bg-white text-neutral-950 font-semibold rounded-sm hover:bg-neutral-200 transition">
+    <div id="reviews" class="lg:col-span-6">
+      <div class="text-xs uppercase tracking-[0.2em] text-[#b99c87] font-semibold mb-2">GUEST EXPERIENCES</div>
+      <h2 class="font-playfair text-3xl sm:text-4xl font-semibold text-[#191628] mb-5">Thoughtful Details at Every Turn</h2>
+      <div class="mb-4"><span class="inline-flex items-center gap-0.5 text-[#b99c87]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+      <blockquote class="font-playfair italic text-xl sm:text-2xl text-[#191628] leading-relaxed">
+        “Had the worst experience with Agent Asad Riaz, the worst ever. We had to wait all the day in reception to enter the apartment. It’s been a week and we are not properly living in the apartment provided by him, no gas is here, he is not messa”
+      </blockquote>
+      <div class="mt-6 text-xs uppercase tracking-widest text-[#585b6b]">
+        Verified Guest · District Real Estate (Dubai)
+      </div>
+    </div>
+  </section>
+
+  <!-- DARK OBSIDIAN FOOTER -->
+  <footer class="bg-[#191628] text-white/75 py-14">
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <div class="text-lg mb-2"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect x="1" y="1" width="38" height="38" stroke="#b99c87" stroke-width="1.5" fill="#231f38"/><path d="M12 28V15l8-5 8 5v13M17 28v-6h6v6" stroke="#b99c87" stroke-width="1.8" stroke-linejoin="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">District Real Estate</span></span></div>
+        <div class="text-xs">Vision tower, Level C office 46 - Business Bay - Dubai - United Arab Emirates · +971 4 880 0373</div>
+      </div>
+      <div class="text-xs text-white/60">© 2026 District Real Estate. Direct Booking Guarantee.</div>
+    </div>
+  </footer>
+  
+  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
+    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
+      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
+      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#b99c87;">District Real Estate</div>
+      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Direct Suite Reservation</h3>
+      <p class="text-xs text-slate-500 mb-6">Book directly with District Real Estate for best available rates.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
+        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#b99c87;color:#ffffff;">
+          Confirm Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
+  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
+    <div class="leading-snug min-w-0">
+      <div class="font-semibold text-white truncate">Preview for District Real Estate</div>
+      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
+    </div>
+    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20District%20Real%20Estate%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
       Launch Site
     </a>
-    <button onclick="document.getElementById('preview-pill').remove()" aria-label="Dismiss"
-            class="text-neutral-400 hover:text-white text-sm leading-none px-1">×</button>
+    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
   </div>
 
   <script>
-    function openDrawer(serviceName) {
-      const d = document.getElementById('booking-drawer');
-      const inp = document.getElementById('drawer-service');
+    function openBookingModal(serviceName) {
+      const m = document.getElementById('booking-modal');
+      const inp = document.getElementById('modal-service-input');
       if (inp && serviceName) inp.value = serviceName;
-      d.classList.remove('hidden');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
       document.body.style.overflow = 'hidden';
     }
-    function closeDrawer() {
-      document.getElementById('booking-drawer').classList.add('hidden');
+    function closeBookingModal() {
+      const m = document.getElementById('booking-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
       document.body.style.overflow = '';
     }
-    function handleEnquiry(e) {
+    function submitPreviewForm(e) {
       e.preventDefault();
-      closeDrawer();
-      const box = document.createElement('div');
-      box.className = 'fixed top-5 right-5 z-50 bg-neutral-950 text-white px-5 py-4 rounded-sm shadow-2xl max-w-sm text-xs leading-relaxed border border-white/10';
-      box.innerHTML = '<div class="font-semibold mb-1">Interactive Preview</div><div class="text-neutral-300">When launched on District Real Estate\'s domain, enquiries go directly to your email & phone. Tap <strong>Launch Site</strong> below to make it yours.</div>';
-      document.body.appendChild(box);
-      setTimeout(() => box.remove(), 5500);
+      closeBookingModal();
+      const t = document.createElement('div');
+      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
+      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on District Real Estate\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 5500);
     }
+    // Smooth Scroll-Reveal Observer
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          revObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
   </script>
+
 </body>
 </html>

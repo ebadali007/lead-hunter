@@ -3,449 +3,321 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vox Hairdressing — Hair salon in Manchester</title>
+  <title>Vox Hairdressing — Hair &amp; Styling Salon in Manchester</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body {
-      font-family: 'Inter', system-ui, sans-serif;
-      background-color: #FAF8F7;
-      color: #1A1718;
-      -webkit-font-smoothing: antialiased;
+    body { font-family: 'Open Sans', sans-serif; color: #555555; background: #ffffff; }
+    .hc-btn-lime { background: #ABC502; color: #ffffff; border-radius: 0; transition: all 0.3s ease; }
+    .hc-btn-lime:hover { background: #2D3630; color: #ffffff; }
+    .hc-btn-mint { background: #B3FF66; color: #111111; border-radius: 0; transition: all 0.3s ease; }
+    .hc-btn-mint:hover { background: #ffffff; color: #111111; }
+    /* Concentric Ring Hover Halo on Circular #ABC502 Service Icons */
+    .hc-ring::after {
+      content: ""; position: absolute; inset: -7px; border-radius: 9999px;
+      border: 2px solid #ABC502; opacity: 0; transform: scale(0.85); transition: all 0.35s ease;
     }
-    .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
-    .btn-solid {
-      background-color: #1A1718;
-      color: #FAF8F7;
-      transition: opacity 0.18s ease;
-    }
-    .btn-solid:hover { opacity: 0.86; }
-    .btn-outline {
-      border: 1px solid #1A171828;
-      color: #1A1718;
-      transition: background-color 0.18s ease;
-    }
-    .btn-outline:hover { background-color: #1A17180A; }
+    .hc-svc:hover .hc-ring { background: #2D3630; }
+    .hc-svc:hover .hc-ring::after { opacity: 1; transform: scale(1); }
+    #hc-header { transition: all 0.35s ease; }
+    #hc-header.scrolled { background: #ffffff; color: #222222; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+    #hc-header.scrolled .hc-logo-w { display: none; }
+    #hc-header.scrolled .hc-logo-d { display: inline-flex; }
+    #hc-header:not(.scrolled) .hc-logo-d { display: none; }
+    .reveal { opacity: 0; transform: translateY(24px); transition: all 0.7s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
-<body>
+<body class="antialiased">
 
-  <!-- MINIMAL ARCHITECTURAL HEADER -->
-  <header class="sticky top-0 z-40 backdrop-blur-md border-b" style="background:#FAF8F7EB;border-color:#EAE4E2;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
-      <a href="#" class="font-display text-xl sm:text-[22px] font-semibold tracking-tight truncate" style="color:#1A1718;">
-        Vox Hairdressing
+  <!-- TRANSPARENT-TO-STICKY WHITE HEADER -->
+  <header id="hc-header" class="fixed top-0 inset-x-0 z-40 text-white bg-black/25 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#" class="text-base sm:text-lg">
+        <span class="hc-logo-w inline-flex"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="20" fill="#ABC502"/><circle cx="14" cy="25" r="3" stroke="#B3FF66" stroke-width="1.8"/><circle cx="26" cy="25" r="3" stroke="#B3FF66" stroke-width="1.8"/><path d="M16 22.5L26 11M24 22.5L14 11" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Vox Hairdressing</span></span></span>
+        <span class="hc-logo-d"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="20" fill="#2D3630"/><circle cx="14" cy="25" r="3" stroke="#ABC502" stroke-width="1.8"/><circle cx="26" cy="25" r="3" stroke="#ABC502" stroke-width="1.8"/><path d="M16 22.5L26 11M24 22.5L14 11" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#222222;">Vox Hairdressing</span></span></span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-8" style="color:#1A1718;">
-        <a href="#services" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Menu</a><a href="#about" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">The Studio</a><a href="#reviews" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Clients</a><a href="#contact" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Book</a>
+      <nav class="hidden md:flex items-center gap-6 text-xs font-bold uppercase tracking-wider">
+        <a href="#" class="px-4 py-1.5 rounded-full bg-[#ABC502] text-white">Home</a>
+        <a href="#pricing" class="hover:text-[#ABC502] transition">Pricing</a>
+        <a href="#services" class="hover:text-[#ABC502] transition">Services</a>
+        <a href="#gallery" class="hover:text-[#ABC502] transition">Gallery</a>
+        <a href="#reserve" class="hover:text-[#ABC502] transition">Book</a>
       </nav>
 
-      <div class="flex items-center gap-4 shrink-0">
-        <a href="tel:441616374077" class="hidden lg:inline-flex items-center gap-1.5 text-[13px] font-medium hover:opacity-65 transition" style="color:#665E61;">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span>+44 161 637 4077</span>
-        </a>
-        <button onclick="openDrawer('')" class="btn-solid px-4 py-2 text-[13px] font-medium rounded-sm">
-          Book Appointment
-        </button>
-      </div>
+      <button onclick="openBookingModal('Salon Chair Booking')" class="hc-btn-lime px-5 py-2.5 text-xs font-bold uppercase tracking-wider">
+        Reserve Now
+      </button>
     </div>
   </header>
 
-  <!-- ASYMMETRIC EDITORIAL HERO -->
-  <section class="max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-16 sm:pt-20 sm:pb-24">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+  <!-- FULL-BLEED EDITORIAL CHARCOAL HERO WITH WATERMARK -->
+  <section class="relative bg-[#111111] text-white min-h-[650px] flex items-center overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1400&q=85" alt="Vox Hairdressing Salon" class="absolute inset-0 w-full h-full object-cover opacity-55" />
+    <div class="absolute inset-0 bg-gradient-to-r from-[#111111]/90 via-[#111111]/60 to-transparent"></div>
+    <div class="hidden lg:block absolute left-8 top-28 text-[140px] font-extrabold uppercase tracking-widest text-white/[0.07] select-none pointer-events-none">SALON</div>
 
-      <!-- Left Column: Restraint & Strong Typography -->
-      <div class="lg:col-span-6">
-        <div class="flex items-center gap-2.5 text-[12px] font-medium uppercase tracking-[0.14em] mb-5" style="color:#665E61;">
-          <span>Hair salon</span>
-          <span>·</span>
-          <span>Manchester</span>
-        </div>
-
-        <h1 class="font-display text-4xl sm:text-5xl lg:text-[56px] font-medium leading-[1.06] tracking-[-0.025em]" style="color:#1A1718;">
-          Effortless hair, colour &amp; beauty artistry in Manchester.
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 pt-24 pb-16 w-full">
+      <div class="max-w-2xl">
+        <div class="text-xs font-bold uppercase tracking-[0.24em] text-[#B3FF66] mb-3">Welcome to Vox Hairdressing · Manchester</div>
+        <h1 class="text-4xl sm:text-6xl lg:text-[66px] font-extrabold uppercase leading-[1.08] tracking-tight">
+          Get Your Dream <span class="text-[#B3FF66]">Style</span> &amp; Hair.
         </h1>
-
-        <p class="mt-6 text-[15px] sm:text-base leading-relaxed max-w-lg" style="color:#665E61;">
-          Vox Hairdressing is a calm neighbourhood studio dedicated to tailored cuts, dimensional colour, and restorative treatments that grow out beautifully.
+        <p class="mt-5 text-sm sm:text-base text-white/80 max-w-lg leading-relaxed">
+          Precision cuts, lived-in colour, and tailored hair artistry rated 4.9★ by 717+ loyal guests in Manchester.
         </p>
-
-        <div class="mt-9 flex flex-wrap items-center gap-3.5">
-          <button onclick="openDrawer('')" class="btn-solid px-6 py-3.5 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-            <span>Book Appointment</span>
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <button onclick="openBookingModal('Hair Appointment')" class="hc-btn-lime px-8 py-4 text-xs font-bold uppercase tracking-widest">
+            Book Appointment
           </button>
-          <a href="#services" class="btn-outline px-6 py-3.5 text-sm font-medium rounded-sm">
-            Service Menu
+          <a href="#pricing" class="hc-btn-mint px-8 py-4 text-xs font-bold uppercase tracking-widest">
+            View Pricing
           </a>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <!-- Grounded Google Social Proof -->
-        <div class="mt-10 pt-6 border-t flex items-center gap-4" style="border-color:#EAE4E2;">
-          <span class="inline-flex items-center gap-0.5" style="color:#8B4A5E;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
-          <div class="text-[13px]" style="color:#665E61;">
-            <strong style="color:#1A1718;">4.9 out of 5</strong> · Based on 717+ verified Google reviews
+  <!-- OPENING HOURS + COUNTERS STRIP -->
+  <section class="bg-[#F7F7F7] border-b border-black/5 py-12">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+      <div><div class="text-3xl font-extrabold text-[#222222]">717<span class="text-[#ABC502]">+</span></div><div class="text-xs uppercase tracking-wider mt-1">Happy Clients</div></div>
+      <div><div class="text-3xl font-extrabold text-[#222222]">4.9<span class="text-[#ABC502]">★</span></div><div class="text-xs uppercase tracking-wider mt-1">Google Rating</div></div>
+      <div><div class="text-3xl font-extrabold text-[#222222]">Tue–Sun</div><div class="text-xs uppercase tracking-wider mt-1">9:30 AM – 7:00 PM</div></div>
+      <div><div class="text-3xl font-extrabold text-[#222222]">100<span class="text-[#ABC502]">%</span></div><div class="text-xs uppercase tracking-wider mt-1">Senior Stylists</div></div>
+    </div>
+  </section>
+
+  <!-- OUR PRICING PACKAGES -->
+  <section id="pricing" class="max-w-7xl mx-auto px-5 sm:px-8 py-24 reveal">
+    <div class="text-center mb-14">
+      <h2 class="text-3xl sm:text-4xl uppercase tracking-wide text-[#222222]">
+        <strong class="font-extrabold text-[#ABC502]">OUR</strong> <span class="font-light">PRICING</span>
+      </h2>
+      <p class="mt-2 text-xs uppercase tracking-[0.2em] text-[#888888]">Transparent Salon Packages in Manchester</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+        <article class="bg-white border border-black/10 p-6 text-center flex flex-col justify-between hover:shadow-xl transition-all duration-300">
+          <div>
+            <div class="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-[#ABC502]/30 mb-4">
+              <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=80" alt="Signature Cut &amp; Style" class="w-full h-full object-cover" />
+            </div>
+            <h3 class="text-lg font-bold text-[#222222] uppercase">Signature Cut &amp; Style</h3>
+            <div class="text-3xl font-extrabold text-[#ABC502] my-2">$75</div>
+            <p class="text-xs text-[#666666] leading-relaxed mb-6">Consultation, relaxing wash, precision cut &amp; blowout.</p>
           </div>
-        </div>
-      </div>
-
-      <!-- Right Column: Cleanly Framed Photography -->
-      <div class="lg:col-span-6">
-        <div class="relative overflow-hidden rounded-sm bg-neutral-200 aspect-[4/3] sm:aspect-[5/4]">
-          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1400&q=85" alt="Vox Hairdressing in Manchester"
-               class="w-full h-full object-cover" />
-        </div>
-        <div class="mt-3 flex items-center justify-between text-[12px]" style="color:#665E61;">
-          <span>Vox Hairdressing — Manchester</span>
-          <span>Tue – Sun · 9:30 AM – 7:00 PM</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ARCHITECTURAL INFO BAR -->
-  <section class="border-y" style="border-color:#EAE4E2;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x" style="border-color:#EAE4E2;">
-      <div class="py-6 md:pr-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#665E61;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#665E61;">Location</div>
-          <div class="text-sm font-medium" style="color:#1A1718;">City Centre, 50 Port St, Manchester M1 2EQ, United Kingdom</div>
-        </div>
-      </div>
-      <div class="py-6 md:px-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#665E61;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#665E61;">Opening Hours</div>
-          <div class="text-sm font-medium" style="color:#1A1718;">Tue – Sun · 9:30 AM – 7:00 PM</div>
-        </div>
-      </div>
-      <div class="py-6 md:pl-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#665E61;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#665E61;">Direct Telephone</div>
-          <a href="tel:441616374077" class="text-sm font-medium underline underline-offset-4 hover:opacity-65 transition" style="color:#1A1718;">+44 161 637 4077</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EDITORIAL SERVICES LIST -->
-  <section id="services" class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-      <div class="lg:col-span-4 lg:sticky lg:top-24 self-start">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#665E61;">
-          SERVICE MENU
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#1A1718;">
-          Tailored appointments with senior stylists
-        </h2>
-        <p class="mt-4 text-[14px] leading-relaxed" style="color:#665E61;">
-          Every booking begins with a thorough one-on-one consultation so your look fits your texture, tone, and daily routine.
-        </p>
-        <button onclick="openDrawer('')" class="mt-7 btn-solid px-5 py-3 text-[13px] font-medium rounded-sm inline-flex items-center gap-2">
-          <span>Book Appointment</span>
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-        </button>
-      </div>
-
-      <div class="lg:col-span-8 border-b" style="border-color:#EAE4E2;">
+          <button onclick="openBookingModal('Signature Cut &amp; Style')" class="hc-btn-lime w-full py-3 text-xs font-bold uppercase tracking-widest">
+            Book This Package
+          </button>
+        </article>
         
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#EAE4E2;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#665E61;">01</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Cormorant Garamond', Georgia, serif;color:#1A1718;">
-                    Precision Cut &amp; Blow-Dry
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#665E61;">
-                    Bespoke shaping, relaxing scalp massage, and polished salon finish.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#F3ECEA;color:#1A1718;">
-                  60 mins
-                </span>
-                <button onclick="openDrawer('Precision Cut &amp; Blow-Dry')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#1A1718;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
+        <article class="bg-white border border-black/10 p-6 text-center flex flex-col justify-between hover:shadow-xl transition-all duration-300">
+          <div>
+            <div class="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-[#ABC502]/30 mb-4">
+              <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=700&q=80" alt="Balayage &amp; Gloss" class="w-full h-full object-cover" />
             </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#EAE4E2;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#665E61;">02</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Cormorant Garamond', Georgia, serif;color:#1A1718;">
-                    Dimensional Colour &amp; Balayage
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#665E61;">
-                    Lived-in highlights, glossing, and root blends using bond-protecting formulas.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#F3ECEA;color:#1A1718;">
-                  Custom Quote
-                </span>
-                <button onclick="openDrawer('Dimensional Colour &amp; Balayage')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#1A1718;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#EAE4E2;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#665E61;">03</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Cormorant Garamond', Georgia, serif;color:#1A1718;">
-                    Restorative Care &amp; Treatments
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#665E61;">
-                    Deep hydration masks, keratin smoothing, and scalp rejuvenation rituals.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#F3ECEA;color:#1A1718;">
-                  45 mins
-                </span>
-                <button onclick="openDrawer('Restorative Care &amp; Treatments')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#1A1718;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#EAE4E2;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#665E61;">04</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Cormorant Garamond', Georgia, serif;color:#1A1718;">
-                    Styling &amp; Occasion Prep
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#665E61;">
-                    Signature waves, sleek updos, and bridal or event beauty bookings.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#F3ECEA;color:#1A1718;">
-                  By Appointment
-                </span>
-                <button onclick="openDrawer('Styling &amp; Occasion Prep')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#1A1718;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT & DETAIL PHOTOGRAPHY -->
-  <section id="about" class="border-t" style="border-color:#EAE4E2;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      <div class="lg:col-span-6 order-2 lg:order-1">
-        <div class="overflow-hidden rounded-sm bg-neutral-200 aspect-[16/11]">
-          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1100&q=80" alt="Inside Vox Hairdressing" loading="lazy" class="w-full h-full object-cover" />
-        </div>
-      </div>
-      <div class="lg:col-span-6 order-1 lg:order-2">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#665E61;">
-          THE STUDIO
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#1A1718;">
-          Thoughtful craft designed for how you wear your hair every day.
-        </h2>
-        <p class="mt-5 text-[15px] leading-relaxed" style="color:#665E61;">
-          At Vox Hairdressing, we focus on healthy hair and effortless results that look just as good six weeks later as they do the day you leave the chair.
-        </p>
-        <ul class="mt-7 space-y-3.5 pt-6 border-t" style="border-color:#EAE4E2;">
-          
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#1A1718;">
-              <span class="mt-0.5" style="color:#8B4A5E;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Thorough consultations with experienced local stylists</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#1A1718;">
-              <span class="mt-0.5" style="color:#8B4A5E;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Salon-exclusive, cruelty-free botanical hair &amp; skin care</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#1A1718;">
-              <span class="mt-0.5" style="color:#8B4A5E;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Calm, unhurried studio atmosphere in Manchester</span>
-            </li>
-            
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- VERIFIED CUSTOMER TESTIMONIAL -->
-  <section id="reviews" class="max-w-4xl mx-auto px-5 sm:px-8 py-20 sm:py-28 text-center">
-    <div class="flex justify-center mb-6"><span class="inline-flex items-center gap-0.5" style="color:#8B4A5E;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-    <blockquote class="font-display text-2xl sm:text-[34px] font-normal leading-[1.32] tracking-tight" style="color:#1A1718;">
-      “I had my haircut with Phoenix today, and it was such a great experience. I&#x27;m so happy with the result! …”
-    </blockquote>
-    <div class="mt-6 text-[13px] font-medium" style="color:#665E61;">
-      Verified Google Review · 4.9★ Average (717+ Reviews in Manchester)
-    </div>
-  </section>
-
-  <!-- CONTACT & DIRECT BOOKING SECTION -->
-  <section id="contact" class="border-t" style="border-color:#EAE4E2;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-      <div class="lg:col-span-5">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#665E61;">
-          GET IN TOUCH
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#1A1718;">
-          Visit Vox Hairdressing or book online in seconds.
-        </h2>
-        <div class="mt-7 space-y-4 text-sm" style="color:#665E61;">
-          <p class="flex items-start gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span>City Centre, 50 Port St, Manchester M1 2EQ, United Kingdom</span></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:441616374077" class="underline underline-offset-4" style="color:#1A1718;">+44 161 637 4077</a></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span>Tue – Sun · 9:30 AM – 7:00 PM</span></p>
-        </div>
-      </div>
-
-      <div class="lg:col-span-7 p-7 sm:p-9 border rounded-sm" style="background:#FAF8F7;border-color:#EAE4E2;">
-        <h3 class="font-display text-2xl font-medium mb-1" style="color:#1A1718;">Book Your Visit</h3>
-        <p class="text-[13px] mb-6" style="color:#665E61;">Let us know the treatment you&#x27;re looking for and your preferred day.</p>
-        <form onsubmit="handleEnquiry(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <input type="text" required placeholder="Full Name"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#EAE4E2;" />
-          <input type="tel" required placeholder="Phone Number"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#EAE4E2;" />
-          <input type="text" placeholder="Service Needed (e.g. Cut &amp; Blow-Dry, Balayage, Treatment)"
-                 class="sm:col-span-2 px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#EAE4E2;" />
-          <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-4 pt-2">
-            <span class="text-[12px]" style="color:#665E61;">We typically reply within 15 minutes during business hours.</span>
-            <button type="submit" class="btn-solid px-6 py-3 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-              <span>Request Booking</span>
-              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-            </button>
+            <h3 class="text-lg font-bold text-[#222222] uppercase">Balayage &amp; Gloss</h3>
+            <div class="text-3xl font-extrabold text-[#ABC502] my-2">$165</div>
+            <p class="text-xs text-[#666666] leading-relaxed mb-6">Dimensional hand-painted colour with bond-protecting gloss.</p>
           </div>
-        </form>
+          <button onclick="openBookingModal('Balayage &amp; Gloss')" class="hc-btn-lime w-full py-3 text-xs font-bold uppercase tracking-widest">
+            Book This Package
+          </button>
+        </article>
+        
+        <article class="bg-white border border-black/10 p-6 text-center flex flex-col justify-between hover:shadow-xl transition-all duration-300">
+          <div>
+            <div class="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-[#ABC502]/30 mb-4">
+              <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=80" alt="Keratin &amp; Smooth Ritual" class="w-full h-full object-cover" />
+            </div>
+            <h3 class="text-lg font-bold text-[#222222] uppercase">Keratin &amp; Smooth Ritual</h3>
+            <div class="text-3xl font-extrabold text-[#ABC502] my-2">$120</div>
+            <p class="text-xs text-[#666666] leading-relaxed mb-6">Frizz-free shine restoration &amp; deep botanical hydration.</p>
+          </div>
+          <button onclick="openBookingModal('Keratin &amp; Smooth Ritual')" class="hc-btn-lime w-full py-3 text-xs font-bold uppercase tracking-widest">
+            Book This Package
+          </button>
+        </article>
+        
+        <article class="bg-white border border-black/10 p-6 text-center flex flex-col justify-between hover:shadow-xl transition-all duration-300">
+          <div>
+            <div class="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-[#ABC502]/30 mb-4">
+              <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=80" alt="Event &amp; Bridal Styling" class="w-full h-full object-cover" />
+            </div>
+            <h3 class="text-lg font-bold text-[#222222] uppercase">Event &amp; Bridal Styling</h3>
+            <div class="text-3xl font-extrabold text-[#ABC502] my-2">$95</div>
+            <p class="text-xs text-[#666666] leading-relaxed mb-6">Editorial waves, sleek updos &amp; camera-ready finish.</p>
+          </div>
+          <button onclick="openBookingModal('Event &amp; Bridal Styling')" class="hc-btn-lime w-full py-3 text-xs font-bold uppercase tracking-widest">
+            Book This Package
+          </button>
+        </article>
+        
+    </div>
+  </section>
+
+  <!-- OUR SERVICES WITH CONCENTRIC RING HOVER -->
+  <section id="services" class="bg-[#F7F7F7] py-20 reveal">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl uppercase tracking-wide text-[#222222]">
+          <strong class="font-extrabold text-[#ABC502]">OUR</strong> <span class="font-light">SERVICES</span>
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <div onclick="openBookingModal('Precision Cutting')" class="hc-svc group cursor-pointer text-center p-5">
+          <div class="hc-ring relative w-20 h-20 mx-auto rounded-full bg-[#ABC502] text-white flex items-center justify-center font-bold text-xl mb-5 transition-all duration-300">
+            01
+          </div>
+          <h3 class="text-base font-bold uppercase text-[#222222] group-hover:text-[#ABC502] transition">Precision Cutting</h3>
+          <p class="mt-2 text-xs text-[#666666] leading-relaxed">Tailored shapes built around your natural texture.</p>
+        </div>
+        
+        <div onclick="openBookingModal('Dimensional Colour')" class="hc-svc group cursor-pointer text-center p-5">
+          <div class="hc-ring relative w-20 h-20 mx-auto rounded-full bg-[#ABC502] text-white flex items-center justify-center font-bold text-xl mb-5 transition-all duration-300">
+            02
+          </div>
+          <h3 class="text-base font-bold uppercase text-[#222222] group-hover:text-[#ABC502] transition">Dimensional Colour</h3>
+          <p class="mt-2 text-xs text-[#666666] leading-relaxed">Ammonia-free glosses, highlights &amp; lived-in blondes.</p>
+        </div>
+        
+        <div onclick="openBookingModal('Scalp &amp; Spa Care')" class="hc-svc group cursor-pointer text-center p-5">
+          <div class="hc-ring relative w-20 h-20 mx-auto rounded-full bg-[#ABC502] text-white flex items-center justify-center font-bold text-xl mb-5 transition-all duration-300">
+            03
+          </div>
+          <h3 class="text-base font-bold uppercase text-[#222222] group-hover:text-[#ABC502] transition">Scalp &amp; Spa Care</h3>
+          <p class="mt-2 text-xs text-[#666666] leading-relaxed">Botanical masks &amp; restorative bond therapy.</p>
+        </div>
+        
+        <div onclick="openBookingModal('Blow-Dry Lounge')" class="hc-svc group cursor-pointer text-center p-5">
+          <div class="hc-ring relative w-20 h-20 mx-auto rounded-full bg-[#ABC502] text-white flex items-center justify-center font-bold text-xl mb-5 transition-all duration-300">
+            04
+          </div>
+          <h3 class="text-base font-bold uppercase text-[#222222] group-hover:text-[#ABC502] transition">Blow-Dry Lounge</h3>
+          <p class="mt-2 text-xs text-[#666666] leading-relaxed">Bouncy volume &amp; sleek finishes for any occasion.</p>
+        </div>
+        
       </div>
     </div>
   </section>
 
-  <!-- CLEAN PROFESSIONAL FOOTER -->
-  <footer class="border-t" style="border-color:#EAE4E2;background:#FAF8F7;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[13px]" style="color:#665E61;">
+  <!-- EDGE-TO-EDGE 4-PHOTO GALLERY STRIP -->
+  <section id="gallery" class="grid grid-cols-2 lg:grid-cols-4">
+    <div class="group relative aspect-square overflow-hidden"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=80" alt="Style 1" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" /><div class="absolute inset-0 bg-[#ABC502]/75 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-xs font-bold uppercase tracking-widest">Cut &amp; Style</div></div>
+    <div class="group relative aspect-square overflow-hidden"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=700&q=80" alt="Style 2" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" /><div class="absolute inset-0 bg-[#ABC502]/75 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-xs font-bold uppercase tracking-widest">Balayage</div></div>
+    <div class="group relative aspect-square overflow-hidden"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=80" alt="Style 3" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" /><div class="absolute inset-0 bg-[#ABC502]/75 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-xs font-bold uppercase tracking-widest">Treatment</div></div>
+    <div class="group relative aspect-square overflow-hidden"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=80" alt="Style 4" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" /><div class="absolute inset-0 bg-[#ABC502]/75 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-xs font-bold uppercase tracking-widest">Blowout</div></div>
+  </section>
+
+  <!-- INLINE RESERVATION FORM -->
+  <section id="reserve" class="max-w-5xl mx-auto px-5 py-24 reveal">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl sm:text-4xl uppercase text-[#222222]"><strong class="font-extrabold text-[#ABC502]">RESERVATION</strong> <span class="font-light">HERE</span></h2>
+      <p class="mt-3 text-sm text-[#666666] max-w-xl mx-auto">“I had my haircut with Phoenix today, and it was such a great experience. I&#x27;m so happy with the result! …” — 4.9★ Google Review</p>
+    </div>
+    <form onsubmit="submitPreviewForm(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-[#F7F7F7] p-8 border border-black/10">
+      <input type="text" required placeholder="Your Name" class="px-4 py-3 text-sm bg-white border border-black/10" />
+      <input type="tel" required placeholder="Phone Number" class="px-4 py-3 text-sm bg-white border border-black/10" />
+      <select class="px-4 py-3 text-sm bg-white border border-black/10">
+        <option>Signature Cut &amp; Style</option>
+        <option>Balayage &amp; Colour</option>
+        <option>Keratin &amp; Gloss Treatment</option>
+      </select>
+      <input type="date" class="px-4 py-3 text-sm bg-white border border-black/10" />
+      <button type="submit" class="hc-btn-lime sm:col-span-2 py-4 text-xs font-bold uppercase tracking-widest">Confirm Reservation</button>
+    </form>
+  </section>
+
+  <!-- DARK SALON FOOTER -->
+  <footer class="bg-[#161616] text-white/75 py-12">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
       <div>
-        <span class="font-display font-semibold text-base mr-3" style="color:#1A1718;">Vox Hairdressing</span>
-        <span>Manchester</span>
+        <div class="mb-2"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="20" fill="#ABC502"/><circle cx="14" cy="25" r="3" stroke="#B3FF66" stroke-width="1.8"/><circle cx="26" cy="25" r="3" stroke="#B3FF66" stroke-width="1.8"/><path d="M16 22.5L26 11M24 22.5L14 11" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Vox Hairdressing</span></span></div>
+        <div class="text-xs">City Centre, 50 Port St, Manchester M1 2EQ, United Kingdom · +44 161 637 4077</div>
       </div>
-      <div>© 2026 Vox Hairdressing. All rights reserved.</div>
+      <div class="text-xs text-white/50">© 2026 Vox Hairdressing. All Rights Reserved.</div>
     </div>
   </footer>
 
-  <!-- SLIDE-OVER BOOKING DRAWER -->
-  <div id="booking-drawer" class="fixed inset-0 z-50 hidden">
-    <div onclick="closeDrawer()" class="absolute inset-0 bg-black/35 backdrop-blur-[2px]"></div>
-    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl p-7 sm:p-9 flex flex-col justify-between overflow-y-auto">
-      <div>
-        <div class="flex items-center justify-between pb-5 border-b" style="border-color:#EAE4E2;">
-          <span class="text-xs font-semibold uppercase tracking-[0.14em]" style="color:#665E61;">Vox Hairdressing</span>
-          <button onclick="closeDrawer()" class="text-sm font-medium px-2.5 py-1 hover:bg-neutral-100 rounded-sm">Close</button>
-        </div>
-        <h3 class="font-display text-3xl font-medium mt-6 mb-2" style="color:#1A1718;">Book Your Visit</h3>
-        <p class="text-[13px] mb-7" style="color:#665E61;">Let us know the treatment you&#x27;re looking for and your preferred day.</p>
-
-        <form onsubmit="handleEnquiry(event)" class="space-y-4">
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#1A1718;">Selected Service</label>
-            <input id="drawer-service" type="text" placeholder="Precision Cut &amp; Blow-Dry"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#EAE4E2;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#1A1718;">Your Name</label>
-            <input type="text" required placeholder="Alex Morgan"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#EAE4E2;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#1A1718;">Phone Number</label>
-            <input type="tel" required placeholder="+44 161 637 4077"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#EAE4E2;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#1A1718;">Service Needed (e.g. Cut &amp; Blow-Dry, Balayage, Treatment)</label>
-            <input type="text" placeholder="Optional details or preferred day"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#EAE4E2;" />
-          </div>
-          <button type="submit" class="btn-solid w-full py-3.5 text-sm font-medium rounded-sm mt-2">
-            Request Booking
-          </button>
-        </form>
-      </div>
-      <div class="pt-6 mt-8 border-t text-xs" style="border-color:#EAE4E2;color:#665E61;">
-        Prefer to call directly? <a href="tel:441616374077" class="underline" style="color:#1A1718;">+44 161 637 4077</a>
-      </div>
+  <script>
+    window.addEventListener('scroll', () => {
+      const h = document.getElementById('hc-header');
+      if (h) h.classList.toggle('scrolled', window.scrollY > 50);
+    });
+  </script>
+  
+  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
+    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
+      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
+      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#ABC502;">Vox Hairdressing</div>
+      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Reserve Your Chair</h3>
+      <p class="text-xs text-slate-500 mb-6">Book directly with Vox Hairdressing — our salon desk will confirm shortly.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
+        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#ABC502;color:#ffffff;">
+          Confirm Request
+        </button>
+      </form>
     </div>
   </div>
 
-  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW PILL (UNDERSTATED & PROFESSIONAL) -->
-  <div id="preview-pill" class="fixed bottom-4 right-4 z-40 max-w-sm bg-neutral-950 text-white px-4 py-3 rounded-sm shadow-xl border border-white/10 flex items-center gap-3.5 text-xs">
-    <div class="leading-snug">
-      <div class="font-medium text-white">Concept preview for Vox Hairdressing</div>
-      <div class="text-neutral-400 text-[11px] mt-0.5">Crafted by Zai Ebad · Ready to launch on your domain</div>
+  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
+  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
+    <div class="leading-snug min-w-0">
+      <div class="font-semibold text-white truncate">Preview for Vox Hairdressing</div>
+      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
     </div>
-    <a href="https://wa.me/923293246454?text=Hi%20Zai%2C%20I%20saw%20the%20website%20design%20preview%20for%20Vox%20Hairdressing%20and%20would%20like%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank"
-       class="shrink-0 px-3 py-1.5 bg-white text-neutral-950 font-semibold rounded-sm hover:bg-neutral-200 transition">
+    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20Vox%20Hairdressing%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
       Launch Site
     </a>
-    <button onclick="document.getElementById('preview-pill').remove()" aria-label="Dismiss"
-            class="text-neutral-400 hover:text-white text-sm leading-none px-1">×</button>
+    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
   </div>
 
   <script>
-    function openDrawer(serviceName) {
-      const d = document.getElementById('booking-drawer');
-      const inp = document.getElementById('drawer-service');
+    function openBookingModal(serviceName) {
+      const m = document.getElementById('booking-modal');
+      const inp = document.getElementById('modal-service-input');
       if (inp && serviceName) inp.value = serviceName;
-      d.classList.remove('hidden');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
       document.body.style.overflow = 'hidden';
     }
-    function closeDrawer() {
-      document.getElementById('booking-drawer').classList.add('hidden');
+    function closeBookingModal() {
+      const m = document.getElementById('booking-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
       document.body.style.overflow = '';
     }
-    function handleEnquiry(e) {
+    function submitPreviewForm(e) {
       e.preventDefault();
-      closeDrawer();
-      const box = document.createElement('div');
-      box.className = 'fixed top-5 right-5 z-50 bg-neutral-950 text-white px-5 py-4 rounded-sm shadow-2xl max-w-sm text-xs leading-relaxed border border-white/10';
-      box.innerHTML = '<div class="font-semibold mb-1">Interactive Preview</div><div class="text-neutral-300">When launched on Vox Hairdressing\'s domain, enquiries go directly to your email & phone. Tap <strong>Launch Site</strong> below to make it yours.</div>';
-      document.body.appendChild(box);
-      setTimeout(() => box.remove(), 5500);
+      closeBookingModal();
+      const t = document.createElement('div');
+      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
+      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on Vox Hairdressing\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 5500);
     }
+    // Smooth Scroll-Reveal Observer
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          revObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
   </script>
+
 </body>
 </html>

@@ -3,449 +3,265 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Brickell Cosmetic Center-Aesthetics &amp; Dermatology — Medical spa in Miami</title>
+  <title>Brickell Cosmetic Center-Aesthetics &amp; Dermatology — Aesthetic &amp; Wellness Sanctuary in Miami</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Lustria&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body {
-      font-family: 'Inter', system-ui, sans-serif;
-      background-color: #F8F9F8;
-      color: #111B1A;
-      -webkit-font-smoothing: antialiased;
+    body { font-family: 'Roboto', sans-serif; font-weight: 300; color: #283034; background: #fefdfc; }
+    .font-lustria { font-family: 'Lustria', serif; }
+    .tra-header {
+      font-family: 'Alex Brush', cursive; font-size: clamp(54px, 7vw, 96px);
+      color: #b7948e; opacity: 0.17; line-height: 1; margin-bottom: -36px; pointer-events: none; user-select: none;
     }
-    .font-display { font-family: 'Newsreader', Georgia, serif; }
-    .btn-solid {
-      background-color: #134E4A;
-      color: #FFFFFF;
-      transition: opacity 0.18s ease;
+    .spa-btn {
+      background: #efa697; color: #ffffff; border: 1px solid #efa697; border-radius: 2px;
+      padding: 13px 32px; font-size: 14px; font-weight: 500; letter-spacing: 0.5px;
+      transition: all 400ms ease-in-out;
     }
-    .btn-solid:hover { opacity: 0.86; }
-    .btn-outline {
-      border: 1px solid #111B1A28;
-      color: #111B1A;
-      transition: background-color 0.18s ease;
-    }
-    .btn-outline:hover { background-color: #111B1A0A; }
+    .spa-btn:hover { background: transparent; color: #465777; border-color: #727475; }
+    .spa-img-card img { transition: transform 450ms ease; }
+    .spa-img-card:hover img { transform: scale(1.1); }
+    .reveal { opacity: 0; transform: translateY(24px); transition: all 0.7s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
-<body>
+<body class="antialiased">
 
-  <!-- MINIMAL ARCHITECTURAL HEADER -->
-  <header class="sticky top-0 z-40 backdrop-blur-md border-b" style="background:#F8F9F8EB;border-color:#E2E8E6;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
-      <a href="#" class="font-display text-xl sm:text-[22px] font-semibold tracking-tight truncate" style="color:#111B1A;">
-        Brickell Cosmetic Center-Aesthetics &amp; Dermatology
-      </a>
+  <!-- MINIMAL STICKY WHITE SPA HEADER -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#e6e1dc]/70 h-[72px]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 h-full flex items-center justify-between gap-4">
+      <a href="#" class="text-base"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" fill="#efa69718" stroke="#efa697" stroke-width="1.2"/><path d="M20 11c2.5 4 4 7.5 4 11a4 4 0 1 1-8 0c0-3.5 1.5-7 4-11z" stroke="#efa697" stroke-width="1.6"/><path d="M20 26c-5 0-9-3-10-8 4 0 7.5 2 10 8zm0 0c5 0 9-3 10-8-4 0-7.5 2-10 8z" stroke="#b7948e" stroke-width="1.4" stroke-linejoin="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#465777;">Brickell Cosmetic Center-Aesthetics &amp; Dermatology</span></span></a>
 
-      <nav class="hidden md:flex items-center gap-8" style="color:#111B1A;">
-        <a href="#services" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Treatments</a><a href="#about" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Our Practice</a><a href="#reviews" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Patients</a><a href="#contact" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Appointments</a>
+      <nav class="hidden md:flex items-center gap-7 text-[13px] font-medium tracking-[0.06em] uppercase text-[#465777]">
+        <a href="#" class="text-[#efa697]">Our Spa</a>
+        <a href="#treatments" class="hover:text-[#efa697] transition-colors duration-300">Treatments</a>
+        <a href="#menu" class="hover:text-[#efa697] transition-colors duration-300">Pricing Menu</a>
+        <a href="#reviews" class="hover:text-[#efa697] transition-colors duration-300">Testimonials</a>
+        <a href="#contact" class="hover:text-[#efa697] transition-colors duration-300">Contact</a>
       </nav>
 
-      <div class="flex items-center gap-4 shrink-0">
-        <a href="tel:3054566001" class="hidden lg:inline-flex items-center gap-1.5 text-[13px] font-medium hover:opacity-65 transition" style="color:#536361;">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span>(305) 456-6001</span>
-        </a>
-        <button onclick="openDrawer('')" class="btn-solid px-4 py-2 text-[13px] font-medium rounded-sm">
-          Book Appointment
-        </button>
-      </div>
+      <a href="tel:3054566001" class="inline-flex items-center gap-2.5 text-[#465777] hover:text-[#efa697] transition">
+        <span class="w-9 h-9 rounded-full bg-[#efa697] text-white flex items-center justify-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+        <span class="hidden sm:inline text-sm font-medium">(305) 456-6001</span>
+      </a>
     </div>
   </header>
 
-  <!-- ASYMMETRIC EDITORIAL HERO -->
-  <section class="max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-16 sm:pt-20 sm:pb-24">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-
-      <!-- Left Column: Restraint & Strong Typography -->
-      <div class="lg:col-span-6">
-        <div class="flex items-center gap-2.5 text-[12px] font-medium uppercase tracking-[0.14em] mb-5" style="color:#536361;">
-          <span>Medical spa</span>
-          <span>·</span>
-          <span>Miami</span>
-        </div>
-
-        <h1 class="font-display text-4xl sm:text-5xl lg:text-[56px] font-medium leading-[1.06] tracking-[-0.025em]" style="color:#111B1A;">
-          Calm, attentive care tailored to every patient in Miami.
-        </h1>
-
-        <p class="mt-6 text-[15px] sm:text-base leading-relaxed max-w-lg" style="color:#536361;">
-          At Brickell Cosmetic Center-Aesthetics &amp; Dermatology, modern clinical expertise meets an unhurried, reassuring experience — welcoming new patients with clear, personalized treatment plans.
-        </p>
-
-        <div class="mt-9 flex flex-wrap items-center gap-3.5">
-          <button onclick="openDrawer('')" class="btn-solid px-6 py-3.5 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-            <span>Book Appointment</span>
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-          </button>
-          <a href="#services" class="btn-outline px-6 py-3.5 text-sm font-medium rounded-sm">
-            Our Treatments
-          </a>
-        </div>
-
-        <!-- Grounded Google Social Proof -->
-        <div class="mt-10 pt-6 border-t flex items-center gap-4" style="border-color:#E2E8E6;">
-          <span class="inline-flex items-center gap-0.5" style="color:#0F766E;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
-          <div class="text-[13px]" style="color:#536361;">
-            <strong style="color:#111B1A;">4.7 out of 5</strong> · Based on 494+ verified Google reviews
-          </div>
-        </div>
+  <!-- HIGH-KEY AIRY CENTERED STUDIO HERO (#e6e1dc) -->
+  <section class="relative bg-[#e6e1dc] overflow-hidden">
+    <div class="max-w-4xl mx-auto px-5 pt-16 sm:pt-24 pb-8 text-center relative z-10">
+      <h1 class="font-lustria text-4xl sm:text-6xl lg:text-[66px] text-[#727475] tracking-[1.5px] leading-[1.18]">
+        Natural Radiance, Clinical Calm.
+      </h1>
+      <p class="mt-5 text-base text-[#5a6065] max-w-xl mx-auto leading-relaxed">
+        Welcome to Brickell Cosmetic Center-Aesthetics &amp; Dermatology in Miami — bespoke aesthetic skincare, restorative facials, and modern wellness tailored exclusively to you.
+      </p>
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+        <button onclick="openBookingModal('Med-Spa Appointment')" class="spa-btn">Book an Appointment</button>
+        <a href="#menu" class="text-xs font-medium uppercase tracking-[0.14em] text-[#465777] underline underline-offset-8 hover:text-[#efa697] transition">
+          Explore Treatment Menu
+        </a>
       </div>
-
-      <!-- Right Column: Cleanly Framed Photography -->
-      <div class="lg:col-span-6">
-        <div class="relative overflow-hidden rounded-sm bg-neutral-200 aspect-[4/3] sm:aspect-[5/4]">
-          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=85" alt="Brickell Cosmetic Center-Aesthetics &amp; Dermatology in Miami"
-               class="w-full h-full object-cover" />
-        </div>
-        <div class="mt-3 flex items-center justify-between text-[12px]" style="color:#536361;">
-          <span>Brickell Cosmetic Center-Aesthetics &amp; Dermatology — Miami</span>
-          <span>Mon – Sat · 8:30 AM – 6:00 PM</span>
-        </div>
+    </div>
+    <div class="max-w-6xl mx-auto px-5 pb-12">
+      <div class="overflow-hidden rounded-t-[6px] shadow-lg aspect-[16/8.2]">
+        <img src="../assets/themes/medspa_hero.jpg" alt="Brickell Cosmetic Center-Aesthetics &amp; Dermatology Sanctuary" class="w-full h-full object-cover" />
       </div>
     </div>
   </section>
 
-  <!-- ARCHITECTURAL INFO BAR -->
-  <section class="border-y" style="border-color:#E2E8E6;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x" style="border-color:#E2E8E6;">
-      <div class="py-6 md:pr-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#536361;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+  <!-- WELCOME SECTION WITH ALEX BRUSH WATERMARK -->
+  <section id="treatments" class="max-w-7xl mx-auto px-5 sm:px-10 py-24 reveal">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <div class="tra-header">Welcome To</div>
+      <h2 class="font-lustria text-3xl sm:text-4xl text-[#727475] tracking-[1px]">Aesthetic &amp; Wellness Care</h2>
+      <p class="mt-3 text-sm text-[#727475]">Rated 4.7★ across 494+ verified visits in Miami.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <article class="spa-img-card bg-white border border-[#e6e1dc] rounded-[4px] overflow-hidden cursor-pointer" onclick="openBookingModal('Clinical Facials')">
+        <div class="overflow-hidden aspect-[4/3]"><img src="../assets/themes/medspa_treatment.jpg" alt="Clinical Facials" class="w-full h-full object-cover" /></div>
+        <div class="p-7 text-center">
+          <h3 class="font-lustria text-xl text-[#465777]">Clinical Facials</h3>
+          <p class="mt-2 text-sm text-[#727475] leading-relaxed">Targeted hydration, resurfacing, and medical-grade serums designed for luminous, calm skin.</p>
+          <span class="inline-block mt-4 text-xs uppercase tracking-widest text-[#efa697] font-medium">Find Out More →</span>
+        </div>
+      </article>
+      <article class="spa-img-card bg-white border border-[#e6e1dc] rounded-[4px] overflow-hidden cursor-pointer" onclick="openBookingModal('Aesthetic Rejuvenation')">
+        <div class="overflow-hidden aspect-[4/3]"><img src="../assets/themes/medspa_hero.jpg" alt="Aesthetic Rejuvenation" class="w-full h-full object-cover" /></div>
+        <div class="p-7 text-center">
+          <h3 class="font-lustria text-xl text-[#465777]">Aesthetic Renewal</h3>
+          <p class="mt-2 text-sm text-[#727475] leading-relaxed">Subtle, natural-looking treatments administered gently by experienced clinical specialists.</p>
+          <span class="inline-block mt-4 text-xs uppercase tracking-widest text-[#efa697] font-medium">Find Out More →</span>
+        </div>
+      </article>
+      <article class="spa-img-card bg-white border border-[#e6e1dc] rounded-[4px] overflow-hidden cursor-pointer" onclick="openBookingModal('Holistic Recovery')">
+        <div class="overflow-hidden aspect-[4/3]"><img src="../assets/themes/medspa_treatment.jpg" alt="Holistic Recovery" class="w-full h-full object-cover" /></div>
+        <div class="p-7 text-center">
+          <h3 class="font-lustria text-xl text-[#465777]">Restorative Rituals</h3>
+          <p class="mt-2 text-sm text-[#727475] leading-relaxed">Unhurried aromatherapy, basalt stone therapy, and lymphatic treatments to reset body and mind.</p>
+          <span class="inline-block mt-4 text-xs uppercase tracking-widest text-[#efa697] font-medium">Find Out More →</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 2-COLUMN EDITORIAL SPA MENU & PRICING -->
+  <section id="menu" class="bg-white border-y border-[#e6e1dc] py-24 reveal">
+    <div class="max-w-6xl mx-auto px-5 sm:px-10">
+      <div class="text-center mb-14">
+        <div class="tra-header">Treatment Menu</div>
+        <h2 class="font-lustria text-3xl sm:text-4xl text-[#727475]">Curated Treatments &amp; Rates</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-14 gap-y-2">
         <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#536361;">Location</div>
-          <div class="text-sm font-medium" style="color:#111B1A;">2730 SW 3rd Ave Ste 100, Miami, FL 33129</div>
-        </div>
-      </div>
-      <div class="py-6 md:px-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#536361;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+            <div class="py-5 border-b border-[#e6e1dc] flex items-start justify-between gap-4 group cursor-pointer" onclick="openBookingModal('Signature Hydra-Glow Facial')">
+              <div>
+                <h4 class="font-lustria text-lg text-[#465777] group-hover:text-[#efa697] transition-colors">Signature Hydra-Glow Facial</h4>
+                <p class="text-xs text-[#727475] font-light mt-1">60 min · Deep cleansing, botanical infusion &amp; LED renewal</p>
+              </div>
+              <span class="font-lustria text-lg text-[#efa697] shrink-0">$145</span>
+            </div>
+            
+            <div class="py-5 border-b border-[#e6e1dc] flex items-start justify-between gap-4 group cursor-pointer" onclick="openBookingModal('Clinical Skin Rejuvenation')">
+              <div>
+                <h4 class="font-lustria text-lg text-[#465777] group-hover:text-[#efa697] transition-colors">Clinical Skin Rejuvenation</h4>
+                <p class="text-xs text-[#727475] font-light mt-1">45 min · Tailored resurfacing for luminous, even tone</p>
+              </div>
+              <span class="font-lustria text-lg text-[#efa697] shrink-0">$185</span>
+            </div>
+            
+            <div class="py-5 border-b border-[#e6e1dc] flex items-start justify-between gap-4 group cursor-pointer" onclick="openBookingModal('Lymphatic Sculpting Therapy')">
+              <div>
+                <h4 class="font-lustria text-lg text-[#465777] group-hover:text-[#efa697] transition-colors">Lymphatic Sculpting Therapy</h4>
+                <p class="text-xs text-[#727475] font-light mt-1">60 min · Restorative facial contour &amp; tension release</p>
+              </div>
+              <span class="font-lustria text-lg text-[#efa697] shrink-0">$130</span>
+            </div>
+            </div>
         <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#536361;">Opening Hours</div>
-          <div class="text-sm font-medium" style="color:#111B1A;">Mon – Sat · 8:30 AM – 6:00 PM</div>
-        </div>
-      </div>
-      <div class="py-6 md:pl-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#536361;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#536361;">Direct Telephone</div>
-          <a href="tel:3054566001" class="text-sm font-medium underline underline-offset-4 hover:opacity-65 transition" style="color:#111B1A;">(305) 456-6001</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EDITORIAL SERVICES LIST -->
-  <section id="services" class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-      <div class="lg:col-span-4 lg:sticky lg:top-24 self-start">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#536361;">
-          CLINICAL CARE
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#111B1A;">
-          Evidence-based treatments in a calm setting
-        </h2>
-        <p class="mt-4 text-[14px] leading-relaxed" style="color:#536361;">
-          We take the time to listen carefully, explain every option clearly, and deliver gentle care using modern diagnostics.
-        </p>
-        <button onclick="openDrawer('')" class="mt-7 btn-solid px-5 py-3 text-[13px] font-medium rounded-sm inline-flex items-center gap-2">
-          <span>Book Appointment</span>
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-        </button>
-      </div>
-
-      <div class="lg:col-span-8 border-b" style="border-color:#E2E8E6;">
-        
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E2E8E6;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#536361;">01</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#111B1A;">
-                    Comprehensive New Patient Exam
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#536361;">
-                    Unrushed clinical evaluation, digital imaging, and a clear, tailored preventive roadmap.
-                  </p>
-                </div>
+            <div class="py-5 border-b border-[#e6e1dc] flex items-start justify-between gap-4 group cursor-pointer" onclick="openBookingModal('Aesthetic Consultation &amp; Plan')">
+              <div>
+                <h4 class="font-lustria text-lg text-[#465777] group-hover:text-[#efa697] transition-colors">Aesthetic Consultation &amp; Plan</h4>
+                <p class="text-xs text-[#727475] font-light mt-1">30 min · 1-on-1 clinical evaluation with our specialists</p>
               </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#E9F2F0;color:#111B1A;">
-                  New Patients
-                </span>
-                <button onclick="openDrawer('Comprehensive New Patient Exam')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#111B1A;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
+              <span class="font-lustria text-lg text-[#efa697] shrink-0">Complimentary</span>
             </div>
             
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E2E8E6;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#536361;">02</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#111B1A;">
-                    Restorative &amp; Specialized Care
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#536361;">
-                    Precision treatments focused on lasting comfort, function, and long-term health.
-                  </p>
-                </div>
+            <div class="py-5 border-b border-[#e6e1dc] flex items-start justify-between gap-4 group cursor-pointer" onclick="openBookingModal('Botanical Barrier Ritual')">
+              <div>
+                <h4 class="font-lustria text-lg text-[#465777] group-hover:text-[#efa697] transition-colors">Botanical Barrier Ritual</h4>
+                <p class="text-xs text-[#727475] font-light mt-1">75 min · Deep cellular hydration &amp; calming stone mask</p>
               </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#E9F2F0;color:#111B1A;">
-                  Experienced Team
-                </span>
-                <button onclick="openDrawer('Restorative &amp; Specialized Care')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#111B1A;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
+              <span class="font-lustria text-lg text-[#efa697] shrink-0">$165</span>
             </div>
             
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E2E8E6;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#536361;">03</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#111B1A;">
-                    Cosmetic &amp; Aesthetic Treatments
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#536361;">
-                    Subtle, natural-looking enhancements tailored to your personal goals.
-                  </p>
-                </div>
+            <div class="py-5 border-b border-[#e6e1dc] flex items-start justify-between gap-4 group cursor-pointer" onclick="openBookingModal('Executive De-Stress Package')">
+              <div>
+                <h4 class="font-lustria text-lg text-[#465777] group-hover:text-[#efa697] transition-colors">Executive De-Stress Package</h4>
+                <p class="text-xs text-[#727475] font-light mt-1">90 min · Full facial renewal + aromatherapy recovery</p>
               </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#E9F2F0;color:#111B1A;">
-                  Consultations
-                </span>
-                <button onclick="openDrawer('Cosmetic &amp; Aesthetic Treatments')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#111B1A;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
+              <span class="font-lustria text-lg text-[#efa697] shrink-0">$225</span>
             </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E2E8E6;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#536361;">04</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#111B1A;">
-                    Same-Week Urgent Care
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#536361;">
-                    Dedicated daily slots reserved for urgent discomfort so you are never left waiting.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#E9F2F0;color:#111B1A;">
-                  Priority Slots
-                </span>
-                <button onclick="openDrawer('Same-Week Urgent Care')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#111B1A;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
             </div>
-            
+      </div>
+      <div class="text-center mt-12">
+        <button onclick="openBookingModal('First Visit 20% Offer')" class="spa-btn">Claim 20% Off Your First Visit</button>
       </div>
     </div>
   </section>
 
-  <!-- ABOUT & DETAIL PHOTOGRAPHY -->
-  <section id="about" class="border-t" style="border-color:#E2E8E6;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      <div class="lg:col-span-6 order-2 lg:order-1">
-        <div class="overflow-hidden rounded-sm bg-neutral-200 aspect-[16/11]">
-          <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1100&q=80" alt="Inside Brickell Cosmetic Center-Aesthetics &amp; Dermatology" loading="lazy" class="w-full h-full object-cover" />
-        </div>
-      </div>
-      <div class="lg:col-span-6 order-1 lg:order-2">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#536361;">
-          PATIENT PHILOSOPHY
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#111B1A;">
-          Healthcare that feels respectful, clear, and calm.
-        </h2>
-        <p class="mt-5 text-[15px] leading-relaxed" style="color:#536361;">
-          Our team at Brickell Cosmetic Center-Aesthetics &amp; Dermatology believes great care begins with trust. From the moment you walk in, everything is designed around your comfort and clarity.
-        </p>
-        <ul class="mt-7 space-y-3.5 pt-6 border-t" style="border-color:#E2E8E6;">
-          
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#111B1A;">
-              <span class="mt-0.5" style="color:#0F766E;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Gentle, transparent care with zero rushed appointments</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#111B1A;">
-              <span class="mt-0.5" style="color:#0F766E;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Modern clinical technology &amp; strict sterilisation standards</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#111B1A;">
-              <span class="mt-0.5" style="color:#0F766E;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Flexible scheduling for busy professionals &amp; families in Miami</span>
-            </li>
-            
-        </ul>
-      </div>
+  <!-- TESTIMONIAL WITH WATERMARK -->
+  <section id="reviews" class="max-w-4xl mx-auto px-5 py-24 text-center reveal">
+    <div class="tra-header">Testimonials</div>
+    <h2 class="font-lustria text-3xl text-[#727475] mb-6">What Our Guests Say</h2>
+    <div class="mb-5"><span class="inline-flex items-center gap-0.5 text-[#efa697]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+    <blockquote class="font-lustria text-2xl sm:text-3xl text-[#465777] leading-relaxed">“I have been coming to this place for around 2 years and it has been amazing. The customer service is top notch and the providers here really know what they are doing. They use latest tech and cosmetic products of the highest quality. I …”</blockquote>
+    <div class="mt-5 text-xs uppercase tracking-[0.16em] text-[#b7948e] font-medium">
+      Verified Client · Brickell Cosmetic Center-Aesthetics &amp; Dermatology (Miami)
     </div>
   </section>
 
-  <!-- VERIFIED CUSTOMER TESTIMONIAL -->
-  <section id="reviews" class="max-w-4xl mx-auto px-5 sm:px-8 py-20 sm:py-28 text-center">
-    <div class="flex justify-center mb-6"><span class="inline-flex items-center gap-0.5" style="color:#0F766E;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-    <blockquote class="font-display text-2xl sm:text-[34px] font-normal leading-[1.32] tracking-tight" style="color:#111B1A;">
-      “I have been coming to this place for around 2 years and it has been amazing. The customer service is top notch and the providers here really know what they are doing. They use latest tech and cosmetic products of the highest quality. I …”
-    </blockquote>
-    <div class="mt-6 text-[13px] font-medium" style="color:#536361;">
-      Verified Google Review · 4.7★ Average (494+ Reviews in Miami)
-    </div>
-  </section>
-
-  <!-- CONTACT & DIRECT BOOKING SECTION -->
-  <section id="contact" class="border-t" style="border-color:#E2E8E6;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-      <div class="lg:col-span-5">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#536361;">
-          GET IN TOUCH
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#111B1A;">
-          Visit Brickell Cosmetic Center-Aesthetics &amp; Dermatology or book online in seconds.
-        </h2>
-        <div class="mt-7 space-y-4 text-sm" style="color:#536361;">
-          <p class="flex items-start gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span>2730 SW 3rd Ave Ste 100, Miami, FL 33129</span></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:3054566001" class="underline underline-offset-4" style="color:#111B1A;">(305) 456-6001</a></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span>Mon – Sat · 8:30 AM – 6:00 PM</span></p>
-        </div>
-      </div>
-
-      <div class="lg:col-span-7 p-7 sm:p-9 border rounded-sm" style="background:#F8F9F8;border-color:#E2E8E6;">
-        <h3 class="font-display text-2xl font-medium mb-1" style="color:#111B1A;">Request an Appointment</h3>
-        <p class="text-[13px] mb-6" style="color:#536361;">Choose your preferred day — our reception team will confirm your visit promptly.</p>
-        <form onsubmit="handleEnquiry(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <input type="text" required placeholder="Full Name"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E2E8E6;" />
-          <input type="tel" required placeholder="Phone Number"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E2E8E6;" />
-          <input type="text" placeholder="Reason for Visit (e.g. Check-up, Consultation, Urgent)"
-                 class="sm:col-span-2 px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E2E8E6;" />
-          <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-4 pt-2">
-            <span class="text-[12px]" style="color:#536361;">We typically reply within 15 minutes during business hours.</span>
-            <button type="submit" class="btn-solid px-6 py-3 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-              <span>Request Appointment</span>
-              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-            </button>
-          </div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- CLEAN PROFESSIONAL FOOTER -->
-  <footer class="border-t" style="border-color:#E2E8E6;background:#F8F9F8;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[13px]" style="color:#536361;">
+  <!-- WARM IVORY FOOTER -->
+  <footer id="contact" class="bg-[#fefdfc] border-t border-[#e6e1dc] pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 text-sm text-[#727475]">
       <div>
-        <span class="font-display font-semibold text-base mr-3" style="color:#111B1A;">Brickell Cosmetic Center-Aesthetics &amp; Dermatology</span>
-        <span>Miami</span>
+        <div class="mb-2"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" fill="#efa69718" stroke="#efa697" stroke-width="1.2"/><path d="M20 11c2.5 4 4 7.5 4 11a4 4 0 1 1-8 0c0-3.5 1.5-7 4-11z" stroke="#efa697" stroke-width="1.6"/><path d="M20 26c-5 0-9-3-10-8 4 0 7.5 2 10 8zm0 0c5 0 9-3 10-8-4 0-7.5 2-10 8z" stroke="#b7948e" stroke-width="1.4" stroke-linejoin="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#465777;">Brickell Cosmetic Center-Aesthetics &amp; Dermatology</span></span></div>
+        <p class="text-xs">2730 SW 3rd Ave Ste 100, Miami, FL 33129 · (305) 456-6001</p>
       </div>
-      <div>© 2026 Brickell Cosmetic Center-Aesthetics &amp; Dermatology. All rights reserved.</div>
+      <div class="text-xs">© 2026 Brickell Cosmetic Center-Aesthetics &amp; Dermatology. All Rights Reserved.</div>
     </div>
   </footer>
-
-  <!-- SLIDE-OVER BOOKING DRAWER -->
-  <div id="booking-drawer" class="fixed inset-0 z-50 hidden">
-    <div onclick="closeDrawer()" class="absolute inset-0 bg-black/35 backdrop-blur-[2px]"></div>
-    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl p-7 sm:p-9 flex flex-col justify-between overflow-y-auto">
-      <div>
-        <div class="flex items-center justify-between pb-5 border-b" style="border-color:#E2E8E6;">
-          <span class="text-xs font-semibold uppercase tracking-[0.14em]" style="color:#536361;">Brickell Cosmetic Center-Aesthetics &amp; Dermatology</span>
-          <button onclick="closeDrawer()" class="text-sm font-medium px-2.5 py-1 hover:bg-neutral-100 rounded-sm">Close</button>
-        </div>
-        <h3 class="font-display text-3xl font-medium mt-6 mb-2" style="color:#111B1A;">Request an Appointment</h3>
-        <p class="text-[13px] mb-7" style="color:#536361;">Choose your preferred day — our reception team will confirm your visit promptly.</p>
-
-        <form onsubmit="handleEnquiry(event)" class="space-y-4">
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#111B1A;">Selected Service</label>
-            <input id="drawer-service" type="text" placeholder="Comprehensive New Patient Exam"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E2E8E6;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#111B1A;">Your Name</label>
-            <input type="text" required placeholder="Alex Morgan"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E2E8E6;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#111B1A;">Phone Number</label>
-            <input type="tel" required placeholder="(305) 456-6001"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E2E8E6;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#111B1A;">Reason for Visit (e.g. Check-up, Consultation, Urgent)</label>
-            <input type="text" placeholder="Optional details or preferred day"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E2E8E6;" />
-          </div>
-          <button type="submit" class="btn-solid w-full py-3.5 text-sm font-medium rounded-sm mt-2">
-            Request Appointment
-          </button>
-        </form>
-      </div>
-      <div class="pt-6 mt-8 border-t text-xs" style="border-color:#E2E8E6;color:#536361;">
-        Prefer to call directly? <a href="tel:3054566001" class="underline" style="color:#111B1A;">(305) 456-6001</a>
-      </div>
+  
+  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
+    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
+      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
+      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#efa697;">Brickell Cosmetic Center-Aesthetics &amp; Dermatology</div>
+      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Reserve Your Treatment</h3>
+      <p class="text-xs text-slate-500 mb-6">Our Miami front desk will confirm your appointment shortly.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
+        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#efa697;color:#ffffff;">
+          Confirm Request
+        </button>
+      </form>
     </div>
   </div>
 
-  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW PILL (UNDERSTATED & PROFESSIONAL) -->
-  <div id="preview-pill" class="fixed bottom-4 right-4 z-40 max-w-sm bg-neutral-950 text-white px-4 py-3 rounded-sm shadow-xl border border-white/10 flex items-center gap-3.5 text-xs">
-    <div class="leading-snug">
-      <div class="font-medium text-white">Concept preview for Brickell Cosmetic Center-Aesthetics &amp; Dermatology</div>
-      <div class="text-neutral-400 text-[11px] mt-0.5">Crafted by Zai Ebad · Ready to launch on your domain</div>
+  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
+  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
+    <div class="leading-snug min-w-0">
+      <div class="font-semibold text-white truncate">Preview for Brickell Cosmetic Center-Aesthetics &amp; Dermatology</div>
+      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
     </div>
-    <a href="https://wa.me/923293246454?text=Hi%20Zai%2C%20I%20saw%20the%20website%20design%20preview%20for%20Brickell%20Cosmetic%20Center-Aesthetics%20%26%20Dermatology%20and%20would%20like%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank"
-       class="shrink-0 px-3 py-1.5 bg-white text-neutral-950 font-semibold rounded-sm hover:bg-neutral-200 transition">
+    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20Brickell%20Cosmetic%20Center-Aesthetics%20%26%20Dermatology%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
       Launch Site
     </a>
-    <button onclick="document.getElementById('preview-pill').remove()" aria-label="Dismiss"
-            class="text-neutral-400 hover:text-white text-sm leading-none px-1">×</button>
+    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
   </div>
 
   <script>
-    function openDrawer(serviceName) {
-      const d = document.getElementById('booking-drawer');
-      const inp = document.getElementById('drawer-service');
+    function openBookingModal(serviceName) {
+      const m = document.getElementById('booking-modal');
+      const inp = document.getElementById('modal-service-input');
       if (inp && serviceName) inp.value = serviceName;
-      d.classList.remove('hidden');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
       document.body.style.overflow = 'hidden';
     }
-    function closeDrawer() {
-      document.getElementById('booking-drawer').classList.add('hidden');
+    function closeBookingModal() {
+      const m = document.getElementById('booking-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
       document.body.style.overflow = '';
     }
-    function handleEnquiry(e) {
+    function submitPreviewForm(e) {
       e.preventDefault();
-      closeDrawer();
-      const box = document.createElement('div');
-      box.className = 'fixed top-5 right-5 z-50 bg-neutral-950 text-white px-5 py-4 rounded-sm shadow-2xl max-w-sm text-xs leading-relaxed border border-white/10';
-      box.innerHTML = '<div class="font-semibold mb-1">Interactive Preview</div><div class="text-neutral-300">When launched on Brickell Cosmetic Center-Aesthetics & Dermatology\'s domain, enquiries go directly to your email & phone. Tap <strong>Launch Site</strong> below to make it yours.</div>';
-      document.body.appendChild(box);
-      setTimeout(() => box.remove(), 5500);
+      closeBookingModal();
+      const t = document.createElement('div');
+      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
+      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on Brickell Cosmetic Center-Aesthetics & Dermatology\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 5500);
     }
+    // Smooth Scroll-Reveal Observer
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          revObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
   </script>
+
 </body>
 </html>

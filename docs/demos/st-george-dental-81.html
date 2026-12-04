@@ -3,449 +3,371 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>St George Dental — Dentist in Toronto</title>
+  <title>St George Dental — Modern Dental Care in Toronto</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body {
-      font-family: 'Inter', system-ui, sans-serif;
-      background-color: #F8F9F8;
-      color: #111B1A;
-      -webkit-font-smoothing: antialiased;
+    body { font-family: 'Poppins', sans-serif; color: #4A4A68; background: #ffffff; }
+    .dent-hero-bg {
+      background: radial-gradient(circle at 20% 20%, #FFF4F8 0%, #FFE4EE 100%);
+      background-image:
+        linear-gradient(to right, rgba(48,38,109,0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(48,38,109,0.04) 1px, transparent 1px),
+        radial-gradient(circle at 20% 20%, #FFF4F8 0%, #FFE4EE 100%);
+      background-size: 36px 36px, 36px 36px, 100% 100%;
     }
-    .font-display { font-family: 'Newsreader', Georgia, serif; }
-    .btn-solid {
-      background-color: #134E4A;
-      color: #FFFFFF;
-      transition: opacity 0.18s ease;
+    .dent-hex-bg {
+      background-color: #30266D;
+      background-image: radial-gradient(rgba(249,102,157,0.16) 1px, transparent 1px);
+      background-size: 22px 22px;
     }
-    .btn-solid:hover { opacity: 0.86; }
-    .btn-outline {
-      border: 1px solid #111B1A28;
-      color: #111B1A;
-      transition: background-color 0.18s ease;
+    /* ClinicMaster 500ms Notched Service Card Flip */
+    .dent-card { transition: all 0.5s ease; }
+    .dent-card:hover { background: #30266D; transform: translateY(-6px); box-shadow: 0 22px 44px rgba(48,38,109,0.22); }
+    .dent-card:hover .dent-notch { background: rgba(255,255,255,0.08); }
+    .dent-card:hover .dent-icon-box { background: #F9669D; color: #ffffff; }
+    .dent-card:hover .dent-title { color: #ffffff; }
+    .dent-card:hover .dent-desc { color: rgba(255,255,255,0.8); }
+    .dent-card:hover .dent-link { color: #F9E31A; }
+    .dent-btn-pink {
+      background: #F9669D; color: #ffffff; border-radius: 15px; transition: all 0.5s ease;
     }
-    .btn-outline:hover { background-color: #111B1A0A; }
+    .dent-btn-pink:hover { background: #D84E82; transform: translateY(-2px); box-shadow: 0 12px 26px rgba(249,102,157,0.35); }
+    .dent-btn-indigo {
+      background: #30266D; color: #ffffff; border-radius: 15px; transition: all 0.5s ease;
+    }
+    .dent-btn-indigo:hover { background: #101542; }
+    .reveal { opacity: 0; transform: translateY(26px); transition: all 0.7s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
-<body>
+<body class="antialiased">
 
-  <!-- MINIMAL ARCHITECTURAL HEADER -->
-  <header class="sticky top-0 z-40 backdrop-blur-md border-b" style="background:#F8F9F8EB;border-color:#E2E8E6;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
-      <a href="#" class="font-display text-xl sm:text-[22px] font-semibold tracking-tight truncate" style="color:#111B1A;">
-        St George Dental
-      </a>
-
-      <nav class="hidden md:flex items-center gap-8" style="color:#111B1A;">
-        <a href="#services" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Treatments</a><a href="#about" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Our Practice</a><a href="#reviews" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Patients</a><a href="#contact" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Appointments</a>
-      </nav>
-
-      <div class="flex items-center gap-4 shrink-0">
-        <a href="tel:14165516565" class="hidden lg:inline-flex items-center gap-1.5 text-[13px] font-medium hover:opacity-65 transition" style="color:#536361;">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span>+1 416-551-6565</span>
+  <!-- CRISP WHITE UTILITY TOPBAR -->
+  <div class="bg-white border-b border-[#FFF1F6] text-xs text-[#4A4A68]">
+    <div class="max-w-7xl mx-auto px-5 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="tel:14165516565" class="inline-flex items-center gap-1.5 font-medium hover:text-[#F9669D] transition">
+          <span class="text-[#F9669D]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span> +1 416-551-6565
         </a>
-        <button onclick="openDrawer('')" class="btn-solid px-4 py-2 text-[13px] font-medium rounded-sm">
-          Book Appointment
-        </button>
+        <span class="inline-flex items-center gap-1.5">
+          <span class="text-[#F9669D]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> 183 College St, Toronto, ON M5T 1P7, Canada
+        </span>
       </div>
-    </div>
-  </header>
-
-  <!-- ASYMMETRIC EDITORIAL HERO -->
-  <section class="max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-16 sm:pt-20 sm:pb-24">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-
-      <!-- Left Column: Restraint & Strong Typography -->
-      <div class="lg:col-span-6">
-        <div class="flex items-center gap-2.5 text-[12px] font-medium uppercase tracking-[0.14em] mb-5" style="color:#536361;">
-          <span>Dentist</span>
-          <span>·</span>
-          <span>Toronto</span>
-        </div>
-
-        <h1 class="font-display text-4xl sm:text-5xl lg:text-[56px] font-medium leading-[1.06] tracking-[-0.025em]" style="color:#111B1A;">
-          Calm, attentive care tailored to every patient in Toronto.
-        </h1>
-
-        <p class="mt-6 text-[15px] sm:text-base leading-relaxed max-w-lg" style="color:#536361;">
-          At St George Dental, modern clinical expertise meets an unhurried, reassuring experience — welcoming new patients with clear, personalized treatment plans.
-        </p>
-
-        <div class="mt-9 flex flex-wrap items-center gap-3.5">
-          <button onclick="openDrawer('')" class="btn-solid px-6 py-3.5 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-            <span>Book Appointment</span>
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-          </button>
-          <a href="#services" class="btn-outline px-6 py-3.5 text-sm font-medium rounded-sm">
-            Our Treatments
-          </a>
-        </div>
-
-        <!-- Grounded Google Social Proof -->
-        <div class="mt-10 pt-6 border-t flex items-center gap-4" style="border-color:#E2E8E6;">
-          <span class="inline-flex items-center gap-0.5" style="color:#0F766E;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
-          <div class="text-[13px]" style="color:#536361;">
-            <strong style="color:#111B1A;">4.8 out of 5</strong> · Based on 1393+ verified Google reviews
-          </div>
-        </div>
-      </div>
-
-      <!-- Right Column: Cleanly Framed Photography -->
-      <div class="lg:col-span-6">
-        <div class="relative overflow-hidden rounded-sm bg-neutral-200 aspect-[4/3] sm:aspect-[5/4]">
-          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=85" alt="St George Dental in Toronto"
-               class="w-full h-full object-cover" />
-        </div>
-        <div class="mt-3 flex items-center justify-between text-[12px]" style="color:#536361;">
-          <span>St George Dental — Toronto</span>
-          <span>Mon – Sat · 8:30 AM – 6:00 PM</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ARCHITECTURAL INFO BAR -->
-  <section class="border-y" style="border-color:#E2E8E6;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x" style="border-color:#E2E8E6;">
-      <div class="py-6 md:pr-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#536361;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#536361;">Location</div>
-          <div class="text-sm font-medium" style="color:#111B1A;">183 College St, Toronto, ON M5T 1P7, Canada</div>
-        </div>
-      </div>
-      <div class="py-6 md:px-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#536361;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#536361;">Opening Hours</div>
-          <div class="text-sm font-medium" style="color:#111B1A;">Mon – Sat · 8:30 AM – 6:00 PM</div>
-        </div>
-      </div>
-      <div class="py-6 md:pl-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#536361;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#536361;">Direct Telephone</div>
-          <a href="tel:14165516565" class="text-sm font-medium underline underline-offset-4 hover:opacity-65 transition" style="color:#111B1A;">+1 416-551-6565</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EDITORIAL SERVICES LIST -->
-  <section id="services" class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-      <div class="lg:col-span-4 lg:sticky lg:top-24 self-start">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#536361;">
-          CLINICAL CARE
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#111B1A;">
-          Evidence-based treatments in a calm setting
-        </h2>
-        <p class="mt-4 text-[14px] leading-relaxed" style="color:#536361;">
-          We take the time to listen carefully, explain every option clearly, and deliver gentle care using modern diagnostics.
-        </p>
-        <button onclick="openDrawer('')" class="mt-7 btn-solid px-5 py-3 text-[13px] font-medium rounded-sm inline-flex items-center gap-2">
-          <span>Book Appointment</span>
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-        </button>
-      </div>
-
-      <div class="lg:col-span-8 border-b" style="border-color:#E2E8E6;">
-        
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E2E8E6;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#536361;">01</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#111B1A;">
-                    Comprehensive New Patient Exam
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#536361;">
-                    Unrushed clinical evaluation, digital imaging, and a clear, tailored preventive roadmap.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#E9F2F0;color:#111B1A;">
-                  New Patients
-                </span>
-                <button onclick="openDrawer('Comprehensive New Patient Exam')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#111B1A;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E2E8E6;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#536361;">02</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#111B1A;">
-                    Restorative &amp; Specialized Care
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#536361;">
-                    Precision treatments focused on lasting comfort, function, and long-term health.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#E9F2F0;color:#111B1A;">
-                  Experienced Team
-                </span>
-                <button onclick="openDrawer('Restorative &amp; Specialized Care')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#111B1A;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E2E8E6;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#536361;">03</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#111B1A;">
-                    Cosmetic &amp; Aesthetic Treatments
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#536361;">
-                    Subtle, natural-looking enhancements tailored to your personal goals.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#E9F2F0;color:#111B1A;">
-                  Consultations
-                </span>
-                <button onclick="openDrawer('Cosmetic &amp; Aesthetic Treatments')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#111B1A;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E2E8E6;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#536361;">04</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Newsreader', Georgia, serif;color:#111B1A;">
-                    Same-Week Urgent Care
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#536361;">
-                    Dedicated daily slots reserved for urgent discomfort so you are never left waiting.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#E9F2F0;color:#111B1A;">
-                  Priority Slots
-                </span>
-                <button onclick="openDrawer('Same-Week Urgent Care')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#111B1A;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT & DETAIL PHOTOGRAPHY -->
-  <section id="about" class="border-t" style="border-color:#E2E8E6;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      <div class="lg:col-span-6 order-2 lg:order-1">
-        <div class="overflow-hidden rounded-sm bg-neutral-200 aspect-[16/11]">
-          <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1100&q=80" alt="Inside St George Dental" loading="lazy" class="w-full h-full object-cover" />
-        </div>
-      </div>
-      <div class="lg:col-span-6 order-1 lg:order-2">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#536361;">
-          PATIENT PHILOSOPHY
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#111B1A;">
-          Healthcare that feels respectful, clear, and calm.
-        </h2>
-        <p class="mt-5 text-[15px] leading-relaxed" style="color:#536361;">
-          Our team at St George Dental believes great care begins with trust. From the moment you walk in, everything is designed around your comfort and clarity.
-        </p>
-        <ul class="mt-7 space-y-3.5 pt-6 border-t" style="border-color:#E2E8E6;">
-          
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#111B1A;">
-              <span class="mt-0.5" style="color:#0F766E;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Gentle, transparent care with zero rushed appointments</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#111B1A;">
-              <span class="mt-0.5" style="color:#0F766E;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Modern clinical technology &amp; strict sterilisation standards</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#111B1A;">
-              <span class="mt-0.5" style="color:#0F766E;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Flexible scheduling for busy professionals &amp; families in Toronto</span>
-            </li>
-            
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- VERIFIED CUSTOMER TESTIMONIAL -->
-  <section id="reviews" class="max-w-4xl mx-auto px-5 sm:px-8 py-20 sm:py-28 text-center">
-    <div class="flex justify-center mb-6"><span class="inline-flex items-center gap-0.5" style="color:#0F766E;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-    <blockquote class="font-display text-2xl sm:text-[34px] font-normal leading-[1.32] tracking-tight" style="color:#111B1A;">
-      “Had a great experience here for my cleaning and filling! The staff was super responsive and got me booked in very quickly. From the front desk to the dental chair, everyone was professional and made sure I felt comfortable with discomfort.”
-    </blockquote>
-    <div class="mt-6 text-[13px] font-medium" style="color:#536361;">
-      Verified Google Review · 4.8★ Average (1393+ Reviews in Toronto)
-    </div>
-  </section>
-
-  <!-- CONTACT & DIRECT BOOKING SECTION -->
-  <section id="contact" class="border-t" style="border-color:#E2E8E6;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-      <div class="lg:col-span-5">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#536361;">
-          GET IN TOUCH
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#111B1A;">
-          Visit St George Dental or book online in seconds.
-        </h2>
-        <div class="mt-7 space-y-4 text-sm" style="color:#536361;">
-          <p class="flex items-start gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span>183 College St, Toronto, ON M5T 1P7, Canada</span></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:14165516565" class="underline underline-offset-4" style="color:#111B1A;">+1 416-551-6565</a></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span>Mon – Sat · 8:30 AM – 6:00 PM</span></p>
-        </div>
-      </div>
-
-      <div class="lg:col-span-7 p-7 sm:p-9 border rounded-sm" style="background:#F8F9F8;border-color:#E2E8E6;">
-        <h3 class="font-display text-2xl font-medium mb-1" style="color:#111B1A;">Request an Appointment</h3>
-        <p class="text-[13px] mb-6" style="color:#536361;">Choose your preferred day — our reception team will confirm your visit promptly.</p>
-        <form onsubmit="handleEnquiry(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <input type="text" required placeholder="Full Name"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E2E8E6;" />
-          <input type="tel" required placeholder="Phone Number"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E2E8E6;" />
-          <input type="text" placeholder="Reason for Visit (e.g. Check-up, Consultation, Urgent)"
-                 class="sm:col-span-2 px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E2E8E6;" />
-          <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-4 pt-2">
-            <span class="text-[12px]" style="color:#536361;">We typically reply within 15 minutes during business hours.</span>
-            <button type="submit" class="btn-solid px-6 py-3 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-              <span>Request Appointment</span>
-              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-            </button>
-          </div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- CLEAN PROFESSIONAL FOOTER -->
-  <footer class="border-t" style="border-color:#E2E8E6;background:#F8F9F8;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[13px]" style="color:#536361;">
-      <div>
-        <span class="font-display font-semibold text-base mr-3" style="color:#111B1A;">St George Dental</span>
-        <span>Toronto</span>
-      </div>
-      <div>© 2026 St George Dental. All rights reserved.</div>
-    </div>
-  </footer>
-
-  <!-- SLIDE-OVER BOOKING DRAWER -->
-  <div id="booking-drawer" class="fixed inset-0 z-50 hidden">
-    <div onclick="closeDrawer()" class="absolute inset-0 bg-black/35 backdrop-blur-[2px]"></div>
-    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl p-7 sm:p-9 flex flex-col justify-between overflow-y-auto">
-      <div>
-        <div class="flex items-center justify-between pb-5 border-b" style="border-color:#E2E8E6;">
-          <span class="text-xs font-semibold uppercase tracking-[0.14em]" style="color:#536361;">St George Dental</span>
-          <button onclick="closeDrawer()" class="text-sm font-medium px-2.5 py-1 hover:bg-neutral-100 rounded-sm">Close</button>
-        </div>
-        <h3 class="font-display text-3xl font-medium mt-6 mb-2" style="color:#111B1A;">Request an Appointment</h3>
-        <p class="text-[13px] mb-7" style="color:#536361;">Choose your preferred day — our reception team will confirm your visit promptly.</p>
-
-        <form onsubmit="handleEnquiry(event)" class="space-y-4">
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#111B1A;">Selected Service</label>
-            <input id="drawer-service" type="text" placeholder="Comprehensive New Patient Exam"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E2E8E6;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#111B1A;">Your Name</label>
-            <input type="text" required placeholder="Alex Morgan"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E2E8E6;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#111B1A;">Phone Number</label>
-            <input type="tel" required placeholder="+1 416-551-6565"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E2E8E6;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#111B1A;">Reason for Visit (e.g. Check-up, Consultation, Urgent)</label>
-            <input type="text" placeholder="Optional details or preferred day"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E2E8E6;" />
-          </div>
-          <button type="submit" class="btn-solid w-full py-3.5 text-sm font-medium rounded-sm mt-2">
-            Request Appointment
-          </button>
-        </form>
-      </div>
-      <div class="pt-6 mt-8 border-t text-xs" style="border-color:#E2E8E6;color:#536361;">
-        Prefer to call directly? <a href="tel:14165516565" class="underline" style="color:#111B1A;">+1 416-551-6565</a>
+      <div class="inline-flex items-center gap-2 font-medium text-[#30266D]">
+        <span class="inline-flex items-center gap-0.5 text-[#FFC107]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span> <span>(4.8) 1393+ Google Reviews</span>
       </div>
     </div>
   </div>
 
-  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW PILL (UNDERSTATED & PROFESSIONAL) -->
-  <div id="preview-pill" class="fixed bottom-4 right-4 z-40 max-w-sm bg-neutral-950 text-white px-4 py-3 rounded-sm shadow-xl border border-white/10 flex items-center gap-3.5 text-xs">
-    <div class="leading-snug">
-      <div class="font-medium text-white">Concept preview for St George Dental</div>
-      <div class="text-neutral-400 text-[11px] mt-0.5">Crafted by Zai Ebad · Ready to launch on your domain</div>
+  <!-- STICKY FLOATING ROUNDED #30266D PILL NAV -->
+  <div class="sticky top-2 z-40 max-w-7xl mx-auto px-4 sm:px-6 mt-2">
+    <header class="bg-[#30266D] text-white rounded-[18px] px-5 sm:px-7 h-[74px] flex items-center justify-between shadow-xl shadow-[#30266D]/20">
+      <a href="#" class="text-base sm:text-lg"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="11" fill="#F9669D"/><path d="M14 13c0-2.5 2-4 4-3.5 1.3.3 2 .8 2 .8s.7-.5 2-.8c2-.5 4 1 4 3.5 0 4-1.5 7-2 11-.3 2.5-1.5 3.5-2.5 3.5-.8 0-1.2-1.5-1.5-3.5-.3 2-.7 3.5-1.5 3.5-1 0-2.2-1-2.5-3.5-.5-4-2-7-2-11z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="29" cy="11" r="3" fill="#F9E31A"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">St George Dental</span></span></a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium">
+        <a href="#" class="text-[#F9669D]">Home</a>
+        <a href="#about" class="hover:text-[#F9669D] transition-colors duration-300">About</a>
+        <a href="#services" class="hover:text-[#F9669D] transition-colors duration-300">Services</a>
+        <a href="#smile-compare" class="hover:text-[#F9669D] transition-colors duration-300">Results</a>
+        <a href="#pricing" class="hover:text-[#F9669D] transition-colors duration-300">Plans</a>
+      </nav>
+
+      <button onclick="openBookingModal('Dental Appointment')" class="dent-btn-pink px-6 py-3 text-sm font-semibold">
+        Appointment
+      </button>
+    </header>
+  </div>
+
+  <!-- BLUSH GRID ASYMMETRIC SPLIT HERO + FLOATING DOCTOR SELECTOR -->
+  <section class="dent-hero-bg relative pt-10 pb-24 -mt-10 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6">
+        <h1 class="text-4xl sm:text-6xl lg:text-[66px] font-bold text-[#30266D] leading-[1.12] tracking-tight">
+          Get Beautiful Straight
+          <span class="relative inline-block">
+            Smile
+            <svg class="absolute -bottom-2 left-0 w-full" height="12" viewBox="0 0 180 12" fill="none"><path d="M4 9C55 2 125 2 176 9" stroke="#F9669D" stroke-width="4" stroke-linecap="round"/></svg>
+          </span>
+          Quickly.
+        </h1>
+
+        <p class="mt-6 pl-4 border-l-4 border-[#30266D] text-base text-[#4A4A68] max-w-lg leading-relaxed">
+          At St George Dental in Toronto, gentle digital dentistry meets calm, transparent care for the whole family.
+        </p>
+
+        <!-- White Pill Doctor Card + Detached Pink Arrow Button -->
+        <div class="mt-7 flex flex-wrap items-center gap-3">
+          <div class="bg-white rounded-full px-5 py-3 shadow-md border border-[#F9669D]/15 inline-flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-[#FFF1F6] text-[#F9669D] font-bold text-xs flex items-center justify-center">MD</span>
+            <div class="text-xs leading-tight">
+              <div class="font-bold text-[#30266D]">New Patients Welcome</div>
+              <div class="text-[#6C6B80]">Same-week checkups &amp; emergency slots</div>
+            </div>
+          </div>
+          <button onclick="openBookingModal('New Patient Checkup')" class="w-12 h-12 rounded-full bg-[#F9669D] hover:bg-[#30266D] text-white flex items-center justify-center shadow-lg transition-all duration-500">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </button>
+        </div>
+
+        <div class="mt-6 flex items-center gap-3 text-sm font-medium text-[#30266D]">
+          <span class="inline-flex items-center gap-0.5 text-[#FFC107]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+          <span>(4.8) <strong>1393+</strong> verified ratings on Google</span>
+        </div>
+      </div>
+
+      <!-- Right Hero Visual + Floating White Available Care Selector Card -->
+      <div class="lg:col-span-6 relative">
+        <div class="relative rounded-[28px] overflow-hidden shadow-2xl border-4 border-white aspect-[4/3.6]">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1000&q=85" alt="St George Dental Dental Care" class="w-full h-full object-cover" />
+        </div>
+
+        <!-- Floating Available Visit Selector Widget -->
+        <div class="sm:absolute sm:-bottom-6 sm:-left-6 mt-5 sm:mt-0 bg-white rounded-[20px] p-5 shadow-2xl border border-[#F9669D]/15 max-w-xs w-full">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#F9669D] mb-3">Quick Booking · Toronto</div>
+          <div class="space-y-2 text-xs font-medium text-[#30266D] mb-4">
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-[#FFF1F6] cursor-pointer">
+              <span class="inline-flex items-center gap-2"><input type="radio" name="dent_v" checked class="accent-[#F9669D]" /> New Patient Exam</span>
+              <span class="text-[#F9669D] font-bold">Open</span>
+            </label>
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 cursor-pointer">
+              <span class="inline-flex items-center gap-2"><input type="radio" name="dent_v" class="accent-[#F9669D]" /> Cosmetic Whitening</span>
+              <span class="text-[#30266D] font-bold">Today</span>
+            </label>
+          </div>
+          <button onclick="openBookingModal('Selected Dental Visit')" class="dent-btn-indigo w-full py-3 text-xs font-semibold">
+            Book Appointment
+          </button>
+        </div>
+      </div>
     </div>
-    <a href="https://wa.me/923293246454?text=Hi%20Zai%2C%20I%20saw%20the%20website%20design%20preview%20for%20St%20George%20Dental%20and%20would%20like%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank"
-       class="shrink-0 px-3 py-1.5 bg-white text-neutral-950 font-semibold rounded-sm hover:bg-neutral-200 transition">
+    <!-- Signature Sweeping Pink Wave Divider -->
+    <svg class="absolute bottom-0 left-0 w-full text-white" viewBox="0 0 1440 56" fill="none" preserveAspectRatio="none" style="height:46px;">
+      <path d="M0,20 C420,64 1020,-12 1440,34 L1440,56 L0,56 Z" fill="currentColor"/>
+      <path d="M0,20 C420,64 1020,-12 1440,34" stroke="#F9669D" stroke-width="3" fill="none"/>
+    </svg>
+  </section>
+
+  <!-- ABOUT + 3 STAT COUNTERS -->
+  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+    <div class="lg:col-span-5">
+      <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1000&q=85" alt="Modern suite at St George Dental" class="w-full rounded-[24px] shadow-xl aspect-[4/3.5] object-cover" />
+    </div>
+    <div class="lg:col-span-7">
+      <div class="text-xs font-bold uppercase tracking-[0.18em] text-[#F9669D] mb-2">ABOUT St George Dental</div>
+      <h2 class="text-3xl sm:text-5xl font-bold text-[#30266D] leading-tight">We Care About Your Dental Health</h2>
+      <p class="mt-4 text-sm sm:text-base leading-relaxed">
+        From routine cleanings to complete smile transformations, our team in Toronto combines painless modern equipment with clear, unhurried communication.
+      </p>
+      <div class="mt-7 grid grid-cols-3 gap-5 pt-6 border-t border-[#FFF1F6]">
+        <div><div class="text-3xl sm:text-4xl font-bold text-[#30266D]">1393<span class="text-[#F9669D]">+</span></div><div class="text-xs text-[#6C6B80]">Happy Smiles</div></div>
+        <div><div class="text-3xl sm:text-4xl font-bold text-[#30266D]">4.8<span class="text-[#F9669D]">★</span></div><div class="text-xs text-[#6C6B80]">Google Score</div></div>
+        <div><div class="text-3xl sm:text-4xl font-bold text-[#30266D]">100<span class="text-[#F9669D]">%</span></div><div class="text-xs text-[#6C6B80]">Digital Scans</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 NOTCHED HOVER-FLIP SERVICE CARDS -->
+  <section id="services" class="bg-[#FFF1F6] py-24 reveal">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <div class="text-xs font-bold uppercase tracking-[0.18em] text-[#F9669D] mb-2">OUR SERVICES</div>
+        <h2 class="text-3xl sm:text-5xl font-bold text-[#30266D]">The Best Quality Service You Can Get</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <article onclick="openBookingModal('Cosmetic Whitening')" class="dent-card group cursor-pointer relative bg-white rounded-[20px] p-7 border border-[#F9669D]/15 shadow-sm overflow-hidden">
+          <div class="dent-notch absolute top-0 right-0 w-16 h-16 rounded-bl-[22px] bg-[#FFF1F6] flex items-center justify-center transition-all duration-500">
+            <span class="dent-icon-box w-11 h-11 rounded-[12px] bg-white text-[#30266D] shadow-sm flex items-center justify-center font-bold text-sm transition-all duration-500">
+              01
+            </span>
+          </div>
+          <div class="pr-14 pt-2">
+            <h3 class="dent-title text-xl font-semibold text-[#30266D] mb-3 transition-colors duration-500">Cosmetic Whitening</h3>
+            <p class="dent-desc text-sm text-[#4A4A68] leading-relaxed mb-6 transition-colors duration-500">In-office LED enamel brightening lifting years of stains safely in a single comfortable visit.</p>
+            <span class="dent-link inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#F9669D] transition-colors duration-500">
+              Book Consultation <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </span>
+          </div>
+        </article>
+        
+        <article onclick="openBookingModal('Clear Aligners')" class="dent-card group cursor-pointer relative bg-white rounded-[20px] p-7 border border-[#F9669D]/15 shadow-sm overflow-hidden">
+          <div class="dent-notch absolute top-0 right-0 w-16 h-16 rounded-bl-[22px] bg-[#FFF1F6] flex items-center justify-center transition-all duration-500">
+            <span class="dent-icon-box w-11 h-11 rounded-[12px] bg-white text-[#30266D] shadow-sm flex items-center justify-center font-bold text-sm transition-all duration-500">
+              02
+            </span>
+          </div>
+          <div class="pr-14 pt-2">
+            <h3 class="dent-title text-xl font-semibold text-[#30266D] mb-3 transition-colors duration-500">Clear Aligners</h3>
+            <p class="dent-desc text-sm text-[#4A4A68] leading-relaxed mb-6 transition-colors duration-500">Virtually invisible orthodontic trays mapped with 3D digital scans — zero metal brackets.</p>
+            <span class="dent-link inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#F9669D] transition-colors duration-500">
+              Book Consultation <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </span>
+          </div>
+        </article>
+        
+        <article onclick="openBookingModal('Dental Implants')" class="dent-card group cursor-pointer relative bg-white rounded-[20px] p-7 border border-[#F9669D]/15 shadow-sm overflow-hidden">
+          <div class="dent-notch absolute top-0 right-0 w-16 h-16 rounded-bl-[22px] bg-[#FFF1F6] flex items-center justify-center transition-all duration-500">
+            <span class="dent-icon-box w-11 h-11 rounded-[12px] bg-white text-[#30266D] shadow-sm flex items-center justify-center font-bold text-sm transition-all duration-500">
+              03
+            </span>
+          </div>
+          <div class="pr-14 pt-2">
+            <h3 class="dent-title text-xl font-semibold text-[#30266D] mb-3 transition-colors duration-500">Dental Implants</h3>
+            <p class="dent-desc text-sm text-[#4A4A68] leading-relaxed mb-6 transition-colors duration-500">Biocompatible titanium restorations engineered to look, feel, and function like natural teeth.</p>
+            <span class="dent-link inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#F9669D] transition-colors duration-500">
+              Book Consultation <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </span>
+          </div>
+        </article>
+        
+        <article onclick="openBookingModal('Preventive Hygiene')" class="dent-card group cursor-pointer relative bg-white rounded-[20px] p-7 border border-[#F9669D]/15 shadow-sm overflow-hidden">
+          <div class="dent-notch absolute top-0 right-0 w-16 h-16 rounded-bl-[22px] bg-[#FFF1F6] flex items-center justify-center transition-all duration-500">
+            <span class="dent-icon-box w-11 h-11 rounded-[12px] bg-white text-[#30266D] shadow-sm flex items-center justify-center font-bold text-sm transition-all duration-500">
+              04
+            </span>
+          </div>
+          <div class="pr-14 pt-2">
+            <h3 class="dent-title text-xl font-semibold text-[#30266D] mb-3 transition-colors duration-500">Preventive Hygiene</h3>
+            <p class="dent-desc text-sm text-[#4A4A68] leading-relaxed mb-6 transition-colors duration-500">Gentle ultrasonic cleanings, digital low-radiation X-rays, and personalized gum wellness plans.</p>
+            <span class="dent-link inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#F9669D] transition-colors duration-500">
+              Book Consultation <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </span>
+          </div>
+        </article>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE BEFORE / AFTER SMILE DRAG SLIDER -->
+  <section id="smile-compare" class="max-w-5xl mx-auto px-5 sm:px-8 py-24 reveal">
+    <div class="text-center max-w-xl mx-auto mb-10">
+      <div class="text-xs font-bold uppercase tracking-[0.18em] text-[#F9669D] mb-2">REAL TRANSFORMATIONS</div>
+      <h2 class="text-3xl sm:text-4xl font-bold text-[#30266D]">Drag to Compare Care Results</h2>
+    </div>
+    <div class="relative rounded-[24px] overflow-hidden shadow-2xl border-4 border-[#FFF1F6] aspect-[16/9] select-none">
+      <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1100&q=85" alt="After Treatment" class="absolute inset-0 w-full h-full object-cover" />
+      <div id="ba-overlay" class="absolute inset-0 overflow-hidden" style="width:50%;">
+        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1100&q=85" alt="Before Treatment" class="w-full h-full object-cover max-w-none" style="width:100vw;max-width:960px;filter:sepia(0.18) brightness(0.95);" />
+      </div>
+      <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#30266D]/85 text-white text-xs font-semibold">Before</span>
+      <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#F9669D] text-white text-xs font-semibold">After Care</span>
+      <input type="range" min="10" max="90" value="50" aria-label="Before and after slider"
+             oninput="document.getElementById('ba-overlay').style.width = this.value + '%'"
+             class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-20" />
+    </div>
+  </section>
+
+  <!-- DARK #30266D INLINE APPOINTMENT BANNER WITH #F9E31A HIGHLIGHT -->
+  <section id="pricing" class="dent-hex-bg text-white py-20 reveal">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6">
+        <div class="text-xs font-bold uppercase tracking-[0.2em] text-[#F9669D] mb-3">BOOK ONLINE 24/7</div>
+        <h2 class="text-3xl sm:text-5xl font-bold leading-tight">
+          Make An <span class="text-[#F9E31A]">Appointment</span> Today
+        </h2>
+        <p class="mt-4 text-sm text-white/75 leading-relaxed">
+          “Had a great experience here for my cleaning and filling! The staff was super responsive and got me booked in very quickly. From the front desk to the dental chair, everyone was professional and made sure I felt comfortable with discomfort.” — Verified Toronto Patient (4.8★)
+        </p>
+      </div>
+      <div class="lg:col-span-6 bg-white/10 backdrop-blur-md p-7 rounded-[20px] border border-white/15">
+        <form onsubmit="submitPreviewForm(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <input type="text" required placeholder="Patient Name" class="px-4 py-3 rounded-[12px] bg-white text-[#30266D] text-sm" />
+          <input type="tel" required placeholder="Phone Number" class="px-4 py-3 rounded-[12px] bg-white text-[#30266D] text-sm" />
+          <select class="px-4 py-3 rounded-[12px] bg-white text-[#30266D] text-sm">
+            <option>Routine Checkup &amp; Cleaning</option>
+            <option>Teeth Whitening</option>
+            <option>Clear Aligners / Orthodontics</option>
+            <option>Urgent Dental Pain</option>
+          </select>
+          <input type="date" class="px-4 py-3 rounded-[12px] bg-white text-[#30266D] text-sm" />
+          <button type="submit" class="dent-btn-pink sm:col-span-2 py-3.5 text-sm font-semibold">Confirm Appointment</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- DARK INDIGO FOOTER -->
+  <footer class="bg-[#231B54] text-white/75 py-12">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <div class="mb-2"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="11" fill="#F9669D"/><path d="M14 13c0-2.5 2-4 4-3.5 1.3.3 2 .8 2 .8s.7-.5 2-.8c2-.5 4 1 4 3.5 0 4-1.5 7-2 11-.3 2.5-1.5 3.5-2.5 3.5-.8 0-1.2-1.5-1.5-3.5-.3 2-.7 3.5-1.5 3.5-1 0-2.2-1-2.5-3.5-.5-4-2-7-2-11z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="29" cy="11" r="3" fill="#F9E31A"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">St George Dental</span></span></div>
+        <div class="text-xs">183 College St, Toronto, ON M5T 1P7, Canada · +1 416-551-6565</div>
+      </div>
+      <div class="text-xs">© 2026 St George Dental. Gentle Modern Dentistry.</div>
+    </div>
+  </footer>
+  
+  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
+    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
+      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
+      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#F9669D;">St George Dental</div>
+      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Book Your Dental Visit</h3>
+      <p class="text-xs text-slate-500 mb-6">Our Toronto clinic coordinator will confirm your time shortly.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
+        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#F9669D;color:#ffffff;">
+          Confirm Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
+  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
+    <div class="leading-snug min-w-0">
+      <div class="font-semibold text-white truncate">Preview for St George Dental</div>
+      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
+    </div>
+    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20St%20George%20Dental%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
       Launch Site
     </a>
-    <button onclick="document.getElementById('preview-pill').remove()" aria-label="Dismiss"
-            class="text-neutral-400 hover:text-white text-sm leading-none px-1">×</button>
+    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
   </div>
 
   <script>
-    function openDrawer(serviceName) {
-      const d = document.getElementById('booking-drawer');
-      const inp = document.getElementById('drawer-service');
+    function openBookingModal(serviceName) {
+      const m = document.getElementById('booking-modal');
+      const inp = document.getElementById('modal-service-input');
       if (inp && serviceName) inp.value = serviceName;
-      d.classList.remove('hidden');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
       document.body.style.overflow = 'hidden';
     }
-    function closeDrawer() {
-      document.getElementById('booking-drawer').classList.add('hidden');
+    function closeBookingModal() {
+      const m = document.getElementById('booking-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
       document.body.style.overflow = '';
     }
-    function handleEnquiry(e) {
+    function submitPreviewForm(e) {
       e.preventDefault();
-      closeDrawer();
-      const box = document.createElement('div');
-      box.className = 'fixed top-5 right-5 z-50 bg-neutral-950 text-white px-5 py-4 rounded-sm shadow-2xl max-w-sm text-xs leading-relaxed border border-white/10';
-      box.innerHTML = '<div class="font-semibold mb-1">Interactive Preview</div><div class="text-neutral-300">When launched on St George Dental\'s domain, enquiries go directly to your email & phone. Tap <strong>Launch Site</strong> below to make it yours.</div>';
-      document.body.appendChild(box);
-      setTimeout(() => box.remove(), 5500);
+      closeBookingModal();
+      const t = document.createElement('div');
+      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
+      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on St George Dental\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 5500);
     }
+    // Smooth Scroll-Reveal Observer
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          revObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
   </script>
+
 </body>
 </html>

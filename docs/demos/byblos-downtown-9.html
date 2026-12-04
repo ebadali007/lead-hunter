@@ -3,449 +3,318 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Byblos Downtown — Middle Eastern restaurant in Toronto</title>
+  <title>Byblos Downtown — Craft Dining &amp; Kitchen in Toronto</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body {
-      font-family: 'Inter', system-ui, sans-serif;
-      background-color: #FBF9F5;
-      color: #181512;
-      -webkit-font-smoothing: antialiased;
+    body { font-family: 'Bricolage Grotesque', sans-serif; color: #333333; background: #F4F1EA; }
+    .font-chakra { font-family: 'Chakra Petch', sans-serif; letter-spacing: -0.01em; }
+    /* TasteBud Signature Split-Pill CTA (.thm-btn) */
+    .tb-split-btn { display: inline-flex; align-items: center; gap: 6px; }
+    .tb-pill {
+      background: #BF9457; color: #ffffff; border-radius: 9999px; padding: 13px 26px;
+      font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
+      transition: all 500ms ease;
     }
-    .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
-    .btn-solid {
-      background-color: #181512;
-      color: #FBF9F5;
-      transition: opacity 0.18s ease;
+    .tb-orb {
+      width: 46px; height: 46px; border-radius: 9999px; background: #BF9457; color: #ffffff;
+      display: inline-flex; align-items: center; justify-content: center; transition: all 500ms ease;
     }
-    .btn-solid:hover { opacity: 0.86; }
-    .btn-outline {
-      border: 1px solid #18151228;
-      color: #181512;
-      transition: background-color 0.18s ease;
-    }
-    .btn-outline:hover { background-color: #1815120A; }
+    .tb-split-btn:hover .tb-pill, .tb-split-btn:hover .tb-orb { background: #000000; color: #ffffff; }
+    .tb-split-btn-dark:hover .tb-pill, .tb-split-btn-dark:hover .tb-orb { background: #ffffff; color: #000000; }
+    .tb-split-btn:hover .tb-orb { transform: rotate(45deg); }
+    .reveal { opacity: 0; transform: translateY(26px); transition: all 0.7s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
   </style>
 </head>
-<body>
+<body class="antialiased">
 
-  <!-- MINIMAL ARCHITECTURAL HEADER -->
-  <header class="sticky top-0 z-40 backdrop-blur-md border-b" style="background:#FBF9F5EB;border-color:#E7E1D8;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-6">
-      <a href="#" class="font-display text-xl sm:text-[22px] font-semibold tracking-tight truncate" style="color:#181512;">
-        Byblos Downtown
+  <!-- GOLD UTILITY TOPBAR -->
+  <div class="bg-[#BF9457] text-white text-xs">
+    <div class="max-w-7xl mx-auto px-5 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-5">
+        <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 11 Duncan St, Toronto, ON M5V 3M2, Canada</span>
+        <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +1 647-660-0909</span>
+      </div>
+      <span class="font-medium">Freshly Crafted Every Day in Toronto</span>
+    </div>
+  </div>
+
+  <!-- STICKY DIAGONAL BLACK / WHITE SPLIT HEADER -->
+  <header class="sticky top-0 z-40 bg-white shadow-sm">
+    <div class="flex items-center justify-between pr-4 sm:pr-10 h-20">
+      <a href="#" class="bg-black h-full pl-5 sm:pl-10 pr-10 sm:pr-14 flex items-center text-base sm:text-lg font-chakra" style="clip-path: polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%);">
+        <span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="#BF9457" stroke-width="1.5" fill="#000000"/><path d="M11 23h18M13 23a7 7 0 0 1 14 0M20 14v2M17 12h6" stroke="#BF9457" stroke-width="1.8" stroke-linecap="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Byblos Downtown</span></span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-8" style="color:#181512;">
-        <a href="#services" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Menu</a><a href="#about" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Story</a><a href="#reviews" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Reviews</a><a href="#contact" class="text-[13px] font-medium tracking-wide transition-opacity hover:opacity-60">Reservations</a>
+      <nav class="hidden lg:flex items-center gap-8 font-chakra text-sm font-bold uppercase tracking-wider text-black">
+        <a href="#" class="text-[#BF9457] border-b-2 border-[#BF9457] pb-0.5">Home</a>
+        <a href="#about" class="hover:text-[#BF9457] transition">Story</a>
+        <a href="#menu" class="hover:text-[#BF9457] transition">Menu</a>
+        <a href="#reviews" class="hover:text-[#BF9457] transition">Reviews</a>
       </nav>
 
-      <div class="flex items-center gap-4 shrink-0">
-        <a href="tel:16476600909" class="hidden lg:inline-flex items-center gap-1.5 text-[13px] font-medium hover:opacity-65 transition" style="color:#625B54;">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span>+1 647-660-0909</span>
-        </a>
-        <button onclick="openDrawer('')" class="btn-solid px-4 py-2 text-[13px] font-medium rounded-sm">
-          Reserve a Table
-        </button>
-      </div>
+      <button onclick="openBookingModal('Table Reservation')" class="tb-split-btn">
+        <span class="tb-pill">Reserve Table</span>
+        <span class="tb-orb hidden sm:inline-flex"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+      </button>
     </div>
   </header>
 
-  <!-- ASYMMETRIC EDITORIAL HERO -->
-  <section class="max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-16 sm:pt-20 sm:pb-24">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+  <!-- DARK CULINARY HERO -->
+  <section class="relative bg-black text-white min-h-[620px] flex items-center overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=85" alt="Byblos Downtown Signature Plate" class="absolute inset-0 w-full h-full object-cover opacity-50" />
+    <div class="absolute inset-0 bg-gradient-to-r from-black via-black/75 to-black/25"></div>
 
-      <!-- Left Column: Restraint & Strong Typography -->
-      <div class="lg:col-span-6">
-        <div class="flex items-center gap-2.5 text-[12px] font-medium uppercase tracking-[0.14em] mb-5" style="color:#625B54;">
-          <span>Middle Eastern restaurant</span>
-          <span>·</span>
-          <span>Toronto</span>
-        </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-10 py-24 w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-[#BF9457]/40 font-chakra text-xs font-bold uppercase tracking-[0.2em] text-[#BF9457] mb-5">
+          Toronto CULINARY FAVORITE
+        </span>
 
-        <h1 class="font-display text-4xl sm:text-5xl lg:text-[56px] font-medium leading-[1.06] tracking-[-0.025em]" style="color:#181512;">
-          Seasonal cooking &amp; warm hospitality in Toronto.
+        <h1 class="font-chakra text-4xl sm:text-6xl lg:text-[66px] font-bold leading-[1.08] uppercase">
+          Fresh Ingredients <span class="text-[#BF9457]">Perfectly Crafted</span> For You.
         </h1>
 
-        <p class="mt-6 text-[15px] sm:text-base leading-relaxed max-w-lg" style="color:#625B54;">
-          Byblos Downtown brings together vibrant flavours, thoughtfully sourced local produce, and an inviting dining room made for lingering over dinner.
+        <p class="mt-5 text-base text-[#cfcbc4] max-w-lg leading-relaxed">
+          Experience bold flavours, scratch-made plates, and effortless direct ordering &amp; table reservations at Byblos Downtown.
         </p>
 
-        <div class="mt-9 flex flex-wrap items-center gap-3.5">
-          <button onclick="openDrawer('')" class="btn-solid px-6 py-3.5 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-            <span>Reserve a Table</span>
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        <div class="mt-9 flex flex-wrap items-center gap-6">
+          <button onclick="openBookingModal('Direct Order / Reservation')" class="tb-split-btn tb-split-btn-dark">
+            <span class="tb-pill">Order Direct</span>
+            <span class="tb-orb"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
           </button>
-          <a href="#services" class="btn-outline px-6 py-3.5 text-sm font-medium rounded-sm">
-            Explore Menu
-          </a>
-        </div>
-
-        <!-- Grounded Google Social Proof -->
-        <div class="mt-10 pt-6 border-t flex items-center gap-4" style="border-color:#E7E1D8;">
-          <span class="inline-flex items-center gap-0.5" style="color:#9A4A24;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
-          <div class="text-[13px]" style="color:#625B54;">
-            <strong style="color:#181512;">4.5 out of 5</strong> · Based on 3872+ verified Google reviews
+          <div class="pl-6 border-l border-white/20">
+            <div class="font-chakra text-2xl font-bold text-[#BF9457]">4.5★</div>
+            <div class="text-xs text-white/75">3872+ Positive Reviews</div>
           </div>
         </div>
       </div>
 
-      <!-- Right Column: Cleanly Framed Photography -->
-      <div class="lg:col-span-6">
-        <div class="relative overflow-hidden rounded-sm bg-neutral-200 aspect-[4/3] sm:aspect-[5/4]">
-          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=85" alt="Byblos Downtown in Toronto"
-               class="w-full h-full object-cover" />
-        </div>
-        <div class="mt-3 flex items-center justify-between text-[12px]" style="color:#625B54;">
-          <span>Byblos Downtown — Toronto</span>
-          <span>Tue – Sun · 11:30 AM – 10:30 PM</span>
+      <div class="lg:col-span-5 hidden lg:flex justify-end">
+        <div class="relative w-[360px] h-[360px] rounded-full overflow-hidden border-4 border-[#BF9457]/60 shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=85" alt="Chef Special" class="w-full h-full object-cover" />
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ARCHITECTURAL INFO BAR -->
-  <section class="border-y" style="border-color:#E7E1D8;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x" style="border-color:#E7E1D8;">
-      <div class="py-6 md:pr-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#625B54;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#625B54;">Location</div>
-          <div class="text-sm font-medium" style="color:#181512;">11 Duncan St, Toronto, ON M5V 3M2, Canada</div>
-        </div>
+  <!-- OVERLAPPING 3-COLUMN WHITE VALUE STRIP -->
+  <section class="relative z-20 max-w-6xl mx-auto px-5 -mt-12">
+    <div class="bg-white rounded-[12px] shadow-xl grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#F4F1EA]">
+      <div class="p-7 flex items-start gap-4">
+        <span class="w-12 h-12 rounded-full bg-[#F4F1EA] text-[#BF9457] flex items-center justify-center shrink-0"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+        <div><h3 class="font-chakra text-lg font-bold text-black">Instant Direct Service</h3><p class="text-xs text-[#666] mt-1">Order pickup or book tables directly with zero delivery app markups.</p></div>
       </div>
-      <div class="py-6 md:px-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#625B54;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#625B54;">Opening Hours</div>
-          <div class="text-sm font-medium" style="color:#181512;">Tue – Sun · 11:30 AM – 10:30 PM</div>
-        </div>
+      <div class="p-7 flex items-start gap-4">
+        <span class="w-12 h-12 rounded-full bg-[#F4F1EA] text-[#BF9457] flex items-center justify-center shrink-0"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+        <div><h3 class="font-chakra text-lg font-bold text-black">Locally Sourced Quality</h3><p class="text-xs text-[#666] mt-1">Seasonal produce and fresh scratch recipes prepared daily in our kitchen.</p></div>
       </div>
-      <div class="py-6 md:pl-8 flex items-start gap-3">
-        <span class="mt-0.5" style="color:#625B54;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-        <div>
-          <div class="text-[11px] font-semibold uppercase tracking-[0.12em] mb-1" style="color:#625B54;">Direct Telephone</div>
-          <a href="tel:16476600909" class="text-sm font-medium underline underline-offset-4 hover:opacity-65 transition" style="color:#181512;">+1 647-660-0909</a>
-        </div>
+      <div class="p-7 flex items-start gap-4">
+        <span class="w-12 h-12 rounded-full bg-[#F4F1EA] text-[#BF9457] flex items-center justify-center shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <div><h3 class="font-chakra text-lg font-bold text-black">Warm Hospitality</h3><p class="text-xs text-[#666] mt-1">Loved by 3872+ guests across Toronto for memorable visits.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- EDITORIAL SERVICES LIST -->
-  <section id="services" class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-      <div class="lg:col-span-4 lg:sticky lg:top-24 self-start">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#625B54;">
-          FROM THE KITCHEN
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#181512;">
-          Crafted fresh from scratch each evening
-        </h2>
-        <p class="mt-4 text-[14px] leading-relaxed" style="color:#625B54;">
-          Our kitchen focuses on timeless technique, bold seasonal flavours, and dishes designed to be shared around the table.
-        </p>
-        <button onclick="openDrawer('')" class="mt-7 btn-solid px-5 py-3 text-[13px] font-medium rounded-sm inline-flex items-center gap-2">
-          <span>Reserve a Table</span>
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+  <!-- ABOUT OUR COOKING -->
+  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-10 py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+    <div class="lg:col-span-5 relative">
+      <div class="border-l-4 border-[#BF9457] pl-4">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=85" alt="Kitchen at Byblos Downtown" class="w-full rounded-[10px] shadow-xl aspect-[4/3.6] object-cover" />
+      </div>
+      <div class="absolute -bottom-5 right-5 bg-black text-white px-5 py-4 rounded-[10px] border-2 border-[#BF9457] shadow-xl text-center">
+        <div class="font-chakra text-2xl font-bold text-[#BF9457]">4.5★</div>
+        <div class="text-[11px] uppercase tracking-wider">Top Rated</div>
+      </div>
+    </div>
+    <div class="lg:col-span-7">
+      <div class="font-chakra text-xs font-bold uppercase tracking-[0.2em] text-[#BF9457] mb-2">ABOUT OUR KITCHEN</div>
+      <h2 class="font-chakra text-3xl sm:text-5xl font-bold text-black uppercase leading-tight">
+        Flavor &amp; Service in <span class="text-[#BF9457]">Perfect Harmony</span>
+      </h2>
+      <p class="mt-5 text-base text-[#555555] leading-relaxed">
+        Every plate leaving Byblos Downtown reflects honest ingredients, vibrant flavours, and genuine pride in welcoming Toronto neighbours and visitors alike.
+      </p>
+      <div class="mt-8">
+        <button onclick="openBookingModal('Table Reservation')" class="tb-split-btn">
+          <span class="tb-pill">Book Your Table</span>
+          <span class="tb-orb"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
         </button>
       </div>
-
-      <div class="lg:col-span-8 border-b" style="border-color:#E7E1D8;">
-        
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E7E1D8;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#625B54;">01</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Cormorant Garamond', Georgia, serif;color:#181512;">
-                    Small Plates &amp; Starters
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#625B54;">
-                    Vibrant seasonal starters, wood-fired flatbreads, and crisp market salads to open the meal.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#F3EDE4;color:#181512;">
-                  Shareable
-                </span>
-                <button onclick="openDrawer('Small Plates &amp; Starters')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#181512;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E7E1D8;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#625B54;">02</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Cormorant Garamond', Georgia, serif;color:#181512;">
-                    Signature Mains
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#625B54;">
-                    Slow-braised classics, prime grilled cuts, and fresh seafood finished with house reductions.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#F3EDE4;color:#181512;">
-                  Chef&#x27;s Selection
-                </span>
-                <button onclick="openDrawer('Signature Mains')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#181512;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E7E1D8;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#625B54;">03</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Cormorant Garamond', Georgia, serif;color:#181512;">
-                    Direct Takeaway &amp; Pickup
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#625B54;">
-                    Enjoy your favourites at home — freshly prepared to order for effortless evening collection.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#F3EDE4;color:#181512;">
-                  Ready in 20m
-                </span>
-                <button onclick="openDrawer('Direct Takeaway &amp; Pickup')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#181512;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-            <div class="group py-7 border-t flex flex-col sm:flex-row sm:items-start justify-between gap-4 transition-colors"
-                 style="border-color:#E7E1D8;">
-              <div class="flex items-start gap-5 max-w-xl">
-                <span class="text-xs font-medium pt-1.5 tabular-nums" style="color:#625B54;">04</span>
-                <div>
-                  <h3 class="text-xl font-medium tracking-tight mb-1.5" style="font-family:'Cormorant Garamond', Georgia, serif;color:#181512;">
-                    Private Dining &amp; Events
-                  </h3>
-                  <p class="text-[14px] leading-relaxed" style="color:#625B54;">
-                    Curated tasting menus and warm service for birthdays, corporate dinners, and celebrations.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center sm:flex-col sm:items-end justify-between gap-3 shrink-0 pl-9 sm:pl-0">
-                <span class="text-xs font-medium px-2.5 py-1 rounded-sm" style="background:#F3EDE4;color:#181512;">
-                  Up to 40 Guests
-                </span>
-                <button onclick="openDrawer('Private Dining &amp; Events')"
-                        class="inline-flex items-center gap-1 text-xs font-medium underline underline-offset-4 hover:opacity-60 transition"
-                        style="color:#181512;">
-                  Enquire <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-                </button>
-              </div>
-            </div>
-            
-      </div>
     </div>
   </section>
 
-  <!-- ABOUT & DETAIL PHOTOGRAPHY -->
-  <section id="about" class="border-t" style="border-color:#E7E1D8;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-28 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      <div class="lg:col-span-6 order-2 lg:order-1">
-        <div class="overflow-hidden rounded-sm bg-neutral-200 aspect-[16/11]">
-          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=80" alt="Inside Byblos Downtown" loading="lazy" class="w-full h-full object-cover" />
-        </div>
-      </div>
-      <div class="lg:col-span-6 order-1 lg:order-2">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#625B54;">
-          THE DINING ROOM
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#181512;">
-          Good food, unhurried conversation, and genuine care.
-        </h2>
-        <p class="mt-5 text-[15px] leading-relaxed" style="color:#625B54;">
-          Every evening at Byblos Downtown starts with fresh ingredients, warm lighting, and a team that treats regulars and first-time guests like family.
-        </p>
-        <ul class="mt-7 space-y-3.5 pt-6 border-t" style="border-color:#E7E1D8;">
-          
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#181512;">
-              <span class="mt-0.5" style="color:#9A4A24;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Locally sourced produce &amp; scratch-made sauces daily</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#181512;">
-              <span class="mt-0.5" style="color:#9A4A24;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Thoughtfully curated drinks, mocktails &amp; wine list</span>
-            </li>
-            
-            <li class="flex items-start gap-3 text-[14px] leading-relaxed" style="color:#181512;">
-              <span class="mt-0.5" style="color:#9A4A24;"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Effortless table reservations for dinner &amp; weekends</span>
-            </li>
-            
-        </ul>
-      </div>
+  <!-- 2-COLUMN SIGNATURE MENU DIVIDED BY VERTICAL GOLD HAIRLINE -->
+  <section id="menu" class="max-w-7xl mx-auto px-5 sm:px-10 pb-24 reveal">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <div class="font-chakra text-xs font-bold uppercase tracking-[0.2em] text-[#BF9457] mb-2">OUR MENU</div>
+      <h2 class="font-chakra text-3xl sm:text-5xl font-bold text-black uppercase">Select Your Favorite Flavor</h2>
     </div>
-  </section>
-
-  <!-- VERIFIED CUSTOMER TESTIMONIAL -->
-  <section id="reviews" class="max-w-4xl mx-auto px-5 sm:px-8 py-20 sm:py-28 text-center">
-    <div class="flex justify-center mb-6"><span class="inline-flex items-center gap-0.5" style="color:#9A4A24;"><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-    <blockquote class="font-display text-2xl sm:text-[34px] font-normal leading-[1.32] tracking-tight" style="color:#181512;">
-      “Came to Byblos to celebrate a birthday and had an absolutely amazing experience! …”
-    </blockquote>
-    <div class="mt-6 text-[13px] font-medium" style="color:#625B54;">
-      Verified Google Review · 4.5★ Average (3872+ Reviews in Toronto)
-    </div>
-  </section>
-
-  <!-- CONTACT & DIRECT BOOKING SECTION -->
-  <section id="contact" class="border-t" style="border-color:#E7E1D8;background:#FFFFFF;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-      <div class="lg:col-span-5">
-        <div class="text-[11px] font-semibold uppercase tracking-[0.16em] mb-3" style="color:#625B54;">
-          GET IN TOUCH
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-medium tracking-tight leading-tight" style="color:#181512;">
-          Visit Byblos Downtown or book online in seconds.
-        </h2>
-        <div class="mt-7 space-y-4 text-sm" style="color:#625B54;">
-          <p class="flex items-start gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span>11 Duncan St, Toronto, ON M5V 3M2, Canada</span></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:16476600909" class="underline underline-offset-4" style="color:#181512;">+1 647-660-0909</a></p>
-          <p class="flex items-center gap-3"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span>Tue – Sun · 11:30 AM – 10:30 PM</span></p>
-        </div>
-      </div>
-
-      <div class="lg:col-span-7 p-7 sm:p-9 border rounded-sm" style="background:#FBF9F5;border-color:#E7E1D8;">
-        <h3 class="font-display text-2xl font-medium mb-1" style="color:#181512;">Reserve Your Table</h3>
-        <p class="text-[13px] mb-6" style="color:#625B54;">Request a dining reservation or direct pickup order at Byblos Downtown.</p>
-        <form onsubmit="handleEnquiry(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <input type="text" required placeholder="Full Name"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E7E1D8;" />
-          <input type="tel" required placeholder="Phone Number"
-                 class="px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E7E1D8;" />
-          <input type="text" placeholder="Party Size &amp; Preferred Time (e.g. 4 guests, 7:30 PM)"
-                 class="sm:col-span-2 px-4 py-3 text-sm bg-white border rounded-sm focus:outline-none focus:border-neutral-900"
-                 style="border-color:#E7E1D8;" />
-          <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-4 pt-2">
-            <span class="text-[12px]" style="color:#625B54;">We typically reply within 15 minutes during business hours.</span>
-            <button type="submit" class="btn-solid px-6 py-3 text-sm font-medium rounded-sm inline-flex items-center gap-2">
-              <span>Request Reservation</span>
-              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-            </button>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 relative">
+      
+        <div onclick="openBookingModal('Order / Reserve: Char-Grilled Signature Ribeye')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
+          <div>
+            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Char-Grilled Signature Ribeye</h3>
+            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Prime dry-aged cut seared with rosemary butter &amp; blistered shallots.</p>
           </div>
-        </form>
-      </div>
+          <div class="text-right shrink-0">
+            <div class="font-chakra text-2xl font-bold text-black">$36</div>
+            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
+          </div>
+        </div>
+        
+        <div onclick="openBookingModal('Order / Reserve: Truffle Wild Mushroom Flatbread')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
+          <div>
+            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Truffle Wild Mushroom Flatbread</h3>
+            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Wood-fired crust topped with thyme, aged parmesan &amp; garlic oil.</p>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="font-chakra text-2xl font-bold text-black">$19</div>
+            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
+          </div>
+        </div>
+        
+        <div onclick="openBookingModal('Order / Reserve: Pan-Seared Herb Sea Bass')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
+          <div>
+            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Pan-Seared Herb Sea Bass</h3>
+            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Crisp skin fillet served over saffron puree &amp; charred greens.</p>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="font-chakra text-2xl font-bold text-black">$32</div>
+            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
+          </div>
+        </div>
+        
+        <div onclick="openBookingModal('Order / Reserve: Slow-Braised House Short Rib')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
+          <div>
+            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Slow-Braised House Short Rib</h3>
+            <p class="mt-1 text-sm text-[#666666] leading-relaxed">12-hour red reduction glaze with creamy whipped potatoes.</p>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="font-chakra text-2xl font-bold text-black">$34</div>
+            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
+          </div>
+        </div>
+        
+        <div onclick="openBookingModal('Order / Reserve: Artisan Burrata &amp; Heirloom Salad')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
+          <div>
+            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Artisan Burrata &amp; Heirloom Salad</h3>
+            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Creamy burrata, balsamic pearls, toasted pine nuts &amp; sourdough.</p>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="font-chakra text-2xl font-bold text-black">$17</div>
+            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
+          </div>
+        </div>
+        
+        <div onclick="openBookingModal('Order / Reserve: Warm Dark Chocolate Fondant')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
+          <div>
+            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Warm Dark Chocolate Fondant</h3>
+            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Molten center cake paired with vanilla bean gelato.</p>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="font-chakra text-2xl font-bold text-black">$12</div>
+            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
+          </div>
+        </div>
+        
     </div>
   </section>
 
-  <!-- CLEAN PROFESSIONAL FOOTER -->
-  <footer class="border-t" style="border-color:#E7E1D8;background:#FBF9F5;">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[13px]" style="color:#625B54;">
-      <div>
-        <span class="font-display font-semibold text-base mr-3" style="color:#181512;">Byblos Downtown</span>
-        <span>Toronto</span>
-      </div>
-      <div>© 2026 Byblos Downtown. All rights reserved.</div>
+  <!-- GUEST REVIEW & DARK FOOTER -->
+  <section id="reviews" class="bg-black text-white py-20 reveal">
+    <div class="max-w-4xl mx-auto px-5 text-center">
+      <div class="mb-4"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+      <blockquote class="font-chakra text-2xl sm:text-3xl font-semibold leading-snug">“Came to Byblos to celebrate a birthday and had an absolutely amazing experience! …”</blockquote>
+      <div class="mt-5 text-xs uppercase tracking-[0.2em] text-[#BF9457]">Verified Diner · Byblos Downtown (Toronto)</div>
+    </div>
+  </section>
+
+  <footer class="bg-[#0B0B0B] text-white/70 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <div class="text-base font-chakra"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="#BF9457" stroke-width="1.5" fill="#000000"/><path d="M11 23h18M13 23a7 7 0 0 1 14 0M20 14v2M17 12h6" stroke="#BF9457" stroke-width="1.8" stroke-linecap="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Byblos Downtown</span></span></div>
+      <div class="text-xs">11 Duncan St, Toronto, ON M5V 3M2, Canada · +1 647-660-0909</div>
+      <div class="text-xs">© 2026 Byblos Downtown. All Rights Reserved.</div>
     </div>
   </footer>
-
-  <!-- SLIDE-OVER BOOKING DRAWER -->
-  <div id="booking-drawer" class="fixed inset-0 z-50 hidden">
-    <div onclick="closeDrawer()" class="absolute inset-0 bg-black/35 backdrop-blur-[2px]"></div>
-    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl p-7 sm:p-9 flex flex-col justify-between overflow-y-auto">
-      <div>
-        <div class="flex items-center justify-between pb-5 border-b" style="border-color:#E7E1D8;">
-          <span class="text-xs font-semibold uppercase tracking-[0.14em]" style="color:#625B54;">Byblos Downtown</span>
-          <button onclick="closeDrawer()" class="text-sm font-medium px-2.5 py-1 hover:bg-neutral-100 rounded-sm">Close</button>
-        </div>
-        <h3 class="font-display text-3xl font-medium mt-6 mb-2" style="color:#181512;">Reserve Your Table</h3>
-        <p class="text-[13px] mb-7" style="color:#625B54;">Request a dining reservation or direct pickup order at Byblos Downtown.</p>
-
-        <form onsubmit="handleEnquiry(event)" class="space-y-4">
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#181512;">Selected Service</label>
-            <input id="drawer-service" type="text" placeholder="Small Plates &amp; Starters"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E7E1D8;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#181512;">Your Name</label>
-            <input type="text" required placeholder="Alex Morgan"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E7E1D8;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#181512;">Phone Number</label>
-            <input type="tel" required placeholder="+1 647-660-0909"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E7E1D8;" />
-          </div>
-          <div>
-            <label class="block text-xs font-medium mb-1.5" style="color:#181512;">Party Size &amp; Preferred Time (e.g. 4 guests, 7:30 PM)</label>
-            <input type="text" placeholder="Optional details or preferred day"
-                   class="w-full px-3.5 py-3 text-sm border rounded-sm focus:outline-none focus:border-neutral-900"
-                   style="border-color:#E7E1D8;" />
-          </div>
-          <button type="submit" class="btn-solid w-full py-3.5 text-sm font-medium rounded-sm mt-2">
-            Request Reservation
-          </button>
-        </form>
-      </div>
-      <div class="pt-6 mt-8 border-t text-xs" style="border-color:#E7E1D8;color:#625B54;">
-        Prefer to call directly? <a href="tel:16476600909" class="underline" style="color:#181512;">+1 647-660-0909</a>
-      </div>
+  
+  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
+    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
+      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
+      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#BF9457;">Byblos Downtown</div>
+      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Reserve a Table or Order Direct</h3>
+      <p class="text-xs text-slate-500 mb-6">Direct reservations &amp; pickup orders go straight to Byblos Downtown.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
+        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#BF9457;color:#ffffff;">
+          Confirm Request
+        </button>
+      </form>
     </div>
   </div>
 
-  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW PILL (UNDERSTATED & PROFESSIONAL) -->
-  <div id="preview-pill" class="fixed bottom-4 right-4 z-40 max-w-sm bg-neutral-950 text-white px-4 py-3 rounded-sm shadow-xl border border-white/10 flex items-center gap-3.5 text-xs">
-    <div class="leading-snug">
-      <div class="font-medium text-white">Concept preview for Byblos Downtown</div>
-      <div class="text-neutral-400 text-[11px] mt-0.5">Crafted by Zai Ebad · Ready to launch on your domain</div>
+  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
+  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
+    <div class="leading-snug min-w-0">
+      <div class="font-semibold text-white truncate">Preview for Byblos Downtown</div>
+      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
     </div>
-    <a href="https://wa.me/923293246454?text=Hi%20Zai%2C%20I%20saw%20the%20website%20design%20preview%20for%20Byblos%20Downtown%20and%20would%20like%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank"
-       class="shrink-0 px-3 py-1.5 bg-white text-neutral-950 font-semibold rounded-sm hover:bg-neutral-200 transition">
+    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20Byblos%20Downtown%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
       Launch Site
     </a>
-    <button onclick="document.getElementById('preview-pill').remove()" aria-label="Dismiss"
-            class="text-neutral-400 hover:text-white text-sm leading-none px-1">×</button>
+    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
   </div>
 
   <script>
-    function openDrawer(serviceName) {
-      const d = document.getElementById('booking-drawer');
-      const inp = document.getElementById('drawer-service');
+    function openBookingModal(serviceName) {
+      const m = document.getElementById('booking-modal');
+      const inp = document.getElementById('modal-service-input');
       if (inp && serviceName) inp.value = serviceName;
-      d.classList.remove('hidden');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
       document.body.style.overflow = 'hidden';
     }
-    function closeDrawer() {
-      document.getElementById('booking-drawer').classList.add('hidden');
+    function closeBookingModal() {
+      const m = document.getElementById('booking-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
       document.body.style.overflow = '';
     }
-    function handleEnquiry(e) {
+    function submitPreviewForm(e) {
       e.preventDefault();
-      closeDrawer();
-      const box = document.createElement('div');
-      box.className = 'fixed top-5 right-5 z-50 bg-neutral-950 text-white px-5 py-4 rounded-sm shadow-2xl max-w-sm text-xs leading-relaxed border border-white/10';
-      box.innerHTML = '<div class="font-semibold mb-1">Interactive Preview</div><div class="text-neutral-300">When launched on Byblos Downtown\'s domain, enquiries go directly to your email & phone. Tap <strong>Launch Site</strong> below to make it yours.</div>';
-      document.body.appendChild(box);
-      setTimeout(() => box.remove(), 5500);
+      closeBookingModal();
+      const t = document.createElement('div');
+      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
+      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on Byblos Downtown\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 5500);
     }
+    // Smooth Scroll-Reveal Observer
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          revObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
   </script>
+
 </body>
 </html>
