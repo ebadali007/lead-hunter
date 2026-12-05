@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trango Tech - Mobile App Development Company Austin — Legal Counsel &amp; Advisory in Austin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Outfit', sans-serif; color: #5A5B6A; background: #ffffff; }
+    .font-playfair { font-family: 'Playfair Display', serif; }
+    .font-outfit { font-family: 'Outfit', sans-serif; }
+    .law-hero-bg { background: radial-gradient(circle at 50% 18%, #FFF1E5 0%, #FFF8F2 48%, #FBF7F2 100%); }
+    /* Lawsy Signature Lift Button (.casebtn1) */
+    .law-btn {
+      background: #FF7D00; color: #ffffff; border-radius: 4px; padding: 14px 28px;
+      font-weight: 600; font-size: 15px; display: inline-flex; align-items: center; gap: 8px;
+      transition: all 0.4s ease-in-out;
+    }
+    .law-btn:hover { transform: translateY(-5px); background: #070812; color: #ffffff; box-shadow: 0 14px 28px rgba(7,8,18,0.18); }
+    .law-btn-out {
+      border: 1px solid #070812; color: #070812; border-radius: 4px; padding: 14px 26px;
+      font-weight: 600; font-size: 15px; display: inline-flex; align-items: center; gap: 8px;
+      transition: all 0.4s ease-in-out;
+    }
+    .law-btn-out:hover { transform: translateY(-5px); background: #070812; color: #ffffff; }
+    /* Lawsy Dark Inversion Process Card Hover */
+    .law-proc:hover { background: #070812; transform: translateY(-6px); box-shadow: 0 20px 40px rgba(7,8,18,0.16); }
+    .law-proc:hover .law-proc-t { color: #ffffff; }
+    .law-proc:hover .law-proc-d { color: rgba(255,255,255,0.75); }
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .globe-spin { animation: spinSlow 45s linear infinite; }
+    .law-tab.active { background: #FF7D00; color: #ffffff; border-color: #FF7D00; }
+    .reveal { opacity: 0; transform: translateY(26px); transition: all 0.75s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- MINIMALIST STICKY HEADER -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-black/5">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#" class="text-base sm:text-lg"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="6" fill="#070812"/><path d="M20 10v20M12 15h16M13 30h14M10 22l2-7 2 7a2.5 2.5 0 0 1-4 0zM26 22l2-7 2 7a2.5 2.5 0 0 1-4 0z" stroke="#FF7D00" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#070812;">Trango Tech - Mobile App Development Company Austin</span></span></a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-[#070812]">
+        <a href="#" class="text-[#FF7D00]">Home</a>
+        <a href="#about" class="hover:text-[#FF7D00] transition">About Us</a>
+        <a href="#practice" class="hover:text-[#FF7D00] transition">Practice Areas</a>
+        <a href="#process" class="hover:text-[#FF7D00] transition">Process</a>
+        <a href="#contact" class="hover:text-[#FF7D00] transition">Consultation</a>
+      </nav>
+
+      <button onclick="openBookingModal('Confidential Case Evaluation')" class="law-btn !py-2.5 !px-5 !text-sm">
+        Case Evaluation
+      </button>
+    </div>
+  </header>
+
+  <!-- CENTERED EDITORIAL SERIF HERO WITH FLANKING METRICS & 5-CIRCLE MEDALLIONS -->
+  <section class="law-hero-bg relative pt-16 pb-28 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <!-- Left Flank: Rotating Wireframe Globe -->
+      <div class="hidden lg:flex lg:col-span-2 flex-col items-start gap-6">
+        <svg class="globe-spin w-16 h-16 text-[#FF7D00]/75" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4">
+          <circle cx="32" cy="32" r="28"/><ellipse cx="32" cy="32" rx="13" ry="28"/><line x1="4" y1="32" x2="60" y2="32"/><path d="M9 18h46M9 46h46"/>
+        </svg>
+        <div class="text-xs font-medium text-[#070812]">
+          <div class="font-bold text-[#FF7D00]">Austin</div>
+          <div>Senior Legal Counsel</div>
+        </div>
+      </div>
+
+      <!-- Center Editorial Hero -->
+      <div class="lg:col-span-8 text-center">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-[#FFF1E5] text-[#FF7D00] text-xs font-semibold uppercase tracking-widest mb-5">
+          Trango Tech - Mobile App Development Company Austin · Austin
+        </span>
+        <h1 class="font-playfair text-4xl sm:text-6xl lg:text-[62px] font-medium text-[#070812] leading-[1.16]">
+          Dedicated Representation, Strongest
+          <button onclick="openBookingModal('Case Consultation')" class="inline-flex items-center gap-2 align-middle mx-1 px-4 py-1.5 rounded-full bg-[#FFF1E5] border border-[#FF7D00]/30 text-[#FF7D00] font-outfit text-xs font-bold uppercase tracking-wider hover:bg-[#FF7D00] hover:text-white transition">
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg> Consult
+          </button>
+          Advocates.
+        </h1>
+        <p class="mt-5 text-base text-[#5A5B6A] max-w-xl mx-auto leading-relaxed">
+          Clear counsel, discreet handling, and vigorous advocacy protecting your rights, family, and business interests across Austin.
+        </p>
+        <div class="mt-9 flex flex-wrap items-center justify-center gap-4">
+          <button onclick="openBookingModal('Request Case Evaluation')" class="law-btn">
+            <span>Request Case Evaluation</span> <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+          <a href="tel:8334422270" class="law-btn-out">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span>(833) 442-2270</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Flank: Vertical Serif KPI Stats -->
+      <div class="lg:col-span-2 flex lg:flex-col justify-center gap-6 text-center lg:text-right border-t lg:border-t-0 lg:border-l border-black/10 pt-6 lg:pt-0 lg:pl-6">
+        <div><div class="font-playfair text-3xl font-bold text-[#070812]">98%</div><div class="text-[11px] uppercase tracking-wider">Client Satisfaction</div></div>
+        <div><div class="font-playfair text-3xl font-bold text-[#070812]">5.0★</div><div class="text-[11px] uppercase tracking-wider">3+ Reviews</div></div>
+        <div><div class="font-playfair text-3xl font-bold text-[#FF7D00]">24/7</div><div class="text-[11px] uppercase tracking-wider">Confidential Desk</div></div>
+      </div>
+    </div>
+
+    <!-- 5 Overlapping Circular Legal Medallions Straddling Hero Boundary -->
+    <div class="max-w-4xl mx-auto px-5 mt-14 flex items-center justify-center -space-x-4 sm:-space-x-3">
+      <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=700&q=80" alt="Law Library" class="w-20 h-20 sm:w-28 sm:h-28 rounded-full object-cover border-4 border-white shadow-lg grayscale hover:grayscale-0 transition" />
+      <img src="https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=700&q=80" alt="Strategy" class="w-24 h-24 sm:w-32 sm:h-32 rounded-full object-cover border-4 border-white shadow-lg" />
+      <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=85" alt="Advocacy" class="w-28 h-28 sm:w-36 sm:h-36 rounded-full object-cover border-4 border-[#FF7D00] shadow-xl z-10" />
+      <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=700&q=80" alt="Counsel" class="w-24 h-24 sm:w-32 sm:h-32 rounded-full object-cover border-4 border-white shadow-lg" />
+      <img src="https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=700&q=80" alt="Courthouse" class="w-20 h-20 sm:w-28 sm:h-28 rounded-full object-cover border-4 border-white shadow-lg grayscale hover:grayscale-0 transition" />
+    </div>
+  </section>
+
+  <!-- ABOUT & PRACTICE AREAS SPLIT -->
+  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-8 py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+    <div class="lg:col-span-5">
+      <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=85" alt="Counsel at Trango Tech - Mobile App Development Company Austin" class="w-full rounded-lg shadow-xl object-cover aspect-[4/3.6]" />
+    </div>
+    <div id="practice" class="lg:col-span-7">
+      <span class="inline-block px-3.5 py-1 rounded bg-[#FFF1E5] text-[#FF7D00] text-xs font-bold uppercase tracking-wider mb-3">PRACTICE FOCUS</span>
+      <h2 class="font-playfair text-3xl sm:text-5xl font-medium text-[#070812] leading-tight">Navigating Complex Legal Decisions With Clarity</h2>
+      <div class="mt-6 flex flex-wrap gap-2">
+        <button onclick="switchLawTab(0, this)" class="law-tab active px-4 py-2 text-xs font-semibold rounded border border-black/15 transition">Advisory &amp; Defense</button>
+        <button onclick="switchLawTab(1, this)" class="law-tab px-4 py-2 text-xs font-semibold rounded border border-black/15 transition">Business &amp; Contracts</button>
+        <button onclick="switchLawTab(2, this)" class="law-tab px-4 py-2 text-xs font-semibold rounded border border-black/15 transition">Family &amp; Estate</button>
+      </div>
+      <p id="law-tab-text" class="mt-5 text-base leading-relaxed">
+        Every case at Trango Tech - Mobile App Development Company Austin receives thorough preparation, direct partner communication, and strategic courtroom representation across Austin.
+      </p>
+      <div class="mt-7">
+        <button onclick="openBookingModal('Private Legal Consultation')" class="law-btn">Book Private Consultation <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-STEP WORK PROCESS (DARK INVERSION HOVER CARDS) -->
+  <section id="process" class="bg-white py-20 reveal">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-xl mx-auto mb-20">
+        <span class="inline-block px-3.5 py-1 rounded bg-[#FFF1E5] text-[#FF7D00] text-xs font-bold uppercase tracking-wider mb-2">OUR WORK PROCESS</span>
+        <h2 class="font-playfair text-3xl sm:text-5xl font-medium text-[#070812]">How We Protect Your Interests</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <div onclick="openBookingModal('Confidential Case Evaluation')" class="law-proc group cursor-pointer relative bg-[#F7F5F0] rounded-lg p-8 pt-10 text-center transition-all duration-400">
+          <div class="w-14 h-14 mx-auto -mt-16 mb-5 rounded-full bg-[#FF7D00] text-white font-outfit font-bold text-lg flex items-center justify-center shadow-lg border-4 border-white">
+            01
+          </div>
+          <h3 class="law-proc-t font-playfair text-2xl font-semibold text-[#070812] mb-3 transition-colors">Confidential Case Evaluation</h3>
+          <p class="law-proc-d text-sm text-[#5A5B6A] leading-relaxed transition-colors">Speak directly with a senior advisor to review facts, deadlines, and strategic options.</p>
+        </div>
+        
+        <div onclick="openBookingModal('Tailored Legal Strategy')" class="law-proc group cursor-pointer relative bg-[#F7F5F0] rounded-lg p-8 pt-10 text-center transition-all duration-400">
+          <div class="w-14 h-14 mx-auto -mt-16 mb-5 rounded-full bg-[#FF7D00] text-white font-outfit font-bold text-lg flex items-center justify-center shadow-lg border-4 border-white">
+            02
+          </div>
+          <h3 class="law-proc-t font-playfair text-2xl font-semibold text-[#070812] mb-3 transition-colors">Tailored Legal Strategy</h3>
+          <p class="law-proc-d text-sm text-[#5A5B6A] leading-relaxed transition-colors">We prepare airtight documentation, evidence, and transparent fee milestones.</p>
+        </div>
+        
+        <div onclick="openBookingModal('Decisive Representation')" class="law-proc group cursor-pointer relative bg-[#F7F5F0] rounded-lg p-8 pt-10 text-center transition-all duration-400">
+          <div class="w-14 h-14 mx-auto -mt-16 mb-5 rounded-full bg-[#FF7D00] text-white font-outfit font-bold text-lg flex items-center justify-center shadow-lg border-4 border-white">
+            03
+          </div>
+          <h3 class="law-proc-t font-playfair text-2xl font-semibold text-[#070812] mb-3 transition-colors">Decisive Representation</h3>
+          <p class="law-proc-d text-sm text-[#5A5B6A] leading-relaxed transition-colors">Relentless advocacy inside negotiations and the courtroom until resolution.</p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLID #FF7D00 FULL-BLEED CTA BANNER -->
+  <section id="contact" class="bg-[#FF7D00] text-white py-20 reveal">
+    <div class="max-w-5xl mx-auto px-5 text-center">
+      <div class="mb-4"><span class="inline-flex items-center gap-0.5 text-[#FF7D00]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+      <h2 class="font-playfair text-3xl sm:text-5xl font-semibold">Ready to Protect Your Future?</h2>
+      <p class="mt-4 text-sm sm:text-base text-white/90 max-w-2xl mx-auto">“We had Trango Tech build our food ordering app and the whole experience was honestly better than expected. They finished almost 3 weeks early, which never happens in software lol. The app has been running smoothly with no major issues, and” — Verified Austin Client</p>
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+        <button onclick="openBookingModal('Free Initial Evaluation')" class="px-7 py-3.5 rounded bg-white text-[#070812] font-bold text-sm hover:bg-[#070812] hover:text-white transition">
+          Request Consultation
+        </button>
+        <a href="tel:8334422270" class="px-7 py-3.5 rounded bg-[#070812] text-white font-bold text-sm hover:bg-white hover:text-[#070812] transition">
+          Call (833) 442-2270
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLEAN EDITORIAL WHITE FOOTER -->
+  <footer class="bg-white border-t border-black/10 py-12 text-[#5A5B6A]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <div class="mb-2"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="6" fill="#070812"/><path d="M20 10v20M12 15h16M13 30h14M10 22l2-7 2 7a2.5 2.5 0 0 1-4 0zM26 22l2-7 2 7a2.5 2.5 0 0 1-4 0z" stroke="#FF7D00" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#070812;">Trango Tech - Mobile App Development Company Austin</span></span></div>
+        <div class="text-xs">701 Brazos St 4th floor ste 415, Austin, TX 78701 · (833) 442-2270</div>
+      </div>
+      <div class="text-xs">© 2026 Trango Tech - Mobile App Development Company Austin. Confidential Client Counsel.</div>
+    </div>
+  </footer>
+
+  <script>
+    const lawCopy = [
+      "Every case at Trango Tech - Mobile App Development Company Austin receives thorough preparation, direct partner communication, and strategic courtroom representation across Austin.",
+      "From commercial agreements and corporate structuring to dispute resolution, we safeguard growing Austin businesses with decisive legal clarity.",
+      "Discreet, compassionate counsel guiding families through complex transitions, wills, trusts, and asset protection with dignity."
+    ];
+    function switchLawTab(i, btn) {
+      document.querySelectorAll('.law-tab').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('law-tab-text').textContent = lawCopy[i];
+    }
+  </script>
+  
+  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
+    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
+      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
+      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#FF7D00;">Trango Tech - Mobile App Development Company Austin</div>
+      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Request Confidential Consultation</h3>
+      <p class="text-xs text-slate-500 mb-6">All enquiries to Trango Tech - Mobile App Development Company Austin are handled in strict confidence.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
+        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#FF7D00;color:#ffffff;">
+          Confirm Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
+  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
+    <div class="leading-snug min-w-0">
+      <div class="font-semibold text-white truncate">Preview for Trango Tech - Mobile App Development Company Austin</div>
+      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
+    </div>
+    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20Trango%20Tech%20-%20Mobile%20App%20Development%20Company%20Austin%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
+      Launch Site
+    </a>
+    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
+  </div>
+
+  <script>
+    function openBookingModal(serviceName) {
+      const m = document.getElementById('booking-modal');
+      const inp = document.getElementById('modal-service-input');
+      if (inp && serviceName) inp.value = serviceName;
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeBookingModal() {
+      const m = document.getElementById('booking-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    function submitPreviewForm(e) {
+      e.preventDefault();
+      closeBookingModal();
+      const t = document.createElement('div');
+      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
+      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on Trango Tech - Mobile App Development Company Austin\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 5500);
+    }
+    // Smooth Scroll-Reveal Observer
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          revObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
+  </script>
+
+</body>
+</html>
