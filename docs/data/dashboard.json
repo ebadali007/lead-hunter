@@ -2,13 +2,13 @@
   "stats": {
     "date": "2026-12-05",
     "current_dow": 6,
-    "total_leads": 317,
-    "today_leads": 9,
-    "high_priority": 105,
+    "total_leads": 325,
+    "today_leads": 17,
+    "high_priority": 109,
     "hot_leads": 1,
-    "emails_today": 12,
+    "emails_today": 24,
     "daily_email_limit": 60,
-    "whatsapps_today": 2,
+    "whatsapps_today": 4,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 4,
@@ -19,7 +19,7 @@
       "3": 49,
       "4": 25,
       "5": 45,
-      "6": 41
+      "6": 49
     },
     "outreach_dow": {
       "0": 69,
@@ -28,24 +28,24 @@
       "3": 54,
       "4": 43,
       "5": 72,
-      "6": 67
+      "6": 81
     },
-    "lead_growth": "-8.9%",
-    "outreach_growth": "-6.9%",
+    "lead_growth": "+8.9%",
+    "outreach_growth": "+12.5%",
     "filter_counts": {
-      "all": 317,
-      "high_priority": 105,
+      "all": 325,
+      "high_priority": 109,
       "hot": 1,
-      "email_sent": 173,
-      "wa_sent": 91,
-      "high_score": 130
+      "email_sent": 179,
+      "wa_sent": 93,
+      "high_score": 133
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Austin, TX, USA",
-      "category": "Tech Startups & Software",
+      "location": "San Francisco, CA, USA",
+      "category": "High-End Cafes & Bakeries",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -205,6 +205,326 @@
           "Launch a fast, mobile-first website for Place Technology in 48 hours",
           "Integrate direct commission-free online ordering / booking + WhatsApp alerts",
           "Optimize Local SEO to capture top Google Maps & organic search traffic"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 333,
+      "business_name": "Poesia Cafe Montgomery",
+      "category": "Bakery",
+      "location": "San Francisco, CA, USA",
+      "phone": "(415) 352-9757",
+      "email": "info@poesiabakery.com",
+      "website": "http://poesiacafesf.com/",
+      "place_url": "https://www.google.com/maps/place/Poesia+Cafe+Montgomery/data=!4m7!3m6!1s0x8085810016a55223:0xf1a59a276c783aaf!8m2!3d37.7888541!4d-122.4026296!16s%2Fg%2F11ymkw8jx1!19sChIJI1KlFgCBhYARrzp4bCeapfE",
+      "address": "right at the Montgomery Bart/Muni station, entrance, in One Post Plaza, 1 Post St, San Francisco, CA 94104",
+      "rating": 4.5,
+      "reviews_count": 103,
+      "reviews_snippet": "This is a great place to stop on your way to work and enjoy some Italian treats and a coffee. They have delicious meat sandwiches, pizzas, and amazing pastries. I walk past this place every day and love that such wonderful people work there",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 326, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Poesia Café\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-montgomery-333.html\", \"instagram_url\": \"https://www.instagram.com/cafepoesiasf/\", \"facebook_url\": \"\", \"contact_form_url\": \"http://poesiacafesf.com/contactus\", \"screenshot_url\": \"/screenshots/lead_333_poesia_cafe_montgomery_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_333_poesia_cafe_montgomery_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_333_poesia_cafe_montgomery_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://poesiacafesf.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Poesia Cafe Montgomery",
+      "draft_email_body": "Hi Poesia Cafe Montgomery team (quick note for the owner),\n\nLoved seeing your 4.5★ reviews in San Francisco, CA, USA, so I checked out poesiacafesf.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Poesia Cafe Montgomery:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-montgomery-333.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Poesia Cafe Montgomery team! Saw your 4.5★ reviews in San Francisco, CA, USA and noticed a quick mobile conversion gap on poesiacafesf.com. I put together a free modernized website preview for Poesia Cafe Montgomery — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-montgomery-333.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 12:57:09",
+      "updated_at": "2026-12-05 13:00:55",
+      "screenshot_desktop": "/screenshots/lead_333_poesia_cafe_montgomery_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_333_poesia_cafe_montgomery_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/cafepoesiasf/",
+      "facebook_url": "",
+      "contact_form_url": "http://poesiacafesf.com/contactus",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-montgomery-333.html",
+      "draft_dm_msg": "Hey Poesia Cafe Montgomery! Saw your 4.5★ reviews in San Francisco, CA, USA and whipped up a free modern mobile redesign preview for poesiacafesf.com: 👉 https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-montgomery-333.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 326,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Poesia Café"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-montgomery-333.html",
+        "instagram_url": "https://www.instagram.com/cafepoesiasf/",
+        "facebook_url": "",
+        "contact_form_url": "http://poesiacafesf.com/contactus",
+        "screenshot_url": "/screenshots/lead_333_poesia_cafe_montgomery_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_333_poesia_cafe_montgomery_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_333_poesia_cafe_montgomery_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://poesiacafesf.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 330,
+      "business_name": "Poesia Cafe",
+      "category": "Bakery",
+      "location": "San Francisco, CA, USA",
+      "phone": "",
+      "email": "info@poesiabakery.com",
+      "website": "http://www.poesiacafesf.com/",
+      "place_url": "https://www.google.com/maps/place/Poesia+Cafe/data=!4m7!3m6!1s0x808f7f5a5f8f2ac1:0x7a218364b272c666!8m2!3d37.7610889!4d-122.4344028!16s%2Fg%2F11trx1glb4!19sChIJwSqPX1p_j4ARZsZysmSDIXo",
+      "address": "4076 18th St Downstairs, San Francisco, CA 94114",
+      "rating": 4.5,
+      "reviews_count": 230,
+      "reviews_snippet": "My first coffee shop and cafe experience in San Francisco! We came here on pretty much the only sunny day of the week. Vibes were great - they were playing some dubstep of all music on the speakers with some local dogs keeping us company …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 128, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Poesia Café\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-330.html\", \"instagram_url\": \"https://www.instagram.com/cafepoesiasf/\", \"facebook_url\": \"\", \"contact_form_url\": \"http://www.poesiacafesf.com/contactus\", \"screenshot_url\": \"/screenshots/lead_330_poesia_cafe_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_330_poesia_cafe_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_330_poesia_cafe_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.poesiacafesf.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Poesia Cafe",
+      "draft_email_body": "Hi Poesia Cafe team (quick note for the owner),\n\nLoved seeing your 4.5★ reviews in San Francisco, CA, USA, so I checked out poesiacafesf.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Poesia Cafe:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-330.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Poesia Cafe team! Saw your 4.5★ reviews in San Francisco, CA, USA and noticed a quick mobile conversion gap on poesiacafesf.com. I put together a free modernized website preview for Poesia Cafe — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-330.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 12:57:09",
+      "updated_at": "2026-12-05 12:59:06",
+      "screenshot_desktop": "/screenshots/lead_330_poesia_cafe_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_330_poesia_cafe_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/cafepoesiasf/",
+      "facebook_url": "",
+      "contact_form_url": "http://www.poesiacafesf.com/contactus",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-330.html",
+      "draft_dm_msg": "Hey Poesia Cafe! Saw your 4.5★ reviews in San Francisco, CA, USA and whipped up a free modern mobile redesign preview for poesiacafesf.com: 👉 https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-330.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 128,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Poesia Café"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-330.html",
+        "instagram_url": "https://www.instagram.com/cafepoesiasf/",
+        "facebook_url": "",
+        "contact_form_url": "http://www.poesiacafesf.com/contactus",
+        "screenshot_url": "/screenshots/lead_330_poesia_cafe_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_330_poesia_cafe_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_330_poesia_cafe_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.poesiacafesf.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 327,
+      "business_name": "Maison Nico",
+      "category": "Cafe",
+      "location": "San Francisco, CA, USA",
+      "phone": "(415) 359-1000",
+      "email": "info@maisonnico.com",
+      "website": "http://maisonnico.com/",
+      "place_url": "https://www.google.com/maps/place/Maison+Nico/data=!4m7!3m6!1s0x8085808ac9449027:0x115ef83bfda678d9!8m2!3d37.7957889!4d-122.4032333!16s%2Fg%2F11gfnhlgkw!19sChIJJ5BEyYqAhYAR2Xim_Tv4XhE",
+      "address": "710 Montgomery St, San Francisco, CA 94111",
+      "rating": 4.6,
+      "reviews_count": 707,
+      "reviews_snippet": "Located in Jackson Square there’s a wonderful French inspired bakery and cafe.\nTypical of any good place, it’s busy but the wait times are not too long. There is limited seating inside and outside. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 357, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Maison Nico\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/maison-nico-327.html\", \"instagram_url\": \"https://www.instagram.com/maison_nico/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_327_maison_nico_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_327_maison_nico_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_327_maison_nico_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://maisonnico.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Maison Nico",
+      "draft_email_body": "Hi Maison Nico team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in San Francisco, CA, USA, so I checked out maisonnico.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Maison Nico:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/maison-nico-327.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Maison Nico team! Saw your 4.6★ reviews in San Francisco, CA, USA and noticed a quick mobile conversion gap on maisonnico.com. I put together a free modernized website preview for Maison Nico — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/maison-nico-327.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 12:57:09",
+      "updated_at": "2026-12-05 12:57:49",
+      "screenshot_desktop": "/screenshots/lead_327_maison_nico_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_327_maison_nico_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/maison_nico/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/maison-nico-327.html",
+      "draft_dm_msg": "Hey Maison Nico! Saw your 4.6★ reviews in San Francisco, CA, USA and whipped up a free modern mobile redesign preview for maisonnico.com: 👉 https://ebadali007.github.io/lead-hunter/demos/maison-nico-327.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 357,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Maison Nico"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/maison-nico-327.html",
+        "instagram_url": "https://www.instagram.com/maison_nico/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_327_maison_nico_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_327_maison_nico_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_327_maison_nico_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://maisonnico.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 326,
+      "business_name": "Juniper",
+      "category": "Bakery",
+      "location": "San Francisco, CA, USA",
+      "phone": "",
+      "email": "hello@juniper.cafe",
+      "website": "http://www.juniper.cafe/",
+      "place_url": "https://www.google.com/maps/place/Juniper/data=!4m7!3m6!1s0x80858199d5b53a4d:0x5b702e89f958dd98!8m2!3d37.789742!4d-122.4207557!16s%2Fg%2F11t5lw47kj!19sChIJTTq11ZmBhYARmN1Y-YkucFs",
+      "address": "1401 Polk St, San Francisco, CA 94109",
+      "rating": 4.7,
+      "reviews_count": 699,
+      "reviews_snippet": "Some thoughts on the things I tried:\n\n1. Lemon meringue choux …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 157, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Juniper\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/juniper-326.html\", \"instagram_url\": \"https://www.instagram.com/enjoyjuniper/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_326_juniper_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_326_juniper_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_326_juniper_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.juniper.cafe/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Juniper",
+      "draft_email_body": "Hi Juniper team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in San Francisco, CA, USA, so I checked out juniper.cafe on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Juniper:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/juniper-326.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Juniper team! Saw your 4.7★ reviews in San Francisco, CA, USA and noticed a quick mobile conversion gap on juniper.cafe. I put together a free modernized website preview for Juniper — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/juniper-326.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 12:57:09",
+      "updated_at": "2026-12-05 12:57:18",
+      "screenshot_desktop": "/screenshots/lead_326_juniper_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_326_juniper_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/enjoyjuniper/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/juniper-326.html",
+      "draft_dm_msg": "Hey Juniper! Saw your 4.7★ reviews in San Francisco, CA, USA and whipped up a free modern mobile redesign preview for juniper.cafe: 👉 https://ebadali007.github.io/lead-hunter/demos/juniper-326.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 157,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Juniper"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/juniper-326.html",
+        "instagram_url": "https://www.instagram.com/enjoyjuniper/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_326_juniper_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_326_juniper_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_326_juniper_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.juniper.cafe/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
       }
@@ -3632,7 +3952,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:24",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-05 12:55:06",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -3703,7 +4023,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:06",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-05 12:55:05",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -3839,7 +4159,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:41:18",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-05 12:55:04",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -5332,6 +5652,84 @@
         "summary": "Website (https://thecarbonbar.ca/) is live, but our technical audit found 2 conversion bottlenecks including Slow website response time (2725 ms) causing 40%+ mobile visitors to bounce, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "Slow website response time (2725 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 328,
+      "business_name": "Arsicault Bakery",
+      "category": "Bakery",
+      "location": "San Francisco, CA, USA",
+      "phone": "(415) 926-5155",
+      "email": "",
+      "website": "https://arsicault-bakery.com/",
+      "place_url": "https://www.google.com/maps/place/Arsicault+Bakery/data=!4m7!3m6!1s0x80858112994842f7:0xac8648260314bc5e!8m2!3d37.7808373!4d-122.4133492!16s%2Fg%2F11j54w2gpd!19sChIJ90JImRKBhYARXrwUAyZIhqw",
+      "address": "87 McAllister St, San Francisco, CA 94102",
+      "rating": 4.6,
+      "reviews_count": 1289,
+      "reviews_snippet": "The croissants are worth the hype. Tried the blackberry almond croissant and it was delicious--filling was soft and pillowy with just the right amount of paste to bread ratio. Not overly sweet and spread across so you were able to enjoy it",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 116, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Bakery\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Arsicault Bakery\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/arsicault-bakery-328.html\", \"instagram_url\": \"https://www.instagram.com/arsicaultbakery/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_328_arsicault_bakery_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_328_arsicault_bakery_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_328_arsicault_bakery_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://arsicault-bakery.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Bakery, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Bakery\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Arsicault Bakery",
+      "draft_email_body": "Hi Arsicault Bakery team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in San Francisco, CA, USA, so I checked out arsicault-bakery.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for bakery.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Arsicault Bakery:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/arsicault-bakery-328.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Arsicault Bakery team! Saw your 4.6★ reviews in San Francisco, CA, USA and noticed a quick mobile conversion gap on arsicault-bakery.com. I put together a free modernized website preview for Arsicault Bakery — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/arsicault-bakery-328.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 12:57:09",
+      "updated_at": "2026-12-05 12:58:10",
+      "screenshot_desktop": "/screenshots/lead_328_arsicault_bakery_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_328_arsicault_bakery_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/arsicaultbakery/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/arsicault-bakery-328.html",
+      "draft_dm_msg": "Hey Arsicault Bakery! Saw your 4.6★ reviews in San Francisco, CA, USA and whipped up a free modern mobile redesign preview for arsicault-bakery.com: 👉 https://ebadali007.github.io/lead-hunter/demos/arsicault-bakery-328.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 116,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Bakery",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Arsicault Bakery"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/arsicault-bakery-328.html",
+        "instagram_url": "https://www.instagram.com/arsicaultbakery/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_328_arsicault_bakery_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_328_arsicault_bakery_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_328_arsicault_bakery_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://arsicault-bakery.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Bakery, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Bakery",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -7511,6 +7909,238 @@
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 332,
+      "business_name": "Doppio Coffee & Brunch",
+      "category": "Coffee shop",
+      "location": "San Francisco, CA, USA",
+      "phone": "(628) 867-7985",
+      "email": "doppiocafesf@gmail.com",
+      "website": "https://doppiosf.com/",
+      "place_url": "https://www.google.com/maps/place/Doppio+Coffee+%26+Brunch/data=!4m7!3m6!1s0x8085812d18e6cbcb:0xe4a3e4768b7dddbb!8m2!3d37.7733151!4d-122.4180126!16s%2Fg%2F11xd025nsg!19sChIJy8vmGC2BhYARu919i3bko-Q",
+      "address": "1551 Mission St, San Francisco, CA 94103",
+      "rating": 4.8,
+      "reviews_count": 544,
+      "reviews_snippet": "We found this place when we were traveling from Vegas,  and I must say it’s a total GEM.  The dining area is cozy with a decent amount of seating.  The drinks and food are absolutely delicious.  We tried many different drinks and food …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 254, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"The Best Coffee in San Francisco | Doppio Coffee & Brunch\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/doppio-coffee-brunch-332.html\", \"instagram_url\": \"https://www.instagram.com/doppiosf/\", \"facebook_url\": \"https://www.facebook.com/profile.php\", \"contact_form_url\": \"https://doppiosf.com/contact/\", \"screenshot_url\": \"/screenshots/lead_332_doppio_coffee_brunch_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_332_doppio_coffee_brunch_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_332_doppio_coffee_brunch_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://doppiosf.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Doppio Coffee & Brunch",
+      "draft_email_body": "Hi Doppio Coffee & Brunch team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in San Francisco, CA, USA, so I checked out doppiosf.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Doppio Coffee & Brunch:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/doppio-coffee-brunch-332.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Doppio Coffee & Brunch team! Saw your 4.8★ reviews in San Francisco, CA, USA and noticed a quick mobile conversion gap on doppiosf.com. I put together a free modernized website preview for Doppio Coffee & Brunch — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/doppio-coffee-brunch-332.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 12:57:09",
+      "updated_at": "2026-12-05 13:00:19",
+      "screenshot_desktop": "/screenshots/lead_332_doppio_coffee_brunch_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_332_doppio_coffee_brunch_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/doppiosf/",
+      "facebook_url": "https://www.facebook.com/profile.php",
+      "contact_form_url": "https://doppiosf.com/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/doppio-coffee-brunch-332.html",
+      "draft_dm_msg": "Hey Doppio Coffee & Brunch! Saw your 4.8★ reviews in San Francisco, CA, USA and whipped up a free modern mobile redesign preview for doppiosf.com: 👉 https://ebadali007.github.io/lead-hunter/demos/doppio-coffee-brunch-332.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 254,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "The Best Coffee in San Francisco | Doppio Coffee & Brunch"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/doppio-coffee-brunch-332.html",
+        "instagram_url": "https://www.instagram.com/doppiosf/",
+        "facebook_url": "https://www.facebook.com/profile.php",
+        "contact_form_url": "https://doppiosf.com/contact/",
+        "screenshot_url": "/screenshots/lead_332_doppio_coffee_brunch_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_332_doppio_coffee_brunch_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_332_doppio_coffee_brunch_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://doppiosf.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 331,
+      "business_name": "Baklavastory.",
+      "category": "Bakery",
+      "location": "San Francisco, CA, USA",
+      "phone": "(415) 766-7929",
+      "email": "",
+      "website": "https://www.baklavastory.com/",
+      "place_url": "https://www.google.com/maps/place/Baklavastory./data=!4m7!3m6!1s0x808f7f8db5407775:0xccc30c2c271ebed9!8m2!3d37.7679709!4d-122.4137207!16s%2Fg%2F11s4fgck2f!19sChIJdXdAtY1_j4AR2b4eJywMw8w",
+      "address": "1830 Harrison St Ste B, San Francisco, CA 94103",
+      "rating": 4.9,
+      "reviews_count": 849,
+      "reviews_snippet": "This spot is just amazing, one of the reasons that SF is such a great food destination. I've been fortunate to travel around the world and have eaten baklava all over, and somehow this is still the best baklava I have ever had. The quality",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 66, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"BaklavaStory\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/baklavastory-331.html\", \"instagram_url\": \"https://www.instagram.com/baklava.story/\", \"facebook_url\": \"https://www.facebook.com/Baklava.story\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_331_baklavastory_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_331_baklavastory_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_331_baklavastory_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.baklavastory.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Baklavastory.",
+      "draft_email_body": "Hi Baklavastory. team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in San Francisco, CA, USA, so I checked out baklavastory.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Baklavastory.:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/baklavastory-331.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Baklavastory. team! Saw your 4.9★ reviews in San Francisco, CA, USA and noticed a quick mobile conversion gap on baklavastory.com. I put together a free modernized website preview for Baklavastory. — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/baklavastory-331.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 12:57:09",
+      "updated_at": "2026-12-05 12:59:37",
+      "screenshot_desktop": "/screenshots/lead_331_baklavastory_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_331_baklavastory_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/baklava.story/",
+      "facebook_url": "https://www.facebook.com/Baklava.story",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/baklavastory-331.html",
+      "draft_dm_msg": "Hey Baklavastory.! Saw your 4.9★ reviews in San Francisco, CA, USA and whipped up a free modern mobile redesign preview for baklavastory.com: 👉 https://ebadali007.github.io/lead-hunter/demos/baklavastory-331.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 66,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "BaklavaStory"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/baklavastory-331.html",
+        "instagram_url": "https://www.instagram.com/baklava.story/",
+        "facebook_url": "https://www.facebook.com/Baklava.story",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_331_baklavastory_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_331_baklavastory_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_331_baklavastory_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.baklavastory.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 329,
+      "business_name": "Butter & Crumble",
+      "category": "Bakery",
+      "location": "San Francisco, CA, USA",
+      "phone": "(415) 874-9484",
+      "email": "salina@butterandcrumble.com",
+      "website": "https://butterandcrumble.com/",
+      "place_url": "https://www.google.com/maps/place/Butter+%26+Crumble/data=!4m7!3m6!1s0x808581c387a8b12f:0x786e8f4be25357e2!8m2!3d37.805052!4d-122.4096941!16s%2Fg%2F11krvyts1_!19sChIJL7Goh8OBhYAR4ldT4kuPbng",
+      "address": "271 Francisco St, San Francisco, CA 94133",
+      "rating": 4.4,
+      "reviews_count": 616,
+      "reviews_snippet": "It's good if you're able to just stop by but I wouldn't say it's particularly good enough to wait 1-2 hours in line. Some of the items are definitely better than others, I'd say their croissant type items are the best, especially fresh. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 328, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Home - Butter & Crumble\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/butter-crumble-329.html\", \"instagram_url\": \"https://www.instagram.com/butter.and.crumble/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_329_butter_crumble_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_329_butter_crumble_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_329_butter_crumble_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://butterandcrumble.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Butter & Crumble",
+      "draft_email_body": "Hi Butter & Crumble team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in San Francisco, CA, USA, so I checked out butterandcrumble.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Butter & Crumble:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/butter-crumble-329.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Butter & Crumble team! Saw your 4.4★ reviews in San Francisco, CA, USA and noticed a quick mobile conversion gap on butterandcrumble.com. I put together a free modernized website preview for Butter & Crumble — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/butter-crumble-329.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 12:57:09",
+      "updated_at": "2026-12-05 12:58:37",
+      "screenshot_desktop": "/screenshots/lead_329_butter_crumble_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_329_butter_crumble_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/butter.and.crumble/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/butter-crumble-329.html",
+      "draft_dm_msg": "Hey Butter & Crumble! Saw your 4.4★ reviews in San Francisco, CA, USA and whipped up a free modern mobile redesign preview for butterandcrumble.com: 👉 https://ebadali007.github.io/lead-hunter/demos/butter-crumble-329.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 328,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Home - Butter & Crumble"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/butter-crumble-329.html",
+        "instagram_url": "https://www.instagram.com/butter.and.crumble/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_329_butter_crumble_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_329_butter_crumble_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_329_butter_crumble_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://butterandcrumble.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -21742,6 +22372,517 @@
   ],
   "logs": [
     {
+      "id": 2601,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'High-End Cafes & Bakeries' in 'San Francisco, CA, USA'. Dispatched 8 outreach messages. Daily emails: 23/60.",
+      "created_at": "2026-12-05 13:01:18"
+    },
+    {
+      "id": 2600,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 8/8] Email dispatched directly to 'Poesia Cafe Montgomery' at info@poesiabakery.com",
+      "created_at": "2026-12-05 13:00:55"
+    },
+    {
+      "id": 2599,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@poesiabakery.com",
+      "created_at": "2026-12-05 13:00:55"
+    },
+    {
+      "id": 2598,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Poesia Cafe Montgomery' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-montgomery-333.html",
+      "created_at": "2026-12-05 13:00:54"
+    },
+    {
+      "id": 2597,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Poesia Cafe Montgomery' -> Desktop: screenshots/lead_333_poesia_cafe_montgomery_desktop.png | Mobile: screenshots/lead_333_poesia_cafe_montgomery_mobile.png",
+      "created_at": "2026-12-05 13:00:53"
+    },
+    {
+      "id": 2596,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Poesia Cafe Montgomery' (http://poesiacafesf.com/) & capturing screenshots...",
+      "created_at": "2026-12-05 13:00:47"
+    },
+    {
+      "id": 2595,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/8] Email dispatched directly to 'Doppio Coffee & Brunch' at doppiocafesf@gmail.com",
+      "created_at": "2026-12-05 13:00:20"
+    },
+    {
+      "id": 2594,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to doppiocafesf@gmail.com",
+      "created_at": "2026-12-05 13:00:20"
+    },
+    {
+      "id": 2593,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Doppio Coffee & Brunch' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/doppio-coffee-brunch-332.html",
+      "created_at": "2026-12-05 13:00:19"
+    },
+    {
+      "id": 2592,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Doppio Coffee & Brunch' -> Desktop: screenshots/lead_332_doppio_coffee_brunch_desktop.png | Mobile: screenshots/lead_332_doppio_coffee_brunch_mobile.png",
+      "created_at": "2026-12-05 13:00:18"
+    },
+    {
+      "id": 2591,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Doppio Coffee & Brunch' (https://doppiosf.com/) & capturing screenshots...",
+      "created_at": "2026-12-05 13:00:11"
+    },
+    {
+      "id": 2590,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 6/8] Contacted 'Baklavastory.' via WhatsApp/Phone at (415) 766-7929",
+      "created_at": "2026-12-05 12:59:37"
+    },
+    {
+      "id": 2589,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (415) 766-7929 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-05 12:59:37"
+    },
+    {
+      "id": 2588,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Baklavastory.' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/baklavastory-331.html",
+      "created_at": "2026-12-05 12:59:37"
+    },
+    {
+      "id": 2587,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Baklavastory.' -> Desktop: screenshots/lead_331_baklavastory_desktop.png | Mobile: screenshots/lead_331_baklavastory_mobile.png",
+      "created_at": "2026-12-05 12:59:37"
+    },
+    {
+      "id": 2586,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Baklavastory.' (https://www.baklavastory.com/) & capturing screenshots...",
+      "created_at": "2026-12-05 12:59:30"
+    },
+    {
+      "id": 2585,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/8] Email dispatched directly to 'Poesia Cafe' at info@poesiabakery.com",
+      "created_at": "2026-12-05 12:59:06"
+    },
+    {
+      "id": 2584,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@poesiabakery.com",
+      "created_at": "2026-12-05 12:59:06"
+    },
+    {
+      "id": 2583,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Poesia Cafe' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-330.html",
+      "created_at": "2026-12-05 12:59:05"
+    },
+    {
+      "id": 2582,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Poesia Cafe' -> Desktop: screenshots/lead_330_poesia_cafe_desktop.png | Mobile: screenshots/lead_330_poesia_cafe_mobile.png",
+      "created_at": "2026-12-05 12:59:04"
+    },
+    {
+      "id": 2581,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Poesia Cafe' (http://www.poesiacafesf.com/) & capturing screenshots...",
+      "created_at": "2026-12-05 12:58:57"
+    },
+    {
+      "id": 2580,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/8] Email dispatched directly to 'Butter & Crumble' at salina@butterandcrumble.com",
+      "created_at": "2026-12-05 12:58:37"
+    },
+    {
+      "id": 2579,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to salina@butterandcrumble.com",
+      "created_at": "2026-12-05 12:58:37"
+    },
+    {
+      "id": 2578,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Butter & Crumble' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/butter-crumble-329.html",
+      "created_at": "2026-12-05 12:58:37"
+    },
+    {
+      "id": 2577,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Butter & Crumble' -> Desktop: screenshots/lead_329_butter_crumble_desktop.png | Mobile: screenshots/lead_329_butter_crumble_mobile.png",
+      "created_at": "2026-12-05 12:58:35"
+    },
+    {
+      "id": 2576,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Butter & Crumble' (https://butterandcrumble.com/) & capturing screenshots...",
+      "created_at": "2026-12-05 12:58:28"
+    },
+    {
+      "id": 2575,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 3/8] Contacted 'Arsicault Bakery' via WhatsApp/Phone at (415) 926-5155",
+      "created_at": "2026-12-05 12:58:10"
+    },
+    {
+      "id": 2574,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (415) 926-5155 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-05 12:58:10"
+    },
+    {
+      "id": 2573,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Arsicault Bakery' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/arsicault-bakery-328.html",
+      "created_at": "2026-12-05 12:58:10"
+    },
+    {
+      "id": 2572,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Arsicault Bakery' -> Desktop: screenshots/lead_328_arsicault_bakery_desktop.png | Mobile: screenshots/lead_328_arsicault_bakery_mobile.png",
+      "created_at": "2026-12-05 12:58:10"
+    },
+    {
+      "id": 2571,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Arsicault Bakery' (https://arsicault-bakery.com/) & capturing screenshots...",
+      "created_at": "2026-12-05 12:58:04"
+    },
+    {
+      "id": 2570,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/8] Email dispatched directly to 'Maison Nico' at info@maisonnico.com",
+      "created_at": "2026-12-05 12:57:49"
+    },
+    {
+      "id": 2569,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@maisonnico.com",
+      "created_at": "2026-12-05 12:57:49"
+    },
+    {
+      "id": 2568,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Maison Nico' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/maison-nico-327.html",
+      "created_at": "2026-12-05 12:57:48"
+    },
+    {
+      "id": 2567,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Maison Nico' -> Desktop: screenshots/lead_327_maison_nico_desktop.png | Mobile: screenshots/lead_327_maison_nico_mobile.png",
+      "created_at": "2026-12-05 12:57:46"
+    },
+    {
+      "id": 2566,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Maison Nico' (http://maisonnico.com/) & capturing screenshots...",
+      "created_at": "2026-12-05 12:57:40"
+    },
+    {
+      "id": 2565,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/8] Email dispatched directly to 'Juniper' at hello@juniper.cafe",
+      "created_at": "2026-12-05 12:57:18"
+    },
+    {
+      "id": 2564,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@juniper.cafe",
+      "created_at": "2026-12-05 12:57:18"
+    },
+    {
+      "id": 2563,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Juniper' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/juniper-326.html",
+      "created_at": "2026-12-05 12:57:16"
+    },
+    {
+      "id": 2562,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Juniper' -> Desktop: screenshots/lead_326_juniper_desktop.png | Mobile: screenshots/lead_326_juniper_mobile.png",
+      "created_at": "2026-12-05 12:57:15"
+    },
+    {
+      "id": 2561,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Juniper' (http://www.juniper.cafe/) & capturing screenshots...",
+      "created_at": "2026-12-05 12:57:09"
+    },
+    {
+      "id": 2560,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'High-End Cafes & Bakeries' in 'San Francisco, CA, USA': Saved 8 new unique leads to database.",
+      "created_at": "2026-12-05 12:57:09"
+    },
+    {
+      "id": 2559,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 8 leads with verified real @IG IDs (skipped 5 without IG).",
+      "created_at": "2026-12-05 12:57:09"
+    },
+    {
+      "id": 2558,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'jina bakes' — no real client Instagram ID found.",
+      "created_at": "2026-12-05 12:57:09"
+    },
+    {
+      "id": 2557,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Unexpected Era Café' — no real client Instagram ID found.",
+      "created_at": "2026-12-05 12:57:08"
+    },
+    {
+      "id": 2556,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Sana’a cafe' — no real client Instagram ID found.",
+      "created_at": "2026-12-05 12:57:07"
+    },
+    {
+      "id": 2555,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Le Carousel Patisserie at Tilden' — no real client Instagram ID found.",
+      "created_at": "2026-12-05 12:57:05"
+    },
+    {
+      "id": 2554,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'LOQUAT' — no real client Instagram ID found.",
+      "created_at": "2026-12-05 12:57:03"
+    },
+    {
+      "id": 2553,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 13 new real businesses.",
+      "created_at": "2026-12-05 12:57:02"
+    },
+    {
+      "id": 2552,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: jina bakes | Bakery | Phone: N/A | Address: 1581 Webster St #150, San Francisco, CA 94115 | Rating: 4.4 (341 reviews) | Website: https://jinabakes.com/",
+      "created_at": "2026-12-05 12:57:02"
+    },
+    {
+      "id": 2551,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Unexpected Era Café | Coffee shop | Phone: N/A | Address: 614 Polk St, San Francisco, CA 94102 | Rating: 4.7 (115 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-05 12:56:55"
+    },
+    {
+      "id": 2550,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Unexpected Era Café' -> Google Maps listing screenshot saved: screenshots/unexpected_era_caf_010a8e_maps.png",
+      "created_at": "2026-12-05 12:56:55"
+    },
+    {
+      "id": 2549,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Poesia Cafe Montgomery | Bakery | Phone: (415) 352-9757 | Address: right at the Montgomery Bart/Muni station, entrance, in One Post Plaza, 1 Post St, San Francisco, CA 94104 | Rating: 4.5 (103 reviews) | Website: http://poesiacafesf.com/",
+      "created_at": "2026-12-05 12:56:48"
+    },
+    {
+      "id": 2548,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Doppio Coffee & Brunch | Coffee shop | Phone: (628) 867-7985 | Address: 1551 Mission St, San Francisco, CA 94103 | Rating: 4.8 (544 reviews) | Website: https://doppiosf.com/",
+      "created_at": "2026-12-05 12:56:40"
+    },
+    {
+      "id": 2547,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Baklavastory. | Bakery | Phone: (415) 766-7929 | Address: 1830 Harrison St Ste B, San Francisco, CA 94103 | Rating: 4.9 (849 reviews) | Website: https://www.baklavastory.com/",
+      "created_at": "2026-12-05 12:56:35"
+    },
+    {
+      "id": 2546,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Sana’a cafe | Coffee shop | Phone: (628) 290-9460 | Address: 27 Drumm St, San Francisco, CA 94111 | Rating: 4.7 (147 reviews) | Website: http://thesanaacafe.com/",
+      "created_at": "2026-12-05 12:56:28"
+    },
+    {
+      "id": 2545,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Poesia Cafe | Bakery | Phone: N/A | Address: 4076 18th St Downstairs, San Francisco, CA 94114 | Rating: 4.5 (230 reviews) | Website: http://www.poesiacafesf.com/",
+      "created_at": "2026-12-05 12:56:20"
+    },
+    {
+      "id": 2544,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Butter & Crumble | Bakery | Phone: (415) 874-9484 | Address: 271 Francisco St, San Francisco, CA 94133 | Rating: 4.4 (616 reviews) | Website: https://butterandcrumble.com/",
+      "created_at": "2026-12-05 12:56:14"
+    },
+    {
+      "id": 2543,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Arsicault Bakery | Bakery | Phone: (415) 926-5155 | Address: 87 McAllister St, San Francisco, CA 94102 | Rating: 4.6 (1289 reviews) | Website: https://arsicault-bakery.com/",
+      "created_at": "2026-12-05 12:56:06"
+    },
+    {
+      "id": 2542,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Le Carousel Patisserie at Tilden | Bakery | Phone: (510) 214-6535 | Address: 345 Taylor St, San Francisco, CA 94102 | Rating: 4.9 (223 reviews) | Website: https://www.carousel-patisserie.com/",
+      "created_at": "2026-12-05 12:56:00"
+    },
+    {
+      "id": 2541,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: LOQUAT | Bakery | Phone: (415) 932-6816 | Address: 198 Gough St, San Francisco, CA 94102 | Rating: 4.6 (429 reviews) | Website: http://loquatsf.com/",
+      "created_at": "2026-12-05 12:55:53"
+    },
+    {
+      "id": 2540,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Maison Nico | Cafe | Phone: (415) 359-1000 | Address: 710 Montgomery St, San Francisco, CA 94111 | Rating: 4.6 (707 reviews) | Website: http://maisonnico.com/",
+      "created_at": "2026-12-05 12:55:46"
+    },
+    {
+      "id": 2539,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Juniper | Bakery | Phone: N/A | Address: 1401 Polk St, San Francisco, CA 94109 | Rating: 4.7 (699 reviews) | Website: http://www.juniper.cafe/",
+      "created_at": "2026-12-05 12:55:38"
+    },
+    {
+      "id": 2538,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 13 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-05 12:55:29"
+    },
+    {
+      "id": 2537,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'High-End Cafes & Bakeries in San Francisco, CA, USA' (target 24 new leads)",
+      "created_at": "2026-12-05 12:55:06"
+    },
+    {
+      "id": 2536,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #22: 'High-End Cafes & Bakeries' in 'San Francisco, CA, USA' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-05 12:55:06"
+    },
+    {
+      "id": 2535,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Canoe' at donations@oliverbonacini.com",
+      "created_at": "2026-12-05 12:55:06"
+    },
+    {
+      "id": 2534,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to donations@oliverbonacini.com",
+      "created_at": "2026-12-05 12:55:06"
+    },
+    {
+      "id": 2533,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Antler Kitchen & Bar' at info@antlerkitchenbar.com",
+      "created_at": "2026-12-05 12:55:05"
+    },
+    {
+      "id": 2532,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@antlerkitchenbar.com",
+      "created_at": "2026-12-05 12:55:05"
+    },
+    {
+      "id": 2531,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Lal Chand Cafe' at redmoonbakeryfdk@gmail.com",
+      "created_at": "2026-12-05 12:55:04"
+    },
+    {
+      "id": 2530,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to redmoonbakeryfdk@gmail.com",
+      "created_at": "2026-12-05 12:55:04"
+    },
+    {
+      "id": 2529,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 12/60 emails sent.",
+      "created_at": "2026-12-05 12:54:54"
+    },
+    {
       "id": 2528,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -21929,527 +23070,16 @@
       "module": "AUDITOR",
       "message": "Live Website Screenshots captured for 'Clear Launch' -> Desktop: screenshots/lead_320_clear_launch_desktop.png | Mobile: screenshots/lead_320_clear_launch_mobile.png",
       "created_at": "2026-12-05 02:19:29"
-    },
-    {
-      "id": 2501,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Clear Launch' (https://www.clearlaunch.com/) & capturing screenshots...",
-      "created_at": "2026-12-05 02:19:23"
-    },
-    {
-      "id": 2500,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'TekRevol Austin | Mobile App Development Company' at info@tekrevol.com",
-      "created_at": "2026-12-05 02:18:59"
-    },
-    {
-      "id": 2499,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@tekrevol.com",
-      "created_at": "2026-12-05 02:18:59"
-    },
-    {
-      "id": 2498,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'TekRevol Austin | Mobile App Development Company' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/tekrevol-austin-mobile-app-development-compan-319.html",
-      "created_at": "2026-12-05 02:18:58"
-    },
-    {
-      "id": 2497,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'TekRevol Austin | Mobile App Development Company' -> Desktop: screenshots/lead_319_tekrevol_austin_mobile_app_development_company_desktop.png | Mobile: screenshots/lead_319_tekrevol_austin_mobile_app_development_company_mobile.png",
-      "created_at": "2026-12-05 02:18:58"
-    },
-    {
-      "id": 2496,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'TekRevol Austin | Mobile App Development Company' (https://www.tekrevol.com/app-development-austin?utm_source=google&utm_medium=organic&utm_campaign=gmb_austin) & capturing screenshots...",
-      "created_at": "2026-12-05 02:18:52"
-    },
-    {
-      "id": 2495,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/9] Contacted 'Trango Tech - Mobile App Development Company Austin' via WhatsApp/Phone at (833) 442-2270",
-      "created_at": "2026-12-05 02:18:34"
-    },
-    {
-      "id": 2494,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (833) 442-2270 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-05 02:18:34"
-    },
-    {
-      "id": 2493,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Trango Tech - Mobile App Development Company Austin' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/trango-tech-mobile-app-development-company-au-318.html",
-      "created_at": "2026-12-05 02:18:34"
-    },
-    {
-      "id": 2492,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Trango Tech - Mobile App Development Company Austin' -> Desktop: screenshots/lead_318_trango_tech_mobile_app_development_company_austin_desktop.png | Mobile: screenshots/lead_318_trango_tech_mobile_app_development_company_austin_mobile.png",
-      "created_at": "2026-12-05 02:18:28"
-    },
-    {
-      "id": 2491,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Trango Tech - Mobile App Development Company Austin' (https://locations.trangotech.com/app-development-austin/) & capturing screenshots...",
-      "created_at": "2026-12-05 02:18:15"
-    },
-    {
-      "id": 2490,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Whizcamp - Trusted Web & Mobile App Development Company USA' at info@whizcamp.us",
-      "created_at": "2026-12-05 02:17:50"
-    },
-    {
-      "id": 2489,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@whizcamp.us",
-      "created_at": "2026-12-05 02:17:50"
-    },
-    {
-      "id": 2488,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Whizcamp - Trusted Web & Mobile App Development Company USA' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/whizcamp-trusted-web-mobile-app-development-c-317.html",
-      "created_at": "2026-12-05 02:17:50"
-    },
-    {
-      "id": 2487,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Whizcamp - Trusted Web & Mobile App Development Company USA' -> Desktop: screenshots/lead_317_whizcamp_trusted_web_mobile_app_development_company_usa_desktop.png | Mobile: screenshots/lead_317_whizcamp_trusted_web_mobile_app_development_company_usa_mobile.png",
-      "created_at": "2026-12-05 02:17:49"
-    },
-    {
-      "id": 2486,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Whizcamp - Trusted Web & Mobile App Development Company USA' (https://whizcamp.us/) & capturing screenshots...",
-      "created_at": "2026-12-05 02:17:42"
-    },
-    {
-      "id": 2485,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Tech Startups & Software' in 'Austin, TX, USA': Saved 9 new unique leads to database.",
-      "created_at": "2026-12-05 02:17:42"
-    },
-    {
-      "id": 2484,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 14 new real businesses.",
-      "created_at": "2026-12-05 02:17:42"
-    },
-    {
-      "id": 2483,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Tech Ranch Austin | Business development service | Phone: (737) 260-0488 | Address: 535 E 5th St., Austin, TX 78701 | Rating: 4.4 (28 reviews) | Website: http://www.techranchaustin.com/",
-      "created_at": "2026-12-05 02:17:42"
-    },
-    {
-      "id": 2482,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: AppSumo | Software company | Phone: N/A | Address: 1305 E 6th St APT 3, Austin, TX 78702 | Rating: 4.7 (199 reviews) | Website: http://appsumo.com/",
-      "created_at": "2026-12-05 02:17:29"
-    },
-    {
-      "id": 2481,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Hypori - Austin Technology Hub | Software company | Phone: (833) 639-3964 | Address: 11044 Research Blvd B530, Austin, TX 78759 | Rating: 5.0 (6 reviews) | Website: https://hypori.com/",
-      "created_at": "2026-12-05 02:17:20"
-    },
-    {
-      "id": 2480,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Bolder Apps | Top Mobile App Developers in Austin | Software company | Phone: (860) 513-2322 | Address: 1201 E Cesar Chavez St, Austin, TX 78702 | Rating: 5.0 (22 reviews) | Website: https://www.bolderapps.com/locations/austin?_gbp",
-      "created_at": "2026-12-05 02:17:13"
-    },
-    {
-      "id": 2479,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Zilker Technology | Software company | Phone: (512) 771-8239 | Address: 200 E 6th St Ste 201, Austin, TX 78701 | Rating: 5.0 (3 reviews) | Website: http://ztech.io/",
-      "created_at": "2026-12-05 02:17:06"
-    },
-    {
-      "id": 2478,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Place Technology | Software company | Phone: N/A | Address: 3700 Thompson St Ste 200, Austin, TX 78702 | Rating: 5.0 (1 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-05 02:16:59"
-    },
-    {
-      "id": 2477,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Place Technology' -> Google Maps listing screenshot saved: screenshots/place_technology_6742a0_maps.png",
-      "created_at": "2026-12-05 02:16:59"
-    },
-    {
-      "id": 2476,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Simpat Tech - Custom Software Development Company | Software company | Phone: (833) 545-1276 | Address: 3800 N Lamar Blvd #200, Austin, TX 78756 | Rating: 5.0 (3 reviews) | Website: http://simpat.tech/",
-      "created_at": "2026-12-05 02:16:54"
-    },
-    {
-      "id": 2475,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Syberry Corporation | Software company | Phone: (512) 400-0056 | Address: 5910 Courtyard Dr #105, Austin, TX 78731 | Rating: 4.8 (16 reviews) | Website: https://www.syberry.com/",
-      "created_at": "2026-12-05 02:16:48"
-    },
-    {
-      "id": 2474,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Apptechies | Software company | Phone: (317) 884-8958 | Address: 701 Tillery St Unit 12, 3014, Austin, TX 78702 | Rating: 5.0 (12 reviews) | Website: https://apptechies.com/",
-      "created_at": "2026-12-05 02:16:41"
-    },
-    {
-      "id": 2473,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: SwipedOn USA Workplace Sign In System | Software company | Phone: (737) 252-3776 | Address: 119 Nueces St, Austin, TX 78701 | Rating: 4.9 (16 reviews) | Website: https://www.swipedon.com/",
-      "created_at": "2026-12-05 02:16:33"
-    },
-    {
-      "id": 2472,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Clear Launch | Software company | Phone: (512) 270-3976 | Address: 8900 Shoal Creek Blvd #127, Austin, TX 78757 | Rating: 5.0 (19 reviews) | Website: https://www.clearlaunch.com/",
-      "created_at": "2026-12-05 02:16:23"
-    },
-    {
-      "id": 2471,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: TekRevol Austin | Mobile App Development Company | Software company | Phone: (737) 390-0072 | Address: 701 Brazos St Ste 500, Austin, TX 78701 | Rating: 4.9 (7 reviews) | Website: https://www.tekrevol.com/app-development-austin?utm_source=google&utm_medium=organic&utm_campaign=gmb_austin",
-      "created_at": "2026-12-05 02:16:16"
-    },
-    {
-      "id": 2470,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Trango Tech - Mobile App Development Company Austin | Software company | Phone: (833) 442-2270 | Address: 701 Brazos St 4th floor ste 415, Austin, TX 78701 | Rating: 5.0 (3 reviews) | Website: https://locations.trangotech.com/app-development-austin/",
-      "created_at": "2026-12-05 02:16:10"
-    },
-    {
-      "id": 2469,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Whizcamp - Trusted Web & Mobile App Development Company USA | Software company | Phone: (737) 371-9006 | Address: 1595, 701 Tillery St #12, Austin, TX 78702 | Rating: 5.0 (5 reviews) | Website: https://whizcamp.us/",
-      "created_at": "2026-12-05 02:16:00"
-    },
-    {
-      "id": 2468,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 47 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-05 02:15:49"
-    },
-    {
-      "id": 2467,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Tech Startups & Software in Austin, TX, USA' (target 14 new leads)",
-      "created_at": "2026-12-05 02:14:58"
-    },
-    {
-      "id": 2466,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #21: 'Tech Startups & Software' in 'Austin, TX, USA' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-05 02:14:58"
-    },
-    {
-      "id": 2465,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Nicky Oliver Hairdressing' at info@nickyoliver.com",
-      "created_at": "2026-12-05 02:14:58"
-    },
-    {
-      "id": 2464,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@nickyoliver.com",
-      "created_at": "2026-12-05 02:14:58"
-    },
-    {
-      "id": 2463,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Dalton Salon' at hello@daltonstreetsalon.com",
-      "created_at": "2026-12-05 02:14:58"
-    },
-    {
-      "id": 2462,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@daltonstreetsalon.com",
-      "created_at": "2026-12-05 02:14:58"
-    },
-    {
-      "id": 2461,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Melissa Timperley Hair Salon' at appointments@melissa-salons.com",
-      "created_at": "2026-12-05 02:14:57"
-    },
-    {
-      "id": 2460,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to appointments@melissa-salons.com",
-      "created_at": "2026-12-05 02:14:56"
-    },
-    {
-      "id": 2459,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-05 02:14:50"
-    },
-    {
-      "id": 2458,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Landscaping & Tree Services' in 'Calgary, AB, Canada'. Dispatched 9 outreach messages. Daily emails: 26/60.",
-      "created_at": "2026-12-04 16:47:48"
-    },
-    {
-      "id": 2457,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'PRUNE IT UP TREE SERVICE' at pruneitupadmin@siugc.ca",
-      "created_at": "2026-12-04 16:47:20"
-    },
-    {
-      "id": 2456,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to pruneitupadmin@siugc.ca",
-      "created_at": "2026-12-04 16:47:19"
-    },
-    {
-      "id": 2455,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'PRUNE IT UP TREE SERVICE' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/prune-it-up-tree-service-316.html",
-      "created_at": "2026-12-04 16:47:19"
-    },
-    {
-      "id": 2454,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'PRUNE IT UP TREE SERVICE' -> Desktop: screenshots/lead_316_prune_it_up_tree_service_desktop.png | Mobile: screenshots/lead_316_prune_it_up_tree_service_mobile.png",
-      "created_at": "2026-12-04 16:47:15"
-    },
-    {
-      "id": 2453,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'PRUNE IT UP TREE SERVICE' (http://www.siugc.ca/) & capturing screenshots...",
-      "created_at": "2026-12-04 16:47:04"
-    },
-    {
-      "id": 2452,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Total Tree Solutions Ltd' at info@totaltreesolutions.ca",
-      "created_at": "2026-12-04 16:46:42"
-    },
-    {
-      "id": 2451,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@totaltreesolutions.ca",
-      "created_at": "2026-12-04 16:46:42"
-    },
-    {
-      "id": 2450,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Total Tree Solutions Ltd' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/total-tree-solutions-ltd-315.html",
-      "created_at": "2026-12-04 16:46:42"
-    },
-    {
-      "id": 2449,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Total Tree Solutions Ltd' -> Desktop: screenshots/lead_315_total_tree_solutions_ltd_desktop.png | Mobile: screenshots/lead_315_total_tree_solutions_ltd_mobile.png",
-      "created_at": "2026-12-04 16:46:40"
-    },
-    {
-      "id": 2448,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Total Tree Solutions Ltd' (http://totaltreesolutions.ca/) & capturing screenshots...",
-      "created_at": "2026-12-04 16:46:35"
-    },
-    {
-      "id": 2447,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Titan Tree Services Calgary' at michael.leo.descheneaux@gmail.com",
-      "created_at": "2026-12-04 16:46:10"
-    },
-    {
-      "id": 2446,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to michael.leo.descheneaux@gmail.com",
-      "created_at": "2026-12-04 16:46:10"
-    },
-    {
-      "id": 2445,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Titan Tree Services Calgary' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/titan-tree-services-calgary-314.html",
-      "created_at": "2026-12-04 16:46:09"
-    },
-    {
-      "id": 2444,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Titan Tree Services Calgary' -> Desktop: screenshots/lead_314_titan_tree_services_calgary_desktop.png | Mobile: screenshots/lead_314_titan_tree_services_calgary_mobile.png",
-      "created_at": "2026-12-04 16:46:07"
-    },
-    {
-      "id": 2443,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Titan Tree Services Calgary' (https://titantreeservices.ca/) & capturing screenshots...",
-      "created_at": "2026-12-04 16:46:01"
-    },
-    {
-      "id": 2442,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Calgary Tree Experts' at craig@calgarytreeexperts.ca",
-      "created_at": "2026-12-04 16:45:35"
-    },
-    {
-      "id": 2441,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to craig@calgarytreeexperts.ca",
-      "created_at": "2026-12-04 16:45:35"
-    },
-    {
-      "id": 2440,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Calgary Tree Experts' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/calgary-tree-experts-313.html",
-      "created_at": "2026-12-04 16:45:34"
-    },
-    {
-      "id": 2439,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Calgary Tree Experts' -> Desktop: screenshots/lead_313_calgary_tree_experts_desktop.png | Mobile: screenshots/lead_313_calgary_tree_experts_mobile.png",
-      "created_at": "2026-12-04 16:45:33"
-    },
-    {
-      "id": 2438,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Calgary Tree Experts' (http://www.calgarytreeexperts.ca/) & capturing screenshots...",
-      "created_at": "2026-12-04 16:45:25"
-    },
-    {
-      "id": 2437,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 5/9] Contacted 'MSJD Services' via WhatsApp/Phone at +1 403-816-8324",
-      "created_at": "2026-12-04 16:44:55"
-    },
-    {
-      "id": 2436,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 403-816-8324 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-04 16:44:55"
-    },
-    {
-      "id": 2435,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'MSJD Services' -> 🚨 BROKEN / DOWN WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/msjd-services-312.html",
-      "created_at": "2026-12-04 16:44:55"
-    },
-    {
-      "id": 2434,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "No website for 'MSJD Services' -> Saved Digital Audit Card: screenshots/lead_312_msjd_services_maps.png",
-      "created_at": "2026-12-04 16:44:53"
-    },
-    {
-      "id": 2433,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'MSJD Services' (https://calgarylandscaper.ca/) & capturing screenshots...",
-      "created_at": "2026-12-04 16:44:52"
-    },
-    {
-      "id": 2432,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Open Canopy Tree Co.' at info@opencanopytree.com",
-      "created_at": "2026-12-04 16:44:26"
-    },
-    {
-      "id": 2431,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@opencanopytree.com",
-      "created_at": "2026-12-04 16:44:26"
-    },
-    {
-      "id": 2430,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Open Canopy Tree Co.' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/open-canopy-tree-co-311.html",
-      "created_at": "2026-12-04 16:44:25"
-    },
-    {
-      "id": 2429,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Open Canopy Tree Co.' -> Desktop: screenshots/lead_311_open_canopy_tree_co_desktop.png | Mobile: screenshots/lead_311_open_canopy_tree_co_mobile.png",
-      "created_at": "2026-12-04 16:44:20"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 21,
-    "current_city": "Austin, TX, USA",
-    "current_category": "Tech Startups & Software",
-    "total_cycles_completed": 21,
-    "last_run_at": "2026-12-05 02:22:19",
+    "rotation_index": 22,
+    "current_city": "San Francisco, CA, USA",
+    "current_category": "High-End Cafes & Bakeries",
+    "total_cycles_completed": 22,
+    "last_run_at": "2026-12-05 13:01:18",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
