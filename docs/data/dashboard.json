@@ -2,16 +2,16 @@
   "stats": {
     "date": "2026-12-05",
     "current_dow": 6,
-    "total_leads": 325,
-    "today_leads": 17,
-    "high_priority": 109,
+    "total_leads": 334,
+    "today_leads": 26,
+    "high_priority": 110,
     "hot_leads": 1,
-    "emails_today": 24,
+    "emails_today": 37,
     "daily_email_limit": 60,
-    "whatsapps_today": 4,
+    "whatsapps_today": 6,
     "daily_whatsapp_limit": 45,
-    "replies_today": 0,
-    "total_replies": 4,
+    "replies_today": 1,
+    "total_replies": 5,
     "leads_dow": {
       "0": 45,
       "1": 44,
@@ -19,7 +19,7 @@
       "3": 49,
       "4": 25,
       "5": 45,
-      "6": 49
+      "6": 58
     },
     "outreach_dow": {
       "0": 69,
@@ -28,24 +28,24 @@
       "3": 54,
       "4": 43,
       "5": 72,
-      "6": 81
+      "6": 96
     },
-    "lead_growth": "+8.9%",
-    "outreach_growth": "+12.5%",
+    "lead_growth": "+28.9%",
+    "outreach_growth": "+33.3%",
     "filter_counts": {
-      "all": 325,
-      "high_priority": 109,
+      "all": 334,
+      "high_priority": 110,
       "hot": 1,
-      "email_sent": 179,
-      "wa_sent": 93,
-      "high_score": 133
+      "email_sent": 186,
+      "wa_sent": 95,
+      "high_score": 139
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "San Francisco, CA, USA",
-      "category": "High-End Cafes & Bakeries",
+      "location": "London, UK",
+      "category": "Private Medical Practices & Clinics",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -205,6 +205,84 @@
           "Launch a fast, mobile-first website for Place Technology in 48 hours",
           "Integrate direct commission-free online ordering / booking + WhatsApp alerts",
           "Optimize Local SEO to capture top Google Maps & organic search traffic"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 336,
+      "business_name": "Private Medical Clinic London",
+      "category": "General practitioner",
+      "location": "London, UK",
+      "phone": "+44 20 8050 0379",
+      "email": "hello@privatemedicalclinic.co.uk",
+      "website": "https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button",
+      "place_url": "https://www.google.com/maps/place/Private+Medical+Clinic+London/data=!4m7!3m6!1s0x48761bafed351a9b:0x2024d656d63d20fc!8m2!3d51.5166479!4d-0.1547329!16s%2Fg%2F11lcycxj85!19sChIJmxo17a8bdkgR_CA91lbWJCA",
+      "address": "Light Centre, 10 Portman Square, Baker St, London W1H 6AZ, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 132,
+      "reviews_snippet": "I had a really positive experience with Dr Soni. During my appointment he made me feel genuinely heard. He took his time, asked thoughtful questions and explained everything clearly. He then followed up with a phone call to go through my …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 75, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for General practitioner\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Private Medical Clinic London | Address & Hours\"}, \"buying_signal\": \"💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)\", \"buying_signal_score\": 90, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/private-medical-clinic-london-336.html\", \"instagram_url\": \"https://www.instagram.com/privatemedicalclinicuk/\", \"facebook_url\": \"https://www.facebook.com/privatemedicalclinicuk\", \"contact_form_url\": \"https://www.privatemedicalclinic.com/contact-us\", \"screenshot_url\": \"/screenshots/lead_336_private_medical_clinic_london_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_336_private_medical_clinic_london_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_336_private_medical_clinic_london_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for General practitioner\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Private Medical Clinic London",
+      "draft_email_body": "Hi Private Medical Clinic London team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in London, UK, so I checked out privatemedicalclinic.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for general practitioner.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Private Medical Clinic London:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/private-medical-clinic-london-336.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Private Medical Clinic London team! Saw your 4.7★ reviews in London, UK and noticed a quick mobile conversion gap on privatemedicalclinic.com. I put together a free modernized website preview for Private Medical Clinic London — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/private-medical-clinic-london-336.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 22:40:56",
+      "updated_at": "2026-12-05 22:42:06",
+      "screenshot_desktop": "/screenshots/lead_336_private_medical_clinic_london_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_336_private_medical_clinic_london_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/privatemedicalclinicuk/",
+      "facebook_url": "https://www.facebook.com/privatemedicalclinicuk",
+      "contact_form_url": "https://www.privatemedicalclinic.com/contact-us",
+      "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+      "buying_signal_score": 90,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/private-medical-clinic-london-336.html",
+      "draft_dm_msg": "Hey Private Medical Clinic London! Saw your 4.7★ reviews in London, UK and whipped up a free modern mobile redesign preview for privatemedicalclinic.com: 👉 https://ebadali007.github.io/lead-hunter/demos/private-medical-clinic-london-336.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 75,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Private Medical Clinic London | Address & Hours"
+        },
+        "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+        "buying_signal_score": 90,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/private-medical-clinic-london-336.html",
+        "instagram_url": "https://www.instagram.com/privatemedicalclinicuk/",
+        "facebook_url": "https://www.facebook.com/privatemedicalclinicuk",
+        "contact_form_url": "https://www.privatemedicalclinic.com/contact-us",
+        "screenshot_url": "/screenshots/lead_336_private_medical_clinic_london_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_336_private_medical_clinic_london_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_336_private_medical_clinic_london_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
       }
@@ -3658,7 +3736,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-17 12:02:49",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-05 22:35:53",
       "screenshot_desktop": "/screenshots/lead_45_rasa_desktop.png",
       "screenshot_mobile": "/screenshots/lead_45_rasa_mobile.png",
       "maps_screenshot": "",
@@ -4263,6 +4341,88 @@
         "issues_found": [
           "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No direct commission-free online ordering or instant booking workflow found for Boat tour agency"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 342,
+      "business_name": "Regent Street Clinic London King's Cross",
+      "category": "Medical clinic",
+      "location": "London, UK",
+      "phone": "+44 115 947 5498",
+      "email": "enquiries@regentstreetclinic.co.uk",
+      "website": "https://www.regentstreetclinic.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Regent+Street+Clinic+London+King%27s+Cross/data=!4m7!3m6!1s0x48761befedd5d111:0x2be5c87c3fece547!8m2!3d51.5299165!4d-0.1201951!16s%2Fg%2F11nq9488bq!19sChIJEdHV7e8bdkgRR-XsP3zI5Ss",
+      "address": "344-354 Gray's Inn Rd, London WC1X 8BP, United Kingdom",
+      "rating": 4.9,
+      "reviews_count": 51,
+      "reviews_snippet": "Worth the complete 5 stars. From booking down to attending the appointment everything was effortless. Was greeted by one the friendliest nurses I’ve ever come across! whole process was efficient and informative. Would defo recommended this",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 38,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 38, \"load_time_ms\": 311, \"is_https\": true, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No direct commission-free online ordering or instant booking workflow found for Medical clinic\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"The page is temporarily unavailable\"}, \"buying_signal\": \"📱 SLOW / NON-MOBILE WEBSITE\", \"buying_signal_score\": 82, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/regent-street-clinic-london-king-s-cross-342.html\", \"instagram_url\": \"https://www.instagram.com/regentstreetclinicuk/\", \"facebook_url\": \"https://www.facebook.com/regentstreetclinic1\", \"contact_form_url\": \"https://www.regentstreetclinic.co.uk/contact-us/\", \"screenshot_url\": \"/screenshots/lead_342_regent_street_clinic_london_king_s_cross_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_342_regent_street_clinic_london_king_s_cross_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_342_regent_street_clinic_london_king_s_cross_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.regentstreetclinic.co.uk/) is live, but our technical audit found 4 conversion bottlenecks including Not mobile-friendly (Missing responsive mobile viewport optimization), No direct commission-free online ordering or instant booking workflow found for Medical clinic.\", \"issues_found\": [\"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No direct commission-free online ordering or instant booking workflow found for Medical clinic\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Regent Street Clinic London King's Cross",
+      "draft_email_body": "Hi Regent Street Clinic London King's Cross team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in London, UK, so I checked out regentstreetclinic.co.uk on my phone and noticed not mobile-friendly (missing responsive mobile viewport optimization).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Regent Street Clinic London King's Cross:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/regent-street-clinic-london-king-s-cross-342.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Regent Street Clinic London King's Cross team! Saw your 4.9★ reviews in London, UK and noticed a quick mobile conversion gap on regentstreetclinic.co.uk. I put together a free modernized website preview for Regent Street Clinic London King's Cross — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/regent-street-clinic-london-king-s-cross-342.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 22:40:56",
+      "updated_at": "2026-12-05 22:45:34",
+      "screenshot_desktop": "/screenshots/lead_342_regent_street_clinic_london_king_s_cross_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_342_regent_street_clinic_london_king_s_cross_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/regentstreetclinicuk/",
+      "facebook_url": "https://www.facebook.com/regentstreetclinic1",
+      "contact_form_url": "https://www.regentstreetclinic.co.uk/contact-us/",
+      "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+      "buying_signal_score": 82,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/regent-street-clinic-london-king-s-cross-342.html",
+      "draft_dm_msg": "Hey Regent Street Clinic London King's Cross! Saw your 4.9★ reviews in London, UK and whipped up a free modern mobile redesign preview for regentstreetclinic.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/regent-street-clinic-london-king-s-cross-342.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 38,
+          "load_time_ms": 311,
+          "is_https": true,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+            "No direct commission-free online ordering or instant booking workflow found for Medical clinic",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "The page is temporarily unavailable"
+        },
+        "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+        "buying_signal_score": 82,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/regent-street-clinic-london-king-s-cross-342.html",
+        "instagram_url": "https://www.instagram.com/regentstreetclinicuk/",
+        "facebook_url": "https://www.facebook.com/regentstreetclinic1",
+        "contact_form_url": "https://www.regentstreetclinic.co.uk/contact-us/",
+        "screenshot_url": "/screenshots/lead_342_regent_street_clinic_london_king_s_cross_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_342_regent_street_clinic_london_king_s_cross_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_342_regent_street_clinic_london_king_s_cross_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.regentstreetclinic.co.uk/) is live, but our technical audit found 4 conversion bottlenecks including Not mobile-friendly (Missing responsive mobile viewport optimization), No direct commission-free online ordering or instant booking workflow found for Medical clinic.",
+        "issues_found": [
+          "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+          "No direct commission-free online ordering or instant booking workflow found for Medical clinic",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -5615,7 +5775,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-17 12:02:38",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-05 22:35:53",
       "screenshot_desktop": "/screenshots/lead_44_the_carbon_bar_desktop.png",
       "screenshot_mobile": "/screenshots/lead_44_the_carbon_bar_mobile.png",
       "maps_screenshot": "",
@@ -5652,6 +5812,84 @@
         "summary": "Website (https://thecarbonbar.ca/) is live, but our technical audit found 2 conversion bottlenecks including Slow website response time (2725 ms) causing 40%+ mobile visitors to bounce, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "Slow website response time (2725 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 339,
+      "business_name": "The London Clinic",
+      "category": "Private hospital",
+      "location": "London, UK",
+      "phone": "+44 20 3553 3669",
+      "email": "",
+      "website": "https://www.thelondonclinic.co.uk/?utm_term=gbp",
+      "place_url": "https://www.google.com/maps/place/The+London+Clinic/data=!4m7!3m6!1s0x48761ad0e2ea3e69:0xbda282806ec17b7e!8m2!3d51.5228881!4d-0.1507707!16s%2Fm%2F04jb8x5!19sChIJaT7q4tAadkgRfnvBboCCor0",
+      "address": "20 Devonshire Pl, London W1G 6BW, United Kingdom",
+      "rating": 4.6,
+      "reviews_count": 2343,
+      "reviews_snippet": "A genuinely wonderful experience at The London Clinic!\n\nI spent two nights at The London Clinic following a robotic hysterectomy in …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 534, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Private hospital\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"The London Clinic\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-london-clinic-339.html\", \"instagram_url\": \"https://www.instagram.com/thelondonclinichospital/\", \"facebook_url\": \"https://www.facebook.com/TheLondonClinic\", \"contact_form_url\": \"https://www.thelondonclinic.co.uk/contact-us\", \"screenshot_url\": \"/screenshots/lead_339_the_london_clinic_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_339_the_london_clinic_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_339_the_london_clinic_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.thelondonclinic.co.uk/?utm_term=gbp) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Private hospital, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Private hospital\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for The London Clinic",
+      "draft_email_body": "Hi The London Clinic team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in London, UK, so I checked out thelondonclinic.co.uk on my phone and noticed no direct commission-free online ordering or instant booking workflow found for private hospital.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for The London Clinic:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/the-london-clinic-339.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi The London Clinic team! Saw your 4.6★ reviews in London, UK and noticed a quick mobile conversion gap on thelondonclinic.co.uk. I put together a free modernized website preview for The London Clinic — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-london-clinic-339.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 22:40:56",
+      "updated_at": "2026-12-05 22:44:01",
+      "screenshot_desktop": "/screenshots/lead_339_the_london_clinic_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_339_the_london_clinic_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/thelondonclinichospital/",
+      "facebook_url": "https://www.facebook.com/TheLondonClinic",
+      "contact_form_url": "https://www.thelondonclinic.co.uk/contact-us",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-london-clinic-339.html",
+      "draft_dm_msg": "Hey The London Clinic! Saw your 4.6★ reviews in London, UK and whipped up a free modern mobile redesign preview for thelondonclinic.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/the-london-clinic-339.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 534,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Private hospital",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "The London Clinic"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-london-clinic-339.html",
+        "instagram_url": "https://www.instagram.com/thelondonclinichospital/",
+        "facebook_url": "https://www.facebook.com/TheLondonClinic",
+        "contact_form_url": "https://www.thelondonclinic.co.uk/contact-us",
+        "screenshot_url": "/screenshots/lead_339_the_london_clinic_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_339_the_london_clinic_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_339_the_london_clinic_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.thelondonclinic.co.uk/?utm_term=gbp) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Private hospital, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Private hospital",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -7909,6 +8147,468 @@
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 341,
+      "business_name": "Dr Martin - Private GPs - 14 Harley Street London",
+      "category": "Family practice physician",
+      "location": "London, UK",
+      "phone": "+44 20 4580 1414",
+      "email": "info@drmartingp.com",
+      "website": "https://drmartingp.com/?utm_source=google&utm_medium=local&utm_campaign=harley",
+      "place_url": "https://www.google.com/maps/place/Dr+Martin+-+Private+GPs+-+14+Harley+Street+London/data=!4m7!3m6!1s0x48760ee771f18f7f:0x8f5342769ba33535!8m2!3d51.517557!4d-0.146114!16s%2Fg%2F11b86jcg9c!19sChIJf4_xcecOdkgRNTWjm3ZCU48",
+      "address": "14 Harley St, London W1G 9PQ, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 486,
+      "reviews_snippet": "Dr Martin has been my go-to GP practice for the past two years, making every visit much easier and more relaxed. The space is cosy and welcoming. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 120, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Dr Martin Private GPs London | 14 Harley Street\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/dr-martin-private-gps-14-harley-street-london-341.html\", \"instagram_url\": \"https://www.instagram.com/drmartingp/\", \"facebook_url\": \"https://www.facebook.com/drmartingp\", \"contact_form_url\": \"https://drmartingp.com/contact\", \"screenshot_url\": \"/screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://drmartingp.com/?utm_source=google&utm_medium=local&utm_campaign=harley) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Dr Martin - Private GPs - 14 Harley Street London",
+      "draft_email_body": "Hi Dr Martin - Private GPs - 14 Harley Street London team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in London, UK, so I checked out drmartingp.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Dr Martin - Private GPs - 14 Harley Street London:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/dr-martin-private-gps-14-harley-street-london-341.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Dr Martin - Private GPs - 14 Harley Street London team! Saw your 5.0★ reviews in London, UK and noticed a quick mobile conversion gap on drmartingp.com. I put together a free modernized website preview for Dr Martin - Private GPs - 14 Harley Street London — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/dr-martin-private-gps-14-harley-street-london-341.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 22:40:56",
+      "updated_at": "2026-12-05 22:44:58",
+      "screenshot_desktop": "/screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/drmartingp/",
+      "facebook_url": "https://www.facebook.com/drmartingp",
+      "contact_form_url": "https://drmartingp.com/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/dr-martin-private-gps-14-harley-street-london-341.html",
+      "draft_dm_msg": "Hey Dr Martin - Private GPs - 14 Harley Street London! Saw your 5.0★ reviews in London, UK and whipped up a free modern mobile redesign preview for drmartingp.com: 👉 https://ebadali007.github.io/lead-hunter/demos/dr-martin-private-gps-14-harley-street-london-341.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 120,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Dr Martin Private GPs London | 14 Harley Street"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/dr-martin-private-gps-14-harley-street-london-341.html",
+        "instagram_url": "https://www.instagram.com/drmartingp/",
+        "facebook_url": "https://www.facebook.com/drmartingp",
+        "contact_form_url": "https://drmartingp.com/contact",
+        "screenshot_url": "/screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://drmartingp.com/?utm_source=google&utm_medium=local&utm_campaign=harley) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 340,
+      "business_name": "London Doctors Clinic Private GP",
+      "category": "Doctor",
+      "location": "London, UK",
+      "phone": "+44 20 8712 9378",
+      "email": "enquiries@londondoctorsclinic.co.uk",
+      "website": "https://www.londondoctorsclinic.co.uk/?utm_source=GMBHolb&utm_medium=organic&utm_campaign=LocalSEO",
+      "place_url": "https://www.google.com/maps/place/London+Doctors+Clinic+Private+GP/data=!4m7!3m6!1s0x48761b27dd1b94db:0xf80b4f829d168bf3!8m2!3d51.5174521!4d-0.1194293!16s%2Fg%2F11ff4bx05t!19sChIJ25Qb3ScbdkgR84sWnYJPC_g",
+      "address": "233 High Holborn, London WC1V 7DN, United Kingdom",
+      "rating": 4.5,
+      "reviews_count": 100,
+      "reviews_snippet": "Excellent experience. I am rarely ill but had been so for over a week. No NHS Dr appointments available needless to say. I was seen early and my Dr here was thorough, professional, reassuring and charming as her Receptionist. Appropriate …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 50, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Private Doctors Near Me | UK Private GP London Doctors Clinic\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-private-gp-340.html\", \"instagram_url\": \"https://www.instagram.com/londondoctorsclinic/\", \"facebook_url\": \"https://www.facebook.com/londondoctorsclinic\", \"contact_form_url\": \"https://www.londondoctorsclinic.co.uk/book-an-appointment/\", \"screenshot_url\": \"/screenshots/lead_340_london_doctors_clinic_private_gp_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_340_london_doctors_clinic_private_gp_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_340_london_doctors_clinic_private_gp_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.londondoctorsclinic.co.uk/?utm_source=GMBHolb&utm_medium=organic&utm_campaign=LocalSEO) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for London Doctors Clinic Private GP",
+      "draft_email_body": "Hi London Doctors Clinic Private GP team (quick note for the owner),\n\nLoved seeing your 4.5★ reviews in London, UK, so I checked out londondoctorsclinic.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for London Doctors Clinic Private GP:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-private-gp-340.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi London Doctors Clinic Private GP team! Saw your 4.5★ reviews in London, UK and noticed a quick mobile conversion gap on londondoctorsclinic.co.uk. I put together a free modernized website preview for London Doctors Clinic Private GP — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-private-gp-340.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 22:40:56",
+      "updated_at": "2026-12-05 22:44:26",
+      "screenshot_desktop": "/screenshots/lead_340_london_doctors_clinic_private_gp_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_340_london_doctors_clinic_private_gp_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/londondoctorsclinic/",
+      "facebook_url": "https://www.facebook.com/londondoctorsclinic",
+      "contact_form_url": "https://www.londondoctorsclinic.co.uk/book-an-appointment/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-private-gp-340.html",
+      "draft_dm_msg": "Hey London Doctors Clinic Private GP! Saw your 4.5★ reviews in London, UK and whipped up a free modern mobile redesign preview for londondoctorsclinic.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-private-gp-340.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 50,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Private Doctors Near Me | UK Private GP London Doctors Clinic"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-private-gp-340.html",
+        "instagram_url": "https://www.instagram.com/londondoctorsclinic/",
+        "facebook_url": "https://www.facebook.com/londondoctorsclinic",
+        "contact_form_url": "https://www.londondoctorsclinic.co.uk/book-an-appointment/",
+        "screenshot_url": "/screenshots/lead_340_london_doctors_clinic_private_gp_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_340_london_doctors_clinic_private_gp_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_340_london_doctors_clinic_private_gp_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.londondoctorsclinic.co.uk/?utm_source=GMBHolb&utm_medium=organic&utm_campaign=LocalSEO) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 338,
+      "business_name": "London Doctors Clinic Kensington",
+      "category": "Family practice physician",
+      "location": "London, UK",
+      "phone": "+44 20 3733 5411",
+      "email": "enquiries@londondoctorsclinic.co.uk",
+      "website": "https://www.londondoctorsclinic.co.uk/clinics/kensington/?utm_source=GBKen&utm_medium=organic&utm_campaign=LocalSEO",
+      "place_url": "https://www.google.com/maps/place/London+Doctors+Clinic+Kensington/data=!4m7!3m6!1s0x48760f83a3b1fda7:0x3a4e7e0e2df53063!8m2!3d51.5026007!4d-0.1881358!16s%2Fg%2F11rxyg31gx!19sChIJp_2xo4MPdkgRYzD1LQ5-Tjo",
+      "address": "The Royal Garden Hotel, 2-24, Kensington High St, London W8 4PT, United Kingdom",
+      "rating": 3.9,
+      "reviews_count": 70,
+      "reviews_snippet": "I was extremely happy with the service at London Doctors Clinic in Kensington. Sadiyah the receptionist was so helpful, friendly and very informative. The doctor didn't rush me and I felt so much more at ease after seeing him. I will defini",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 49, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Private GP Kensington | Doctor | London Doctors Clinic\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-kensington-338.html\", \"instagram_url\": \"https://www.instagram.com/londondoctorsclinic/\", \"facebook_url\": \"https://www.facebook.com/londondoctorsclinic\", \"contact_form_url\": \"https://www.londondoctorsclinic.co.uk/book-an-appointment/?clinic_id=38&category_id=1\", \"screenshot_url\": \"/screenshots/lead_338_london_doctors_clinic_kensington_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_338_london_doctors_clinic_kensington_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_338_london_doctors_clinic_kensington_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.londondoctorsclinic.co.uk/clinics/kensington/?utm_source=GBKen&utm_medium=organic&utm_campaign=LocalSEO) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for London Doctors Clinic Kensington",
+      "draft_email_body": "Hi London Doctors Clinic Kensington team (quick note for the owner),\n\nLoved seeing your 3.9★ reviews in London, UK, so I checked out londondoctorsclinic.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for London Doctors Clinic Kensington:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-kensington-338.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi London Doctors Clinic Kensington team! Saw your 3.9★ reviews in London, UK and noticed a quick mobile conversion gap on londondoctorsclinic.co.uk. I put together a free modernized website preview for London Doctors Clinic Kensington — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-kensington-338.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 22:40:56",
+      "updated_at": "2026-12-05 22:43:21",
+      "screenshot_desktop": "/screenshots/lead_338_london_doctors_clinic_kensington_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_338_london_doctors_clinic_kensington_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/londondoctorsclinic/",
+      "facebook_url": "https://www.facebook.com/londondoctorsclinic",
+      "contact_form_url": "https://www.londondoctorsclinic.co.uk/book-an-appointment/?clinic_id=38&category_id=1",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-kensington-338.html",
+      "draft_dm_msg": "Hey London Doctors Clinic Kensington! Saw your 3.9★ reviews in London, UK and whipped up a free modern mobile redesign preview for londondoctorsclinic.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-kensington-338.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 49,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Private GP Kensington | Doctor | London Doctors Clinic"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-kensington-338.html",
+        "instagram_url": "https://www.instagram.com/londondoctorsclinic/",
+        "facebook_url": "https://www.facebook.com/londondoctorsclinic",
+        "contact_form_url": "https://www.londondoctorsclinic.co.uk/book-an-appointment/?clinic_id=38&category_id=1",
+        "screenshot_url": "/screenshots/lead_338_london_doctors_clinic_kensington_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_338_london_doctors_clinic_kensington_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_338_london_doctors_clinic_kensington_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.londondoctorsclinic.co.uk/clinics/kensington/?utm_source=GBKen&utm_medium=organic&utm_campaign=LocalSEO) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 337,
+      "business_name": "London Doctors Clinic Oxford Street",
+      "category": "Doctor",
+      "location": "London, UK",
+      "phone": "+44 20 3733 5411",
+      "email": "enquiries@londondoctorsclinic.co.uk",
+      "website": "https://www.londondoctorsclinic.co.uk/clinics/oxford-street/?utm_source=GBOxSt&utm_medium=organic&utm_campaign=LocalSEO",
+      "place_url": "https://www.google.com/maps/place/London+Doctors+Clinic+Oxford+Street/data=!4m7!3m6!1s0x48761b2d2675778d:0xd12e2bf26f5b3d5b!8m2!3d51.5135797!4d-0.1385772!16s%2Fg%2F11b75j9qw9!19sChIJjXd1Ji0bdkgRWz1bb_IrLtE",
+      "address": "6 Newburgh St, Carnaby, London W1F 7RQ, United Kingdom",
+      "rating": 4.0,
+      "reviews_count": 334,
+      "reviews_snippet": "I developed a really bad respiratory tract infection in London, and needed an urgent Doctor's appointment. Found this clinic online, and booked an appointment for the next day. Dr Dennis was very thorough and reassuring, explained my …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 113, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Private GP Oxford Street | Private Doctors | London Doctors Clinic\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-oxford-street-337.html\", \"instagram_url\": \"https://www.instagram.com/londondoctorsclinic/\", \"facebook_url\": \"https://www.facebook.com/londondoctorsclinic\", \"contact_form_url\": \"https://www.londondoctorsclinic.co.uk/book-an-appointment/?clinic_id=40&category_id=1\", \"screenshot_url\": \"/screenshots/lead_337_london_doctors_clinic_oxford_street_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_337_london_doctors_clinic_oxford_street_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_337_london_doctors_clinic_oxford_street_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.londondoctorsclinic.co.uk/clinics/oxford-street/?utm_source=GBOxSt&utm_medium=organic&utm_campaign=LocalSEO) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for London Doctors Clinic Oxford Street",
+      "draft_email_body": "Hi London Doctors Clinic Oxford Street team (quick note for the owner),\n\nLoved seeing your 4.0★ reviews in London, UK, so I checked out londondoctorsclinic.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for London Doctors Clinic Oxford Street:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-oxford-street-337.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi London Doctors Clinic Oxford Street team! Saw your 4.0★ reviews in London, UK and noticed a quick mobile conversion gap on londondoctorsclinic.co.uk. I put together a free modernized website preview for London Doctors Clinic Oxford Street — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-oxford-street-337.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 22:40:56",
+      "updated_at": "2026-12-05 22:42:43",
+      "screenshot_desktop": "/screenshots/lead_337_london_doctors_clinic_oxford_street_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_337_london_doctors_clinic_oxford_street_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/londondoctorsclinic/",
+      "facebook_url": "https://www.facebook.com/londondoctorsclinic",
+      "contact_form_url": "https://www.londondoctorsclinic.co.uk/book-an-appointment/?clinic_id=40&category_id=1",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-oxford-street-337.html",
+      "draft_dm_msg": "Hey London Doctors Clinic Oxford Street! Saw your 4.0★ reviews in London, UK and whipped up a free modern mobile redesign preview for londondoctorsclinic.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-oxford-street-337.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 113,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Private GP Oxford Street | Private Doctors | London Doctors Clinic"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-oxford-street-337.html",
+        "instagram_url": "https://www.instagram.com/londondoctorsclinic/",
+        "facebook_url": "https://www.facebook.com/londondoctorsclinic",
+        "contact_form_url": "https://www.londondoctorsclinic.co.uk/book-an-appointment/?clinic_id=40&category_id=1",
+        "screenshot_url": "/screenshots/lead_337_london_doctors_clinic_oxford_street_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_337_london_doctors_clinic_oxford_street_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_337_london_doctors_clinic_oxford_street_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.londondoctorsclinic.co.uk/clinics/oxford-street/?utm_source=GBOxSt&utm_medium=organic&utm_campaign=LocalSEO) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 335,
+      "business_name": "London Private Ultrasound",
+      "category": "Medical diagnostic imaging center",
+      "location": "London, UK",
+      "phone": "+44 20 7101 3377",
+      "email": "info@londonsono.com",
+      "website": "https://londonsono.com/",
+      "place_url": "https://www.google.com/maps/place/London+Private+Ultrasound/data=!4m7!3m6!1s0x487611cb08a6ccc7:0xa7997c74f044c2cc!8m2!3d51.518231!4d-0.149509!16s%2Fg%2F11h1kq8hxw!19sChIJx8ymCMsRdkgRzMJE8HR8mac",
+      "address": "27 Welbeck St, London W1G 8EN, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 1383,
+      "reviews_snippet": "I booked a full health screen after considering it for some time and reviewing several options. I picked London Private Ultrasound as I wanted a consultant cardiologist as well as a specialist sonographer. I was really impressed with the …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 87, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"page_title\": \"London Private Ultrasound | Same-Day Scans & Health Checks\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/london-private-ultrasound-335.html\", \"instagram_url\": \"https://www.instagram.com/london_private_ultrasound/\", \"facebook_url\": \"https://www.facebook.com/LondonUltrasound\", \"contact_form_url\": \"https://londonsono.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_335_london_private_ultrasound_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_335_london_private_ultrasound_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_335_london_private_ultrasound_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://londonsono.com/) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.\", \"issues_found\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for London Private Ultrasound",
+      "draft_email_body": "Hi London Private Ultrasound team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in London, UK, so I checked out londonsono.com on my phone and noticed missing dedicated ios/android mobile loyalty app & automated ai customer retention.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for London Private Ultrasound:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/london-private-ultrasound-335.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi London Private Ultrasound team! Saw your 4.8★ reviews in London, UK and noticed a quick mobile conversion gap on londonsono.com. I put together a free modernized website preview for London Private Ultrasound — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/london-private-ultrasound-335.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "REPLIED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 22:40:56",
+      "updated_at": "2026-12-05 22:45:48",
+      "screenshot_desktop": "/screenshots/lead_335_london_private_ultrasound_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_335_london_private_ultrasound_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/london_private_ultrasound/",
+      "facebook_url": "https://www.facebook.com/LondonUltrasound",
+      "contact_form_url": "https://londonsono.com/contact-us/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/london-private-ultrasound-335.html",
+      "draft_dm_msg": "Hey London Private Ultrasound! Saw your 4.8★ reviews in London, UK and whipped up a free modern mobile redesign preview for londonsono.com: 👉 https://ebadali007.github.io/lead-hunter/demos/london-private-ultrasound-335.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 87,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+          ],
+          "page_title": "London Private Ultrasound | Same-Day Scans & Health Checks"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/london-private-ultrasound-335.html",
+        "instagram_url": "https://www.instagram.com/london_private_ultrasound/",
+        "facebook_url": "https://www.facebook.com/LondonUltrasound",
+        "contact_form_url": "https://londonsono.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_335_london_private_ultrasound_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_335_london_private_ultrasound_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_335_london_private_ultrasound_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://londonsono.com/) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.",
+        "issues_found": [
+          "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 334,
+      "business_name": "One Stop Healthcare",
+      "category": "Hospital",
+      "location": "London, UK",
+      "phone": "+44 1442 331900",
+      "email": "",
+      "website": "https://onestophospital.co.uk/",
+      "place_url": "https://www.google.com/maps/place/One+Stop+Healthcare/data=!4m7!3m6!1s0x4876412a54dc4c15:0xe55947ca0fe4bec2!8m2!3d51.763696!4d-0.432324!16s%2Fg%2F11bzsfyfzj!19sChIJFUzcVCpBdkgRwr7kD8pHWeU",
+      "address": "one medical house, Boundary Way, Hemel Hempstead HP2 7YU, United Kingdom",
+      "rating": 4.3,
+      "reviews_count": 170,
+      "reviews_snippet": "Fantastic experience from start to finish. I saw Mr Pranay Singh, a private ENT consultant, and he was outstanding: knowledgeable, thorough and genuinely compassionate, with a great bedside manner. He was patient, reassuring and easy to …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 215, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Homepage | One Stop Healthcare\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/one-stop-healthcare-334.html\", \"instagram_url\": \"https://www.instagram.com/onestophealthcarehemel/\", \"facebook_url\": \"https://www.facebook.com/onestophealthcarehemel\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_334_one_stop_healthcare_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_334_one_stop_healthcare_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_334_one_stop_healthcare_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://onestophospital.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for One Stop Healthcare",
+      "draft_email_body": "Hi One Stop Healthcare team (quick note for the owner),\n\nLoved seeing your 4.3★ reviews in London, UK, so I checked out onestophospital.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for One Stop Healthcare:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/one-stop-healthcare-334.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi One Stop Healthcare team! Saw your 4.3★ reviews in London, UK and noticed a quick mobile conversion gap on onestophospital.co.uk. I put together a free modernized website preview for One Stop Healthcare — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/one-stop-healthcare-334.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-05 22:40:56",
+      "updated_at": "2026-12-05 22:41:07",
+      "screenshot_desktop": "/screenshots/lead_334_one_stop_healthcare_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_334_one_stop_healthcare_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/onestophealthcarehemel/",
+      "facebook_url": "https://www.facebook.com/onestophealthcarehemel",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/one-stop-healthcare-334.html",
+      "draft_dm_msg": "Hey One Stop Healthcare! Saw your 4.3★ reviews in London, UK and whipped up a free modern mobile redesign preview for onestophospital.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/one-stop-healthcare-334.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 215,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Homepage | One Stop Healthcare"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/one-stop-healthcare-334.html",
+        "instagram_url": "https://www.instagram.com/onestophealthcarehemel/",
+        "facebook_url": "https://www.facebook.com/onestophealthcarehemel",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_334_one_stop_healthcare_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_334_one_stop_healthcare_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_334_one_stop_healthcare_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://onestophospital.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -12793,7 +13493,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 16:32:29",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-05 22:35:52",
       "screenshot_desktop": "/screenshots/lead_43_real_sports_bar_grill_desktop.png",
       "screenshot_mobile": "/screenshots/lead_43_real_sports_bar_grill_mobile.png",
       "maps_screenshot": "",
@@ -22372,6 +23072,643 @@
   ],
   "logs": [
     {
+      "id": 2692,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Private Medical Practices & Clinics' in 'London, UK'. Dispatched 9 outreach messages. Daily emails: 36/60.",
+      "created_at": "2026-12-05 22:45:49"
+    },
+    {
+      "id": 2691,
+      "level": "SUCCESS",
+      "module": "SALES_AGENT",
+      "message": "🤖 Autonomous AI Sales Agent replied to 'London Private Ultrasound' on EMAIL.",
+      "created_at": "2026-12-05 22:45:49"
+    },
+    {
+      "id": 2690,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@londonsono.com",
+      "created_at": "2026-12-05 22:45:49"
+    },
+    {
+      "id": 2689,
+      "level": "INFO",
+      "module": "SALES_AGENT",
+      "message": "📩 New EMAIL reply from 'London Private Ultrasound' | Detected Intent: QUESTION",
+      "created_at": "2026-12-05 22:45:48"
+    },
+    {
+      "id": 2688,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Regent Street Clinic London King's Cross' at enquiries@regentstreetclinic.co.uk",
+      "created_at": "2026-12-05 22:45:34"
+    },
+    {
+      "id": 2687,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to enquiries@regentstreetclinic.co.uk",
+      "created_at": "2026-12-05 22:45:34"
+    },
+    {
+      "id": 2686,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Regent Street Clinic London King's Cross' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/regent-street-clinic-london-king-s-cross-342.html",
+      "created_at": "2026-12-05 22:45:34"
+    },
+    {
+      "id": 2685,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Regent Street Clinic London King's Cross' -> Desktop: screenshots/lead_342_regent_street_clinic_london_king_s_cross_desktop.png | Mobile: screenshots/lead_342_regent_street_clinic_london_king_s_cross_mobile.png",
+      "created_at": "2026-12-05 22:45:31"
+    },
+    {
+      "id": 2684,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Regent Street Clinic London King's Cross' (https://www.regentstreetclinic.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-05 22:45:22"
+    },
+    {
+      "id": 2683,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Dr Martin - Private GPs - 14 Harley Street London' at info@drmartingp.com",
+      "created_at": "2026-12-05 22:44:58"
+    },
+    {
+      "id": 2682,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@drmartingp.com",
+      "created_at": "2026-12-05 22:44:58"
+    },
+    {
+      "id": 2681,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Dr Martin - Private GPs - 14 Harley Street London' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/dr-martin-private-gps-14-harley-street-london-341.html",
+      "created_at": "2026-12-05 22:44:57"
+    },
+    {
+      "id": 2680,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Dr Martin - Private GPs - 14 Harley Street London' -> Desktop: screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_desktop.png | Mobile: screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_mobile.png",
+      "created_at": "2026-12-05 22:44:56"
+    },
+    {
+      "id": 2679,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Dr Martin - Private GPs - 14 Harley Street London' (https://drmartingp.com/?utm_source=google&utm_medium=local&utm_campaign=harley) & capturing screenshots...",
+      "created_at": "2026-12-05 22:44:49"
+    },
+    {
+      "id": 2678,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'London Doctors Clinic Private GP' at enquiries@londondoctorsclinic.co.uk",
+      "created_at": "2026-12-05 22:44:26"
+    },
+    {
+      "id": 2677,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to enquiries@londondoctorsclinic.co.uk",
+      "created_at": "2026-12-05 22:44:26"
+    },
+    {
+      "id": 2676,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'London Doctors Clinic Private GP' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-private-gp-340.html",
+      "created_at": "2026-12-05 22:44:25"
+    },
+    {
+      "id": 2675,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'London Doctors Clinic Private GP' -> Desktop: screenshots/lead_340_london_doctors_clinic_private_gp_desktop.png | Mobile: screenshots/lead_340_london_doctors_clinic_private_gp_mobile.png",
+      "created_at": "2026-12-05 22:44:25"
+    },
+    {
+      "id": 2674,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'London Doctors Clinic Private GP' (https://www.londondoctorsclinic.co.uk/?utm_source=GMBHolb&utm_medium=organic&utm_campaign=LocalSEO) & capturing screenshots...",
+      "created_at": "2026-12-05 22:44:19"
+    },
+    {
+      "id": 2673,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 6/9] Contacted 'The London Clinic' via WhatsApp/Phone at +44 20 3553 3669",
+      "created_at": "2026-12-05 22:44:01"
+    },
+    {
+      "id": 2672,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 20 3553 3669 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-05 22:44:01"
+    },
+    {
+      "id": 2671,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'The London Clinic' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/the-london-clinic-339.html",
+      "created_at": "2026-12-05 22:44:01"
+    },
+    {
+      "id": 2670,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'The London Clinic' -> Desktop: screenshots/lead_339_the_london_clinic_desktop.png | Mobile: screenshots/lead_339_the_london_clinic_mobile.png",
+      "created_at": "2026-12-05 22:44:00"
+    },
+    {
+      "id": 2669,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'The London Clinic' (https://www.thelondonclinic.co.uk/?utm_term=gbp) & capturing screenshots...",
+      "created_at": "2026-12-05 22:43:53"
+    },
+    {
+      "id": 2668,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'London Doctors Clinic Kensington' at enquiries@londondoctorsclinic.co.uk",
+      "created_at": "2026-12-05 22:43:21"
+    },
+    {
+      "id": 2667,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to enquiries@londondoctorsclinic.co.uk",
+      "created_at": "2026-12-05 22:43:21"
+    },
+    {
+      "id": 2666,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'London Doctors Clinic Kensington' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-kensington-338.html",
+      "created_at": "2026-12-05 22:43:21"
+    },
+    {
+      "id": 2665,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'London Doctors Clinic Kensington' -> Desktop: screenshots/lead_338_london_doctors_clinic_kensington_desktop.png | Mobile: screenshots/lead_338_london_doctors_clinic_kensington_mobile.png",
+      "created_at": "2026-12-05 22:43:20"
+    },
+    {
+      "id": 2664,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'London Doctors Clinic Kensington' (https://www.londondoctorsclinic.co.uk/clinics/kensington/?utm_source=GBKen&utm_medium=organic&utm_campaign=LocalSEO) & capturing screenshots...",
+      "created_at": "2026-12-05 22:43:15"
+    },
+    {
+      "id": 2663,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'London Doctors Clinic Oxford Street' at enquiries@londondoctorsclinic.co.uk",
+      "created_at": "2026-12-05 22:42:43"
+    },
+    {
+      "id": 2662,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to enquiries@londondoctorsclinic.co.uk",
+      "created_at": "2026-12-05 22:42:43"
+    },
+    {
+      "id": 2661,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'London Doctors Clinic Oxford Street' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-oxford-street-337.html",
+      "created_at": "2026-12-05 22:42:42"
+    },
+    {
+      "id": 2660,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'London Doctors Clinic Oxford Street' -> Desktop: screenshots/lead_337_london_doctors_clinic_oxford_street_desktop.png | Mobile: screenshots/lead_337_london_doctors_clinic_oxford_street_mobile.png",
+      "created_at": "2026-12-05 22:42:41"
+    },
+    {
+      "id": 2659,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'London Doctors Clinic Oxford Street' (https://www.londondoctorsclinic.co.uk/clinics/oxford-street/?utm_source=GBOxSt&utm_medium=organic&utm_campaign=LocalSEO) & capturing screenshots...",
+      "created_at": "2026-12-05 22:42:36"
+    },
+    {
+      "id": 2658,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Private Medical Clinic London' at hello@privatemedicalclinic.co.uk",
+      "created_at": "2026-12-05 22:42:06"
+    },
+    {
+      "id": 2657,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@privatemedicalclinic.co.uk",
+      "created_at": "2026-12-05 22:42:06"
+    },
+    {
+      "id": 2656,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Private Medical Clinic London' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/private-medical-clinic-london-336.html",
+      "created_at": "2026-12-05 22:42:05"
+    },
+    {
+      "id": 2655,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Private Medical Clinic London' -> Desktop: screenshots/lead_336_private_medical_clinic_london_desktop.png | Mobile: screenshots/lead_336_private_medical_clinic_london_mobile.png",
+      "created_at": "2026-12-05 22:42:05"
+    },
+    {
+      "id": 2654,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Private Medical Clinic London' (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) & capturing screenshots...",
+      "created_at": "2026-12-05 22:41:59"
+    },
+    {
+      "id": 2653,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'London Private Ultrasound' at info@londonsono.com",
+      "created_at": "2026-12-05 22:41:34"
+    },
+    {
+      "id": 2652,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@londonsono.com",
+      "created_at": "2026-12-05 22:41:34"
+    },
+    {
+      "id": 2651,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'London Private Ultrasound' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/london-private-ultrasound-335.html",
+      "created_at": "2026-12-05 22:41:33"
+    },
+    {
+      "id": 2650,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'London Private Ultrasound' -> Desktop: screenshots/lead_335_london_private_ultrasound_desktop.png | Mobile: screenshots/lead_335_london_private_ultrasound_mobile.png",
+      "created_at": "2026-12-05 22:41:29"
+    },
+    {
+      "id": 2649,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'London Private Ultrasound' (https://londonsono.com/) & capturing screenshots...",
+      "created_at": "2026-12-05 22:41:23"
+    },
+    {
+      "id": 2648,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 1/9] Contacted 'One Stop Healthcare' via WhatsApp/Phone at +44 1442 331900",
+      "created_at": "2026-12-05 22:41:07"
+    },
+    {
+      "id": 2647,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 1442 331900 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-05 22:41:07"
+    },
+    {
+      "id": 2646,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'One Stop Healthcare' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/one-stop-healthcare-334.html",
+      "created_at": "2026-12-05 22:41:07"
+    },
+    {
+      "id": 2645,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'One Stop Healthcare' -> Desktop: screenshots/lead_334_one_stop_healthcare_desktop.png | Mobile: screenshots/lead_334_one_stop_healthcare_mobile.png",
+      "created_at": "2026-12-05 22:41:04"
+    },
+    {
+      "id": 2644,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'One Stop Healthcare' (https://onestophospital.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-05 22:40:56"
+    },
+    {
+      "id": 2643,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Private Medical Practices & Clinics' in 'London, UK': Saved 9 new unique leads to database.",
+      "created_at": "2026-12-05 22:40:56"
+    },
+    {
+      "id": 2642,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 4 without IG).",
+      "created_at": "2026-12-05 22:40:56"
+    },
+    {
+      "id": 2641,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Private Doctor Clinic' — no real client Instagram ID found.",
+      "created_at": "2026-12-05 22:40:55"
+    },
+    {
+      "id": 2640,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Doctorcall - Private GP Home Visits' — no real client Instagram ID found.",
+      "created_at": "2026-12-05 22:40:55"
+    },
+    {
+      "id": 2639,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'The Sloane Street Surgery - Private GP London' — no real client Instagram ID found.",
+      "created_at": "2026-12-05 22:40:47"
+    },
+    {
+      "id": 2638,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'The London General Practice' — no real client Instagram ID found.",
+      "created_at": "2026-12-05 22:40:46"
+    },
+    {
+      "id": 2637,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 24 new real businesses.",
+      "created_at": "2026-12-05 22:40:38"
+    },
+    {
+      "id": 2636,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Regent Street Clinic London Marble Arch | Medical clinic | Phone: +44 20 3805 6599 | Address: 42 Upper Berkeley St, London W1H 5QJ, United Kingdom | Rating: 4.9 (39 reviews) | Website: https://www.regentstreetclinic.co.uk/",
+      "created_at": "2026-12-05 22:40:38"
+    },
+    {
+      "id": 2635,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Michael Wareing Consultant ENT Surgeon | Doctor | Phone: +44 20 7935 1304 | Address: 116 Harley St, London W1G 7JL, United Kingdom | Rating: 4.8 (41 reviews) | Website: http://www.michaelwareing-ent.com/",
+      "created_at": "2026-12-05 22:40:27"
+    },
+    {
+      "id": 2634,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Private Walk in Clinic | Medical clinic | Phone: +44 20 8746 0830 | Address: 108 Goldhawk Rd, London W12 8HD, United Kingdom | Rating: 4.5 (146 reviews) | Website: https://privatewalkinclinic.com/",
+      "created_at": "2026-12-05 22:40:20"
+    },
+    {
+      "id": 2633,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: The Harley Street Clinic, part of HCA Healthcare UK | Private hospital | Phone: +44 20 3131 7479 | Address: 35 Weymouth St, London W1G 8BJ, United Kingdom | Rating: 4.3 (445 reviews) | Website: https://www.hcahealthcare.co.uk/locations/hospitals/the-harley-street-clinic?utm_source=GoogleMyBusiness&utm_medium=referral&utm_campaign=TheHarleyStreetClinic&y_source=1_NTI1MzYyMjQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+      "created_at": "2026-12-05 22:40:01"
+    },
+    {
+      "id": 2632,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: 360 Med | Private Medical Clinic - North London | Medical Center | Phone: +44 20 8050 4048 | Address: 120 Fortis Green Rd, Muswell Hill, London N10 3HN, United Kingdom | Rating: 4.9 (91 reviews) | Website: https://360med.co.uk/",
+      "created_at": "2026-12-05 22:39:54"
+    },
+    {
+      "id": 2631,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: London Doctors Clinic Kings Cross | Doctor | Phone: +44 20 3733 5411 | Address: 283 Gray's Inn Rd, London WC1X 8QF, United Kingdom | Rating: 3.9 (385 reviews) | Website: https://www.londondoctorsclinic.co.uk/clinics/kings-cross/?utm_source=GBKX&utm_medium=organic&utm_campaign=LocalSEO",
+      "created_at": "2026-12-05 22:39:35"
+    },
+    {
+      "id": 2630,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: London Doctors Clinic Liverpool Street | Doctor | Phone: +44 20 3733 5411 | Address: 9 New St, London EC2M 4TP, United Kingdom | Rating: 4.0 (187 reviews) | Website: https://www.londondoctorsclinic.co.uk/clinics/liverpool-street/?utm_source=GBLiv&utm_medium=organic&utm_campaign=LocalSEO",
+      "created_at": "2026-12-05 22:39:29"
+    },
+    {
+      "id": 2629,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: CLINICA PRIVATE HEALTHCARE LTD | Medical clinic | Phone: +44 20 4537 4661 | Address: 163-165 Uxbridge Rd, London W13 9AU, United Kingdom | Rating: 4.8 (211 reviews) | Website: https://clinicaprivatehealthcare.com/",
+      "created_at": "2026-12-05 22:39:23"
+    },
+    {
+      "id": 2628,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: London Doctors Clinic London Bridge | General practitioner | Phone: +44 20 3733 5411 | Address: Collegiate House, 9 St Thomas St, London SE1 9RY, United Kingdom | Rating: 4.1 (369 reviews) | Website: https://www.londondoctorsclinic.co.uk/clinics/london-bridge/?utm_source=GBLB&utm_medium=organic&utm_campaign=LocalSEO",
+      "created_at": "2026-12-05 22:39:16"
+    },
+    {
+      "id": 2627,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Bond Medical London | Medical clinic | Phone: +44 20 3468 7007 | Address: First Floor, 109 Gloucester Pl, London W1U 6JW, United Kingdom | Rating: 5.0 (12 reviews) | Website: http://www.bondmedical.co.uk/",
+      "created_at": "2026-12-05 22:39:10"
+    },
+    {
+      "id": 2626,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Dr Sophia Khalique Associates | General practitioner | Phone: +44 20 7935 4357 | Address: 101 Harley St, London W1G 6AH, United Kingdom | Rating: 4.9 (149 reviews) | Website: https://drsophiakhalique.com/",
+      "created_at": "2026-12-05 22:39:04"
+    },
+    {
+      "id": 2625,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Regent Street Clinic London King's Cross | Medical clinic | Phone: +44 115 947 5498 | Address: 344-354 Gray's Inn Rd, London WC1X 8BP, United Kingdom | Rating: 4.9 (51 reviews) | Website: https://www.regentstreetclinic.co.uk/",
+      "created_at": "2026-12-05 22:38:54"
+    },
+    {
+      "id": 2624,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Dr Martin - Private GPs - 14 Harley Street London | Family practice physician | Phone: +44 20 4580 1414 | Address: 14 Harley St, London W1G 9PQ, United Kingdom | Rating: 5.0 (486 reviews) | Website: https://drmartingp.com/?utm_source=google&utm_medium=local&utm_campaign=harley",
+      "created_at": "2026-12-05 22:38:44"
+    },
+    {
+      "id": 2623,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Private Doctor Clinic | Medical clinic | Phone: +44 20 3474 6300 | Address: 295 King's Rd, London SW3 5EP, United Kingdom | Rating: 4.6 (9 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-05 22:38:38"
+    },
+    {
+      "id": 2622,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Private Doctor Clinic' -> Google Maps listing screenshot saved: screenshots/private_doctor_clinic_68b2ae_maps.png",
+      "created_at": "2026-12-05 22:38:38"
+    },
+    {
+      "id": 2621,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Doctorcall - Private GP Home Visits | General practitioner | Phone: +44 344 257 0345 | Address: 121 Harley St, London W1G 6AX, United Kingdom | Rating: 4.3 (349 reviews) | Website: http://doctorcall.co.uk/",
+      "created_at": "2026-12-05 22:38:32"
+    },
+    {
+      "id": 2620,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: London Doctors Clinic Private GP | Doctor | Phone: +44 20 8712 9378 | Address: 233 High Holborn, London WC1V 7DN, United Kingdom | Rating: 4.5 (100 reviews) | Website: https://www.londondoctorsclinic.co.uk/?utm_source=GMBHolb&utm_medium=organic&utm_campaign=LocalSEO",
+      "created_at": "2026-12-05 22:38:17"
+    },
+    {
+      "id": 2619,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: The London Clinic | Private hospital | Phone: +44 20 3553 3669 | Address: 20 Devonshire Pl, London W1G 6BW, United Kingdom | Rating: 4.6 (2343 reviews) | Website: https://www.thelondonclinic.co.uk/?utm_term=gbp",
+      "created_at": "2026-12-05 22:38:11"
+    },
+    {
+      "id": 2618,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: The Sloane Street Surgery - Private GP London | Family practice physician | Phone: +44 20 7245 9333 | Address: 64 Sloane St, London SW1X 9SH, United Kingdom | Rating: 4.8 (60 reviews) | Website: https://sloanestreetsurgery.co.uk/?utm_source=gbp&utm_medium=organic&utm_campaign=listing-website&utm_content=london",
+      "created_at": "2026-12-05 22:38:03"
+    },
+    {
+      "id": 2617,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: London Doctors Clinic Kensington | Family practice physician | Phone: +44 20 3733 5411 | Address: The Royal Garden Hotel, 2-24, Kensington High St, London W8 4PT, United Kingdom | Rating: 3.9 (70 reviews) | Website: https://www.londondoctorsclinic.co.uk/clinics/kensington/?utm_source=GBKen&utm_medium=organic&utm_campaign=LocalSEO",
+      "created_at": "2026-12-05 22:37:52"
+    },
+    {
+      "id": 2616,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: The London General Practice | Medical clinic | Phone: +44 20 7935 1000 | Address: 114A Harley St, London W1G 7JL, United Kingdom | Rating: 4.2 (147 reviews) | Website: http://www.thelondongeneralpractice.com/",
+      "created_at": "2026-12-05 22:37:46"
+    },
+    {
+      "id": 2615,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: London Doctors Clinic Oxford Street | Doctor | Phone: +44 20 3733 5411 | Address: 6 Newburgh St, Carnaby, London W1F 7RQ, United Kingdom | Rating: 4.0 (334 reviews) | Website: https://www.londondoctorsclinic.co.uk/clinics/oxford-street/?utm_source=GBOxSt&utm_medium=organic&utm_campaign=LocalSEO",
+      "created_at": "2026-12-05 22:37:31"
+    },
+    {
+      "id": 2614,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Private Medical Clinic London | General practitioner | Phone: +44 20 8050 0379 | Address: Light Centre, 10 Portman Square, Baker St, London W1H 6AZ, United Kingdom | Rating: 4.7 (132 reviews) | Website: https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button",
+      "created_at": "2026-12-05 22:37:24"
+    },
+    {
+      "id": 2613,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: London Private Ultrasound | Medical diagnostic imaging center | Phone: +44 20 7101 3377 | Address: 27 Welbeck St, London W1G 8EN, United Kingdom | Rating: 4.8 (1383 reviews) | Website: https://londonsono.com/",
+      "created_at": "2026-12-05 22:37:17"
+    },
+    {
+      "id": 2612,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: One Stop Healthcare | Hospital | Phone: +44 1442 331900 | Address: one medical house, Boundary Way, Hemel Hempstead HP2 7YU, United Kingdom | Rating: 4.3 (170 reviews) | Website: https://onestophospital.co.uk/",
+      "created_at": "2026-12-05 22:37:08"
+    },
+    {
+      "id": 2611,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 81 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-05 22:36:59"
+    },
+    {
+      "id": 2610,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Private Medical Practices & Clinics in London, UK' (target 24 new leads)",
+      "created_at": "2026-12-05 22:35:53"
+    },
+    {
+      "id": 2609,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #23: 'Private Medical Practices & Clinics' in 'London, UK' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-05 22:35:53"
+    },
+    {
+      "id": 2608,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'RASA' at events@rasabar.ca",
+      "created_at": "2026-12-05 22:35:53"
+    },
+    {
+      "id": 2607,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to events@rasabar.ca",
+      "created_at": "2026-12-05 22:35:53"
+    },
+    {
+      "id": 2606,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'The Carbon Bar' at info@thecarbonbar.ca",
+      "created_at": "2026-12-05 22:35:53"
+    },
+    {
+      "id": 2605,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@thecarbonbar.ca",
+      "created_at": "2026-12-05 22:35:53"
+    },
+    {
+      "id": 2604,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Real Sports Bar & Grill' at info@realsports.ca",
+      "created_at": "2026-12-05 22:35:52"
+    },
+    {
+      "id": 2603,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@realsports.ca",
+      "created_at": "2026-12-05 22:35:52"
+    },
+    {
+      "id": 2602,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 24/60 emails sent.",
+      "created_at": "2026-12-05 22:35:38"
+    },
+    {
       "id": 2601,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -22433,653 +23770,16 @@
       "module": "AUDITOR",
       "message": "Audit + Live Demo complete for 'Doppio Coffee & Brunch' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/doppio-coffee-brunch-332.html",
       "created_at": "2026-12-05 13:00:19"
-    },
-    {
-      "id": 2592,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Doppio Coffee & Brunch' -> Desktop: screenshots/lead_332_doppio_coffee_brunch_desktop.png | Mobile: screenshots/lead_332_doppio_coffee_brunch_mobile.png",
-      "created_at": "2026-12-05 13:00:18"
-    },
-    {
-      "id": 2591,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Doppio Coffee & Brunch' (https://doppiosf.com/) & capturing screenshots...",
-      "created_at": "2026-12-05 13:00:11"
-    },
-    {
-      "id": 2590,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 6/8] Contacted 'Baklavastory.' via WhatsApp/Phone at (415) 766-7929",
-      "created_at": "2026-12-05 12:59:37"
-    },
-    {
-      "id": 2589,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (415) 766-7929 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-05 12:59:37"
-    },
-    {
-      "id": 2588,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Baklavastory.' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/baklavastory-331.html",
-      "created_at": "2026-12-05 12:59:37"
-    },
-    {
-      "id": 2587,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Baklavastory.' -> Desktop: screenshots/lead_331_baklavastory_desktop.png | Mobile: screenshots/lead_331_baklavastory_mobile.png",
-      "created_at": "2026-12-05 12:59:37"
-    },
-    {
-      "id": 2586,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Baklavastory.' (https://www.baklavastory.com/) & capturing screenshots...",
-      "created_at": "2026-12-05 12:59:30"
-    },
-    {
-      "id": 2585,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/8] Email dispatched directly to 'Poesia Cafe' at info@poesiabakery.com",
-      "created_at": "2026-12-05 12:59:06"
-    },
-    {
-      "id": 2584,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@poesiabakery.com",
-      "created_at": "2026-12-05 12:59:06"
-    },
-    {
-      "id": 2583,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Poesia Cafe' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-330.html",
-      "created_at": "2026-12-05 12:59:05"
-    },
-    {
-      "id": 2582,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Poesia Cafe' -> Desktop: screenshots/lead_330_poesia_cafe_desktop.png | Mobile: screenshots/lead_330_poesia_cafe_mobile.png",
-      "created_at": "2026-12-05 12:59:04"
-    },
-    {
-      "id": 2581,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Poesia Cafe' (http://www.poesiacafesf.com/) & capturing screenshots...",
-      "created_at": "2026-12-05 12:58:57"
-    },
-    {
-      "id": 2580,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/8] Email dispatched directly to 'Butter & Crumble' at salina@butterandcrumble.com",
-      "created_at": "2026-12-05 12:58:37"
-    },
-    {
-      "id": 2579,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to salina@butterandcrumble.com",
-      "created_at": "2026-12-05 12:58:37"
-    },
-    {
-      "id": 2578,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Butter & Crumble' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/butter-crumble-329.html",
-      "created_at": "2026-12-05 12:58:37"
-    },
-    {
-      "id": 2577,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Butter & Crumble' -> Desktop: screenshots/lead_329_butter_crumble_desktop.png | Mobile: screenshots/lead_329_butter_crumble_mobile.png",
-      "created_at": "2026-12-05 12:58:35"
-    },
-    {
-      "id": 2576,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Butter & Crumble' (https://butterandcrumble.com/) & capturing screenshots...",
-      "created_at": "2026-12-05 12:58:28"
-    },
-    {
-      "id": 2575,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 3/8] Contacted 'Arsicault Bakery' via WhatsApp/Phone at (415) 926-5155",
-      "created_at": "2026-12-05 12:58:10"
-    },
-    {
-      "id": 2574,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (415) 926-5155 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-05 12:58:10"
-    },
-    {
-      "id": 2573,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Arsicault Bakery' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/arsicault-bakery-328.html",
-      "created_at": "2026-12-05 12:58:10"
-    },
-    {
-      "id": 2572,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Arsicault Bakery' -> Desktop: screenshots/lead_328_arsicault_bakery_desktop.png | Mobile: screenshots/lead_328_arsicault_bakery_mobile.png",
-      "created_at": "2026-12-05 12:58:10"
-    },
-    {
-      "id": 2571,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Arsicault Bakery' (https://arsicault-bakery.com/) & capturing screenshots...",
-      "created_at": "2026-12-05 12:58:04"
-    },
-    {
-      "id": 2570,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 2/8] Email dispatched directly to 'Maison Nico' at info@maisonnico.com",
-      "created_at": "2026-12-05 12:57:49"
-    },
-    {
-      "id": 2569,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@maisonnico.com",
-      "created_at": "2026-12-05 12:57:49"
-    },
-    {
-      "id": 2568,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Maison Nico' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/maison-nico-327.html",
-      "created_at": "2026-12-05 12:57:48"
-    },
-    {
-      "id": 2567,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Maison Nico' -> Desktop: screenshots/lead_327_maison_nico_desktop.png | Mobile: screenshots/lead_327_maison_nico_mobile.png",
-      "created_at": "2026-12-05 12:57:46"
-    },
-    {
-      "id": 2566,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Maison Nico' (http://maisonnico.com/) & capturing screenshots...",
-      "created_at": "2026-12-05 12:57:40"
-    },
-    {
-      "id": 2565,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/8] Email dispatched directly to 'Juniper' at hello@juniper.cafe",
-      "created_at": "2026-12-05 12:57:18"
-    },
-    {
-      "id": 2564,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@juniper.cafe",
-      "created_at": "2026-12-05 12:57:18"
-    },
-    {
-      "id": 2563,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Juniper' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/juniper-326.html",
-      "created_at": "2026-12-05 12:57:16"
-    },
-    {
-      "id": 2562,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Juniper' -> Desktop: screenshots/lead_326_juniper_desktop.png | Mobile: screenshots/lead_326_juniper_mobile.png",
-      "created_at": "2026-12-05 12:57:15"
-    },
-    {
-      "id": 2561,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Juniper' (http://www.juniper.cafe/) & capturing screenshots...",
-      "created_at": "2026-12-05 12:57:09"
-    },
-    {
-      "id": 2560,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'High-End Cafes & Bakeries' in 'San Francisco, CA, USA': Saved 8 new unique leads to database.",
-      "created_at": "2026-12-05 12:57:09"
-    },
-    {
-      "id": 2559,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 8 leads with verified real @IG IDs (skipped 5 without IG).",
-      "created_at": "2026-12-05 12:57:09"
-    },
-    {
-      "id": 2558,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'jina bakes' — no real client Instagram ID found.",
-      "created_at": "2026-12-05 12:57:09"
-    },
-    {
-      "id": 2557,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Unexpected Era Café' — no real client Instagram ID found.",
-      "created_at": "2026-12-05 12:57:08"
-    },
-    {
-      "id": 2556,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Sana’a cafe' — no real client Instagram ID found.",
-      "created_at": "2026-12-05 12:57:07"
-    },
-    {
-      "id": 2555,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Le Carousel Patisserie at Tilden' — no real client Instagram ID found.",
-      "created_at": "2026-12-05 12:57:05"
-    },
-    {
-      "id": 2554,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'LOQUAT' — no real client Instagram ID found.",
-      "created_at": "2026-12-05 12:57:03"
-    },
-    {
-      "id": 2553,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 13 new real businesses.",
-      "created_at": "2026-12-05 12:57:02"
-    },
-    {
-      "id": 2552,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: jina bakes | Bakery | Phone: N/A | Address: 1581 Webster St #150, San Francisco, CA 94115 | Rating: 4.4 (341 reviews) | Website: https://jinabakes.com/",
-      "created_at": "2026-12-05 12:57:02"
-    },
-    {
-      "id": 2551,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Unexpected Era Café | Coffee shop | Phone: N/A | Address: 614 Polk St, San Francisco, CA 94102 | Rating: 4.7 (115 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-05 12:56:55"
-    },
-    {
-      "id": 2550,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Unexpected Era Café' -> Google Maps listing screenshot saved: screenshots/unexpected_era_caf_010a8e_maps.png",
-      "created_at": "2026-12-05 12:56:55"
-    },
-    {
-      "id": 2549,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Poesia Cafe Montgomery | Bakery | Phone: (415) 352-9757 | Address: right at the Montgomery Bart/Muni station, entrance, in One Post Plaza, 1 Post St, San Francisco, CA 94104 | Rating: 4.5 (103 reviews) | Website: http://poesiacafesf.com/",
-      "created_at": "2026-12-05 12:56:48"
-    },
-    {
-      "id": 2548,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Doppio Coffee & Brunch | Coffee shop | Phone: (628) 867-7985 | Address: 1551 Mission St, San Francisco, CA 94103 | Rating: 4.8 (544 reviews) | Website: https://doppiosf.com/",
-      "created_at": "2026-12-05 12:56:40"
-    },
-    {
-      "id": 2547,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Baklavastory. | Bakery | Phone: (415) 766-7929 | Address: 1830 Harrison St Ste B, San Francisco, CA 94103 | Rating: 4.9 (849 reviews) | Website: https://www.baklavastory.com/",
-      "created_at": "2026-12-05 12:56:35"
-    },
-    {
-      "id": 2546,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Sana’a cafe | Coffee shop | Phone: (628) 290-9460 | Address: 27 Drumm St, San Francisco, CA 94111 | Rating: 4.7 (147 reviews) | Website: http://thesanaacafe.com/",
-      "created_at": "2026-12-05 12:56:28"
-    },
-    {
-      "id": 2545,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Poesia Cafe | Bakery | Phone: N/A | Address: 4076 18th St Downstairs, San Francisco, CA 94114 | Rating: 4.5 (230 reviews) | Website: http://www.poesiacafesf.com/",
-      "created_at": "2026-12-05 12:56:20"
-    },
-    {
-      "id": 2544,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Butter & Crumble | Bakery | Phone: (415) 874-9484 | Address: 271 Francisco St, San Francisco, CA 94133 | Rating: 4.4 (616 reviews) | Website: https://butterandcrumble.com/",
-      "created_at": "2026-12-05 12:56:14"
-    },
-    {
-      "id": 2543,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Arsicault Bakery | Bakery | Phone: (415) 926-5155 | Address: 87 McAllister St, San Francisco, CA 94102 | Rating: 4.6 (1289 reviews) | Website: https://arsicault-bakery.com/",
-      "created_at": "2026-12-05 12:56:06"
-    },
-    {
-      "id": 2542,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Le Carousel Patisserie at Tilden | Bakery | Phone: (510) 214-6535 | Address: 345 Taylor St, San Francisco, CA 94102 | Rating: 4.9 (223 reviews) | Website: https://www.carousel-patisserie.com/",
-      "created_at": "2026-12-05 12:56:00"
-    },
-    {
-      "id": 2541,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: LOQUAT | Bakery | Phone: (415) 932-6816 | Address: 198 Gough St, San Francisco, CA 94102 | Rating: 4.6 (429 reviews) | Website: http://loquatsf.com/",
-      "created_at": "2026-12-05 12:55:53"
-    },
-    {
-      "id": 2540,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Maison Nico | Cafe | Phone: (415) 359-1000 | Address: 710 Montgomery St, San Francisco, CA 94111 | Rating: 4.6 (707 reviews) | Website: http://maisonnico.com/",
-      "created_at": "2026-12-05 12:55:46"
-    },
-    {
-      "id": 2539,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Juniper | Bakery | Phone: N/A | Address: 1401 Polk St, San Francisco, CA 94109 | Rating: 4.7 (699 reviews) | Website: http://www.juniper.cafe/",
-      "created_at": "2026-12-05 12:55:38"
-    },
-    {
-      "id": 2538,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 13 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-05 12:55:29"
-    },
-    {
-      "id": 2537,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'High-End Cafes & Bakeries in San Francisco, CA, USA' (target 24 new leads)",
-      "created_at": "2026-12-05 12:55:06"
-    },
-    {
-      "id": 2536,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #22: 'High-End Cafes & Bakeries' in 'San Francisco, CA, USA' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-05 12:55:06"
-    },
-    {
-      "id": 2535,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Canoe' at donations@oliverbonacini.com",
-      "created_at": "2026-12-05 12:55:06"
-    },
-    {
-      "id": 2534,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to donations@oliverbonacini.com",
-      "created_at": "2026-12-05 12:55:06"
-    },
-    {
-      "id": 2533,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Antler Kitchen & Bar' at info@antlerkitchenbar.com",
-      "created_at": "2026-12-05 12:55:05"
-    },
-    {
-      "id": 2532,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@antlerkitchenbar.com",
-      "created_at": "2026-12-05 12:55:05"
-    },
-    {
-      "id": 2531,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Lal Chand Cafe' at redmoonbakeryfdk@gmail.com",
-      "created_at": "2026-12-05 12:55:04"
-    },
-    {
-      "id": 2530,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to redmoonbakeryfdk@gmail.com",
-      "created_at": "2026-12-05 12:55:04"
-    },
-    {
-      "id": 2529,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 12/60 emails sent.",
-      "created_at": "2026-12-05 12:54:54"
-    },
-    {
-      "id": 2528,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Tech Startups & Software' in 'Austin, TX, USA'. Dispatched 8 outreach messages. Daily emails: 11/60.",
-      "created_at": "2026-12-05 02:22:19"
-    },
-    {
-      "id": 2527,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Place Technology' -> 🔥 NO WEBSITE (HIGH BUYING INTENT) | Demo: https://ebadali007.github.io/lead-hunter/demos/place-technology-325.html",
-      "created_at": "2026-12-05 02:22:11"
-    },
-    {
-      "id": 2526,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Place Technology' (NO WEBSITE) & capturing screenshots...",
-      "created_at": "2026-12-05 02:22:11"
-    },
-    {
-      "id": 2525,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Simpat Tech - Custom Software Development Company' at example@company.com",
-      "created_at": "2026-12-05 02:21:51"
-    },
-    {
-      "id": 2524,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to example@company.com",
-      "created_at": "2026-12-05 02:21:51"
-    },
-    {
-      "id": 2523,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Simpat Tech - Custom Software Development Company' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/simpat-tech-custom-software-development-compa-324.html",
-      "created_at": "2026-12-05 02:21:50"
-    },
-    {
-      "id": 2522,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Simpat Tech - Custom Software Development Company' -> Desktop: screenshots/lead_324_simpat_tech_custom_software_development_company_desktop.png | Mobile: screenshots/lead_324_simpat_tech_custom_software_development_company_mobile.png",
-      "created_at": "2026-12-05 02:21:49"
-    },
-    {
-      "id": 2521,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Simpat Tech - Custom Software Development Company' (http://simpat.tech/) & capturing screenshots...",
-      "created_at": "2026-12-05 02:21:43"
-    },
-    {
-      "id": 2520,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Syberry Corporation' at contact@syberry.com",
-      "created_at": "2026-12-05 02:21:09"
-    },
-    {
-      "id": 2519,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to contact@syberry.com",
-      "created_at": "2026-12-05 02:21:09"
-    },
-    {
-      "id": 2518,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Syberry Corporation' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/syberry-corporation-323.html",
-      "created_at": "2026-12-05 02:21:08"
-    },
-    {
-      "id": 2517,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Syberry Corporation' -> Desktop: screenshots/lead_323_syberry_corporation_desktop.png | Mobile: screenshots/lead_323_syberry_corporation_mobile.png",
-      "created_at": "2026-12-05 02:21:06"
-    },
-    {
-      "id": 2516,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Syberry Corporation' (https://www.syberry.com/) & capturing screenshots...",
-      "created_at": "2026-12-05 02:20:59"
-    },
-    {
-      "id": 2515,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Apptechies' at info@apptechies.com",
-      "created_at": "2026-12-05 02:20:36"
-    },
-    {
-      "id": 2514,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@apptechies.com",
-      "created_at": "2026-12-05 02:20:36"
-    },
-    {
-      "id": 2513,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Apptechies' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/apptechies-322.html",
-      "created_at": "2026-12-05 02:20:36"
-    },
-    {
-      "id": 2512,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Apptechies' -> Desktop: screenshots/lead_322_apptechies_desktop.png | Mobile: screenshots/lead_322_apptechies_mobile.png",
-      "created_at": "2026-12-05 02:20:35"
-    },
-    {
-      "id": 2511,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Apptechies' (https://apptechies.com/) & capturing screenshots...",
-      "created_at": "2026-12-05 02:20:29"
-    },
-    {
-      "id": 2510,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 5/9] Contacted 'SwipedOn USA Workplace Sign In System' via WhatsApp/Phone at (737) 252-3776",
-      "created_at": "2026-12-05 02:20:06"
-    },
-    {
-      "id": 2509,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (737) 252-3776 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-05 02:20:06"
-    },
-    {
-      "id": 2508,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'SwipedOn USA Workplace Sign In System' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/swipedon-usa-workplace-sign-in-system-321.html",
-      "created_at": "2026-12-05 02:20:06"
-    },
-    {
-      "id": 2507,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'SwipedOn USA Workplace Sign In System' -> Desktop: screenshots/lead_321_swipedon_usa_workplace_sign_in_system_desktop.png | Mobile: screenshots/lead_321_swipedon_usa_workplace_sign_in_system_mobile.png",
-      "created_at": "2026-12-05 02:20:03"
-    },
-    {
-      "id": 2506,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'SwipedOn USA Workplace Sign In System' (https://www.swipedon.com/) & capturing screenshots...",
-      "created_at": "2026-12-05 02:19:52"
-    },
-    {
-      "id": 2505,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Clear Launch' at info@clear-launch.com",
-      "created_at": "2026-12-05 02:19:30"
-    },
-    {
-      "id": 2504,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@clear-launch.com",
-      "created_at": "2026-12-05 02:19:30"
-    },
-    {
-      "id": 2503,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Clear Launch' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/clear-launch-320.html",
-      "created_at": "2026-12-05 02:19:29"
-    },
-    {
-      "id": 2502,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Clear Launch' -> Desktop: screenshots/lead_320_clear_launch_desktop.png | Mobile: screenshots/lead_320_clear_launch_mobile.png",
-      "created_at": "2026-12-05 02:19:29"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 22,
-    "current_city": "San Francisco, CA, USA",
-    "current_category": "High-End Cafes & Bakeries",
-    "total_cycles_completed": 22,
-    "last_run_at": "2026-12-05 13:01:18",
+    "rotation_index": 23,
+    "current_city": "London, UK",
+    "current_category": "Private Medical Practices & Clinics",
+    "total_cycles_completed": 23,
+    "last_run_at": "2026-12-05 22:45:49",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
