@@ -207,23 +207,49 @@ class AutoPilotEngine:
             current_category=category,
         )
 
-        # 5. Scrape real Google Maps listings
+        # 5. Scrape real Google Maps listings (fetch extra so we can strictly require REAL Instagram IDs!)
         scraped_raw = await maps_scraper.scrape_google_maps(
             location=location,
             category=category,
-            max_leads=needed_in_batch + 5,
+            max_leads=needed_in_batch * 2 + 6,
         )
 
-        # Deduplicate against SQLite database
+        # Deduplicate & REQUIRE a verified REAL client Instagram ID for every hunted lead!
         new_leads_to_insert = []
+        skipped_no_ig = 0
         for item in scraped_raw:
+            if len(new_leads_to_insert) >= needed_in_batch:
+                break
             bname = (item.get("business_name") or "").strip()
             phone = (item.get("phone") or "").strip()
             web = (item.get("website") or "").strip()
             if not bname or bname.lower() in ("search", "google", "maps"):
                 continue
-            if not db.is_duplicate_lead(bname, phone, web):
-                new_leads_to_insert.append(item)
+            if db.is_duplicate_lead(bname, phone, web):
+                continue
+
+            ig_url = (item.get("instagram_url") or "").strip()
+            if not ig_url:
+                ch = await maps_scraper.find_real_instagram_id(bname, web, location)
+                ig_url = ch.get("instagram_url") or ""
+                if ig_url:
+                    item["instagram_url"] = ig_url
+                if ch.get("email") and not item.get("email"):
+                    item["email"] = ch["email"]
+                if ch.get("facebook_url") and not item.get("facebook_url"):
+                    item["facebook_url"] = ch["facebook_url"]
+                if ch.get("contact_form_url") and not item.get("contact_form_url"):
+                    item["contact_form_url"] = ch["contact_form_url"]
+
+            if not ig_url:
+                skipped_no_ig += 1
+                db.log_activity("INFO", "AUTOPILOT", f"Skipped '{bname}' — no real client Instagram ID found.")
+                continue
+
+            new_leads_to_insert.append(item)
+
+        if skipped_no_ig:
+            db.log_activity("INFO", "AUTOPILOT", f"Instagram Filter: Kept {len(new_leads_to_insert)} leads with verified real @IG IDs (skipped {skipped_no_ig} without IG).")
 
         inserted_lead_ids = []
         for lead_data in new_leads_to_insert[:needed_in_batch]:

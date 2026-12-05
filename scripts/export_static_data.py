@@ -10,6 +10,7 @@ sys.path.insert(0, str(BASE_DIR))
 from database import db
 from workers.demo_generator import demo_generator
 from workers.global_presets import GLOBAL_CATEGORIES, GLOBAL_LOCATIONS, HOT_GLOBAL_PRESETS
+from workers.maps_scraper import normalize_instagram_url
 from workers.website_auditor import compute_buying_signal
 
 
@@ -24,9 +25,10 @@ def export_pages_data():
     docs_screenshots_dir.mkdir(parents=True, exist_ok=True)
     demos_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1. Backfill Buying Signal, Live Custom Demo HTML & Short DM Script for ALL leads (0 LLM cost!)
+    # 1. Backfill Buying Signal, Live Custom Demo HTML & Short DM Script for ALL leads (single transaction, 0 LLM cost!)
     leads = db.get_leads(limit=1000)
     demos_generated = 0
+    enrichment_batch = []
     for lead in leads:
         lid = lead["id"]
         report = lead.get("audit_report") or {}
@@ -60,18 +62,33 @@ def export_pages_data():
                     f"{demo_url} — pay only if you love it, zero strings attached!"
                 )
 
-        # Persist back to SQLite so localhost + GitHub Pages stay 100% synced
-        db.update_lead_enrichment(
-            lead_id=lid,
-            buying_signal=buying_signal,
-            buying_signal_score=buying_signal_score,
-            demo_url=demo_url,
-            draft_dm_msg=dm_msg,
+        # Clean fake platform handles like @wix / @shopify automatically
+        raw_ig = (lead.get("instagram_url") or "").strip()
+        clean_ig = normalize_instagram_url(raw_ig) if raw_ig else ""
+        enrichment_batch.append((buying_signal, int(buying_signal_score or 0), demo_url, dm_msg, clean_ig, lid))
+
+    # Single atomic SQLite batch write (100x faster, zero Windows WAL lock collisions)
+    with db.get_conn() as conn:
+        conn.executemany(
+            """
+            UPDATE leads
+            SET buying_signal = ?, buying_signal_score = ?, demo_url = ?, draft_dm_msg = ?, instagram_url = ?
+            WHERE id = ?
+            """,
+            enrichment_batch,
         )
 
-    # Re-read freshly enriched leads sorted by hot lead & buying signal score!
+    # Re-read freshly enriched leads sorted with REAL Instagram IDs + Hot Leads + Buying Signal right at the top!
     leads = db.get_leads(limit=1000)
-    leads.sort(key=lambda x: (int(x.get("is_hot_lead") or 0), int(x.get("buying_signal_score") or 0), int(x.get("id") or 0)), reverse=True)
+    leads.sort(
+        key=lambda x: (
+            int(bool((x.get("instagram_url") or "").strip())),
+            int(x.get("is_hot_lead") or 0),
+            int(x.get("buying_signal_score") or 0),
+            int(x.get("id") or 0),
+        ),
+        reverse=True,
+    )
 
     stats = db.get_dashboard_stats()
     logs = db.get_recent_logs(limit=100)

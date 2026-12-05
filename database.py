@@ -18,7 +18,6 @@ class DatabaseManager:
     def get_conn(self):
         conn = sqlite3.connect(self.db_path, timeout=30.0, check_same_thread=False)
         conn.row_factory = sqlite3.Row
-        conn.execute("PRAGMA journal_mode=WAL;")
         conn.execute("PRAGMA foreign_keys=ON;")
         try:
             yield conn
@@ -32,6 +31,7 @@ class DatabaseManager:
     def init_db(self):
         """Create all required tables: leads, outreach_logs, conversations, daily_reports, activity_logs."""
         with self.get_conn() as conn:
+            conn.execute("PRAGMA journal_mode=WAL;")
             cursor = conn.cursor()
 
             # 1. LEADS TABLE
@@ -299,8 +299,9 @@ class DatabaseManager:
                     business_name, category, location, phone, email, website,
                     place_url, address, rating, reviews_count, reviews_snippet,
                     has_website, priority, audit_score, audit_report_json,
-                    status, maps_screenshot, created_at, updated_at
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    status, maps_screenshot, instagram_url, facebook_url, contact_form_url,
+                    created_at, updated_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
                 (
                     lead_data.get("business_name", "").strip(),
@@ -320,6 +321,9 @@ class DatabaseManager:
                     json.dumps(lead_data.get("audit_report") or {}, ensure_ascii=False),
                     lead_data.get("status", "NEW"),
                     lead_data.get("maps_screenshot", "") or "",
+                    (lead_data.get("instagram_url") or "").strip(),
+                    (lead_data.get("facebook_url") or "").strip(),
+                    (lead_data.get("contact_form_url") or "").strip(),
                     now,
                     now,
                 ),

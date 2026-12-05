@@ -91,6 +91,15 @@ INSTAGRAM_RESERVED_PATHS = {
     "developer", "directory", "tv", "direct", "sharer", "share", "intent",
     "privacy", "terms", "help", "press", "api", "oauth", "web", "static",
     "graphql", "embed", "badges", "download", "lite", "instagram",
+    # Website builders, templates & third-party platforms (NEVER real client IDs)
+    "wix", "squarespace", "shopify", "wordpress", "wordpressdotcom", "godaddy",
+    "weebly", "webflow", "framer", "elementor", "canva", "toasttab", "opentable",
+    "resy", "ubereats", "doordash", "grubhub", "deliveroo", "justeat", "yelp",
+    "tripadvisor", "google", "meta", "facebook", "tiktok", "youtube", "linkedin",
+    "twitter", "pinterest", "linktree", "fresha", "booksy", "mindbody", "vagaro",
+    "zocdoc", "houzz", "angi", "homeadvisor", "trustpilot", "checkatrade", "yell",
+    "square", "squareup", "stripe", "mailchimp", "hubspot", "calendly", "acuityscheduling",
+    "envato", "themeforest", "colorlib", "bootstrap", "tailwind",
 }
 
 
@@ -366,50 +375,89 @@ class GoogleMapsScraper:
 
     async def discover_instagram_by_search(self, business_name: str, location: str = "") -> str:
         """
-        Lightweight search-based Instagram handle discovery for leads without websites
-        or websites that don't link their Instagram profile (uses DuckDuckGo HTML endpoint).
+        Multi-engine search-based REAL Instagram handle discovery (Bing + DuckDuckGo)
+        with strict business-name token verification to reject generic or unrelated accounts.
         """
         bname = (business_name or "").strip()
         if not bname:
             return ""
         city = (location or "").split(",")[0].strip()
-        # Extract meaningful words from business name for verification
-        stop_words = {"the", "and", "ltd", "llc", "inc", "pty", "co", "of", "in", "at", "by", "for"}
-        name_tokens = [
-            w for w in re.findall(r"[a-z0-9]{3,}", bname.lower()) if w not in stop_words
-        ][:4]
+        stop_words = {
+            "the", "and", "ltd", "llc", "inc", "pty", "co", "of", "in", "at", "by", "for",
+            "restaurant", "cafe", "salon", "clinic", "dental", "plumbing", "auto", "repair",
+            "services", "group", "center", "centre", "studio", "shop", "bar", "pub",
+        }
+        all_tokens = [w for w in re.findall(r"[a-z0-9]{3,}", bname.lower()) if w not in stop_words]
+        if not all_tokens:
+            all_tokens = re.findall(r"[a-z0-9]{3,}", bname.lower())
+        name_tokens = all_tokens[:4]
         if not name_tokens:
             return ""
 
         query = f'site:instagram.com "{bname}" {city}'.strip()
         headers = {
             "User-Agent": DESKTOP_USER_AGENT,
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
             "Accept-Language": "en-US,en;q=0.9",
         }
-        try:
-            async with httpx.AsyncClient(timeout=12.0, follow_redirects=True, headers=headers) as client:
-                resp = await client.post(
-                    "https://html.duckduckgo.com/html/",
-                    data={"q": query},
-                )
-                if resp.status_code != 200 or not resp.text:
-                    return ""
-                soup = BeautifulSoup(resp.text, "html.parser")
-                for a_tag in soup.select("a.result__a, a.result__url"):
-                    href = unquote_plus(a_tag.get("href", "") or "")
-                    text_ctx = (a_tag.get_text(" ", strip=True) or "").lower()
-                    if "instagram.com/" not in href.lower():
-                        continue
-                    norm = normalize_instagram_url(href)
-                    if not norm:
-                        continue
-                    handle_low = norm.rstrip("/").split("/")[-1].lower()
-                    # Verify handle or result title actually matches the business name
-                    if any(tok in handle_low or tok in text_ctx for tok in name_tokens[:2]):
-                        return norm
-        except Exception:
+
+        def _pick_verified_ig(soup: BeautifulSoup, selectors: str) -> str:
+            for a_tag in soup.select(selectors):
+                href = unquote_plus(a_tag.get("href", "") or "")
+                text_ctx = (a_tag.get_text(" ", strip=True) or "").lower()
+                if "instagram.com/" not in href.lower():
+                    continue
+                norm = normalize_instagram_url(href)
+                if not norm:
+                    continue
+                handle_low = norm.rstrip("/").split("/")[-1].lower()
+                if any(tok in handle_low for tok in name_tokens[:2]):
+                    return norm
+                if sum(1 for tok in name_tokens[:3] if tok in text_ctx) >= min(2, len(name_tokens)):
+                    return norm
             return ""
+
+        async with httpx.AsyncClient(timeout=12.0, follow_redirects=True, headers=headers) as client:
+            # 1. Try Bing HTML search first (higher rate tolerance than DDG)
+            try:
+                r_bing = await client.get("https://www.bing.com/search", params={"q": query})
+                if r_bing.status_code == 200 and r_bing.text:
+                    found = _pick_verified_ig(BeautifulSoup(r_bing.text, "html.parser"), "li.b_algo h2 a, li.b_algo a")
+                    if found:
+                        return found
+            except Exception:
+                pass
+
+            # 2. Fallback to DuckDuckGo HTML search
+            try:
+                r_ddg = await client.post("https://html.duckduckgo.com/html/", data={"q": query})
+                if r_ddg.status_code == 200 and r_ddg.text:
+                    found = _pick_verified_ig(BeautifulSoup(r_ddg.text, "html.parser"), "a.result__a, a.result__url")
+                    if found:
+                        return found
+            except Exception:
+                pass
+
         return ""
+
+    async def find_real_instagram_id(self, business_name: str, website: str = "", location: str = "") -> Dict[str, str]:
+        """
+        Unified 3-layer REAL Instagram ID finder:
+        1. Website HTML + JSON-LD + /contact + /about crawl (also returns email/fb/form)
+        2. Multi-engine search fallback (Bing + DuckDuckGo) with strict brand-name check
+        """
+        channels = {"email": "", "instagram_url": "", "facebook_url": "", "contact_form_url": ""}
+        if website:
+            try:
+                channels = await self.extract_contact_channels(website)
+            except Exception:
+                pass
+        if not channels.get("instagram_url"):
+            try:
+                channels["instagram_url"] = await self.discover_instagram_by_search(business_name, location)
+            except Exception:
+                pass
+        return channels
 
     # ------------------------------------------------------------------
     # Google Maps helpers
@@ -611,9 +659,37 @@ class GoogleMapsScraper:
         reviews_snippet = (await self._text(page, "span.wiI7pd"))[:240]
 
         extracted_email = ""
+        extracted_ig = ""
+        extracted_fb = ""
+        extracted_form = ""
+
+        # Check if Google Maps profile itself links Instagram directly
+        try:
+            maps_ig_links = await page.eval_on_selector_all(
+                'a[href*="instagram.com"]',
+                "els => els.map(e => e.getAttribute('href'))",
+            )
+            for href in maps_ig_links:
+                norm = normalize_instagram_url(href or "")
+                if norm:
+                    extracted_ig = norm
+                    break
+        except Exception:
+            pass
+
         if website:
             try:
-                extracted_email = await self.extract_email_from_website(website)
+                ch = await self.extract_contact_channels(website)
+                extracted_email = ch.get("email", "")
+                extracted_ig = extracted_ig or ch.get("instagram_url", "")
+                extracted_fb = ch.get("facebook_url", "")
+                extracted_form = ch.get("contact_form_url", "")
+            except Exception:
+                pass
+
+        if not extracted_ig:
+            try:
+                extracted_ig = await self.discover_instagram_by_search(name, location)
             except Exception:
                 pass
 
@@ -624,6 +700,9 @@ class GoogleMapsScraper:
             "address": address,
             "phone": phone,
             "email": extracted_email,
+            "instagram_url": extracted_ig,
+            "facebook_url": extracted_fb,
+            "contact_form_url": extracted_form,
             "website": website,
             "place_url": place_url,
             "rating": rating,

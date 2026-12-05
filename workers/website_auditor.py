@@ -28,6 +28,7 @@ from workers.maps_scraper import (
     launch_browser,
     make_slug,
     maps_scraper,
+    normalize_instagram_url,
 )
 
 
@@ -128,6 +129,7 @@ class WebsiteAuditor:
             "maps_screenshot": lead.get("maps_screenshot") or "",
             "primary_screenshot": "",
             "extracted_email": "",
+            "extracted_instagram": "",
         }
 
         if not PLAYWRIGHT_AVAILABLE:
@@ -158,12 +160,27 @@ class WebsiteAuditor:
                         results["screenshot_desktop"] = f"/screenshots/{desktop_file}"
                         results["primary_screenshot"] = results["screenshot_desktop"]
 
-                        # Scrape email from live page if lead doesn't have one
+                        # Scrape email & LIVE JS-rendered Instagram ID from Playwright DOM
                         if not lead.get("email"):
                             found = await self.extract_emails_from_page(page_d, url)
                             if found:
                                 results["extracted_email"] = found[0]
                                 db.log_activity("SUCCESS", "AUDITOR", f"Discovered website email for '{bname}': {found[0]}")
+
+                        if not lead.get("instagram_url"):
+                            try:
+                                ig_hrefs = await page_d.eval_on_selector_all(
+                                    'a[href*="instagram.com"]',
+                                    "els => els.map(e => e.getAttribute('href'))",
+                                )
+                                for h in ig_hrefs:
+                                    norm_ig = normalize_instagram_url(h or "")
+                                    if norm_ig:
+                                        results["extracted_instagram"] = norm_ig
+                                        db.log_activity("SUCCESS", "AUDITOR", f"Discovered LIVE Instagram ID for '{bname}': {norm_ig}")
+                                        break
+                            except Exception:
+                                pass
 
                         await ctx_desktop.close()
                     except Exception as e:
@@ -451,7 +468,13 @@ class WebsiteAuditor:
         if extracted_email and not lead.get("email"):
             lead["email"] = extracted_email
 
-        instagram_url = channels.get("instagram_url") or lead.get("instagram_url") or ""
+        instagram_url = (
+            shots.get("extracted_instagram")
+            or channels.get("instagram_url")
+            or lead.get("instagram_url")
+            or ""
+        )
+        instagram_url = normalize_instagram_url(instagram_url)
         if not instagram_url:
             try:
                 instagram_url = await maps_scraper.discover_instagram_by_search(
