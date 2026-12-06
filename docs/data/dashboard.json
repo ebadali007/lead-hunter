@@ -1,19 +1,19 @@
 {
   "stats": {
-    "date": "2026-12-05",
-    "current_dow": 6,
-    "total_leads": 334,
-    "today_leads": 26,
-    "high_priority": 110,
+    "date": "2026-12-06",
+    "current_dow": 0,
+    "total_leads": 343,
+    "today_leads": 9,
+    "high_priority": 112,
     "hot_leads": 1,
-    "emails_today": 37,
+    "emails_today": 13,
     "daily_email_limit": 60,
-    "whatsapps_today": 6,
+    "whatsapps_today": 2,
     "daily_whatsapp_limit": 45,
-    "replies_today": 1,
+    "replies_today": 0,
     "total_replies": 5,
     "leads_dow": {
-      "0": 45,
+      "0": 54,
       "1": 44,
       "2": 68,
       "3": 49,
@@ -22,7 +22,7 @@
       "6": 58
     },
     "outreach_dow": {
-      "0": 69,
+      "0": 84,
       "1": 48,
       "2": 42,
       "3": 54,
@@ -30,22 +30,22 @@
       "5": 72,
       "6": 96
     },
-    "lead_growth": "+28.9%",
-    "outreach_growth": "+33.3%",
+    "lead_growth": "-6.9%",
+    "outreach_growth": "-12.5%",
     "filter_counts": {
-      "all": 334,
-      "high_priority": 110,
+      "all": 343,
+      "high_priority": 112,
       "hot": 1,
-      "email_sent": 186,
-      "wa_sent": 95,
-      "high_score": 139
+      "email_sent": 193,
+      "wa_sent": 97,
+      "high_score": 143
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "London, UK",
-      "category": "Private Medical Practices & Clinics",
+      "location": "Boston, MA, USA",
+      "category": "Dental Specialists & Orthodontists",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -277,6 +277,244 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 351,
+      "business_name": "Bay State Orthodontics",
+      "category": "Orthodontist",
+      "location": "Boston, MA, USA",
+      "phone": "(617) 327-9656",
+      "email": "",
+      "website": "http://baystateorthosmiles.com/",
+      "place_url": "https://www.google.com/maps/place/Bay+State+Orthodontics/data=!4m7!3m6!1s0x89e37f2a2ff8852f:0x40f2e9bd6e881e35!8m2!3d42.2872447!4d-71.1470967!16s%2Fg%2F1tdx9q8c!19sChIJL4X4Lyp_44kRNR6Ibr3p8kA",
+      "address": "1698 Centre St #1, Boston, MA 02132",
+      "rating": 4.9,
+      "reviews_count": 22,
+      "reviews_snippet": "Everyone is so nice! They were all great with my 11year old - encouraging during procedures, answering his questions- just very lovely all around. All who work there are well informed, and have patience for all my questions too.",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 53,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 53, \"load_time_ms\": 298, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Orthodontist\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Home - Bay State Ortho\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/bay-state-orthodontics-351.html\", \"instagram_url\": \"https://www.instagram.com/baystateorthodontics/\", \"facebook_url\": \"https://www.facebook.com/BayStateOrthodontics\", \"contact_form_url\": \"http://baystateorthosmiles.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_351_bay_state_orthodontics_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_351_bay_state_orthodontics_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_351_bay_state_orthodontics_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://baystateorthosmiles.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Orthodontist.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Orthodontist\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Bay State Orthodontics",
+      "draft_email_body": "Hi Bay State Orthodontics team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Boston, MA, USA, so I checked out baystateorthosmiles.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Bay State Orthodontics:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/bay-state-orthodontics-351.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Bay State Orthodontics team! Saw your 4.9★ reviews in Boston, MA, USA and noticed a quick mobile conversion gap on baystateorthosmiles.com. I put together a free modernized website preview for Bay State Orthodontics — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/bay-state-orthodontics-351.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 12:56:57",
+      "updated_at": "2026-12-06 13:02:32",
+      "screenshot_desktop": "/screenshots/lead_351_bay_state_orthodontics_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_351_bay_state_orthodontics_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/baystateorthodontics/",
+      "facebook_url": "https://www.facebook.com/BayStateOrthodontics",
+      "contact_form_url": "http://baystateorthosmiles.com/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bay-state-orthodontics-351.html",
+      "draft_dm_msg": "Hey Bay State Orthodontics! Saw your 4.9★ reviews in Boston, MA, USA and whipped up a free modern mobile redesign preview for baystateorthosmiles.com: 👉 https://ebadali007.github.io/lead-hunter/demos/bay-state-orthodontics-351.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 53,
+          "load_time_ms": 298,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Orthodontist",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Home - Bay State Ortho"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bay-state-orthodontics-351.html",
+        "instagram_url": "https://www.instagram.com/baystateorthodontics/",
+        "facebook_url": "https://www.facebook.com/BayStateOrthodontics",
+        "contact_form_url": "http://baystateorthosmiles.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_351_bay_state_orthodontics_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_351_bay_state_orthodontics_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_351_bay_state_orthodontics_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://baystateorthosmiles.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Orthodontist.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Orthodontist",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 350,
+      "business_name": "Carr & Associates Diba Dastjerdi DMD PC",
+      "category": "Dentist",
+      "location": "Boston, MA, USA",
+      "phone": "(617) 262-5880",
+      "email": "carrdental@dibadmd.com",
+      "website": "http://carrdentalassoc.com/",
+      "place_url": "https://www.google.com/maps/place/Carr+%26+Associates+Diba+Dastjerdi+DMD+PC/data=!4m7!3m6!1s0x89e37a1a3c558935:0x460b18020b4ea261!8m2!3d42.344858!4d-71.087226!16s%2Fg%2F1vcq8lx9!19sChIJNYlVPBp644kRYaJOCwIYC0Y",
+      "address": "68 Edgerly Rd, Boston, MA 02115",
+      "rating": 4.9,
+      "reviews_count": 384,
+      "reviews_snippet": "I never leave reviews, but i couldnt let the opportunity pass to pubicly express my gratitude to Tania Guerrero. I have never felt so well cared for. She was patient, gentle, sweet and profesional. Couldnt be happier I found this dental car",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 53,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 53, \"load_time_ms\": 1256, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Dentist\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Adult and Pediatric General Dentistry - Carr & Associates\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/carr-associates-diba-dastjerdi-dmd-pc-350.html\", \"instagram_url\": \"https://www.instagram.com/carrandassociates/\", \"facebook_url\": \"https://www.facebook.com/Diba-Dastjerdi-DMD-PC-dba-Carr-Associates--477908889060673\", \"contact_form_url\": \"https://www.carrdentalassoc.com/#contact-1\", \"screenshot_url\": \"/screenshots/lead_350_carr_associates_diba_dastjerdi_dmd_pc_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_350_carr_associates_diba_dastjerdi_dmd_pc_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_350_carr_associates_diba_dastjerdi_dmd_pc_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://carrdentalassoc.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Dentist.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Dentist\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Carr & Associates Diba Dastjerdi DMD PC",
+      "draft_email_body": "Hi Carr & Associates Diba Dastjerdi DMD PC team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Boston, MA, USA, so I checked out carrdentalassoc.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Carr & Associates Diba Dastjerdi DMD PC:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/carr-associates-diba-dastjerdi-dmd-pc-350.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Carr & Associates Diba Dastjerdi DMD PC team! Saw your 4.9★ reviews in Boston, MA, USA and noticed a quick mobile conversion gap on carrdentalassoc.com. I put together a free modernized website preview for Carr & Associates Diba Dastjerdi DMD PC — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/carr-associates-diba-dastjerdi-dmd-pc-350.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 12:56:57",
+      "updated_at": "2026-12-06 13:01:51",
+      "screenshot_desktop": "/screenshots/lead_350_carr_associates_diba_dastjerdi_dmd_pc_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_350_carr_associates_diba_dastjerdi_dmd_pc_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/carrandassociates/",
+      "facebook_url": "https://www.facebook.com/Diba-Dastjerdi-DMD-PC-dba-Carr-Associates--477908889060673",
+      "contact_form_url": "https://www.carrdentalassoc.com/#contact-1",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/carr-associates-diba-dastjerdi-dmd-pc-350.html",
+      "draft_dm_msg": "Hey Carr & Associates Diba Dastjerdi DMD PC! Saw your 4.9★ reviews in Boston, MA, USA and whipped up a free modern mobile redesign preview for carrdentalassoc.com: 👉 https://ebadali007.github.io/lead-hunter/demos/carr-associates-diba-dastjerdi-dmd-pc-350.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 53,
+          "load_time_ms": 1256,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Dentist",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Adult and Pediatric General Dentistry - Carr & Associates"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/carr-associates-diba-dastjerdi-dmd-pc-350.html",
+        "instagram_url": "https://www.instagram.com/carrandassociates/",
+        "facebook_url": "https://www.facebook.com/Diba-Dastjerdi-DMD-PC-dba-Carr-Associates--477908889060673",
+        "contact_form_url": "https://www.carrdentalassoc.com/#contact-1",
+        "screenshot_url": "/screenshots/lead_350_carr_associates_diba_dastjerdi_dmd_pc_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_350_carr_associates_diba_dastjerdi_dmd_pc_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_350_carr_associates_diba_dastjerdi_dmd_pc_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://carrdentalassoc.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Dentist.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Dentist",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 345,
+      "business_name": "Dot Smiles Orthodontics",
+      "category": "Orthodontist",
+      "location": "Boston, MA, USA",
+      "phone": "(617) 533-8058",
+      "email": "info@dotsmiles.com",
+      "website": "http://www.dotsmiles.com/",
+      "place_url": "https://www.google.com/maps/place/Dot+Smiles+Orthodontics/data=!4m7!3m6!1s0x89e37b816a4d3e25:0xad021e5242b537e3!8m2!3d42.2792535!4d-71.0540337!16s%2Fg%2F1ydxc8jwg!19sChIJJT5NaoF744kR4ze1QlIeAq0",
+      "address": "126 Granite Ave, Boston, MA 02124",
+      "rating": 4.9,
+      "reviews_count": 880,
+      "reviews_snippet": "My son needed his palette expanded and needed braces. Dr. J and the team were amazing. His teeth are perfect. Both offices( Dot and Milton) are very welcoming environments. The staff was always friendly and personable and Dr. J is hilarious",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 288, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Invisalign & Braces in Boston & Dorchester | Dot Smiles\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/dot-smiles-orthodontics-345.html\", \"instagram_url\": \"https://www.instagram.com/dotsmilesortho/\", \"facebook_url\": \"https://www.facebook.com/dotsmiles\", \"contact_form_url\": \"https://www.dotsmiles.com/\", \"screenshot_url\": \"/screenshots/lead_345_dot_smiles_orthodontics_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_345_dot_smiles_orthodontics_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_345_dot_smiles_orthodontics_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.dotsmiles.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Dot Smiles Orthodontics",
+      "draft_email_body": "Hi Dot Smiles Orthodontics team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Boston, MA, USA, so I checked out dotsmiles.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Dot Smiles Orthodontics:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/dot-smiles-orthodontics-345.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Dot Smiles Orthodontics team! Saw your 4.9★ reviews in Boston, MA, USA and noticed a quick mobile conversion gap on dotsmiles.com. I put together a free modernized website preview for Dot Smiles Orthodontics — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/dot-smiles-orthodontics-345.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 12:56:57",
+      "updated_at": "2026-12-06 12:58:11",
+      "screenshot_desktop": "/screenshots/lead_345_dot_smiles_orthodontics_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_345_dot_smiles_orthodontics_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/dotsmilesortho/",
+      "facebook_url": "https://www.facebook.com/dotsmiles",
+      "contact_form_url": "https://www.dotsmiles.com/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/dot-smiles-orthodontics-345.html",
+      "draft_dm_msg": "Hey Dot Smiles Orthodontics! Saw your 4.9★ reviews in Boston, MA, USA and whipped up a free modern mobile redesign preview for dotsmiles.com: 👉 https://ebadali007.github.io/lead-hunter/demos/dot-smiles-orthodontics-345.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 288,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Invisalign & Braces in Boston & Dorchester | Dot Smiles"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/dot-smiles-orthodontics-345.html",
+        "instagram_url": "https://www.instagram.com/dotsmilesortho/",
+        "facebook_url": "https://www.facebook.com/dotsmiles",
+        "contact_form_url": "https://www.dotsmiles.com/",
+        "screenshot_url": "/screenshots/lead_345_dot_smiles_orthodontics_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_345_dot_smiles_orthodontics_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_345_dot_smiles_orthodontics_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.dotsmiles.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -5823,6 +6061,240 @@
       }
     },
     {
+      "id": 347,
+      "business_name": "Joie Smiles",
+      "category": "Orthodontist",
+      "location": "Boston, MA, USA",
+      "phone": "(617) 569-2761",
+      "email": "care@joiesmiles.com",
+      "website": "https://joiesmiles.com/?utm_source=gmb&utm_medium=local&utm_campaign=East_Boston",
+      "place_url": "https://www.google.com/maps/place/Joie+Smiles/data=!4m7!3m6!1s0x89e371d69c0c994b:0x502a177d7d32af10!8m2!3d42.3864985!4d-71.0067584!16s%2Fg%2F1thl1whh!19sChIJS5kMnNZx44kREK8yfX0XKlA",
+      "address": "999 Saratoga St, East Boston, MA 02128",
+      "rating": 4.6,
+      "reviews_count": 248,
+      "reviews_snippet": "I love their Services!\nThe staff are friendly, one thinng especally love is that they offer nitrous , which was perfect for my daughter because she is very nervous.\nThey made her feel confortable  and safe throughout the visit .",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 1498, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Orthodontist\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Pediatric Dentistry & Orthodontics Experts | Joie Smiles\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/joie-smiles-347.html\", \"instagram_url\": \"https://www.instagram.com/joie.smilesma/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://joiesmiles.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_347_joie_smiles_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_347_joie_smiles_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_347_joie_smiles_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://joiesmiles.com/?utm_source=gmb&utm_medium=local&utm_campaign=East_Boston) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Orthodontist, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Orthodontist\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Joie Smiles",
+      "draft_email_body": "Hi Joie Smiles team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Boston, MA, USA, so I checked out joiesmiles.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for orthodontist.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Joie Smiles:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/joie-smiles-347.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Joie Smiles team! Saw your 4.6★ reviews in Boston, MA, USA and noticed a quick mobile conversion gap on joiesmiles.com. I put together a free modernized website preview for Joie Smiles — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/joie-smiles-347.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 12:56:57",
+      "updated_at": "2026-12-06 12:59:30",
+      "screenshot_desktop": "/screenshots/lead_347_joie_smiles_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_347_joie_smiles_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/joie.smilesma/",
+      "facebook_url": "",
+      "contact_form_url": "https://joiesmiles.com/contact-us/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/joie-smiles-347.html",
+      "draft_dm_msg": "Hey Joie Smiles! Saw your 4.6★ reviews in Boston, MA, USA and whipped up a free modern mobile redesign preview for joiesmiles.com: 👉 https://ebadali007.github.io/lead-hunter/demos/joie-smiles-347.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 1498,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Orthodontist",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Pediatric Dentistry & Orthodontics Experts | Joie Smiles"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/joie-smiles-347.html",
+        "instagram_url": "https://www.instagram.com/joie.smilesma/",
+        "facebook_url": "",
+        "contact_form_url": "https://joiesmiles.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_347_joie_smiles_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_347_joie_smiles_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_347_joie_smiles_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://joiesmiles.com/?utm_source=gmb&utm_medium=local&utm_campaign=East_Boston) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Orthodontist, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Orthodontist",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 344,
+      "business_name": "Boston Dental",
+      "category": "Dentist",
+      "location": "Boston, MA, USA",
+      "phone": "(617) 338-5000",
+      "email": "dubai@bostondental.com",
+      "website": "https://bostondental.com/boston-downtown-crossing/?utm_source=GoogleMyBusiness&utm_medium=DownTown",
+      "place_url": "https://www.google.com/maps/place/Boston+Dental/data=!4m7!3m6!1s0x89e37082eb98de0f:0xb13244e70285705b!8m2!3d42.3538708!4d-71.0597093!16s%2Fg%2F12hks6_4d!19sChIJD96Y64Jw44kRW3CFAudEMrE",
+      "address": "36 Chauncy St, Boston, MA 02111",
+      "rating": 4.8,
+      "reviews_count": 457,
+      "reviews_snippet": "I have been with Boston Dental for over a year now after transferring from another dental practice. Everyone here has been fantastic! I want to give a special shoutout to Dr. Infante, I’ve met her a couple times now and she is amazing! She",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 52, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Dentist\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Dentist in Boston | Downtown Crossing | Boston Dental\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/boston-dental-344.html\", \"instagram_url\": \"https://www.instagram.com/bostondental/\", \"facebook_url\": \"https://www.facebook.com/BostonDental\", \"contact_form_url\": \"https://www.bostondental.com/contact/\", \"screenshot_url\": \"/screenshots/lead_344_boston_dental_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_344_boston_dental_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_344_boston_dental_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://bostondental.com/boston-downtown-crossing/?utm_source=GoogleMyBusiness&utm_medium=DownTown) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Dentist, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Dentist\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Boston Dental",
+      "draft_email_body": "Hi Boston Dental team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Boston, MA, USA, so I checked out bostondental.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for dentist.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Boston Dental:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/boston-dental-344.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Boston Dental team! Saw your 4.8★ reviews in Boston, MA, USA and noticed a quick mobile conversion gap on bostondental.com. I put together a free modernized website preview for Boston Dental — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/boston-dental-344.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 12:56:57",
+      "updated_at": "2026-12-06 12:57:30",
+      "screenshot_desktop": "/screenshots/lead_344_boston_dental_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_344_boston_dental_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/bostondental/",
+      "facebook_url": "https://www.facebook.com/BostonDental",
+      "contact_form_url": "https://www.bostondental.com/contact/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/boston-dental-344.html",
+      "draft_dm_msg": "Hey Boston Dental! Saw your 4.8★ reviews in Boston, MA, USA and whipped up a free modern mobile redesign preview for bostondental.com: 👉 https://ebadali007.github.io/lead-hunter/demos/boston-dental-344.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 52,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Dentist",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Dentist in Boston | Downtown Crossing | Boston Dental"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/boston-dental-344.html",
+        "instagram_url": "https://www.instagram.com/bostondental/",
+        "facebook_url": "https://www.facebook.com/BostonDental",
+        "contact_form_url": "https://www.bostondental.com/contact/",
+        "screenshot_url": "/screenshots/lead_344_boston_dental_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_344_boston_dental_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_344_boston_dental_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://bostondental.com/boston-downtown-crossing/?utm_source=GoogleMyBusiness&utm_medium=DownTown) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Dentist, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Dentist",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 343,
+      "business_name": "Seaport Smiles",
+      "category": "Orthodontist",
+      "location": "Boston, MA, USA",
+      "phone": "(617) 752-2220",
+      "email": "hello@seaportsmiles.com",
+      "website": "https://www.seaportsmiles.com/",
+      "place_url": "https://www.google.com/maps/place/Seaport+Smiles/data=!4m7!3m6!1s0x89e371094a3c7535:0xf8abfb99f3bc317b!8m2!3d42.3506259!4d-71.0508162!16s%2Fg%2F11fct143yb!19sChIJNXU8Sglx44kRezG885n7q_g",
+      "address": "268 Summer St 2nd Floor, Boston, MA 02210",
+      "rating": 4.9,
+      "reviews_count": 169,
+      "reviews_snippet": "All that (purple) glitters is not gold! Please run. I think I spent over $5k at this place and am hemorrhaging cash back at square one trying to reverse damage and treat TMJ. I was told by my dentist my TMJ and grinding was due to my bite …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 61, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Orthodontist\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Boston's Top Invisalign Premier Orthodontist — DIAMOND Provider | Seaport Smiles\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/seaport-smiles-343.html\", \"instagram_url\": \"https://www.instagram.com/seaportsmiles/\", \"facebook_url\": \"https://www.facebook.com/profile.php\", \"contact_form_url\": \"https://www.seaportsmiles.com/contact\", \"screenshot_url\": \"/screenshots/lead_343_seaport_smiles_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_343_seaport_smiles_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_343_seaport_smiles_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.seaportsmiles.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Orthodontist, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Orthodontist\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Seaport Smiles",
+      "draft_email_body": "Hi Seaport Smiles team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Boston, MA, USA, so I checked out seaportsmiles.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for orthodontist.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Seaport Smiles:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/seaport-smiles-343.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Seaport Smiles team! Saw your 4.9★ reviews in Boston, MA, USA and noticed a quick mobile conversion gap on seaportsmiles.com. I put together a free modernized website preview for Seaport Smiles — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/seaport-smiles-343.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 12:56:57",
+      "updated_at": "2026-12-06 12:57:05",
+      "screenshot_desktop": "/screenshots/lead_343_seaport_smiles_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_343_seaport_smiles_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/seaportsmiles/",
+      "facebook_url": "https://www.facebook.com/profile.php",
+      "contact_form_url": "https://www.seaportsmiles.com/contact",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/seaport-smiles-343.html",
+      "draft_dm_msg": "Hey Seaport Smiles! Saw your 4.9★ reviews in Boston, MA, USA and whipped up a free modern mobile redesign preview for seaportsmiles.com: 👉 https://ebadali007.github.io/lead-hunter/demos/seaport-smiles-343.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 61,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Orthodontist",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Boston's Top Invisalign Premier Orthodontist — DIAMOND Provider | Seaport Smiles"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/seaport-smiles-343.html",
+        "instagram_url": "https://www.instagram.com/seaportsmiles/",
+        "facebook_url": "https://www.facebook.com/profile.php",
+        "contact_form_url": "https://www.seaportsmiles.com/contact",
+        "screenshot_url": "/screenshots/lead_343_seaport_smiles_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_343_seaport_smiles_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_343_seaport_smiles_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.seaportsmiles.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Orthodontist, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Orthodontist",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
       "id": 339,
       "business_name": "The London Clinic",
       "category": "Private hospital",
@@ -8146,6 +8618,234 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 349,
+      "business_name": "Brookline Dental Specialists - Coolidge Corner",
+      "category": "Dentist",
+      "location": "Boston, MA, USA",
+      "phone": "(617) 738-0806",
+      "email": "",
+      "website": "https://www.brookline-dental.com/locations/coolidge-corner/?y_source=1_MTExMjM5OTgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+      "place_url": "https://www.google.com/maps/place/Brookline+Dental+Specialists+-+Coolidge+Corner/data=!4m7!3m6!1s0x89e37994d9e5d339:0xb63ef5704369433b!8m2!3d42.3411733!4d-71.1198823!16s%2Fg%2F1w456mbj!19sChIJOdPl2ZR544kRO0NpQ3D1PrY",
+      "address": "21 Longwood Ave, Brookline, MA 02446",
+      "rating": 4.7,
+      "reviews_count": 352,
+      "reviews_snippet": "I am extremely satisfied with my Invisalign treatment. I highly recommend Dr. Ghavamían and her team. During the initial consultation, Dr. G carefully explained the benefits without attempting to sell a treatment. She provided me with …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 83,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 83, \"load_time_ms\": 1693, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Dentist Brookline | Dental Specialists at Coolidge Corner\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/brookline-dental-specialists-coolidge-corner-349.html\", \"instagram_url\": \"https://www.instagram.com/brooklinedentalspecialistsma/\", \"facebook_url\": \"https://www.facebook.com/BrooklineDentalSpecialists\", \"contact_form_url\": \"https://www.brookline-dental.com/request-an-appointment/\", \"screenshot_url\": \"/screenshots/lead_349_brookline_dental_specialists_coolidge_corner_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_349_brookline_dental_specialists_coolidge_corner_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_349_brookline_dental_specialists_coolidge_corner_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.brookline-dental.com/locations/coolidge-corner/?y_source=1_MTExMjM5OTgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Brookline Dental Specialists - Coolidge Corner",
+      "draft_email_body": "Hi Brookline Dental Specialists - Coolidge Corner team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Boston, MA, USA, so I checked out brookline-dental.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Brookline Dental Specialists - Coolidge Corner:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/brookline-dental-specialists-coolidge-corner-349.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Brookline Dental Specialists - Coolidge Corner team! Saw your 4.7★ reviews in Boston, MA, USA and noticed a quick mobile conversion gap on brookline-dental.com. I put together a free modernized website preview for Brookline Dental Specialists - Coolidge Corner — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/brookline-dental-specialists-coolidge-corner-349.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 12:56:57",
+      "updated_at": "2026-12-06 13:01:08",
+      "screenshot_desktop": "/screenshots/lead_349_brookline_dental_specialists_coolidge_corner_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_349_brookline_dental_specialists_coolidge_corner_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/brooklinedentalspecialistsma/",
+      "facebook_url": "https://www.facebook.com/BrooklineDentalSpecialists",
+      "contact_form_url": "https://www.brookline-dental.com/request-an-appointment/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/brookline-dental-specialists-coolidge-corner-349.html",
+      "draft_dm_msg": "Hey Brookline Dental Specialists - Coolidge Corner! Saw your 4.7★ reviews in Boston, MA, USA and whipped up a free modern mobile redesign preview for brookline-dental.com: 👉 https://ebadali007.github.io/lead-hunter/demos/brookline-dental-specialists-coolidge-corner-349.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 83,
+          "load_time_ms": 1693,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Dentist Brookline | Dental Specialists at Coolidge Corner"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/brookline-dental-specialists-coolidge-corner-349.html",
+        "instagram_url": "https://www.instagram.com/brooklinedentalspecialistsma/",
+        "facebook_url": "https://www.facebook.com/BrooklineDentalSpecialists",
+        "contact_form_url": "https://www.brookline-dental.com/request-an-appointment/",
+        "screenshot_url": "/screenshots/lead_349_brookline_dental_specialists_coolidge_corner_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_349_brookline_dental_specialists_coolidge_corner_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_349_brookline_dental_specialists_coolidge_corner_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.brookline-dental.com/locations/coolidge-corner/?y_source=1_MTExMjM5OTgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 348,
+      "business_name": "Jade Orthodontics",
+      "category": "Orthodontist",
+      "location": "Boston, MA, USA",
+      "phone": "(617) 209-7782",
+      "email": "info@jadeortho.com",
+      "website": "https://jadeortho.com/",
+      "place_url": "https://www.google.com/maps/place/Jade+Orthodontics/data=!4m7!3m6!1s0x89e37b987160f90d:0x95620a27e9607244!8m2!3d42.3508642!4d-71.061879!16s%2Fg%2F11j0hrsxln!19sChIJDflgcZh744kRRHJg6ScKYpU",
+      "address": "30 Kneeland St #301, Boston, MA 02111",
+      "rating": 4.9,
+      "reviews_count": 53,
+      "reviews_snippet": "Great experience. I visited Dr. Guo for a consultation to get an opinion. She was very patient and kind with hearing my questions and was very balanced and informative with sharing her opinions.\nHighly recommend.",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 377, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Jade Orthodontics\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/jade-orthodontics-348.html\", \"instagram_url\": \"https://www.instagram.com/jade.ortho/\", \"facebook_url\": \"https://www.facebook.com/jadeorthodontics\", \"contact_form_url\": \"https://jadeortho.com/contact\", \"screenshot_url\": \"/screenshots/lead_348_jade_orthodontics_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_348_jade_orthodontics_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_348_jade_orthodontics_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://jadeortho.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Jade Orthodontics",
+      "draft_email_body": "Hi Jade Orthodontics team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Boston, MA, USA, so I checked out jadeortho.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Jade Orthodontics:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/jade-orthodontics-348.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Jade Orthodontics team! Saw your 4.9★ reviews in Boston, MA, USA and noticed a quick mobile conversion gap on jadeortho.com. I put together a free modernized website preview for Jade Orthodontics — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/jade-orthodontics-348.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 12:56:57",
+      "updated_at": "2026-12-06 13:00:11",
+      "screenshot_desktop": "/screenshots/lead_348_jade_orthodontics_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_348_jade_orthodontics_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/jade.ortho/",
+      "facebook_url": "https://www.facebook.com/jadeorthodontics",
+      "contact_form_url": "https://jadeortho.com/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/jade-orthodontics-348.html",
+      "draft_dm_msg": "Hey Jade Orthodontics! Saw your 4.9★ reviews in Boston, MA, USA and whipped up a free modern mobile redesign preview for jadeortho.com: 👉 https://ebadali007.github.io/lead-hunter/demos/jade-orthodontics-348.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 377,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Jade Orthodontics"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/jade-orthodontics-348.html",
+        "instagram_url": "https://www.instagram.com/jade.ortho/",
+        "facebook_url": "https://www.facebook.com/jadeorthodontics",
+        "contact_form_url": "https://jadeortho.com/contact",
+        "screenshot_url": "/screenshots/lead_348_jade_orthodontics_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_348_jade_orthodontics_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_348_jade_orthodontics_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://jadeortho.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 346,
+      "business_name": "Boston Center for Oral Health",
+      "category": "Dentist",
+      "location": "Boston, MA, USA",
+      "phone": "(617) 536-4620",
+      "email": "bcoh@bcoh.com",
+      "website": "https://bcoh.com/",
+      "place_url": "https://www.google.com/maps/place/Boston+Center+for+Oral+Health/data=!4m7!3m6!1s0x89e37a04ae637161:0x82b5055a97af5e45!8m2!3d42.3485552!4d-71.0908129!16s%2Fg%2F1tg4mcz7!19sChIJYXFjrgR644kRRV6vl1oFtYI",
+      "address": "400 Commonwealth Ave #104B, Boston, MA 02215",
+      "rating": 4.9,
+      "reviews_count": 252,
+      "reviews_snippet": "I have had a few procedures done here. I absolutely love this office! The staff is exceptional and always so kind and ready to help with anything. Whenever I am sitting in the appointment chair, I can hear good conversation and laughter …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 541, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Boston Dentist | Sleep Apnea, Implants, Cosmetic Care\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/boston-center-for-oral-health-346.html\", \"instagram_url\": \"https://www.instagram.com/bcohteam/\", \"facebook_url\": \"https://www.facebook.com/BostonCenterForOralHealth\", \"contact_form_url\": \"https://bcoh.com/contact\", \"screenshot_url\": \"/screenshots/lead_346_boston_center_for_oral_health_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_346_boston_center_for_oral_health_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_346_boston_center_for_oral_health_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://bcoh.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Boston Center for Oral Health",
+      "draft_email_body": "Hi Boston Center for Oral Health team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Boston, MA, USA, so I checked out bcoh.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Boston Center for Oral Health:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/boston-center-for-oral-health-346.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Boston Center for Oral Health team! Saw your 4.9★ reviews in Boston, MA, USA and noticed a quick mobile conversion gap on bcoh.com. I put together a free modernized website preview for Boston Center for Oral Health — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/boston-center-for-oral-health-346.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 12:56:57",
+      "updated_at": "2026-12-06 12:58:42",
+      "screenshot_desktop": "/screenshots/lead_346_boston_center_for_oral_health_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_346_boston_center_for_oral_health_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/bcohteam/",
+      "facebook_url": "https://www.facebook.com/BostonCenterForOralHealth",
+      "contact_form_url": "https://bcoh.com/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/boston-center-for-oral-health-346.html",
+      "draft_dm_msg": "Hey Boston Center for Oral Health! Saw your 4.9★ reviews in Boston, MA, USA and whipped up a free modern mobile redesign preview for bcoh.com: 👉 https://ebadali007.github.io/lead-hunter/demos/boston-center-for-oral-health-346.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 541,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Boston Dentist | Sleep Apnea, Implants, Cosmetic Care"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/boston-center-for-oral-health-346.html",
+        "instagram_url": "https://www.instagram.com/bcohteam/",
+        "facebook_url": "https://www.facebook.com/BostonCenterForOralHealth",
+        "contact_form_url": "https://bcoh.com/contact",
+        "screenshot_url": "/screenshots/lead_346_boston_center_for_oral_health_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_346_boston_center_for_oral_health_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_346_boston_center_for_oral_health_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://bcoh.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -14169,7 +14869,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:43:09",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-06 12:52:16",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -14236,7 +14936,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:57",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-06 12:52:14",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -22958,7 +23658,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:33",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-06 12:52:12",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -23072,6 +23772,615 @@
   ],
   "logs": [
     {
+      "id": 2779,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Dental Specialists & Orthodontists' in 'Boston, MA, USA'. Dispatched 9 outreach messages. Daily emails: 12/60.",
+      "created_at": "2026-12-06 13:02:57"
+    },
+    {
+      "id": 2778,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 9/9] Contacted 'Bay State Orthodontics' via WhatsApp/Phone at (617) 327-9656",
+      "created_at": "2026-12-06 13:02:32"
+    },
+    {
+      "id": 2777,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (617) 327-9656 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-06 13:02:32"
+    },
+    {
+      "id": 2776,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Bay State Orthodontics' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/bay-state-orthodontics-351.html",
+      "created_at": "2026-12-06 13:02:32"
+    },
+    {
+      "id": 2775,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Bay State Orthodontics' -> Desktop: screenshots/lead_351_bay_state_orthodontics_desktop.png | Mobile: screenshots/lead_351_bay_state_orthodontics_mobile.png",
+      "created_at": "2026-12-06 13:02:31"
+    },
+    {
+      "id": 2774,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Bay State Orthodontics' (http://baystateorthosmiles.com/) & capturing screenshots...",
+      "created_at": "2026-12-06 13:02:23"
+    },
+    {
+      "id": 2773,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Carr & Associates Diba Dastjerdi DMD PC' at carrdental@dibadmd.com",
+      "created_at": "2026-12-06 13:01:51"
+    },
+    {
+      "id": 2772,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to carrdental@dibadmd.com",
+      "created_at": "2026-12-06 13:01:51"
+    },
+    {
+      "id": 2771,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Carr & Associates Diba Dastjerdi DMD PC' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/carr-associates-diba-dastjerdi-dmd-pc-350.html",
+      "created_at": "2026-12-06 13:01:42"
+    },
+    {
+      "id": 2770,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Carr & Associates Diba Dastjerdi DMD PC' -> Desktop: screenshots/lead_350_carr_associates_diba_dastjerdi_dmd_pc_desktop.png | Mobile: screenshots/lead_350_carr_associates_diba_dastjerdi_dmd_pc_mobile.png",
+      "created_at": "2026-12-06 13:01:37"
+    },
+    {
+      "id": 2769,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Carr & Associates Diba Dastjerdi DMD PC' (http://carrdentalassoc.com/) & capturing screenshots...",
+      "created_at": "2026-12-06 13:01:27"
+    },
+    {
+      "id": 2768,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 7/9] Contacted 'Brookline Dental Specialists - Coolidge Corner' via WhatsApp/Phone at (617) 738-0806",
+      "created_at": "2026-12-06 13:01:08"
+    },
+    {
+      "id": 2767,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (617) 738-0806 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-06 13:01:08"
+    },
+    {
+      "id": 2766,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Brookline Dental Specialists - Coolidge Corner' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/brookline-dental-specialists-coolidge-corner-349.html",
+      "created_at": "2026-12-06 13:01:08"
+    },
+    {
+      "id": 2765,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Brookline Dental Specialists - Coolidge Corner' -> Desktop: screenshots/lead_349_brookline_dental_specialists_coolidge_corner_desktop.png | Mobile: screenshots/lead_349_brookline_dental_specialists_coolidge_corner_mobile.png",
+      "created_at": "2026-12-06 13:00:59"
+    },
+    {
+      "id": 2764,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Brookline Dental Specialists - Coolidge Corner' (https://www.brookline-dental.com/locations/coolidge-corner/?y_source=1_MTExMjM5OTgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) & capturing screenshots...",
+      "created_at": "2026-12-06 13:00:42"
+    },
+    {
+      "id": 2763,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Jade Orthodontics' at info@jadeortho.com",
+      "created_at": "2026-12-06 13:00:11"
+    },
+    {
+      "id": 2762,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@jadeortho.com",
+      "created_at": "2026-12-06 13:00:11"
+    },
+    {
+      "id": 2761,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Jade Orthodontics' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/jade-orthodontics-348.html",
+      "created_at": "2026-12-06 13:00:09"
+    },
+    {
+      "id": 2760,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Jade Orthodontics' -> Desktop: screenshots/lead_348_jade_orthodontics_desktop.png | Mobile: screenshots/lead_348_jade_orthodontics_mobile.png",
+      "created_at": "2026-12-06 13:00:08"
+    },
+    {
+      "id": 2759,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Jade Orthodontics' (https://jadeortho.com/) & capturing screenshots...",
+      "created_at": "2026-12-06 13:00:01"
+    },
+    {
+      "id": 2758,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Joie Smiles' at care@joiesmiles.com",
+      "created_at": "2026-12-06 12:59:30"
+    },
+    {
+      "id": 2757,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to care@joiesmiles.com",
+      "created_at": "2026-12-06 12:59:30"
+    },
+    {
+      "id": 2756,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Joie Smiles' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/joie-smiles-347.html",
+      "created_at": "2026-12-06 12:59:29"
+    },
+    {
+      "id": 2755,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Joie Smiles' -> Desktop: screenshots/lead_347_joie_smiles_desktop.png | Mobile: screenshots/lead_347_joie_smiles_mobile.png",
+      "created_at": "2026-12-06 12:59:25"
+    },
+    {
+      "id": 2754,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Joie Smiles' (https://joiesmiles.com/?utm_source=gmb&utm_medium=local&utm_campaign=East_Boston) & capturing screenshots...",
+      "created_at": "2026-12-06 12:59:06"
+    },
+    {
+      "id": 2753,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Boston Center for Oral Health' at bcoh@bcoh.com",
+      "created_at": "2026-12-06 12:58:42"
+    },
+    {
+      "id": 2752,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to bcoh@bcoh.com",
+      "created_at": "2026-12-06 12:58:42"
+    },
+    {
+      "id": 2751,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Boston Center for Oral Health' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/boston-center-for-oral-health-346.html",
+      "created_at": "2026-12-06 12:58:41"
+    },
+    {
+      "id": 2750,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Boston Center for Oral Health' -> Desktop: screenshots/lead_346_boston_center_for_oral_health_desktop.png | Mobile: screenshots/lead_346_boston_center_for_oral_health_mobile.png",
+      "created_at": "2026-12-06 12:58:39"
+    },
+    {
+      "id": 2749,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Boston Center for Oral Health' (https://bcoh.com/) & capturing screenshots...",
+      "created_at": "2026-12-06 12:58:32"
+    },
+    {
+      "id": 2748,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Dot Smiles Orthodontics' at info@dotsmiles.com",
+      "created_at": "2026-12-06 12:58:11"
+    },
+    {
+      "id": 2747,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@dotsmiles.com",
+      "created_at": "2026-12-06 12:58:11"
+    },
+    {
+      "id": 2746,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Dot Smiles Orthodontics' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/dot-smiles-orthodontics-345.html",
+      "created_at": "2026-12-06 12:58:10"
+    },
+    {
+      "id": 2745,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Dot Smiles Orthodontics' -> Desktop: screenshots/lead_345_dot_smiles_orthodontics_desktop.png | Mobile: screenshots/lead_345_dot_smiles_orthodontics_mobile.png",
+      "created_at": "2026-12-06 12:58:08"
+    },
+    {
+      "id": 2744,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Dot Smiles Orthodontics' (http://www.dotsmiles.com/) & capturing screenshots...",
+      "created_at": "2026-12-06 12:57:59"
+    },
+    {
+      "id": 2743,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Boston Dental' at dubai@bostondental.com",
+      "created_at": "2026-12-06 12:57:30"
+    },
+    {
+      "id": 2742,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to dubai@bostondental.com",
+      "created_at": "2026-12-06 12:57:30"
+    },
+    {
+      "id": 2741,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Boston Dental' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/boston-dental-344.html",
+      "created_at": "2026-12-06 12:57:29"
+    },
+    {
+      "id": 2740,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Boston Dental' -> Desktop: screenshots/lead_344_boston_dental_desktop.png | Mobile: screenshots/lead_344_boston_dental_mobile.png",
+      "created_at": "2026-12-06 12:57:28"
+    },
+    {
+      "id": 2739,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Boston Dental' (https://bostondental.com/boston-downtown-crossing/?utm_source=GoogleMyBusiness&utm_medium=DownTown) & capturing screenshots...",
+      "created_at": "2026-12-06 12:57:22"
+    },
+    {
+      "id": 2738,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Seaport Smiles' at hello@seaportsmiles.com",
+      "created_at": "2026-12-06 12:57:05"
+    },
+    {
+      "id": 2737,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@seaportsmiles.com",
+      "created_at": "2026-12-06 12:57:05"
+    },
+    {
+      "id": 2736,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Seaport Smiles' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/seaport-smiles-343.html",
+      "created_at": "2026-12-06 12:57:03"
+    },
+    {
+      "id": 2735,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Seaport Smiles' -> Desktop: screenshots/lead_343_seaport_smiles_desktop.png | Mobile: screenshots/lead_343_seaport_smiles_mobile.png",
+      "created_at": "2026-12-06 12:57:03"
+    },
+    {
+      "id": 2734,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Seaport Smiles' (https://www.seaportsmiles.com/) & capturing screenshots...",
+      "created_at": "2026-12-06 12:56:57"
+    },
+    {
+      "id": 2733,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Dental Specialists & Orthodontists' in 'Boston, MA, USA': Saved 9 new unique leads to database.",
+      "created_at": "2026-12-06 12:56:57"
+    },
+    {
+      "id": 2732,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 3 without IG).",
+      "created_at": "2026-12-06 12:56:57"
+    },
+    {
+      "id": 2731,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Minnah & Korn Orthodontics' — no real client Instagram ID found.",
+      "created_at": "2026-12-06 12:56:57"
+    },
+    {
+      "id": 2730,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Smilebar' — no real client Instagram ID found.",
+      "created_at": "2026-12-06 12:56:56"
+    },
+    {
+      "id": 2729,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Boston Orthodontics' — no real client Instagram ID found.",
+      "created_at": "2026-12-06 12:56:55"
+    },
+    {
+      "id": 2728,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 24 new real businesses.",
+      "created_at": "2026-12-06 12:56:54"
+    },
+    {
+      "id": 2727,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Warshauer & Santamaria Dental | Dentist | Phone: (617) 681-7988 | Address: 396 Commonwealth Ave 2nd floor, Boston, MA 02215 | Rating: 4.8 (400 reviews) | Website: https://www.backbaybostondentist.com/",
+      "created_at": "2026-12-06 12:56:54"
+    },
+    {
+      "id": 2726,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Watertown Orthodontics | Orthodontist | Phone: (617) 926-9500 | Address: 51 Galen St, Watertown, MA 02472 | Rating: 4.5 (36 reviews) | Website: https://watertownortho.com/",
+      "created_at": "2026-12-06 12:56:39"
+    },
+    {
+      "id": 2725,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: E Elon Joffre, DMD, MPH | Dentist | Phone: (617) 533-8058 | Address: 126 Granite Ave, Boston, MA 02124 | Rating: 4.5 (8 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-06 12:56:32"
+    },
+    {
+      "id": 2724,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'E Elon Joffre, DMD, MPH' -> Google Maps listing screenshot saved: screenshots/e_elon_joffre_dmd_mph_a6170b_maps.png",
+      "created_at": "2026-12-06 12:56:32"
+    },
+    {
+      "id": 2723,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: Orthodontic Program | Medical clinic | Phone: (617) 355-6571 | Address: 300 Longwood Ave, Boston, MA 02115 | Rating: N/A (0 reviews) | Website: https://www.childrenshospital.org/programs/orthodontics-program",
+      "created_at": "2026-12-06 12:56:26"
+    },
+    {
+      "id": 2722,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: Dental Specialties | Dentist | Phone: (781) 329-3840 | Address: 245 Washington St, Dedham, MA 02026 | Rating: 4.9 (52 reviews) | Website: https://www.dentalspecialties.com/?utm_source=organic&utm_medium=Google+Business+Profile&utm_campaign=Dedham+Office&utm_id=gbp",
+      "created_at": "2026-12-06 12:56:16"
+    },
+    {
+      "id": 2721,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Beacon Orthodontic Associates | Orthodontist | Phone: (617) 738-4746 | Address: 651 Washington St #100, Brookline, MA 02446 | Rating: 4.7 (174 reviews) | Website: https://www.beaconorthodontics.com/",
+      "created_at": "2026-12-06 12:56:06"
+    },
+    {
+      "id": 2720,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: The Center for Pediatric Dental Care & Orthodontics | Dentist | Phone: (617) 870-6511 | Address: 209 Harvard St 2nd floor, Brookline, MA 02446 | Rating: 4.8 (291 reviews) | Website: https://www.pediatricdentalcare.com/",
+      "created_at": "2026-12-06 12:55:55"
+    },
+    {
+      "id": 2719,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Boston Dental | Dentist | Phone: (617) 706-5000 | Address: 22 Boston Wharf Rd, Boston, MA 02210 | Rating: 4.9 (197 reviews) | Website: https://www.bostondental.com/",
+      "created_at": "2026-12-06 12:55:50"
+    },
+    {
+      "id": 2718,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Orthodontics of Cambridge | Orthodontist | Phone: (617) 864-2003 | Address: 603 Concord Ave Ste c, Cambridge, MA 02138 | Rating: 4.8 (113 reviews) | Website: https://www.orthodonticsofcambridge.com/",
+      "created_at": "2026-12-06 12:55:43"
+    },
+    {
+      "id": 2717,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Rapid Braces | Dentist | Phone: (617) 277-5200 | Address: 1798 Beacon St Front, Brookline, MA 02445 | Rating: 4.9 (74 reviews) | Website: http://www.rapidbraces.com/",
+      "created_at": "2026-12-06 12:55:34"
+    },
+    {
+      "id": 2716,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Brookline Orthodontic Associates | Orthodontist | Phone: (617) 566-1775 | Address: 323 Boylston St Unit 2-104, Brookline, MA 02445 | Rating: 4.8 (48 reviews) | Website: http://www.brooklineortho.com/",
+      "created_at": "2026-12-06 12:55:27"
+    },
+    {
+      "id": 2715,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Chelsea Orthodontics | Orthodontist | Phone: (617) 889-1990 | Address: 131 Arlington St, Chelsea, MA 02150 | Rating: 5.0 (361 reviews) | Website: http://smilesforchelsea.com/",
+      "created_at": "2026-12-06 12:55:20"
+    },
+    {
+      "id": 2714,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Bay State Orthodontics | Orthodontist | Phone: (617) 327-9656 | Address: 1698 Centre St #1, Boston, MA 02132 | Rating: 4.9 (22 reviews) | Website: http://baystateorthosmiles.com/",
+      "created_at": "2026-12-06 12:55:07"
+    },
+    {
+      "id": 2713,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Carr & Associates Diba Dastjerdi DMD PC | Dentist | Phone: (617) 262-5880 | Address: 68 Edgerly Rd, Boston, MA 02115 | Rating: 4.9 (384 reviews) | Website: http://carrdentalassoc.com/",
+      "created_at": "2026-12-06 12:54:55"
+    },
+    {
+      "id": 2712,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Brookline Dental Specialists - Coolidge Corner | Dentist | Phone: (617) 738-0806 | Address: 21 Longwood Ave, Brookline, MA 02446 | Rating: 4.7 (352 reviews) | Website: https://www.brookline-dental.com/locations/coolidge-corner/?y_source=1_MTExMjM5OTgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+      "created_at": "2026-12-06 12:54:44"
+    },
+    {
+      "id": 2711,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Jade Orthodontics | Orthodontist | Phone: (617) 209-7782 | Address: 30 Kneeland St #301, Boston, MA 02111 | Rating: 4.9 (53 reviews) | Website: https://jadeortho.com/",
+      "created_at": "2026-12-06 12:54:30"
+    },
+    {
+      "id": 2710,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Joie Smiles | Orthodontist | Phone: (617) 569-2761 | Address: 999 Saratoga St, East Boston, MA 02128 | Rating: 4.6 (248 reviews) | Website: https://joiesmiles.com/?utm_source=gmb&utm_medium=local&utm_campaign=East_Boston",
+      "created_at": "2026-12-06 12:54:22"
+    },
+    {
+      "id": 2709,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Boston Center for Oral Health | Dentist | Phone: (617) 536-4620 | Address: 400 Commonwealth Ave #104B, Boston, MA 02215 | Rating: 4.9 (252 reviews) | Website: https://bcoh.com/",
+      "created_at": "2026-12-06 12:54:14"
+    },
+    {
+      "id": 2708,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Minnah & Korn Orthodontics | Orthodontist | Phone: (617) 536-0365 | Address: 115 Newbury St #501, Boston, MA 02116 | Rating: 5.0 (100 reviews) | Website: http://www.orthoonnewbury.com/",
+      "created_at": "2026-12-06 12:54:07"
+    },
+    {
+      "id": 2707,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Dot Smiles Orthodontics | Orthodontist | Phone: (617) 533-8058 | Address: 126 Granite Ave, Boston, MA 02124 | Rating: 4.9 (880 reviews) | Website: http://www.dotsmiles.com/",
+      "created_at": "2026-12-06 12:53:59"
+    },
+    {
+      "id": 2706,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Boston Dental | Dentist | Phone: (617) 338-5000 | Address: 36 Chauncy St, Boston, MA 02111 | Rating: 4.8 (457 reviews) | Website: https://bostondental.com/boston-downtown-crossing/?utm_source=GoogleMyBusiness&utm_medium=DownTown",
+      "created_at": "2026-12-06 12:53:51"
+    },
+    {
+      "id": 2705,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Smilebar | Orthodontist | Phone: (617) 449-3608 | Address: 303 Columbus Ave, Boston, MA 02116 | Rating: 4.8 (176 reviews) | Website: http://smilebar.com/",
+      "created_at": "2026-12-06 12:53:43"
+    },
+    {
+      "id": 2704,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Seaport Smiles | Orthodontist | Phone: (617) 752-2220 | Address: 268 Summer St 2nd Floor, Boston, MA 02210 | Rating: 4.9 (169 reviews) | Website: https://www.seaportsmiles.com/",
+      "created_at": "2026-12-06 12:53:36"
+    },
+    {
+      "id": 2703,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Boston Orthodontics | Orthodontist | Phone: (617) 437-7333 | Address: 396 Commonwealth Ave Fl 2, Boston, MA 02215 | Rating: 4.5 (50 reviews) | Website: https://www.orthodonticsbostonma.com/",
+      "created_at": "2026-12-06 12:53:31"
+    },
+    {
+      "id": 2702,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 77 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-06 12:53:24"
+    },
+    {
+      "id": 2701,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Dental Specialists & Orthodontists in Boston, MA, USA' (target 24 new leads)",
+      "created_at": "2026-12-06 12:52:16"
+    },
+    {
+      "id": 2700,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #24: 'Dental Specialists & Orthodontists' in 'Boston, MA, USA' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-06 12:52:16"
+    },
+    {
+      "id": 2699,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Alo' at info@alorestaurant.com",
+      "created_at": "2026-12-06 12:52:16"
+    },
+    {
+      "id": 2698,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@alorestaurant.com",
+      "created_at": "2026-12-06 12:52:16"
+    },
+    {
+      "id": 2697,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'KŌST' at info@kosttoronto.com",
+      "created_at": "2026-12-06 12:52:14"
+    },
+    {
+      "id": 2696,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@kosttoronto.com",
+      "created_at": "2026-12-06 12:52:14"
+    },
+    {
+      "id": 2695,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Byblos Downtown' at info@byblosdowntown.com",
+      "created_at": "2026-12-06 12:52:12"
+    },
+    {
+      "id": 2694,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@byblosdowntown.com",
+      "created_at": "2026-12-06 12:52:12"
+    },
+    {
+      "id": 2693,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
+      "created_at": "2026-12-06 12:51:43"
+    },
+    {
       "id": 2692,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -23161,625 +24470,16 @@
       "module": "AUDITOR",
       "message": "Live Website Screenshots captured for 'Dr Martin - Private GPs - 14 Harley Street London' -> Desktop: screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_desktop.png | Mobile: screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_mobile.png",
       "created_at": "2026-12-05 22:44:56"
-    },
-    {
-      "id": 2679,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Dr Martin - Private GPs - 14 Harley Street London' (https://drmartingp.com/?utm_source=google&utm_medium=local&utm_campaign=harley) & capturing screenshots...",
-      "created_at": "2026-12-05 22:44:49"
-    },
-    {
-      "id": 2678,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'London Doctors Clinic Private GP' at enquiries@londondoctorsclinic.co.uk",
-      "created_at": "2026-12-05 22:44:26"
-    },
-    {
-      "id": 2677,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to enquiries@londondoctorsclinic.co.uk",
-      "created_at": "2026-12-05 22:44:26"
-    },
-    {
-      "id": 2676,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'London Doctors Clinic Private GP' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-private-gp-340.html",
-      "created_at": "2026-12-05 22:44:25"
-    },
-    {
-      "id": 2675,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'London Doctors Clinic Private GP' -> Desktop: screenshots/lead_340_london_doctors_clinic_private_gp_desktop.png | Mobile: screenshots/lead_340_london_doctors_clinic_private_gp_mobile.png",
-      "created_at": "2026-12-05 22:44:25"
-    },
-    {
-      "id": 2674,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'London Doctors Clinic Private GP' (https://www.londondoctorsclinic.co.uk/?utm_source=GMBHolb&utm_medium=organic&utm_campaign=LocalSEO) & capturing screenshots...",
-      "created_at": "2026-12-05 22:44:19"
-    },
-    {
-      "id": 2673,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 6/9] Contacted 'The London Clinic' via WhatsApp/Phone at +44 20 3553 3669",
-      "created_at": "2026-12-05 22:44:01"
-    },
-    {
-      "id": 2672,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 20 3553 3669 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-05 22:44:01"
-    },
-    {
-      "id": 2671,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The London Clinic' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/the-london-clinic-339.html",
-      "created_at": "2026-12-05 22:44:01"
-    },
-    {
-      "id": 2670,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The London Clinic' -> Desktop: screenshots/lead_339_the_london_clinic_desktop.png | Mobile: screenshots/lead_339_the_london_clinic_mobile.png",
-      "created_at": "2026-12-05 22:44:00"
-    },
-    {
-      "id": 2669,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The London Clinic' (https://www.thelondonclinic.co.uk/?utm_term=gbp) & capturing screenshots...",
-      "created_at": "2026-12-05 22:43:53"
-    },
-    {
-      "id": 2668,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'London Doctors Clinic Kensington' at enquiries@londondoctorsclinic.co.uk",
-      "created_at": "2026-12-05 22:43:21"
-    },
-    {
-      "id": 2667,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to enquiries@londondoctorsclinic.co.uk",
-      "created_at": "2026-12-05 22:43:21"
-    },
-    {
-      "id": 2666,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'London Doctors Clinic Kensington' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-kensington-338.html",
-      "created_at": "2026-12-05 22:43:21"
-    },
-    {
-      "id": 2665,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'London Doctors Clinic Kensington' -> Desktop: screenshots/lead_338_london_doctors_clinic_kensington_desktop.png | Mobile: screenshots/lead_338_london_doctors_clinic_kensington_mobile.png",
-      "created_at": "2026-12-05 22:43:20"
-    },
-    {
-      "id": 2664,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'London Doctors Clinic Kensington' (https://www.londondoctorsclinic.co.uk/clinics/kensington/?utm_source=GBKen&utm_medium=organic&utm_campaign=LocalSEO) & capturing screenshots...",
-      "created_at": "2026-12-05 22:43:15"
-    },
-    {
-      "id": 2663,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'London Doctors Clinic Oxford Street' at enquiries@londondoctorsclinic.co.uk",
-      "created_at": "2026-12-05 22:42:43"
-    },
-    {
-      "id": 2662,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to enquiries@londondoctorsclinic.co.uk",
-      "created_at": "2026-12-05 22:42:43"
-    },
-    {
-      "id": 2661,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'London Doctors Clinic Oxford Street' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/london-doctors-clinic-oxford-street-337.html",
-      "created_at": "2026-12-05 22:42:42"
-    },
-    {
-      "id": 2660,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'London Doctors Clinic Oxford Street' -> Desktop: screenshots/lead_337_london_doctors_clinic_oxford_street_desktop.png | Mobile: screenshots/lead_337_london_doctors_clinic_oxford_street_mobile.png",
-      "created_at": "2026-12-05 22:42:41"
-    },
-    {
-      "id": 2659,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'London Doctors Clinic Oxford Street' (https://www.londondoctorsclinic.co.uk/clinics/oxford-street/?utm_source=GBOxSt&utm_medium=organic&utm_campaign=LocalSEO) & capturing screenshots...",
-      "created_at": "2026-12-05 22:42:36"
-    },
-    {
-      "id": 2658,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Private Medical Clinic London' at hello@privatemedicalclinic.co.uk",
-      "created_at": "2026-12-05 22:42:06"
-    },
-    {
-      "id": 2657,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@privatemedicalclinic.co.uk",
-      "created_at": "2026-12-05 22:42:06"
-    },
-    {
-      "id": 2656,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Private Medical Clinic London' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/private-medical-clinic-london-336.html",
-      "created_at": "2026-12-05 22:42:05"
-    },
-    {
-      "id": 2655,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Private Medical Clinic London' -> Desktop: screenshots/lead_336_private_medical_clinic_london_desktop.png | Mobile: screenshots/lead_336_private_medical_clinic_london_mobile.png",
-      "created_at": "2026-12-05 22:42:05"
-    },
-    {
-      "id": 2654,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Private Medical Clinic London' (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) & capturing screenshots...",
-      "created_at": "2026-12-05 22:41:59"
-    },
-    {
-      "id": 2653,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'London Private Ultrasound' at info@londonsono.com",
-      "created_at": "2026-12-05 22:41:34"
-    },
-    {
-      "id": 2652,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@londonsono.com",
-      "created_at": "2026-12-05 22:41:34"
-    },
-    {
-      "id": 2651,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'London Private Ultrasound' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/london-private-ultrasound-335.html",
-      "created_at": "2026-12-05 22:41:33"
-    },
-    {
-      "id": 2650,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'London Private Ultrasound' -> Desktop: screenshots/lead_335_london_private_ultrasound_desktop.png | Mobile: screenshots/lead_335_london_private_ultrasound_mobile.png",
-      "created_at": "2026-12-05 22:41:29"
-    },
-    {
-      "id": 2649,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'London Private Ultrasound' (https://londonsono.com/) & capturing screenshots...",
-      "created_at": "2026-12-05 22:41:23"
-    },
-    {
-      "id": 2648,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 1/9] Contacted 'One Stop Healthcare' via WhatsApp/Phone at +44 1442 331900",
-      "created_at": "2026-12-05 22:41:07"
-    },
-    {
-      "id": 2647,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 1442 331900 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-05 22:41:07"
-    },
-    {
-      "id": 2646,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'One Stop Healthcare' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/one-stop-healthcare-334.html",
-      "created_at": "2026-12-05 22:41:07"
-    },
-    {
-      "id": 2645,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'One Stop Healthcare' -> Desktop: screenshots/lead_334_one_stop_healthcare_desktop.png | Mobile: screenshots/lead_334_one_stop_healthcare_mobile.png",
-      "created_at": "2026-12-05 22:41:04"
-    },
-    {
-      "id": 2644,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'One Stop Healthcare' (https://onestophospital.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-05 22:40:56"
-    },
-    {
-      "id": 2643,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Private Medical Practices & Clinics' in 'London, UK': Saved 9 new unique leads to database.",
-      "created_at": "2026-12-05 22:40:56"
-    },
-    {
-      "id": 2642,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 4 without IG).",
-      "created_at": "2026-12-05 22:40:56"
-    },
-    {
-      "id": 2641,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Private Doctor Clinic' — no real client Instagram ID found.",
-      "created_at": "2026-12-05 22:40:55"
-    },
-    {
-      "id": 2640,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Doctorcall - Private GP Home Visits' — no real client Instagram ID found.",
-      "created_at": "2026-12-05 22:40:55"
-    },
-    {
-      "id": 2639,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'The Sloane Street Surgery - Private GP London' — no real client Instagram ID found.",
-      "created_at": "2026-12-05 22:40:47"
-    },
-    {
-      "id": 2638,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'The London General Practice' — no real client Instagram ID found.",
-      "created_at": "2026-12-05 22:40:46"
-    },
-    {
-      "id": 2637,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 24 new real businesses.",
-      "created_at": "2026-12-05 22:40:38"
-    },
-    {
-      "id": 2636,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Regent Street Clinic London Marble Arch | Medical clinic | Phone: +44 20 3805 6599 | Address: 42 Upper Berkeley St, London W1H 5QJ, United Kingdom | Rating: 4.9 (39 reviews) | Website: https://www.regentstreetclinic.co.uk/",
-      "created_at": "2026-12-05 22:40:38"
-    },
-    {
-      "id": 2635,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Michael Wareing Consultant ENT Surgeon | Doctor | Phone: +44 20 7935 1304 | Address: 116 Harley St, London W1G 7JL, United Kingdom | Rating: 4.8 (41 reviews) | Website: http://www.michaelwareing-ent.com/",
-      "created_at": "2026-12-05 22:40:27"
-    },
-    {
-      "id": 2634,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Private Walk in Clinic | Medical clinic | Phone: +44 20 8746 0830 | Address: 108 Goldhawk Rd, London W12 8HD, United Kingdom | Rating: 4.5 (146 reviews) | Website: https://privatewalkinclinic.com/",
-      "created_at": "2026-12-05 22:40:20"
-    },
-    {
-      "id": 2633,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: The Harley Street Clinic, part of HCA Healthcare UK | Private hospital | Phone: +44 20 3131 7479 | Address: 35 Weymouth St, London W1G 8BJ, United Kingdom | Rating: 4.3 (445 reviews) | Website: https://www.hcahealthcare.co.uk/locations/hospitals/the-harley-street-clinic?utm_source=GoogleMyBusiness&utm_medium=referral&utm_campaign=TheHarleyStreetClinic&y_source=1_NTI1MzYyMjQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "created_at": "2026-12-05 22:40:01"
-    },
-    {
-      "id": 2632,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: 360 Med | Private Medical Clinic - North London | Medical Center | Phone: +44 20 8050 4048 | Address: 120 Fortis Green Rd, Muswell Hill, London N10 3HN, United Kingdom | Rating: 4.9 (91 reviews) | Website: https://360med.co.uk/",
-      "created_at": "2026-12-05 22:39:54"
-    },
-    {
-      "id": 2631,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: London Doctors Clinic Kings Cross | Doctor | Phone: +44 20 3733 5411 | Address: 283 Gray's Inn Rd, London WC1X 8QF, United Kingdom | Rating: 3.9 (385 reviews) | Website: https://www.londondoctorsclinic.co.uk/clinics/kings-cross/?utm_source=GBKX&utm_medium=organic&utm_campaign=LocalSEO",
-      "created_at": "2026-12-05 22:39:35"
-    },
-    {
-      "id": 2630,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: London Doctors Clinic Liverpool Street | Doctor | Phone: +44 20 3733 5411 | Address: 9 New St, London EC2M 4TP, United Kingdom | Rating: 4.0 (187 reviews) | Website: https://www.londondoctorsclinic.co.uk/clinics/liverpool-street/?utm_source=GBLiv&utm_medium=organic&utm_campaign=LocalSEO",
-      "created_at": "2026-12-05 22:39:29"
-    },
-    {
-      "id": 2629,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: CLINICA PRIVATE HEALTHCARE LTD | Medical clinic | Phone: +44 20 4537 4661 | Address: 163-165 Uxbridge Rd, London W13 9AU, United Kingdom | Rating: 4.8 (211 reviews) | Website: https://clinicaprivatehealthcare.com/",
-      "created_at": "2026-12-05 22:39:23"
-    },
-    {
-      "id": 2628,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: London Doctors Clinic London Bridge | General practitioner | Phone: +44 20 3733 5411 | Address: Collegiate House, 9 St Thomas St, London SE1 9RY, United Kingdom | Rating: 4.1 (369 reviews) | Website: https://www.londondoctorsclinic.co.uk/clinics/london-bridge/?utm_source=GBLB&utm_medium=organic&utm_campaign=LocalSEO",
-      "created_at": "2026-12-05 22:39:16"
-    },
-    {
-      "id": 2627,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Bond Medical London | Medical clinic | Phone: +44 20 3468 7007 | Address: First Floor, 109 Gloucester Pl, London W1U 6JW, United Kingdom | Rating: 5.0 (12 reviews) | Website: http://www.bondmedical.co.uk/",
-      "created_at": "2026-12-05 22:39:10"
-    },
-    {
-      "id": 2626,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Dr Sophia Khalique Associates | General practitioner | Phone: +44 20 7935 4357 | Address: 101 Harley St, London W1G 6AH, United Kingdom | Rating: 4.9 (149 reviews) | Website: https://drsophiakhalique.com/",
-      "created_at": "2026-12-05 22:39:04"
-    },
-    {
-      "id": 2625,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Regent Street Clinic London King's Cross | Medical clinic | Phone: +44 115 947 5498 | Address: 344-354 Gray's Inn Rd, London WC1X 8BP, United Kingdom | Rating: 4.9 (51 reviews) | Website: https://www.regentstreetclinic.co.uk/",
-      "created_at": "2026-12-05 22:38:54"
-    },
-    {
-      "id": 2624,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Dr Martin - Private GPs - 14 Harley Street London | Family practice physician | Phone: +44 20 4580 1414 | Address: 14 Harley St, London W1G 9PQ, United Kingdom | Rating: 5.0 (486 reviews) | Website: https://drmartingp.com/?utm_source=google&utm_medium=local&utm_campaign=harley",
-      "created_at": "2026-12-05 22:38:44"
-    },
-    {
-      "id": 2623,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Private Doctor Clinic | Medical clinic | Phone: +44 20 3474 6300 | Address: 295 King's Rd, London SW3 5EP, United Kingdom | Rating: 4.6 (9 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-05 22:38:38"
-    },
-    {
-      "id": 2622,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Private Doctor Clinic' -> Google Maps listing screenshot saved: screenshots/private_doctor_clinic_68b2ae_maps.png",
-      "created_at": "2026-12-05 22:38:38"
-    },
-    {
-      "id": 2621,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Doctorcall - Private GP Home Visits | General practitioner | Phone: +44 344 257 0345 | Address: 121 Harley St, London W1G 6AX, United Kingdom | Rating: 4.3 (349 reviews) | Website: http://doctorcall.co.uk/",
-      "created_at": "2026-12-05 22:38:32"
-    },
-    {
-      "id": 2620,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: London Doctors Clinic Private GP | Doctor | Phone: +44 20 8712 9378 | Address: 233 High Holborn, London WC1V 7DN, United Kingdom | Rating: 4.5 (100 reviews) | Website: https://www.londondoctorsclinic.co.uk/?utm_source=GMBHolb&utm_medium=organic&utm_campaign=LocalSEO",
-      "created_at": "2026-12-05 22:38:17"
-    },
-    {
-      "id": 2619,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: The London Clinic | Private hospital | Phone: +44 20 3553 3669 | Address: 20 Devonshire Pl, London W1G 6BW, United Kingdom | Rating: 4.6 (2343 reviews) | Website: https://www.thelondonclinic.co.uk/?utm_term=gbp",
-      "created_at": "2026-12-05 22:38:11"
-    },
-    {
-      "id": 2618,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: The Sloane Street Surgery - Private GP London | Family practice physician | Phone: +44 20 7245 9333 | Address: 64 Sloane St, London SW1X 9SH, United Kingdom | Rating: 4.8 (60 reviews) | Website: https://sloanestreetsurgery.co.uk/?utm_source=gbp&utm_medium=organic&utm_campaign=listing-website&utm_content=london",
-      "created_at": "2026-12-05 22:38:03"
-    },
-    {
-      "id": 2617,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: London Doctors Clinic Kensington | Family practice physician | Phone: +44 20 3733 5411 | Address: The Royal Garden Hotel, 2-24, Kensington High St, London W8 4PT, United Kingdom | Rating: 3.9 (70 reviews) | Website: https://www.londondoctorsclinic.co.uk/clinics/kensington/?utm_source=GBKen&utm_medium=organic&utm_campaign=LocalSEO",
-      "created_at": "2026-12-05 22:37:52"
-    },
-    {
-      "id": 2616,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: The London General Practice | Medical clinic | Phone: +44 20 7935 1000 | Address: 114A Harley St, London W1G 7JL, United Kingdom | Rating: 4.2 (147 reviews) | Website: http://www.thelondongeneralpractice.com/",
-      "created_at": "2026-12-05 22:37:46"
-    },
-    {
-      "id": 2615,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: London Doctors Clinic Oxford Street | Doctor | Phone: +44 20 3733 5411 | Address: 6 Newburgh St, Carnaby, London W1F 7RQ, United Kingdom | Rating: 4.0 (334 reviews) | Website: https://www.londondoctorsclinic.co.uk/clinics/oxford-street/?utm_source=GBOxSt&utm_medium=organic&utm_campaign=LocalSEO",
-      "created_at": "2026-12-05 22:37:31"
-    },
-    {
-      "id": 2614,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Private Medical Clinic London | General practitioner | Phone: +44 20 8050 0379 | Address: Light Centre, 10 Portman Square, Baker St, London W1H 6AZ, United Kingdom | Rating: 4.7 (132 reviews) | Website: https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button",
-      "created_at": "2026-12-05 22:37:24"
-    },
-    {
-      "id": 2613,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: London Private Ultrasound | Medical diagnostic imaging center | Phone: +44 20 7101 3377 | Address: 27 Welbeck St, London W1G 8EN, United Kingdom | Rating: 4.8 (1383 reviews) | Website: https://londonsono.com/",
-      "created_at": "2026-12-05 22:37:17"
-    },
-    {
-      "id": 2612,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: One Stop Healthcare | Hospital | Phone: +44 1442 331900 | Address: one medical house, Boundary Way, Hemel Hempstead HP2 7YU, United Kingdom | Rating: 4.3 (170 reviews) | Website: https://onestophospital.co.uk/",
-      "created_at": "2026-12-05 22:37:08"
-    },
-    {
-      "id": 2611,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 81 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-05 22:36:59"
-    },
-    {
-      "id": 2610,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Private Medical Practices & Clinics in London, UK' (target 24 new leads)",
-      "created_at": "2026-12-05 22:35:53"
-    },
-    {
-      "id": 2609,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #23: 'Private Medical Practices & Clinics' in 'London, UK' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-05 22:35:53"
-    },
-    {
-      "id": 2608,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'RASA' at events@rasabar.ca",
-      "created_at": "2026-12-05 22:35:53"
-    },
-    {
-      "id": 2607,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to events@rasabar.ca",
-      "created_at": "2026-12-05 22:35:53"
-    },
-    {
-      "id": 2606,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'The Carbon Bar' at info@thecarbonbar.ca",
-      "created_at": "2026-12-05 22:35:53"
-    },
-    {
-      "id": 2605,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@thecarbonbar.ca",
-      "created_at": "2026-12-05 22:35:53"
-    },
-    {
-      "id": 2604,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Real Sports Bar & Grill' at info@realsports.ca",
-      "created_at": "2026-12-05 22:35:52"
-    },
-    {
-      "id": 2603,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@realsports.ca",
-      "created_at": "2026-12-05 22:35:52"
-    },
-    {
-      "id": 2602,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 24/60 emails sent.",
-      "created_at": "2026-12-05 22:35:38"
-    },
-    {
-      "id": 2601,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'High-End Cafes & Bakeries' in 'San Francisco, CA, USA'. Dispatched 8 outreach messages. Daily emails: 23/60.",
-      "created_at": "2026-12-05 13:01:18"
-    },
-    {
-      "id": 2600,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 8/8] Email dispatched directly to 'Poesia Cafe Montgomery' at info@poesiabakery.com",
-      "created_at": "2026-12-05 13:00:55"
-    },
-    {
-      "id": 2599,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@poesiabakery.com",
-      "created_at": "2026-12-05 13:00:55"
-    },
-    {
-      "id": 2598,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Poesia Cafe Montgomery' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/poesia-cafe-montgomery-333.html",
-      "created_at": "2026-12-05 13:00:54"
-    },
-    {
-      "id": 2597,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Poesia Cafe Montgomery' -> Desktop: screenshots/lead_333_poesia_cafe_montgomery_desktop.png | Mobile: screenshots/lead_333_poesia_cafe_montgomery_mobile.png",
-      "created_at": "2026-12-05 13:00:53"
-    },
-    {
-      "id": 2596,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Poesia Cafe Montgomery' (http://poesiacafesf.com/) & capturing screenshots...",
-      "created_at": "2026-12-05 13:00:47"
-    },
-    {
-      "id": 2595,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/8] Email dispatched directly to 'Doppio Coffee & Brunch' at doppiocafesf@gmail.com",
-      "created_at": "2026-12-05 13:00:20"
-    },
-    {
-      "id": 2594,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to doppiocafesf@gmail.com",
-      "created_at": "2026-12-05 13:00:20"
-    },
-    {
-      "id": 2593,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Doppio Coffee & Brunch' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/doppio-coffee-brunch-332.html",
-      "created_at": "2026-12-05 13:00:19"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 23,
-    "current_city": "London, UK",
-    "current_category": "Private Medical Practices & Clinics",
-    "total_cycles_completed": 23,
-    "last_run_at": "2026-12-05 22:45:49",
+    "rotation_index": 24,
+    "current_city": "Boston, MA, USA",
+    "current_category": "Dental Specialists & Orthodontists",
+    "total_cycles_completed": 24,
+    "last_run_at": "2026-12-06 13:02:57",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
