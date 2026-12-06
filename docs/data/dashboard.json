@@ -2,18 +2,18 @@
   "stats": {
     "date": "2026-12-06",
     "current_dow": 0,
-    "total_leads": 343,
-    "today_leads": 9,
-    "high_priority": 112,
+    "total_leads": 352,
+    "today_leads": 18,
+    "high_priority": 115,
     "hot_leads": 1,
-    "emails_today": 13,
+    "emails_today": 28,
     "daily_email_limit": 60,
     "whatsapps_today": 2,
     "daily_whatsapp_limit": 45,
-    "replies_today": 0,
-    "total_replies": 5,
+    "replies_today": 1,
+    "total_replies": 6,
     "leads_dow": {
-      "0": 54,
+      "0": 63,
       "1": 44,
       "2": 68,
       "3": 49,
@@ -22,7 +22,7 @@
       "6": 58
     },
     "outreach_dow": {
-      "0": 84,
+      "0": 99,
       "1": 48,
       "2": 42,
       "3": 54,
@@ -30,22 +30,22 @@
       "5": 72,
       "6": 96
     },
-    "lead_growth": "-6.9%",
-    "outreach_growth": "-12.5%",
+    "lead_growth": "+8.6%",
+    "outreach_growth": "+3.1%",
     "filter_counts": {
-      "all": 343,
-      "high_priority": 112,
+      "all": 352,
+      "high_priority": 115,
       "hot": 1,
-      "email_sent": 193,
+      "email_sent": 202,
       "wa_sent": 97,
-      "high_score": 143
+      "high_score": 149
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Boston, MA, USA",
-      "category": "Dental Specialists & Orthodontists",
+      "location": "Toronto, ON, Canada",
+      "category": "Physiotherapy & Chiropractic Clinics",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -277,6 +277,246 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 358,
+      "business_name": "Toronto Physio & Wellness Clinic",
+      "category": "Wellness center",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 416-901-0707",
+      "email": "info@416wellness.ca",
+      "website": "http://www.416wellness.ca/",
+      "place_url": "https://www.google.com/maps/place/Toronto+Physio+%26+Wellness+Clinic/data=!4m7!3m6!1s0x89d4cdad61e4f5fd:0x646dd5357862af60!8m2!3d43.7081717!4d-79.3425511!16s%2Fg%2F11fmjpj_s_!19sChIJ_fXkYa3N1IkRYK9ieDXVbWQ",
+      "address": "66 Overlea Blvd Unit C4, East York, ON M4H 1C4, Canada",
+      "rating": 4.8,
+      "reviews_count": 98,
+      "reviews_snippet": "I had a wonderful experience here! A big thank you to Roshi for accommodating my last-minute walk-in massage request—it was truly appreciated. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 43,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 43, \"load_time_ms\": 673, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Wellness center\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Checking your browser before accessing. Just a moment...\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/toronto-physio-wellness-clinic-358.html\", \"instagram_url\": \"https://www.instagram.com/torontophysiowellnessclinic/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://416wellness.ca/contact-us/\", \"screenshot_url\": \"/screenshots/lead_358_toronto_physio_wellness_clinic_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_358_toronto_physio_wellness_clinic_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_358_toronto_physio_wellness_clinic_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.416wellness.ca/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Wellness center.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Wellness center\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Toronto Physio & Wellness Clinic",
+      "draft_email_body": "Hi Toronto Physio & Wellness Clinic team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Toronto, ON, Canada, so I checked out 416wellness.ca on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Toronto Physio & Wellness Clinic:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/toronto-physio-wellness-clinic-358.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Toronto Physio & Wellness Clinic team! Saw your 4.8★ reviews in Toronto, ON, Canada and noticed a quick mobile conversion gap on 416wellness.ca. I put together a free modernized website preview for Toronto Physio & Wellness Clinic — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/toronto-physio-wellness-clinic-358.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 22:42:35",
+      "updated_at": "2026-12-06 22:47:08",
+      "screenshot_desktop": "/screenshots/lead_358_toronto_physio_wellness_clinic_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_358_toronto_physio_wellness_clinic_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/torontophysiowellnessclinic/",
+      "facebook_url": "",
+      "contact_form_url": "https://416wellness.ca/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/toronto-physio-wellness-clinic-358.html",
+      "draft_dm_msg": "Hey Toronto Physio & Wellness Clinic! Saw your 4.8★ reviews in Toronto, ON, Canada and whipped up a free modern mobile redesign preview for 416wellness.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/toronto-physio-wellness-clinic-358.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 43,
+          "load_time_ms": 673,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Wellness center",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Checking your browser before accessing. Just a moment..."
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/toronto-physio-wellness-clinic-358.html",
+        "instagram_url": "https://www.instagram.com/torontophysiowellnessclinic/",
+        "facebook_url": "",
+        "contact_form_url": "https://416wellness.ca/contact-us/",
+        "screenshot_url": "/screenshots/lead_358_toronto_physio_wellness_clinic_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_358_toronto_physio_wellness_clinic_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_358_toronto_physio_wellness_clinic_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.416wellness.ca/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Wellness center.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Wellness center",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 355,
+      "business_name": "ChiroPath Spine & Posture Centre",
+      "category": "Chiropractor",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 647-241-8659",
+      "email": "info@chiropath.ca",
+      "website": "http://www.chiropath.ca/",
+      "place_url": "https://www.google.com/maps/place/ChiroPath+Spine+%26+Posture+Centre/data=!4m7!3m6!1s0x882b35cf69b9d1c3:0x802496c9412039fa!8m2!3d43.6574545!4d-79.4033934!16s%2Fg%2F11fv4t7fd3!19sChIJw9G5ac81K4gR-jkgQcmWJIA",
+      "address": "340 College St Ste 265, Toronto, ON M5T 3A9, Canada",
+      "rating": 5.0,
+      "reviews_count": 596,
+      "reviews_snippet": "I’ve had a wonderful experience at Chiropath Studio over the past four months. Everyone is so kind, professional, and attentive, and they’ve been very helpful with my back pain and scoliosis. The studio is clean, organized, and very …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 338, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Outdated website UI/UX design & legacy code structure\"], \"page_title\": \"Home - ChiroPath TORONTO\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/chiropath-spine-posture-centre-355.html\", \"instagram_url\": \"https://www.instagram.com/chiropath/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://chiropath.ca/contact-us/\", \"screenshot_url\": \"/screenshots/lead_355_chiropath_spine_posture_centre_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_355_chiropath_spine_posture_centre_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_355_chiropath_spine_posture_centre_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.chiropath.ca/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Outdated website UI/UX design & legacy code structure\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for ChiroPath Spine & Posture Centre",
+      "draft_email_body": "Hi ChiroPath Spine & Posture Centre team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Toronto, ON, Canada, so I checked out chiropath.ca on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for ChiroPath Spine & Posture Centre:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/chiropath-spine-posture-centre-355.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi ChiroPath Spine & Posture Centre team! Saw your 5.0★ reviews in Toronto, ON, Canada and noticed a quick mobile conversion gap on chiropath.ca. I put together a free modernized website preview for ChiroPath Spine & Posture Centre — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/chiropath-spine-posture-centre-355.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 22:42:35",
+      "updated_at": "2026-12-06 22:44:44",
+      "screenshot_desktop": "/screenshots/lead_355_chiropath_spine_posture_centre_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_355_chiropath_spine_posture_centre_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/chiropath/",
+      "facebook_url": "",
+      "contact_form_url": "https://chiropath.ca/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/chiropath-spine-posture-centre-355.html",
+      "draft_dm_msg": "Hey ChiroPath Spine & Posture Centre! Saw your 5.0★ reviews in Toronto, ON, Canada and whipped up a free modern mobile redesign preview for chiropath.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/chiropath-spine-posture-centre-355.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 338,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Outdated website UI/UX design & legacy code structure"
+          ],
+          "page_title": "Home - ChiroPath TORONTO"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/chiropath-spine-posture-centre-355.html",
+        "instagram_url": "https://www.instagram.com/chiropath/",
+        "facebook_url": "",
+        "contact_form_url": "https://chiropath.ca/contact-us/",
+        "screenshot_url": "/screenshots/lead_355_chiropath_spine_posture_centre_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_355_chiropath_spine_posture_centre_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_355_chiropath_spine_posture_centre_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.chiropath.ca/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Outdated website UI/UX design & legacy code structure"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 353,
+      "business_name": "Your Form Sux",
+      "category": "Physical therapy clinic",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 647-255-3964",
+      "email": "yourformsux@gmail.com",
+      "website": "http://www.yourformsux.com/",
+      "place_url": "https://www.google.com/maps/place/Your+Form+Sux/data=!4m7!3m6!1s0x882b35c58bff86a5:0xfa73cec77eb04ebf!8m2!3d43.6402582!4d-79.3955626!16s%2Fg%2F11twhz270m!19sChIJpYb_i8U1K4gRv06wfsfOc_o",
+      "address": "11 Capreol Ct, Toronto, ON M5V 3Z6, Canada",
+      "rating": 5.0,
+      "reviews_count": 224,
+      "reviews_snippet": "Hands down the best physiotherapy experience I’ve had! Dhrusti and Ashima are an incredible team—super knowledgeable, attentive, and effective at getting to the root of the issue. I noticed a huge improvement in my mobility and pain levels",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 741, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Certified Physios, Chiropractor, RMT's and Acupuncturists\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/your-form-sux-353.html\", \"instagram_url\": \"https://www.instagram.com/yourformsux/\", \"facebook_url\": \"https://www.facebook.com/cmsmasters.wpstudio\", \"contact_form_url\": \"https://yourformsux.com/contacts/\", \"screenshot_url\": \"/screenshots/lead_353_your_form_sux_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_353_your_form_sux_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_353_your_form_sux_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.yourformsux.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Your Form Sux",
+      "draft_email_body": "Hi Your Form Sux team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Toronto, ON, Canada, so I checked out yourformsux.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Your Form Sux:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/your-form-sux-353.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Your Form Sux team! Saw your 5.0★ reviews in Toronto, ON, Canada and noticed a quick mobile conversion gap on yourformsux.com. I put together a free modernized website preview for Your Form Sux — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/your-form-sux-353.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 22:42:35",
+      "updated_at": "2026-12-06 22:43:30",
+      "screenshot_desktop": "/screenshots/lead_353_your_form_sux_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_353_your_form_sux_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/yourformsux/",
+      "facebook_url": "https://www.facebook.com/cmsmasters.wpstudio",
+      "contact_form_url": "https://yourformsux.com/contacts/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/your-form-sux-353.html",
+      "draft_dm_msg": "Hey Your Form Sux! Saw your 5.0★ reviews in Toronto, ON, Canada and whipped up a free modern mobile redesign preview for yourformsux.com: 👉 https://ebadali007.github.io/lead-hunter/demos/your-form-sux-353.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 741,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Certified Physios, Chiropractor, RMT's and Acupuncturists"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/your-form-sux-353.html",
+        "instagram_url": "https://www.instagram.com/yourformsux/",
+        "facebook_url": "https://www.facebook.com/cmsmasters.wpstudio",
+        "contact_form_url": "https://yourformsux.com/contacts/",
+        "screenshot_url": "/screenshots/lead_353_your_form_sux_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_353_your_form_sux_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_353_your_form_sux_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.yourformsux.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -4194,7 +4434,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:17:24",
-      "updated_at": "2026-12-05 12:09:05",
+      "updated_at": "2026-12-06 22:37:27",
       "screenshot_desktop": "/screenshots/lead_23_eboni_ivory_desktop.png",
       "screenshot_mobile": "/screenshots/lead_23_eboni_ivory_mobile.png",
       "maps_screenshot": "",
@@ -4579,6 +4819,86 @@
         "issues_found": [
           "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No direct commission-free online ordering or instant booking workflow found for Boat tour agency"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 356,
+      "business_name": "the [clinic] | Chiropractor Downtown Toronto",
+      "category": "Chiropractor",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 416-366-1710",
+      "email": "info@theclinic-toronto.net",
+      "website": "https://theclinicchiropractor-toronto.com/",
+      "place_url": "https://www.google.com/maps/place/the+%5Bclinic%5D+%7C+Chiropractor+Downtown+Toronto/data=!4m7!3m6!1s0x882b5ce7fceed0bf:0xa6e3bc4c7593fe3c!8m2!3d43.6517753!4d-79.3809263!16s%2Fg%2F11b6pk1chj!19sChIJv9Du_OdcK4gRPP6TdUy846Y",
+      "address": "The Simpson Tower, 401 Bay St. #1210, Toronto, ON M5H 2Y4, Canada",
+      "rating": 4.6,
+      "reviews_count": 198,
+      "reviews_snippet": "I came to this clinic with a severe slipped disc and was in so much pain that I couldn’t even go to work for days. I’ve only seen Dr. Djeddi a few times so far, but she’s already helped me so much through treatments, adjustments and medical",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 53,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 53, \"load_time_ms\": 4080, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Slow website response time (4080 ms) causing 40%+ mobile visitors to bounce\", \"No direct commission-free online ordering or instant booking workflow found for Chiropractor\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"the [clinic] | Chiropractor on Bay & Queen\"}, \"buying_signal\": \"📱 SLOW / NON-MOBILE WEBSITE\", \"buying_signal_score\": 82, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-clinic-chiropractor-downtown-toronto-356.html\", \"instagram_url\": \"https://www.instagram.com/theclinicto/\", \"facebook_url\": \"https://www.facebook.com/theclinictoronto\", \"contact_form_url\": \"https://theclinicchiropractor-toronto.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_356_the_clinic_chiropractor_downtown_toronto_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_356_the_clinic_chiropractor_downtown_toronto_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_356_the_clinic_chiropractor_downtown_toronto_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://theclinicchiropractor-toronto.com/) is live, but our technical audit found 3 conversion bottlenecks including Slow website response time (4080 ms) causing 40%+ mobile visitors to bounce, No direct commission-free online ordering or instant booking workflow found for Chiropractor.\", \"issues_found\": [\"Slow website response time (4080 ms) causing 40%+ mobile visitors to bounce\", \"No direct commission-free online ordering or instant booking workflow found for Chiropractor\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for the [clinic] | Chiropractor Downtown Toronto",
+      "draft_email_body": "Hi the [clinic] | Chiropractor Downtown Toronto team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Toronto, ON, Canada, so I checked out theclinicchiropractor-toronto.com on my phone and noticed slow website response time (4080 ms) causing 40%+ mobile visitors to bounce.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for the [clinic] | Chiropractor Downtown Toronto:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/the-clinic-chiropractor-downtown-toronto-356.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi the [clinic] | Chiropractor Downtown Toronto team! Saw your 4.6★ reviews in Toronto, ON, Canada and noticed a quick mobile conversion gap on theclinicchiropractor-toronto.com. I put together a free modernized website preview for the [clinic] | Chiropractor Downtown Toronto — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-clinic-chiropractor-downtown-toronto-356.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 22:42:35",
+      "updated_at": "2026-12-06 22:45:59",
+      "screenshot_desktop": "/screenshots/lead_356_the_clinic_chiropractor_downtown_toronto_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_356_the_clinic_chiropractor_downtown_toronto_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/theclinicto/",
+      "facebook_url": "https://www.facebook.com/theclinictoronto",
+      "contact_form_url": "https://theclinicchiropractor-toronto.com/contact-us/",
+      "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+      "buying_signal_score": 82,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-clinic-chiropractor-downtown-toronto-356.html",
+      "draft_dm_msg": "Hey the [clinic] | Chiropractor Downtown Toronto! Saw your 4.6★ reviews in Toronto, ON, Canada and whipped up a free modern mobile redesign preview for theclinicchiropractor-toronto.com: 👉 https://ebadali007.github.io/lead-hunter/demos/the-clinic-chiropractor-downtown-toronto-356.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 53,
+          "load_time_ms": 4080,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Slow website response time (4080 ms) causing 40%+ mobile visitors to bounce",
+            "No direct commission-free online ordering or instant booking workflow found for Chiropractor",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "the [clinic] | Chiropractor on Bay & Queen"
+        },
+        "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+        "buying_signal_score": 82,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-clinic-chiropractor-downtown-toronto-356.html",
+        "instagram_url": "https://www.instagram.com/theclinicto/",
+        "facebook_url": "https://www.facebook.com/theclinictoronto",
+        "contact_form_url": "https://theclinicchiropractor-toronto.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_356_the_clinic_chiropractor_downtown_toronto_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_356_the_clinic_chiropractor_downtown_toronto_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_356_the_clinic_chiropractor_downtown_toronto_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://theclinicchiropractor-toronto.com/) is live, but our technical audit found 3 conversion bottlenecks including Slow website response time (4080 ms) causing 40%+ mobile visitors to bounce, No direct commission-free online ordering or instant booking workflow found for Chiropractor.",
+        "issues_found": [
+          "Slow website response time (4080 ms) causing 40%+ mobile visitors to bounce",
+          "No direct commission-free online ordering or instant booking workflow found for Chiropractor",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -8618,6 +8938,386 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 360,
+      "business_name": "Ossington Chiropractic and Rehabilitation (OCR)",
+      "category": "Chiropractor",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 647-952-1913",
+      "email": "info@ossingtonchiro.ca",
+      "website": "https://www.ossingtonchiro.ca/?utm_source=GMB&utm_medium=organic&utm_campaign=GMBwebsite",
+      "place_url": "https://www.google.com/maps/place/Ossington+Chiropractic+and+Rehabilitation+%28OCR%29/data=!4m7!3m6!1s0x882b34f956a8f739:0xed4eff58a302b15e!8m2!3d43.6474326!4d-79.4198452!16s%2Fg%2F11bbt39zpr!19sChIJOfeoVvk0K4gRXrECo1j_Tu0",
+      "address": "145 Ossington Ave, Toronto, ON M6J 2Z6, Canada",
+      "rating": 5.0,
+      "reviews_count": 638,
+      "reviews_snippet": "I’ve had a great experience with this chiro clinic. Being open 24 hours makes booking incredibly convenient, and the booking process is easy and straightforward. Everyone is friendly and welcoming. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 185, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Chiropractor Ossington, Toronto [Ossington Chiropractic and Rehabilitation]\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/ossington-chiropractic-and-rehabilitation-ocr-360.html\", \"instagram_url\": \"https://www.instagram.com/ossingtonchiro/\", \"facebook_url\": \"http://facebook.com/ossingtonchiro\", \"contact_form_url\": \"https://www.ossingtonchiro.ca/book-now-contact-us\", \"screenshot_url\": \"/screenshots/lead_360_ossington_chiropractic_and_rehabilitation_ocr_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_360_ossington_chiropractic_and_rehabilitation_ocr_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_360_ossington_chiropractic_and_rehabilitation_ocr_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.ossingtonchiro.ca/?utm_source=GMB&utm_medium=organic&utm_campaign=GMBwebsite) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Ossington Chiropractic and Rehabilitation (OCR)",
+      "draft_email_body": "Hi Ossington Chiropractic and Rehabilitation (OCR) team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Toronto, ON, Canada, so I checked out ossingtonchiro.ca on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Ossington Chiropractic and Rehabilitation (OCR):\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/ossington-chiropractic-and-rehabilitation-ocr-360.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Ossington Chiropractic and Rehabilitation (OCR) team! Saw your 5.0★ reviews in Toronto, ON, Canada and noticed a quick mobile conversion gap on ossingtonchiro.ca. I put together a free modernized website preview for Ossington Chiropractic and Rehabilitation (OCR) — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/ossington-chiropractic-and-rehabilitation-ocr-360.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 22:42:35",
+      "updated_at": "2026-12-06 22:48:19",
+      "screenshot_desktop": "/screenshots/lead_360_ossington_chiropractic_and_rehabilitation_ocr_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_360_ossington_chiropractic_and_rehabilitation_ocr_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/ossingtonchiro/",
+      "facebook_url": "http://facebook.com/ossingtonchiro",
+      "contact_form_url": "https://www.ossingtonchiro.ca/book-now-contact-us",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ossington-chiropractic-and-rehabilitation-ocr-360.html",
+      "draft_dm_msg": "Hey Ossington Chiropractic and Rehabilitation (OCR)! Saw your 5.0★ reviews in Toronto, ON, Canada and whipped up a free modern mobile redesign preview for ossingtonchiro.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/ossington-chiropractic-and-rehabilitation-ocr-360.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 185,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Chiropractor Ossington, Toronto [Ossington Chiropractic and Rehabilitation]"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ossington-chiropractic-and-rehabilitation-ocr-360.html",
+        "instagram_url": "https://www.instagram.com/ossingtonchiro/",
+        "facebook_url": "http://facebook.com/ossingtonchiro",
+        "contact_form_url": "https://www.ossingtonchiro.ca/book-now-contact-us",
+        "screenshot_url": "/screenshots/lead_360_ossington_chiropractic_and_rehabilitation_ocr_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_360_ossington_chiropractic_and_rehabilitation_ocr_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_360_ossington_chiropractic_and_rehabilitation_ocr_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.ossingtonchiro.ca/?utm_source=GMB&utm_medium=organic&utm_campaign=GMBwebsite) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 359,
+      "business_name": "Core Wellness Centre",
+      "category": "Chiropractor",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 416-479-8311",
+      "email": "info@corewellnesscentre.ca",
+      "website": "https://corewellnesscentre.ca/",
+      "place_url": "https://www.google.com/maps/place/Core+Wellness+Centre/data=!4m7!3m6!1s0x882b337e6b4a68b5:0x637c81821074736!8m2!3d43.6815808!4d-79.4271578!16s%2Fg%2F1thl1h7n!19sChIJtWhKa34zK4gRNkcHIRjINwY",
+      "address": "726 St Clair Ave W, York, ON M6C 1B3, Canada",
+      "rating": 4.9,
+      "reviews_count": 301,
+      "reviews_snippet": "I’ve been going to Core Wellness for a few years now, and it has never disappointed me. I love how attentive everyone is. From the moment you walk in, you are greeted and taken care of by the admin and practitioners. Dr. Chris assesses you",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 359, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Core Wellness Centre | Toronto Chiropractor, Physiotherapy\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/core-wellness-centre-359.html\", \"instagram_url\": \"https://www.instagram.com/corewellnesscentre.ca/\", \"facebook_url\": \"https://www.facebook.com/CoreWellnessCentre\", \"contact_form_url\": \"https://corewellnesscentre.ca/set-appointment\", \"screenshot_url\": \"/screenshots/lead_359_core_wellness_centre_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_359_core_wellness_centre_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_359_core_wellness_centre_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://corewellnesscentre.ca/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Core Wellness Centre",
+      "draft_email_body": "Hi Core Wellness Centre team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Toronto, ON, Canada, so I checked out corewellnesscentre.ca on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Core Wellness Centre:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/core-wellness-centre-359.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Core Wellness Centre team! Saw your 4.9★ reviews in Toronto, ON, Canada and noticed a quick mobile conversion gap on corewellnesscentre.ca. I put together a free modernized website preview for Core Wellness Centre — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/core-wellness-centre-359.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 22:42:35",
+      "updated_at": "2026-12-06 22:47:49",
+      "screenshot_desktop": "/screenshots/lead_359_core_wellness_centre_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_359_core_wellness_centre_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/corewellnesscentre.ca/",
+      "facebook_url": "https://www.facebook.com/CoreWellnessCentre",
+      "contact_form_url": "https://corewellnesscentre.ca/set-appointment",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/core-wellness-centre-359.html",
+      "draft_dm_msg": "Hey Core Wellness Centre! Saw your 4.9★ reviews in Toronto, ON, Canada and whipped up a free modern mobile redesign preview for corewellnesscentre.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/core-wellness-centre-359.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 359,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Core Wellness Centre | Toronto Chiropractor, Physiotherapy"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/core-wellness-centre-359.html",
+        "instagram_url": "https://www.instagram.com/corewellnesscentre.ca/",
+        "facebook_url": "https://www.facebook.com/CoreWellnessCentre",
+        "contact_form_url": "https://corewellnesscentre.ca/set-appointment",
+        "screenshot_url": "/screenshots/lead_359_core_wellness_centre_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_359_core_wellness_centre_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_359_core_wellness_centre_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://corewellnesscentre.ca/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 357,
+      "business_name": "Yorkville Sports Medicine Clinic",
+      "category": "Physical therapist",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 416-880-7246",
+      "email": "info@yorkvillesportsmed.com",
+      "website": "https://www.yorkvillesportsmed.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+      "place_url": "https://www.google.com/maps/place/Yorkville+Sports+Medicine+Clinic/data=!4m7!3m6!1s0x882b3522441c81c9:0x3f30a3915dd0f693!8m2!3d43.671158!4d-79.3946046!16s%2Fg%2F11f648ywx0!19sChIJyYEcRCI1K4gRk_bQXZGjMD8",
+      "address": "55 Avenue Rd Ste 2000A, Toronto, ON M5R 2E2, Canada",
+      "rating": 4.9,
+      "reviews_count": 843,
+      "reviews_snippet": "I’ve only just started physiotherapy sessions with Marianne but she is lovely! She takes the time to explain why we’re doing the exercises we’re doing, will happily answer any questions I have, will make sure that I’m emailed the set of …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 137, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Physiotherapy in Toronto | Yorkville Sports Medicine Clinic\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/yorkville-sports-medicine-clinic-357.html\", \"instagram_url\": \"https://www.instagram.com/yorkvillesportsmed/\", \"facebook_url\": \"https://www.facebook.com/yorkvillesportsmed\", \"contact_form_url\": \"https://www.yorkvillesportsmed.com/contact\", \"screenshot_url\": \"/screenshots/lead_357_yorkville_sports_medicine_clinic_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_357_yorkville_sports_medicine_clinic_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_357_yorkville_sports_medicine_clinic_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.yorkvillesportsmed.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Yorkville Sports Medicine Clinic",
+      "draft_email_body": "Hi Yorkville Sports Medicine Clinic team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Toronto, ON, Canada, so I checked out yorkvillesportsmed.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Yorkville Sports Medicine Clinic:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/yorkville-sports-medicine-clinic-357.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Yorkville Sports Medicine Clinic team! Saw your 4.9★ reviews in Toronto, ON, Canada and noticed a quick mobile conversion gap on yorkvillesportsmed.com. I put together a free modernized website preview for Yorkville Sports Medicine Clinic — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/yorkville-sports-medicine-clinic-357.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 22:42:35",
+      "updated_at": "2026-12-06 22:46:25",
+      "screenshot_desktop": "/screenshots/lead_357_yorkville_sports_medicine_clinic_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_357_yorkville_sports_medicine_clinic_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/yorkvillesportsmed/",
+      "facebook_url": "https://www.facebook.com/yorkvillesportsmed",
+      "contact_form_url": "https://www.yorkvillesportsmed.com/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/yorkville-sports-medicine-clinic-357.html",
+      "draft_dm_msg": "Hey Yorkville Sports Medicine Clinic! Saw your 4.9★ reviews in Toronto, ON, Canada and whipped up a free modern mobile redesign preview for yorkvillesportsmed.com: 👉 https://ebadali007.github.io/lead-hunter/demos/yorkville-sports-medicine-clinic-357.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 137,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Physiotherapy in Toronto | Yorkville Sports Medicine Clinic"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/yorkville-sports-medicine-clinic-357.html",
+        "instagram_url": "https://www.instagram.com/yorkvillesportsmed/",
+        "facebook_url": "https://www.facebook.com/yorkvillesportsmed",
+        "contact_form_url": "https://www.yorkvillesportsmed.com/contact",
+        "screenshot_url": "/screenshots/lead_357_yorkville_sports_medicine_clinic_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_357_yorkville_sports_medicine_clinic_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_357_yorkville_sports_medicine_clinic_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.yorkvillesportsmed.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 354,
+      "business_name": "Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto",
+      "category": "Physical therapist",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 416-306-1111",
+      "email": "155university@rebalancetoronto.com",
+      "website": "https://rebalancetoronto.com/",
+      "place_url": "https://www.google.com/maps/place/Rebalance+Sports+Medicine+Physiotherapy+%26+Chiropractic+Downtown+Toronto/data=!4m7!3m6!1s0x882b35fd4e5186cb:0x4b54e286bad46d72!8m2!3d43.6485665!4d-79.384882!16s%2Fg%2F11gj4pwwr2!19sChIJy4ZRTv01K4gRcm3UuobiVEs",
+      "address": "155 University Ave Ste 303, Toronto, ON M5H 3B7, Canada",
+      "rating": 4.9,
+      "reviews_count": 319,
+      "reviews_snippet": "I’ve been seeing Heather at Rebalance Sports Medicine for the past couple of months, and I’m so glad I found her. When I first called the clinic, I’d been in pain for months, had already seen other physiotherapists, and had just gotten MRI",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 855, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Toronto Physio, Chiro, RMT & more | Rebalance Sports Medicine\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-354.html\", \"instagram_url\": \"https://www.instagram.com/rebalancetoronto/\", \"facebook_url\": \"https://www.facebook.com/rebalancetoronto\", \"contact_form_url\": \"https://rebalancetoronto.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_354_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_354_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_354_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://rebalancetoronto.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto",
+      "draft_email_body": "Hi Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Toronto, ON, Canada, so I checked out rebalancetoronto.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-354.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto team! Saw your 4.9★ reviews in Toronto, ON, Canada and noticed a quick mobile conversion gap on rebalancetoronto.com. I put together a free modernized website preview for Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-354.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 22:42:35",
+      "updated_at": "2026-12-06 22:44:03",
+      "screenshot_desktop": "/screenshots/lead_354_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_354_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/rebalancetoronto/",
+      "facebook_url": "https://www.facebook.com/rebalancetoronto",
+      "contact_form_url": "https://rebalancetoronto.com/contact-us/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-354.html",
+      "draft_dm_msg": "Hey Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto! Saw your 4.9★ reviews in Toronto, ON, Canada and whipped up a free modern mobile redesign preview for rebalancetoronto.com: 👉 https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-354.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 855,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Toronto Physio, Chiro, RMT & more | Rebalance Sports Medicine"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-354.html",
+        "instagram_url": "https://www.instagram.com/rebalancetoronto/",
+        "facebook_url": "https://www.facebook.com/rebalancetoronto",
+        "contact_form_url": "https://rebalancetoronto.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_354_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_354_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_354_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://rebalancetoronto.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 352,
+      "business_name": "Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto",
+      "category": "Physical therapist",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 416-777-9999",
+      "email": "155university@rebalancetoronto.com",
+      "website": "https://rebalancetoronto.com/",
+      "place_url": "https://www.google.com/maps/place/Rebalance+Sports+Medicine+Physiotherapy+%26+Chiropractic+Downtown+Toronto/data=!4m7!3m6!1s0x89d4cb32eb8f4525:0x11438d3a85fc109d!8m2!3d43.6501121!4d-79.3787607!16s%2Fg%2F1pp2twh37!19sChIJJUWP6zLL1IkRnRD8hTqNQxE",
+      "address": "110 Yonge St #905, Toronto, ON M5C 1T4, Canada",
+      "rating": 4.9,
+      "reviews_count": 460,
+      "reviews_snippet": "I've had a really great experience with Jasmit at Rebalance. She’s very kind, patient, and attentive. From the very first session, she took the time to assess all my movements, identify areas that needed attention, and understand what was …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 842, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Toronto Physio, Chiro, RMT & more | Rebalance Sports Medicine\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-352.html\", \"instagram_url\": \"https://www.instagram.com/rebalancetoronto/\", \"facebook_url\": \"https://www.facebook.com/rebalancetoronto\", \"contact_form_url\": \"https://rebalancetoronto.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_352_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_352_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_352_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://rebalancetoronto.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto",
+      "draft_email_body": "Hi Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Toronto, ON, Canada, so I checked out rebalancetoronto.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-352.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto team! Saw your 4.9★ reviews in Toronto, ON, Canada and noticed a quick mobile conversion gap on rebalancetoronto.com. I put together a free modernized website preview for Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-352.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-06 22:42:35",
+      "updated_at": "2026-12-06 22:48:31",
+      "screenshot_desktop": "/screenshots/lead_352_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_352_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/rebalancetoronto/",
+      "facebook_url": "https://www.facebook.com/rebalancetoronto",
+      "contact_form_url": "https://rebalancetoronto.com/contact-us/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-352.html",
+      "draft_dm_msg": "Hey Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto! Saw your 4.9★ reviews in Toronto, ON, Canada and whipped up a free modern mobile redesign preview for rebalancetoronto.com: 👉 https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-352.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 842,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Toronto Physio, Chiro, RMT & more | Rebalance Sports Medicine"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-352.html",
+        "instagram_url": "https://www.instagram.com/rebalancetoronto/",
+        "facebook_url": "https://www.facebook.com/rebalancetoronto",
+        "contact_form_url": "https://rebalancetoronto.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_352_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_352_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_352_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://rebalancetoronto.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -14733,7 +15433,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 12:37:59",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-06 22:37:26",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -14800,7 +15500,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:43:20",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-06 22:37:25",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -23772,6 +24472,601 @@
   ],
   "logs": [
     {
+      "id": 2864,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Physiotherapy & Chiropractic Clinics' in 'Toronto, ON, Canada'. Dispatched 9 outreach messages. Daily emails: 25/60.",
+      "created_at": "2026-12-06 22:48:31"
+    },
+    {
+      "id": 2863,
+      "level": "INFO",
+      "module": "SALES_AGENT",
+      "message": "📩 New EMAIL reply from 'Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto' | Detected Intent: AUTO_REPLY",
+      "created_at": "2026-12-06 22:48:31"
+    },
+    {
+      "id": 2862,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Ossington Chiropractic and Rehabilitation (OCR)' at info@ossingtonchiro.ca",
+      "created_at": "2026-12-06 22:48:19"
+    },
+    {
+      "id": 2861,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@ossingtonchiro.ca",
+      "created_at": "2026-12-06 22:48:19"
+    },
+    {
+      "id": 2860,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Ossington Chiropractic and Rehabilitation (OCR)' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/ossington-chiropractic-and-rehabilitation-ocr-360.html",
+      "created_at": "2026-12-06 22:48:18"
+    },
+    {
+      "id": 2859,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Ossington Chiropractic and Rehabilitation (OCR)' -> Desktop: screenshots/lead_360_ossington_chiropractic_and_rehabilitation_ocr_desktop.png | Mobile: screenshots/lead_360_ossington_chiropractic_and_rehabilitation_ocr_mobile.png",
+      "created_at": "2026-12-06 22:48:17"
+    },
+    {
+      "id": 2858,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Ossington Chiropractic and Rehabilitation (OCR)' (https://www.ossingtonchiro.ca/?utm_source=GMB&utm_medium=organic&utm_campaign=GMBwebsite) & capturing screenshots...",
+      "created_at": "2026-12-06 22:48:10"
+    },
+    {
+      "id": 2857,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Core Wellness Centre' at info@corewellnesscentre.ca",
+      "created_at": "2026-12-06 22:47:49"
+    },
+    {
+      "id": 2856,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@corewellnesscentre.ca",
+      "created_at": "2026-12-06 22:47:49"
+    },
+    {
+      "id": 2855,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Core Wellness Centre' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/core-wellness-centre-359.html",
+      "created_at": "2026-12-06 22:47:48"
+    },
+    {
+      "id": 2854,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Core Wellness Centre' -> Desktop: screenshots/lead_359_core_wellness_centre_desktop.png | Mobile: screenshots/lead_359_core_wellness_centre_mobile.png",
+      "created_at": "2026-12-06 22:47:45"
+    },
+    {
+      "id": 2853,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Core Wellness Centre' (https://corewellnesscentre.ca/) & capturing screenshots...",
+      "created_at": "2026-12-06 22:47:38"
+    },
+    {
+      "id": 2852,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Toronto Physio & Wellness Clinic' at info@416wellness.ca",
+      "created_at": "2026-12-06 22:47:08"
+    },
+    {
+      "id": 2851,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@416wellness.ca",
+      "created_at": "2026-12-06 22:47:08"
+    },
+    {
+      "id": 2850,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Toronto Physio & Wellness Clinic' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/toronto-physio-wellness-clinic-358.html",
+      "created_at": "2026-12-06 22:47:07"
+    },
+    {
+      "id": 2849,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Toronto Physio & Wellness Clinic' -> Desktop: screenshots/lead_358_toronto_physio_wellness_clinic_desktop.png | Mobile: screenshots/lead_358_toronto_physio_wellness_clinic_mobile.png",
+      "created_at": "2026-12-06 22:47:03"
+    },
+    {
+      "id": 2848,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Toronto Physio & Wellness Clinic' (http://www.416wellness.ca/) & capturing screenshots...",
+      "created_at": "2026-12-06 22:46:55"
+    },
+    {
+      "id": 2847,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Yorkville Sports Medicine Clinic' at info@yorkvillesportsmed.com",
+      "created_at": "2026-12-06 22:46:25"
+    },
+    {
+      "id": 2846,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@yorkvillesportsmed.com",
+      "created_at": "2026-12-06 22:46:25"
+    },
+    {
+      "id": 2845,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Yorkville Sports Medicine Clinic' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/yorkville-sports-medicine-clinic-357.html",
+      "created_at": "2026-12-06 22:46:24"
+    },
+    {
+      "id": 2844,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Yorkville Sports Medicine Clinic' -> Desktop: screenshots/lead_357_yorkville_sports_medicine_clinic_desktop.png | Mobile: screenshots/lead_357_yorkville_sports_medicine_clinic_mobile.png",
+      "created_at": "2026-12-06 22:46:23"
+    },
+    {
+      "id": 2843,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Yorkville Sports Medicine Clinic' (https://www.yorkvillesportsmed.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb) & capturing screenshots...",
+      "created_at": "2026-12-06 22:46:16"
+    },
+    {
+      "id": 2842,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'the [clinic] | Chiropractor Downtown Toronto' at info@theclinic-toronto.net",
+      "created_at": "2026-12-06 22:45:59"
+    },
+    {
+      "id": 2841,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@theclinic-toronto.net",
+      "created_at": "2026-12-06 22:45:59"
+    },
+    {
+      "id": 2840,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'the [clinic] | Chiropractor Downtown Toronto' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/the-clinic-chiropractor-downtown-toronto-356.html",
+      "created_at": "2026-12-06 22:45:58"
+    },
+    {
+      "id": 2839,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'the [clinic] | Chiropractor Downtown Toronto' -> Desktop: screenshots/lead_356_the_clinic_chiropractor_downtown_toronto_desktop.png | Mobile: screenshots/lead_356_the_clinic_chiropractor_downtown_toronto_mobile.png",
+      "created_at": "2026-12-06 22:45:23"
+    },
+    {
+      "id": 2838,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'the [clinic] | Chiropractor Downtown Toronto' (https://theclinicchiropractor-toronto.com/) & capturing screenshots...",
+      "created_at": "2026-12-06 22:45:12"
+    },
+    {
+      "id": 2837,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'ChiroPath Spine & Posture Centre' at info@chiropath.ca",
+      "created_at": "2026-12-06 22:44:44"
+    },
+    {
+      "id": 2836,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@chiropath.ca",
+      "created_at": "2026-12-06 22:44:44"
+    },
+    {
+      "id": 2835,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'ChiroPath Spine & Posture Centre' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/chiropath-spine-posture-centre-355.html",
+      "created_at": "2026-12-06 22:44:43"
+    },
+    {
+      "id": 2834,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'ChiroPath Spine & Posture Centre' -> Desktop: screenshots/lead_355_chiropath_spine_posture_centre_desktop.png | Mobile: screenshots/lead_355_chiropath_spine_posture_centre_mobile.png",
+      "created_at": "2026-12-06 22:44:40"
+    },
+    {
+      "id": 2833,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'ChiroPath Spine & Posture Centre' (http://www.chiropath.ca/) & capturing screenshots...",
+      "created_at": "2026-12-06 22:44:34"
+    },
+    {
+      "id": 2832,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto' at 155university@rebalancetoronto.com",
+      "created_at": "2026-12-06 22:44:03"
+    },
+    {
+      "id": 2831,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to 155university@rebalancetoronto.com",
+      "created_at": "2026-12-06 22:44:03"
+    },
+    {
+      "id": 2830,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-354.html",
+      "created_at": "2026-12-06 22:44:02"
+    },
+    {
+      "id": 2829,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto' -> Desktop: screenshots/lead_354_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_desktop.png | Mobile: screenshots/lead_354_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_mobile.png",
+      "created_at": "2026-12-06 22:43:56"
+    },
+    {
+      "id": 2828,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto' (https://rebalancetoronto.com/) & capturing screenshots...",
+      "created_at": "2026-12-06 22:43:48"
+    },
+    {
+      "id": 2827,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Your Form Sux' at yourformsux@gmail.com",
+      "created_at": "2026-12-06 22:43:30"
+    },
+    {
+      "id": 2826,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to yourformsux@gmail.com",
+      "created_at": "2026-12-06 22:43:30"
+    },
+    {
+      "id": 2825,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Your Form Sux' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/your-form-sux-353.html",
+      "created_at": "2026-12-06 22:43:29"
+    },
+    {
+      "id": 2824,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Your Form Sux' -> Desktop: screenshots/lead_353_your_form_sux_desktop.png | Mobile: screenshots/lead_353_your_form_sux_mobile.png",
+      "created_at": "2026-12-06 22:43:28"
+    },
+    {
+      "id": 2823,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Your Form Sux' (http://www.yourformsux.com/) & capturing screenshots...",
+      "created_at": "2026-12-06 22:43:19"
+    },
+    {
+      "id": 2822,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto' at 155university@rebalancetoronto.com",
+      "created_at": "2026-12-06 22:42:50"
+    },
+    {
+      "id": 2821,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to 155university@rebalancetoronto.com",
+      "created_at": "2026-12-06 22:42:50"
+    },
+    {
+      "id": 2820,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/rebalance-sports-medicine-physiotherapy-chiro-352.html",
+      "created_at": "2026-12-06 22:42:48"
+    },
+    {
+      "id": 2819,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto' -> Desktop: screenshots/lead_352_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_desktop.png | Mobile: screenshots/lead_352_rebalance_sports_medicine_physiotherapy_chiropractic_downtow_mobile.png",
+      "created_at": "2026-12-06 22:42:43"
+    },
+    {
+      "id": 2818,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto' (https://rebalancetoronto.com/) & capturing screenshots...",
+      "created_at": "2026-12-06 22:42:35"
+    },
+    {
+      "id": 2817,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Physiotherapy & Chiropractic Clinics' in 'Toronto, ON, Canada': Saved 9 new unique leads to database.",
+      "created_at": "2026-12-06 22:42:35"
+    },
+    {
+      "id": 2816,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 1 without IG).",
+      "created_at": "2026-12-06 22:42:35"
+    },
+    {
+      "id": 2815,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Rosedale Wellness Centre - Massage, Chiropractic & Physiotherapy Toronto' — no real client Instagram ID found.",
+      "created_at": "2026-12-06 22:42:35"
+    },
+    {
+      "id": 2814,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 24 new real businesses.",
+      "created_at": "2026-12-06 22:42:34"
+    },
+    {
+      "id": 2813,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Castlefield Chiropractic - Chiropractor Toronto | Chiropractor | Phone: +1 416-487-6300 | Address: 2345 Yonge St Ste 905, Toronto, ON M4P 2E5, Canada | Rating: 4.8 (303 reviews) | Website: https://castlefieldchiropractic.com/?schedule_source=GMB",
+      "created_at": "2026-12-06 22:42:34"
+    },
+    {
+      "id": 2812,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Toronto Neck and Back Pain Clinic | Toronto Chiropractor | Chiropractor | Phone: +1 416-960-9355 | Address: 1849 Yonge St #412, Toronto, ON M4S 1Y2, Canada | Rating: 5.0 (151 reviews) | Website: https://www.torontoneckandbackpain.com/",
+      "created_at": "2026-12-06 22:42:25"
+    },
+    {
+      "id": 2811,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: ChriopracticPilates - Midtown | Chiropractor | Phone: +1 416-995-5361 | Address: 120 Eglinton Ave E Unit 708, Toronto, ON M4P 1E2, Canada | Rating: N/A (0 reviews) | Website: https://www.chiropracticpilates.com/",
+      "created_at": "2026-12-06 22:42:15"
+    },
+    {
+      "id": 2810,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: Triangle Physiotherapy Lawrence Park | Physical therapist | Phone: +1 416-203-8622 | Address: 2715 Yonge St, Toronto, ON M4N 2H8, Canada | Rating: 5.0 (307 reviews) | Website: https://www.trianglephysiotherapy.com/services/physiotherapy/toronto-ontario/lawrence-park",
+      "created_at": "2026-12-06 22:42:08"
+    },
+    {
+      "id": 2809,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: Athlete's Care Sports Medicine Centres - Richmond & John | Physical therapist | Phone: +1 416-546-8994 | Address: 310 Richmond St W Ste 3, Toronto, ON M5V 1X2, Canada | Rating: 5.0 (344 reviews) | Website: https://www.athletescare.com/sports-medicine-clinics/richmond--john-toronto~28.html",
+      "created_at": "2026-12-06 22:41:55"
+    },
+    {
+      "id": 2808,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Emkiro Health Services | Toronto's Landmark for Healthcare® | Medical Center | Phone: +1 416-977-7474 | Address: 70 University Avenue #120 Main Floor, Toronto, ON M5J 2M4, Canada | Rating: 4.6 (354 reviews) | Website: https://emkiro.ca/",
+      "created_at": "2026-12-06 22:41:49"
+    },
+    {
+      "id": 2807,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: College Chiropractic and Sports Clinic | Chiropractor | Phone: +1 416-536-0934 | Address: 790 College St, Toronto, ON M6G 1C6, Canada | Rating: 4.9 (92 reviews) | Website: https://collegechiro.janeapp.com/",
+      "created_at": "2026-12-06 22:41:36"
+    },
+    {
+      "id": 2806,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Evolve Chiropractic and Physiotherapy | Chiropractor | Phone: +1 416-792-8020 | Address: 437 Roncesvalles Ave #105, Toronto, ON M6R 3B9, Canada | Rating: 5.0 (109 reviews) | Website: http://www.evolvechiropractic.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=857389408057706864",
+      "created_at": "2026-12-06 22:41:28"
+    },
+    {
+      "id": 2805,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Back in Action, Toronto | Physical therapy clinic | Phone: +1 416-785-8788 | Address: 491 Lawrence Ave W #304, North York, ON M5M 1C7, Canada | Rating: 4.9 (126 reviews) | Website: https://www.backinaction.ca/",
+      "created_at": "2026-12-06 22:41:21"
+    },
+    {
+      "id": 2804,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: King West Village Chiropractic Clinic | Chiropractor | Phone: +1 416-597-1604 | Address: 1002 King St W, Toronto, ON M6K 3N2, Canada | Rating: 4.8 (91 reviews) | Website: https://kingwestchiro.com/",
+      "created_at": "2026-12-06 22:41:14"
+    },
+    {
+      "id": 2803,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Athlete's Care Sports Medicine Centres - King & Yonge | Physical therapist | Phone: +1 416-368-9990 | Address: 11 King St W C-120, Toronto, ON M5H 4C7, Canada | Rating: 4.7 (445 reviews) | Website: https://www.athletescare.com/sports-medicine-clinics/king--yonge-toronto~4.html",
+      "created_at": "2026-12-06 22:41:07"
+    },
+    {
+      "id": 2802,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: The Clinic at Ossington | Physical therapist | Phone: +1 647-348-3029 | Address: 727 Dovercourt Rd, Toronto, ON M6H 2W8, Canada | Rating: 4.9 (210 reviews) | Website: https://theclinichealthgroup.com/",
+      "created_at": "2026-12-06 22:41:00"
+    },
+    {
+      "id": 2801,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Push Pounds Sports Medicine - Physiotherapy Toronto, Nstride, PRP and DEXA scan | Physical therapist | Phone: +1 416-722-3393 | Address: Floor Mezzanine, 55 University Ave, Toronto, ON M5J 2H7, Canada | Rating: 5.0 (509 reviews) | Website: http://www.teampushpounds.com/",
+      "created_at": "2026-12-06 22:40:52"
+    },
+    {
+      "id": 2800,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Restoracare Health | Chiropractor | Phone: +1 416-304-9888 | Address: East Tower, 130 Queens Quay E Unit.1003 (Tower E 10th Floor, Toronto, ON M5A 0P6, Canada | Rating: 4.9 (539 reviews) | Website: https://restoracarehealth.com/",
+      "created_at": "2026-12-06 22:40:37"
+    },
+    {
+      "id": 2799,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Ossington Chiropractic and Rehabilitation (OCR) | Chiropractor | Phone: +1 647-952-1913 | Address: 145 Ossington Ave, Toronto, ON M6J 2Z6, Canada | Rating: 5.0 (638 reviews) | Website: https://www.ossingtonchiro.ca/?utm_source=GMB&utm_medium=organic&utm_campaign=GMBwebsite",
+      "created_at": "2026-12-06 22:40:29"
+    },
+    {
+      "id": 2798,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Core Wellness Centre | Chiropractor | Phone: +1 416-479-8311 | Address: 726 St Clair Ave W, York, ON M6C 1B3, Canada | Rating: 4.9 (301 reviews) | Website: https://corewellnesscentre.ca/",
+      "created_at": "2026-12-06 22:40:20"
+    },
+    {
+      "id": 2797,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Toronto Physio & Wellness Clinic | Wellness center | Phone: +1 416-901-0707 | Address: 66 Overlea Blvd Unit C4, East York, ON M4H 1C4, Canada | Rating: 4.8 (98 reviews) | Website: http://www.416wellness.ca/",
+      "created_at": "2026-12-06 22:40:10"
+    },
+    {
+      "id": 2796,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Yorkville Sports Medicine Clinic | Physical therapist | Phone: +1 416-880-7246 | Address: 55 Avenue Rd Ste 2000A, Toronto, ON M5R 2E2, Canada | Rating: 4.9 (843 reviews) | Website: https://www.yorkvillesportsmed.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+      "created_at": "2026-12-06 22:39:58"
+    },
+    {
+      "id": 2795,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: the [clinic] | Chiropractor Downtown Toronto | Chiropractor | Phone: +1 416-366-1710 | Address: The Simpson Tower, 401 Bay St. #1210, Toronto, ON M5H 2Y4, Canada | Rating: 4.6 (198 reviews) | Website: https://theclinicchiropractor-toronto.com/",
+      "created_at": "2026-12-06 22:39:51"
+    },
+    {
+      "id": 2794,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: ChiroPath Spine & Posture Centre | Chiropractor | Phone: +1 647-241-8659 | Address: 340 College St Ste 265, Toronto, ON M5T 3A9, Canada | Rating: 5.0 (596 reviews) | Website: http://www.chiropath.ca/",
+      "created_at": "2026-12-06 22:39:34"
+    },
+    {
+      "id": 2793,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto | Physical therapist | Phone: +1 416-306-1111 | Address: 155 University Ave Ste 303, Toronto, ON M5H 3B7, Canada | Rating: 4.9 (319 reviews) | Website: https://rebalancetoronto.com/",
+      "created_at": "2026-12-06 22:39:23"
+    },
+    {
+      "id": 2792,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Your Form Sux | Physical therapy clinic | Phone: +1 647-255-3964 | Address: 11 Capreol Ct, Toronto, ON M5V 3Z6, Canada | Rating: 5.0 (224 reviews) | Website: http://www.yourformsux.com/",
+      "created_at": "2026-12-06 22:39:11"
+    },
+    {
+      "id": 2791,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Rosedale Wellness Centre - Massage, Chiropractic & Physiotherapy Toronto | Physical therapist | Phone: +1 416-975-0499 | Address: 120 Bloor St E #105, Toronto, ON M4W 1B7, Canada | Rating: 4.8 (785 reviews) | Website: https://rosedalewellness.com/",
+      "created_at": "2026-12-06 22:39:03"
+    },
+    {
+      "id": 2790,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto | Physical therapist | Phone: +1 416-777-9999 | Address: 110 Yonge St #905, Toronto, ON M5C 1T4, Canada | Rating: 4.9 (460 reviews) | Website: https://rebalancetoronto.com/",
+      "created_at": "2026-12-06 22:38:57"
+    },
+    {
+      "id": 2789,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 76 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-06 22:38:46"
+    },
+    {
+      "id": 2788,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Physiotherapy & Chiropractic Clinics in Toronto, ON, Canada' (target 24 new leads)",
+      "created_at": "2026-12-06 22:37:27"
+    },
+    {
+      "id": 2787,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #25: 'Physiotherapy & Chiropractic Clinics' in 'Toronto, ON, Canada' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-06 22:37:27"
+    },
+    {
+      "id": 2786,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'EBONI & IVORY' at info@eihairextensions.co.uk",
+      "created_at": "2026-12-06 22:37:27"
+    },
+    {
+      "id": 2785,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@eihairextensions.co.uk",
+      "created_at": "2026-12-06 22:37:27"
+    },
+    {
+      "id": 2784,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'News Cafe' at hello@newscafesouthbeach.com",
+      "created_at": "2026-12-06 22:37:26"
+    },
+    {
+      "id": 2783,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@newscafesouthbeach.com",
+      "created_at": "2026-12-06 22:37:26"
+    },
+    {
+      "id": 2782,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'JOEY King St' at accessibility@joeyrestaurants.com",
+      "created_at": "2026-12-06 22:37:25"
+    },
+    {
+      "id": 2781,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to accessibility@joeyrestaurants.com",
+      "created_at": "2026-12-06 22:37:25"
+    },
+    {
+      "id": 2780,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 13/60 emails sent.",
+      "created_at": "2026-12-06 22:37:12"
+    },
+    {
       "id": 2779,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -23875,611 +25170,16 @@
       "module": "AUDITOR",
       "message": "Live Website Screenshots captured for 'Brookline Dental Specialists - Coolidge Corner' -> Desktop: screenshots/lead_349_brookline_dental_specialists_coolidge_corner_desktop.png | Mobile: screenshots/lead_349_brookline_dental_specialists_coolidge_corner_mobile.png",
       "created_at": "2026-12-06 13:00:59"
-    },
-    {
-      "id": 2764,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Brookline Dental Specialists - Coolidge Corner' (https://www.brookline-dental.com/locations/coolidge-corner/?y_source=1_MTExMjM5OTgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) & capturing screenshots...",
-      "created_at": "2026-12-06 13:00:42"
-    },
-    {
-      "id": 2763,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Jade Orthodontics' at info@jadeortho.com",
-      "created_at": "2026-12-06 13:00:11"
-    },
-    {
-      "id": 2762,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@jadeortho.com",
-      "created_at": "2026-12-06 13:00:11"
-    },
-    {
-      "id": 2761,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Jade Orthodontics' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/jade-orthodontics-348.html",
-      "created_at": "2026-12-06 13:00:09"
-    },
-    {
-      "id": 2760,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Jade Orthodontics' -> Desktop: screenshots/lead_348_jade_orthodontics_desktop.png | Mobile: screenshots/lead_348_jade_orthodontics_mobile.png",
-      "created_at": "2026-12-06 13:00:08"
-    },
-    {
-      "id": 2759,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Jade Orthodontics' (https://jadeortho.com/) & capturing screenshots...",
-      "created_at": "2026-12-06 13:00:01"
-    },
-    {
-      "id": 2758,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Joie Smiles' at care@joiesmiles.com",
-      "created_at": "2026-12-06 12:59:30"
-    },
-    {
-      "id": 2757,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to care@joiesmiles.com",
-      "created_at": "2026-12-06 12:59:30"
-    },
-    {
-      "id": 2756,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Joie Smiles' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/joie-smiles-347.html",
-      "created_at": "2026-12-06 12:59:29"
-    },
-    {
-      "id": 2755,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Joie Smiles' -> Desktop: screenshots/lead_347_joie_smiles_desktop.png | Mobile: screenshots/lead_347_joie_smiles_mobile.png",
-      "created_at": "2026-12-06 12:59:25"
-    },
-    {
-      "id": 2754,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Joie Smiles' (https://joiesmiles.com/?utm_source=gmb&utm_medium=local&utm_campaign=East_Boston) & capturing screenshots...",
-      "created_at": "2026-12-06 12:59:06"
-    },
-    {
-      "id": 2753,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Boston Center for Oral Health' at bcoh@bcoh.com",
-      "created_at": "2026-12-06 12:58:42"
-    },
-    {
-      "id": 2752,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to bcoh@bcoh.com",
-      "created_at": "2026-12-06 12:58:42"
-    },
-    {
-      "id": 2751,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Boston Center for Oral Health' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/boston-center-for-oral-health-346.html",
-      "created_at": "2026-12-06 12:58:41"
-    },
-    {
-      "id": 2750,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Boston Center for Oral Health' -> Desktop: screenshots/lead_346_boston_center_for_oral_health_desktop.png | Mobile: screenshots/lead_346_boston_center_for_oral_health_mobile.png",
-      "created_at": "2026-12-06 12:58:39"
-    },
-    {
-      "id": 2749,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Boston Center for Oral Health' (https://bcoh.com/) & capturing screenshots...",
-      "created_at": "2026-12-06 12:58:32"
-    },
-    {
-      "id": 2748,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Dot Smiles Orthodontics' at info@dotsmiles.com",
-      "created_at": "2026-12-06 12:58:11"
-    },
-    {
-      "id": 2747,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@dotsmiles.com",
-      "created_at": "2026-12-06 12:58:11"
-    },
-    {
-      "id": 2746,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Dot Smiles Orthodontics' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/dot-smiles-orthodontics-345.html",
-      "created_at": "2026-12-06 12:58:10"
-    },
-    {
-      "id": 2745,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Dot Smiles Orthodontics' -> Desktop: screenshots/lead_345_dot_smiles_orthodontics_desktop.png | Mobile: screenshots/lead_345_dot_smiles_orthodontics_mobile.png",
-      "created_at": "2026-12-06 12:58:08"
-    },
-    {
-      "id": 2744,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Dot Smiles Orthodontics' (http://www.dotsmiles.com/) & capturing screenshots...",
-      "created_at": "2026-12-06 12:57:59"
-    },
-    {
-      "id": 2743,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Boston Dental' at dubai@bostondental.com",
-      "created_at": "2026-12-06 12:57:30"
-    },
-    {
-      "id": 2742,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to dubai@bostondental.com",
-      "created_at": "2026-12-06 12:57:30"
-    },
-    {
-      "id": 2741,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Boston Dental' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/boston-dental-344.html",
-      "created_at": "2026-12-06 12:57:29"
-    },
-    {
-      "id": 2740,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Boston Dental' -> Desktop: screenshots/lead_344_boston_dental_desktop.png | Mobile: screenshots/lead_344_boston_dental_mobile.png",
-      "created_at": "2026-12-06 12:57:28"
-    },
-    {
-      "id": 2739,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Boston Dental' (https://bostondental.com/boston-downtown-crossing/?utm_source=GoogleMyBusiness&utm_medium=DownTown) & capturing screenshots...",
-      "created_at": "2026-12-06 12:57:22"
-    },
-    {
-      "id": 2738,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Seaport Smiles' at hello@seaportsmiles.com",
-      "created_at": "2026-12-06 12:57:05"
-    },
-    {
-      "id": 2737,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@seaportsmiles.com",
-      "created_at": "2026-12-06 12:57:05"
-    },
-    {
-      "id": 2736,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Seaport Smiles' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/seaport-smiles-343.html",
-      "created_at": "2026-12-06 12:57:03"
-    },
-    {
-      "id": 2735,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Seaport Smiles' -> Desktop: screenshots/lead_343_seaport_smiles_desktop.png | Mobile: screenshots/lead_343_seaport_smiles_mobile.png",
-      "created_at": "2026-12-06 12:57:03"
-    },
-    {
-      "id": 2734,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Seaport Smiles' (https://www.seaportsmiles.com/) & capturing screenshots...",
-      "created_at": "2026-12-06 12:56:57"
-    },
-    {
-      "id": 2733,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Dental Specialists & Orthodontists' in 'Boston, MA, USA': Saved 9 new unique leads to database.",
-      "created_at": "2026-12-06 12:56:57"
-    },
-    {
-      "id": 2732,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 3 without IG).",
-      "created_at": "2026-12-06 12:56:57"
-    },
-    {
-      "id": 2731,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Minnah & Korn Orthodontics' — no real client Instagram ID found.",
-      "created_at": "2026-12-06 12:56:57"
-    },
-    {
-      "id": 2730,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Smilebar' — no real client Instagram ID found.",
-      "created_at": "2026-12-06 12:56:56"
-    },
-    {
-      "id": 2729,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Boston Orthodontics' — no real client Instagram ID found.",
-      "created_at": "2026-12-06 12:56:55"
-    },
-    {
-      "id": 2728,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 24 new real businesses.",
-      "created_at": "2026-12-06 12:56:54"
-    },
-    {
-      "id": 2727,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Warshauer & Santamaria Dental | Dentist | Phone: (617) 681-7988 | Address: 396 Commonwealth Ave 2nd floor, Boston, MA 02215 | Rating: 4.8 (400 reviews) | Website: https://www.backbaybostondentist.com/",
-      "created_at": "2026-12-06 12:56:54"
-    },
-    {
-      "id": 2726,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Watertown Orthodontics | Orthodontist | Phone: (617) 926-9500 | Address: 51 Galen St, Watertown, MA 02472 | Rating: 4.5 (36 reviews) | Website: https://watertownortho.com/",
-      "created_at": "2026-12-06 12:56:39"
-    },
-    {
-      "id": 2725,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: E Elon Joffre, DMD, MPH | Dentist | Phone: (617) 533-8058 | Address: 126 Granite Ave, Boston, MA 02124 | Rating: 4.5 (8 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-06 12:56:32"
-    },
-    {
-      "id": 2724,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'E Elon Joffre, DMD, MPH' -> Google Maps listing screenshot saved: screenshots/e_elon_joffre_dmd_mph_a6170b_maps.png",
-      "created_at": "2026-12-06 12:56:32"
-    },
-    {
-      "id": 2723,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Orthodontic Program | Medical clinic | Phone: (617) 355-6571 | Address: 300 Longwood Ave, Boston, MA 02115 | Rating: N/A (0 reviews) | Website: https://www.childrenshospital.org/programs/orthodontics-program",
-      "created_at": "2026-12-06 12:56:26"
-    },
-    {
-      "id": 2722,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Dental Specialties | Dentist | Phone: (781) 329-3840 | Address: 245 Washington St, Dedham, MA 02026 | Rating: 4.9 (52 reviews) | Website: https://www.dentalspecialties.com/?utm_source=organic&utm_medium=Google+Business+Profile&utm_campaign=Dedham+Office&utm_id=gbp",
-      "created_at": "2026-12-06 12:56:16"
-    },
-    {
-      "id": 2721,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Beacon Orthodontic Associates | Orthodontist | Phone: (617) 738-4746 | Address: 651 Washington St #100, Brookline, MA 02446 | Rating: 4.7 (174 reviews) | Website: https://www.beaconorthodontics.com/",
-      "created_at": "2026-12-06 12:56:06"
-    },
-    {
-      "id": 2720,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: The Center for Pediatric Dental Care & Orthodontics | Dentist | Phone: (617) 870-6511 | Address: 209 Harvard St 2nd floor, Brookline, MA 02446 | Rating: 4.8 (291 reviews) | Website: https://www.pediatricdentalcare.com/",
-      "created_at": "2026-12-06 12:55:55"
-    },
-    {
-      "id": 2719,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Boston Dental | Dentist | Phone: (617) 706-5000 | Address: 22 Boston Wharf Rd, Boston, MA 02210 | Rating: 4.9 (197 reviews) | Website: https://www.bostondental.com/",
-      "created_at": "2026-12-06 12:55:50"
-    },
-    {
-      "id": 2718,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Orthodontics of Cambridge | Orthodontist | Phone: (617) 864-2003 | Address: 603 Concord Ave Ste c, Cambridge, MA 02138 | Rating: 4.8 (113 reviews) | Website: https://www.orthodonticsofcambridge.com/",
-      "created_at": "2026-12-06 12:55:43"
-    },
-    {
-      "id": 2717,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Rapid Braces | Dentist | Phone: (617) 277-5200 | Address: 1798 Beacon St Front, Brookline, MA 02445 | Rating: 4.9 (74 reviews) | Website: http://www.rapidbraces.com/",
-      "created_at": "2026-12-06 12:55:34"
-    },
-    {
-      "id": 2716,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Brookline Orthodontic Associates | Orthodontist | Phone: (617) 566-1775 | Address: 323 Boylston St Unit 2-104, Brookline, MA 02445 | Rating: 4.8 (48 reviews) | Website: http://www.brooklineortho.com/",
-      "created_at": "2026-12-06 12:55:27"
-    },
-    {
-      "id": 2715,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Chelsea Orthodontics | Orthodontist | Phone: (617) 889-1990 | Address: 131 Arlington St, Chelsea, MA 02150 | Rating: 5.0 (361 reviews) | Website: http://smilesforchelsea.com/",
-      "created_at": "2026-12-06 12:55:20"
-    },
-    {
-      "id": 2714,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Bay State Orthodontics | Orthodontist | Phone: (617) 327-9656 | Address: 1698 Centre St #1, Boston, MA 02132 | Rating: 4.9 (22 reviews) | Website: http://baystateorthosmiles.com/",
-      "created_at": "2026-12-06 12:55:07"
-    },
-    {
-      "id": 2713,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Carr & Associates Diba Dastjerdi DMD PC | Dentist | Phone: (617) 262-5880 | Address: 68 Edgerly Rd, Boston, MA 02115 | Rating: 4.9 (384 reviews) | Website: http://carrdentalassoc.com/",
-      "created_at": "2026-12-06 12:54:55"
-    },
-    {
-      "id": 2712,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Brookline Dental Specialists - Coolidge Corner | Dentist | Phone: (617) 738-0806 | Address: 21 Longwood Ave, Brookline, MA 02446 | Rating: 4.7 (352 reviews) | Website: https://www.brookline-dental.com/locations/coolidge-corner/?y_source=1_MTExMjM5OTgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "created_at": "2026-12-06 12:54:44"
-    },
-    {
-      "id": 2711,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Jade Orthodontics | Orthodontist | Phone: (617) 209-7782 | Address: 30 Kneeland St #301, Boston, MA 02111 | Rating: 4.9 (53 reviews) | Website: https://jadeortho.com/",
-      "created_at": "2026-12-06 12:54:30"
-    },
-    {
-      "id": 2710,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Joie Smiles | Orthodontist | Phone: (617) 569-2761 | Address: 999 Saratoga St, East Boston, MA 02128 | Rating: 4.6 (248 reviews) | Website: https://joiesmiles.com/?utm_source=gmb&utm_medium=local&utm_campaign=East_Boston",
-      "created_at": "2026-12-06 12:54:22"
-    },
-    {
-      "id": 2709,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Boston Center for Oral Health | Dentist | Phone: (617) 536-4620 | Address: 400 Commonwealth Ave #104B, Boston, MA 02215 | Rating: 4.9 (252 reviews) | Website: https://bcoh.com/",
-      "created_at": "2026-12-06 12:54:14"
-    },
-    {
-      "id": 2708,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Minnah & Korn Orthodontics | Orthodontist | Phone: (617) 536-0365 | Address: 115 Newbury St #501, Boston, MA 02116 | Rating: 5.0 (100 reviews) | Website: http://www.orthoonnewbury.com/",
-      "created_at": "2026-12-06 12:54:07"
-    },
-    {
-      "id": 2707,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Dot Smiles Orthodontics | Orthodontist | Phone: (617) 533-8058 | Address: 126 Granite Ave, Boston, MA 02124 | Rating: 4.9 (880 reviews) | Website: http://www.dotsmiles.com/",
-      "created_at": "2026-12-06 12:53:59"
-    },
-    {
-      "id": 2706,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Boston Dental | Dentist | Phone: (617) 338-5000 | Address: 36 Chauncy St, Boston, MA 02111 | Rating: 4.8 (457 reviews) | Website: https://bostondental.com/boston-downtown-crossing/?utm_source=GoogleMyBusiness&utm_medium=DownTown",
-      "created_at": "2026-12-06 12:53:51"
-    },
-    {
-      "id": 2705,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Smilebar | Orthodontist | Phone: (617) 449-3608 | Address: 303 Columbus Ave, Boston, MA 02116 | Rating: 4.8 (176 reviews) | Website: http://smilebar.com/",
-      "created_at": "2026-12-06 12:53:43"
-    },
-    {
-      "id": 2704,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Seaport Smiles | Orthodontist | Phone: (617) 752-2220 | Address: 268 Summer St 2nd Floor, Boston, MA 02210 | Rating: 4.9 (169 reviews) | Website: https://www.seaportsmiles.com/",
-      "created_at": "2026-12-06 12:53:36"
-    },
-    {
-      "id": 2703,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Boston Orthodontics | Orthodontist | Phone: (617) 437-7333 | Address: 396 Commonwealth Ave Fl 2, Boston, MA 02215 | Rating: 4.5 (50 reviews) | Website: https://www.orthodonticsbostonma.com/",
-      "created_at": "2026-12-06 12:53:31"
-    },
-    {
-      "id": 2702,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 77 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-06 12:53:24"
-    },
-    {
-      "id": 2701,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Dental Specialists & Orthodontists in Boston, MA, USA' (target 24 new leads)",
-      "created_at": "2026-12-06 12:52:16"
-    },
-    {
-      "id": 2700,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #24: 'Dental Specialists & Orthodontists' in 'Boston, MA, USA' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-06 12:52:16"
-    },
-    {
-      "id": 2699,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Alo' at info@alorestaurant.com",
-      "created_at": "2026-12-06 12:52:16"
-    },
-    {
-      "id": 2698,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@alorestaurant.com",
-      "created_at": "2026-12-06 12:52:16"
-    },
-    {
-      "id": 2697,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'KŌST' at info@kosttoronto.com",
-      "created_at": "2026-12-06 12:52:14"
-    },
-    {
-      "id": 2696,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@kosttoronto.com",
-      "created_at": "2026-12-06 12:52:14"
-    },
-    {
-      "id": 2695,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Byblos Downtown' at info@byblosdowntown.com",
-      "created_at": "2026-12-06 12:52:12"
-    },
-    {
-      "id": 2694,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@byblosdowntown.com",
-      "created_at": "2026-12-06 12:52:12"
-    },
-    {
-      "id": 2693,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-06 12:51:43"
-    },
-    {
-      "id": 2692,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Private Medical Practices & Clinics' in 'London, UK'. Dispatched 9 outreach messages. Daily emails: 36/60.",
-      "created_at": "2026-12-05 22:45:49"
-    },
-    {
-      "id": 2691,
-      "level": "SUCCESS",
-      "module": "SALES_AGENT",
-      "message": "🤖 Autonomous AI Sales Agent replied to 'London Private Ultrasound' on EMAIL.",
-      "created_at": "2026-12-05 22:45:49"
-    },
-    {
-      "id": 2690,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@londonsono.com",
-      "created_at": "2026-12-05 22:45:49"
-    },
-    {
-      "id": 2689,
-      "level": "INFO",
-      "module": "SALES_AGENT",
-      "message": "📩 New EMAIL reply from 'London Private Ultrasound' | Detected Intent: QUESTION",
-      "created_at": "2026-12-05 22:45:48"
-    },
-    {
-      "id": 2688,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Regent Street Clinic London King's Cross' at enquiries@regentstreetclinic.co.uk",
-      "created_at": "2026-12-05 22:45:34"
-    },
-    {
-      "id": 2687,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to enquiries@regentstreetclinic.co.uk",
-      "created_at": "2026-12-05 22:45:34"
-    },
-    {
-      "id": 2686,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Regent Street Clinic London King's Cross' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/regent-street-clinic-london-king-s-cross-342.html",
-      "created_at": "2026-12-05 22:45:34"
-    },
-    {
-      "id": 2685,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Regent Street Clinic London King's Cross' -> Desktop: screenshots/lead_342_regent_street_clinic_london_king_s_cross_desktop.png | Mobile: screenshots/lead_342_regent_street_clinic_london_king_s_cross_mobile.png",
-      "created_at": "2026-12-05 22:45:31"
-    },
-    {
-      "id": 2684,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Regent Street Clinic London King's Cross' (https://www.regentstreetclinic.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-05 22:45:22"
-    },
-    {
-      "id": 2683,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Dr Martin - Private GPs - 14 Harley Street London' at info@drmartingp.com",
-      "created_at": "2026-12-05 22:44:58"
-    },
-    {
-      "id": 2682,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@drmartingp.com",
-      "created_at": "2026-12-05 22:44:58"
-    },
-    {
-      "id": 2681,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Dr Martin - Private GPs - 14 Harley Street London' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/dr-martin-private-gps-14-harley-street-london-341.html",
-      "created_at": "2026-12-05 22:44:57"
-    },
-    {
-      "id": 2680,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Dr Martin - Private GPs - 14 Harley Street London' -> Desktop: screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_desktop.png | Mobile: screenshots/lead_341_dr_martin_private_gps_14_harley_street_london_mobile.png",
-      "created_at": "2026-12-05 22:44:56"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 24,
-    "current_city": "Boston, MA, USA",
-    "current_category": "Dental Specialists & Orthodontists",
-    "total_cycles_completed": 24,
-    "last_run_at": "2026-12-06 13:02:57",
+    "rotation_index": 25,
+    "current_city": "Toronto, ON, Canada",
+    "current_category": "Physiotherapy & Chiropractic Clinics",
+    "total_cycles_completed": 25,
+    "last_run_at": "2026-12-06 22:48:31",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
