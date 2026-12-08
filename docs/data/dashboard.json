@@ -1,21 +1,21 @@
 {
   "stats": {
-    "date": "2026-12-07",
-    "current_dow": 1,
-    "total_leads": 361,
-    "today_leads": 9,
-    "high_priority": 117,
+    "date": "2026-12-08",
+    "current_dow": 2,
+    "total_leads": 365,
+    "today_leads": 4,
+    "high_priority": 120,
     "hot_leads": 1,
-    "emails_today": 15,
+    "emails_today": 9,
     "daily_email_limit": 60,
-    "whatsapps_today": 0,
+    "whatsapps_today": 1,
     "daily_whatsapp_limit": 45,
-    "replies_today": 1,
+    "replies_today": 0,
     "total_replies": 7,
     "leads_dow": {
       "0": 63,
       "1": 53,
-      "2": 68,
+      "2": 72,
       "3": 49,
       "4": 25,
       "5": 45,
@@ -24,28 +24,28 @@
     "outreach_dow": {
       "0": 99,
       "1": 63,
-      "2": 42,
+      "2": 52,
       "3": 54,
       "4": 43,
       "5": 72,
       "6": 96
     },
-    "lead_growth": "-15.9%",
-    "outreach_growth": "-36.4%",
+    "lead_growth": "+35.8%",
+    "outreach_growth": "-17.5%",
     "filter_counts": {
-      "all": 361,
-      "high_priority": 117,
+      "all": 365,
+      "high_priority": 120,
       "hot": 1,
-      "email_sent": 211,
-      "wa_sent": 97,
-      "high_score": 153
+      "email_sent": 214,
+      "wa_sent": 98,
+      "high_score": 154
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Phoenix, AZ, USA",
-      "category": "Solar & Electrical Contractors",
+      "location": "Perth, WA, Australia",
+      "category": "Mining & Engineering Consultancies",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -356,6 +356,246 @@
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 373,
+      "business_name": "Linkforce",
+      "category": "Mining company",
+      "location": "Perth, WA, Australia",
+      "phone": "+61 8 9287 0800",
+      "email": "example@mysite.com",
+      "website": "http://www.linkforce.com.au/",
+      "place_url": "https://www.google.com/maps/place/Linkforce/data=!4m7!3m6!1s0x2a32a52e1b4a6d91:0x641dd7960a0b2618!8m2!3d-31.9539935!4d115.8500148!16s%2Fg%2F11xfslsc8!19sChIJkW1KGy6lMioRGCYLCpbXHWQ",
+      "address": "Mia Yellagonga, Tower 2 Level 4/5 Spring St, Perth WA 6000, Australia",
+      "rating": 4.4,
+      "reviews_count": 82,
+      "reviews_snippet": "A truly dependable company. Their team is dedicated, honest, and consistently delivers on their promises. Highly recommended for anyone seeking top-tier service.",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 122, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Home | Linkforce | Delivering Outcomes\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/linkforce-373.html\", \"instagram_url\": \"https://www.instagram.com/linkforce/\", \"facebook_url\": \"https://www.facebook.com/linkforcecareers\", \"contact_form_url\": \"https://www.linkforce.com.au/contact\", \"screenshot_url\": \"/screenshots/lead_373_linkforce_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_373_linkforce_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_373_linkforce_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.linkforce.com.au/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Linkforce",
+      "draft_email_body": "Hi Linkforce team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Perth, WA, Australia, so I checked out linkforce.com.au on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Linkforce:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/linkforce-373.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Linkforce team! Saw your 4.4★ reviews in Perth, WA, Australia and noticed a quick mobile conversion gap on linkforce.com.au. I put together a free modernized website preview for Linkforce — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/linkforce-373.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-08 04:53:54",
+      "updated_at": "2026-12-08 04:56:52",
+      "screenshot_desktop": "/screenshots/lead_373_linkforce_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_373_linkforce_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/linkforce/",
+      "facebook_url": "https://www.facebook.com/linkforcecareers",
+      "contact_form_url": "https://www.linkforce.com.au/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/linkforce-373.html",
+      "draft_dm_msg": "Hey Linkforce! Saw your 4.4★ reviews in Perth, WA, Australia and whipped up a free modern mobile redesign preview for linkforce.com.au: 👉 https://ebadali007.github.io/lead-hunter/demos/linkforce-373.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 122,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Home | Linkforce | Delivering Outcomes"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/linkforce-373.html",
+        "instagram_url": "https://www.instagram.com/linkforce/",
+        "facebook_url": "https://www.facebook.com/linkforcecareers",
+        "contact_form_url": "https://www.linkforce.com.au/contact",
+        "screenshot_url": "/screenshots/lead_373_linkforce_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_373_linkforce_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_373_linkforce_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.linkforce.com.au/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 372,
+      "business_name": "MineGeoTech Pty Ltd",
+      "category": "Geotechnical engineer",
+      "location": "Perth, WA, Australia",
+      "phone": "+61 8 9381 3215",
+      "email": "contact@minegeotech.com.au",
+      "website": "http://www.minegeotech.com.au/",
+      "place_url": "https://www.google.com/maps/place/MineGeoTech+Pty+Ltd/data=!4m7!3m6!1s0x2a4d67bf92ccf0bf:0xd73fe84b6eeaed50!8m2!3d-31.9478922!4d115.8729475!16s%2Fg%2F1pwfxc3rz!19sChIJv_DMkr9nTSoRUO3qbkvoP9c",
+      "address": "Unit 4/2 Edward St, Perth WA 6000, Australia",
+      "rating": 5.0,
+      "reviews_count": 4,
+      "reviews_snippet": "Exellent company offering.outstanding geotechnical.services",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 60,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 60, \"load_time_ms\": 1816, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Geotechnical engineer\"], \"page_title\": \"MineGeoTech | Mine Planning and Geotechnical Consulting | Australia\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/minegeotech-pty-ltd-372.html\", \"instagram_url\": \"https://www.instagram.com/minegeotech/\", \"facebook_url\": \"https://www.facebook.com/MineGeoTech-105740758582990\", \"contact_form_url\": \"https://www.minegeotech.com.au/contact-us/\", \"screenshot_url\": \"/screenshots/lead_372_minegeotech_pty_ltd_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_372_minegeotech_pty_ltd_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_372_minegeotech_pty_ltd_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.minegeotech.com.au/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Geotechnical engineer.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Geotechnical engineer\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for MineGeoTech Pty Ltd",
+      "draft_email_body": "Hi MineGeoTech Pty Ltd team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Perth, WA, Australia, so I checked out minegeotech.com.au on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for MineGeoTech Pty Ltd:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/minegeotech-pty-ltd-372.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi MineGeoTech Pty Ltd team! Saw your 5.0★ reviews in Perth, WA, Australia and noticed a quick mobile conversion gap on minegeotech.com.au. I put together a free modernized website preview for MineGeoTech Pty Ltd — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/minegeotech-pty-ltd-372.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-08 04:53:54",
+      "updated_at": "2026-12-08 04:56:21",
+      "screenshot_desktop": "/screenshots/lead_372_minegeotech_pty_ltd_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_372_minegeotech_pty_ltd_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/minegeotech/",
+      "facebook_url": "https://www.facebook.com/MineGeoTech-105740758582990",
+      "contact_form_url": "https://www.minegeotech.com.au/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/minegeotech-pty-ltd-372.html",
+      "draft_dm_msg": "Hey MineGeoTech Pty Ltd! Saw your 5.0★ reviews in Perth, WA, Australia and whipped up a free modern mobile redesign preview for minegeotech.com.au: 👉 https://ebadali007.github.io/lead-hunter/demos/minegeotech-pty-ltd-372.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 60,
+          "load_time_ms": 1816,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Geotechnical engineer"
+          ],
+          "page_title": "MineGeoTech | Mine Planning and Geotechnical Consulting | Australia"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/minegeotech-pty-ltd-372.html",
+        "instagram_url": "https://www.instagram.com/minegeotech/",
+        "facebook_url": "https://www.facebook.com/MineGeoTech-105740758582990",
+        "contact_form_url": "https://www.minegeotech.com.au/contact-us/",
+        "screenshot_url": "/screenshots/lead_372_minegeotech_pty_ltd_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_372_minegeotech_pty_ltd_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_372_minegeotech_pty_ltd_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.minegeotech.com.au/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Geotechnical engineer.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Geotechnical engineer"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 371,
+      "business_name": "Galt Mining Solutions",
+      "category": "Mining consultant",
+      "location": "Perth, WA, Australia",
+      "phone": "+61 466 280 157",
+      "email": "admin@galtminingsolutions.com",
+      "website": "http://www.galtminingsolutions.com/",
+      "place_url": "https://www.google.com/maps/place/Galt+Mining+Solutions/data=!4m7!3m6!1s0x2a32a515d73c117f:0xd19ddd6c0ca0e9da!8m2!3d-31.9468524!4d115.8428236!16s%2Fg%2F11hndwcw16!19sChIJfxE81xWlMioR2umgDGzdndE",
+      "address": "1/103 Colin St, West Perth WA 6005, Australia",
+      "rating": 4.7,
+      "reviews_count": 15,
+      "reviews_snippet": "Responsive and very helpful team.\nGreat quality work that was delivered on time and within budget.\nGreat ongoing relationship with our company and would Highly recommend",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 38,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 38, \"load_time_ms\": 2052, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Mining consultant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Galt Mining – Mining Solutions\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/galt-mining-solutions-371.html\", \"instagram_url\": \"https://www.instagram.com/galtmining/\", \"facebook_url\": \"https://www.facebook.com/profile.php\", \"contact_form_url\": \"https://galtminingsolutions.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_371_galt_mining_solutions_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_371_galt_mining_solutions_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_371_galt_mining_solutions_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.galtminingsolutions.com/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Mining consultant.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Mining consultant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Galt Mining Solutions",
+      "draft_email_body": "Hi Galt Mining Solutions team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Perth, WA, Australia, so I checked out galtminingsolutions.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Galt Mining Solutions:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/galt-mining-solutions-371.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Galt Mining Solutions team! Saw your 4.7★ reviews in Perth, WA, Australia and noticed a quick mobile conversion gap on galtminingsolutions.com. I put together a free modernized website preview for Galt Mining Solutions — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/galt-mining-solutions-371.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-08 04:53:54",
+      "updated_at": "2026-12-08 04:55:29",
+      "screenshot_desktop": "/screenshots/lead_371_galt_mining_solutions_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_371_galt_mining_solutions_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/galtmining/",
+      "facebook_url": "https://www.facebook.com/profile.php",
+      "contact_form_url": "https://galtminingsolutions.com/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/galt-mining-solutions-371.html",
+      "draft_dm_msg": "Hey Galt Mining Solutions! Saw your 4.7★ reviews in Perth, WA, Australia and whipped up a free modern mobile redesign preview for galtminingsolutions.com: 👉 https://ebadali007.github.io/lead-hunter/demos/galt-mining-solutions-371.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 38,
+          "load_time_ms": 2052,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Mining consultant",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Galt Mining – Mining Solutions"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/galt-mining-solutions-371.html",
+        "instagram_url": "https://www.instagram.com/galtmining/",
+        "facebook_url": "https://www.facebook.com/profile.php",
+        "contact_form_url": "https://galtminingsolutions.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_371_galt_mining_solutions_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_371_galt_mining_solutions_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_371_galt_mining_solutions_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.galtminingsolutions.com/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Mining consultant.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Mining consultant",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -4520,7 +4760,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:18:04",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-08 04:47:02",
       "screenshot_desktop": "/screenshots/lead_28_dalton_salon_desktop.png",
       "screenshot_mobile": "/screenshots/lead_28_dalton_salon_mobile.png",
       "maps_screenshot": "",
@@ -4594,7 +4834,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:17:39",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-08 04:47:01",
       "screenshot_desktop": "/screenshots/lead_25_melissa_timperley_hair_salon_desktop.png",
       "screenshot_mobile": "/screenshots/lead_25_melissa_timperley_hair_salon_mobile.png",
       "maps_screenshot": "",
@@ -9330,6 +9570,82 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 370,
+      "business_name": "Mintrex",
+      "category": "Mining consultant",
+      "location": "Perth, WA, Australia",
+      "phone": "+61 8 6242 2600",
+      "email": "",
+      "website": "https://maca.net.au/interquip/",
+      "place_url": "https://www.google.com/maps/place/Mintrex/data=!4m7!3m6!1s0x2a32a513a1255bb3:0xb286bac2344638be!8m2!3d-31.9477951!4d115.8429007!16s%2Fg%2F119w8fnd9!19sChIJs1sloROlMioRvjhGNMK6hrI",
+      "address": "Level 1/88 Colin St, West Perth WA 6005, Australia",
+      "rating": 5.0,
+      "reviews_count": 1,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 83,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 83, \"load_time_ms\": 2073, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Project & Engineering Excellence | Interquip\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/mintrex-370.html\", \"instagram_url\": \"https://www.instagram.com/maca_thiess/\", \"facebook_url\": \"https://www.facebook.com/MACALtd\", \"contact_form_url\": \"https://www.maca.net.au/contact/\", \"screenshot_url\": \"/screenshots/lead_370_mintrex_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_370_mintrex_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_370_mintrex_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://maca.net.au/interquip/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Mintrex",
+      "draft_email_body": "Hi Mintrex team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Perth, WA, Australia, so I checked out maca.net.au on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Mintrex:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/mintrex-370.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Mintrex team! Saw your 5.0★ reviews in Perth, WA, Australia and noticed a quick mobile conversion gap on maca.net.au. I put together a free modernized website preview for Mintrex — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/mintrex-370.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-08 04:53:54",
+      "updated_at": "2026-12-08 04:54:34",
+      "screenshot_desktop": "/screenshots/lead_370_mintrex_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_370_mintrex_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/maca_thiess/",
+      "facebook_url": "https://www.facebook.com/MACALtd",
+      "contact_form_url": "https://www.maca.net.au/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/mintrex-370.html",
+      "draft_dm_msg": "Hey Mintrex! Saw your 5.0★ reviews in Perth, WA, Australia and whipped up a free modern mobile redesign preview for maca.net.au: 👉 https://ebadali007.github.io/lead-hunter/demos/mintrex-370.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 83,
+          "load_time_ms": 2073,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Project & Engineering Excellence | Interquip"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/mintrex-370.html",
+        "instagram_url": "https://www.instagram.com/maca_thiess/",
+        "facebook_url": "https://www.facebook.com/MACALtd",
+        "contact_form_url": "https://www.maca.net.au/contact/",
+        "screenshot_url": "/screenshots/lead_370_mintrex_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_370_mintrex_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_370_mintrex_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://maca.net.au/interquip/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -16061,7 +16377,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:18:11",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-08 04:47:02",
       "screenshot_desktop": "/screenshots/lead_29_nicky_oliver_hairdressing_desktop.png",
       "screenshot_mobile": "/screenshots/lead_29_nicky_oliver_hairdressing_mobile.png",
       "maps_screenshot": "",
@@ -25170,6 +25486,552 @@
   ],
   "logs": [
     {
+      "id": 3038,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Mining & Engineering Consultancies' in 'Perth, WA, Australia'. Dispatched 4 outreach messages. Daily emails: 7/60.",
+      "created_at": "2026-12-08 04:57:11"
+    },
+    {
+      "id": 3037,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/4] Email dispatched directly to 'Linkforce' at example@mysite.com",
+      "created_at": "2026-12-08 04:56:52"
+    },
+    {
+      "id": 3036,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to example@mysite.com",
+      "created_at": "2026-12-08 04:56:52"
+    },
+    {
+      "id": 3035,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Linkforce' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/linkforce-373.html",
+      "created_at": "2026-12-08 04:56:51"
+    },
+    {
+      "id": 3034,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Linkforce' -> Desktop: screenshots/lead_373_linkforce_desktop.png | Mobile: screenshots/lead_373_linkforce_mobile.png",
+      "created_at": "2026-12-08 04:56:50"
+    },
+    {
+      "id": 3033,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Linkforce' (http://www.linkforce.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-08 04:56:44"
+    },
+    {
+      "id": 3032,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/4] Email dispatched directly to 'MineGeoTech Pty Ltd' at contact@minegeotech.com.au",
+      "created_at": "2026-12-08 04:56:21"
+    },
+    {
+      "id": 3031,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to contact@minegeotech.com.au",
+      "created_at": "2026-12-08 04:56:21"
+    },
+    {
+      "id": 3030,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'MineGeoTech Pty Ltd' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/minegeotech-pty-ltd-372.html",
+      "created_at": "2026-12-08 04:56:20"
+    },
+    {
+      "id": 3029,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'MineGeoTech Pty Ltd' -> Desktop: screenshots/lead_372_minegeotech_pty_ltd_desktop.png | Mobile: screenshots/lead_372_minegeotech_pty_ltd_mobile.png",
+      "created_at": "2026-12-08 04:56:18"
+    },
+    {
+      "id": 3028,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'MineGeoTech Pty Ltd' (http://www.minegeotech.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-08 04:56:01"
+    },
+    {
+      "id": 3027,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/4] Email dispatched directly to 'Galt Mining Solutions' at admin@galtminingsolutions.com",
+      "created_at": "2026-12-08 04:55:29"
+    },
+    {
+      "id": 3026,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to admin@galtminingsolutions.com",
+      "created_at": "2026-12-08 04:55:29"
+    },
+    {
+      "id": 3025,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Galt Mining Solutions' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/galt-mining-solutions-371.html",
+      "created_at": "2026-12-08 04:55:28"
+    },
+    {
+      "id": 3024,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Galt Mining Solutions' -> Desktop: screenshots/lead_371_galt_mining_solutions_desktop.png | Mobile: screenshots/lead_371_galt_mining_solutions_mobile.png",
+      "created_at": "2026-12-08 04:55:20"
+    },
+    {
+      "id": 3023,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Galt Mining Solutions' (http://www.galtminingsolutions.com/) & capturing screenshots...",
+      "created_at": "2026-12-08 04:55:08"
+    },
+    {
+      "id": 3022,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 1/4] Contacted 'Mintrex' via WhatsApp/Phone at +61 8 6242 2600",
+      "created_at": "2026-12-08 04:54:34"
+    },
+    {
+      "id": 3021,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +61 8 6242 2600 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-08 04:54:34"
+    },
+    {
+      "id": 3020,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Mintrex' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/mintrex-370.html",
+      "created_at": "2026-12-08 04:54:34"
+    },
+    {
+      "id": 3019,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Mintrex' -> Desktop: screenshots/lead_370_mintrex_desktop.png | Mobile: screenshots/lead_370_mintrex_mobile.png",
+      "created_at": "2026-12-08 04:54:22"
+    },
+    {
+      "id": 3018,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Mintrex' (https://maca.net.au/interquip/) & capturing screenshots...",
+      "created_at": "2026-12-08 04:53:54"
+    },
+    {
+      "id": 3017,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Mining & Engineering Consultancies' in 'Perth, WA, Australia': Saved 4 new unique leads to database.",
+      "created_at": "2026-12-08 04:53:54"
+    },
+    {
+      "id": 3016,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 4 leads with verified real @IG IDs (skipped 20 without IG).",
+      "created_at": "2026-12-08 04:53:54"
+    },
+    {
+      "id": 3015,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Perth Mining Professionals' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:54"
+    },
+    {
+      "id": 3014,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Orway Mineral Consultants (W.A) Pty Ltd' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:53"
+    },
+    {
+      "id": 3013,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Imperium Engineering' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:52"
+    },
+    {
+      "id": 3012,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Cube Consulting Pty Ltd' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:44"
+    },
+    {
+      "id": 3011,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Tetra Tech Coffey' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:43"
+    },
+    {
+      "id": 3010,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Minespec Engineering' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:40"
+    },
+    {
+      "id": 3009,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'METS Engineering' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:34"
+    },
+    {
+      "id": 3008,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Mine Engineering Works' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:31"
+    },
+    {
+      "id": 3007,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Momentum Engineering' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:27"
+    },
+    {
+      "id": 3006,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Hardrock Mining Consultants' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:18"
+    },
+    {
+      "id": 3005,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'SRK Consulting' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:14"
+    },
+    {
+      "id": 3004,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Techtonic Mining Solutions' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:12"
+    },
+    {
+      "id": 3003,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Orelogy Mine Consulting' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:09"
+    },
+    {
+      "id": 3002,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Yenem Engineering Services Pty Ltd' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:53:03"
+    },
+    {
+      "id": 3001,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'AMC Consultants - Perth' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:52:58"
+    },
+    {
+      "id": 3000,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'IME Consultants' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:52:57"
+    },
+    {
+      "id": 2999,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Entech' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:52:56"
+    },
+    {
+      "id": 2998,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Go Engineering' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:52:53"
+    },
+    {
+      "id": 2997,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'BWCE Mining' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:52:53"
+    },
+    {
+      "id": 2996,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Perth Mining Consultants Pty Ltd' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 04:52:45"
+    },
+    {
+      "id": 2995,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 24 new real businesses.",
+      "created_at": "2026-12-08 04:52:40"
+    },
+    {
+      "id": 2994,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Perth Mining Professionals | Mining equipment | Phone: +61 424 474 490 | Address: U42/128 Adelaide Terrace, East Perth WA 6004, Australia | Rating: 5.0 (2 reviews) | Website: https://perthminingprofessionals.com/",
+      "created_at": "2026-12-08 04:52:40"
+    },
+    {
+      "id": 2993,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Orway Mineral Consultants (W.A) Pty Ltd | Consultant | Phone: +61 8 6210 5601 | Address: 5/1 Adelaide Terrace, East Perth WA 6004, Australia | Rating: 5.0 (1 reviews) | Website: https://www.orway.com.au/",
+      "created_at": "2026-12-08 04:52:30"
+    },
+    {
+      "id": 2992,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Imperium Engineering | Engineering consultant | Phone: +61 8 6223 0200 | Address: 109 St Georges Terrace, Perth WA 6000, Australia | Rating: 5.0 (4 reviews) | Website: http://imperiumeng.com.au/",
+      "created_at": "2026-12-08 04:52:23"
+    },
+    {
+      "id": 2991,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: Cube Consulting Pty Ltd | Mining consultant | Phone: +61 8 9442 2111 | Address: 4/1111 Hay St, West Perth WA 6005, Australia | Rating: 5.0 (5 reviews) | Website: http://www.cubeconsulting.com/",
+      "created_at": "2026-12-08 04:52:09"
+    },
+    {
+      "id": 2990,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: Tetra Tech Coffey | Engineering consultant | Phone: +61 8 6218 2100 | Address: Bishops See, Level 1/235 St Georges Terrace, Perth WA 6000, Australia | Rating: 4.8 (6 reviews) | Website: https://www.tetratechcoffey.com/locations/perth/?utm_source=google-business-profile&utm_medium=organic",
+      "created_at": "2026-12-08 04:52:03"
+    },
+    {
+      "id": 2989,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Minespec Engineering | Mining company | Phone: +61 427 925 180 | Address: St Georges Terrace, Perth WA 6000, Australia | Rating: N/A (0 reviews) | Website: https://minespeceng.com.au/",
+      "created_at": "2026-12-08 04:51:50"
+    },
+    {
+      "id": 2988,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: METS Engineering | Engineering consultant | Phone: +61 8 9421 9000 | Address: 13 Colin St, West Perth WA 6005, Australia | Rating: N/A (0 reviews) | Website: http://www.metsengineering.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+      "created_at": "2026-12-08 04:51:39"
+    },
+    {
+      "id": 2987,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Mine Engineering Works | Association / Organization | Phone: +61 477 458 931 | Address: Murray Street Mall, Perth WA 6000, Australia | Rating: 5.0 (1 reviews) | Website: https://mineengineeringworks.com.au/",
+      "created_at": "2026-12-08 04:51:30"
+    },
+    {
+      "id": 2986,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Linkforce | Mining company | Phone: +61 8 9287 0800 | Address: Mia Yellagonga, Tower 2 Level 4/5 Spring St, Perth WA 6000, Australia | Rating: 4.4 (82 reviews) | Website: http://www.linkforce.com.au/",
+      "created_at": "2026-12-08 04:51:19"
+    },
+    {
+      "id": 2985,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Momentum Engineering | Engineering consultant | Phone: +61 8 9321 6566 | Address: 12 The Esplanade, Perth WA 6000, Australia | Rating: 5.0 (11 reviews) | Website: https://momentumengineering.com.au/",
+      "created_at": "2026-12-08 04:51:13"
+    },
+    {
+      "id": 2984,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: MineGeoTech Pty Ltd | Geotechnical engineer | Phone: +61 8 9381 3215 | Address: Unit 4/2 Edward St, Perth WA 6000, Australia | Rating: 5.0 (4 reviews) | Website: http://www.minegeotech.com.au/",
+      "created_at": "2026-12-08 04:50:59"
+    },
+    {
+      "id": 2983,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Galt Mining Solutions | Mining consultant | Phone: +61 466 280 157 | Address: 1/103 Colin St, West Perth WA 6005, Australia | Rating: 4.7 (15 reviews) | Website: http://www.galtminingsolutions.com/",
+      "created_at": "2026-12-08 04:50:51"
+    },
+    {
+      "id": 2982,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Hardrock Mining Consultants | Mining company | Phone: +61 407 388 534 | Address: 12/38 Colin St, West Perth WA 6005, Australia | Rating: N/A (0 reviews) | Website: https://hardrockgroup.com.au/",
+      "created_at": "2026-12-08 04:50:28"
+    },
+    {
+      "id": 2981,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: SRK Consulting | Mining consultant | Phone: +61 8 9288 2000 | Address: Level 3/18-32 Parliament Pl, West Perth WA 6005, Australia | Rating: 5.0 (6 reviews) | Website: https://www.srk.com/en/contact-us/australia",
+      "created_at": "2026-12-08 04:50:09"
+    },
+    {
+      "id": 2980,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Techtonic Mining Solutions | Mining consultant | Phone: +61 8 6147 5020 | Address: Level 7/189 St Georges Terrace, Perth WA 6000, Australia | Rating: 4.5 (10 reviews) | Website: https://www.techtonicms.com.au/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=16077748850302256164",
+      "created_at": "2026-12-08 04:50:00"
+    },
+    {
+      "id": 2979,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Orelogy Mine Consulting | Consultant | Phone: +61 8 9318 5333 | Address: level 19/140 St Georges Terrace, Perth WA 6000, Australia | Rating: 5.0 (2 reviews) | Website: http://www.orelogy.com/",
+      "created_at": "2026-12-08 04:49:50"
+    },
+    {
+      "id": 2978,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Yenem Engineering Services Pty Ltd | Structural engineer | Phone: +61 8 9380 9365 | Address: Level 19, Unit 1/1 Spring St, Perth WA 6000, Australia | Rating: 5.0 (6 reviews) | Website: https://www.yenem.com.au/",
+      "created_at": "2026-12-08 04:49:35"
+    },
+    {
+      "id": 2977,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Mintrex | Mining consultant | Phone: +61 8 6242 2600 | Address: Level 1/88 Colin St, West Perth WA 6005, Australia | Rating: 5.0 (1 reviews) | Website: https://maca.net.au/interquip/",
+      "created_at": "2026-12-08 04:49:25"
+    },
+    {
+      "id": 2976,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: AMC Consultants - Perth | Mining consultant | Phone: +61 8 6330 1100 | Address: Level 3/1100 Hay St, West Perth WA 6005, Australia | Rating: 4.8 (6 reviews) | Website: https://www.amcconsultants.com/?utm_source=GMB&utm_medium=organic&utm_id=Perth",
+      "created_at": "2026-12-08 04:48:56"
+    },
+    {
+      "id": 2975,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: IME Consultants | Engineering consultant | Phone: +61 8 9338 0220 | Address: Ste 41, Level 4/4 Ventnor Ave, West Perth WA 6005, Australia | Rating: 5.0 (1 reviews) | Website: http://www.imeconsultants.com.au/",
+      "created_at": "2026-12-08 04:48:49"
+    },
+    {
+      "id": 2974,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Entech | Mining consultant | Phone: +61 8 6189 1800 | Address: 8 Cook St, West Perth WA 6005, Australia | Rating: 5.0 (4 reviews) | Website: http://entechmining.com.au/",
+      "created_at": "2026-12-08 04:48:43"
+    },
+    {
+      "id": 2973,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Go Engineering | Mining consultant | Phone: +61 424 916 895 | Address: Level 1/1160 Hay St, West Perth WA 6005, Australia | Rating: 5.0 (8 reviews) | Website: https://goengineering.net.au/",
+      "created_at": "2026-12-08 04:48:34"
+    },
+    {
+      "id": 2972,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: BWCE Mining | Engineering consultant | Phone: +61 8 9409 4843 | Address: Unit 8/1 Irwin Rd, Wangara WA 6065, Australia | Rating: 5.0 (9 reviews) | Website: https://bwce-mining.com.au/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "created_at": "2026-12-08 04:48:27"
+    },
+    {
+      "id": 2971,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Perth Mining Consultants Pty Ltd | Engineering consultant | Phone: +61 488 918 310 | Address: 3 Morrison Way, Willetton WA 6155, Australia | Rating: 5.0 (1 reviews) | Website: http://www.pmcts.com.au/",
+      "created_at": "2026-12-08 04:48:08"
+    },
+    {
+      "id": 2970,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 79 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-08 04:47:59"
+    },
+    {
+      "id": 2969,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Mining & Engineering Consultancies in Perth, WA, Australia' (target 24 new leads)",
+      "created_at": "2026-12-08 04:47:02"
+    },
+    {
+      "id": 2968,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #27: 'Mining & Engineering Consultancies' in 'Perth, WA, Australia' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-08 04:47:02"
+    },
+    {
+      "id": 2967,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Nicky Oliver Hairdressing' at info@nickyoliver.com",
+      "created_at": "2026-12-08 04:47:02"
+    },
+    {
+      "id": 2966,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@nickyoliver.com",
+      "created_at": "2026-12-08 04:47:02"
+    },
+    {
+      "id": 2965,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Dalton Salon' at hello@daltonstreetsalon.com",
+      "created_at": "2026-12-08 04:47:02"
+    },
+    {
+      "id": 2964,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@daltonstreetsalon.com",
+      "created_at": "2026-12-08 04:47:02"
+    },
+    {
+      "id": 2963,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Melissa Timperley Hair Salon' at appointments@melissa-salons.com",
+      "created_at": "2026-12-08 04:47:01"
+    },
+    {
+      "id": 2962,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to appointments@melissa-salons.com",
+      "created_at": "2026-12-08 04:47:01"
+    },
+    {
+      "id": 2961,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
+      "created_at": "2026-12-08 04:46:55"
+    },
+    {
       "id": 2960,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -25322,562 +26184,16 @@
       "module": "AUDITOR",
       "message": "Auditing 'Static Sun Electric & Solar' (https://www.staticsunelectric.com/) & capturing screenshots...",
       "created_at": "2026-12-07 14:48:38"
-    },
-    {
-      "id": 2938,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'PGT Energy Solutions' at greg@pgtenergysolutions.com",
-      "created_at": "2026-12-07 14:48:07"
-    },
-    {
-      "id": 2937,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to greg@pgtenergysolutions.com",
-      "created_at": "2026-12-07 14:48:07"
-    },
-    {
-      "id": 2936,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'PGT Energy Solutions' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/pgt-energy-solutions-365.html",
-      "created_at": "2026-12-07 14:48:06"
-    },
-    {
-      "id": 2935,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'PGT Energy Solutions' -> Desktop: screenshots/lead_365_pgt_energy_solutions_desktop.png | Mobile: screenshots/lead_365_pgt_energy_solutions_mobile.png",
-      "created_at": "2026-12-07 14:48:01"
-    },
-    {
-      "id": 2934,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'PGT Energy Solutions' (https://pgtenergysolutions.com/) & capturing screenshots...",
-      "created_at": "2026-12-07 14:47:55"
-    },
-    {
-      "id": 2933,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Solar Topps' at connect@solartopps.com",
-      "created_at": "2026-12-07 14:47:36"
-    },
-    {
-      "id": 2932,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to connect@solartopps.com",
-      "created_at": "2026-12-07 14:47:36"
-    },
-    {
-      "id": 2931,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Solar Topps' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/solar-topps-364.html",
-      "created_at": "2026-12-07 14:47:35"
-    },
-    {
-      "id": 2930,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Solar Topps' -> Desktop: screenshots/lead_364_solar_topps_desktop.png | Mobile: screenshots/lead_364_solar_topps_mobile.png",
-      "created_at": "2026-12-07 14:47:31"
-    },
-    {
-      "id": 2929,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Solar Topps' (http://www.solartopps.com/) & capturing screenshots...",
-      "created_at": "2026-12-07 14:47:21"
-    },
-    {
-      "id": 2928,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Watt Masters' at service@wattmasters.com",
-      "created_at": "2026-12-07 14:46:47"
-    },
-    {
-      "id": 2927,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to service@wattmasters.com",
-      "created_at": "2026-12-07 14:46:47"
-    },
-    {
-      "id": 2926,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Watt Masters' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/watt-masters-363.html",
-      "created_at": "2026-12-07 14:46:46"
-    },
-    {
-      "id": 2925,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Watt Masters' -> Desktop: screenshots/lead_363_watt_masters_desktop.png | Mobile: screenshots/lead_363_watt_masters_mobile.png",
-      "created_at": "2026-12-07 14:46:46"
-    },
-    {
-      "id": 2924,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Watt Masters' (https://wattmasters.com/?utm_campaign=gmb) & capturing screenshots...",
-      "created_at": "2026-12-07 14:46:38"
-    },
-    {
-      "id": 2923,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Black Platinum Solar & Electric' at info@blackplatinumsolar.com",
-      "created_at": "2026-12-07 14:46:11"
-    },
-    {
-      "id": 2922,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@blackplatinumsolar.com",
-      "created_at": "2026-12-07 14:46:11"
-    },
-    {
-      "id": 2921,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Black Platinum Solar & Electric' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/black-platinum-solar-electric-362.html",
-      "created_at": "2026-12-07 14:46:10"
-    },
-    {
-      "id": 2920,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Black Platinum Solar & Electric' -> Desktop: screenshots/lead_362_black_platinum_solar_electric_desktop.png | Mobile: screenshots/lead_362_black_platinum_solar_electric_mobile.png",
-      "created_at": "2026-12-07 14:46:05"
-    },
-    {
-      "id": 2919,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Discovered website email for 'Black Platinum Solar & Electric': info@blackplatinumsolar.com",
-      "created_at": "2026-12-07 14:46:01"
-    },
-    {
-      "id": 2918,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Black Platinum Solar & Electric' (https://blackplatinumsolarelectric.com/?utm_source=gbp&utm_medium=organic) & capturing screenshots...",
-      "created_at": "2026-12-07 14:45:53"
-    },
-    {
-      "id": 2917,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Redline Electric & Solar' at team@iamredline.com",
-      "created_at": "2026-12-07 14:45:20"
-    },
-    {
-      "id": 2916,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to team@iamredline.com",
-      "created_at": "2026-12-07 14:45:20"
-    },
-    {
-      "id": 2915,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Redline Electric & Solar' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/redline-electric-solar-361.html",
-      "created_at": "2026-12-07 14:45:19"
-    },
-    {
-      "id": 2914,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Redline Electric & Solar' -> Desktop: screenshots/lead_361_redline_electric_solar_desktop.png | Mobile: screenshots/lead_361_redline_electric_solar_mobile.png",
-      "created_at": "2026-12-07 14:45:18"
-    },
-    {
-      "id": 2913,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Redline Electric & Solar' (https://iamredline.com/) & capturing screenshots...",
-      "created_at": "2026-12-07 14:45:11"
-    },
-    {
-      "id": 2912,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Solar & Electrical Contractors' in 'Phoenix, AZ, USA': Saved 9 new unique leads to database.",
-      "created_at": "2026-12-07 14:45:11"
-    },
-    {
-      "id": 2911,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 11 without IG).",
-      "created_at": "2026-12-07 14:45:11"
-    },
-    {
-      "id": 2910,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Harmon Solar' — no real client Instagram ID found.",
-      "created_at": "2026-12-07 14:45:11"
-    },
-    {
-      "id": 2909,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Star Light Electric LLC' — no real client Instagram ID found.",
-      "created_at": "2026-12-07 14:45:10"
-    },
-    {
-      "id": 2908,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Ignite Electric LLC' — no real client Instagram ID found.",
-      "created_at": "2026-12-07 14:45:03"
-    },
-    {
-      "id": 2907,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Envision Solar Inc' — no real client Instagram ID found.",
-      "created_at": "2026-12-07 14:45:02"
-    },
-    {
-      "id": 2906,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'SunAlpha LLC' — no real client Instagram ID found.",
-      "created_at": "2026-12-07 14:45:02"
-    },
-    {
-      "id": 2905,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Sunstate Energy LLC' — no real client Instagram ID found.",
-      "created_at": "2026-12-07 14:45:01"
-    },
-    {
-      "id": 2904,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'RP Energy Electrical Contractors' — no real client Instagram ID found.",
-      "created_at": "2026-12-07 14:45:00"
-    },
-    {
-      "id": 2903,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Ultra Energy' — no real client Instagram ID found.",
-      "created_at": "2026-12-07 14:45:00"
-    },
-    {
-      "id": 2902,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'SouthFace Solar & Electric' — no real client Instagram ID found.",
-      "created_at": "2026-12-07 14:44:59"
-    },
-    {
-      "id": 2901,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Southwest Electric' — no real client Instagram ID found.",
-      "created_at": "2026-12-07 14:44:58"
-    },
-    {
-      "id": 2900,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'SLIK Solar Cleaning Bird Proofing' — no real client Instagram ID found.",
-      "created_at": "2026-12-07 14:44:54"
-    },
-    {
-      "id": 2899,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 24 new real businesses.",
-      "created_at": "2026-12-07 14:44:54"
-    },
-    {
-      "id": 2898,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Argent Solar Electric | Solar energy company | Phone: (877) 959-3479 | Address: 671 N 137th Ave #105, Goodyear, AZ 85338 | Rating: 5.0 (78 reviews) | Website: https://www.argentsolar.com/",
-      "created_at": "2026-12-07 14:44:53"
-    },
-    {
-      "id": 2897,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Phoenix Solar Panel Systems LLC | Solar energy company | Phone: (602) 753-0560 | Address: 20 E Thomas Rd #2200, Phoenix, AZ 85012 | Rating: 4.5 (23 reviews) | Website: https://www.phoenixsolarpanelsystems.com/?utm_source=gbp",
-      "created_at": "2026-12-07 14:44:47"
-    },
-    {
-      "id": 2896,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Phoenix One Solar Solutions | Solar energy company | Phone: (602) 804-9382 | Address: N/A | Rating: 5.0 (39 reviews) | Website: https://phoenix1solarsolutions.com/",
-      "created_at": "2026-12-07 14:44:31"
-    },
-    {
-      "id": 2895,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Bright Home Energy | Solar energy company | Phone: (480) 656-9538 | Address: 4675 E Cotton Center Blvd #173, Phoenix, AZ 85040 | Rating: 4.8 (554 reviews) | Website: http://brighthomeenergy.com/",
-      "created_at": "2026-12-07 14:44:23"
-    },
-    {
-      "id": 2894,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Skyward Solar | Solar energy company | Phone: (888) 707-7547 | Address: 2 N Central Ave Suite 1800, Phoenix, AZ 85004 | Rating: 5.0 (17 reviews) | Website: http://www.skyward.solar/",
-      "created_at": "2026-12-07 14:44:13"
-    },
-    {
-      "id": 2893,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: American Solar & Roofing | Solar energy company | Phone: (480) 994-1440 | Address: 2850 S 36th St Ste A-12, Phoenix, AZ 85034 | Rating: 4.6 (435 reviews) | Website: https://www.americansolarandroofing.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
-      "created_at": "2026-12-07 14:44:03"
-    },
-    {
-      "id": 2892,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: Harmon Solar | Solar energy company | Phone: (800) 281-3189 | Address: 945 W Deer Valley Rd Ste 100, Phoenix, AZ 85027 | Rating: 4.3 (208 reviews) | Website: https://harmonsolar.com/",
-      "created_at": "2026-12-07 14:43:55"
-    },
-    {
-      "id": 2891,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Star Light Electric LLC | Electrician | Phone: (602) 545-6800 | Address: 1928 E Rosemonte Dr, Phoenix, AZ 85024 | Rating: 4.9 (236 reviews) | Website: https://starlightelectricaz.com/",
-      "created_at": "2026-12-07 14:43:48"
-    },
-    {
-      "id": 2890,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Our World Energy, LLC | Solar energy company | Phone: (623) 850-5700 | Address: 2501 W Phelps Rd, Phoenix, AZ 85023 | Rating: 4.4 (2232 reviews) | Website: https://www.ourworldenergy.com/",
-      "created_at": "2026-12-07 14:43:36"
-    },
-    {
-      "id": 2889,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Ignite Electric LLC | Electrician | Phone: (480) 725-7664 | Address: 7820 E Evans Rd, Scottsdale, AZ 85260 | Rating: 5.0 (1000 reviews) | Website: http://www.ignite-electric.com/",
-      "created_at": "2026-12-07 14:43:28"
-    },
-    {
-      "id": 2888,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Static Sun Electric & Solar | Electrician | Phone: (602) 739-7498 | Address: 19033 S Arizona Ave U1, Chandler, AZ 85286 | Rating: 5.0 (189 reviews) | Website: https://www.staticsunelectric.com/",
-      "created_at": "2026-12-07 14:43:22"
-    },
-    {
-      "id": 2887,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: PGT Energy Solutions | Solar energy company | Phone: (602) 363-7327 | Address: 2 N Central Ave, Phoenix, AZ 85004 | Rating: 4.7 (92 reviews) | Website: https://pgtenergysolutions.com/",
-      "created_at": "2026-12-07 14:43:14"
-    },
-    {
-      "id": 2886,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Envision Solar Inc | Solar energy company | Phone: (623) 877-1106 | Address: 2155 W Pinnacle Peak Rd Ste 101, Phoenix, AZ 85027 | Rating: 4.7 (909 reviews) | Website: http://www.envisionsolarinc.com/",
-      "created_at": "2026-12-07 14:43:06"
-    },
-    {
-      "id": 2885,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: SunAlpha LLC | Solar energy company | Phone: (602) 370-9656 | Address: 2432 W Peoria Ave Ste 1075, Phoenix, AZ 85029 | Rating: 5.0 (24 reviews) | Website: http://www.sunalphaaz.com/",
-      "created_at": "2026-12-07 14:43:00"
-    },
-    {
-      "id": 2884,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Solar Topps | Solar energy company | Phone: (480) 940-1201 | Address: 102 S 28th St, Phoenix, AZ 85034 | Rating: 4.6 (262 reviews) | Website: http://www.solartopps.com/",
-      "created_at": "2026-12-07 14:42:55"
-    },
-    {
-      "id": 2883,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Sunstate Energy LLC | Solar energy company | Phone: (602) 253-0225 | Address: 128 E Pioneer St, Phoenix, AZ 85040 | Rating: 5.0 (5 reviews) | Website: http://www.sunstateenergy.com/",
-      "created_at": "2026-12-07 14:42:46"
-    },
-    {
-      "id": 2882,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: RP Energy Electrical Contractors | Electrical installation service | Phone: (602) 380-2876 | Address: 2916 E Campo Bello Dr, Phoenix, AZ 85032 | Rating: 4.8 (22 reviews) | Website: https://rpenergy.co/contact-us",
-      "created_at": "2026-12-07 14:42:39"
-    },
-    {
-      "id": 2881,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Ultra Energy | Solar energy system service | Phone: N/A | Address: 5750 W Roosevelt St Ste 4, Phoenix, AZ 85043 | Rating: 4.9 (443 reviews) | Website: http://ultraenergysolutions.com/",
-      "created_at": "2026-12-07 14:42:32"
-    },
-    {
-      "id": 2880,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: SouthFace Solar & Electric | Solar energy company | Phone: (480) 526-5544 | Address: 2122 W Lone Cactus Dr #4, Phoenix, AZ 85027 | Rating: 4.6 (82 reviews) | Website: https://southfacesolar.com/?utm_campaign=gmb&utm_medium=organic&utm_source=gmblisting",
-      "created_at": "2026-12-07 14:42:25"
-    },
-    {
-      "id": 2879,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Southwest Electric | Solar energy system service | Phone: (623) 401-8340 | Address: 5750 W Roosevelt St Ste 4, Phoenix, AZ 85043 | Rating: 4.5 (304 reviews) | Website: http://www.sw-electricinc.com/",
-      "created_at": "2026-12-07 14:42:17"
-    },
-    {
-      "id": 2878,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Watt Masters | Solar energy system service | Phone: (602) 485-7901 | Address: 11036 N 23rd Ave #8, Phoenix, AZ 85029 | Rating: 5.0 (70 reviews) | Website: https://wattmasters.com/?utm_campaign=gmb",
-      "created_at": "2026-12-07 14:42:08"
-    },
-    {
-      "id": 2877,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Black Platinum Solar & Electric | Solar energy company | Phone: (623) 294-5447 | Address: 10651 N Cave Creek Rd C, Phoenix, AZ 85020 | Rating: 5.0 (119 reviews) | Website: https://blackplatinumsolarelectric.com/?utm_source=gbp&utm_medium=organic",
-      "created_at": "2026-12-07 14:42:01"
-    },
-    {
-      "id": 2876,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Redline Electric & Solar | Electrician | Phone: (480) 470-3058 | Address: 125 W Gemini Dr Ste E-19, Tempe, AZ 85283 | Rating: 4.9 (369 reviews) | Website: https://iamredline.com/",
-      "created_at": "2026-12-07 14:41:43"
-    },
-    {
-      "id": 2875,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: SLIK Solar Cleaning Bird Proofing | Solar panel maintenance service | Phone: (480) 462-7719 | Address: 2201 S 7th Ave unit 7, Phoenix, AZ 85007 | Rating: 5.0 (555 reviews) | Website: http://sliksolarcleaning.com/",
-      "created_at": "2026-12-07 14:41:35"
-    },
-    {
-      "id": 2874,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 81 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-07 14:41:28"
-    },
-    {
-      "id": 2873,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Solar & Electrical Contractors in Phoenix, AZ, USA' (target 24 new leads)",
-      "created_at": "2026-12-07 14:40:08"
-    },
-    {
-      "id": 2872,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #26: 'Solar & Electrical Contractors' in 'Phoenix, AZ, USA' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-07 14:40:08"
-    },
-    {
-      "id": 2871,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Canoe' at donations@oliverbonacini.com",
-      "created_at": "2026-12-07 14:40:08"
-    },
-    {
-      "id": 2870,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to donations@oliverbonacini.com",
-      "created_at": "2026-12-07 14:40:08"
-    },
-    {
-      "id": 2869,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Antler Kitchen & Bar' at info@antlerkitchenbar.com",
-      "created_at": "2026-12-07 14:40:08"
-    },
-    {
-      "id": 2868,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@antlerkitchenbar.com",
-      "created_at": "2026-12-07 14:40:08"
-    },
-    {
-      "id": 2867,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Lal Chand Cafe' at redmoonbakeryfdk@gmail.com",
-      "created_at": "2026-12-07 14:40:07"
-    },
-    {
-      "id": 2866,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to redmoonbakeryfdk@gmail.com",
-      "created_at": "2026-12-07 14:40:07"
-    },
-    {
-      "id": 2865,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-07 14:39:44"
-    },
-    {
-      "id": 2864,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Physiotherapy & Chiropractic Clinics' in 'Toronto, ON, Canada'. Dispatched 9 outreach messages. Daily emails: 25/60.",
-      "created_at": "2026-12-06 22:48:31"
-    },
-    {
-      "id": 2863,
-      "level": "INFO",
-      "module": "SALES_AGENT",
-      "message": "📩 New EMAIL reply from 'Rebalance Sports Medicine Physiotherapy & Chiropractic Downtown Toronto' | Detected Intent: AUTO_REPLY",
-      "created_at": "2026-12-06 22:48:31"
-    },
-    {
-      "id": 2862,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Ossington Chiropractic and Rehabilitation (OCR)' at info@ossingtonchiro.ca",
-      "created_at": "2026-12-06 22:48:19"
-    },
-    {
-      "id": 2861,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@ossingtonchiro.ca",
-      "created_at": "2026-12-06 22:48:19"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 26,
-    "current_city": "Phoenix, AZ, USA",
-    "current_category": "Solar & Electrical Contractors",
-    "total_cycles_completed": 26,
-    "last_run_at": "2026-12-07 14:50:54",
+    "rotation_index": 27,
+    "current_city": "Perth, WA, Australia",
+    "current_category": "Mining & Engineering Consultancies",
+    "total_cycles_completed": 27,
+    "last_run_at": "2026-12-08 04:57:11",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
