@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dante Restaurant — Craft Dining &amp; Kitchen in Ottawa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Bricolage Grotesque', sans-serif; color: #333333; background: #F4F1EA; }
+    .font-chakra { font-family: 'Chakra Petch', sans-serif; letter-spacing: -0.01em; }
+    /* TasteBud Signature Split-Pill CTA (.thm-btn) */
+    .tb-split-btn { display: inline-flex; align-items: center; gap: 6px; }
+    .tb-pill {
+      background: #BF9457; color: #ffffff; border-radius: 9999px; padding: 13px 26px;
+      font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
+      transition: all 500ms ease;
+    }
+    .tb-orb {
+      width: 46px; height: 46px; border-radius: 9999px; background: #BF9457; color: #ffffff;
+      display: inline-flex; align-items: center; justify-content: center; transition: all 500ms ease;
+    }
+    .tb-split-btn:hover .tb-pill, .tb-split-btn:hover .tb-orb { background: #000000; color: #ffffff; }
+    .tb-split-btn-dark:hover .tb-pill, .tb-split-btn-dark:hover .tb-orb { background: #ffffff; color: #000000; }
+    .tb-split-btn:hover .tb-orb { transform: rotate(45deg); }
+    .reveal { opacity: 0; transform: translateY(26px); transition: all 0.7s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- GOLD UTILITY TOPBAR -->
+  <div class="bg-[#BF9457] text-white text-xs">
+    <div class="max-w-7xl mx-auto px-5 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-5">
+        <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 7 Springfield Rd, Ottawa, ON K1M 1G2, Canada</span>
+        <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +1 613-842-7277</span>
+      </div>
+      <span class="font-medium">Freshly Crafted Every Day in Ottawa</span>
+    </div>
+  </div>
+
+  <!-- STICKY DIAGONAL BLACK / WHITE SPLIT HEADER -->
+  <header class="sticky top-0 z-40 bg-white shadow-sm">
+    <div class="flex items-center justify-between pr-4 sm:pr-10 h-20">
+      <a href="#" class="bg-black h-full pl-5 sm:pl-10 pr-10 sm:pr-14 flex items-center text-base sm:text-lg font-chakra" style="clip-path: polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%);">
+        <span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="#BF9457" stroke-width="1.5" fill="#000000"/><path d="M11 23h18M13 23a7 7 0 0 1 14 0M20 14v2M17 12h6" stroke="#BF9457" stroke-width="1.8" stroke-linecap="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Dante Restaurant</span></span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 font-chakra text-sm font-bold uppercase tracking-wider text-black">
+        <a href="#" class="text-[#BF9457] border-b-2 border-[#BF9457] pb-0.5">Home</a>
+        <a href="#about" class="hover:text-[#BF9457] transition">Story</a>
+        <a href="#menu" class="hover:text-[#BF9457] transition">Menu</a>
+        <a href="#reviews" class="hover:text-[#BF9457] transition">Reviews</a>
+      </nav>
+
+      <button onclick="openBookingModal('Table Reservation')" class="tb-split-btn">
+        <span class="tb-pill">Reserve Table</span>
+        <span class="tb-orb hidden sm:inline-flex"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- DARK CULINARY HERO -->
+  <section class="relative bg-black text-white min-h-[620px] flex items-center overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=85" alt="Dante Restaurant Signature Plate" class="absolute inset-0 w-full h-full object-cover opacity-50" />
+    <div class="absolute inset-0 bg-gradient-to-r from-black via-black/75 to-black/25"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-10 py-24 w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-[#BF9457]/40 font-chakra text-xs font-bold uppercase tracking-[0.2em] text-[#BF9457] mb-5">
+          Ottawa CULINARY FAVORITE
+        </span>
+
+        <h1 class="font-chakra text-4xl sm:text-6xl lg:text-[66px] font-bold leading-[1.08] uppercase">
+          Fresh Ingredients <span class="text-[#BF9457]">Perfectly Crafted</span> For You.
+        </h1>
+
+        <p class="mt-5 text-base text-[#cfcbc4] max-w-lg leading-relaxed">
+          Experience bold flavours, scratch-made plates, and effortless direct ordering &amp; table reservations at Dante Restaurant.
+        </p>
+
+        <div class="mt-9 flex flex-wrap items-center gap-6">
+          <button onclick="openBookingModal('Direct Order / Reservation')" class="tb-split-btn tb-split-btn-dark">
+            <span class="tb-pill">Order Direct</span>
+            <span class="tb-orb"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </button>
+          <div class="pl-6 border-l border-white/20">
+            <div class="font-chakra text-2xl font-bold text-[#BF9457]">4.7★</div>
+            <div class="text-xs text-white/75">256+ Positive Reviews</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 hidden lg:flex justify-end">
+        <div class="relative w-[360px] h-[360px] rounded-full overflow-hidden border-4 border-[#BF9457]/60 shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=85" alt="Chef Special" class="w-full h-full object-cover" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERLAPPING 3-COLUMN WHITE VALUE STRIP -->
+  <section class="relative z-20 max-w-6xl mx-auto px-5 -mt-12">
+    <div class="bg-white rounded-[12px] shadow-xl grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#F4F1EA]">
+      <div class="p-7 flex items-start gap-4">
+        <span class="w-12 h-12 rounded-full bg-[#F4F1EA] text-[#BF9457] flex items-center justify-center shrink-0"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+        <div><h3 class="font-chakra text-lg font-bold text-black">Instant Direct Service</h3><p class="text-xs text-[#666] mt-1">Order pickup or book tables directly with zero delivery app markups.</p></div>
+      </div>
+      <div class="p-7 flex items-start gap-4">
+        <span class="w-12 h-12 rounded-full bg-[#F4F1EA] text-[#BF9457] flex items-center justify-center shrink-0"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+        <div><h3 class="font-chakra text-lg font-bold text-black">Locally Sourced Quality</h3><p class="text-xs text-[#666] mt-1">Seasonal produce and fresh scratch recipes prepared daily in our kitchen.</p></div>
+      </div>
+      <div class="p-7 flex items-start gap-4">
+        <span class="w-12 h-12 rounded-full bg-[#F4F1EA] text-[#BF9457] flex items-center justify-center shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <div><h3 class="font-chakra text-lg font-bold text-black">Warm Hospitality</h3><p class="text-xs text-[#666] mt-1">Loved by 256+ guests across Ottawa for memorable visits.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT OUR COOKING -->
+  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-10 py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+    <div class="lg:col-span-5 relative">
+      <div class="border-l-4 border-[#BF9457] pl-4">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=85" alt="Kitchen at Dante Restaurant" class="w-full rounded-[10px] shadow-xl aspect-[4/3.6] object-cover" />
+      </div>
+      <div class="absolute -bottom-5 right-5 bg-black text-white px-5 py-4 rounded-[10px] border-2 border-[#BF9457] shadow-xl text-center">
+        <div class="font-chakra text-2xl font-bold text-[#BF9457]">4.7★</div>
+        <div class="text-[11px] uppercase tracking-wider">Top Rated</div>
+      </div>
+    </div>
+    <div class="lg:col-span-7">
+      <div class="font-chakra text-xs font-bold uppercase tracking-[0.2em] text-[#BF9457] mb-2">ABOUT OUR KITCHEN</div>
+      <h2 class="font-chakra text-3xl sm:text-5xl font-bold text-black uppercase leading-tight">
+        Flavor &amp; Service in <span class="text-[#BF9457]">Perfect Harmony</span>
+      </h2>
+      <p class="mt-5 text-base text-[#555555] leading-relaxed">
+        Every plate leaving Dante Restaurant reflects honest ingredients, vibrant flavours, and genuine pride in welcoming Ottawa neighbours and visitors alike.
+      </p>
+      <div class="mt-8">
+        <button onclick="openBookingModal('Table Reservation')" class="tb-split-btn">
+          <span class="tb-pill">Book Your Table</span>
+          <span class="tb-orb"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2-COLUMN SIGNATURE MENU DIVIDED BY VERTICAL GOLD HAIRLINE -->
+  <section id="menu" class="max-w-7xl mx-auto px-5 sm:px-10 pb-24 reveal">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <div class="font-chakra text-xs font-bold uppercase tracking-[0.2em] text-[#BF9457] mb-2">OUR MENU</div>
+      <h2 class="font-chakra text-3xl sm:text-5xl font-bold text-black uppercase">Select Your Favorite Flavor</h2>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 relative">
+      
+        <div onclick="openBookingModal('Order / Reserve: Char-Grilled Signature Ribeye')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
+          <div>
+            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Char-Grilled Signature Ribeye</h3>
+            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Prime dry-aged cut seared with rosemary butter &amp; blistered shallots.</p>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="font-chakra text-2xl font-bold text-black">$36</div>
+            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
+          </div>
+        </div>
+        
+        <div onclick="openBookingModal('Order / Reserve: Truffle Wild Mushroom Flatbread')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
+          <div>
+            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Truffle Wild Mushroom Flatbread</h3>
+            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Wood-fired crust topped with thyme, aged parmesan &amp; garlic oil.</p>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="font-chakra text-2xl font-bold text-black">$19</div>
+            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
+          </div>
+        </div>
+        
+        <div onclick="openBookingModal('Order / Reserve: Pan-Seared Herb Sea Bass')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
+          <div>
+            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Pan-Seared Herb Sea Bass</h3>
+            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Crisp skin fillet served over saffron puree &amp; charred greens.</p>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="font-chakra text-2xl font-bold text-black">$32</div>
+            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
+          </div>
+        </div>
+        
+        <div onclick="openBookingModal('Order / Reserve: Slow-Braised House Short Rib')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
+          <div>
+            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Slow-Braised House Short Rib</h3>
+            <p class="mt-1 text-sm text-[#666666] leading-relaxed">12-hour red reduction glaze with creamy whipped potatoes.</p>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="font-chakra text-2xl font-bold text-black">$34</div>
+            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
+          </div>
+        </div>
+        
+        <div onclick="openBookingModal('Order / Reserve: Artisan Burrata &amp; Heirloom Salad')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
+          <div>
+            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Artisan Burrata &amp; Heirloom Salad</h3>
+            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Creamy burrata, balsamic pearls, toasted pine nuts &amp; sourdough.</p>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="font-chakra text-2xl font-bold text-black">$17</div>
+            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
+          </div>
+        </div>
+        
+        <div onclick="openBookingModal('Order / Reserve: Warm Dark Chocolate Fondant')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
+          <div>
+            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Warm Dark Chocolate Fondant</h3>
+            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Molten center cake paired with vanilla bean gelato.</p>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="font-chakra text-2xl font-bold text-black">$12</div>
+            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
+          </div>
+        </div>
+        
+    </div>
+  </section>
+
+  <!-- GUEST REVIEW & DARK FOOTER -->
+  <section id="reviews" class="bg-black text-white py-20 reveal">
+    <div class="max-w-4xl mx-auto px-5 text-center">
+      <div class="mb-4"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+      <blockquote class="font-chakra text-2xl sm:text-3xl font-semibold leading-snug">“Had the pleasure of enjoying their new menu tonight. The restaurant is extremely cozy and elegant at the same time. Service was great but by far the meal was beyond what I expected. Super fresh ingredients every dish was well prepared and t”</blockquote>
+      <div class="mt-5 text-xs uppercase tracking-[0.2em] text-[#BF9457]">Verified Diner · Dante Restaurant (Ottawa)</div>
+    </div>
+  </section>
+
+  <footer class="bg-[#0B0B0B] text-white/70 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <div class="text-base font-chakra"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="#BF9457" stroke-width="1.5" fill="#000000"/><path d="M11 23h18M13 23a7 7 0 0 1 14 0M20 14v2M17 12h6" stroke="#BF9457" stroke-width="1.8" stroke-linecap="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Dante Restaurant</span></span></div>
+      <div class="text-xs">7 Springfield Rd, Ottawa, ON K1M 1G2, Canada · +1 613-842-7277</div>
+      <div class="text-xs">© 2026 Dante Restaurant. All Rights Reserved.</div>
+    </div>
+  </footer>
+  
+  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
+    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
+      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
+      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#BF9457;">Dante Restaurant</div>
+      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Reserve a Table or Order Direct</h3>
+      <p class="text-xs text-slate-500 mb-6">Direct reservations &amp; pickup orders go straight to Dante Restaurant.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
+        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#BF9457;color:#ffffff;">
+          Confirm Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
+  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
+    <div class="leading-snug min-w-0">
+      <div class="font-semibold text-white truncate">Preview for Dante Restaurant</div>
+      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
+    </div>
+    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20Dante%20Restaurant%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
+      Launch Site
+    </a>
+    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
+  </div>
+
+  <script>
+    function openBookingModal(serviceName) {
+      const m = document.getElementById('booking-modal');
+      const inp = document.getElementById('modal-service-input');
+      if (inp && serviceName) inp.value = serviceName;
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeBookingModal() {
+      const m = document.getElementById('booking-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    function submitPreviewForm(e) {
+      e.preventDefault();
+      closeBookingModal();
+      const t = document.createElement('div');
+      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
+      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on Dante Restaurant\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 5500);
+    }
+    // Smooth Scroll-Reveal Observer
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          revObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
+  </script>
+
+</body>
+</html>

@@ -2,20 +2,20 @@
   "stats": {
     "date": "2026-12-08",
     "current_dow": 2,
-    "total_leads": 365,
-    "today_leads": 4,
-    "high_priority": 120,
+    "total_leads": 374,
+    "today_leads": 13,
+    "high_priority": 122,
     "hot_leads": 1,
-    "emails_today": 9,
+    "emails_today": 23,
     "daily_email_limit": 60,
-    "whatsapps_today": 1,
+    "whatsapps_today": 2,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 7,
     "leads_dow": {
       "0": 63,
       "1": 53,
-      "2": 72,
+      "2": 81,
       "3": 49,
       "4": 25,
       "5": 45,
@@ -24,28 +24,28 @@
     "outreach_dow": {
       "0": 99,
       "1": 63,
-      "2": 52,
+      "2": 67,
       "3": 54,
       "4": 43,
       "5": 72,
       "6": 96
     },
-    "lead_growth": "+35.8%",
-    "outreach_growth": "-17.5%",
+    "lead_growth": "+52.8%",
+    "outreach_growth": "+6.3%",
     "filter_counts": {
-      "all": 365,
-      "high_priority": 120,
+      "all": 374,
+      "high_priority": 122,
       "hot": 1,
-      "email_sent": 214,
-      "wa_sent": 98,
-      "high_score": 154
+      "email_sent": 222,
+      "wa_sent": 99,
+      "high_score": 161
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Perth, WA, Australia",
-      "category": "Mining & Engineering Consultancies",
+      "location": "Ottawa, ON, Canada",
+      "category": "Fine Dining & Restaurants",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -355,6 +355,322 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 382,
+      "business_name": "Arlo Wine & Restaurant",
+      "category": "Fine dining restaurant",
+      "location": "Ottawa, ON, Canada",
+      "phone": "+1 613-421-1424",
+      "email": "info@restaurantarlo.com",
+      "website": "http://www.restaurantarlo.com/",
+      "place_url": "https://www.google.com/maps/place/Arlo+Wine+%26+Restaurant/data=!4m7!3m6!1s0x4cce0579067d5d07:0x849c8ed5c61e8a0c!8m2!3d45.4155508!4d-75.6953362!16s%2Fg%2F11jdnd7x9v!19sChIJB119BnkFzkwRDIoextWOnIQ",
+      "address": "340 Somerset St W, Ottawa, ON K2P 0J9, Canada",
+      "rating": 4.7,
+      "reviews_count": 634,
+      "reviews_snippet": "We came here for my birthday as I always wanted to eat here, I’m a blessed man that someone cares enough to bring me to a place like this. The food was excellent, we had an entree of olives with Terine, I enjoy a mocktail and my partner had",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 1088, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Home - Arlo Wine Bar Ottawa\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/arlo-wine-restaurant-382.html\", \"instagram_url\": \"https://www.instagram.com/arlo.ottawa/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_382_arlo_wine_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_382_arlo_wine_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_382_arlo_wine_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.restaurantarlo.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Arlo Wine & Restaurant",
+      "draft_email_body": "Hi Arlo Wine & Restaurant team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Ottawa, ON, Canada, so I checked out restaurantarlo.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Arlo Wine & Restaurant:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/arlo-wine-restaurant-382.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Arlo Wine & Restaurant team! Saw your 4.7★ reviews in Ottawa, ON, Canada and noticed a quick mobile conversion gap on restaurantarlo.com. I put together a free modernized website preview for Arlo Wine & Restaurant — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/arlo-wine-restaurant-382.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-08 20:05:03",
+      "updated_at": "2026-12-08 20:10:11",
+      "screenshot_desktop": "/screenshots/lead_382_arlo_wine_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_382_arlo_wine_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/arlo.ottawa/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/arlo-wine-restaurant-382.html",
+      "draft_dm_msg": "Hey Arlo Wine & Restaurant! Saw your 4.7★ reviews in Ottawa, ON, Canada and whipped up a free modern mobile redesign preview for restaurantarlo.com: 👉 https://ebadali007.github.io/lead-hunter/demos/arlo-wine-restaurant-382.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 1088,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Home - Arlo Wine Bar Ottawa"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/arlo-wine-restaurant-382.html",
+        "instagram_url": "https://www.instagram.com/arlo.ottawa/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_382_arlo_wine_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_382_arlo_wine_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_382_arlo_wine_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.restaurantarlo.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 381,
+      "business_name": "Restaurant e18hteen",
+      "category": "Fine dining restaurant",
+      "location": "Ottawa, ON, Canada",
+      "phone": "+1 613-244-1188",
+      "email": "events@restaurant18.com",
+      "website": "http://www.restaurant18.com/",
+      "place_url": "https://www.google.com/maps/place/Restaurant+e18hteen/data=!4m7!3m6!1s0x4cce04fdfacece6f:0x3b85c97e62d5974d!8m2!3d45.4274398!4d-75.6941164!16s%2Fm%2F05bplp8!19sChIJb87O-v0EzkwRTZfVYn7JhTs",
+      "address": "18 York St, Ottawa, ON K1N 5T5, Canada",
+      "rating": 4.5,
+      "reviews_count": 800,
+      "reviews_snippet": "Good, but expensive for what it is.\n\nWe received table bread and an amuse-bouche. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 319, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Restaurant 18 | Steak And Seafood | Ottawa\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/restaurant-e18hteen-381.html\", \"instagram_url\": \"https://www.instagram.com/restaurante18hteen/\", \"facebook_url\": \"https://www.facebook.com/restaurante18hteen\", \"contact_form_url\": \"https://www.restaurant18.com/contact\", \"screenshot_url\": \"/screenshots/lead_381_restaurant_e18hteen_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_381_restaurant_e18hteen_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_381_restaurant_e18hteen_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.restaurant18.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Restaurant e18hteen",
+      "draft_email_body": "Hi Restaurant e18hteen team (quick note for the owner),\n\nLoved seeing your 4.5★ reviews in Ottawa, ON, Canada, so I checked out restaurant18.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Restaurant e18hteen:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/restaurant-e18hteen-381.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Restaurant e18hteen team! Saw your 4.5★ reviews in Ottawa, ON, Canada and noticed a quick mobile conversion gap on restaurant18.com. I put together a free modernized website preview for Restaurant e18hteen — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/restaurant-e18hteen-381.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-08 20:05:03",
+      "updated_at": "2026-12-08 20:09:24",
+      "screenshot_desktop": "/screenshots/lead_381_restaurant_e18hteen_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_381_restaurant_e18hteen_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/restaurante18hteen/",
+      "facebook_url": "https://www.facebook.com/restaurante18hteen",
+      "contact_form_url": "https://www.restaurant18.com/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/restaurant-e18hteen-381.html",
+      "draft_dm_msg": "Hey Restaurant e18hteen! Saw your 4.5★ reviews in Ottawa, ON, Canada and whipped up a free modern mobile redesign preview for restaurant18.com: 👉 https://ebadali007.github.io/lead-hunter/demos/restaurant-e18hteen-381.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 319,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Restaurant 18 | Steak And Seafood | Ottawa"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/restaurant-e18hteen-381.html",
+        "instagram_url": "https://www.instagram.com/restaurante18hteen/",
+        "facebook_url": "https://www.facebook.com/restaurante18hteen",
+        "contact_form_url": "https://www.restaurant18.com/contact",
+        "screenshot_url": "/screenshots/lead_381_restaurant_e18hteen_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_381_restaurant_e18hteen_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_381_restaurant_e18hteen_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.restaurant18.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 380,
+      "business_name": "Stofa Restaurant",
+      "category": "Fine dining restaurant",
+      "location": "Ottawa, ON, Canada",
+      "phone": "+1 613-722-6555",
+      "email": "info@stofarestaurant.com",
+      "website": "http://www.stofarestaurant.com/",
+      "place_url": "https://www.google.com/maps/place/Stofa+Restaurant/data=!4m7!3m6!1s0x4cce0419eb595451:0xfbe5ade0d2fd3fbd!8m2!3d45.3979972!4d-75.7392611!16s%2Fg%2F11fy7c86_c!19sChIJUVRZ6xkEzkwRvT_90uCt5fs",
+      "address": "1356 Wellington St. W, Ottawa, ON K1Y 3C3, Canada",
+      "rating": 4.8,
+      "reviews_count": 462,
+      "reviews_snippet": "Simply an amazing experience.  Our server Disco was extremely confident and comfortable. Thye made the experience relaxed and very enjoyable. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 588, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Stofa Restaurant\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/stofa-restaurant-380.html\", \"instagram_url\": \"https://www.instagram.com/stofarestaurant/\", \"facebook_url\": \"https://www.facebook.com/stofarestaurant\", \"contact_form_url\": \"http://www.stofarestaurant.com/contact/\", \"screenshot_url\": \"/screenshots/lead_380_stofa_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_380_stofa_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_380_stofa_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.stofarestaurant.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Stofa Restaurant",
+      "draft_email_body": "Hi Stofa Restaurant team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Ottawa, ON, Canada, so I checked out stofarestaurant.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Stofa Restaurant:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/stofa-restaurant-380.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Stofa Restaurant team! Saw your 4.8★ reviews in Ottawa, ON, Canada and noticed a quick mobile conversion gap on stofarestaurant.com. I put together a free modernized website preview for Stofa Restaurant — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/stofa-restaurant-380.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-08 20:05:03",
+      "updated_at": "2026-12-08 20:08:50",
+      "screenshot_desktop": "/screenshots/lead_380_stofa_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_380_stofa_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/stofarestaurant/",
+      "facebook_url": "https://www.facebook.com/stofarestaurant",
+      "contact_form_url": "http://www.stofarestaurant.com/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/stofa-restaurant-380.html",
+      "draft_dm_msg": "Hey Stofa Restaurant! Saw your 4.8★ reviews in Ottawa, ON, Canada and whipped up a free modern mobile redesign preview for stofarestaurant.com: 👉 https://ebadali007.github.io/lead-hunter/demos/stofa-restaurant-380.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 588,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Stofa Restaurant"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/stofa-restaurant-380.html",
+        "instagram_url": "https://www.instagram.com/stofarestaurant/",
+        "facebook_url": "https://www.facebook.com/stofarestaurant",
+        "contact_form_url": "http://www.stofarestaurant.com/contact/",
+        "screenshot_url": "/screenshots/lead_380_stofa_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_380_stofa_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_380_stofa_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.stofarestaurant.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 374,
+      "business_name": "Perch Restaurant",
+      "category": "Fine dining restaurant",
+      "location": "Ottawa, ON, Canada",
+      "phone": "+1 613-515-0535",
+      "email": "",
+      "website": "http://www.perchottawa.ca/",
+      "place_url": "https://www.google.com/maps/place/Perch+Restaurant/data=!4m7!3m6!1s0x4cce051f571e9fc1:0x75af798621a193ae!8m2!3d45.4035393!4d-75.7114645!16s%2Fg%2F11rd2dc3j2!19sChIJwZ8eVx8FzkwRrpOhIYZ5r3U",
+      "address": "300 Preston St, Ottawa, ON K1R 7R6, Canada",
+      "rating": 4.8,
+      "reviews_count": 313,
+      "reviews_snippet": "Perch made my birthday unforgettable. We sat right beside the kitchen, and as a home cook, that was a gift in itself. Each course surprised me. I’d watch the chefs finish a dish, catch the aroma as it landed, and then still be amazed by the",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 293, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Perch | Fine Dining Restaurant in Ottawa with Seasonal Menus\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/perch-restaurant-374.html\", \"instagram_url\": \"https://www.instagram.com/perchottawa/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_374_perch_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_374_perch_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_374_perch_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.perchottawa.ca/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Perch Restaurant",
+      "draft_email_body": "Hi Perch Restaurant team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Ottawa, ON, Canada, so I checked out perchottawa.ca on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Perch Restaurant:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/perch-restaurant-374.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Perch Restaurant team! Saw your 4.8★ reviews in Ottawa, ON, Canada and noticed a quick mobile conversion gap on perchottawa.ca. I put together a free modernized website preview for Perch Restaurant — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/perch-restaurant-374.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-08 20:05:03",
+      "updated_at": "2026-12-08 20:05:11",
+      "screenshot_desktop": "/screenshots/lead_374_perch_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_374_perch_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/perchottawa/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/perch-restaurant-374.html",
+      "draft_dm_msg": "Hey Perch Restaurant! Saw your 4.8★ reviews in Ottawa, ON, Canada and whipped up a free modern mobile redesign preview for perchottawa.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/perch-restaurant-374.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 293,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Perch | Fine Dining Restaurant in Ottawa with Seasonal Menus"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/perch-restaurant-374.html",
+        "instagram_url": "https://www.instagram.com/perchottawa/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_374_perch_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_374_perch_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_374_perch_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.perchottawa.ca/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -9581,6 +9897,390 @@
       }
     },
     {
+      "id": 379,
+      "business_name": "Signatures Restaurant",
+      "category": "Fine dining restaurant",
+      "location": "Ottawa, ON, Canada",
+      "phone": "+1 613-236-2499",
+      "email": "signatures@cordonbleu.edu",
+      "website": "https://www.signaturesrestaurant.com/home/en",
+      "place_url": "https://www.google.com/maps/place/Signatures+Restaurant/data=!4m7!3m6!1s0x4cce050e1e8181fd:0xa7691c2b7e844275!8m2!3d45.4290116!4d-75.6746837!16s%2Fm%2F05bpnbn!19sChIJ_YGBHg4FzkwRdUKEfiscaac",
+      "address": "453 Laurier Ave E, Ottawa, ON K1N 6R4, Canada",
+      "rating": 4.7,
+      "reviews_count": 172,
+      "reviews_snippet": "An exceptional dining experience at Signatures Restaurant. The October 2026 autumn-themed five-course menu was beautifully crafted, showcasing seasonal ingredients with creativity and elegance. Every course was thoughtfully prepared, but …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 707, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Signatures Restaurant | Le Cordon Bleu Ottawa\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/signatures-restaurant-379.html\", \"instagram_url\": \"https://www.instagram.com/signaturesrestaurant/\", \"facebook_url\": \"https://www.facebook.com/SignaturesOttawa\", \"contact_form_url\": \"https://www.signaturesrestaurant.com/contact/en\", \"screenshot_url\": \"/screenshots/lead_379_signatures_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_379_signatures_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_379_signatures_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.signaturesrestaurant.com/home/en) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Signatures Restaurant",
+      "draft_email_body": "Hi Signatures Restaurant team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Ottawa, ON, Canada, so I checked out signaturesrestaurant.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Signatures Restaurant:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/signatures-restaurant-379.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Signatures Restaurant team! Saw your 4.7★ reviews in Ottawa, ON, Canada and noticed a quick mobile conversion gap on signaturesrestaurant.com. I put together a free modernized website preview for Signatures Restaurant — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/signatures-restaurant-379.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-08 20:05:03",
+      "updated_at": "2026-12-08 20:08:05",
+      "screenshot_desktop": "/screenshots/lead_379_signatures_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_379_signatures_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/signaturesrestaurant/",
+      "facebook_url": "https://www.facebook.com/SignaturesOttawa",
+      "contact_form_url": "https://www.signaturesrestaurant.com/contact/en",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/signatures-restaurant-379.html",
+      "draft_dm_msg": "Hey Signatures Restaurant! Saw your 4.7★ reviews in Ottawa, ON, Canada and whipped up a free modern mobile redesign preview for signaturesrestaurant.com: 👉 https://ebadali007.github.io/lead-hunter/demos/signatures-restaurant-379.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 707,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Signatures Restaurant | Le Cordon Bleu Ottawa"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/signatures-restaurant-379.html",
+        "instagram_url": "https://www.instagram.com/signaturesrestaurant/",
+        "facebook_url": "https://www.facebook.com/SignaturesOttawa",
+        "contact_form_url": "https://www.signaturesrestaurant.com/contact/en",
+        "screenshot_url": "/screenshots/lead_379_signatures_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_379_signatures_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_379_signatures_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.signaturesrestaurant.com/home/en) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 378,
+      "business_name": "Dante Restaurant",
+      "category": "Fine dining restaurant",
+      "location": "Ottawa, ON, Canada",
+      "phone": "+1 613-842-7277",
+      "email": "ciao@danterestaurant.ca",
+      "website": "https://www.danterestaurant.ca/",
+      "place_url": "https://www.google.com/maps/place/Dante+Restaurant/data=!4m7!3m6!1s0x4cce05b504a03ca5:0x5fd3ea5329e29e85!8m2!3d45.4402409!4d-75.6761869!16s%2Fg%2F11w9qjss_s!19sChIJpTygBLUFzkwRhZ7iKVPq018",
+      "address": "7 Springfield Rd, Ottawa, ON K1M 1G2, Canada",
+      "rating": 4.7,
+      "reviews_count": 256,
+      "reviews_snippet": "Had the pleasure of enjoying their new menu tonight. The restaurant is extremely cozy and elegant at the same time. Service was great but by far the meal was beyond what I expected. Super fresh ingredients every dish was well prepared and t",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 112, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Dante Restaurant - Cucina Italiana | cucina italiana | 7 Springfield Road, Ottawa, ON, Canada\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/dante-restaurant-378.html\", \"instagram_url\": \"https://www.instagram.com/dante_restaurantottawa/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://www.danterestaurant.ca/contact\", \"screenshot_url\": \"/screenshots/lead_378_dante_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_378_dante_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_378_dante_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.danterestaurant.ca/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Dante Restaurant",
+      "draft_email_body": "Hi Dante Restaurant team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Ottawa, ON, Canada, so I checked out danterestaurant.ca on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Dante Restaurant:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/dante-restaurant-378.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Dante Restaurant team! Saw your 4.7★ reviews in Ottawa, ON, Canada and noticed a quick mobile conversion gap on danterestaurant.ca. I put together a free modernized website preview for Dante Restaurant — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/dante-restaurant-378.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-08 20:05:03",
+      "updated_at": "2026-12-08 20:07:23",
+      "screenshot_desktop": "/screenshots/lead_378_dante_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_378_dante_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/dante_restaurantottawa/",
+      "facebook_url": "",
+      "contact_form_url": "https://www.danterestaurant.ca/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/dante-restaurant-378.html",
+      "draft_dm_msg": "Hey Dante Restaurant! Saw your 4.7★ reviews in Ottawa, ON, Canada and whipped up a free modern mobile redesign preview for danterestaurant.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/dante-restaurant-378.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 112,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Dante Restaurant - Cucina Italiana | cucina italiana | 7 Springfield Road, Ottawa, ON, Canada"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/dante-restaurant-378.html",
+        "instagram_url": "https://www.instagram.com/dante_restaurantottawa/",
+        "facebook_url": "",
+        "contact_form_url": "https://www.danterestaurant.ca/contact",
+        "screenshot_url": "/screenshots/lead_378_dante_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_378_dante_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_378_dante_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.danterestaurant.ca/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 377,
+      "business_name": "Marrow Dinner Club",
+      "category": "Fine dining restaurant",
+      "location": "Ottawa, ON, Canada",
+      "phone": "",
+      "email": "filler@godaddy.com",
+      "website": "https://marrowdinnerclub.ca/",
+      "place_url": "https://www.google.com/maps/place/Marrow+Dinner+Club/data=!4m7!3m6!1s0x4cce11aa1019a405:0xa7eff614031451a8!8m2!3d45.4841745!4d-75.5198787!16s%2Fg%2F11yl8mhwtp!19sChIJBaQZEKoRzkwRqFEUAxT276c",
+      "address": "845 Champlain St, Ottawa, ON K1C 1K3, Canada",
+      "rating": 4.9,
+      "reviews_count": 176,
+      "reviews_snippet": "Marrow is much more than just great food. It’s an experience. One where you appreciate the art behind it. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 213, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"MARROW DINNER CLUB\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/marrow-dinner-club-377.html\", \"instagram_url\": \"https://www.instagram.com/marrow_dinner_club/\", \"facebook_url\": \"https://www.facebook.com/marrowdinnerclub\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_377_marrow_dinner_club_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_377_marrow_dinner_club_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_377_marrow_dinner_club_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://marrowdinnerclub.ca/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Marrow Dinner Club",
+      "draft_email_body": "Hi Marrow Dinner Club team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Ottawa, ON, Canada, so I checked out marrowdinnerclub.ca on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Marrow Dinner Club:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/marrow-dinner-club-377.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Marrow Dinner Club team! Saw your 4.9★ reviews in Ottawa, ON, Canada and noticed a quick mobile conversion gap on marrowdinnerclub.ca. I put together a free modernized website preview for Marrow Dinner Club — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/marrow-dinner-club-377.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-08 20:05:03",
+      "updated_at": "2026-12-08 20:06:50",
+      "screenshot_desktop": "/screenshots/lead_377_marrow_dinner_club_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_377_marrow_dinner_club_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/marrow_dinner_club/",
+      "facebook_url": "https://www.facebook.com/marrowdinnerclub",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/marrow-dinner-club-377.html",
+      "draft_dm_msg": "Hey Marrow Dinner Club! Saw your 4.9★ reviews in Ottawa, ON, Canada and whipped up a free modern mobile redesign preview for marrowdinnerclub.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/marrow-dinner-club-377.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 213,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "MARROW DINNER CLUB"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/marrow-dinner-club-377.html",
+        "instagram_url": "https://www.instagram.com/marrow_dinner_club/",
+        "facebook_url": "https://www.facebook.com/marrowdinnerclub",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_377_marrow_dinner_club_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_377_marrow_dinner_club_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_377_marrow_dinner_club_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://marrowdinnerclub.ca/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 376,
+      "business_name": "Riviera Ottawa",
+      "category": "Restaurant",
+      "location": "Ottawa, ON, Canada",
+      "phone": "+1 613-233-6262",
+      "email": "info@dineriviera.com",
+      "website": "https://dineriviera.com/",
+      "place_url": "https://www.google.com/maps/place/Riviera+Ottawa/data=!4m7!3m6!1s0x4cce04ffe8c6e7a9:0x282461f11c29d027!8m2!3d45.4231733!4d-75.6963932!16s%2Fg%2F11c0xsc0gj!19sChIJqefG6P8EzkwRJ9ApHPFhJCg",
+      "address": "62 Sparks St., Ottawa, ON K1P 5A5, Canada",
+      "rating": 4.6,
+      "reviews_count": 1760,
+      "reviews_snippet": "Solid food and great service, but check the weather if you don't book ahead!\nWe visited Riviera last night as a walk-in party of four. Because the indoor dining area was completely full, we had to be seated outside. Unfortunately, it …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 598, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Riviera Ottawa |\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/riviera-ottawa-376.html\", \"instagram_url\": \"https://www.instagram.com/dineriviera/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://dineriviera.com/contact/\", \"screenshot_url\": \"/screenshots/lead_376_riviera_ottawa_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_376_riviera_ottawa_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_376_riviera_ottawa_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://dineriviera.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Riviera Ottawa",
+      "draft_email_body": "Hi Riviera Ottawa team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Ottawa, ON, Canada, so I checked out dineriviera.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Riviera Ottawa:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/riviera-ottawa-376.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Riviera Ottawa team! Saw your 4.6★ reviews in Ottawa, ON, Canada and noticed a quick mobile conversion gap on dineriviera.com. I put together a free modernized website preview for Riviera Ottawa — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/riviera-ottawa-376.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-08 20:05:03",
+      "updated_at": "2026-12-08 20:06:20",
+      "screenshot_desktop": "/screenshots/lead_376_riviera_ottawa_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_376_riviera_ottawa_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/dineriviera/",
+      "facebook_url": "",
+      "contact_form_url": "https://dineriviera.com/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/riviera-ottawa-376.html",
+      "draft_dm_msg": "Hey Riviera Ottawa! Saw your 4.6★ reviews in Ottawa, ON, Canada and whipped up a free modern mobile redesign preview for dineriviera.com: 👉 https://ebadali007.github.io/lead-hunter/demos/riviera-ottawa-376.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 598,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Riviera Ottawa |"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/riviera-ottawa-376.html",
+        "instagram_url": "https://www.instagram.com/dineriviera/",
+        "facebook_url": "",
+        "contact_form_url": "https://dineriviera.com/contact/",
+        "screenshot_url": "/screenshots/lead_376_riviera_ottawa_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_376_riviera_ottawa_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_376_riviera_ottawa_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://dineriviera.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 375,
+      "business_name": "Aiana Restaurant",
+      "category": "Canadian restaurant",
+      "location": "Ottawa, ON, Canada",
+      "phone": "+1 613-680-8100",
+      "email": "reservations@aiana.ca",
+      "website": "https://aiana.ca/",
+      "place_url": "https://www.google.com/maps/place/Aiana+Restaurant/data=!4m7!3m6!1s0x4cce05de55e3527f:0x9227e770e52eb947!8m2!3d45.4211429!4d-75.6988665!16s%2Fg%2F11j_q18r01!19sChIJf1LjVd4FzkwRR7ku5XDnJ5I",
+      "address": "50 O'Connor St, Ottawa, ON K1P 6L2, Canada",
+      "rating": 4.6,
+      "reviews_count": 540,
+      "reviews_snippet": "Me and my family just came at this beautiful restaurant and it was so lovely. We had Oliver as our server and he was outstanding and gave us great recommendations! He even gave  a free cook book as I go off into my first year of university.",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 126, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Canadian Terroir, Multicultural Soul | Aiana Restaurant Ottawa\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/aiana-restaurant-375.html\", \"instagram_url\": \"https://www.instagram.com/dineaiana/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://aiana.ca/contact-us/\", \"screenshot_url\": \"/screenshots/lead_375_aiana_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_375_aiana_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_375_aiana_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://aiana.ca/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Aiana Restaurant",
+      "draft_email_body": "Hi Aiana Restaurant team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Ottawa, ON, Canada, so I checked out aiana.ca on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Aiana Restaurant:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/aiana-restaurant-375.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Aiana Restaurant team! Saw your 4.6★ reviews in Ottawa, ON, Canada and noticed a quick mobile conversion gap on aiana.ca. I put together a free modernized website preview for Aiana Restaurant — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/aiana-restaurant-375.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-08 20:05:03",
+      "updated_at": "2026-12-08 20:05:53",
+      "screenshot_desktop": "/screenshots/lead_375_aiana_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_375_aiana_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/dineaiana/",
+      "facebook_url": "",
+      "contact_form_url": "https://aiana.ca/contact-us/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/aiana-restaurant-375.html",
+      "draft_dm_msg": "Hey Aiana Restaurant! Saw your 4.6★ reviews in Ottawa, ON, Canada and whipped up a free modern mobile redesign preview for aiana.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/aiana-restaurant-375.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 126,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Canadian Terroir, Multicultural Soul | Aiana Restaurant Ottawa"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/aiana-restaurant-375.html",
+        "instagram_url": "https://www.instagram.com/dineaiana/",
+        "facebook_url": "",
+        "contact_form_url": "https://aiana.ca/contact-us/",
+        "screenshot_url": "/screenshots/lead_375_aiana_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_375_aiana_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_375_aiana_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://aiana.ca/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
       "id": 370,
       "business_name": "Mintrex",
       "category": "Mining consultant",
@@ -16583,7 +17283,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:43:09",
-      "updated_at": "2026-12-06 12:52:16",
+      "updated_at": "2026-12-08 20:00:29",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -16650,7 +17350,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:57",
-      "updated_at": "2026-12-06 12:52:14",
+      "updated_at": "2026-12-08 20:00:28",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -25372,7 +26072,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:33",
-      "updated_at": "2026-12-06 12:52:12",
+      "updated_at": "2026-12-08 20:00:27",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -25486,6 +26186,615 @@
   ],
   "logs": [
     {
+      "id": 3125,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Fine Dining & Restaurants' in 'Ottawa, ON, Canada'. Dispatched 9 outreach messages. Daily emails: 21/60.",
+      "created_at": "2026-12-08 20:11:04"
+    },
+    {
+      "id": 3124,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Arlo Wine & Restaurant' at info@restaurantarlo.com",
+      "created_at": "2026-12-08 20:10:11"
+    },
+    {
+      "id": 3123,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@restaurantarlo.com",
+      "created_at": "2026-12-08 20:10:11"
+    },
+    {
+      "id": 3122,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Arlo Wine & Restaurant' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/arlo-wine-restaurant-382.html",
+      "created_at": "2026-12-08 20:10:10"
+    },
+    {
+      "id": 3121,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Arlo Wine & Restaurant' -> Desktop: screenshots/lead_382_arlo_wine_restaurant_desktop.png | Mobile: screenshots/lead_382_arlo_wine_restaurant_mobile.png",
+      "created_at": "2026-12-08 20:10:04"
+    },
+    {
+      "id": 3120,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Arlo Wine & Restaurant' (http://www.restaurantarlo.com/) & capturing screenshots...",
+      "created_at": "2026-12-08 20:09:55"
+    },
+    {
+      "id": 3119,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Restaurant e18hteen' at events@restaurant18.com",
+      "created_at": "2026-12-08 20:09:24"
+    },
+    {
+      "id": 3118,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to events@restaurant18.com",
+      "created_at": "2026-12-08 20:09:24"
+    },
+    {
+      "id": 3117,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Restaurant e18hteen' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/restaurant-e18hteen-381.html",
+      "created_at": "2026-12-08 20:09:22"
+    },
+    {
+      "id": 3116,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Restaurant e18hteen' -> Desktop: screenshots/lead_381_restaurant_e18hteen_desktop.png | Mobile: screenshots/lead_381_restaurant_e18hteen_mobile.png",
+      "created_at": "2026-12-08 20:09:22"
+    },
+    {
+      "id": 3115,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Restaurant e18hteen' (http://www.restaurant18.com/) & capturing screenshots...",
+      "created_at": "2026-12-08 20:09:16"
+    },
+    {
+      "id": 3114,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Stofa Restaurant' at info@stofarestaurant.com",
+      "created_at": "2026-12-08 20:08:50"
+    },
+    {
+      "id": 3113,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@stofarestaurant.com",
+      "created_at": "2026-12-08 20:08:50"
+    },
+    {
+      "id": 3112,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Stofa Restaurant' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/stofa-restaurant-380.html",
+      "created_at": "2026-12-08 20:08:49"
+    },
+    {
+      "id": 3111,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Stofa Restaurant' -> Desktop: screenshots/lead_380_stofa_restaurant_desktop.png | Mobile: screenshots/lead_380_stofa_restaurant_mobile.png",
+      "created_at": "2026-12-08 20:08:47"
+    },
+    {
+      "id": 3110,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Stofa Restaurant' (http://www.stofarestaurant.com/) & capturing screenshots...",
+      "created_at": "2026-12-08 20:08:40"
+    },
+    {
+      "id": 3109,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Signatures Restaurant' at signatures@cordonbleu.edu",
+      "created_at": "2026-12-08 20:08:05"
+    },
+    {
+      "id": 3108,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to signatures@cordonbleu.edu",
+      "created_at": "2026-12-08 20:08:05"
+    },
+    {
+      "id": 3107,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Signatures Restaurant' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/signatures-restaurant-379.html",
+      "created_at": "2026-12-08 20:08:03"
+    },
+    {
+      "id": 3106,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Signatures Restaurant' -> Desktop: screenshots/lead_379_signatures_restaurant_desktop.png | Mobile: screenshots/lead_379_signatures_restaurant_mobile.png",
+      "created_at": "2026-12-08 20:08:01"
+    },
+    {
+      "id": 3105,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Signatures Restaurant' (https://www.signaturesrestaurant.com/home/en) & capturing screenshots...",
+      "created_at": "2026-12-08 20:07:53"
+    },
+    {
+      "id": 3104,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Dante Restaurant' at ciao@danterestaurant.ca",
+      "created_at": "2026-12-08 20:07:23"
+    },
+    {
+      "id": 3103,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to ciao@danterestaurant.ca",
+      "created_at": "2026-12-08 20:07:23"
+    },
+    {
+      "id": 3102,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Dante Restaurant' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/dante-restaurant-378.html",
+      "created_at": "2026-12-08 20:07:22"
+    },
+    {
+      "id": 3101,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Dante Restaurant' -> Desktop: screenshots/lead_378_dante_restaurant_desktop.png | Mobile: screenshots/lead_378_dante_restaurant_mobile.png",
+      "created_at": "2026-12-08 20:07:21"
+    },
+    {
+      "id": 3100,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Dante Restaurant' (https://www.danterestaurant.ca/) & capturing screenshots...",
+      "created_at": "2026-12-08 20:07:16"
+    },
+    {
+      "id": 3099,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Marrow Dinner Club' at filler@godaddy.com",
+      "created_at": "2026-12-08 20:06:50"
+    },
+    {
+      "id": 3098,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to filler@godaddy.com",
+      "created_at": "2026-12-08 20:06:50"
+    },
+    {
+      "id": 3097,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Marrow Dinner Club' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/marrow-dinner-club-377.html",
+      "created_at": "2026-12-08 20:06:48"
+    },
+    {
+      "id": 3096,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Marrow Dinner Club' -> Desktop: screenshots/lead_377_marrow_dinner_club_desktop.png | Mobile: screenshots/lead_377_marrow_dinner_club_mobile.png",
+      "created_at": "2026-12-08 20:06:47"
+    },
+    {
+      "id": 3095,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Marrow Dinner Club' (https://marrowdinnerclub.ca/) & capturing screenshots...",
+      "created_at": "2026-12-08 20:06:41"
+    },
+    {
+      "id": 3094,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Riviera Ottawa' at info@dineriviera.com",
+      "created_at": "2026-12-08 20:06:20"
+    },
+    {
+      "id": 3093,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@dineriviera.com",
+      "created_at": "2026-12-08 20:06:20"
+    },
+    {
+      "id": 3092,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Riviera Ottawa' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/riviera-ottawa-376.html",
+      "created_at": "2026-12-08 20:06:19"
+    },
+    {
+      "id": 3091,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Riviera Ottawa' -> Desktop: screenshots/lead_376_riviera_ottawa_desktop.png | Mobile: screenshots/lead_376_riviera_ottawa_mobile.png",
+      "created_at": "2026-12-08 20:06:17"
+    },
+    {
+      "id": 3090,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Riviera Ottawa' (https://dineriviera.com/) & capturing screenshots...",
+      "created_at": "2026-12-08 20:06:10"
+    },
+    {
+      "id": 3089,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Aiana Restaurant' at reservations@aiana.ca",
+      "created_at": "2026-12-08 20:05:53"
+    },
+    {
+      "id": 3088,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to reservations@aiana.ca",
+      "created_at": "2026-12-08 20:05:53"
+    },
+    {
+      "id": 3087,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Aiana Restaurant' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/aiana-restaurant-375.html",
+      "created_at": "2026-12-08 20:05:52"
+    },
+    {
+      "id": 3086,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Aiana Restaurant' -> Desktop: screenshots/lead_375_aiana_restaurant_desktop.png | Mobile: screenshots/lead_375_aiana_restaurant_mobile.png",
+      "created_at": "2026-12-08 20:05:49"
+    },
+    {
+      "id": 3085,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Aiana Restaurant' (https://aiana.ca/) & capturing screenshots...",
+      "created_at": "2026-12-08 20:05:44"
+    },
+    {
+      "id": 3084,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 1/9] Contacted 'Perch Restaurant' via WhatsApp/Phone at +1 613-515-0535",
+      "created_at": "2026-12-08 20:05:11"
+    },
+    {
+      "id": 3083,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 613-515-0535 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-08 20:05:11"
+    },
+    {
+      "id": 3082,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Perch Restaurant' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/perch-restaurant-374.html",
+      "created_at": "2026-12-08 20:05:11"
+    },
+    {
+      "id": 3081,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Perch Restaurant' -> Desktop: screenshots/lead_374_perch_restaurant_desktop.png | Mobile: screenshots/lead_374_perch_restaurant_mobile.png",
+      "created_at": "2026-12-08 20:05:11"
+    },
+    {
+      "id": 3080,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Perch Restaurant' (http://www.perchottawa.ca/) & capturing screenshots...",
+      "created_at": "2026-12-08 20:05:03"
+    },
+    {
+      "id": 3079,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Fine Dining & Restaurants' in 'Ottawa, ON, Canada': Saved 9 new unique leads to database.",
+      "created_at": "2026-12-08 20:05:03"
+    },
+    {
+      "id": 3078,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 4 without IG).",
+      "created_at": "2026-12-08 20:05:03"
+    },
+    {
+      "id": 3077,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Fauna' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 20:05:03"
+    },
+    {
+      "id": 3076,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Giovanni's Restaurant' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 20:05:02"
+    },
+    {
+      "id": 3075,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Antheia' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 20:05:00"
+    },
+    {
+      "id": 3074,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Atelier' — no real client Instagram ID found.",
+      "created_at": "2026-12-08 20:04:59"
+    },
+    {
+      "id": 3073,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 24 new real businesses.",
+      "created_at": "2026-12-08 20:04:57"
+    },
+    {
+      "id": 3072,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Gitanes | French restaurant | Phone: +1 343-700-9114 | Address: 361 Elgin St Unit 6, Ottawa, ON K2P 1M7, Canada | Rating: 4.5 (495 reviews) | Website: http://www.gitanes.co/",
+      "created_at": "2026-12-08 20:04:56"
+    },
+    {
+      "id": 3071,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Cabotto's | Italian restaurant | Phone: +1 613-592-3097 | Address: 5816 Hazeldean Rd, Ottawa, ON K2S 1V6, Canada | Rating: 4.7 (1810 reviews) | Website: http://cabottos.com/",
+      "created_at": "2026-12-08 20:04:50"
+    },
+    {
+      "id": 3070,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: North & Navy | Northern Italian restaurant | Phone: +1 613-232-6289 | Address: 226 Nepean St, Ottawa, ON K2P 0B8, Canada | Rating: 4.6 (1798 reviews) | Website: http://northandnavy.com/",
+      "created_at": "2026-12-08 20:04:44"
+    },
+    {
+      "id": 3069,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: EVOO Greek Kitchen | Greek restaurant | Phone: +1 613-695-3860 | Address: 438 1/2 Preston St, Ottawa, ON K1S 4N4, Canada | Rating: 4.4 (1721 reviews) | Website: https://evoogreekkitchen.ca/",
+      "created_at": "2026-12-08 20:04:36"
+    },
+    {
+      "id": 3068,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: Social Restaurant + Lounge | Canadian restaurant | Phone: +1 613-789-7355 | Address: 537 Sussex Dr, Ottawa, ON K1N 6Z6, Canada | Rating: 4.1 (1056 reviews) | Website: http://www.social.ca/",
+      "created_at": "2026-12-08 20:04:27"
+    },
+    {
+      "id": 3067,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Le Petit Chef - Ottawa | Restaurant | Phone: +1 613-218-8672 | Address: 361 Queen St, Ottawa, ON K1R 0C7, Canada | Rating: 4.5 (337 reviews) | Website: https://lepetitchef.com/ottawa",
+      "created_at": "2026-12-08 20:04:21"
+    },
+    {
+      "id": 3066,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: Luxe Bistro | Steak house | Phone: +1 613-241-8805 | Address: 47 York St, Ottawa, ON K1N 5S7, Canada | Rating: 4.4 (1556 reviews) | Website: http://www.luxebistro.com/",
+      "created_at": "2026-12-08 20:04:07"
+    },
+    {
+      "id": 3065,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: 1 Elgin Restaurant | Canadian restaurant | Phone: +1 613-594-5127 | Address: 1 Elgin St, Ottawa, ON K1P 5W1, Canada | Rating: 4.2 (509 reviews) | Website: https://nac-cna.ca/en/1elgin",
+      "created_at": "2026-12-08 20:03:59"
+    },
+    {
+      "id": 3064,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: The Shore Club | Steak house | Phone: +1 613-569-5050 | Address: 11 Colonel By Dr, Ottawa, ON K1N 9J1, Canada | Rating: 4.4 (1099 reviews) | Website: http://www.theshoreclub.ca/about/",
+      "created_at": "2026-12-08 20:03:50"
+    },
+    {
+      "id": 3063,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Mati | Modern European restaurant | Phone: +1 613-680-3860 | Address: 428 Preston St #200, Ottawa, ON K1S 4N2, Canada | Rating: 4.4 (1475 reviews) | Website: https://matiottawa.ca/",
+      "created_at": "2026-12-08 20:03:36"
+    },
+    {
+      "id": 3062,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Beckta Dining & Wine | Fine dining restaurant | Phone: +1 613-238-7063 | Address: 150 Elgin St, Ottawa, ON K2P 1L4, Canada | Rating: 4.6 (1108 reviews) | Website: http://www.beckta.com/",
+      "created_at": "2026-12-08 20:03:29"
+    },
+    {
+      "id": 3061,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Arlo Wine & Restaurant | Fine dining restaurant | Phone: +1 613-421-1424 | Address: 340 Somerset St W, Ottawa, ON K2P 0J9, Canada | Rating: 4.7 (634 reviews) | Website: http://www.restaurantarlo.com/",
+      "created_at": "2026-12-08 20:03:22"
+    },
+    {
+      "id": 3060,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Fauna | Canadian restaurant | Phone: +1 613-563-2862 | Address: 425 Bank St, Ottawa, ON K2P 1Y8, Canada | Rating: 4.5 (1151 reviews) | Website: http://www.faunaottawa.ca/",
+      "created_at": "2026-12-08 20:03:09"
+    },
+    {
+      "id": 3059,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Giovanni's Restaurant | Italian restaurant | Phone: +1 613-234-3156 | Address: 362 Preston St, Ottawa, ON K1S 4M7, Canada | Rating: 4.5 (1699 reviews) | Website: https://giovannis-restaurant.com/",
+      "created_at": "2026-12-08 20:03:02"
+    },
+    {
+      "id": 3058,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Restaurant e18hteen | Fine dining restaurant | Phone: +1 613-244-1188 | Address: 18 York St, Ottawa, ON K1N 5T5, Canada | Rating: 4.5 (800 reviews) | Website: http://www.restaurant18.com/",
+      "created_at": "2026-12-08 20:02:53"
+    },
+    {
+      "id": 3057,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Stofa Restaurant | Fine dining restaurant | Phone: +1 613-722-6555 | Address: 1356 Wellington St. W, Ottawa, ON K1Y 3C3, Canada | Rating: 4.8 (462 reviews) | Website: http://www.stofarestaurant.com/",
+      "created_at": "2026-12-08 20:02:46"
+    },
+    {
+      "id": 3056,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Signatures Restaurant | Fine dining restaurant | Phone: +1 613-236-2499 | Address: 453 Laurier Ave E, Ottawa, ON K1N 6R4, Canada | Rating: 4.7 (172 reviews) | Website: https://www.signaturesrestaurant.com/home/en",
+      "created_at": "2026-12-08 20:02:38"
+    },
+    {
+      "id": 3055,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Dante Restaurant | Fine dining restaurant | Phone: +1 613-842-7277 | Address: 7 Springfield Rd, Ottawa, ON K1M 1G2, Canada | Rating: 4.7 (256 reviews) | Website: https://www.danterestaurant.ca/",
+      "created_at": "2026-12-08 20:02:30"
+    },
+    {
+      "id": 3054,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Marrow Dinner Club | Fine dining restaurant | Phone: N/A | Address: 845 Champlain St, Ottawa, ON K1C 1K3, Canada | Rating: 4.9 (176 reviews) | Website: https://marrowdinnerclub.ca/",
+      "created_at": "2026-12-08 20:02:25"
+    },
+    {
+      "id": 3053,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Antheia | Fine dining restaurant | Phone: N/A | Address: 861 Somerset St W, Ottawa, ON K1R 6R6, Canada | Rating: 4.9 (47 reviews) | Website: http://www.exploretock.com/antheia",
+      "created_at": "2026-12-08 20:02:19"
+    },
+    {
+      "id": 3052,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Riviera Ottawa | Restaurant | Phone: +1 613-233-6262 | Address: 62 Sparks St., Ottawa, ON K1P 5A5, Canada | Rating: 4.6 (1760 reviews) | Website: https://dineriviera.com/",
+      "created_at": "2026-12-08 20:02:12"
+    },
+    {
+      "id": 3051,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Atelier | Fine dining restaurant | Phone: +1 613-321-3537 | Address: 540 Rochester St, Ottawa, ON K1S 4M1, Canada | Rating: 4.7 (683 reviews) | Website: http://www.atelierrestaurant.ca/",
+      "created_at": "2026-12-08 20:02:03"
+    },
+    {
+      "id": 3050,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Aiana Restaurant | Canadian restaurant | Phone: +1 613-680-8100 | Address: 50 O'Connor St, Ottawa, ON K1P 6L2, Canada | Rating: 4.6 (540 reviews) | Website: https://aiana.ca/",
+      "created_at": "2026-12-08 20:01:55"
+    },
+    {
+      "id": 3049,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Perch Restaurant | Fine dining restaurant | Phone: +1 613-515-0535 | Address: 300 Preston St, Ottawa, ON K1R 7R6, Canada | Rating: 4.8 (313 reviews) | Website: http://www.perchottawa.ca/",
+      "created_at": "2026-12-08 20:01:47"
+    },
+    {
+      "id": 3048,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 74 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-08 20:01:38"
+    },
+    {
+      "id": 3047,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Fine Dining & Restaurants in Ottawa, ON, Canada' (target 24 new leads)",
+      "created_at": "2026-12-08 20:00:29"
+    },
+    {
+      "id": 3046,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #28: 'Fine Dining & Restaurants' in 'Ottawa, ON, Canada' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-08 20:00:29"
+    },
+    {
+      "id": 3045,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Alo' at info@alorestaurant.com",
+      "created_at": "2026-12-08 20:00:29"
+    },
+    {
+      "id": 3044,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@alorestaurant.com",
+      "created_at": "2026-12-08 20:00:29"
+    },
+    {
+      "id": 3043,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'KŌST' at info@kosttoronto.com",
+      "created_at": "2026-12-08 20:00:28"
+    },
+    {
+      "id": 3042,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@kosttoronto.com",
+      "created_at": "2026-12-08 20:00:28"
+    },
+    {
+      "id": 3041,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Byblos Downtown' at info@byblosdowntown.com",
+      "created_at": "2026-12-08 20:00:27"
+    },
+    {
+      "id": 3040,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@byblosdowntown.com",
+      "created_at": "2026-12-08 20:00:27"
+    },
+    {
+      "id": 3039,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 9/60 emails sent.",
+      "created_at": "2026-12-08 19:59:48"
+    },
+    {
       "id": 3038,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -25575,625 +26884,16 @@
       "module": "EMAIL",
       "message": "High-deliverability personal outreach email sent via Gmail SMTP to admin@galtminingsolutions.com",
       "created_at": "2026-12-08 04:55:29"
-    },
-    {
-      "id": 3025,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Galt Mining Solutions' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/galt-mining-solutions-371.html",
-      "created_at": "2026-12-08 04:55:28"
-    },
-    {
-      "id": 3024,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Galt Mining Solutions' -> Desktop: screenshots/lead_371_galt_mining_solutions_desktop.png | Mobile: screenshots/lead_371_galt_mining_solutions_mobile.png",
-      "created_at": "2026-12-08 04:55:20"
-    },
-    {
-      "id": 3023,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Galt Mining Solutions' (http://www.galtminingsolutions.com/) & capturing screenshots...",
-      "created_at": "2026-12-08 04:55:08"
-    },
-    {
-      "id": 3022,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 1/4] Contacted 'Mintrex' via WhatsApp/Phone at +61 8 6242 2600",
-      "created_at": "2026-12-08 04:54:34"
-    },
-    {
-      "id": 3021,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +61 8 6242 2600 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-08 04:54:34"
-    },
-    {
-      "id": 3020,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Mintrex' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/mintrex-370.html",
-      "created_at": "2026-12-08 04:54:34"
-    },
-    {
-      "id": 3019,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Mintrex' -> Desktop: screenshots/lead_370_mintrex_desktop.png | Mobile: screenshots/lead_370_mintrex_mobile.png",
-      "created_at": "2026-12-08 04:54:22"
-    },
-    {
-      "id": 3018,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Mintrex' (https://maca.net.au/interquip/) & capturing screenshots...",
-      "created_at": "2026-12-08 04:53:54"
-    },
-    {
-      "id": 3017,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Mining & Engineering Consultancies' in 'Perth, WA, Australia': Saved 4 new unique leads to database.",
-      "created_at": "2026-12-08 04:53:54"
-    },
-    {
-      "id": 3016,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 4 leads with verified real @IG IDs (skipped 20 without IG).",
-      "created_at": "2026-12-08 04:53:54"
-    },
-    {
-      "id": 3015,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Perth Mining Professionals' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:54"
-    },
-    {
-      "id": 3014,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Orway Mineral Consultants (W.A) Pty Ltd' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:53"
-    },
-    {
-      "id": 3013,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Imperium Engineering' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:52"
-    },
-    {
-      "id": 3012,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Cube Consulting Pty Ltd' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:44"
-    },
-    {
-      "id": 3011,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Tetra Tech Coffey' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:43"
-    },
-    {
-      "id": 3010,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Minespec Engineering' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:40"
-    },
-    {
-      "id": 3009,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'METS Engineering' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:34"
-    },
-    {
-      "id": 3008,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Mine Engineering Works' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:31"
-    },
-    {
-      "id": 3007,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Momentum Engineering' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:27"
-    },
-    {
-      "id": 3006,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Hardrock Mining Consultants' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:18"
-    },
-    {
-      "id": 3005,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'SRK Consulting' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:14"
-    },
-    {
-      "id": 3004,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Techtonic Mining Solutions' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:12"
-    },
-    {
-      "id": 3003,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Orelogy Mine Consulting' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:09"
-    },
-    {
-      "id": 3002,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Yenem Engineering Services Pty Ltd' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:53:03"
-    },
-    {
-      "id": 3001,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'AMC Consultants - Perth' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:52:58"
-    },
-    {
-      "id": 3000,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'IME Consultants' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:52:57"
-    },
-    {
-      "id": 2999,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Entech' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:52:56"
-    },
-    {
-      "id": 2998,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Go Engineering' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:52:53"
-    },
-    {
-      "id": 2997,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'BWCE Mining' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:52:53"
-    },
-    {
-      "id": 2996,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Perth Mining Consultants Pty Ltd' — no real client Instagram ID found.",
-      "created_at": "2026-12-08 04:52:45"
-    },
-    {
-      "id": 2995,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 24 new real businesses.",
-      "created_at": "2026-12-08 04:52:40"
-    },
-    {
-      "id": 2994,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Perth Mining Professionals | Mining equipment | Phone: +61 424 474 490 | Address: U42/128 Adelaide Terrace, East Perth WA 6004, Australia | Rating: 5.0 (2 reviews) | Website: https://perthminingprofessionals.com/",
-      "created_at": "2026-12-08 04:52:40"
-    },
-    {
-      "id": 2993,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Orway Mineral Consultants (W.A) Pty Ltd | Consultant | Phone: +61 8 6210 5601 | Address: 5/1 Adelaide Terrace, East Perth WA 6004, Australia | Rating: 5.0 (1 reviews) | Website: https://www.orway.com.au/",
-      "created_at": "2026-12-08 04:52:30"
-    },
-    {
-      "id": 2992,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Imperium Engineering | Engineering consultant | Phone: +61 8 6223 0200 | Address: 109 St Georges Terrace, Perth WA 6000, Australia | Rating: 5.0 (4 reviews) | Website: http://imperiumeng.com.au/",
-      "created_at": "2026-12-08 04:52:23"
-    },
-    {
-      "id": 2991,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Cube Consulting Pty Ltd | Mining consultant | Phone: +61 8 9442 2111 | Address: 4/1111 Hay St, West Perth WA 6005, Australia | Rating: 5.0 (5 reviews) | Website: http://www.cubeconsulting.com/",
-      "created_at": "2026-12-08 04:52:09"
-    },
-    {
-      "id": 2990,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Tetra Tech Coffey | Engineering consultant | Phone: +61 8 6218 2100 | Address: Bishops See, Level 1/235 St Georges Terrace, Perth WA 6000, Australia | Rating: 4.8 (6 reviews) | Website: https://www.tetratechcoffey.com/locations/perth/?utm_source=google-business-profile&utm_medium=organic",
-      "created_at": "2026-12-08 04:52:03"
-    },
-    {
-      "id": 2989,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Minespec Engineering | Mining company | Phone: +61 427 925 180 | Address: St Georges Terrace, Perth WA 6000, Australia | Rating: N/A (0 reviews) | Website: https://minespeceng.com.au/",
-      "created_at": "2026-12-08 04:51:50"
-    },
-    {
-      "id": 2988,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: METS Engineering | Engineering consultant | Phone: +61 8 9421 9000 | Address: 13 Colin St, West Perth WA 6005, Australia | Rating: N/A (0 reviews) | Website: http://www.metsengineering.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
-      "created_at": "2026-12-08 04:51:39"
-    },
-    {
-      "id": 2987,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Mine Engineering Works | Association / Organization | Phone: +61 477 458 931 | Address: Murray Street Mall, Perth WA 6000, Australia | Rating: 5.0 (1 reviews) | Website: https://mineengineeringworks.com.au/",
-      "created_at": "2026-12-08 04:51:30"
-    },
-    {
-      "id": 2986,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Linkforce | Mining company | Phone: +61 8 9287 0800 | Address: Mia Yellagonga, Tower 2 Level 4/5 Spring St, Perth WA 6000, Australia | Rating: 4.4 (82 reviews) | Website: http://www.linkforce.com.au/",
-      "created_at": "2026-12-08 04:51:19"
-    },
-    {
-      "id": 2985,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Momentum Engineering | Engineering consultant | Phone: +61 8 9321 6566 | Address: 12 The Esplanade, Perth WA 6000, Australia | Rating: 5.0 (11 reviews) | Website: https://momentumengineering.com.au/",
-      "created_at": "2026-12-08 04:51:13"
-    },
-    {
-      "id": 2984,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: MineGeoTech Pty Ltd | Geotechnical engineer | Phone: +61 8 9381 3215 | Address: Unit 4/2 Edward St, Perth WA 6000, Australia | Rating: 5.0 (4 reviews) | Website: http://www.minegeotech.com.au/",
-      "created_at": "2026-12-08 04:50:59"
-    },
-    {
-      "id": 2983,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Galt Mining Solutions | Mining consultant | Phone: +61 466 280 157 | Address: 1/103 Colin St, West Perth WA 6005, Australia | Rating: 4.7 (15 reviews) | Website: http://www.galtminingsolutions.com/",
-      "created_at": "2026-12-08 04:50:51"
-    },
-    {
-      "id": 2982,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Hardrock Mining Consultants | Mining company | Phone: +61 407 388 534 | Address: 12/38 Colin St, West Perth WA 6005, Australia | Rating: N/A (0 reviews) | Website: https://hardrockgroup.com.au/",
-      "created_at": "2026-12-08 04:50:28"
-    },
-    {
-      "id": 2981,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: SRK Consulting | Mining consultant | Phone: +61 8 9288 2000 | Address: Level 3/18-32 Parliament Pl, West Perth WA 6005, Australia | Rating: 5.0 (6 reviews) | Website: https://www.srk.com/en/contact-us/australia",
-      "created_at": "2026-12-08 04:50:09"
-    },
-    {
-      "id": 2980,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Techtonic Mining Solutions | Mining consultant | Phone: +61 8 6147 5020 | Address: Level 7/189 St Georges Terrace, Perth WA 6000, Australia | Rating: 4.5 (10 reviews) | Website: https://www.techtonicms.com.au/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=16077748850302256164",
-      "created_at": "2026-12-08 04:50:00"
-    },
-    {
-      "id": 2979,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Orelogy Mine Consulting | Consultant | Phone: +61 8 9318 5333 | Address: level 19/140 St Georges Terrace, Perth WA 6000, Australia | Rating: 5.0 (2 reviews) | Website: http://www.orelogy.com/",
-      "created_at": "2026-12-08 04:49:50"
-    },
-    {
-      "id": 2978,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Yenem Engineering Services Pty Ltd | Structural engineer | Phone: +61 8 9380 9365 | Address: Level 19, Unit 1/1 Spring St, Perth WA 6000, Australia | Rating: 5.0 (6 reviews) | Website: https://www.yenem.com.au/",
-      "created_at": "2026-12-08 04:49:35"
-    },
-    {
-      "id": 2977,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Mintrex | Mining consultant | Phone: +61 8 6242 2600 | Address: Level 1/88 Colin St, West Perth WA 6005, Australia | Rating: 5.0 (1 reviews) | Website: https://maca.net.au/interquip/",
-      "created_at": "2026-12-08 04:49:25"
-    },
-    {
-      "id": 2976,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: AMC Consultants - Perth | Mining consultant | Phone: +61 8 6330 1100 | Address: Level 3/1100 Hay St, West Perth WA 6005, Australia | Rating: 4.8 (6 reviews) | Website: https://www.amcconsultants.com/?utm_source=GMB&utm_medium=organic&utm_id=Perth",
-      "created_at": "2026-12-08 04:48:56"
-    },
-    {
-      "id": 2975,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: IME Consultants | Engineering consultant | Phone: +61 8 9338 0220 | Address: Ste 41, Level 4/4 Ventnor Ave, West Perth WA 6005, Australia | Rating: 5.0 (1 reviews) | Website: http://www.imeconsultants.com.au/",
-      "created_at": "2026-12-08 04:48:49"
-    },
-    {
-      "id": 2974,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Entech | Mining consultant | Phone: +61 8 6189 1800 | Address: 8 Cook St, West Perth WA 6005, Australia | Rating: 5.0 (4 reviews) | Website: http://entechmining.com.au/",
-      "created_at": "2026-12-08 04:48:43"
-    },
-    {
-      "id": 2973,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Go Engineering | Mining consultant | Phone: +61 424 916 895 | Address: Level 1/1160 Hay St, West Perth WA 6005, Australia | Rating: 5.0 (8 reviews) | Website: https://goengineering.net.au/",
-      "created_at": "2026-12-08 04:48:34"
-    },
-    {
-      "id": 2972,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: BWCE Mining | Engineering consultant | Phone: +61 8 9409 4843 | Address: Unit 8/1 Irwin Rd, Wangara WA 6065, Australia | Rating: 5.0 (9 reviews) | Website: https://bwce-mining.com.au/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
-      "created_at": "2026-12-08 04:48:27"
-    },
-    {
-      "id": 2971,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Perth Mining Consultants Pty Ltd | Engineering consultant | Phone: +61 488 918 310 | Address: 3 Morrison Way, Willetton WA 6155, Australia | Rating: 5.0 (1 reviews) | Website: http://www.pmcts.com.au/",
-      "created_at": "2026-12-08 04:48:08"
-    },
-    {
-      "id": 2970,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 79 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-08 04:47:59"
-    },
-    {
-      "id": 2969,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Mining & Engineering Consultancies in Perth, WA, Australia' (target 24 new leads)",
-      "created_at": "2026-12-08 04:47:02"
-    },
-    {
-      "id": 2968,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #27: 'Mining & Engineering Consultancies' in 'Perth, WA, Australia' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-08 04:47:02"
-    },
-    {
-      "id": 2967,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Nicky Oliver Hairdressing' at info@nickyoliver.com",
-      "created_at": "2026-12-08 04:47:02"
-    },
-    {
-      "id": 2966,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@nickyoliver.com",
-      "created_at": "2026-12-08 04:47:02"
-    },
-    {
-      "id": 2965,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Dalton Salon' at hello@daltonstreetsalon.com",
-      "created_at": "2026-12-08 04:47:02"
-    },
-    {
-      "id": 2964,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@daltonstreetsalon.com",
-      "created_at": "2026-12-08 04:47:02"
-    },
-    {
-      "id": 2963,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Melissa Timperley Hair Salon' at appointments@melissa-salons.com",
-      "created_at": "2026-12-08 04:47:01"
-    },
-    {
-      "id": 2962,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to appointments@melissa-salons.com",
-      "created_at": "2026-12-08 04:47:01"
-    },
-    {
-      "id": 2961,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-08 04:46:55"
-    },
-    {
-      "id": 2960,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Solar & Electrical Contractors' in 'Phoenix, AZ, USA'. Dispatched 9 outreach messages. Daily emails: 12/60.",
-      "created_at": "2026-12-07 14:50:54"
-    },
-    {
-      "id": 2959,
-      "level": "INFO",
-      "module": "SALES_AGENT",
-      "message": "📩 New EMAIL reply from 'Seaport Smiles' | Detected Intent: NOT_INTERESTED",
-      "created_at": "2026-12-07 14:50:54"
-    },
-    {
-      "id": 2958,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Skyward Solar' at info@skyward.solar",
-      "created_at": "2026-12-07 14:50:22"
-    },
-    {
-      "id": 2957,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@skyward.solar",
-      "created_at": "2026-12-07 14:50:22"
-    },
-    {
-      "id": 2956,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Skyward Solar' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/skyward-solar-369.html",
-      "created_at": "2026-12-07 14:50:21"
-    },
-    {
-      "id": 2955,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Skyward Solar' -> Desktop: screenshots/lead_369_skyward_solar_desktop.png | Mobile: screenshots/lead_369_skyward_solar_mobile.png",
-      "created_at": "2026-12-07 14:50:20"
-    },
-    {
-      "id": 2954,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Skyward Solar' (http://www.skyward.solar/) & capturing screenshots...",
-      "created_at": "2026-12-07 14:50:14"
-    },
-    {
-      "id": 2953,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'American Solar & Roofing' at john@doe.com",
-      "created_at": "2026-12-07 14:49:54"
-    },
-    {
-      "id": 2952,
-      "level": "INFO",
-      "module": "EMAIL",
-      "message": "[SAFE SIMULATED] john@doe.com (Bounce Guard: Demo/Unverified domain simulated to protect Gmail reputation)",
-      "created_at": "2026-12-07 14:49:54"
-    },
-    {
-      "id": 2951,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'American Solar & Roofing' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/american-solar-roofing-368.html",
-      "created_at": "2026-12-07 14:49:54"
-    },
-    {
-      "id": 2950,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'American Solar & Roofing' -> Desktop: screenshots/lead_368_american_solar_roofing_desktop.png | Mobile: screenshots/lead_368_american_solar_roofing_mobile.png",
-      "created_at": "2026-12-07 14:49:53"
-    },
-    {
-      "id": 2949,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'American Solar & Roofing' (https://www.americansolarandroofing.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb) & capturing screenshots...",
-      "created_at": "2026-12-07 14:49:44"
-    },
-    {
-      "id": 2948,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Our World Energy, LLC' at customerservice@ourworldenergy.com",
-      "created_at": "2026-12-07 14:49:16"
-    },
-    {
-      "id": 2947,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to customerservice@ourworldenergy.com",
-      "created_at": "2026-12-07 14:49:16"
-    },
-    {
-      "id": 2946,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Our World Energy, LLC' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/our-world-energy-llc-367.html",
-      "created_at": "2026-12-07 14:49:16"
-    },
-    {
-      "id": 2945,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Our World Energy, LLC' -> Desktop: screenshots/lead_367_our_world_energy_llc_desktop.png | Mobile: screenshots/lead_367_our_world_energy_llc_mobile.png",
-      "created_at": "2026-12-07 14:49:14"
-    },
-    {
-      "id": 2944,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Our World Energy, LLC' (https://www.ourworldenergy.com/) & capturing screenshots...",
-      "created_at": "2026-12-07 14:49:04"
-    },
-    {
-      "id": 2943,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Static Sun Electric & Solar' at office@staticsunelectric.com",
-      "created_at": "2026-12-07 14:48:47"
-    },
-    {
-      "id": 2942,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to office@staticsunelectric.com",
-      "created_at": "2026-12-07 14:48:47"
-    },
-    {
-      "id": 2941,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Static Sun Electric & Solar' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/static-sun-electric-solar-366.html",
-      "created_at": "2026-12-07 14:48:46"
-    },
-    {
-      "id": 2940,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Static Sun Electric & Solar' -> Desktop: screenshots/lead_366_static_sun_electric_solar_desktop.png | Mobile: screenshots/lead_366_static_sun_electric_solar_mobile.png",
-      "created_at": "2026-12-07 14:48:45"
-    },
-    {
-      "id": 2939,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Static Sun Electric & Solar' (https://www.staticsunelectric.com/) & capturing screenshots...",
-      "created_at": "2026-12-07 14:48:38"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 27,
-    "current_city": "Perth, WA, Australia",
-    "current_category": "Mining & Engineering Consultancies",
-    "total_cycles_completed": 27,
-    "last_run_at": "2026-12-08 04:57:11",
+    "rotation_index": 28,
+    "current_city": "Ottawa, ON, Canada",
+    "current_category": "Fine Dining & Restaurants",
+    "total_cycles_completed": 28,
+    "last_run_at": "2026-12-08 20:11:04",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
