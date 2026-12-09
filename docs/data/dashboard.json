@@ -2,13 +2,13 @@
   "stats": {
     "date": "2026-12-09",
     "current_dow": 3,
-    "total_leads": 380,
-    "today_leads": 6,
-    "high_priority": 124,
+    "total_leads": 389,
+    "today_leads": 15,
+    "high_priority": 125,
     "hot_leads": 1,
-    "emails_today": 10,
+    "emails_today": 24,
     "daily_email_limit": 60,
-    "whatsapps_today": 2,
+    "whatsapps_today": 3,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 7,
@@ -16,7 +16,7 @@
       "0": 63,
       "1": 53,
       "2": 81,
-      "3": 55,
+      "3": 64,
       "4": 25,
       "5": 45,
       "6": 58
@@ -25,27 +25,27 @@
       "0": 99,
       "1": 63,
       "2": 67,
-      "3": 66,
+      "3": 81,
       "4": 43,
       "5": 72,
       "6": 96
     },
-    "lead_growth": "-32.1%",
-    "outreach_growth": "-1.5%",
+    "lead_growth": "-21.0%",
+    "outreach_growth": "+20.9%",
     "filter_counts": {
-      "all": 380,
-      "high_priority": 124,
+      "all": 389,
+      "high_priority": 125,
       "hot": 1,
-      "email_sent": 226,
-      "wa_sent": 101,
-      "high_score": 163
+      "email_sent": 234,
+      "wa_sent": 102,
+      "high_score": 168
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Atlanta, GA, USA",
-      "category": "Logistics & Freight Services",
+      "location": "Las Vegas, NV, USA",
+      "category": "Event Planners & Venues",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -514,6 +514,318 @@
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 395,
+      "business_name": "Serendipity Events",
+      "category": "Event venue",
+      "location": "Las Vegas, NV, USA",
+      "phone": "(702) 333-4477",
+      "email": "info@serendipityeventslv.com",
+      "website": "http://www.serendipityeventslv.com/",
+      "place_url": "https://www.google.com/maps/place/Serendipity+Events/data=!4m7!3m6!1s0x80c8bf5f573b0693:0x9d340dae6cc24481!8m2!3d36.1391769!4d-115.2841752!16s%2Fg%2F11rg4wbt8b!19sChIJkwY7V1-_yIARgUTCbK4NNJ0",
+      "address": "2902 Lake East Dr, Las Vegas, NV 89117",
+      "rating": 4.8,
+      "reviews_count": 187,
+      "reviews_snippet": "Serendipity Events made our wedding an unforgettable experience. The venue was absolutely stunning and we were so impressed. From the beginning, they were flexible with their package options and willing to work with our schedules being out",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 53,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 53, \"load_time_ms\": 368, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Event venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Las Vegas Wedding Venue | Event Space Las Vegas | Lakeside Venue\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/serendipity-events-395.html\", \"instagram_url\": \"https://www.instagram.com/serendipityeventslv/\", \"facebook_url\": \"https://www.facebook.com/SerendipityEventsLV\", \"contact_form_url\": \"https://www.serendipityeventslv.com/contact/\", \"screenshot_url\": \"/screenshots/lead_395_serendipity_events_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_395_serendipity_events_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_395_serendipity_events_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.serendipityeventslv.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Event venue.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Event venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Serendipity Events",
+      "draft_email_body": "Hi Serendipity Events team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Las Vegas, NV, USA, so I checked out serendipityeventslv.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Serendipity Events:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/serendipity-events-395.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Serendipity Events team! Saw your 4.8★ reviews in Las Vegas, NV, USA and noticed a quick mobile conversion gap on serendipityeventslv.com. I put together a free modernized website preview for Serendipity Events — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/serendipity-events-395.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-09 23:08:31",
+      "updated_at": "2026-12-09 23:12:25",
+      "screenshot_desktop": "/screenshots/lead_395_serendipity_events_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_395_serendipity_events_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/serendipityeventslv/",
+      "facebook_url": "https://www.facebook.com/SerendipityEventsLV",
+      "contact_form_url": "https://www.serendipityeventslv.com/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/serendipity-events-395.html",
+      "draft_dm_msg": "Hey Serendipity Events! Saw your 4.8★ reviews in Las Vegas, NV, USA and whipped up a free modern mobile redesign preview for serendipityeventslv.com: 👉 https://ebadali007.github.io/lead-hunter/demos/serendipity-events-395.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 53,
+          "load_time_ms": 368,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Event venue",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Las Vegas Wedding Venue | Event Space Las Vegas | Lakeside Venue"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/serendipity-events-395.html",
+        "instagram_url": "https://www.instagram.com/serendipityeventslv/",
+        "facebook_url": "https://www.facebook.com/SerendipityEventsLV",
+        "contact_form_url": "https://www.serendipityeventslv.com/contact/",
+        "screenshot_url": "/screenshots/lead_395_serendipity_events_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_395_serendipity_events_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_395_serendipity_events_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.serendipityeventslv.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Event venue.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Event venue",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 392,
+      "business_name": "The Hive Event Studio",
+      "category": "Event venue",
+      "location": "Las Vegas, NV, USA",
+      "phone": "(702) 899-3213",
+      "email": "info@thehive-lv.com",
+      "website": "http://thehive-lv.com/",
+      "place_url": "https://www.google.com/maps/place/The+Hive+Event+Studio/data=!4m7!3m6!1s0xaad76525382d91b7:0x509e2afa56441a08!8m2!3d36.1436378!4d-115.2501872!16s%2Fg%2F11ksp75gl2!19sChIJt5EtOCVl16oRCBpEVvoqnlA",
+      "address": "7207 W Sahara Ave Ste 105, Las Vegas, NV 89117",
+      "rating": 5.0,
+      "reviews_count": 85,
+      "reviews_snippet": "I couldn’t have asked for a better venue for my baby shower! The space was such a beautiful blank canvas that allowed me to bring my entire vision to life. We had a bounce house, soft play area, a matcha and coffee latte bar, and even our …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 484, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"The Hive Event Studio | Event Planning & Design | Las Vegas\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-hive-event-studio-392.html\", \"instagram_url\": \"https://www.instagram.com/thehivelv/\", \"facebook_url\": \"https://www.facebook.com/TheHiveLV\", \"contact_form_url\": \"https://www.thehive-lv.com/quote\", \"screenshot_url\": \"/screenshots/lead_392_the_hive_event_studio_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_392_the_hive_event_studio_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_392_the_hive_event_studio_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://thehive-lv.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for The Hive Event Studio",
+      "draft_email_body": "Hi The Hive Event Studio team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Las Vegas, NV, USA, so I checked out thehive-lv.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for The Hive Event Studio:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/the-hive-event-studio-392.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi The Hive Event Studio team! Saw your 5.0★ reviews in Las Vegas, NV, USA and noticed a quick mobile conversion gap on thehive-lv.com. I put together a free modernized website preview for The Hive Event Studio — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-hive-event-studio-392.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-09 23:08:31",
+      "updated_at": "2026-12-09 23:10:31",
+      "screenshot_desktop": "/screenshots/lead_392_the_hive_event_studio_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_392_the_hive_event_studio_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/thehivelv/",
+      "facebook_url": "https://www.facebook.com/TheHiveLV",
+      "contact_form_url": "https://www.thehive-lv.com/quote",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-hive-event-studio-392.html",
+      "draft_dm_msg": "Hey The Hive Event Studio! Saw your 5.0★ reviews in Las Vegas, NV, USA and whipped up a free modern mobile redesign preview for thehive-lv.com: 👉 https://ebadali007.github.io/lead-hunter/demos/the-hive-event-studio-392.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 484,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "The Hive Event Studio | Event Planning & Design | Las Vegas"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-hive-event-studio-392.html",
+        "instagram_url": "https://www.instagram.com/thehivelv/",
+        "facebook_url": "https://www.facebook.com/TheHiveLV",
+        "contact_form_url": "https://www.thehive-lv.com/quote",
+        "screenshot_url": "/screenshots/lead_392_the_hive_event_studio_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_392_the_hive_event_studio_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_392_the_hive_event_studio_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://thehive-lv.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 391,
+      "business_name": "Create ME Events & Rentals",
+      "category": "Event planner",
+      "location": "Las Vegas, NV, USA",
+      "phone": "(702) 508-4914",
+      "email": "info@createmelv.com",
+      "website": "http://www.createmelv.com/",
+      "place_url": "https://www.google.com/maps/place/Create+ME+Events+%26+Rentals/data=!4m7!3m6!1s0x80c8c12e7f66de03:0x8494b7706d5594f!8m2!3d36.132674!4d-115.2782769!16s%2Fg%2F11t1b2m28g!19sChIJA95mfy7ByIART1nVBndLSQg",
+      "address": "3110 S Durango Dr, Las Vegas, NV 89117",
+      "rating": 4.9,
+      "reviews_count": 60,
+      "reviews_snippet": "There aren’t enough words to express how grateful and thankful I am to have worked with Jasmin and Charles! They took customer service to a whole new level when it came to them executing my vision For my 50th birthday party, that was a …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 153, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Las Vegas Event Planner, Party Planner, Wedding Planner, Event Venue, Event Rentals| CreateME Events\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/create-me-events-rentals-391.html\", \"instagram_url\": \"https://www.instagram.com/createmelv/\", \"facebook_url\": \"https://www.facebook.com/Create-ME-LV-115370386990164\", \"contact_form_url\": \"https://www.createmelv.com/contact\", \"screenshot_url\": \"/screenshots/lead_391_create_me_events_rentals_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_391_create_me_events_rentals_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_391_create_me_events_rentals_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.createmelv.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Create ME Events & Rentals",
+      "draft_email_body": "Hi Create ME Events & Rentals team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Las Vegas, NV, USA, so I checked out createmelv.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Create ME Events & Rentals:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/create-me-events-rentals-391.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Create ME Events & Rentals team! Saw your 4.9★ reviews in Las Vegas, NV, USA and noticed a quick mobile conversion gap on createmelv.com. I put together a free modernized website preview for Create ME Events & Rentals — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/create-me-events-rentals-391.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-09 23:08:31",
+      "updated_at": "2026-12-09 23:09:49",
+      "screenshot_desktop": "/screenshots/lead_391_create_me_events_rentals_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_391_create_me_events_rentals_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/createmelv/",
+      "facebook_url": "https://www.facebook.com/Create-ME-LV-115370386990164",
+      "contact_form_url": "https://www.createmelv.com/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/create-me-events-rentals-391.html",
+      "draft_dm_msg": "Hey Create ME Events & Rentals! Saw your 4.9★ reviews in Las Vegas, NV, USA and whipped up a free modern mobile redesign preview for createmelv.com: 👉 https://ebadali007.github.io/lead-hunter/demos/create-me-events-rentals-391.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 153,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Las Vegas Event Planner, Party Planner, Wedding Planner, Event Venue, Event Rentals| CreateME Events"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/create-me-events-rentals-391.html",
+        "instagram_url": "https://www.instagram.com/createmelv/",
+        "facebook_url": "https://www.facebook.com/Create-ME-LV-115370386990164",
+        "contact_form_url": "https://www.createmelv.com/contact",
+        "screenshot_url": "/screenshots/lead_391_create_me_events_rentals_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_391_create_me_events_rentals_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_391_create_me_events_rentals_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.createmelv.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 389,
+      "business_name": "A to Z Events",
+      "category": "Event management company",
+      "location": "Las Vegas, NV, USA",
+      "phone": "(702) 212-2500",
+      "email": "join@atozevents.com",
+      "website": "http://www.atozevents.com/",
+      "place_url": "https://www.google.com/maps/place/A+to+Z+Events/data=!4m7!3m6!1s0x80c8cfb60dbe7309:0xed74f86b083d2b16!8m2!3d36.038871!4d-115.118991!16s%2Fg%2F11bbrmd8nf!19sChIJCXO-DbbPyIARFis9CGv4dO0",
+      "address": "8275 S Eastern Ave #200-128, Las Vegas, NV 89123",
+      "rating": 5.0,
+      "reviews_count": 51,
+      "reviews_snippet": "I've used A to Z Events across several years and several companies. Their attention to detail and responsiveness is the reason I keep coming back event after event! The company's machines are well-kept, clean and always functioning despite",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 85,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 85, \"load_time_ms\": 129, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\"], \"page_title\": \"A to Z Events Las Vegas Destination Management and Entertainment Company\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/a-to-z-events-389.html\", \"instagram_url\": \"https://www.instagram.com/atozeventslasvegas/\", \"facebook_url\": \"\", \"contact_form_url\": \"http://www.atozevents.com/contact-us\", \"screenshot_url\": \"/screenshots/lead_389_a_to_z_events_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_389_a_to_z_events_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_389_a_to_z_events_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.atozevents.com/) is live, but our technical audit found 1 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning).\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for A to Z Events",
+      "draft_email_body": "Hi A to Z Events team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Las Vegas, NV, USA, so I checked out atozevents.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for A to Z Events:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/a-to-z-events-389.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi A to Z Events team! Saw your 5.0★ reviews in Las Vegas, NV, USA and noticed a quick mobile conversion gap on atozevents.com. I put together a free modernized website preview for A to Z Events — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/a-to-z-events-389.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-09 23:08:31",
+      "updated_at": "2026-12-09 23:08:42",
+      "screenshot_desktop": "/screenshots/lead_389_a_to_z_events_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_389_a_to_z_events_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/atozeventslasvegas/",
+      "facebook_url": "",
+      "contact_form_url": "http://www.atozevents.com/contact-us",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/a-to-z-events-389.html",
+      "draft_dm_msg": "Hey A to Z Events! Saw your 5.0★ reviews in Las Vegas, NV, USA and whipped up a free modern mobile redesign preview for atozevents.com: 👉 https://ebadali007.github.io/lead-hunter/demos/a-to-z-events-389.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 85,
+          "load_time_ms": 129,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)"
+          ],
+          "page_title": "A to Z Events Las Vegas Destination Management and Entertainment Company"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/a-to-z-events-389.html",
+        "instagram_url": "https://www.instagram.com/atozeventslasvegas/",
+        "facebook_url": "",
+        "contact_form_url": "http://www.atozevents.com/contact-us",
+        "screenshot_url": "/screenshots/lead_389_a_to_z_events_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_389_a_to_z_events_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_389_a_to_z_events_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.atozevents.com/) is live, but our technical audit found 1 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning).",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -5456,7 +5768,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:24",
-      "updated_at": "2026-12-07 14:40:08",
+      "updated_at": "2026-12-09 23:04:19",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -5527,7 +5839,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:06",
-      "updated_at": "2026-12-07 14:40:08",
+      "updated_at": "2026-12-09 23:04:18",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -5663,7 +5975,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:41:18",
-      "updated_at": "2026-12-07 14:40:07",
+      "updated_at": "2026-12-09 23:04:17",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -7556,6 +7868,240 @@
         "summary": "Website (https://thecarbonbar.ca/) is live, but our technical audit found 2 conversion bottlenecks including Slow website response time (2725 ms) causing 40%+ mobile visitors to bounce, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "Slow website response time (2725 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 396,
+      "business_name": "A Simple Affair Events",
+      "category": "Wedding venue",
+      "location": "Las Vegas, NV, USA",
+      "phone": "(725) 213-7187",
+      "email": "info@asimpleaffairlv.com",
+      "website": "https://www.asimpleaffairlv.com/",
+      "place_url": "https://www.google.com/maps/place/A+Simple+Affair+Events/data=!4m7!3m6!1s0x80c8bfa40088b0ab:0x41d901a02df96fb7!8m2!3d36.1576767!4d-115.3134979!16s%2Fg%2F11f401nqjb!19sChIJq7CIAKS_yIARt2_5LaAB2UE",
+      "address": "9931 W Charleston Blvd Ste 2, Las Vegas, NV 89117",
+      "rating": 4.7,
+      "reviews_count": 487,
+      "reviews_snippet": "I originally resigned the idea of having a wedding because I believed I couldn’t afford it. However, a Simple Affair was super affordable in itself and they allow vendors without additional fees. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 296, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Wedding venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"A Simple Affair\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/a-simple-affair-events-396.html\", \"instagram_url\": \"https://www.instagram.com/asimpleaffairlv/\", \"facebook_url\": \"https://www.facebook.com/profile.php\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_396_a_simple_affair_events_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_396_a_simple_affair_events_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_396_a_simple_affair_events_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.asimpleaffairlv.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Wedding venue, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Wedding venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for A Simple Affair Events",
+      "draft_email_body": "Hi A Simple Affair Events team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Las Vegas, NV, USA, so I checked out asimpleaffairlv.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for wedding venue.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for A Simple Affair Events:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/a-simple-affair-events-396.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi A Simple Affair Events team! Saw your 4.7★ reviews in Las Vegas, NV, USA and noticed a quick mobile conversion gap on asimpleaffairlv.com. I put together a free modernized website preview for A Simple Affair Events — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/a-simple-affair-events-396.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-09 23:08:31",
+      "updated_at": "2026-12-09 23:12:51",
+      "screenshot_desktop": "/screenshots/lead_396_a_simple_affair_events_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_396_a_simple_affair_events_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/asimpleaffairlv/",
+      "facebook_url": "https://www.facebook.com/profile.php",
+      "contact_form_url": "",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/a-simple-affair-events-396.html",
+      "draft_dm_msg": "Hey A Simple Affair Events! Saw your 4.7★ reviews in Las Vegas, NV, USA and whipped up a free modern mobile redesign preview for asimpleaffairlv.com: 👉 https://ebadali007.github.io/lead-hunter/demos/a-simple-affair-events-396.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 296,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Wedding venue",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "A Simple Affair"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/a-simple-affair-events-396.html",
+        "instagram_url": "https://www.instagram.com/asimpleaffairlv/",
+        "facebook_url": "https://www.facebook.com/profile.php",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_396_a_simple_affair_events_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_396_a_simple_affair_events_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_396_a_simple_affair_events_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.asimpleaffairlv.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Wedding venue, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Wedding venue",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 394,
+      "business_name": "Ever After",
+      "category": "Wedding chapel",
+      "location": "Las Vegas, NV, USA",
+      "phone": "(702) 551-1544",
+      "email": "marryme@everafter.com",
+      "website": "https://www.everafter.com/",
+      "place_url": "https://www.google.com/maps/place/Ever+After/data=!4m7!3m6!1s0x80c8c34918ca9d6b:0x9ca26d6ba0851360!8m2!3d36.1639302!4d-115.1439431!16s%2Fg%2F11wfpvyr60!19sChIJa53KGEnDyIARYBOFoGttopw",
+      "address": "515 Las Vegas Blvd S, Las Vegas, NV 89101",
+      "rating": 5.0,
+      "reviews_count": 362,
+      "reviews_snippet": "My Husband and I got married here, and it was awesome. The wedding was quick one, but memorable.  Our minister Tony was super awesome. He made us laugh the whole time. Which was awesome because we love to laugh. Even my husband was making a",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 889, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Wedding chapel\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Las Vegas Strip Wedding Chapels | EverAfter.com\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/ever-after-394.html\", \"instagram_url\": \"https://www.instagram.com/everafterlvweddings/\", \"facebook_url\": \"https://www.facebook.com/lasvegasweddingsea\", \"contact_form_url\": \"https://www.everafter.com/contact-us\", \"screenshot_url\": \"/screenshots/lead_394_ever_after_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_394_ever_after_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_394_ever_after_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.everafter.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Wedding chapel, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Wedding chapel\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Ever After",
+      "draft_email_body": "Hi Ever After team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Las Vegas, NV, USA, so I checked out everafter.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for wedding chapel.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Ever After:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/ever-after-394.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Ever After team! Saw your 5.0★ reviews in Las Vegas, NV, USA and noticed a quick mobile conversion gap on everafter.com. I put together a free modernized website preview for Ever After — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/ever-after-394.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-09 23:08:31",
+      "updated_at": "2026-12-09 23:11:43",
+      "screenshot_desktop": "/screenshots/lead_394_ever_after_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_394_ever_after_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/everafterlvweddings/",
+      "facebook_url": "https://www.facebook.com/lasvegasweddingsea",
+      "contact_form_url": "https://www.everafter.com/contact-us",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ever-after-394.html",
+      "draft_dm_msg": "Hey Ever After! Saw your 5.0★ reviews in Las Vegas, NV, USA and whipped up a free modern mobile redesign preview for everafter.com: 👉 https://ebadali007.github.io/lead-hunter/demos/ever-after-394.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 889,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Wedding chapel",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Las Vegas Strip Wedding Chapels | EverAfter.com"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ever-after-394.html",
+        "instagram_url": "https://www.instagram.com/everafterlvweddings/",
+        "facebook_url": "https://www.facebook.com/lasvegasweddingsea",
+        "contact_form_url": "https://www.everafter.com/contact-us",
+        "screenshot_url": "/screenshots/lead_394_ever_after_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_394_ever_after_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_394_ever_after_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.everafter.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Wedding chapel, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Wedding chapel",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 390,
+      "business_name": "The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays",
+      "category": "Event venue",
+      "location": "Las Vegas, NV, USA",
+      "phone": "(725) 206-5122",
+      "email": "support@thebeautifulcompany.org",
+      "website": "https://www.thebeautifuleventcenter.com/",
+      "place_url": "https://www.google.com/maps/place/The+Beautiful+Event+Center+Las+Vegas+%7C+Micro+Weddings,+Venue,+Receptions,+Banquet+Hall,+Baby+Shower+%26+Birthdays/data=!4m7!3m6!1s0x80c8c1251baae11d:0x5f7547f884757bcc!8m2!3d36.162313!4d-115.2779571!16s%2Fg%2F11wfvr3rfy!19sChIJHeGqGyXByIARzHt1hPhHdV8",
+      "address": "850 S Durango Dr #100, Las Vegas, NV 89145",
+      "rating": 5.0,
+      "reviews_count": 111,
+      "reviews_snippet": "The Beautiful Event Center really lived up to its name! We chose it for a Navy promotion celebration for our dear friend, and we’re so grateful we did. We didn’t realize at first that it was a Christian-owned venue, so finding that out made",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 347, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Event venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"The Beautiful Event Center Las Vegas | Venue and Banquet Hall for Receptions, Micro Weddings, Semina\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-beautiful-event-center-las-vegas-micro-we-390.html\", \"instagram_url\": \"https://www.instagram.com/thebeautifuleventcenter/\", \"facebook_url\": \"https://www.facebook.com/thebeautifuleventcenter\", \"contact_form_url\": \"https://www.thebeautifuleventcenter.com/event-quote\", \"screenshot_url\": \"/screenshots/lead_390_the_beautiful_event_center_las_vegas_micro_weddings_venue_re_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_390_the_beautiful_event_center_las_vegas_micro_weddings_venue_re_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_390_the_beautiful_event_center_las_vegas_micro_weddings_venue_re_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.thebeautifuleventcenter.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Event venue, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Event venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays",
+      "draft_email_body": "Hi The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Las Vegas, NV, USA, so I checked out thebeautifuleventcenter.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for event venue.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/the-beautiful-event-center-las-vegas-micro-we-390.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays team! Saw your 5.0★ reviews in Las Vegas, NV, USA and noticed a quick mobile conversion gap on thebeautifuleventcenter.com. I put together a free modernized website preview for The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-beautiful-event-center-las-vegas-micro-we-390.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-09 23:08:31",
+      "updated_at": "2026-12-09 23:09:12",
+      "screenshot_desktop": "/screenshots/lead_390_the_beautiful_event_center_las_vegas_micro_weddings_venue_re_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_390_the_beautiful_event_center_las_vegas_micro_weddings_venue_re_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/thebeautifuleventcenter/",
+      "facebook_url": "https://www.facebook.com/thebeautifuleventcenter",
+      "contact_form_url": "https://www.thebeautifuleventcenter.com/event-quote",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-beautiful-event-center-las-vegas-micro-we-390.html",
+      "draft_dm_msg": "Hey The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays! Saw your 5.0★ reviews in Las Vegas, NV, USA and whipped up a free modern mobile redesign preview for thebeautifuleventcenter.com: 👉 https://ebadali007.github.io/lead-hunter/demos/the-beautiful-event-center-las-vegas-micro-we-390.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 347,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Event venue",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "The Beautiful Event Center Las Vegas | Venue and Banquet Hall for Receptions, Micro Weddings, Semina"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-beautiful-event-center-las-vegas-micro-we-390.html",
+        "instagram_url": "https://www.instagram.com/thebeautifuleventcenter/",
+        "facebook_url": "https://www.facebook.com/thebeautifuleventcenter",
+        "contact_form_url": "https://www.thebeautifuleventcenter.com/event-quote",
+        "screenshot_url": "/screenshots/lead_390_the_beautiful_event_center_las_vegas_micro_weddings_venue_re_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_390_the_beautiful_event_center_las_vegas_micro_weddings_venue_re_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_390_the_beautiful_event_center_las_vegas_micro_weddings_venue_re_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.thebeautifuleventcenter.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Event venue, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Event venue",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -10280,6 +10826,160 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 397,
+      "business_name": "CME Event Studio",
+      "category": "Event venue",
+      "location": "Las Vegas, NV, USA",
+      "phone": "(702) 508-4916",
+      "email": "info@createmelv.com",
+      "website": "https://www.createmelv.com/venue",
+      "place_url": "https://www.google.com/maps/place/CME+Event+Studio/data=!4m7!3m6!1s0x80c8c1a9cd39b2f9:0x3b3e8201faca7160!8m2!3d36.132698!4d-115.278106!16s%2Fg%2F11t471y634!19sChIJ-bI5zanByIARYHHK-gGCPjs",
+      "address": "3110 S Durango Dr #202, Las Vegas, NV 89117",
+      "rating": 5.0,
+      "reviews_count": 69,
+      "reviews_snippet": "From day one, Charles was helpful, engaged, responsive, and incredibly flexible in helping us plan our family birthday celebration. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 202, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Event Venue | Create ME Events\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/cme-event-studio-397.html\", \"instagram_url\": \"https://www.instagram.com/createmelv/\", \"facebook_url\": \"https://www.facebook.com/Create-ME-LV-115370386990164\", \"contact_form_url\": \"https://www.createmelv.com/venue#bookvenue\", \"screenshot_url\": \"/screenshots/lead_397_cme_event_studio_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_397_cme_event_studio_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_397_cme_event_studio_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.createmelv.com/venue) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for CME Event Studio",
+      "draft_email_body": "Hi CME Event Studio team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Las Vegas, NV, USA, so I checked out createmelv.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for CME Event Studio:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/cme-event-studio-397.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi CME Event Studio team! Saw your 5.0★ reviews in Las Vegas, NV, USA and noticed a quick mobile conversion gap on createmelv.com. I put together a free modernized website preview for CME Event Studio — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/cme-event-studio-397.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-09 23:08:31",
+      "updated_at": "2026-12-09 23:13:19",
+      "screenshot_desktop": "/screenshots/lead_397_cme_event_studio_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_397_cme_event_studio_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/createmelv/",
+      "facebook_url": "https://www.facebook.com/Create-ME-LV-115370386990164",
+      "contact_form_url": "https://www.createmelv.com/venue#bookvenue",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cme-event-studio-397.html",
+      "draft_dm_msg": "Hey CME Event Studio! Saw your 5.0★ reviews in Las Vegas, NV, USA and whipped up a free modern mobile redesign preview for createmelv.com: 👉 https://ebadali007.github.io/lead-hunter/demos/cme-event-studio-397.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 202,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Event Venue | Create ME Events"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cme-event-studio-397.html",
+        "instagram_url": "https://www.instagram.com/createmelv/",
+        "facebook_url": "https://www.facebook.com/Create-ME-LV-115370386990164",
+        "contact_form_url": "https://www.createmelv.com/venue#bookvenue",
+        "screenshot_url": "/screenshots/lead_397_cme_event_studio_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_397_cme_event_studio_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_397_cme_event_studio_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.createmelv.com/venue) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 393,
+      "business_name": "Renowned Events",
+      "category": "Event venue",
+      "location": "Las Vegas, NV, USA",
+      "phone": "(702) 577-6172",
+      "email": "",
+      "website": "https://www.renownedevents.com/",
+      "place_url": "https://www.google.com/maps/place/Renowned+Events/data=!4m7!3m6!1s0x80c8c3f733f9356f:0x575ee8b7ceb60ccd!8m2!3d36.1534132!4d-115.1552262!16s%2Fg%2F11k51s54q2!19sChIJbzX5M_fDyIARzQy2zrfoXlc",
+      "address": "61 W Utah Ave Ste 141, Las Vegas, NV 89102",
+      "rating": 5.0,
+      "reviews_count": 186,
+      "reviews_snippet": "I seriously don’t even know where to begin. If I could give Renowned Events more than 5 stars, I would! So, 5 stars ⭐️ x10000.. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 257, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"EVENT SPACE LAS VEGAS | Renowned Events\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/renowned-events-393.html\", \"instagram_url\": \"https://www.instagram.com/renownedevents/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://www.renownedevents.com/get-a-quote\", \"screenshot_url\": \"/screenshots/lead_393_renowned_events_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_393_renowned_events_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_393_renowned_events_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.renownedevents.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Renowned Events",
+      "draft_email_body": "Hi Renowned Events team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Las Vegas, NV, USA, so I checked out renownedevents.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Renowned Events:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/renowned-events-393.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Renowned Events team! Saw your 5.0★ reviews in Las Vegas, NV, USA and noticed a quick mobile conversion gap on renownedevents.com. I put together a free modernized website preview for Renowned Events — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/renowned-events-393.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-09 23:08:31",
+      "updated_at": "2026-12-09 23:10:58",
+      "screenshot_desktop": "/screenshots/lead_393_renowned_events_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_393_renowned_events_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/renownedevents/",
+      "facebook_url": "",
+      "contact_form_url": "https://www.renownedevents.com/get-a-quote",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/renowned-events-393.html",
+      "draft_dm_msg": "Hey Renowned Events! Saw your 5.0★ reviews in Las Vegas, NV, USA and whipped up a free modern mobile redesign preview for renownedevents.com: 👉 https://ebadali007.github.io/lead-hunter/demos/renowned-events-393.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 257,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "EVENT SPACE LAS VEGAS | Renowned Events"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/renowned-events-393.html",
+        "instagram_url": "https://www.instagram.com/renownedevents/",
+        "facebook_url": "",
+        "contact_form_url": "https://www.renownedevents.com/get-a-quote",
+        "screenshot_url": "/screenshots/lead_393_renowned_events_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_393_renowned_events_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_393_renowned_events_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.renownedevents.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -26656,6 +27356,615 @@
   ],
   "logs": [
     {
+      "id": 3299,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Event Planners & Venues' in 'Las Vegas, NV, USA'. Dispatched 9 outreach messages. Daily emails: 22/60.",
+      "created_at": "2026-12-09 23:13:52"
+    },
+    {
+      "id": 3298,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'CME Event Studio' at info@createmelv.com",
+      "created_at": "2026-12-09 23:13:19"
+    },
+    {
+      "id": 3297,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@createmelv.com",
+      "created_at": "2026-12-09 23:13:19"
+    },
+    {
+      "id": 3296,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'CME Event Studio' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/cme-event-studio-397.html",
+      "created_at": "2026-12-09 23:13:18"
+    },
+    {
+      "id": 3295,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'CME Event Studio' -> Desktop: screenshots/lead_397_cme_event_studio_desktop.png | Mobile: screenshots/lead_397_cme_event_studio_mobile.png",
+      "created_at": "2026-12-09 23:13:17"
+    },
+    {
+      "id": 3294,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'CME Event Studio' (https://www.createmelv.com/venue) & capturing screenshots...",
+      "created_at": "2026-12-09 23:13:10"
+    },
+    {
+      "id": 3293,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'A Simple Affair Events' at info@asimpleaffairlv.com",
+      "created_at": "2026-12-09 23:12:51"
+    },
+    {
+      "id": 3292,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@asimpleaffairlv.com",
+      "created_at": "2026-12-09 23:12:51"
+    },
+    {
+      "id": 3291,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'A Simple Affair Events' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/a-simple-affair-events-396.html",
+      "created_at": "2026-12-09 23:12:50"
+    },
+    {
+      "id": 3290,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'A Simple Affair Events' -> Desktop: screenshots/lead_396_a_simple_affair_events_desktop.png | Mobile: screenshots/lead_396_a_simple_affair_events_mobile.png",
+      "created_at": "2026-12-09 23:12:50"
+    },
+    {
+      "id": 3289,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'A Simple Affair Events' (https://www.asimpleaffairlv.com/) & capturing screenshots...",
+      "created_at": "2026-12-09 23:12:44"
+    },
+    {
+      "id": 3288,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Serendipity Events' at info@serendipityeventslv.com",
+      "created_at": "2026-12-09 23:12:25"
+    },
+    {
+      "id": 3287,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@serendipityeventslv.com",
+      "created_at": "2026-12-09 23:12:25"
+    },
+    {
+      "id": 3286,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Serendipity Events' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/serendipity-events-395.html",
+      "created_at": "2026-12-09 23:12:24"
+    },
+    {
+      "id": 3285,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Serendipity Events' -> Desktop: screenshots/lead_395_serendipity_events_desktop.png | Mobile: screenshots/lead_395_serendipity_events_mobile.png",
+      "created_at": "2026-12-09 23:12:21"
+    },
+    {
+      "id": 3284,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Serendipity Events' (http://www.serendipityeventslv.com/) & capturing screenshots...",
+      "created_at": "2026-12-09 23:12:14"
+    },
+    {
+      "id": 3283,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Ever After' at marryme@everafter.com",
+      "created_at": "2026-12-09 23:11:43"
+    },
+    {
+      "id": 3282,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to marryme@everafter.com",
+      "created_at": "2026-12-09 23:11:43"
+    },
+    {
+      "id": 3281,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Ever After' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/ever-after-394.html",
+      "created_at": "2026-12-09 23:11:43"
+    },
+    {
+      "id": 3280,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Ever After' -> Desktop: screenshots/lead_394_ever_after_desktop.png | Mobile: screenshots/lead_394_ever_after_mobile.png",
+      "created_at": "2026-12-09 23:11:41"
+    },
+    {
+      "id": 3279,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Ever After' (https://www.everafter.com/) & capturing screenshots...",
+      "created_at": "2026-12-09 23:11:33"
+    },
+    {
+      "id": 3278,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 5/9] Contacted 'Renowned Events' via WhatsApp/Phone at (702) 577-6172",
+      "created_at": "2026-12-09 23:10:58"
+    },
+    {
+      "id": 3277,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (702) 577-6172 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-09 23:10:58"
+    },
+    {
+      "id": 3276,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Renowned Events' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/renowned-events-393.html",
+      "created_at": "2026-12-09 23:10:58"
+    },
+    {
+      "id": 3275,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Renowned Events' -> Desktop: screenshots/lead_393_renowned_events_desktop.png | Mobile: screenshots/lead_393_renowned_events_mobile.png",
+      "created_at": "2026-12-09 23:10:57"
+    },
+    {
+      "id": 3274,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Renowned Events' (https://www.renownedevents.com/) & capturing screenshots...",
+      "created_at": "2026-12-09 23:10:50"
+    },
+    {
+      "id": 3273,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'The Hive Event Studio' at info@thehive-lv.com",
+      "created_at": "2026-12-09 23:10:31"
+    },
+    {
+      "id": 3272,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@thehive-lv.com",
+      "created_at": "2026-12-09 23:10:31"
+    },
+    {
+      "id": 3271,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'The Hive Event Studio' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-hive-event-studio-392.html",
+      "created_at": "2026-12-09 23:10:30"
+    },
+    {
+      "id": 3270,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'The Hive Event Studio' -> Desktop: screenshots/lead_392_the_hive_event_studio_desktop.png | Mobile: screenshots/lead_392_the_hive_event_studio_mobile.png",
+      "created_at": "2026-12-09 23:10:28"
+    },
+    {
+      "id": 3269,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'The Hive Event Studio' (http://thehive-lv.com/) & capturing screenshots...",
+      "created_at": "2026-12-09 23:10:21"
+    },
+    {
+      "id": 3268,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Create ME Events & Rentals' at info@createmelv.com",
+      "created_at": "2026-12-09 23:09:49"
+    },
+    {
+      "id": 3267,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@createmelv.com",
+      "created_at": "2026-12-09 23:09:49"
+    },
+    {
+      "id": 3266,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Create ME Events & Rentals' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/create-me-events-rentals-391.html",
+      "created_at": "2026-12-09 23:09:48"
+    },
+    {
+      "id": 3265,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Create ME Events & Rentals' -> Desktop: screenshots/lead_391_create_me_events_rentals_desktop.png | Mobile: screenshots/lead_391_create_me_events_rentals_mobile.png",
+      "created_at": "2026-12-09 23:09:47"
+    },
+    {
+      "id": 3264,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Create ME Events & Rentals' (http://www.createmelv.com/) & capturing screenshots...",
+      "created_at": "2026-12-09 23:09:41"
+    },
+    {
+      "id": 3263,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays' at support@thebeautifulcompany.org",
+      "created_at": "2026-12-09 23:09:12"
+    },
+    {
+      "id": 3262,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to support@thebeautifulcompany.org",
+      "created_at": "2026-12-09 23:09:12"
+    },
+    {
+      "id": 3261,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/the-beautiful-event-center-las-vegas-micro-we-390.html",
+      "created_at": "2026-12-09 23:09:12"
+    },
+    {
+      "id": 3260,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays' -> Desktop: screenshots/lead_390_the_beautiful_event_center_las_vegas_micro_weddings_venue_re_desktop.png | Mobile: screenshots/lead_390_the_beautiful_event_center_las_vegas_micro_weddings_venue_re_mobile.png",
+      "created_at": "2026-12-09 23:09:10"
+    },
+    {
+      "id": 3259,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays' (https://www.thebeautifuleventcenter.com/) & capturing screenshots...",
+      "created_at": "2026-12-09 23:09:04"
+    },
+    {
+      "id": 3258,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'A to Z Events' at join@atozevents.com",
+      "created_at": "2026-12-09 23:08:42"
+    },
+    {
+      "id": 3257,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to join@atozevents.com",
+      "created_at": "2026-12-09 23:08:42"
+    },
+    {
+      "id": 3256,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'A to Z Events' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/a-to-z-events-389.html",
+      "created_at": "2026-12-09 23:08:41"
+    },
+    {
+      "id": 3255,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'A to Z Events' -> Desktop: screenshots/lead_389_a_to_z_events_desktop.png | Mobile: screenshots/lead_389_a_to_z_events_mobile.png",
+      "created_at": "2026-12-09 23:08:40"
+    },
+    {
+      "id": 3254,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'A to Z Events' (http://www.atozevents.com/) & capturing screenshots...",
+      "created_at": "2026-12-09 23:08:31"
+    },
+    {
+      "id": 3253,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Event Planners & Venues' in 'Las Vegas, NV, USA': Saved 9 new unique leads to database.",
+      "created_at": "2026-12-09 23:08:31"
+    },
+    {
+      "id": 3252,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 2 without IG).",
+      "created_at": "2026-12-09 23:08:31"
+    },
+    {
+      "id": 3251,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Corporate Events Las Vegas' — no real client Instagram ID found.",
+      "created_at": "2026-12-09 23:08:31"
+    },
+    {
+      "id": 3250,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'The Hideaway Event Planners' — no real client Instagram ID found.",
+      "created_at": "2026-12-09 23:08:30"
+    },
+    {
+      "id": 3249,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 24 new real businesses.",
+      "created_at": "2026-12-09 23:08:30"
+    },
+    {
+      "id": 3248,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: A to Z Events | Event management company | Phone: (702) 212-2500 | Address: 8275 S Eastern Ave #200-128, Las Vegas, NV 89123 | Rating: 5.0 (51 reviews) | Website: http://www.atozevents.com/",
+      "created_at": "2026-12-09 23:08:29"
+    },
+    {
+      "id": 3247,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Lotus House Events | Las Vegas Wedding Venue & Corporate Events | Wedding venue | Phone: (702) 232-2226 | Address: 8311 Farm Rd, Las Vegas, NV 89131 | Rating: 4.6 (129 reviews) | Website: https://www.lotushouseevents.com/",
+      "created_at": "2026-12-09 23:08:23"
+    },
+    {
+      "id": 3246,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: The Doyle | Event venue | Phone: (702) 379-5392 | Address: 418 W Mesquite Ave, Las Vegas, NV 89106 | Rating: 4.7 (141 reviews) | Website: http://thedoylelasvegas.com/",
+      "created_at": "2026-12-09 23:08:18"
+    },
+    {
+      "id": 3245,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: Adorn Events LLC | Wedding venue | Phone: (702) 763-7366 | Address: 9555 Del Webb Blvd, Las Vegas, NV 89134 | Rating: 4.9 (107 reviews) | Website: https://www.adornevents.net/",
+      "created_at": "2026-12-09 23:08:08"
+    },
+    {
+      "id": 3244,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: Lakeside Weddings & Events | Wedding venue | Phone: (702) 240-5290 | Address: 2620 Regatta Dr Suite #102, Las Vegas, NV 89128 | Rating: 4.6 (470 reviews) | Website: https://lakesideweddings.com/",
+      "created_at": "2026-12-09 23:08:01"
+    },
+    {
+      "id": 3243,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: OTW Party Events | Event planner | Phone: (702) 626-8895 | Address: 3111 S Valley View Blvd E107, Las Vegas, NV 89102 | Rating: 4.9 (35 reviews) | Website: http://www.otwpartyevents.com/",
+      "created_at": "2026-12-09 23:07:52"
+    },
+    {
+      "id": 3242,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: Keep Memory Alive Event Center | Event venue | Phone: (702) 263-9797 | Address: 888 W Bonneville Ave, Las Vegas, NV 89106 | Rating: 4.7 (49 reviews) | Website: http://www.kmaeventcenterlasvegas.com/",
+      "created_at": "2026-12-09 23:07:43"
+    },
+    {
+      "id": 3241,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Royal Crystal Event Center | Event venue | Phone: (888) 477-8019 | Address: 7207 W Sahara Ave #130, Las Vegas, NV 89117 | Rating: 4.7 (172 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-09 23:07:35"
+    },
+    {
+      "id": 3240,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Royal Crystal Event Center' -> Google Maps listing screenshot saved: screenshots/royal_crystal_event_center_036451_maps.png",
+      "created_at": "2026-12-09 23:07:34"
+    },
+    {
+      "id": 3239,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Vegas Weddings Planner | Wedding planner | Phone: (702) 481-8000 | Address: 6415 S Fort Apache Rd, Las Vegas, NV 89148 | Rating: 5.0 (76 reviews) | Website: http://www.vegasweddingsplanner.com/",
+      "created_at": "2026-12-09 23:07:27"
+    },
+    {
+      "id": 3238,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: By Dzign Event Planning | Event planner | Phone: (702) 684-7300 | Address: 4548 Calimesa St, Las Vegas, NV 89115 | Rating: 5.0 (79 reviews) | Website: https://by-dzign.com/",
+      "created_at": "2026-12-09 23:07:21"
+    },
+    {
+      "id": 3237,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: The Vegas Event Center | Banquet hall | Phone: (702) 384-0771 | Address: 1201 S Las Vegas Blvd, Las Vegas, NV 89104 | Rating: 4.6 (110 reviews) | Website: https://www.vivalasvegasweddings.com/event-center-viva-las-vegas",
+      "created_at": "2026-12-09 23:07:14"
+    },
+    {
+      "id": 3236,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: McNeill & Co Event Planning + Design | Wedding planner | Phone: (702) 336-4454 | Address: 10437 Mount Mitchell Ct, Las Vegas, NV 89149 | Rating: 5.0 (31 reviews) | Website: https://mcneillevents.com/",
+      "created_at": "2026-12-09 23:07:08"
+    },
+    {
+      "id": 3235,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Stupak Las Vegas | Event planner | Phone: (866) 847-5868 | Address: 101 Convention Center Dr #1004, Las Vegas, NV 89109 | Rating: 4.8 (39 reviews) | Website: http://www.stupaklasvegas.com/",
+      "created_at": "2026-12-09 23:07:02"
+    },
+    {
+      "id": 3234,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: CME Event Studio | Event venue | Phone: (702) 508-4916 | Address: 3110 S Durango Dr #202, Las Vegas, NV 89117 | Rating: 5.0 (69 reviews) | Website: https://www.createmelv.com/venue",
+      "created_at": "2026-12-09 23:06:56"
+    },
+    {
+      "id": 3233,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: A Simple Affair Events | Wedding venue | Phone: (725) 213-7187 | Address: 9931 W Charleston Blvd Ste 2, Las Vegas, NV 89117 | Rating: 4.7 (487 reviews) | Website: https://www.asimpleaffairlv.com/",
+      "created_at": "2026-12-09 23:06:48"
+    },
+    {
+      "id": 3232,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Serendipity Events | Event venue | Phone: (702) 333-4477 | Address: 2902 Lake East Dr, Las Vegas, NV 89117 | Rating: 4.8 (187 reviews) | Website: http://www.serendipityeventslv.com/",
+      "created_at": "2026-12-09 23:06:41"
+    },
+    {
+      "id": 3231,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Ever After | Wedding chapel | Phone: (702) 551-1544 | Address: 515 Las Vegas Blvd S, Las Vegas, NV 89101 | Rating: 5.0 (362 reviews) | Website: https://www.everafter.com/",
+      "created_at": "2026-12-09 23:06:32"
+    },
+    {
+      "id": 3230,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Corporate Events Las Vegas | Event planner | Phone: (702) 743-0689 | Address: 4471 Dean Martin Dr, Las Vegas, NV 89103 | Rating: 5.0 (17 reviews) | Website: https://corporateeventslv.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "created_at": "2026-12-09 23:06:25"
+    },
+    {
+      "id": 3229,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Renowned Events | Event venue | Phone: (702) 577-6172 | Address: 61 W Utah Ave Ste 141, Las Vegas, NV 89102 | Rating: 5.0 (186 reviews) | Website: https://www.renownedevents.com/",
+      "created_at": "2026-12-09 23:06:19"
+    },
+    {
+      "id": 3228,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: The Hive Event Studio | Event venue | Phone: (702) 899-3213 | Address: 7207 W Sahara Ave Ste 105, Las Vegas, NV 89117 | Rating: 5.0 (85 reviews) | Website: http://thehive-lv.com/",
+      "created_at": "2026-12-09 23:06:11"
+    },
+    {
+      "id": 3227,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Create ME Events & Rentals | Event planner | Phone: (702) 508-4914 | Address: 3110 S Durango Dr, Las Vegas, NV 89117 | Rating: 4.9 (60 reviews) | Website: http://www.createmelv.com/",
+      "created_at": "2026-12-09 23:06:03"
+    },
+    {
+      "id": 3226,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays | Event venue | Phone: (725) 206-5122 | Address: 850 S Durango Dr #100, Las Vegas, NV 89145 | Rating: 5.0 (111 reviews) | Website: https://www.thebeautifuleventcenter.com/",
+      "created_at": "2026-12-09 23:05:55"
+    },
+    {
+      "id": 3225,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: The Hideaway Event Planners | Event planner | Phone: (702) 850-8850 | Address: 5333 S Arville St Ste 206, Las Vegas, NV 89118 | Rating: 4.7 (42 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-09 23:05:48"
+    },
+    {
+      "id": 3224,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'The Hideaway Event Planners' -> Google Maps listing screenshot saved: screenshots/the_hideaway_event_planners_6a585b_maps.png",
+      "created_at": "2026-12-09 23:05:47"
+    },
+    {
+      "id": 3223,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: A to Z Events | Event management company | Phone: (702) 212-2500 | Address: 8275 S Eastern Ave #200-128, Las Vegas, NV 89123 | Rating: 5.0 (51 reviews) | Website: http://www.atozevents.com/",
+      "created_at": "2026-12-09 23:05:41"
+    },
+    {
+      "id": 3222,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 80 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-09 23:05:32"
+    },
+    {
+      "id": 3221,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Event Planners & Venues in Las Vegas, NV, USA' (target 24 new leads)",
+      "created_at": "2026-12-09 23:04:19"
+    },
+    {
+      "id": 3220,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #30: 'Event Planners & Venues' in 'Las Vegas, NV, USA' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-09 23:04:19"
+    },
+    {
+      "id": 3219,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Canoe' at donations@oliverbonacini.com",
+      "created_at": "2026-12-09 23:04:19"
+    },
+    {
+      "id": 3218,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to donations@oliverbonacini.com",
+      "created_at": "2026-12-09 23:04:19"
+    },
+    {
+      "id": 3217,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Antler Kitchen & Bar' at info@antlerkitchenbar.com",
+      "created_at": "2026-12-09 23:04:18"
+    },
+    {
+      "id": 3216,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@antlerkitchenbar.com",
+      "created_at": "2026-12-09 23:04:18"
+    },
+    {
+      "id": 3215,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Lal Chand Cafe' at redmoonbakeryfdk@gmail.com",
+      "created_at": "2026-12-09 23:04:17"
+    },
+    {
+      "id": 3214,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to redmoonbakeryfdk@gmail.com",
+      "created_at": "2026-12-09 23:04:17"
+    },
+    {
+      "id": 3213,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 10/60 emails sent.",
+      "created_at": "2026-12-09 23:03:21"
+    },
+    {
       "id": 3212,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -26745,625 +28054,16 @@
       "module": "EMAIL",
       "message": "High-deliverability personal outreach email sent via Gmail SMTP to sales@vectorgl.com",
       "created_at": "2026-12-09 04:55:54"
-    },
-    {
-      "id": 3199,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Vector Global Logistics - Atlanta' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/vector-global-logistics-atlanta-386.html",
-      "created_at": "2026-12-09 04:55:53"
-    },
-    {
-      "id": 3198,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Vector Global Logistics - Atlanta' -> Desktop: screenshots/lead_386_vector_global_logistics_atlanta_desktop.png | Mobile: screenshots/lead_386_vector_global_logistics_atlanta_mobile.png",
-      "created_at": "2026-12-09 04:55:46"
-    },
-    {
-      "id": 3197,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Vector Global Logistics - Atlanta' (https://vectorgl.com/) & capturing screenshots...",
-      "created_at": "2026-12-09 04:55:39"
-    },
-    {
-      "id": 3196,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 3/6] Email dispatched directly to 'Juk's Logistics & Investments' at dispatch@juksli.com",
-      "created_at": "2026-12-09 04:55:13"
-    },
-    {
-      "id": 3195,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to dispatch@juksli.com",
-      "created_at": "2026-12-09 04:55:13"
-    },
-    {
-      "id": 3194,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Juk's Logistics & Investments' -> 🚨 BROKEN / DOWN WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/juk-s-logistics-investments-385.html",
-      "created_at": "2026-12-09 04:55:12"
-    },
-    {
-      "id": 3193,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "No website for 'Juk's Logistics & Investments' -> Saved Digital Audit Card: screenshots/lead_385_juk_s_logistics_investments_maps.png",
-      "created_at": "2026-12-09 04:53:34"
-    },
-    {
-      "id": 3192,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Juk's Logistics & Investments' (http://www.juksli.com/) & capturing screenshots...",
-      "created_at": "2026-12-09 04:53:18"
-    },
-    {
-      "id": 3191,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/6] Contacted 'SEKO Logistics Atlanta' via WhatsApp/Phone at (404) 362-0500",
-      "created_at": "2026-12-09 04:52:48"
-    },
-    {
-      "id": 3190,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (404) 362-0500 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-09 04:52:48"
-    },
-    {
-      "id": 3189,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'SEKO Logistics Atlanta' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/seko-logistics-atlanta-384.html",
-      "created_at": "2026-12-09 04:52:48"
-    },
-    {
-      "id": 3188,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'SEKO Logistics Atlanta' -> Desktop: screenshots/lead_384_seko_logistics_atlanta_desktop.png | Mobile: screenshots/lead_384_seko_logistics_atlanta_mobile.png",
-      "created_at": "2026-12-09 04:52:47"
-    },
-    {
-      "id": 3187,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'SEKO Logistics Atlanta' (https://www.sekologistics.com/en/regions/north-america/united-states/seko-logistics-atlanta-domestic/?utm_source=GMBListing&utm_medium=organic&utm_campaign=atlanta&vdr=md) & capturing screenshots...",
-      "created_at": "2026-12-09 04:52:39"
-    },
-    {
-      "id": 3186,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 1/6] Contacted 'Americas Mart Logistics LLC' via WhatsApp/Phone at (877) 588-8930",
-      "created_at": "2026-12-09 04:52:07"
-    },
-    {
-      "id": 3185,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (877) 588-8930 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-09 04:52:07"
-    },
-    {
-      "id": 3184,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Americas Mart Logistics LLC' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/americas-mart-logistics-llc-383.html",
-      "created_at": "2026-12-09 04:52:07"
-    },
-    {
-      "id": 3183,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Americas Mart Logistics LLC' -> Desktop: screenshots/lead_383_americas_mart_logistics_llc_desktop.png | Mobile: screenshots/lead_383_americas_mart_logistics_llc_mobile.png",
-      "created_at": "2026-12-09 04:52:04"
-    },
-    {
-      "id": 3182,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Americas Mart Logistics LLC' (https://www.americasmart.com/exhibit/logistics) & capturing screenshots...",
-      "created_at": "2026-12-09 04:51:44"
-    },
-    {
-      "id": 3181,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Logistics & Freight Services' in 'Atlanta, GA, USA': Saved 6 new unique leads to database.",
-      "created_at": "2026-12-09 04:51:44"
-    },
-    {
-      "id": 3180,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 6 leads with verified real @IG IDs (skipped 18 without IG).",
-      "created_at": "2026-12-09 04:51:44"
-    },
-    {
-      "id": 3179,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Future Forwarding Company' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:51:44"
-    },
-    {
-      "id": 3178,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'K Line Logistics USA Inc' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:51:33"
-    },
-    {
-      "id": 3177,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'NLG Logistics' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:51:23"
-    },
-    {
-      "id": 3176,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'ATLFreight.com' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:51:23"
-    },
-    {
-      "id": 3175,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'AERO Logistics' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:49:44"
-    },
-    {
-      "id": 3174,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'PTS Logistics Group' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:48:32"
-    },
-    {
-      "id": 3173,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Southeastern Freight Lines' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:48:31"
-    },
-    {
-      "id": 3172,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Flint Logistics LLC' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:48:30"
-    },
-    {
-      "id": 3171,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'ALG Worldwide Logistics Atlanta' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:46:52"
-    },
-    {
-      "id": 3170,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'ATL XPD Freight Fowarder and Expedited Shipping Company' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:46:47"
-    },
-    {
-      "id": 3169,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Mile Marker Logistics' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:46:20"
-    },
-    {
-      "id": 3168,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Allen Rice Randolph Logistics LLC' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:46:19"
-    },
-    {
-      "id": 3167,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'DCB LOGISTICS LLC (Freight Force ATL)' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:46:17"
-    },
-    {
-      "id": 3166,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'AJC Logistics, LLC' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:46:14"
-    },
-    {
-      "id": 3165,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Staton Logistics Partners LLC' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:46:13"
-    },
-    {
-      "id": 3164,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'MBM International Logistics' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:46:12"
-    },
-    {
-      "id": 3163,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Omni Logistics - Atlanta' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:46:09"
-    },
-    {
-      "id": 3162,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Freedom Freight Services' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 04:46:05"
-    },
-    {
-      "id": 3161,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 24 new real businesses.",
-      "created_at": "2026-12-09 04:46:03"
-    },
-    {
-      "id": 3160,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Future Forwarding Company | Freight forwarding service | Phone: (404) 608-0060 | Address: 4380 International Pkwy, Atlanta, GA 30354 | Rating: 4.3 (25 reviews) | Website: http://www.futureforwarding.com/",
-      "created_at": "2026-12-09 04:46:02"
-    },
-    {
-      "id": 3159,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: K Line Logistics USA Inc | Freight forwarding service | Phone: (404) 363-9000 | Address: 4345 International Pkwy #101, Atlanta, GA 30354 | Rating: 4.9 (10 reviews) | Website: https://www.us.klinelogistics.com/",
-      "created_at": "2026-12-09 04:45:48"
-    },
-    {
-      "id": 3158,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: NLG Logistics | Logistics service | Phone: (404) 362-4300 | Address: 760 Atlanta S Pkwy #100, College Park, GA 30349 | Rating: 4.3 (12 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-09 04:45:31"
-    },
-    {
-      "id": 3157,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'NLG Logistics' -> Google Maps listing screenshot saved: screenshots/nlg_logistics_c4c7a4_maps.png",
-      "created_at": "2026-12-09 04:45:31"
-    },
-    {
-      "id": 3156,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Crane Worldwide Logistics - Atlanta | Logistics service | Phone: (678) 586-2500 | Address: 185 Southside Industrial Pkwy Ste A, Atlanta, GA 30354 | Rating: 4.0 (32 reviews) | Website: https://craneww.com/locations/usa/atlanta/",
-      "created_at": "2026-12-09 04:45:24"
-    },
-    {
-      "id": 3155,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: ATLFreight.com | Trucking company | Phone: (404) 361-2753 | Address: 4750 S Park Blvd, Ellenwood, GA 30294 | Rating: 4.1 (112 reviews) | Website: http://www.atlfreight.com/",
-      "created_at": "2026-12-09 04:45:15"
-    },
-    {
-      "id": 3154,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: AERO Logistics | Logistics service | Phone: (404) 264-5505 | Address: 561 Airport S Pkwy, Atlanta, GA 30349 | Rating: 4.6 (16 reviews) | Website: http://aerologistics.net/",
-      "created_at": "2026-12-09 04:45:03"
-    },
-    {
-      "id": 3153,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: PTS Logistics Group | Logistics service | Phone: (404) 496-8263 | Address: 6215 Fulton Industrial Blvd SW, Atlanta, GA 30336 | Rating: 4.9 (20 reviews) | Website: http://www.pts-ga.com/",
-      "created_at": "2026-12-09 04:44:57"
-    },
-    {
-      "id": 3152,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Southeastern Freight Lines | Freight forwarding service | Phone: (404) 622-3938 | Address: 1045 S River Industrial Blvd SE, Atlanta, GA 30315 | Rating: 4.3 (123 reviews) | Website: https://www.sefl.com/",
-      "created_at": "2026-12-09 04:44:49"
-    },
-    {
-      "id": 3151,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Flint Logistics LLC | Logistics service | Phone: (678) 759-2123 | Address: 510 Plaza Dr, Atlanta, GA 30349 | Rating: 5.0 (1 reviews) | Website: http://www.flintlogisticsllc.com/",
-      "created_at": "2026-12-09 04:44:43"
-    },
-    {
-      "id": 3150,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: ALG Worldwide Logistics Atlanta | Freight forwarding service | Phone: (404) 675-9977 | Address: 4799 Aviation Pkwy Ste d, Atlanta, GA 30349 | Rating: 3.9 (10 reviews) | Website: https://www.algworldwide.com/",
-      "created_at": "2026-12-09 04:44:33"
-    },
-    {
-      "id": 3149,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: ATL XPD Freight Fowarder and Expedited Shipping Company | Shipping service | Phone: (770) 449-4740 | Address: 2200 Norcross Pkwy, Norcross, GA 30071 | Rating: 5.0 (1 reviews) | Website: http://www.atlxpd.com/",
-      "created_at": "2026-12-09 04:44:22"
-    },
-    {
-      "id": 3148,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Mile Marker Logistics | Logistics service | Phone: (404) 793-1388 | Address: 4099 Old Dixie Hwy, Atlanta, GA 30354 | Rating: 4.6 (27 reviews) | Website: http://www.milemarkerlogistics.com/",
-      "created_at": "2026-12-09 04:43:48"
-    },
-    {
-      "id": 3147,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Wolf Logistics Solutions LLC | Logistics service | Phone: (833) 800-9653 | Address: 1055 Howell Ml Rd 8th Floor, Atlanta, GA 30318 | Rating: 5.0 (10 reviews) | Website: https://www.wlsfreight.com/",
-      "created_at": "2026-12-09 04:43:39"
-    },
-    {
-      "id": 3146,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Allen Rice Randolph Logistics LLC | Trucking company | Phone: (844) 601-6030 | Address: 120 Ralph McGill Blvd NE Apt 310, Atlanta, GA 30308 | Rating: 4.0 (4 reviews) | Website: http://www.allenricerandolph.com/",
-      "created_at": "2026-12-09 04:43:20"
-    },
-    {
-      "id": 3145,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: DCB LOGISTICS LLC (Freight Force ATL) | Transportation service | Phone: (404) 366-9901 | Address: 4345 International Pkwy #110, Atlanta, GA 30349 | Rating: 4.2 (10 reviews) | Website: https://www.freightforce.com/",
-      "created_at": "2026-12-09 04:43:11"
-    },
-    {
-      "id": 3144,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: AJC Logistics, LLC | Shipping service | Phone: (404) 252-6750 | Address: 1000 Abernathy Rd NE Ste 600, Sandy Springs, GA 30328 | Rating: 3.3 (129 reviews) | Website: https://www.ajclogistics.com/",
-      "created_at": "2026-12-09 04:43:03"
-    },
-    {
-      "id": 3143,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Vector Global Logistics - Atlanta | Logistics service | Phone: (404) 554-1150 | Address: 887 West Marietta St NW N109, Atlanta, GA 30318 | Rating: 3.9 (15 reviews) | Website: https://vectorgl.com/",
-      "created_at": "2026-12-09 04:42:56"
-    },
-    {
-      "id": 3142,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Staton Logistics Partners LLC | Freight forwarding service | Phone: (877) 513-9112 | Address: 6215 Fulton Industrial Blvd SW, Atlanta, GA 30336 | Rating: 4.2 (81 reviews) | Website: http://www.shiprsg.com/",
-      "created_at": "2026-12-09 04:42:31"
-    },
-    {
-      "id": 3141,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Juk's Logistics & Investments | Logistics service | Phone: (800) 897-6948 | Address: N/A | Rating: 5.0 (39 reviews) | Website: http://www.juksli.com/",
-      "created_at": "2026-12-09 04:42:23"
-    },
-    {
-      "id": 3140,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: MBM International Logistics | Freight forwarding service | Phone: (404) 684-8988 | Address: 3540 Empire Blvd SW, Atlanta, GA 30354 | Rating: 3.7 (3 reviews) | Website: http://www.mbminternational.net/",
-      "created_at": "2026-12-09 04:42:17"
-    },
-    {
-      "id": 3139,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: SEKO Logistics Atlanta | Freight forwarding service | Phone: (404) 362-0500 | Address: 4350 International Pkwy C, Atlanta, GA 30354 | Rating: 3.7 (52 reviews) | Website: https://www.sekologistics.com/en/regions/north-america/united-states/seko-logistics-atlanta-domestic/?utm_source=GMBListing&utm_medium=organic&utm_campaign=atlanta&vdr=md",
-      "created_at": "2026-12-09 04:42:08"
-    },
-    {
-      "id": 3138,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Americas Mart Logistics LLC | Freight forwarding service | Phone: (877) 588-8930 | Address: 4361 International Pkwy, Atlanta, GA 30354 | Rating: 4.3 (31 reviews) | Website: https://www.americasmart.com/exhibit/logistics",
-      "created_at": "2026-12-09 04:42:01"
-    },
-    {
-      "id": 3137,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Omni Logistics - Atlanta | Logistics service | Phone: (404) 362-9802 | Address: 6150 Lagrange Blvd SW, Atlanta, GA 30336 | Rating: 4.0 (26 reviews) | Website: https://omnilogistics.com/locations/omni-logistics-atlanta-logistics-company-in-atlanta-georgia/?y_source=1_NTI1NjQ2NjktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "created_at": "2026-12-09 04:41:52"
-    },
-    {
-      "id": 3136,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Freedom Freight Services | Trucking company | Phone: (404) 699-2700 | Address: 2751 Buford Hwy Ste 800, Atlanta, GA 30324 | Rating: 4.5 (109 reviews) | Website: http://www.freedomfreightservices.com/",
-      "created_at": "2026-12-09 04:41:42"
-    },
-    {
-      "id": 3135,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 75 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-09 04:41:35"
-    },
-    {
-      "id": 3134,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Logistics & Freight Services in Atlanta, GA, USA' (target 24 new leads)",
-      "created_at": "2026-12-09 04:40:29"
-    },
-    {
-      "id": 3133,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #29: 'Logistics & Freight Services' in 'Atlanta, GA, USA' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-09 04:40:29"
-    },
-    {
-      "id": 3132,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'EBONI & IVORY' at info@eihairextensions.co.uk",
-      "created_at": "2026-12-09 04:40:29"
-    },
-    {
-      "id": 3131,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@eihairextensions.co.uk",
-      "created_at": "2026-12-09 04:40:29"
-    },
-    {
-      "id": 3130,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'News Cafe' at hello@newscafesouthbeach.com",
-      "created_at": "2026-12-09 04:40:28"
-    },
-    {
-      "id": 3129,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@newscafesouthbeach.com",
-      "created_at": "2026-12-09 04:40:28"
-    },
-    {
-      "id": 3128,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'JOEY King St' at accessibility@joeyrestaurants.com",
-      "created_at": "2026-12-09 04:40:27"
-    },
-    {
-      "id": 3127,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to accessibility@joeyrestaurants.com",
-      "created_at": "2026-12-09 04:40:27"
-    },
-    {
-      "id": 3126,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-09 04:39:55"
-    },
-    {
-      "id": 3125,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Fine Dining & Restaurants' in 'Ottawa, ON, Canada'. Dispatched 9 outreach messages. Daily emails: 21/60.",
-      "created_at": "2026-12-08 20:11:04"
-    },
-    {
-      "id": 3124,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Arlo Wine & Restaurant' at info@restaurantarlo.com",
-      "created_at": "2026-12-08 20:10:11"
-    },
-    {
-      "id": 3123,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@restaurantarlo.com",
-      "created_at": "2026-12-08 20:10:11"
-    },
-    {
-      "id": 3122,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Arlo Wine & Restaurant' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/arlo-wine-restaurant-382.html",
-      "created_at": "2026-12-08 20:10:10"
-    },
-    {
-      "id": 3121,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Arlo Wine & Restaurant' -> Desktop: screenshots/lead_382_arlo_wine_restaurant_desktop.png | Mobile: screenshots/lead_382_arlo_wine_restaurant_mobile.png",
-      "created_at": "2026-12-08 20:10:04"
-    },
-    {
-      "id": 3120,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Arlo Wine & Restaurant' (http://www.restaurantarlo.com/) & capturing screenshots...",
-      "created_at": "2026-12-08 20:09:55"
-    },
-    {
-      "id": 3119,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Restaurant e18hteen' at events@restaurant18.com",
-      "created_at": "2026-12-08 20:09:24"
-    },
-    {
-      "id": 3118,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to events@restaurant18.com",
-      "created_at": "2026-12-08 20:09:24"
-    },
-    {
-      "id": 3117,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Restaurant e18hteen' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/restaurant-e18hteen-381.html",
-      "created_at": "2026-12-08 20:09:22"
-    },
-    {
-      "id": 3116,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Restaurant e18hteen' -> Desktop: screenshots/lead_381_restaurant_e18hteen_desktop.png | Mobile: screenshots/lead_381_restaurant_e18hteen_mobile.png",
-      "created_at": "2026-12-08 20:09:22"
-    },
-    {
-      "id": 3115,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Restaurant e18hteen' (http://www.restaurant18.com/) & capturing screenshots...",
-      "created_at": "2026-12-08 20:09:16"
-    },
-    {
-      "id": 3114,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Stofa Restaurant' at info@stofarestaurant.com",
-      "created_at": "2026-12-08 20:08:50"
-    },
-    {
-      "id": 3113,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@stofarestaurant.com",
-      "created_at": "2026-12-08 20:08:50"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 29,
-    "current_city": "Atlanta, GA, USA",
-    "current_category": "Logistics & Freight Services",
-    "total_cycles_completed": 29,
-    "last_run_at": "2026-12-09 04:57:36",
+    "rotation_index": 30,
+    "current_city": "Las Vegas, NV, USA",
+    "current_category": "Event Planners & Venues",
+    "total_cycles_completed": 30,
+    "last_run_at": "2026-12-09 23:13:52",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
