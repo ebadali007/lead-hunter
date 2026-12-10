@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nutrifit Gym — Strength &amp; Conditioning in Liverpool</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,500;0,600;0,700;0,800;1,700&family=Kumbh+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Kumbh Sans', sans-serif; color: #7B7E86; background: #ffffff; }
+    .font-kanit { font-family: 'Kanit', sans-serif; }
+    .stroke-text { -webkit-text-stroke: 1.6px #ffffff; color: transparent; }
+    /* Skewed Red Parallelogram Button (.btn) */
+    .skew-btn {
+      position: relative; display: inline-flex; align-items: center; justify-content: center;
+      color: #ffffff; z-index: 1; transition: color 0.4s ease;
+    }
+    .skew-btn::before {
+      content: ""; position: absolute; inset: 0; background: #F41E1E;
+      transform: skewX(-14deg); border-radius: 4px; z-index: -1; transition: background 0.4s ease;
+    }
+    .skew-btn:hover::before { background: #1C1C1C; }
+    .skew-btn-dark:hover::before { background: #ffffff; }
+    .skew-btn-dark:hover { color: #1C1C1C; }
+    .gym-tab.active { background: #F41E1E; color: #ffffff; }
+    .reveal { opacity: 0; transform: translateY(28px); transition: all 0.7s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- SLANTED MULTI-ZONE WHITE HEADER -->
+  <header class="sticky top-0 z-40 bg-white shadow-sm">
+    <div class="max-w-[1440px] mx-auto flex items-stretch justify-between">
+      <a href="#" class="px-5 sm:px-8 py-4 flex items-center text-lg font-kanit border-r border-[#E3E3E3]">
+        <span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><polygon points="6,4 38,4 34,36 2,36" fill="#F41E1E"/><path d="M22 10l-7 11h6l-3 9 9-12h-6l1-8z" fill="#fff"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#1C1C1C;">Nutrifit Gym</span></span>
+      </a>
+
+      <div class="hidden lg:flex flex-col flex-1">
+        <div class="px-8 py-2 border-b border-[#E3E3E3] text-xs flex items-center justify-between text-[#7B7E86]">
+          <span class="inline-flex items-center gap-4">
+            <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Mon – Sat: 5:30 AM – 10:00 PM</span>
+            <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Liverpool</span>
+          </span>
+          <span class="font-semibold text-[#1C1C1C]">5.0★ (13+ Members Rated)</span>
+        </div>
+        <div class="px-8 py-3.5 flex items-center justify-between">
+          <nav class="flex items-center gap-7 font-kanit text-sm font-semibold uppercase tracking-wider text-[#1C1C1C]">
+            <a href="#" class="text-[#F41E1E]">Home</a>
+            <a href="#about" class="hover:text-[#F41E1E] transition">About</a>
+            <a href="#programs" class="hover:text-[#F41E1E] transition">Programs</a>
+            <a href="#pricing" class="hover:text-[#F41E1E] transition">Pricing</a>
+            <a href="#reviews" class="hover:text-[#F41E1E] transition">Reviews</a>
+          </nav>
+          <a href="#booking-modal" class="inline-flex items-center gap-2 text-sm font-kanit font-bold text-[#1C1C1C]">
+            <span class="text-[#F41E1E]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span> Book Online Anytime
+          </a>
+        </div>
+      </div>
+
+      <div class="px-5 sm:px-8 flex items-center border-l border-[#E3E3E3]">
+        <button onclick="openBookingModal('Free 7-Day Trial Pass')" class="skew-btn px-6 py-3 text-xs sm:text-sm font-kanit font-semibold uppercase tracking-wider">
+          <span>Free Trial</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- DARK ATHLETIC HERO WITH HOLLOW STROKE HEADLINE -->
+  <section class="relative bg-[#0B0C10] text-white min-h-[620px] flex items-center overflow-hidden">
+    <img src="../assets/themes/gym_hero.jpg" alt="Nutrifit Gym" class="absolute inset-0 w-full h-full object-cover opacity-80" />
+    <div class="absolute inset-0 bg-gradient-to-r from-[#0B0C10] via-[#0B0C10]/70 to-transparent"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-10 py-24 w-full">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2.5 text-xs font-kanit uppercase tracking-[0.2em] font-semibold text-white mb-5">
+          <span class="w-2.5 h-2.5 bg-[#F41E1E] inline-block"></span>
+          <span>WELCOME TO Nutrifit Gym · Liverpool</span>
+        </div>
+
+        <h1 class="font-kanit text-5xl sm:text-7xl lg:text-[80px] font-extrabold leading-[1.03] uppercase tracking-tight">
+          Redefine Your <span class="stroke-text block">Strength</span> Every Day.
+        </h1>
+
+        <p class="mt-6 text-base text-[#b5b8c2] max-w-lg leading-relaxed">
+          Elite strength racks, high-energy coaching, and a supportive Liverpool training community built for real measurable progress.
+        </p>
+
+        <div class="mt-9 flex flex-wrap items-center gap-5">
+          <button onclick="openBookingModal('Free Trial Session')" class="skew-btn skew-btn-dark px-9 py-4 font-kanit text-sm font-semibold uppercase tracking-wider">
+            <span>Book Free Session</span>
+          </button>
+          <a href="#pricing" class="font-kanit text-sm uppercase tracking-widest text-white hover:text-[#F41E1E] underline underline-offset-8 transition">
+            View Memberships
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-COLUMN FEATURE CARDS -->
+  <section id="programs" class="max-w-7xl mx-auto px-5 sm:px-10 py-20 reveal">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+      <div class="p-8 bg-[#F3F3F3] border-b-4 border-transparent hover:border-[#F41E1E] transition-all duration-300">
+        <div class="w-12 h-12 bg-[#F41E1E] text-white flex items-center justify-center font-kanit font-bold text-lg mb-5" style="transform:skewX(-10deg);">01</div>
+        <h3 class="font-kanit text-2xl font-bold text-[#1C1C1C]">Power &amp; Strength</h3>
+        <p class="mt-2.5 text-sm leading-relaxed">Competition-grade squat racks, Olympic platforms, and progressive strength programming.</p>
+      </div>
+      <div class="p-8 bg-[#F3F3F3] border-b-4 border-transparent hover:border-[#F41E1E] transition-all duration-300">
+        <div class="w-12 h-12 bg-[#F41E1E] text-white flex items-center justify-center font-kanit font-bold text-lg mb-5" style="transform:skewX(-10deg);">02</div>
+        <h3 class="font-kanit text-2xl font-bold text-[#1C1C1C]">HIIT &amp; Conditioning</h3>
+        <p class="mt-2.5 text-sm leading-relaxed">Coach-led metabolic sessions engineered to torch calories and build explosive stamina.</p>
+      </div>
+      <div class="p-8 bg-[#F3F3F3] border-b-4 border-transparent hover:border-[#F41E1E] transition-all duration-300">
+        <div class="w-12 h-12 bg-[#F41E1E] text-white flex items-center justify-center font-kanit font-bold text-lg mb-5" style="transform:skewX(-10deg);">03</div>
+        <h3 class="font-kanit text-2xl font-bold text-[#1C1C1C]">1-on-1 Personal Coaching</h3>
+        <p class="mt-2.5 text-sm leading-relaxed">Certified trainers designing custom training and nutrition plans around your schedule.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT ABOUT + INTERACTIVE MISSION / VISION / GOAL TABS -->
+  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-10 py-14 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+    <div class="lg:col-span-6 relative">
+      <img src="../assets/themes/gym_training.jpg" alt="Training at Nutrifit Gym" class="w-full aspect-[4/3] object-cover shadow-xl" />
+      <div class="absolute bottom-5 left-5 bg-[#F41E1E] text-white px-5 py-3 font-kanit font-bold uppercase tracking-wider text-sm shadow-lg">
+        5.0★ Rated · 13+ Reviews
+      </div>
+    </div>
+    <div class="lg:col-span-6">
+      <div class="text-xs font-kanit uppercase tracking-[0.2em] text-[#F41E1E] font-semibold mb-2">MORE ABOUT US</div>
+      <h2 class="font-kanit text-3xl sm:text-5xl font-bold text-[#1C1C1C] uppercase leading-tight">Train Harder. Recover Smarter.</h2>
+      <div class="mt-6 flex gap-2">
+        <button onclick="switchGymTab(0, this)" class="gym-tab active px-5 py-2.5 text-xs font-kanit uppercase font-semibold bg-[#F3F3F3] text-[#1C1C1C] transition">Our Mission</button>
+        <button onclick="switchGymTab(1, this)" class="gym-tab px-5 py-2.5 text-xs font-kanit uppercase font-semibold bg-[#F3F3F3] text-[#1C1C1C] transition">Our Coaching</button>
+        <button onclick="switchGymTab(2, this)" class="gym-tab px-5 py-2.5 text-xs font-kanit uppercase font-semibold bg-[#F3F3F3] text-[#1C1C1C] transition">Our Community</button>
+      </div>
+      <p id="gym-tab-copy" class="mt-5 text-sm sm:text-base leading-relaxed text-[#7B7E86]">
+        At Nutrifit Gym, our mission is to make elite coaching, clean modern equipment, and real accountability accessible to every member in Liverpool.
+      </p>
+      <div class="mt-7">
+        <button onclick="openBookingModal('Free Gym Tour')" class="skew-btn px-7 py-3.5 font-kanit text-sm uppercase font-semibold tracking-wider">
+          <span>Book Your Tour</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-TIER MEMBERSHIP PRICING -->
+  <section id="pricing" class="max-w-7xl mx-auto px-5 sm:px-10 py-24 reveal">
+    <div class="text-center max-w-xl mx-auto mb-14">
+      <div class="text-xs font-kanit uppercase tracking-[0.2em] text-[#F41E1E] font-semibold mb-2">MEMBERSHIP PLANS</div>
+      <h2 class="font-kanit text-3xl sm:text-5xl font-bold text-[#1C1C1C] uppercase">Flexible Monthly Plans</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+      
+        <div class="p-8 border-2 bg-[#F3F3F3] text-[#1C1C1C] border-[#E3E3E3] flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 shadow-sm hover:shadow-xl">
+          <div>
+            <div class="text-xs font-kanit uppercase tracking-widest text-[#F41E1E] font-semibold mb-2">Full Floor Access</div>
+            <h3 class="font-kanit text-2xl font-bold">Starter Pass</h3>
+            <div class="mt-4 pb-6 border-b border-black/10 flex items-baseline gap-1">
+              <span class="font-kanit text-5xl font-extrabold">$39</span>
+              <span class="text-xs opacity-70">/ month</span>
+            </div>
+            <ul class="mt-6 space-y-3"><li class="flex items-center gap-2.5 text-sm"><span class="text-[#F41E1E]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Unlimited gym &amp; cardio zone</span></li><li class="flex items-center gap-2.5 text-sm"><span class="text-[#F41E1E]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Locker room &amp; recovery lounge</span></li><li class="flex items-center gap-2.5 text-sm"><span class="text-[#F41E1E]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>1 free intro coaching session</span></li></ul>
+          </div>
+          <button onclick="openBookingModal('Starter Pass Membership')" class="mt-8 skew-btn w-full py-3.5 text-sm font-kanit font-semibold uppercase tracking-wider">
+            <span>Choose This Plan</span>
+          </button>
+        </div>
+        
+        <div class="p-8 border-2 bg-[#1C1C1C] text-white border-[#F41E1E] scale-[1.02] flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 shadow-sm hover:shadow-xl">
+          <div>
+            <div class="text-xs font-kanit uppercase tracking-widest text-[#F41E1E] font-semibold mb-2">Most Popular</div>
+            <h3 class="font-kanit text-2xl font-bold">Pro Performance</h3>
+            <div class="mt-4 pb-6 border-b border-white/15 flex items-baseline gap-1">
+              <span class="font-kanit text-5xl font-extrabold">$69</span>
+              <span class="text-xs opacity-70">/ month</span>
+            </div>
+            <ul class="mt-6 space-y-3"><li class="flex items-center gap-2.5 text-sm"><span class="text-[#F41E1E]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>All group HIIT &amp; strength classes</span></li><li class="flex items-center gap-2.5 text-sm"><span class="text-[#F41E1E]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Bi-weekly body composition scan</span></li><li class="flex items-center gap-2.5 text-sm"><span class="text-[#F41E1E]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Unlimited guest weekend pass</span></li></ul>
+          </div>
+          <button onclick="openBookingModal('Pro Performance Membership')" class="mt-8 skew-btn w-full py-3.5 text-sm font-kanit font-semibold uppercase tracking-wider">
+            <span>Choose This Plan</span>
+          </button>
+        </div>
+        
+        <div class="p-8 border-2 bg-[#F3F3F3] text-[#1C1C1C] border-[#E3E3E3] flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 shadow-sm hover:shadow-xl">
+          <div>
+            <div class="text-xs font-kanit uppercase tracking-widest text-[#F41E1E] font-semibold mb-2">1-on-1 Results</div>
+            <h3 class="font-kanit text-2xl font-bold">Elite Coaching</h3>
+            <div class="mt-4 pb-6 border-b border-black/10 flex items-baseline gap-1">
+              <span class="font-kanit text-5xl font-extrabold">$129</span>
+              <span class="text-xs opacity-70">/ month</span>
+            </div>
+            <ul class="mt-6 space-y-3"><li class="flex items-center gap-2.5 text-sm"><span class="text-[#F41E1E]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Dedicated personal trainer sessions</span></li><li class="flex items-center gap-2.5 text-sm"><span class="text-[#F41E1E]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Custom nutrition &amp; recovery roadmap</span></li><li class="flex items-center gap-2.5 text-sm"><span class="text-[#F41E1E]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>24/7 priority studio access</span></li></ul>
+          </div>
+          <button onclick="openBookingModal('Elite Coaching Membership')" class="mt-8 skew-btn w-full py-3.5 text-sm font-kanit font-semibold uppercase tracking-wider">
+            <span>Choose This Plan</span>
+          </button>
+        </div>
+        
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section id="reviews" class="bg-[#1C1C1C] text-white py-20 reveal">
+    <div class="max-w-4xl mx-auto px-5 text-center">
+      <div class="mb-4"><span class="inline-flex items-center gap-0.5 text-[#FFB539]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+      <blockquote class="font-kanit text-2xl sm:text-3xl font-medium leading-snug">“Amazing equipment and facilities. The instructor led classes deliver every time, they even get involved to keep the tempo high. Great run club on Saturdays, coffee and pastries included. Awesome vibe all round”</blockquote>
+      <div class="mt-5 text-xs uppercase tracking-widest text-[#9fa2ad]">Verified Member · Nutrifit Gym</div>
+    </div>
+  </section>
+
+  <!-- DARK FOOTER -->
+  <footer class="bg-[#202020] text-[#9fa2ad] py-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <div class="text-lg font-kanit mb-2"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><polygon points="6,4 38,4 34,36 2,36" fill="#F41E1E"/><path d="M22 10l-7 11h6l-3 9 9-12h-6l1-8z" fill="#fff"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Nutrifit Gym</span></span></div>
+        <div class="text-xs">5 Brook St, Liverpool L3 9PP, United Kingdom · Book Online Anytime</div>
+      </div>
+      <div class="text-xs">© 2026 Nutrifit Gym. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    const gymCopies = [
+      "At Nutrifit Gym, our mission is to make elite coaching, clean modern equipment, and real accountability accessible to every member in Liverpool.",
+      "Every trainer on our floor is certified in strength, mobility, and injury-safe progression so you hit personal bests without burnout.",
+      "No egos, no overcrowding — just a high-energy Liverpool training floor where beginners and athletes push forward together."
+    ];
+    function switchGymTab(i, btn) {
+      document.querySelectorAll('.gym-tab').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('gym-tab-copy').textContent = gymCopies[i];
+    }
+  </script>
+  
+  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
+    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
+      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
+      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#F41E1E;">Nutrifit Gym</div>
+      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Claim Your Free Trial Pass</h3>
+      <p class="text-xs text-slate-500 mb-6">Step onto the Nutrifit Gym floor and experience a complimentary session.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
+        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#F41E1E;color:#ffffff;">
+          Confirm Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
+  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
+    <div class="leading-snug min-w-0">
+      <div class="font-semibold text-white truncate">Preview for Nutrifit Gym</div>
+      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
+    </div>
+    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20Nutrifit%20Gym%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
+      Launch Site
+    </a>
+    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
+  </div>
+
+  <script>
+    function openBookingModal(serviceName) {
+      const m = document.getElementById('booking-modal');
+      const inp = document.getElementById('modal-service-input');
+      if (inp && serviceName) inp.value = serviceName;
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeBookingModal() {
+      const m = document.getElementById('booking-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    function submitPreviewForm(e) {
+      e.preventDefault();
+      closeBookingModal();
+      const t = document.createElement('div');
+      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
+      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on Nutrifit Gym\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 5500);
+    }
+    // Smooth Scroll-Reveal Observer
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          revObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
+  </script>
+
+</body>
+</html>

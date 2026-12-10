@@ -1,23 +1,23 @@
 {
   "stats": {
-    "date": "2026-12-09",
-    "current_dow": 3,
-    "total_leads": 389,
-    "today_leads": 15,
-    "high_priority": 125,
+    "date": "2026-12-10",
+    "current_dow": 4,
+    "total_leads": 398,
+    "today_leads": 9,
+    "high_priority": 127,
     "hot_leads": 1,
-    "emails_today": 24,
+    "emails_today": 13,
     "daily_email_limit": 60,
-    "whatsapps_today": 3,
+    "whatsapps_today": 2,
     "daily_whatsapp_limit": 45,
-    "replies_today": 0,
-    "total_replies": 7,
+    "replies_today": 1,
+    "total_replies": 8,
     "leads_dow": {
       "0": 63,
       "1": 53,
       "2": 81,
       "3": 64,
-      "4": 25,
+      "4": 34,
       "5": 45,
       "6": 58
     },
@@ -26,26 +26,26 @@
       "1": 63,
       "2": 67,
       "3": 81,
-      "4": 43,
+      "4": 58,
       "5": 72,
       "6": 96
     },
-    "lead_growth": "-21.0%",
-    "outreach_growth": "+20.9%",
+    "lead_growth": "-46.9%",
+    "outreach_growth": "-28.4%",
     "filter_counts": {
-      "all": 389,
-      "high_priority": 125,
+      "all": 398,
+      "high_priority": 127,
       "hot": 1,
-      "email_sent": 234,
-      "wa_sent": 102,
-      "high_score": 168
+      "email_sent": 241,
+      "wa_sent": 104,
+      "high_score": 174
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Las Vegas, NV, USA",
-      "category": "Event Planners & Venues",
+      "location": "Liverpool, UK",
+      "category": "Fitness Studios & Personal Trainers",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -513,6 +513,324 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 406,
+      "business_name": "Wellman Fitness Studio",
+      "category": "Personal trainer",
+      "location": "Liverpool, UK",
+      "phone": "+44 7938 542108",
+      "email": "info@wellmanfitness.net",
+      "website": "http://www.wellmanfitness.net/",
+      "place_url": "https://www.google.com/maps/place/Wellman+Fitness+Studio/data=!4m7!3m6!1s0x487ae182d10caaa7:0x3a101f7a9c7a7419!8m2!3d53.3538895!4d-2.8703807!16s%2Fg%2F11s17s062f!19sChIJp6oM0YLhekgRGXR6nHofEDo",
+      "address": "Business First, 23 Goodlass Rd, Liverpool L24 9HJ, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 26,
+      "reviews_snippet": "I've trained with Tom Wellman for 18 months, and he has completely changed how I move and feel. He fixed the weakness in my back and shoulder, and despite my spinal nerve damage, he designed a program that built strong muscle around the …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 58,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 58, \"load_time_ms\": 2672, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (2672 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Wellman Fitness | Liverpool Personal Training\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/wellman-fitness-studio-406.html\", \"instagram_url\": \"https://www.instagram.com/twellmanpt/\", \"facebook_url\": \"https://www.facebook.com/tom.wellmanpt\", \"contact_form_url\": \"https://www.wellmanfitness.net/contact-us/\", \"screenshot_url\": \"/screenshots/lead_406_wellman_fitness_studio_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_406_wellman_fitness_studio_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_406_wellman_fitness_studio_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.wellmanfitness.net/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (2672 ms) causing 40%+ mobile visitors to bounce.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (2672 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Wellman Fitness Studio",
+      "draft_email_body": "Hi Wellman Fitness Studio team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Liverpool, UK, so I checked out wellmanfitness.net on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Wellman Fitness Studio:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/wellman-fitness-studio-406.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Wellman Fitness Studio team! Saw your 4.8★ reviews in Liverpool, UK and noticed a quick mobile conversion gap on wellmanfitness.net. I put together a free modernized website preview for Wellman Fitness Studio — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/wellman-fitness-studio-406.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-10 19:18:26",
+      "updated_at": "2026-12-10 19:24:09",
+      "screenshot_desktop": "/screenshots/lead_406_wellman_fitness_studio_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_406_wellman_fitness_studio_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/twellmanpt/",
+      "facebook_url": "https://www.facebook.com/tom.wellmanpt",
+      "contact_form_url": "https://www.wellmanfitness.net/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/wellman-fitness-studio-406.html",
+      "draft_dm_msg": "Hey Wellman Fitness Studio! Saw your 4.8★ reviews in Liverpool, UK and whipped up a free modern mobile redesign preview for wellmanfitness.net: 👉 https://ebadali007.github.io/lead-hunter/demos/wellman-fitness-studio-406.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 58,
+          "load_time_ms": 2672,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "Slow website response time (2672 ms) causing 40%+ mobile visitors to bounce",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Wellman Fitness | Liverpool Personal Training"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/wellman-fitness-studio-406.html",
+        "instagram_url": "https://www.instagram.com/twellmanpt/",
+        "facebook_url": "https://www.facebook.com/tom.wellmanpt",
+        "contact_form_url": "https://www.wellmanfitness.net/contact-us/",
+        "screenshot_url": "/screenshots/lead_406_wellman_fitness_studio_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_406_wellman_fitness_studio_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_406_wellman_fitness_studio_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.wellmanfitness.net/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (2672 ms) causing 40%+ mobile visitors to bounce.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "Slow website response time (2672 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 405,
+      "business_name": "LIVFIT Personal Training Gym",
+      "category": "Personal trainer",
+      "location": "Liverpool, UK",
+      "phone": "+44 7361 591761",
+      "email": "",
+      "website": "http://www.livfit-training.co.uk/",
+      "place_url": "https://www.google.com/maps/place/LIVFIT+Personal+Training+Gym/data=!4m7!3m6!1s0x487b20079d62f1e5:0x34278d9d12a1026!8m2!3d53.3994646!4d-2.9257058!16s%2Fg%2F1pv1yj3nq!19sChIJ5fFinQcge0gRJhAq0dl4QgM",
+      "address": "3 Wellington Rd, Liverpool L15 4JN, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 49,
+      "reviews_snippet": "I signed up to Livfit as I realised that my approach was not working and I needed help. I spoke to Mike at first and he told me all about the 6 week challenge. He put me at ease straight away and he seemed really down to earth with a really",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 605, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Liverpool & Wavertree Personal Training gym | Livfit\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/livfit-personal-training-gym-405.html\", \"instagram_url\": \"https://www.instagram.com/livfit_liverpool/\", \"facebook_url\": \"https://www.facebook.com/livfitpersonaltrainer\", \"contact_form_url\": \"https://livfit-training.co.uk/contact-us/\", \"screenshot_url\": \"/screenshots/lead_405_livfit_personal_training_gym_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_405_livfit_personal_training_gym_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_405_livfit_personal_training_gym_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.livfit-training.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for LIVFIT Personal Training Gym",
+      "draft_email_body": "Hi LIVFIT Personal Training Gym team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Liverpool, UK, so I checked out livfit-training.co.uk on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for LIVFIT Personal Training Gym:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/livfit-personal-training-gym-405.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi LIVFIT Personal Training Gym team! Saw your 5.0★ reviews in Liverpool, UK and noticed a quick mobile conversion gap on livfit-training.co.uk. I put together a free modernized website preview for LIVFIT Personal Training Gym — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/livfit-personal-training-gym-405.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-10 19:18:26",
+      "updated_at": "2026-12-10 19:23:06",
+      "screenshot_desktop": "/screenshots/lead_405_livfit_personal_training_gym_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_405_livfit_personal_training_gym_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/livfit_liverpool/",
+      "facebook_url": "https://www.facebook.com/livfitpersonaltrainer",
+      "contact_form_url": "https://livfit-training.co.uk/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/livfit-personal-training-gym-405.html",
+      "draft_dm_msg": "Hey LIVFIT Personal Training Gym! Saw your 5.0★ reviews in Liverpool, UK and whipped up a free modern mobile redesign preview for livfit-training.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/livfit-personal-training-gym-405.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 605,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Liverpool & Wavertree Personal Training gym | Livfit"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/livfit-personal-training-gym-405.html",
+        "instagram_url": "https://www.instagram.com/livfit_liverpool/",
+        "facebook_url": "https://www.facebook.com/livfitpersonaltrainer",
+        "contact_form_url": "https://livfit-training.co.uk/contact-us/",
+        "screenshot_url": "/screenshots/lead_405_livfit_personal_training_gym_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_405_livfit_personal_training_gym_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_405_livfit_personal_training_gym_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.livfit-training.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 403,
+      "business_name": "G42 Studios",
+      "category": "Personal trainer",
+      "location": "Liverpool, UK",
+      "phone": "+44 7834 857748",
+      "email": "g42studios@hotmail.com",
+      "website": "http://www.g42studiosliverpool.co.uk/",
+      "place_url": "https://www.google.com/maps/place/G42+Studios/data=!4m7!3m6!1s0x487b20079d62f1e5:0x3123631ec78fdb30!8m2!3d53.3563394!4d-2.8961808!16s%2Fg%2F12ml2ms3c!19sChIJ5fFinQcge0gRMNuPxx5jIzE",
+      "address": "42 Russell Rd, Garston, Liverpool L19 1RJ, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 70,
+      "reviews_snippet": "I started training with John in April after a consultation. He was very informative, helpful and understanding. I'd recently stopped rowing because of an injury and I was looking to build my strength, fitness and appearance, but to also …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 180, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Personal Training Studio | G42 Studios | Garston\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/g42-studios-403.html\", \"instagram_url\": \"https://www.instagram.com/g42studiosliverpool/\", \"facebook_url\": \"https://www.facebook.com/G42studiosliverpool\", \"contact_form_url\": \"https://www.g42studiosliverpool.co.uk/contact-us\", \"screenshot_url\": \"/screenshots/lead_403_g42_studios_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_403_g42_studios_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_403_g42_studios_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.g42studiosliverpool.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for G42 Studios",
+      "draft_email_body": "Hi G42 Studios team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Liverpool, UK, so I checked out g42studiosliverpool.co.uk on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for G42 Studios:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/g42-studios-403.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi G42 Studios team! Saw your 5.0★ reviews in Liverpool, UK and noticed a quick mobile conversion gap on g42studiosliverpool.co.uk. I put together a free modernized website preview for G42 Studios — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/g42-studios-403.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-10 19:18:26",
+      "updated_at": "2026-12-10 19:21:45",
+      "screenshot_desktop": "/screenshots/lead_403_g42_studios_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_403_g42_studios_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/g42studiosliverpool/",
+      "facebook_url": "https://www.facebook.com/G42studiosliverpool",
+      "contact_form_url": "https://www.g42studiosliverpool.co.uk/contact-us",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/g42-studios-403.html",
+      "draft_dm_msg": "Hey G42 Studios! Saw your 5.0★ reviews in Liverpool, UK and whipped up a free modern mobile redesign preview for g42studiosliverpool.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/g42-studios-403.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 180,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Personal Training Studio | G42 Studios | Garston"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/g42-studios-403.html",
+        "instagram_url": "https://www.instagram.com/g42studiosliverpool/",
+        "facebook_url": "https://www.facebook.com/G42studiosliverpool",
+        "contact_form_url": "https://www.g42studiosliverpool.co.uk/contact-us",
+        "screenshot_url": "/screenshots/lead_403_g42_studios_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_403_g42_studios_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_403_g42_studios_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.g42studiosliverpool.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 402,
+      "business_name": "Liverpool Personal Trainer",
+      "category": "Personal trainer",
+      "location": "Liverpool, UK",
+      "phone": "+44 7887 868872",
+      "email": "info@liverpoolpersonaltrainer.com",
+      "website": "http://www.liverpoolpersonaltrainer.com/",
+      "place_url": "https://www.google.com/maps/place/Liverpool+Personal+Trainer/data=!4m7!3m6!1s0x487b228772cbf4bd:0x6eb9bc48a5805bfe!8m2!3d53.3540437!4d-2.8990875!16s%2Fg%2F1tnjj39c!19sChIJvfTLcocie0gR_luApUi8uW4",
+      "address": "Strictly Boxing Fitness studio, Mercer St, Garston, Liverpool L19 2NR, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 177,
+      "reviews_snippet": "I honestly cannot speak highly enough of Paul and Jude! We’ve been so impressed with the classes that our son now attends five times a week, enjoying both kids’ boxing and Jiu-Jitsu. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 38,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 38, \"load_time_ms\": 7155, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (7155 ms) causing 40%+ mobile visitors to bounce\", \"No direct commission-free online ordering or instant booking workflow found for Personal trainer\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Liverpool Personal Trainer for Women | Strictly Boxing Fitness\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/liverpool-personal-trainer-402.html\", \"instagram_url\": \"https://www.instagram.com/liverpool_personal_trainer/\", \"facebook_url\": \"https://www.facebook.com/p/Strictly-Boxing-Fitness-studio-100085927155015\", \"contact_form_url\": \"http://liverpoolpersonaltrainer.com/contact/\", \"screenshot_url\": \"/screenshots/lead_402_liverpool_personal_trainer_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_402_liverpool_personal_trainer_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_402_liverpool_personal_trainer_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.liverpoolpersonaltrainer.com/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (7155 ms) causing 40%+ mobile visitors to bounce.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (7155 ms) causing 40%+ mobile visitors to bounce\", \"No direct commission-free online ordering or instant booking workflow found for Personal trainer\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Liverpool Personal Trainer",
+      "draft_email_body": "Hi Liverpool Personal Trainer team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Liverpool, UK, so I checked out liverpoolpersonaltrainer.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Liverpool Personal Trainer:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/liverpool-personal-trainer-402.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Liverpool Personal Trainer team! Saw your 5.0★ reviews in Liverpool, UK and noticed a quick mobile conversion gap on liverpoolpersonaltrainer.com. I put together a free modernized website preview for Liverpool Personal Trainer — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/liverpool-personal-trainer-402.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-10 19:18:26",
+      "updated_at": "2026-12-10 19:21:06",
+      "screenshot_desktop": "/screenshots/lead_402_liverpool_personal_trainer_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_402_liverpool_personal_trainer_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/liverpool_personal_trainer/",
+      "facebook_url": "https://www.facebook.com/p/Strictly-Boxing-Fitness-studio-100085927155015",
+      "contact_form_url": "http://liverpoolpersonaltrainer.com/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/liverpool-personal-trainer-402.html",
+      "draft_dm_msg": "Hey Liverpool Personal Trainer! Saw your 5.0★ reviews in Liverpool, UK and whipped up a free modern mobile redesign preview for liverpoolpersonaltrainer.com: 👉 https://ebadali007.github.io/lead-hunter/demos/liverpool-personal-trainer-402.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 38,
+          "load_time_ms": 7155,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "Slow website response time (7155 ms) causing 40%+ mobile visitors to bounce",
+            "No direct commission-free online ordering or instant booking workflow found for Personal trainer",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Liverpool Personal Trainer for Women | Strictly Boxing Fitness"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/liverpool-personal-trainer-402.html",
+        "instagram_url": "https://www.instagram.com/liverpool_personal_trainer/",
+        "facebook_url": "https://www.facebook.com/p/Strictly-Boxing-Fitness-studio-100085927155015",
+        "contact_form_url": "http://liverpoolpersonaltrainer.com/contact/",
+        "screenshot_url": "/screenshots/lead_402_liverpool_personal_trainer_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_402_liverpool_personal_trainer_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_402_liverpool_personal_trainer_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.liverpoolpersonaltrainer.com/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (7155 ms) causing 40%+ mobile visitors to bounce.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "Slow website response time (7155 ms) causing 40%+ mobile visitors to bounce",
+          "No direct commission-free online ordering or instant booking workflow found for Personal trainer",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -5546,7 +5864,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:18:04",
-      "updated_at": "2026-12-08 04:47:02",
+      "updated_at": "2026-12-10 19:13:45",
       "screenshot_desktop": "/screenshots/lead_28_dalton_salon_desktop.png",
       "screenshot_mobile": "/screenshots/lead_28_dalton_salon_mobile.png",
       "maps_screenshot": "",
@@ -5620,7 +5938,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:17:39",
-      "updated_at": "2026-12-08 04:47:01",
+      "updated_at": "2026-12-10 19:13:44",
       "screenshot_desktop": "/screenshots/lead_25_melissa_timperley_hair_salon_desktop.png",
       "screenshot_mobile": "/screenshots/lead_25_melissa_timperley_hair_salon_mobile.png",
       "maps_screenshot": "",
@@ -7869,6 +8187,160 @@
         "issues_found": [
           "Slow website response time (2725 ms) causing 40%+ mobile visitors to bounce",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 400,
+      "business_name": "Ultimate Performance Personal Trainers Liverpool",
+      "category": "Personal trainer",
+      "location": "Liverpool, UK",
+      "phone": "+44 151 659 1115",
+      "email": "",
+      "website": "https://ultimateperformance.com/personal-trainer/liverpool?utm_source=google+business&utm_medium=organic&utm_campaign=gmb+liverpool",
+      "place_url": "https://www.google.com/maps/place/Ultimate+Performance+Personal+Trainers+Liverpool/data=!4m7!3m6!1s0x487b21ea95eaa715:0x8b7aebb6f4084f52!8m2!3d53.4101856!4d-2.9940879!16s%2Fg%2F11j3b0_92s!19sChIJFafqleohe0gRUk8I9Lbreos",
+      "address": "5 St Paul's Square, Liverpool L3 9SJ, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 174,
+      "reviews_snippet": "Rob has been brilliant to train with. I came in with basically no gym experience, and he’s built things up properly from the ground floor: technique, confidence, knowing what I’m doing, and understanding why. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 175, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Personal trainer\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Our Locations | Find a Personal Trainer | Ultimate Performance\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/ultimate-performance-personal-trainers-liverp-400.html\", \"instagram_url\": \"https://www.instagram.com/ultimateperformancelive/\", \"facebook_url\": \"https://www.facebook.com/LondonPersonalTrainers\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_400_ultimate_performance_personal_trainers_liverpool_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_400_ultimate_performance_personal_trainers_liverpool_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_400_ultimate_performance_personal_trainers_liverpool_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://ultimateperformance.com/personal-trainer/liverpool?utm_source=google+business&utm_medium=organic&utm_campaign=gmb+liverpool) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Personal trainer, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Personal trainer\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Ultimate Performance Personal Trainers Liverpool",
+      "draft_email_body": "Hi Ultimate Performance Personal Trainers Liverpool team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Liverpool, UK, so I checked out ultimateperformance.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for personal trainer.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Ultimate Performance Personal Trainers Liverpool:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/ultimate-performance-personal-trainers-liverp-400.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Ultimate Performance Personal Trainers Liverpool team! Saw your 5.0★ reviews in Liverpool, UK and noticed a quick mobile conversion gap on ultimateperformance.com. I put together a free modernized website preview for Ultimate Performance Personal Trainers Liverpool — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/ultimate-performance-personal-trainers-liverp-400.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-10 19:18:26",
+      "updated_at": "2026-12-10 19:19:45",
+      "screenshot_desktop": "/screenshots/lead_400_ultimate_performance_personal_trainers_liverpool_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_400_ultimate_performance_personal_trainers_liverpool_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/ultimateperformancelive/",
+      "facebook_url": "https://www.facebook.com/LondonPersonalTrainers",
+      "contact_form_url": "",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ultimate-performance-personal-trainers-liverp-400.html",
+      "draft_dm_msg": "Hey Ultimate Performance Personal Trainers Liverpool! Saw your 5.0★ reviews in Liverpool, UK and whipped up a free modern mobile redesign preview for ultimateperformance.com: 👉 https://ebadali007.github.io/lead-hunter/demos/ultimate-performance-personal-trainers-liverp-400.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 175,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Personal trainer",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Our Locations | Find a Personal Trainer | Ultimate Performance"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ultimate-performance-personal-trainers-liverp-400.html",
+        "instagram_url": "https://www.instagram.com/ultimateperformancelive/",
+        "facebook_url": "https://www.facebook.com/LondonPersonalTrainers",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_400_ultimate_performance_personal_trainers_liverpool_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_400_ultimate_performance_personal_trainers_liverpool_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_400_ultimate_performance_personal_trainers_liverpool_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://ultimateperformance.com/personal-trainer/liverpool?utm_source=google+business&utm_medium=organic&utm_campaign=gmb+liverpool) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Personal trainer, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Personal trainer",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 399,
+      "business_name": "Reshape Infinity Fitness",
+      "category": "Personal trainer",
+      "location": "Liverpool, UK",
+      "phone": "+44 7948 751888",
+      "email": "jack@reshapeinfinityfitness.co.uk",
+      "website": "https://reshapeinfinityfitness.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Reshape+Infinity+Fitness/data=!4m7!3m6!1s0x487b235aa41800cf:0x939c338042c31535!8m2!3d53.4072811!4d-2.9901286!16s%2Fg%2F11sf0_kf39!19sChIJzwAYpFoje0gRNRXDQoAznJM",
+      "address": "Reshape Infinity fitness, 14 Dale St, Liverpool L2 4TH, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 70,
+      "reviews_snippet": "Couldn’t recommend Jack enough! He’s helped me build so much confidence and strength in the gym, and I could really see the progress I was making. He’s incredibly supportive, encouraging and easy to communicate with, and always made our …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 80,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 80, \"load_time_ms\": 154, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Personal trainer\"], \"page_title\": \"Personal Trainer Liverpool | Reshape Fitness\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/reshape-infinity-fitness-399.html\", \"instagram_url\": \"https://www.instagram.com/reshape.infinity.fitness/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://reshapeinfinityfitness.co.uk/contact/\", \"screenshot_url\": \"/screenshots/lead_399_reshape_infinity_fitness_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_399_reshape_infinity_fitness_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_399_reshape_infinity_fitness_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://reshapeinfinityfitness.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Personal trainer.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Personal trainer\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Reshape Infinity Fitness",
+      "draft_email_body": "Hi Reshape Infinity Fitness team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Liverpool, UK, so I checked out reshapeinfinityfitness.co.uk on my phone and noticed no direct commission-free online ordering or instant booking workflow found for personal trainer.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Reshape Infinity Fitness:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/reshape-infinity-fitness-399.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Reshape Infinity Fitness team! Saw your 5.0★ reviews in Liverpool, UK and noticed a quick mobile conversion gap on reshapeinfinityfitness.co.uk. I put together a free modernized website preview for Reshape Infinity Fitness — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/reshape-infinity-fitness-399.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-10 19:18:26",
+      "updated_at": "2026-12-10 19:19:08",
+      "screenshot_desktop": "/screenshots/lead_399_reshape_infinity_fitness_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_399_reshape_infinity_fitness_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/reshape.infinity.fitness/",
+      "facebook_url": "",
+      "contact_form_url": "https://reshapeinfinityfitness.co.uk/contact/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/reshape-infinity-fitness-399.html",
+      "draft_dm_msg": "Hey Reshape Infinity Fitness! Saw your 5.0★ reviews in Liverpool, UK and whipped up a free modern mobile redesign preview for reshapeinfinityfitness.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/reshape-infinity-fitness-399.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 80,
+          "load_time_ms": 154,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Personal trainer"
+          ],
+          "page_title": "Personal Trainer Liverpool | Reshape Fitness"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/reshape-infinity-fitness-399.html",
+        "instagram_url": "https://www.instagram.com/reshape.infinity.fitness/",
+        "facebook_url": "",
+        "contact_form_url": "https://reshapeinfinityfitness.co.uk/contact/",
+        "screenshot_url": "/screenshots/lead_399_reshape_infinity_fitness_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_399_reshape_infinity_fitness_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_399_reshape_infinity_fitness_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://reshapeinfinityfitness.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Personal trainer.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Personal trainer"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -10826,6 +11298,234 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 404,
+      "business_name": "Absolute Body Solutions",
+      "category": "Personal trainer",
+      "location": "Liverpool, UK",
+      "phone": "+44 7902 016958",
+      "email": "info@absolutebodysolutions.com",
+      "website": "https://absolutebodysolutions.com/gyms/liverpool-city-centre/",
+      "place_url": "https://www.google.com/maps/place/Absolute+Body+Solutions/data=!4m7!3m6!1s0x487b21321f404701:0xff342bce8573bfe1!8m2!3d53.4065667!4d-2.9914039!16s%2Fg%2F11fxf85d30!19sChIJAUdAHzIhe0gR4b9zhc4rNP8",
+      "address": "14 Castle St, Liverpool L2 0NE, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 171,
+      "reviews_snippet": "I trained with Harry for a six week programme recently and I am happy with the results. I cannot thank him enough for the support, intensive knowledge he provided and the attention to get me through those six weeks. I cannot wait to train …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 594, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Personal Training in Liverpool City Centre | Gym | ABS\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/absolute-body-solutions-404.html\", \"instagram_url\": \"https://www.instagram.com/absolutebodysolutions/\", \"facebook_url\": \"//facebook.com/absolutebodysolutions\", \"contact_form_url\": \"https://absolutebodysolutions.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_404_absolute_body_solutions_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_404_absolute_body_solutions_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_404_absolute_body_solutions_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://absolutebodysolutions.com/gyms/liverpool-city-centre/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Absolute Body Solutions",
+      "draft_email_body": "Hi Absolute Body Solutions team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Liverpool, UK, so I checked out absolutebodysolutions.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Absolute Body Solutions:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/absolute-body-solutions-404.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Absolute Body Solutions team! Saw your 5.0★ reviews in Liverpool, UK and noticed a quick mobile conversion gap on absolutebodysolutions.com. I put together a free modernized website preview for Absolute Body Solutions — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/absolute-body-solutions-404.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-10 19:18:26",
+      "updated_at": "2026-12-10 19:22:22",
+      "screenshot_desktop": "/screenshots/lead_404_absolute_body_solutions_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_404_absolute_body_solutions_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/absolutebodysolutions/",
+      "facebook_url": "//facebook.com/absolutebodysolutions",
+      "contact_form_url": "https://absolutebodysolutions.com/contact-us/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/absolute-body-solutions-404.html",
+      "draft_dm_msg": "Hey Absolute Body Solutions! Saw your 5.0★ reviews in Liverpool, UK and whipped up a free modern mobile redesign preview for absolutebodysolutions.com: 👉 https://ebadali007.github.io/lead-hunter/demos/absolute-body-solutions-404.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 594,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Personal Training in Liverpool City Centre | Gym | ABS"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/absolute-body-solutions-404.html",
+        "instagram_url": "https://www.instagram.com/absolutebodysolutions/",
+        "facebook_url": "//facebook.com/absolutebodysolutions",
+        "contact_form_url": "https://absolutebodysolutions.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_404_absolute_body_solutions_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_404_absolute_body_solutions_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_404_absolute_body_solutions_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://absolutebodysolutions.com/gyms/liverpool-city-centre/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 401,
+      "business_name": "Nutrifit Gym",
+      "category": "Gym",
+      "location": "Liverpool, UK",
+      "phone": "",
+      "email": "info@nutrifitgym.co.uk",
+      "website": "https://nutrifitgym.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Nutrifit+Gym/data=!4m7!3m6!1s0x487b211f12433a57:0x9782b42d4facb9e8!8m2!3d53.4100853!4d-2.9958389!16s%2Fg%2F11zcjg736c!19sChIJVzpDEh8he0gR6LmsTy20gpc",
+      "address": "5 Brook St, Liverpool L3 9PP, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 13,
+      "reviews_snippet": "Amazing equipment and facilities. The instructor led classes deliver every time, they even get involved to keep the tempo high. Great run club on Saturdays, coffee and pastries included. Awesome vibe all round",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 83,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 83, \"load_time_ms\": 1543, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Nutrifit Gym — Home of the Everyday Athlete | Liverpool\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/nutrifit-gym-401.html\", \"instagram_url\": \"https://www.instagram.com/nutrifitgym.uk/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://nutrifitgym.co.uk/contact\", \"screenshot_url\": \"/screenshots/lead_401_nutrifit_gym_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_401_nutrifit_gym_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_401_nutrifit_gym_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://nutrifitgym.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Nutrifit Gym",
+      "draft_email_body": "Hi Nutrifit Gym team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Liverpool, UK, so I checked out nutrifitgym.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Nutrifit Gym:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/nutrifit-gym-401.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Nutrifit Gym team! Saw your 5.0★ reviews in Liverpool, UK and noticed a quick mobile conversion gap on nutrifitgym.co.uk. I put together a free modernized website preview for Nutrifit Gym — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/nutrifit-gym-401.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-10 19:18:26",
+      "updated_at": "2026-12-10 19:20:16",
+      "screenshot_desktop": "/screenshots/lead_401_nutrifit_gym_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_401_nutrifit_gym_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/nutrifitgym.uk/",
+      "facebook_url": "",
+      "contact_form_url": "https://nutrifitgym.co.uk/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/nutrifit-gym-401.html",
+      "draft_dm_msg": "Hey Nutrifit Gym! Saw your 5.0★ reviews in Liverpool, UK and whipped up a free modern mobile redesign preview for nutrifitgym.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/nutrifit-gym-401.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 83,
+          "load_time_ms": 1543,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Nutrifit Gym — Home of the Everyday Athlete | Liverpool"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/nutrifit-gym-401.html",
+        "instagram_url": "https://www.instagram.com/nutrifitgym.uk/",
+        "facebook_url": "",
+        "contact_form_url": "https://nutrifitgym.co.uk/contact",
+        "screenshot_url": "/screenshots/lead_401_nutrifit_gym_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_401_nutrifit_gym_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_401_nutrifit_gym_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://nutrifitgym.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 398,
+      "business_name": "Essential Strength Personal Training & Strength Training Gym",
+      "category": "Personal trainer",
+      "location": "Liverpool, UK",
+      "phone": "",
+      "email": "hello@essentialstrength.co.uk",
+      "website": "https://www.essentialstrength.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Essential+Strength+Personal+Training+%26+Strength+Training+Gym/data=!4m7!3m6!1s0x487b215c3dd14fdf:0x18e4988354ced2a4!8m2!3d53.3988025!4d-2.9257755!16s%2Fg%2F11qh64j1_t!19sChIJ30_RPVwhe0gRpNLOVIOY5Bg",
+      "address": "Works 16, Wellington Yard, 3 Wellington Rd, Wavertree, Liverpool L15 4JH, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 25,
+      "reviews_snippet": "A real gym, ran by real people. Kim and Adam are very knowledgeable, the space is clean and there's multitude of equipment to choose from. Couldn't recommend them more especially the group training.",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 349, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Strength Training Gym Liverpool & Online Strength Coaching\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/essential-strength-personal-training-strength-398.html\", \"instagram_url\": \"https://www.instagram.com/essentialstrengthgym/\", \"facebook_url\": \"http://facebook.com/essentialstrengthgym\", \"contact_form_url\": \"https://www.essentialstrength.co.uk/contact\", \"screenshot_url\": \"/screenshots/lead_398_essential_strength_personal_training_strength_training_gym_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_398_essential_strength_personal_training_strength_training_gym_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_398_essential_strength_personal_training_strength_training_gym_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.essentialstrength.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Essential Strength Personal Training & Strength Training Gym",
+      "draft_email_body": "Hi Essential Strength Personal Training & Strength Training Gym team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Liverpool, UK, so I checked out essentialstrength.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Essential Strength Personal Training & Strength Training Gym:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/essential-strength-personal-training-strength-398.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Essential Strength Personal Training & Strength Training Gym team! Saw your 5.0★ reviews in Liverpool, UK and noticed a quick mobile conversion gap on essentialstrength.co.uk. I put together a free modernized website preview for Essential Strength Personal Training & Strength Training Gym — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/essential-strength-personal-training-strength-398.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "NOT_INTERESTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-10 19:18:26",
+      "updated_at": "2026-12-10 19:24:15",
+      "screenshot_desktop": "/screenshots/lead_398_essential_strength_personal_training_strength_training_gym_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_398_essential_strength_personal_training_strength_training_gym_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/essentialstrengthgym/",
+      "facebook_url": "http://facebook.com/essentialstrengthgym",
+      "contact_form_url": "https://www.essentialstrength.co.uk/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/essential-strength-personal-training-strength-398.html",
+      "draft_dm_msg": "Hey Essential Strength Personal Training & Strength Training Gym! Saw your 5.0★ reviews in Liverpool, UK and whipped up a free modern mobile redesign preview for essentialstrength.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/essential-strength-personal-training-strength-398.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 349,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Strength Training Gym Liverpool & Online Strength Coaching"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/essential-strength-personal-training-strength-398.html",
+        "instagram_url": "https://www.instagram.com/essentialstrengthgym/",
+        "facebook_url": "http://facebook.com/essentialstrengthgym",
+        "contact_form_url": "https://www.essentialstrength.co.uk/contact",
+        "screenshot_url": "/screenshots/lead_398_essential_strength_personal_training_strength_training_gym_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_398_essential_strength_personal_training_strength_training_gym_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_398_essential_strength_personal_training_strength_training_gym_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.essentialstrength.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -18247,7 +18947,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:18:11",
-      "updated_at": "2026-12-08 04:47:02",
+      "updated_at": "2026-12-10 19:13:46",
       "screenshot_desktop": "/screenshots/lead_29_nicky_oliver_hairdressing_desktop.png",
       "screenshot_mobile": "/screenshots/lead_29_nicky_oliver_hairdressing_mobile.png",
       "maps_screenshot": "",
@@ -27356,6 +28056,671 @@
   ],
   "logs": [
     {
+      "id": 3394,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Fitness Studios & Personal Trainers' in 'Liverpool, UK'. Dispatched 9 outreach messages. Daily emails: 12/60.",
+      "created_at": "2026-12-10 19:24:15"
+    },
+    {
+      "id": 3393,
+      "level": "INFO",
+      "module": "SALES_AGENT",
+      "message": "📩 New EMAIL reply from 'Essential Strength Personal Training & Strength Training Gym' | Detected Intent: NOT_INTERESTED",
+      "created_at": "2026-12-10 19:24:15"
+    },
+    {
+      "id": 3392,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Wellman Fitness Studio' at info@wellmanfitness.net",
+      "created_at": "2026-12-10 19:24:09"
+    },
+    {
+      "id": 3391,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@wellmanfitness.net",
+      "created_at": "2026-12-10 19:24:09"
+    },
+    {
+      "id": 3390,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Wellman Fitness Studio' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/wellman-fitness-studio-406.html",
+      "created_at": "2026-12-10 19:24:08"
+    },
+    {
+      "id": 3389,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Wellman Fitness Studio' -> Desktop: screenshots/lead_406_wellman_fitness_studio_desktop.png | Mobile: screenshots/lead_406_wellman_fitness_studio_mobile.png",
+      "created_at": "2026-12-10 19:23:55"
+    },
+    {
+      "id": 3388,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Wellman Fitness Studio' (http://www.wellmanfitness.net/) & capturing screenshots...",
+      "created_at": "2026-12-10 19:23:38"
+    },
+    {
+      "id": 3387,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 8/9] Contacted 'LIVFIT Personal Training Gym' via WhatsApp/Phone at +44 7361 591761",
+      "created_at": "2026-12-10 19:23:06"
+    },
+    {
+      "id": 3386,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 7361 591761 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-10 19:23:06"
+    },
+    {
+      "id": 3385,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'LIVFIT Personal Training Gym' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/livfit-personal-training-gym-405.html",
+      "created_at": "2026-12-10 19:23:06"
+    },
+    {
+      "id": 3384,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'LIVFIT Personal Training Gym' -> Desktop: screenshots/lead_405_livfit_personal_training_gym_desktop.png | Mobile: screenshots/lead_405_livfit_personal_training_gym_mobile.png",
+      "created_at": "2026-12-10 19:23:04"
+    },
+    {
+      "id": 3383,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'LIVFIT Personal Training Gym' (http://www.livfit-training.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-10 19:22:55"
+    },
+    {
+      "id": 3382,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Absolute Body Solutions' at info@absolutebodysolutions.com",
+      "created_at": "2026-12-10 19:22:22"
+    },
+    {
+      "id": 3381,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@absolutebodysolutions.com",
+      "created_at": "2026-12-10 19:22:22"
+    },
+    {
+      "id": 3380,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Absolute Body Solutions' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/absolute-body-solutions-404.html",
+      "created_at": "2026-12-10 19:22:21"
+    },
+    {
+      "id": 3379,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Absolute Body Solutions' -> Desktop: screenshots/lead_404_absolute_body_solutions_desktop.png | Mobile: screenshots/lead_404_absolute_body_solutions_mobile.png",
+      "created_at": "2026-12-10 19:22:18"
+    },
+    {
+      "id": 3378,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Absolute Body Solutions' (https://absolutebodysolutions.com/gyms/liverpool-city-centre/) & capturing screenshots...",
+      "created_at": "2026-12-10 19:22:08"
+    },
+    {
+      "id": 3377,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'G42 Studios' at g42studios@hotmail.com",
+      "created_at": "2026-12-10 19:21:45"
+    },
+    {
+      "id": 3376,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to g42studios@hotmail.com",
+      "created_at": "2026-12-10 19:21:45"
+    },
+    {
+      "id": 3375,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'G42 Studios' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/g42-studios-403.html",
+      "created_at": "2026-12-10 19:21:44"
+    },
+    {
+      "id": 3374,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'G42 Studios' -> Desktop: screenshots/lead_403_g42_studios_desktop.png | Mobile: screenshots/lead_403_g42_studios_mobile.png",
+      "created_at": "2026-12-10 19:21:44"
+    },
+    {
+      "id": 3373,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'G42 Studios' (http://www.g42studiosliverpool.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-10 19:21:38"
+    },
+    {
+      "id": 3372,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Liverpool Personal Trainer' at info@liverpoolpersonaltrainer.com",
+      "created_at": "2026-12-10 19:21:06"
+    },
+    {
+      "id": 3371,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@liverpoolpersonaltrainer.com",
+      "created_at": "2026-12-10 19:21:06"
+    },
+    {
+      "id": 3370,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Liverpool Personal Trainer' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/liverpool-personal-trainer-402.html",
+      "created_at": "2026-12-10 19:21:05"
+    },
+    {
+      "id": 3369,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Liverpool Personal Trainer' -> Desktop: screenshots/lead_402_liverpool_personal_trainer_desktop.png | Mobile: screenshots/lead_402_liverpool_personal_trainer_mobile.png",
+      "created_at": "2026-12-10 19:20:50"
+    },
+    {
+      "id": 3368,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Liverpool Personal Trainer' (http://www.liverpoolpersonaltrainer.com/) & capturing screenshots...",
+      "created_at": "2026-12-10 19:20:33"
+    },
+    {
+      "id": 3367,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Nutrifit Gym' at info@nutrifitgym.co.uk",
+      "created_at": "2026-12-10 19:20:16"
+    },
+    {
+      "id": 3366,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@nutrifitgym.co.uk",
+      "created_at": "2026-12-10 19:20:16"
+    },
+    {
+      "id": 3365,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Nutrifit Gym' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/nutrifit-gym-401.html",
+      "created_at": "2026-12-10 19:20:15"
+    },
+    {
+      "id": 3364,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Nutrifit Gym' -> Desktop: screenshots/lead_401_nutrifit_gym_desktop.png | Mobile: screenshots/lead_401_nutrifit_gym_mobile.png",
+      "created_at": "2026-12-10 19:20:14"
+    },
+    {
+      "id": 3363,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Nutrifit Gym' (https://nutrifitgym.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-10 19:20:05"
+    },
+    {
+      "id": 3362,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 3/9] Contacted 'Ultimate Performance Personal Trainers Liverpool' via WhatsApp/Phone at +44 151 659 1115",
+      "created_at": "2026-12-10 19:19:45"
+    },
+    {
+      "id": 3361,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 151 659 1115 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-10 19:19:45"
+    },
+    {
+      "id": 3360,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Ultimate Performance Personal Trainers Liverpool' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/ultimate-performance-personal-trainers-liverp-400.html",
+      "created_at": "2026-12-10 19:19:45"
+    },
+    {
+      "id": 3359,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Ultimate Performance Personal Trainers Liverpool' -> Desktop: screenshots/lead_400_ultimate_performance_personal_trainers_liverpool_desktop.png | Mobile: screenshots/lead_400_ultimate_performance_personal_trainers_liverpool_mobile.png",
+      "created_at": "2026-12-10 19:19:45"
+    },
+    {
+      "id": 3358,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Ultimate Performance Personal Trainers Liverpool' (https://ultimateperformance.com/personal-trainer/liverpool?utm_source=google+business&utm_medium=organic&utm_campaign=gmb+liverpool) & capturing screenshots...",
+      "created_at": "2026-12-10 19:19:38"
+    },
+    {
+      "id": 3357,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Reshape Infinity Fitness' at jack@reshapeinfinityfitness.co.uk",
+      "created_at": "2026-12-10 19:19:08"
+    },
+    {
+      "id": 3356,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to jack@reshapeinfinityfitness.co.uk",
+      "created_at": "2026-12-10 19:19:08"
+    },
+    {
+      "id": 3355,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Reshape Infinity Fitness' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/reshape-infinity-fitness-399.html",
+      "created_at": "2026-12-10 19:19:08"
+    },
+    {
+      "id": 3354,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Reshape Infinity Fitness' -> Desktop: screenshots/lead_399_reshape_infinity_fitness_desktop.png | Mobile: screenshots/lead_399_reshape_infinity_fitness_mobile.png",
+      "created_at": "2026-12-10 19:19:07"
+    },
+    {
+      "id": 3353,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Reshape Infinity Fitness' (https://reshapeinfinityfitness.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-10 19:19:02"
+    },
+    {
+      "id": 3352,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Essential Strength Personal Training & Strength Training Gym' at hello@essentialstrength.co.uk",
+      "created_at": "2026-12-10 19:18:35"
+    },
+    {
+      "id": 3351,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@essentialstrength.co.uk",
+      "created_at": "2026-12-10 19:18:35"
+    },
+    {
+      "id": 3350,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Essential Strength Personal Training & Strength Training Gym' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/essential-strength-personal-training-strength-398.html",
+      "created_at": "2026-12-10 19:18:34"
+    },
+    {
+      "id": 3349,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Essential Strength Personal Training & Strength Training Gym' -> Desktop: screenshots/lead_398_essential_strength_personal_training_strength_training_gym_desktop.png | Mobile: screenshots/lead_398_essential_strength_personal_training_strength_training_gym_mobile.png",
+      "created_at": "2026-12-10 19:18:33"
+    },
+    {
+      "id": 3348,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Essential Strength Personal Training & Strength Training Gym' (https://www.essentialstrength.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-10 19:18:26"
+    },
+    {
+      "id": 3347,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Fitness Studios & Personal Trainers' in 'Liverpool, UK': Saved 9 new unique leads to database.",
+      "created_at": "2026-12-10 19:18:26"
+    },
+    {
+      "id": 3346,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 8 without IG).",
+      "created_at": "2026-12-10 19:18:26"
+    },
+    {
+      "id": 3345,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Unit 7' — no real client Instagram ID found.",
+      "created_at": "2026-12-10 19:18:26"
+    },
+    {
+      "id": 3344,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Limitless Lifestyle Community' — no real client Instagram ID found.",
+      "created_at": "2026-12-10 19:18:24"
+    },
+    {
+      "id": 3343,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Training Station 2' — no real client Instagram ID found.",
+      "created_at": "2026-12-10 19:18:23"
+    },
+    {
+      "id": 3342,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Synergy Strength Studio - Private Training Gym' — no real client Instagram ID found.",
+      "created_at": "2026-12-10 19:18:22"
+    },
+    {
+      "id": 3341,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Liverpool Personal Training Studios' — no real client Instagram ID found.",
+      "created_at": "2026-12-10 19:18:21"
+    },
+    {
+      "id": 3340,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'ELEV8 Performance Gym Liverpool' — no real client Instagram ID found.",
+      "created_at": "2026-12-10 19:18:21"
+    },
+    {
+      "id": 3339,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Perform Functional Fitness' — no real client Instagram ID found.",
+      "created_at": "2026-12-10 19:18:18"
+    },
+    {
+      "id": 3338,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Rever Fitness Studio' — no real client Instagram ID found.",
+      "created_at": "2026-12-10 19:18:16"
+    },
+    {
+      "id": 3337,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 24 new real businesses.",
+      "created_at": "2026-12-10 19:18:15"
+    },
+    {
+      "id": 3336,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Alma Fitness Studio | Fitness center | Phone: +44 7342 168535 | Address: 18A W Derby Village, Liverpool L12 5HW, United Kingdom | Rating: 5.0 (28 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-10 19:18:15"
+    },
+    {
+      "id": 3335,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Alma Fitness Studio' -> Google Maps listing screenshot saved: screenshots/alma_fitness_studio_532774_maps.png",
+      "created_at": "2026-12-10 19:18:15"
+    },
+    {
+      "id": 3334,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Top Knotch Fitness | Personal trainer | Phone: +44 7495 919566 | Address: Rose Ln, Liverpool L18 8AG, United Kingdom | Rating: 5.0 (43 reviews) | Website: http://topknotchfitness.co.uk/",
+      "created_at": "2026-12-10 19:18:08"
+    },
+    {
+      "id": 3333,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Transform with Kerry's Fitness | Fitness center | Phone: +44 7754 163379 | Address: 253 Woolton Rd, Childwall, Liverpool L16 8NA, United Kingdom | Rating: 4.9 (63 reviews) | Website: http://kerrysfitness.com/",
+      "created_at": "2026-12-10 19:18:00"
+    },
+    {
+      "id": 3332,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: PHOENIX FITNESS | Gym | Phone: +44 7802 214801 | Address: Prescot Rd, Old Swan, Liverpool L13 3AS, United Kingdom | Rating: 5.0 (36 reviews) | Website: http://phoenixfitnessliverpool.co.uk/",
+      "created_at": "2026-12-10 19:17:52"
+    },
+    {
+      "id": 3331,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: Unite Health fitness HQ | Fitness center | Phone: +44 7873 552969 | Address: 5 Birchall St, Liverpool L20 8PD, United Kingdom | Rating: 5.0 (45 reviews) | Website: https://www.unitehealthfitness.co.uk/",
+      "created_at": "2026-12-10 19:17:43"
+    },
+    {
+      "id": 3330,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: OriGym | Training provider | Phone: +44 800 002 9599 | Address: 1 Dale St, Exchange Flags, Liverpool L2 2PP, United Kingdom | Rating: 4.8 (787 reviews) | Website: https://origym.co.uk/locations/liverpool/?utm_source=google&utm_medium=gmb&utm_campaign=liverpool",
+      "created_at": "2026-12-10 19:17:36"
+    },
+    {
+      "id": 3329,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: RYDE STUDIOS | LIVERPOOL | Gym | Phone: N/A | Address: 89 Victoria St, Liverpool L1 6ER, United Kingdom | Rating: 4.9 (54 reviews) | Website: https://www.rydestudios.com/",
+      "created_at": "2026-12-10 19:17:23"
+    },
+    {
+      "id": 3328,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Wellman Fitness Studio | Personal trainer | Phone: +44 7938 542108 | Address: Business First, 23 Goodlass Rd, Liverpool L24 9HJ, United Kingdom | Rating: 4.8 (26 reviews) | Website: http://www.wellmanfitness.net/",
+      "created_at": "2026-12-10 19:17:15"
+    },
+    {
+      "id": 3327,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Unit 7 | Personal trainer | Phone: N/A | Address: Brunswick Dock, Unit 7 Summers Rd, Liverpool L3 4BJ, United Kingdom | Rating: 5.0 (276 reviews) | Website: http://unit7pt.co.uk/",
+      "created_at": "2026-12-10 19:16:59"
+    },
+    {
+      "id": 3326,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Limitless Lifestyle Community | Personal trainer | Phone: +44 7731 818673 | Address: 89 Dale St, Liverpool L2 2JD, United Kingdom | Rating: 5.0 (183 reviews) | Website: https://www.limitlesslifestylecommunity.com/",
+      "created_at": "2026-12-10 19:16:51"
+    },
+    {
+      "id": 3325,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Training Station 2 | Gym | Phone: +44 151 733 5600 | Address: 3 Alfred St, Liverpool L15 2JJ, United Kingdom | Rating: 4.9 (138 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-10 19:16:38"
+    },
+    {
+      "id": 3324,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Training Station 2' -> Google Maps listing screenshot saved: screenshots/training_station_2_097f26_maps.png",
+      "created_at": "2026-12-10 19:16:38"
+    },
+    {
+      "id": 3323,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: LIVFIT Personal Training Gym | Personal trainer | Phone: +44 7361 591761 | Address: 3 Wellington Rd, Liverpool L15 4JN, United Kingdom | Rating: 5.0 (49 reviews) | Website: http://www.livfit-training.co.uk/",
+      "created_at": "2026-12-10 19:16:32"
+    },
+    {
+      "id": 3322,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Absolute Body Solutions | Personal trainer | Phone: +44 7902 016958 | Address: 14 Castle St, Liverpool L2 0NE, United Kingdom | Rating: 5.0 (171 reviews) | Website: https://absolutebodysolutions.com/gyms/liverpool-city-centre/",
+      "created_at": "2026-12-10 19:16:21"
+    },
+    {
+      "id": 3321,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: G42 Studios | Personal trainer | Phone: +44 7834 857748 | Address: 42 Russell Rd, Garston, Liverpool L19 1RJ, United Kingdom | Rating: 5.0 (70 reviews) | Website: http://www.g42studiosliverpool.co.uk/",
+      "created_at": "2026-12-10 19:16:08"
+    },
+    {
+      "id": 3320,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Liverpool Personal Trainer | Personal trainer | Phone: +44 7887 868872 | Address: Strictly Boxing Fitness studio, Mercer St, Garston, Liverpool L19 2NR, United Kingdom | Rating: 5.0 (177 reviews) | Website: http://www.liverpoolpersonaltrainer.com/",
+      "created_at": "2026-12-10 19:16:00"
+    },
+    {
+      "id": 3319,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Synergy Strength Studio - Private Training Gym | Gym | Phone: N/A | Address: 154 E Prescot Rd, Liverpool L14 5ND, United Kingdom | Rating: 5.0 (12 reviews) | Website: http://synergystrength.co.uk/",
+      "created_at": "2026-12-10 19:15:41"
+    },
+    {
+      "id": 3318,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Liverpool Personal Training Studios | Personal trainer | Phone: +44 7903 370973 | Address: 49 Woolton Rd, Garston, Liverpool L19 5ND, United Kingdom | Rating: 5.0 (46 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-10 19:15:33"
+    },
+    {
+      "id": 3317,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Liverpool Personal Training Studios' -> Google Maps listing screenshot saved: screenshots/liverpool_personal_training_studios_e80645_maps.png",
+      "created_at": "2026-12-10 19:15:33"
+    },
+    {
+      "id": 3316,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: ELEV8 Performance Gym Liverpool | Gym | Phone: +44 7454 593051 | Address: 17 Vulcan St, Liverpool L3 7BG, United Kingdom | Rating: 5.0 (165 reviews) | Website: https://elev8performance.co.uk/",
+      "created_at": "2026-12-10 19:15:26"
+    },
+    {
+      "id": 3315,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Perform Functional Fitness | Personal trainer | Phone: +44 7796 121506 | Address: Spc B, 20 Edward's Ln, Hunt's Cross, Liverpool L24 9HW, United Kingdom | Rating: 5.0 (122 reviews) | Website: http://performgym.co.uk/",
+      "created_at": "2026-12-10 19:15:19"
+    },
+    {
+      "id": 3314,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Nutrifit Gym | Gym | Phone: N/A | Address: 5 Brook St, Liverpool L3 9PP, United Kingdom | Rating: 5.0 (13 reviews) | Website: https://nutrifitgym.co.uk/",
+      "created_at": "2026-12-10 19:15:10"
+    },
+    {
+      "id": 3313,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Ultimate Performance Personal Trainers Liverpool | Personal trainer | Phone: +44 151 659 1115 | Address: 5 St Paul's Square, Liverpool L3 9SJ, United Kingdom | Rating: 5.0 (174 reviews) | Website: https://ultimateperformance.com/personal-trainer/liverpool?utm_source=google+business&utm_medium=organic&utm_campaign=gmb+liverpool",
+      "created_at": "2026-12-10 19:15:02"
+    },
+    {
+      "id": 3312,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Reshape Infinity Fitness | Personal trainer | Phone: +44 7948 751888 | Address: Reshape Infinity fitness, 14 Dale St, Liverpool L2 4TH, United Kingdom | Rating: 5.0 (70 reviews) | Website: https://reshapeinfinityfitness.co.uk/",
+      "created_at": "2026-12-10 19:14:56"
+    },
+    {
+      "id": 3311,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Essential Strength Personal Training & Strength Training Gym | Personal trainer | Phone: N/A | Address: Works 16, Wellington Yard, 3 Wellington Rd, Wavertree, Liverpool L15 4JH, United Kingdom | Rating: 5.0 (25 reviews) | Website: https://www.essentialstrength.co.uk/",
+      "created_at": "2026-12-10 19:14:49"
+    },
+    {
+      "id": 3310,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Rever Fitness Studio | Fitness center | Phone: N/A | Address: 114 St Mary's Rd, Liverpool L19 2JG, United Kingdom | Rating: 5.0 (20 reviews) | Website: https://www.reverfitnessstudio.com/",
+      "created_at": "2026-12-10 19:14:43"
+    },
+    {
+      "id": 3309,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 80 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-10 19:14:35"
+    },
+    {
+      "id": 3308,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Fitness Studios & Personal Trainers in Liverpool, UK' (target 24 new leads)",
+      "created_at": "2026-12-10 19:13:46"
+    },
+    {
+      "id": 3307,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #31: 'Fitness Studios & Personal Trainers' in 'Liverpool, UK' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-10 19:13:46"
+    },
+    {
+      "id": 3306,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Nicky Oliver Hairdressing' at info@nickyoliver.com",
+      "created_at": "2026-12-10 19:13:46"
+    },
+    {
+      "id": 3305,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@nickyoliver.com",
+      "created_at": "2026-12-10 19:13:46"
+    },
+    {
+      "id": 3304,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Dalton Salon' at hello@daltonstreetsalon.com",
+      "created_at": "2026-12-10 19:13:45"
+    },
+    {
+      "id": 3303,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@daltonstreetsalon.com",
+      "created_at": "2026-12-10 19:13:45"
+    },
+    {
+      "id": 3302,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Melissa Timperley Hair Salon' at appointments@melissa-salons.com",
+      "created_at": "2026-12-10 19:13:44"
+    },
+    {
+      "id": 3301,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to appointments@melissa-salons.com",
+      "created_at": "2026-12-10 19:13:44"
+    },
+    {
+      "id": 3300,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
+      "created_at": "2026-12-10 19:13:35"
+    },
+    {
       "id": 3299,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -27389,681 +28754,16 @@
       "module": "AUDITOR",
       "message": "Live Website Screenshots captured for 'CME Event Studio' -> Desktop: screenshots/lead_397_cme_event_studio_desktop.png | Mobile: screenshots/lead_397_cme_event_studio_mobile.png",
       "created_at": "2026-12-09 23:13:17"
-    },
-    {
-      "id": 3294,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'CME Event Studio' (https://www.createmelv.com/venue) & capturing screenshots...",
-      "created_at": "2026-12-09 23:13:10"
-    },
-    {
-      "id": 3293,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'A Simple Affair Events' at info@asimpleaffairlv.com",
-      "created_at": "2026-12-09 23:12:51"
-    },
-    {
-      "id": 3292,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@asimpleaffairlv.com",
-      "created_at": "2026-12-09 23:12:51"
-    },
-    {
-      "id": 3291,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'A Simple Affair Events' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/a-simple-affair-events-396.html",
-      "created_at": "2026-12-09 23:12:50"
-    },
-    {
-      "id": 3290,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'A Simple Affair Events' -> Desktop: screenshots/lead_396_a_simple_affair_events_desktop.png | Mobile: screenshots/lead_396_a_simple_affair_events_mobile.png",
-      "created_at": "2026-12-09 23:12:50"
-    },
-    {
-      "id": 3289,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'A Simple Affair Events' (https://www.asimpleaffairlv.com/) & capturing screenshots...",
-      "created_at": "2026-12-09 23:12:44"
-    },
-    {
-      "id": 3288,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Serendipity Events' at info@serendipityeventslv.com",
-      "created_at": "2026-12-09 23:12:25"
-    },
-    {
-      "id": 3287,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@serendipityeventslv.com",
-      "created_at": "2026-12-09 23:12:25"
-    },
-    {
-      "id": 3286,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Serendipity Events' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/serendipity-events-395.html",
-      "created_at": "2026-12-09 23:12:24"
-    },
-    {
-      "id": 3285,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Serendipity Events' -> Desktop: screenshots/lead_395_serendipity_events_desktop.png | Mobile: screenshots/lead_395_serendipity_events_mobile.png",
-      "created_at": "2026-12-09 23:12:21"
-    },
-    {
-      "id": 3284,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Serendipity Events' (http://www.serendipityeventslv.com/) & capturing screenshots...",
-      "created_at": "2026-12-09 23:12:14"
-    },
-    {
-      "id": 3283,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Ever After' at marryme@everafter.com",
-      "created_at": "2026-12-09 23:11:43"
-    },
-    {
-      "id": 3282,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to marryme@everafter.com",
-      "created_at": "2026-12-09 23:11:43"
-    },
-    {
-      "id": 3281,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Ever After' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/ever-after-394.html",
-      "created_at": "2026-12-09 23:11:43"
-    },
-    {
-      "id": 3280,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Ever After' -> Desktop: screenshots/lead_394_ever_after_desktop.png | Mobile: screenshots/lead_394_ever_after_mobile.png",
-      "created_at": "2026-12-09 23:11:41"
-    },
-    {
-      "id": 3279,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Ever After' (https://www.everafter.com/) & capturing screenshots...",
-      "created_at": "2026-12-09 23:11:33"
-    },
-    {
-      "id": 3278,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 5/9] Contacted 'Renowned Events' via WhatsApp/Phone at (702) 577-6172",
-      "created_at": "2026-12-09 23:10:58"
-    },
-    {
-      "id": 3277,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (702) 577-6172 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-09 23:10:58"
-    },
-    {
-      "id": 3276,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Renowned Events' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/renowned-events-393.html",
-      "created_at": "2026-12-09 23:10:58"
-    },
-    {
-      "id": 3275,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Renowned Events' -> Desktop: screenshots/lead_393_renowned_events_desktop.png | Mobile: screenshots/lead_393_renowned_events_mobile.png",
-      "created_at": "2026-12-09 23:10:57"
-    },
-    {
-      "id": 3274,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Renowned Events' (https://www.renownedevents.com/) & capturing screenshots...",
-      "created_at": "2026-12-09 23:10:50"
-    },
-    {
-      "id": 3273,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'The Hive Event Studio' at info@thehive-lv.com",
-      "created_at": "2026-12-09 23:10:31"
-    },
-    {
-      "id": 3272,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@thehive-lv.com",
-      "created_at": "2026-12-09 23:10:31"
-    },
-    {
-      "id": 3271,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Hive Event Studio' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-hive-event-studio-392.html",
-      "created_at": "2026-12-09 23:10:30"
-    },
-    {
-      "id": 3270,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Hive Event Studio' -> Desktop: screenshots/lead_392_the_hive_event_studio_desktop.png | Mobile: screenshots/lead_392_the_hive_event_studio_mobile.png",
-      "created_at": "2026-12-09 23:10:28"
-    },
-    {
-      "id": 3269,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Hive Event Studio' (http://thehive-lv.com/) & capturing screenshots...",
-      "created_at": "2026-12-09 23:10:21"
-    },
-    {
-      "id": 3268,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Create ME Events & Rentals' at info@createmelv.com",
-      "created_at": "2026-12-09 23:09:49"
-    },
-    {
-      "id": 3267,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@createmelv.com",
-      "created_at": "2026-12-09 23:09:49"
-    },
-    {
-      "id": 3266,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Create ME Events & Rentals' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/create-me-events-rentals-391.html",
-      "created_at": "2026-12-09 23:09:48"
-    },
-    {
-      "id": 3265,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Create ME Events & Rentals' -> Desktop: screenshots/lead_391_create_me_events_rentals_desktop.png | Mobile: screenshots/lead_391_create_me_events_rentals_mobile.png",
-      "created_at": "2026-12-09 23:09:47"
-    },
-    {
-      "id": 3264,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Create ME Events & Rentals' (http://www.createmelv.com/) & capturing screenshots...",
-      "created_at": "2026-12-09 23:09:41"
-    },
-    {
-      "id": 3263,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays' at support@thebeautifulcompany.org",
-      "created_at": "2026-12-09 23:09:12"
-    },
-    {
-      "id": 3262,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to support@thebeautifulcompany.org",
-      "created_at": "2026-12-09 23:09:12"
-    },
-    {
-      "id": 3261,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/the-beautiful-event-center-las-vegas-micro-we-390.html",
-      "created_at": "2026-12-09 23:09:12"
-    },
-    {
-      "id": 3260,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays' -> Desktop: screenshots/lead_390_the_beautiful_event_center_las_vegas_micro_weddings_venue_re_desktop.png | Mobile: screenshots/lead_390_the_beautiful_event_center_las_vegas_micro_weddings_venue_re_mobile.png",
-      "created_at": "2026-12-09 23:09:10"
-    },
-    {
-      "id": 3259,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays' (https://www.thebeautifuleventcenter.com/) & capturing screenshots...",
-      "created_at": "2026-12-09 23:09:04"
-    },
-    {
-      "id": 3258,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'A to Z Events' at join@atozevents.com",
-      "created_at": "2026-12-09 23:08:42"
-    },
-    {
-      "id": 3257,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to join@atozevents.com",
-      "created_at": "2026-12-09 23:08:42"
-    },
-    {
-      "id": 3256,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'A to Z Events' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/a-to-z-events-389.html",
-      "created_at": "2026-12-09 23:08:41"
-    },
-    {
-      "id": 3255,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'A to Z Events' -> Desktop: screenshots/lead_389_a_to_z_events_desktop.png | Mobile: screenshots/lead_389_a_to_z_events_mobile.png",
-      "created_at": "2026-12-09 23:08:40"
-    },
-    {
-      "id": 3254,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'A to Z Events' (http://www.atozevents.com/) & capturing screenshots...",
-      "created_at": "2026-12-09 23:08:31"
-    },
-    {
-      "id": 3253,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Event Planners & Venues' in 'Las Vegas, NV, USA': Saved 9 new unique leads to database.",
-      "created_at": "2026-12-09 23:08:31"
-    },
-    {
-      "id": 3252,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 2 without IG).",
-      "created_at": "2026-12-09 23:08:31"
-    },
-    {
-      "id": 3251,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Corporate Events Las Vegas' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 23:08:31"
-    },
-    {
-      "id": 3250,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'The Hideaway Event Planners' — no real client Instagram ID found.",
-      "created_at": "2026-12-09 23:08:30"
-    },
-    {
-      "id": 3249,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 24 new real businesses.",
-      "created_at": "2026-12-09 23:08:30"
-    },
-    {
-      "id": 3248,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: A to Z Events | Event management company | Phone: (702) 212-2500 | Address: 8275 S Eastern Ave #200-128, Las Vegas, NV 89123 | Rating: 5.0 (51 reviews) | Website: http://www.atozevents.com/",
-      "created_at": "2026-12-09 23:08:29"
-    },
-    {
-      "id": 3247,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Lotus House Events | Las Vegas Wedding Venue & Corporate Events | Wedding venue | Phone: (702) 232-2226 | Address: 8311 Farm Rd, Las Vegas, NV 89131 | Rating: 4.6 (129 reviews) | Website: https://www.lotushouseevents.com/",
-      "created_at": "2026-12-09 23:08:23"
-    },
-    {
-      "id": 3246,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: The Doyle | Event venue | Phone: (702) 379-5392 | Address: 418 W Mesquite Ave, Las Vegas, NV 89106 | Rating: 4.7 (141 reviews) | Website: http://thedoylelasvegas.com/",
-      "created_at": "2026-12-09 23:08:18"
-    },
-    {
-      "id": 3245,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Adorn Events LLC | Wedding venue | Phone: (702) 763-7366 | Address: 9555 Del Webb Blvd, Las Vegas, NV 89134 | Rating: 4.9 (107 reviews) | Website: https://www.adornevents.net/",
-      "created_at": "2026-12-09 23:08:08"
-    },
-    {
-      "id": 3244,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Lakeside Weddings & Events | Wedding venue | Phone: (702) 240-5290 | Address: 2620 Regatta Dr Suite #102, Las Vegas, NV 89128 | Rating: 4.6 (470 reviews) | Website: https://lakesideweddings.com/",
-      "created_at": "2026-12-09 23:08:01"
-    },
-    {
-      "id": 3243,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: OTW Party Events | Event planner | Phone: (702) 626-8895 | Address: 3111 S Valley View Blvd E107, Las Vegas, NV 89102 | Rating: 4.9 (35 reviews) | Website: http://www.otwpartyevents.com/",
-      "created_at": "2026-12-09 23:07:52"
-    },
-    {
-      "id": 3242,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: Keep Memory Alive Event Center | Event venue | Phone: (702) 263-9797 | Address: 888 W Bonneville Ave, Las Vegas, NV 89106 | Rating: 4.7 (49 reviews) | Website: http://www.kmaeventcenterlasvegas.com/",
-      "created_at": "2026-12-09 23:07:43"
-    },
-    {
-      "id": 3241,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Royal Crystal Event Center | Event venue | Phone: (888) 477-8019 | Address: 7207 W Sahara Ave #130, Las Vegas, NV 89117 | Rating: 4.7 (172 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-09 23:07:35"
-    },
-    {
-      "id": 3240,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Royal Crystal Event Center' -> Google Maps listing screenshot saved: screenshots/royal_crystal_event_center_036451_maps.png",
-      "created_at": "2026-12-09 23:07:34"
-    },
-    {
-      "id": 3239,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Vegas Weddings Planner | Wedding planner | Phone: (702) 481-8000 | Address: 6415 S Fort Apache Rd, Las Vegas, NV 89148 | Rating: 5.0 (76 reviews) | Website: http://www.vegasweddingsplanner.com/",
-      "created_at": "2026-12-09 23:07:27"
-    },
-    {
-      "id": 3238,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: By Dzign Event Planning | Event planner | Phone: (702) 684-7300 | Address: 4548 Calimesa St, Las Vegas, NV 89115 | Rating: 5.0 (79 reviews) | Website: https://by-dzign.com/",
-      "created_at": "2026-12-09 23:07:21"
-    },
-    {
-      "id": 3237,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: The Vegas Event Center | Banquet hall | Phone: (702) 384-0771 | Address: 1201 S Las Vegas Blvd, Las Vegas, NV 89104 | Rating: 4.6 (110 reviews) | Website: https://www.vivalasvegasweddings.com/event-center-viva-las-vegas",
-      "created_at": "2026-12-09 23:07:14"
-    },
-    {
-      "id": 3236,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: McNeill & Co Event Planning + Design | Wedding planner | Phone: (702) 336-4454 | Address: 10437 Mount Mitchell Ct, Las Vegas, NV 89149 | Rating: 5.0 (31 reviews) | Website: https://mcneillevents.com/",
-      "created_at": "2026-12-09 23:07:08"
-    },
-    {
-      "id": 3235,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Stupak Las Vegas | Event planner | Phone: (866) 847-5868 | Address: 101 Convention Center Dr #1004, Las Vegas, NV 89109 | Rating: 4.8 (39 reviews) | Website: http://www.stupaklasvegas.com/",
-      "created_at": "2026-12-09 23:07:02"
-    },
-    {
-      "id": 3234,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: CME Event Studio | Event venue | Phone: (702) 508-4916 | Address: 3110 S Durango Dr #202, Las Vegas, NV 89117 | Rating: 5.0 (69 reviews) | Website: https://www.createmelv.com/venue",
-      "created_at": "2026-12-09 23:06:56"
-    },
-    {
-      "id": 3233,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: A Simple Affair Events | Wedding venue | Phone: (725) 213-7187 | Address: 9931 W Charleston Blvd Ste 2, Las Vegas, NV 89117 | Rating: 4.7 (487 reviews) | Website: https://www.asimpleaffairlv.com/",
-      "created_at": "2026-12-09 23:06:48"
-    },
-    {
-      "id": 3232,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Serendipity Events | Event venue | Phone: (702) 333-4477 | Address: 2902 Lake East Dr, Las Vegas, NV 89117 | Rating: 4.8 (187 reviews) | Website: http://www.serendipityeventslv.com/",
-      "created_at": "2026-12-09 23:06:41"
-    },
-    {
-      "id": 3231,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Ever After | Wedding chapel | Phone: (702) 551-1544 | Address: 515 Las Vegas Blvd S, Las Vegas, NV 89101 | Rating: 5.0 (362 reviews) | Website: https://www.everafter.com/",
-      "created_at": "2026-12-09 23:06:32"
-    },
-    {
-      "id": 3230,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Corporate Events Las Vegas | Event planner | Phone: (702) 743-0689 | Address: 4471 Dean Martin Dr, Las Vegas, NV 89103 | Rating: 5.0 (17 reviews) | Website: https://corporateeventslv.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
-      "created_at": "2026-12-09 23:06:25"
-    },
-    {
-      "id": 3229,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Renowned Events | Event venue | Phone: (702) 577-6172 | Address: 61 W Utah Ave Ste 141, Las Vegas, NV 89102 | Rating: 5.0 (186 reviews) | Website: https://www.renownedevents.com/",
-      "created_at": "2026-12-09 23:06:19"
-    },
-    {
-      "id": 3228,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: The Hive Event Studio | Event venue | Phone: (702) 899-3213 | Address: 7207 W Sahara Ave Ste 105, Las Vegas, NV 89117 | Rating: 5.0 (85 reviews) | Website: http://thehive-lv.com/",
-      "created_at": "2026-12-09 23:06:11"
-    },
-    {
-      "id": 3227,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Create ME Events & Rentals | Event planner | Phone: (702) 508-4914 | Address: 3110 S Durango Dr, Las Vegas, NV 89117 | Rating: 4.9 (60 reviews) | Website: http://www.createmelv.com/",
-      "created_at": "2026-12-09 23:06:03"
-    },
-    {
-      "id": 3226,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: The Beautiful Event Center Las Vegas | Micro Weddings, Venue, Receptions, Banquet Hall, Baby Shower & Birthdays | Event venue | Phone: (725) 206-5122 | Address: 850 S Durango Dr #100, Las Vegas, NV 89145 | Rating: 5.0 (111 reviews) | Website: https://www.thebeautifuleventcenter.com/",
-      "created_at": "2026-12-09 23:05:55"
-    },
-    {
-      "id": 3225,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: The Hideaway Event Planners | Event planner | Phone: (702) 850-8850 | Address: 5333 S Arville St Ste 206, Las Vegas, NV 89118 | Rating: 4.7 (42 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-09 23:05:48"
-    },
-    {
-      "id": 3224,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'The Hideaway Event Planners' -> Google Maps listing screenshot saved: screenshots/the_hideaway_event_planners_6a585b_maps.png",
-      "created_at": "2026-12-09 23:05:47"
-    },
-    {
-      "id": 3223,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: A to Z Events | Event management company | Phone: (702) 212-2500 | Address: 8275 S Eastern Ave #200-128, Las Vegas, NV 89123 | Rating: 5.0 (51 reviews) | Website: http://www.atozevents.com/",
-      "created_at": "2026-12-09 23:05:41"
-    },
-    {
-      "id": 3222,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 80 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-09 23:05:32"
-    },
-    {
-      "id": 3221,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Event Planners & Venues in Las Vegas, NV, USA' (target 24 new leads)",
-      "created_at": "2026-12-09 23:04:19"
-    },
-    {
-      "id": 3220,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #30: 'Event Planners & Venues' in 'Las Vegas, NV, USA' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-09 23:04:19"
-    },
-    {
-      "id": 3219,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Canoe' at donations@oliverbonacini.com",
-      "created_at": "2026-12-09 23:04:19"
-    },
-    {
-      "id": 3218,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to donations@oliverbonacini.com",
-      "created_at": "2026-12-09 23:04:19"
-    },
-    {
-      "id": 3217,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Antler Kitchen & Bar' at info@antlerkitchenbar.com",
-      "created_at": "2026-12-09 23:04:18"
-    },
-    {
-      "id": 3216,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@antlerkitchenbar.com",
-      "created_at": "2026-12-09 23:04:18"
-    },
-    {
-      "id": 3215,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Lal Chand Cafe' at redmoonbakeryfdk@gmail.com",
-      "created_at": "2026-12-09 23:04:17"
-    },
-    {
-      "id": 3214,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to redmoonbakeryfdk@gmail.com",
-      "created_at": "2026-12-09 23:04:17"
-    },
-    {
-      "id": 3213,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 10/60 emails sent.",
-      "created_at": "2026-12-09 23:03:21"
-    },
-    {
-      "id": 3212,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Logistics & Freight Services' in 'Atlanta, GA, USA'. Dispatched 6 outreach messages. Daily emails: 9/60.",
-      "created_at": "2026-12-09 04:57:36"
-    },
-    {
-      "id": 3211,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/6] Email dispatched directly to 'Crane Worldwide Logistics - Atlanta' at info@craneww.com",
-      "created_at": "2026-12-09 04:57:11"
-    },
-    {
-      "id": 3210,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@craneww.com",
-      "created_at": "2026-12-09 04:57:11"
-    },
-    {
-      "id": 3209,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Crane Worldwide Logistics - Atlanta' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/crane-worldwide-logistics-atlanta-388.html",
-      "created_at": "2026-12-09 04:57:10"
-    },
-    {
-      "id": 3208,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Crane Worldwide Logistics - Atlanta' -> Desktop: screenshots/lead_388_crane_worldwide_logistics_atlanta_desktop.png | Mobile: screenshots/lead_388_crane_worldwide_logistics_atlanta_mobile.png",
-      "created_at": "2026-12-09 04:57:07"
-    },
-    {
-      "id": 3207,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Crane Worldwide Logistics - Atlanta' (https://craneww.com/locations/usa/atlanta/) & capturing screenshots...",
-      "created_at": "2026-12-09 04:57:00"
-    },
-    {
-      "id": 3206,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/6] Email dispatched directly to 'Wolf Logistics Solutions LLC' at admin@wlsfreight.com",
-      "created_at": "2026-12-09 04:56:36"
-    },
-    {
-      "id": 3205,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to admin@wlsfreight.com",
-      "created_at": "2026-12-09 04:56:36"
-    },
-    {
-      "id": 3204,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Wolf Logistics Solutions LLC' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/wolf-logistics-solutions-llc-387.html",
-      "created_at": "2026-12-09 04:56:35"
-    },
-    {
-      "id": 3203,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Wolf Logistics Solutions LLC' -> Desktop: screenshots/lead_387_wolf_logistics_solutions_llc_desktop.png | Mobile: screenshots/lead_387_wolf_logistics_solutions_llc_mobile.png",
-      "created_at": "2026-12-09 04:56:27"
-    },
-    {
-      "id": 3202,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Wolf Logistics Solutions LLC' (https://www.wlsfreight.com/) & capturing screenshots...",
-      "created_at": "2026-12-09 04:56:10"
-    },
-    {
-      "id": 3201,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/6] Email dispatched directly to 'Vector Global Logistics - Atlanta' at sales@vectorgl.com",
-      "created_at": "2026-12-09 04:55:54"
-    },
-    {
-      "id": 3200,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to sales@vectorgl.com",
-      "created_at": "2026-12-09 04:55:54"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 30,
-    "current_city": "Las Vegas, NV, USA",
-    "current_category": "Event Planners & Venues",
-    "total_cycles_completed": 30,
-    "last_run_at": "2026-12-09 23:13:52",
+    "rotation_index": 31,
+    "current_city": "Liverpool, UK",
+    "current_category": "Fitness Studios & Personal Trainers",
+    "total_cycles_completed": 31,
+    "last_run_at": "2026-12-10 19:24:15",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
