@@ -1,16 +1,16 @@
 {
   "stats": {
-    "date": "2026-12-10",
-    "current_dow": 4,
-    "total_leads": 398,
-    "today_leads": 9,
-    "high_priority": 127,
+    "date": "2026-12-11",
+    "current_dow": 5,
+    "total_leads": 410,
+    "today_leads": 12,
+    "high_priority": 128,
     "hot_leads": 1,
-    "emails_today": 13,
+    "emails_today": 0,
     "daily_email_limit": 60,
-    "whatsapps_today": 2,
+    "whatsapps_today": 1,
     "daily_whatsapp_limit": 45,
-    "replies_today": 1,
+    "replies_today": 0,
     "total_replies": 8,
     "leads_dow": {
       "0": 63,
@@ -18,7 +18,7 @@
       "2": 81,
       "3": 64,
       "4": 34,
-      "5": 45,
+      "5": 57,
       "6": 58
     },
     "outreach_dow": {
@@ -27,25 +27,25 @@
       "2": 67,
       "3": 81,
       "4": 58,
-      "5": 72,
+      "5": 87,
       "6": 96
     },
-    "lead_growth": "-46.9%",
-    "outreach_growth": "-28.4%",
+    "lead_growth": "+67.6%",
+    "outreach_growth": "+50.0%",
     "filter_counts": {
-      "all": 398,
-      "high_priority": 127,
+      "all": 410,
+      "high_priority": 128,
       "hot": 1,
       "email_sent": 241,
-      "wa_sent": 104,
-      "high_score": 174
+      "wa_sent": 105,
+      "high_score": 183
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Liverpool, UK",
-      "category": "Fitness Studios & Personal Trainers",
+      "location": "Denver, CO, USA",
+      "category": "Veterinary Hospitals",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -513,6 +513,84 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 410,
+      "business_name": "Park Animal Hospital and Wellness Center",
+      "category": "Veterinarian",
+      "location": "Denver, CO, USA",
+      "phone": "(303) 534-5440",
+      "email": "parkah@yourvetdoc.com",
+      "website": "http://parkanimalwellness.com/",
+      "place_url": "https://www.google.com/maps/place/Park+Animal+Hospital+and+Wellness+Center/data=!4m7!3m6!1s0x876c7e514342f8dd:0x72bd66e3442c7e74!8m2!3d39.6928329!4d-104.9789766!16s%2Fg%2F119wmwmy7!19sChIJ3fhCQ1F-bIcRdH4sRONmvXI",
+      "address": "710 E Louisiana Ave, Denver, CO 80210",
+      "rating": 4.7,
+      "reviews_count": 519,
+      "reviews_snippet": "Dr. Chris Spears has been an amazing vet over the past 10 years. She always takes the time to answer all of my questions. She is so kind and gentle with our anxious dogs. Everyone at Park Animal  Hospital is friendly and helpful. We have be",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 271, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Park Animal Hospital and Wellness Center | Denver veterinarians\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/park-animal-hospital-and-wellness-center-410.html\", \"instagram_url\": \"https://www.instagram.com/parkanimalwellness/\", \"facebook_url\": \"https://www.facebook.com/ParkAnimalHospitalWellnessCenter\", \"contact_form_url\": \"http://parkanimalwellness.com/contact\", \"screenshot_url\": \"/screenshots/lead_410_park_animal_hospital_and_wellness_center_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_410_park_animal_hospital_and_wellness_center_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_410_park_animal_hospital_and_wellness_center_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://parkanimalwellness.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Park Animal Hospital and Wellness Center",
+      "draft_email_body": "Hi Park Animal Hospital and Wellness Center team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Denver, CO, USA, so I checked out parkanimalwellness.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Park Animal Hospital and Wellness Center:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/park-animal-hospital-and-wellness-center-410.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Park Animal Hospital and Wellness Center team! Saw your 4.7★ reviews in Denver, CO, USA and noticed a quick mobile conversion gap on parkanimalwellness.com. I put together a free modernized website preview for Park Animal Hospital and Wellness Center — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/park-animal-hospital-and-wellness-center-410.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-11 10:06:14",
+      "updated_at": "2026-12-11 10:07:51",
+      "screenshot_desktop": "/screenshots/lead_410_park_animal_hospital_and_wellness_center_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_410_park_animal_hospital_and_wellness_center_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/parkanimalwellness/",
+      "facebook_url": "https://www.facebook.com/ParkAnimalHospitalWellnessCenter",
+      "contact_form_url": "http://parkanimalwellness.com/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/park-animal-hospital-and-wellness-center-410.html",
+      "draft_dm_msg": "Hey Park Animal Hospital and Wellness Center! Saw your 4.7★ reviews in Denver, CO, USA and whipped up a free modern mobile redesign preview for parkanimalwellness.com: 👉 https://ebadali007.github.io/lead-hunter/demos/park-animal-hospital-and-wellness-center-410.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 271,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Park Animal Hospital and Wellness Center | Denver veterinarians"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/park-animal-hospital-and-wellness-center-410.html",
+        "instagram_url": "https://www.instagram.com/parkanimalwellness/",
+        "facebook_url": "https://www.facebook.com/ParkAnimalHospitalWellnessCenter",
+        "contact_form_url": "http://parkanimalwellness.com/contact",
+        "screenshot_url": "/screenshots/lead_410_park_animal_hospital_and_wellness_center_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_410_park_animal_hospital_and_wellness_center_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_410_park_animal_hospital_and_wellness_center_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://parkanimalwellness.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -6407,6 +6485,88 @@
       }
     },
     {
+      "id": 417,
+      "business_name": "Goodheart Animal Health Center",
+      "category": "Veterinarian",
+      "location": "Denver, CO, USA",
+      "phone": "(720) 647-2727",
+      "email": "broadwayinfo@goodheart.vet",
+      "website": "https://goodheartbroadway.com/",
+      "place_url": "https://www.google.com/maps/place/Goodheart+Animal+Health+Center/data=!4m7!3m6!1s0x876c7f71701050dd:0xd2b2027531a83a23!8m2!3d39.709492!4d-104.9879928!16s%2Fg%2F11h53wm7n3!19sChIJ3VAQcHF_bIcRIzqoMXUCstI",
+      "address": "389 S Broadway, Denver, CO 80209",
+      "rating": 4.8,
+      "reviews_count": 586,
+      "reviews_snippet": "Took cat was an issue she's experiencing. Good setting they addressed my concerns. For me it was just a follow-up to what I was already aware of. The vet seemed knowledgeable and caring. Worth checking out.",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 38,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 38, \"load_time_ms\": 222, \"is_https\": true, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No direct commission-free online ordering or instant booking workflow found for Veterinarian\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Site is offline\"}, \"buying_signal\": \"📱 SLOW / NON-MOBILE WEBSITE\", \"buying_signal_score\": 82, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-417.html\", \"instagram_url\": \"https://www.instagram.com/goodheartvet/\", \"facebook_url\": \"https://www.facebook.com/GoodheartBroadway\", \"contact_form_url\": \"https://goodheartbroadway.com/contact\", \"screenshot_url\": \"/screenshots/lead_417_goodheart_animal_health_center_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_417_goodheart_animal_health_center_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_417_goodheart_animal_health_center_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://goodheartbroadway.com/) is live, but our technical audit found 4 conversion bottlenecks including Not mobile-friendly (Missing responsive mobile viewport optimization), No direct commission-free online ordering or instant booking workflow found for Veterinarian.\", \"issues_found\": [\"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No direct commission-free online ordering or instant booking workflow found for Veterinarian\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Goodheart Animal Health Center",
+      "draft_email_body": "Hi Goodheart Animal Health Center team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Denver, CO, USA, so I checked out goodheartbroadway.com on my phone and noticed not mobile-friendly (missing responsive mobile viewport optimization).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Goodheart Animal Health Center:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-417.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Goodheart Animal Health Center team! Saw your 4.8★ reviews in Denver, CO, USA and noticed a quick mobile conversion gap on goodheartbroadway.com. I put together a free modernized website preview for Goodheart Animal Health Center — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-417.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-11 10:06:14",
+      "updated_at": "2026-12-11 10:11:58",
+      "screenshot_desktop": "/screenshots/lead_417_goodheart_animal_health_center_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_417_goodheart_animal_health_center_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/goodheartvet/",
+      "facebook_url": "https://www.facebook.com/GoodheartBroadway",
+      "contact_form_url": "https://goodheartbroadway.com/contact",
+      "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+      "buying_signal_score": 82,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-417.html",
+      "draft_dm_msg": "Hey Goodheart Animal Health Center! Saw your 4.8★ reviews in Denver, CO, USA and whipped up a free modern mobile redesign preview for goodheartbroadway.com: 👉 https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-417.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 38,
+          "load_time_ms": 222,
+          "is_https": true,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+            "No direct commission-free online ordering or instant booking workflow found for Veterinarian",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Site is offline"
+        },
+        "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+        "buying_signal_score": 82,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-417.html",
+        "instagram_url": "https://www.instagram.com/goodheartvet/",
+        "facebook_url": "https://www.facebook.com/GoodheartBroadway",
+        "contact_form_url": "https://goodheartbroadway.com/contact",
+        "screenshot_url": "/screenshots/lead_417_goodheart_animal_health_center_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_417_goodheart_animal_health_center_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_417_goodheart_animal_health_center_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://goodheartbroadway.com/) is live, but our technical audit found 4 conversion bottlenecks including Not mobile-friendly (Missing responsive mobile viewport optimization), No direct commission-free online ordering or instant booking workflow found for Veterinarian.",
+        "issues_found": [
+          "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+          "No direct commission-free online ordering or instant booking workflow found for Veterinarian",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
       "id": 387,
       "business_name": "Wolf Logistics Solutions LLC",
       "category": "Logistics service",
@@ -8186,6 +8346,162 @@
         "summary": "Website (https://thecarbonbar.ca/) is live, but our technical audit found 2 conversion bottlenecks including Slow website response time (2725 ms) causing 40%+ mobile visitors to bounce, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "Slow website response time (2725 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 416,
+      "business_name": "Evolution Veterinary Specialty and Emergency Hospital",
+      "category": "Emergency veterinarian service",
+      "location": "Denver, CO, USA",
+      "phone": "(720) 510-7707",
+      "email": "info@evolutionvet.com",
+      "website": "https://evolutionvet.com/",
+      "place_url": "https://www.google.com/maps/place/Evolution+Veterinary+Specialty+and+Emergency+Hospital/data=!4m7!3m6!1s0x876b83e645be85e5:0x7139b775a9e1c22e!8m2!3d39.7154001!4d-105.1366676!16s%2Fg%2F11hdw5c350!19sChIJ5YW-ReaDa4cRLsLhqXW3OXE",
+      "address": "34 Van Gordon St Ste 160, Lakewood, CO 80228",
+      "rating": 4.0,
+      "reviews_count": 997,
+      "reviews_snippet": "This place is wonderful.\nI use to bring my rabbits here when they serviced small/exotic pets. (They no longer do) …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 74, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Evolution Veterinary Specialists | Emergency & Veterinary Specialty\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/evolution-veterinary-specialty-and-emergency--416.html\", \"instagram_url\": \"https://www.instagram.com/evshospital/\", \"facebook_url\": \"https://www.facebook.com/evolutionvet\", \"contact_form_url\": \"https://evolutionvet.com/contact/\", \"screenshot_url\": \"/screenshots/lead_416_evolution_veterinary_specialty_and_emergency_hospital_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_416_evolution_veterinary_specialty_and_emergency_hospital_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_416_evolution_veterinary_specialty_and_emergency_hospital_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://evolutionvet.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Evolution Veterinary Specialty and Emergency Hospital",
+      "draft_email_body": "Hi Evolution Veterinary Specialty and Emergency Hospital team (quick note for the owner),\n\nLoved seeing your 4.0★ reviews in Denver, CO, USA, so I checked out evolutionvet.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for emergency veterinarian service.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Evolution Veterinary Specialty and Emergency Hospital:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/evolution-veterinary-specialty-and-emergency--416.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Evolution Veterinary Specialty and Emergency Hospital team! Saw your 4.0★ reviews in Denver, CO, USA and noticed a quick mobile conversion gap on evolutionvet.com. I put together a free modernized website preview for Evolution Veterinary Specialty and Emergency Hospital — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/evolution-veterinary-specialty-and-emergency--416.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-11 10:06:14",
+      "updated_at": "2026-12-11 10:11:35",
+      "screenshot_desktop": "/screenshots/lead_416_evolution_veterinary_specialty_and_emergency_hospital_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_416_evolution_veterinary_specialty_and_emergency_hospital_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/evshospital/",
+      "facebook_url": "https://www.facebook.com/evolutionvet",
+      "contact_form_url": "https://evolutionvet.com/contact/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/evolution-veterinary-specialty-and-emergency--416.html",
+      "draft_dm_msg": "Hey Evolution Veterinary Specialty and Emergency Hospital! Saw your 4.0★ reviews in Denver, CO, USA and whipped up a free modern mobile redesign preview for evolutionvet.com: 👉 https://ebadali007.github.io/lead-hunter/demos/evolution-veterinary-specialty-and-emergency--416.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 74,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Evolution Veterinary Specialists | Emergency & Veterinary Specialty"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/evolution-veterinary-specialty-and-emergency--416.html",
+        "instagram_url": "https://www.instagram.com/evshospital/",
+        "facebook_url": "https://www.facebook.com/evolutionvet",
+        "contact_form_url": "https://evolutionvet.com/contact/",
+        "screenshot_url": "/screenshots/lead_416_evolution_veterinary_specialty_and_emergency_hospital_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_416_evolution_veterinary_specialty_and_emergency_hospital_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_416_evolution_veterinary_specialty_and_emergency_hospital_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://evolutionvet.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 409,
+      "business_name": "Wheat Ridge Animal Hospital",
+      "category": "Emergency veterinarian service",
+      "location": "Denver, CO, USA",
+      "phone": "(303) 424-3325",
+      "email": "",
+      "website": "https://wrah.com/wheat-ridge-co/emergency-vet/?utm_source=google-business-profile&utm_medium=organic",
+      "place_url": "https://www.google.com/maps/place/Wheat+Ridge+Animal+Hospital/data=!4m7!3m6!1s0x876b866391c35fb3:0xdd6b889ab1a76001!8m2!3d39.7771092!4d-105.1110445!16s%2Fg%2F1tf16c4x!19sChIJs1_DkWOGa4cRAWCnsZqIa90",
+      "address": "10140 W 44th Ave, Wheat Ridge, CO 80033",
+      "rating": 4.2,
+      "reviews_count": 1736,
+      "reviews_snippet": "We came in for an emergency for our corgi’s eye. We were seen by the optometrist promptly, and given a few treatment options given the severity of the injury. The doctor took his time explaining each option, and helped us calm down with his",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 117, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Wheat Ridge Animal Hospital | 24/7 Emergency Vets\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/wheat-ridge-animal-hospital-409.html\", \"instagram_url\": \"https://www.instagram.com/wheatridgeanimalhospital/\", \"facebook_url\": \"https://www.facebook.com/wheatridgeanimalhospital\", \"contact_form_url\": \"https://wrah.com/wheat-ridge-co/\", \"screenshot_url\": \"/screenshots/lead_409_wheat_ridge_animal_hospital_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_409_wheat_ridge_animal_hospital_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_409_wheat_ridge_animal_hospital_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://wrah.com/wheat-ridge-co/emergency-vet/?utm_source=google-business-profile&utm_medium=organic) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Wheat Ridge Animal Hospital",
+      "draft_email_body": "Hi Wheat Ridge Animal Hospital team (quick note for the owner),\n\nLoved seeing your 4.2★ reviews in Denver, CO, USA, so I checked out wrah.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for emergency veterinarian service.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Wheat Ridge Animal Hospital:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/wheat-ridge-animal-hospital-409.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Wheat Ridge Animal Hospital team! Saw your 4.2★ reviews in Denver, CO, USA and noticed a quick mobile conversion gap on wrah.com. I put together a free modernized website preview for Wheat Ridge Animal Hospital — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/wheat-ridge-animal-hospital-409.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-11 10:06:14",
+      "updated_at": "2026-12-11 10:07:25",
+      "screenshot_desktop": "/screenshots/lead_409_wheat_ridge_animal_hospital_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_409_wheat_ridge_animal_hospital_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/wheatridgeanimalhospital/",
+      "facebook_url": "https://www.facebook.com/wheatridgeanimalhospital",
+      "contact_form_url": "https://wrah.com/wheat-ridge-co/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/wheat-ridge-animal-hospital-409.html",
+      "draft_dm_msg": "Hey Wheat Ridge Animal Hospital! Saw your 4.2★ reviews in Denver, CO, USA and whipped up a free modern mobile redesign preview for wrah.com: 👉 https://ebadali007.github.io/lead-hunter/demos/wheat-ridge-animal-hospital-409.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 117,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Wheat Ridge Animal Hospital | 24/7 Emergency Vets"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/wheat-ridge-animal-hospital-409.html",
+        "instagram_url": "https://www.instagram.com/wheatridgeanimalhospital/",
+        "facebook_url": "https://www.facebook.com/wheatridgeanimalhospital",
+        "contact_form_url": "https://wrah.com/wheat-ridge-co/",
+        "screenshot_url": "/screenshots/lead_409_wheat_ridge_animal_hospital_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_409_wheat_ridge_animal_hospital_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_409_wheat_ridge_animal_hospital_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://wrah.com/wheat-ridge-co/emergency-vet/?utm_source=google-business-profile&utm_medium=organic) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Emergency veterinarian service",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -11298,6 +11614,614 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 418,
+      "business_name": "VEG ER for Pets",
+      "category": "Emergency veterinarian service",
+      "location": "Denver, CO, USA",
+      "phone": "(720) 996-1200",
+      "email": "example@mysite.com",
+      "website": "https://www.veg.com/locations/new-jersey/edgewater?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=edgewater",
+      "place_url": "https://www.google.com/maps/place/VEG+ER+for+Pets/data=!4m7!3m6!1s0x876b87521e75f513:0x59556c4d84ddfe8c!8m2!3d39.7477927!4d-105.0564905!16s%2Fg%2F11rmwpylr5!19sChIJE_V1HlKHa4cRjP7dhE1sVVk",
+      "address": "5485 W 20th Ave, Edgewater, CO 80214",
+      "rating": 4.8,
+      "reviews_count": 1005,
+      "reviews_snippet": "If you want to feel like you and your pet are a priority, and in amazing hands, go to VEG. I have a new puppy who needed urgent care, and all along the way I felt like I had made the right decision. I was able to stay with my puppy the …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 246, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"24 Hour Emergency Vet in Edgewater, CO | OPEN 24/7\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-418.html\", \"instagram_url\": \"https://www.instagram.com/veterinary_emergency_group/\", \"facebook_url\": \"https://www.facebook.com/veterinaryemergencygroup\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_418_veg_er_for_pets_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_418_veg_er_for_pets_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_418_veg_er_for_pets_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.veg.com/locations/new-jersey/edgewater?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=edgewater) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for VEG ER for Pets",
+      "draft_email_body": "Hi VEG ER for Pets team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Denver, CO, USA, so I checked out veg.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for VEG ER for Pets:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-418.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi VEG ER for Pets team! Saw your 4.8★ reviews in Denver, CO, USA and noticed a quick mobile conversion gap on veg.com. I put together a free modernized website preview for VEG ER for Pets — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-418.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-11 10:06:14",
+      "updated_at": "2026-12-11 10:12:33",
+      "screenshot_desktop": "/screenshots/lead_418_veg_er_for_pets_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_418_veg_er_for_pets_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/veterinary_emergency_group/",
+      "facebook_url": "https://www.facebook.com/veterinaryemergencygroup",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-418.html",
+      "draft_dm_msg": "Hey VEG ER for Pets! Saw your 4.8★ reviews in Denver, CO, USA and whipped up a free modern mobile redesign preview for veg.com: 👉 https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-418.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 246,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "24 Hour Emergency Vet in Edgewater, CO | OPEN 24/7"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-418.html",
+        "instagram_url": "https://www.instagram.com/veterinary_emergency_group/",
+        "facebook_url": "https://www.facebook.com/veterinaryemergencygroup",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_418_veg_er_for_pets_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_418_veg_er_for_pets_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_418_veg_er_for_pets_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.veg.com/locations/new-jersey/edgewater?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=edgewater) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 415,
+      "business_name": "Goodheart Animal Health Center",
+      "category": "Veterinarian",
+      "location": "Denver, CO, USA",
+      "phone": "(720) 780-7766",
+      "email": "cherrycreekinfo@goodheart.vet",
+      "website": "https://goodheartcherrycreek.com/",
+      "place_url": "https://www.google.com/maps/place/Goodheart+Animal+Health+Center/data=!4m7!3m6!1s0x876c7fa143ab4b97:0xeb080c9d2949be3b!8m2!3d39.7254366!4d-104.9591921!16s%2Fg%2F11rs51sk85!19sChIJl0urQ6F_bIcRO75JKZ0MCOs",
+      "address": "2306 E 6th Ave, Denver, CO 80206",
+      "rating": 4.9,
+      "reviews_count": 514,
+      "reviews_snippet": "We cannot say enough positive things about Goodheart. They were beyond amazing with our old dog (especially incredible towards the end) and are now our care team for our new puppy. Highly recommend!",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 223, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Best Vet Hospital In Denver, CO – Goodheart Cherry Creek\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-415.html\", \"instagram_url\": \"https://www.instagram.com/goodheartvet/\", \"facebook_url\": \"https://www.facebook.com/GoodheartCherryCreek\", \"contact_form_url\": \"https://goodheartcherrycreek.com/contact\", \"screenshot_url\": \"/screenshots/lead_415_goodheart_animal_health_center_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_415_goodheart_animal_health_center_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_415_goodheart_animal_health_center_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://goodheartcherrycreek.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Goodheart Animal Health Center",
+      "draft_email_body": "Hi Goodheart Animal Health Center team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Denver, CO, USA, so I checked out goodheartcherrycreek.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Goodheart Animal Health Center:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-415.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Goodheart Animal Health Center team! Saw your 4.9★ reviews in Denver, CO, USA and noticed a quick mobile conversion gap on goodheartcherrycreek.com. I put together a free modernized website preview for Goodheart Animal Health Center — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-415.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-11 10:06:14",
+      "updated_at": "2026-12-11 10:10:55",
+      "screenshot_desktop": "/screenshots/lead_415_goodheart_animal_health_center_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_415_goodheart_animal_health_center_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/goodheartvet/",
+      "facebook_url": "https://www.facebook.com/GoodheartCherryCreek",
+      "contact_form_url": "https://goodheartcherrycreek.com/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-415.html",
+      "draft_dm_msg": "Hey Goodheart Animal Health Center! Saw your 4.9★ reviews in Denver, CO, USA and whipped up a free modern mobile redesign preview for goodheartcherrycreek.com: 👉 https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-415.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 223,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Best Vet Hospital In Denver, CO – Goodheart Cherry Creek"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-415.html",
+        "instagram_url": "https://www.instagram.com/goodheartvet/",
+        "facebook_url": "https://www.facebook.com/GoodheartCherryCreek",
+        "contact_form_url": "https://goodheartcherrycreek.com/contact",
+        "screenshot_url": "/screenshots/lead_415_goodheart_animal_health_center_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_415_goodheart_animal_health_center_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_415_goodheart_animal_health_center_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://goodheartcherrycreek.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 414,
+      "business_name": "VCA Firehouse Animal Hospital",
+      "category": "Animal hospital",
+      "location": "Denver, CO, USA",
+      "phone": "(303) 733-2226",
+      "email": "pstl@vca.com",
+      "website": "https://vcahospitals.com/firehouse?utm_source=maps&utm_medium=organic&utm_campaign=AU_842",
+      "place_url": "https://www.google.com/maps/place/VCA+Firehouse+Animal+Hospital/data=!4m7!3m6!1s0x876c7edb45c056b7:0xecde7261ae9d401d!8m2!3d39.725321!4d-104.974474!16s%2Fg%2F1w4f8ll5!19sChIJt1bARdt-bIcRHUCdrmFy3uw",
+      "address": "1038 E 6th Ave Unit B, Denver, CO 80218",
+      "rating": 4.4,
+      "reviews_count": 459,
+      "reviews_snippet": "Dr Trey was a huge help in getting my cat her USDA certification. She answered all my questions and walked me through everything in detail. We’re in our new country and everything went smoothly. Thank you all so much!",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 407, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Veterinarians in Denver, CO | VCA Firehouse Animal Hospital\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/vca-firehouse-animal-hospital-414.html\", \"instagram_url\": \"https://www.instagram.com/vca/\", \"facebook_url\": \"https://www.facebook.com/VCAFirehouseAnimalHospital\", \"contact_form_url\": \"https://vcahospitals.com/firehouse/contact-us\", \"screenshot_url\": \"/screenshots/lead_414_vca_firehouse_animal_hospital_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_414_vca_firehouse_animal_hospital_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_414_vca_firehouse_animal_hospital_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://vcahospitals.com/firehouse?utm_source=maps&utm_medium=organic&utm_campaign=AU_842) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for VCA Firehouse Animal Hospital",
+      "draft_email_body": "Hi VCA Firehouse Animal Hospital team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Denver, CO, USA, so I checked out vcahospitals.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for VCA Firehouse Animal Hospital:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/vca-firehouse-animal-hospital-414.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi VCA Firehouse Animal Hospital team! Saw your 4.4★ reviews in Denver, CO, USA and noticed a quick mobile conversion gap on vcahospitals.com. I put together a free modernized website preview for VCA Firehouse Animal Hospital — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/vca-firehouse-animal-hospital-414.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-11 10:06:14",
+      "updated_at": "2026-12-11 10:10:27",
+      "screenshot_desktop": "/screenshots/lead_414_vca_firehouse_animal_hospital_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_414_vca_firehouse_animal_hospital_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/vca/",
+      "facebook_url": "https://www.facebook.com/VCAFirehouseAnimalHospital",
+      "contact_form_url": "https://vcahospitals.com/firehouse/contact-us",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/vca-firehouse-animal-hospital-414.html",
+      "draft_dm_msg": "Hey VCA Firehouse Animal Hospital! Saw your 4.4★ reviews in Denver, CO, USA and whipped up a free modern mobile redesign preview for vcahospitals.com: 👉 https://ebadali007.github.io/lead-hunter/demos/vca-firehouse-animal-hospital-414.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 407,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Veterinarians in Denver, CO | VCA Firehouse Animal Hospital"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/vca-firehouse-animal-hospital-414.html",
+        "instagram_url": "https://www.instagram.com/vca/",
+        "facebook_url": "https://www.facebook.com/VCAFirehouseAnimalHospital",
+        "contact_form_url": "https://vcahospitals.com/firehouse/contact-us",
+        "screenshot_url": "/screenshots/lead_414_vca_firehouse_animal_hospital_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_414_vca_firehouse_animal_hospital_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_414_vca_firehouse_animal_hospital_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://vcahospitals.com/firehouse?utm_source=maps&utm_medium=organic&utm_campaign=AU_842) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 413,
+      "business_name": "Overland Animal Hospital",
+      "category": "Veterinarian",
+      "location": "Denver, CO, USA",
+      "phone": "(303) 922-5500",
+      "email": "info@overlandah.com",
+      "website": "https://www.overlandanimalhospital.com/?y_source=1_MjQ0NDU4NzctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+      "place_url": "https://www.google.com/maps/place/Overland+Animal+Hospital/data=!4m7!3m6!1s0x876c7f9ca2570501:0xbbe4188689979552!8m2!3d39.6888638!4d-105.0192297!16s%2Fg%2F1x5fbvt5!19sChIJAQVXopx_bIcRUpWXiYYY5Ls",
+      "address": "2658 W Florida Ave, Denver, CO 80219",
+      "rating": 4.7,
+      "reviews_count": 939,
+      "reviews_snippet": "I had a great experience taking my sweet Doberman here. Everybody was nice and friendly. They took care of Athena quick and with lots of care. They made her feel safe because she is a nervous lady and I appreciated that. I love how they …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 544, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Veterinarian in Denver, CO | Overland Animal Hospital\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/overland-animal-hospital-413.html\", \"instagram_url\": \"https://www.instagram.com/overlandanimalhospital/\", \"facebook_url\": \"https://www.facebook.com/OverlandAnimalHospital\", \"contact_form_url\": \"https://www.overlandanimalhospital.com/online-appointment\", \"screenshot_url\": \"/screenshots/lead_413_overland_animal_hospital_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_413_overland_animal_hospital_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_413_overland_animal_hospital_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.overlandanimalhospital.com/?y_source=1_MjQ0NDU4NzctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Overland Animal Hospital",
+      "draft_email_body": "Hi Overland Animal Hospital team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Denver, CO, USA, so I checked out overlandanimalhospital.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Overland Animal Hospital:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/overland-animal-hospital-413.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Overland Animal Hospital team! Saw your 4.7★ reviews in Denver, CO, USA and noticed a quick mobile conversion gap on overlandanimalhospital.com. I put together a free modernized website preview for Overland Animal Hospital — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/overland-animal-hospital-413.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-11 10:06:14",
+      "updated_at": "2026-12-11 10:09:52",
+      "screenshot_desktop": "/screenshots/lead_413_overland_animal_hospital_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_413_overland_animal_hospital_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/overlandanimalhospital/",
+      "facebook_url": "https://www.facebook.com/OverlandAnimalHospital",
+      "contact_form_url": "https://www.overlandanimalhospital.com/online-appointment",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/overland-animal-hospital-413.html",
+      "draft_dm_msg": "Hey Overland Animal Hospital! Saw your 4.7★ reviews in Denver, CO, USA and whipped up a free modern mobile redesign preview for overlandanimalhospital.com: 👉 https://ebadali007.github.io/lead-hunter/demos/overland-animal-hospital-413.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 544,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Veterinarian in Denver, CO | Overland Animal Hospital"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/overland-animal-hospital-413.html",
+        "instagram_url": "https://www.instagram.com/overlandanimalhospital/",
+        "facebook_url": "https://www.facebook.com/OverlandAnimalHospital",
+        "contact_form_url": "https://www.overlandanimalhospital.com/online-appointment",
+        "screenshot_url": "/screenshots/lead_413_overland_animal_hospital_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_413_overland_animal_hospital_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_413_overland_animal_hospital_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.overlandanimalhospital.com/?y_source=1_MjQ0NDU4NzctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 412,
+      "business_name": "VEG ER for Pets",
+      "category": "Emergency veterinarian service",
+      "location": "Denver, CO, USA",
+      "phone": "(720) 739-6003",
+      "email": "example@mysite.com",
+      "website": "https://www.veg.com/locations/colorado/denver-tech-center?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=denver_tech_center",
+      "place_url": "https://www.google.com/maps/place/VEG+ER+for+Pets/data=!4m7!3m6!1s0x876c874242d053a1:0xfe9174fe83d32c79!8m2!3d39.6534077!4d-104.9171358!16s%2Fg%2F11tsdzj3fd!19sChIJoVPQQkKHbIcReSzTg_50kf4",
+      "address": "6305 E Hampden Ave #101, Denver, CO 80222",
+      "rating": 4.7,
+      "reviews_count": 529,
+      "reviews_snippet": "We love VEG we took our cat in April 2025. I’m writing this while leaving instructions to our pet sitter before we leave for a trip making sure she will know where to take him if they have an emergency. Our cat is Gordon Ramsay he was …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 128, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"24 Hour Emergency Vet in Denver, CO | OPEN 24/7\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-412.html\", \"instagram_url\": \"https://www.instagram.com/veterinary_emergency_group/\", \"facebook_url\": \"https://www.facebook.com/veterinaryemergencygroup\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_412_veg_er_for_pets_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_412_veg_er_for_pets_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_412_veg_er_for_pets_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.veg.com/locations/colorado/denver-tech-center?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=denver_tech_center) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for VEG ER for Pets",
+      "draft_email_body": "Hi VEG ER for Pets team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Denver, CO, USA, so I checked out veg.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for VEG ER for Pets:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-412.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi VEG ER for Pets team! Saw your 4.7★ reviews in Denver, CO, USA and noticed a quick mobile conversion gap on veg.com. I put together a free modernized website preview for VEG ER for Pets — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-412.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-11 10:06:14",
+      "updated_at": "2026-12-11 10:09:08",
+      "screenshot_desktop": "/screenshots/lead_412_veg_er_for_pets_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_412_veg_er_for_pets_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/veterinary_emergency_group/",
+      "facebook_url": "https://www.facebook.com/veterinaryemergencygroup",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-412.html",
+      "draft_dm_msg": "Hey VEG ER for Pets! Saw your 4.7★ reviews in Denver, CO, USA and whipped up a free modern mobile redesign preview for veg.com: 👉 https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-412.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 128,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "24 Hour Emergency Vet in Denver, CO | OPEN 24/7"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-412.html",
+        "instagram_url": "https://www.instagram.com/veterinary_emergency_group/",
+        "facebook_url": "https://www.facebook.com/veterinaryemergencygroup",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_412_veg_er_for_pets_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_412_veg_er_for_pets_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_412_veg_er_for_pets_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.veg.com/locations/colorado/denver-tech-center?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=denver_tech_center) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 411,
+      "business_name": "VIDA Veterinary Care - Denver",
+      "category": "Veterinarian",
+      "location": "Denver, CO, USA",
+      "phone": "(303) 757-5638",
+      "email": "uhills@vidavetcare.com",
+      "website": "https://vidavetdenver.com/?utm_source=gmb&utm_medium=organic",
+      "place_url": "https://www.google.com/maps/place/VIDA+Veterinary+Care+-+Denver/data=!4m7!3m6!1s0x876c7e09cce0578b:0x894ac6afb05d97cd!8m2!3d39.6768963!4d-104.9387505!16s%2Fg%2F1wn_6lmz!19sChIJi1fgzAl-bIcRzZddsK_GSok",
+      "address": "4175 E Warren Ave, Denver, CO 80222",
+      "rating": 4.4,
+      "reviews_count": 946,
+      "reviews_snippet": "I’ve been taking both of my cats here for probably around a year and a half-two years now. I had jumped around from a few other vets due to feeling like my experience was very “money first pet second” even though my last clinic was a low …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 350, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Veterinarian in Denver, CO | Vida Veterinary Care - Denver – Your Trusted Veterinary Clinic for Pet \"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/vida-veterinary-care-denver-411.html\", \"instagram_url\": \"https://www.instagram.com/vidavetcare/\", \"facebook_url\": \"https://www.facebook.com/VidaVetCareDenver\", \"contact_form_url\": \"https://www.vidavetdenver.com/contact/\", \"screenshot_url\": \"/screenshots/lead_411_vida_veterinary_care_denver_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_411_vida_veterinary_care_denver_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_411_vida_veterinary_care_denver_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://vidavetdenver.com/?utm_source=gmb&utm_medium=organic) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for VIDA Veterinary Care - Denver",
+      "draft_email_body": "Hi VIDA Veterinary Care - Denver team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Denver, CO, USA, so I checked out vidavetdenver.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for VIDA Veterinary Care - Denver:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/vida-veterinary-care-denver-411.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi VIDA Veterinary Care - Denver team! Saw your 4.4★ reviews in Denver, CO, USA and noticed a quick mobile conversion gap on vidavetdenver.com. I put together a free modernized website preview for VIDA Veterinary Care - Denver — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/vida-veterinary-care-denver-411.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-11 10:06:14",
+      "updated_at": "2026-12-11 10:08:29",
+      "screenshot_desktop": "/screenshots/lead_411_vida_veterinary_care_denver_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_411_vida_veterinary_care_denver_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/vidavetcare/",
+      "facebook_url": "https://www.facebook.com/VidaVetCareDenver",
+      "contact_form_url": "https://www.vidavetdenver.com/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/vida-veterinary-care-denver-411.html",
+      "draft_dm_msg": "Hey VIDA Veterinary Care - Denver! Saw your 4.4★ reviews in Denver, CO, USA and whipped up a free modern mobile redesign preview for vidavetdenver.com: 👉 https://ebadali007.github.io/lead-hunter/demos/vida-veterinary-care-denver-411.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 350,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Veterinarian in Denver, CO | Vida Veterinary Care - Denver – Your Trusted Veterinary Clinic for Pet "
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/vida-veterinary-care-denver-411.html",
+        "instagram_url": "https://www.instagram.com/vidavetcare/",
+        "facebook_url": "https://www.facebook.com/VidaVetCareDenver",
+        "contact_form_url": "https://www.vidavetdenver.com/contact/",
+        "screenshot_url": "/screenshots/lead_411_vida_veterinary_care_denver_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_411_vida_veterinary_care_denver_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_411_vida_veterinary_care_denver_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://vidavetdenver.com/?utm_source=gmb&utm_medium=organic) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 408,
+      "business_name": "VCA Alameda East Veterinary Hospital",
+      "category": "Emergency veterinarian service",
+      "location": "Denver, CO, USA",
+      "phone": "(303) 366-2639",
+      "email": "pstl@vca.com",
+      "website": "https://vcahospitals.com/alameda-east?utm_source=maps&utm_medium=organic&utm_campaign=AU_688",
+      "place_url": "https://www.google.com/maps/place/VCA+Alameda+East+Veterinary+Hospital/data=!4m7!3m6!1s0x876c7d1ea599a773:0xe976d123c34279be!8m2!3d39.708576!4d-104.874224!16zL20vMDZfOTJf!19sChIJc6eZpR59bIcRvnlCwyPRduk",
+      "address": "9770 E Alameda Ave, Denver, CO 80247",
+      "rating": 3.3,
+      "reviews_count": 995,
+      "reviews_snippet": "I have been a client of Alameda East Veterinary Hospital for many years and am also a member of their Ambassador Club. The veterinary care provided by Dr. Fitzgerald and Dr. Raj is exceptional. Their compassion, professionalism, and genuine",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 412, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Veterinarians in Denver, CO | VCA Alameda East Veterinary Hospital\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/vca-alameda-east-veterinary-hospital-408.html\", \"instagram_url\": \"https://www.instagram.com/vca/\", \"facebook_url\": \"https://www.facebook.com/VCAAnimalHospitals\", \"contact_form_url\": \"https://vcahospitals.com/alameda-east/primary/book-an-appointment\", \"screenshot_url\": \"/screenshots/lead_408_vca_alameda_east_veterinary_hospital_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_408_vca_alameda_east_veterinary_hospital_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_408_vca_alameda_east_veterinary_hospital_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://vcahospitals.com/alameda-east?utm_source=maps&utm_medium=organic&utm_campaign=AU_688) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for VCA Alameda East Veterinary Hospital",
+      "draft_email_body": "Hi VCA Alameda East Veterinary Hospital team (quick note for the owner),\n\nLoved seeing your 3.3★ reviews in Denver, CO, USA, so I checked out vcahospitals.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for VCA Alameda East Veterinary Hospital:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/vca-alameda-east-veterinary-hospital-408.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi VCA Alameda East Veterinary Hospital team! Saw your 3.3★ reviews in Denver, CO, USA and noticed a quick mobile conversion gap on vcahospitals.com. I put together a free modernized website preview for VCA Alameda East Veterinary Hospital — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/vca-alameda-east-veterinary-hospital-408.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-11 10:06:14",
+      "updated_at": "2026-12-11 10:06:58",
+      "screenshot_desktop": "/screenshots/lead_408_vca_alameda_east_veterinary_hospital_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_408_vca_alameda_east_veterinary_hospital_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/vca/",
+      "facebook_url": "https://www.facebook.com/VCAAnimalHospitals",
+      "contact_form_url": "https://vcahospitals.com/alameda-east/primary/book-an-appointment",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/vca-alameda-east-veterinary-hospital-408.html",
+      "draft_dm_msg": "Hey VCA Alameda East Veterinary Hospital! Saw your 3.3★ reviews in Denver, CO, USA and whipped up a free modern mobile redesign preview for vcahospitals.com: 👉 https://ebadali007.github.io/lead-hunter/demos/vca-alameda-east-veterinary-hospital-408.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 412,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Veterinarians in Denver, CO | VCA Alameda East Veterinary Hospital"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/vca-alameda-east-veterinary-hospital-408.html",
+        "instagram_url": "https://www.instagram.com/vca/",
+        "facebook_url": "https://www.facebook.com/VCAAnimalHospitals",
+        "contact_form_url": "https://vcahospitals.com/alameda-east/primary/book-an-appointment",
+        "screenshot_url": "/screenshots/lead_408_vca_alameda_east_veterinary_hospital_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_408_vca_alameda_east_veterinary_hospital_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_408_vca_alameda_east_veterinary_hospital_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://vcahospitals.com/alameda-east?utm_source=maps&utm_medium=organic&utm_campaign=AU_688) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 407,
+      "business_name": "VEG ER for Pets",
+      "category": "Emergency veterinarian service",
+      "location": "Denver, CO, USA",
+      "phone": "(720) 574-9834",
+      "email": "example@mysite.com",
+      "website": "https://www.veg.com/locations/colorado/denver-tech-center?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=denver_tech_center",
+      "place_url": "https://www.google.com/maps/place/VEG+ER+for+Pets/data=!4m7!3m6!1s0x876c7fd7523f04bf:0x37b17916c7c42c4b!8m2!3d39.7404243!4d-104.9425886!16s%2Fg%2F11jx4hxlch!19sChIJvwQ_Utd_bIcRSyzExxZ5sTc",
+      "address": "3845 E Colfax Ave, Denver, CO 80206",
+      "rating": 4.8,
+      "reviews_count": 2175,
+      "reviews_snippet": "My first time having an emergency with my dog. We didn’t know if we should take him or not, and Jessica told us to take him. As we got there the team acted really quickly on him while also giving us updates and explaining what was going on.",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 221, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"24 Hour Emergency Vet in Denver, CO | OPEN 24/7\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-407.html\", \"instagram_url\": \"https://www.instagram.com/veterinary_emergency_group/\", \"facebook_url\": \"https://www.facebook.com/veterinaryemergencygroup\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_407_veg_er_for_pets_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_407_veg_er_for_pets_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_407_veg_er_for_pets_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.veg.com/locations/colorado/denver-tech-center?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=denver_tech_center) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for VEG ER for Pets",
+      "draft_email_body": "Hi VEG ER for Pets team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Denver, CO, USA, so I checked out veg.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for VEG ER for Pets:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-407.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi VEG ER for Pets team! Saw your 4.8★ reviews in Denver, CO, USA and noticed a quick mobile conversion gap on veg.com. I put together a free modernized website preview for VEG ER for Pets — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-407.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-11 10:06:14",
+      "updated_at": "2026-12-11 10:06:24",
+      "screenshot_desktop": "/screenshots/lead_407_veg_er_for_pets_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_407_veg_er_for_pets_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/veterinary_emergency_group/",
+      "facebook_url": "https://www.facebook.com/veterinaryemergencygroup",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-407.html",
+      "draft_dm_msg": "Hey VEG ER for Pets! Saw your 4.8★ reviews in Denver, CO, USA and whipped up a free modern mobile redesign preview for veg.com: 👉 https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-407.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 221,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "24 Hour Emergency Vet in Denver, CO | OPEN 24/7"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-407.html",
+        "instagram_url": "https://www.instagram.com/veterinary_emergency_group/",
+        "facebook_url": "https://www.facebook.com/veterinaryemergencygroup",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_407_veg_er_for_pets_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_407_veg_er_for_pets_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_407_veg_er_for_pets_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.veg.com/locations/colorado/denver-tech-center?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=denver_tech_center) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -28056,6 +28980,685 @@
   ],
   "logs": [
     {
+      "id": 3491,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Veterinary Hospitals' in 'Denver, CO, USA'. Dispatched 1 outreach messages. Daily emails: 1/60.",
+      "created_at": "2026-12-11 10:12:34"
+    },
+    {
+      "id": 3490,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-11 10:12:34"
+    },
+    {
+      "id": 3489,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for example@mysite.com: Connection unexpectedly closed",
+      "created_at": "2026-12-11 10:12:34"
+    },
+    {
+      "id": 3488,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'VEG ER for Pets' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-418.html",
+      "created_at": "2026-12-11 10:12:33"
+    },
+    {
+      "id": 3487,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'VEG ER for Pets' -> Desktop: screenshots/lead_418_veg_er_for_pets_desktop.png | Mobile: screenshots/lead_418_veg_er_for_pets_mobile.png",
+      "created_at": "2026-12-11 10:12:32"
+    },
+    {
+      "id": 3486,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'VEG ER for Pets' (https://www.veg.com/locations/new-jersey/edgewater?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=edgewater) & capturing screenshots...",
+      "created_at": "2026-12-11 10:12:23"
+    },
+    {
+      "id": 3485,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for broadwayinfo@goodheart.vet: Connection unexpectedly closed",
+      "created_at": "2026-12-11 10:11:59"
+    },
+    {
+      "id": 3484,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Goodheart Animal Health Center' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-417.html",
+      "created_at": "2026-12-11 10:11:58"
+    },
+    {
+      "id": 3483,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Goodheart Animal Health Center' -> Desktop: screenshots/lead_417_goodheart_animal_health_center_desktop.png | Mobile: screenshots/lead_417_goodheart_animal_health_center_mobile.png",
+      "created_at": "2026-12-11 10:11:57"
+    },
+    {
+      "id": 3482,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Goodheart Animal Health Center' (https://goodheartbroadway.com/) & capturing screenshots...",
+      "created_at": "2026-12-11 10:11:52"
+    },
+    {
+      "id": 3481,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@evolutionvet.com: Connection unexpectedly closed",
+      "created_at": "2026-12-11 10:11:35"
+    },
+    {
+      "id": 3480,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Evolution Veterinary Specialty and Emergency Hospital' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/evolution-veterinary-specialty-and-emergency--416.html",
+      "created_at": "2026-12-11 10:11:35"
+    },
+    {
+      "id": 3479,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Evolution Veterinary Specialty and Emergency Hospital' -> Desktop: screenshots/lead_416_evolution_veterinary_specialty_and_emergency_hospital_desktop.png | Mobile: screenshots/lead_416_evolution_veterinary_specialty_and_emergency_hospital_mobile.png",
+      "created_at": "2026-12-11 10:11:32"
+    },
+    {
+      "id": 3478,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Evolution Veterinary Specialty and Emergency Hospital' (https://evolutionvet.com/) & capturing screenshots...",
+      "created_at": "2026-12-11 10:11:25"
+    },
+    {
+      "id": 3477,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for cherrycreekinfo@goodheart.vet: Connection unexpectedly closed",
+      "created_at": "2026-12-11 10:10:56"
+    },
+    {
+      "id": 3476,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Goodheart Animal Health Center' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/goodheart-animal-health-center-415.html",
+      "created_at": "2026-12-11 10:10:55"
+    },
+    {
+      "id": 3475,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Goodheart Animal Health Center' -> Desktop: screenshots/lead_415_goodheart_animal_health_center_desktop.png | Mobile: screenshots/lead_415_goodheart_animal_health_center_mobile.png",
+      "created_at": "2026-12-11 10:10:55"
+    },
+    {
+      "id": 3474,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Goodheart Animal Health Center' (https://goodheartcherrycreek.com/) & capturing screenshots...",
+      "created_at": "2026-12-11 10:10:47"
+    },
+    {
+      "id": 3473,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for pstl@vca.com: Connection unexpectedly closed",
+      "created_at": "2026-12-11 10:10:28"
+    },
+    {
+      "id": 3472,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'VCA Firehouse Animal Hospital' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/vca-firehouse-animal-hospital-414.html",
+      "created_at": "2026-12-11 10:10:27"
+    },
+    {
+      "id": 3471,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'VCA Firehouse Animal Hospital' -> Desktop: screenshots/lead_414_vca_firehouse_animal_hospital_desktop.png | Mobile: screenshots/lead_414_vca_firehouse_animal_hospital_mobile.png",
+      "created_at": "2026-12-11 10:10:27"
+    },
+    {
+      "id": 3470,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'VCA Firehouse Animal Hospital' (https://vcahospitals.com/firehouse?utm_source=maps&utm_medium=organic&utm_campaign=AU_842) & capturing screenshots...",
+      "created_at": "2026-12-11 10:10:19"
+    },
+    {
+      "id": 3469,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@overlandah.com: Connection unexpectedly closed",
+      "created_at": "2026-12-11 10:09:52"
+    },
+    {
+      "id": 3468,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Overland Animal Hospital' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/overland-animal-hospital-413.html",
+      "created_at": "2026-12-11 10:09:52"
+    },
+    {
+      "id": 3467,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Overland Animal Hospital' -> Desktop: screenshots/lead_413_overland_animal_hospital_desktop.png | Mobile: screenshots/lead_413_overland_animal_hospital_mobile.png",
+      "created_at": "2026-12-11 10:09:51"
+    },
+    {
+      "id": 3466,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Overland Animal Hospital' (https://www.overlandanimalhospital.com/?y_source=1_MjQ0NDU4NzctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) & capturing screenshots...",
+      "created_at": "2026-12-11 10:09:43"
+    },
+    {
+      "id": 3465,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for example@mysite.com: Connection unexpectedly closed",
+      "created_at": "2026-12-11 10:09:08"
+    },
+    {
+      "id": 3464,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'VEG ER for Pets' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-412.html",
+      "created_at": "2026-12-11 10:09:08"
+    },
+    {
+      "id": 3463,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'VEG ER for Pets' -> Desktop: screenshots/lead_412_veg_er_for_pets_desktop.png | Mobile: screenshots/lead_412_veg_er_for_pets_mobile.png",
+      "created_at": "2026-12-11 10:09:06"
+    },
+    {
+      "id": 3462,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'VEG ER for Pets' (https://www.veg.com/locations/colorado/denver-tech-center?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=denver_tech_center) & capturing screenshots...",
+      "created_at": "2026-12-11 10:09:00"
+    },
+    {
+      "id": 3461,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for uhills@vidavetcare.com: Connection unexpectedly closed",
+      "created_at": "2026-12-11 10:08:30"
+    },
+    {
+      "id": 3460,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'VIDA Veterinary Care - Denver' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/vida-veterinary-care-denver-411.html",
+      "created_at": "2026-12-11 10:08:29"
+    },
+    {
+      "id": 3459,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'VIDA Veterinary Care - Denver' -> Desktop: screenshots/lead_411_vida_veterinary_care_denver_desktop.png | Mobile: screenshots/lead_411_vida_veterinary_care_denver_mobile.png",
+      "created_at": "2026-12-11 10:08:29"
+    },
+    {
+      "id": 3458,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'VIDA Veterinary Care - Denver' (https://vidavetdenver.com/?utm_source=gmb&utm_medium=organic) & capturing screenshots...",
+      "created_at": "2026-12-11 10:08:22"
+    },
+    {
+      "id": 3457,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for parkah@yourvetdoc.com: Connection unexpectedly closed",
+      "created_at": "2026-12-11 10:07:51"
+    },
+    {
+      "id": 3456,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Park Animal Hospital and Wellness Center' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/park-animal-hospital-and-wellness-center-410.html",
+      "created_at": "2026-12-11 10:07:51"
+    },
+    {
+      "id": 3455,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Park Animal Hospital and Wellness Center' -> Desktop: screenshots/lead_410_park_animal_hospital_and_wellness_center_desktop.png | Mobile: screenshots/lead_410_park_animal_hospital_and_wellness_center_mobile.png",
+      "created_at": "2026-12-11 10:07:51"
+    },
+    {
+      "id": 3454,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Park Animal Hospital and Wellness Center' (http://parkanimalwellness.com/) & capturing screenshots...",
+      "created_at": "2026-12-11 10:07:44"
+    },
+    {
+      "id": 3453,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 1/12] Contacted 'Wheat Ridge Animal Hospital' via WhatsApp/Phone at (303) 424-3325",
+      "created_at": "2026-12-11 10:07:25"
+    },
+    {
+      "id": 3452,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (303) 424-3325 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-11 10:07:25"
+    },
+    {
+      "id": 3451,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Wheat Ridge Animal Hospital' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/wheat-ridge-animal-hospital-409.html",
+      "created_at": "2026-12-11 10:07:25"
+    },
+    {
+      "id": 3450,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Wheat Ridge Animal Hospital' -> Desktop: screenshots/lead_409_wheat_ridge_animal_hospital_desktop.png | Mobile: screenshots/lead_409_wheat_ridge_animal_hospital_mobile.png",
+      "created_at": "2026-12-11 10:07:25"
+    },
+    {
+      "id": 3449,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Wheat Ridge Animal Hospital' (https://wrah.com/wheat-ridge-co/emergency-vet/?utm_source=google-business-profile&utm_medium=organic) & capturing screenshots...",
+      "created_at": "2026-12-11 10:07:18"
+    },
+    {
+      "id": 3448,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for pstl@vca.com: Connection unexpectedly closed",
+      "created_at": "2026-12-11 10:06:59"
+    },
+    {
+      "id": 3447,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'VCA Alameda East Veterinary Hospital' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/vca-alameda-east-veterinary-hospital-408.html",
+      "created_at": "2026-12-11 10:06:58"
+    },
+    {
+      "id": 3446,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'VCA Alameda East Veterinary Hospital' -> Desktop: screenshots/lead_408_vca_alameda_east_veterinary_hospital_desktop.png | Mobile: screenshots/lead_408_vca_alameda_east_veterinary_hospital_mobile.png",
+      "created_at": "2026-12-11 10:06:57"
+    },
+    {
+      "id": 3445,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'VCA Alameda East Veterinary Hospital' (https://vcahospitals.com/alameda-east?utm_source=maps&utm_medium=organic&utm_campaign=AU_688) & capturing screenshots...",
+      "created_at": "2026-12-11 10:06:50"
+    },
+    {
+      "id": 3444,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for example@mysite.com: Connection unexpectedly closed",
+      "created_at": "2026-12-11 10:06:24"
+    },
+    {
+      "id": 3443,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'VEG ER for Pets' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/veg-er-for-pets-407.html",
+      "created_at": "2026-12-11 10:06:24"
+    },
+    {
+      "id": 3442,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'VEG ER for Pets' -> Desktop: screenshots/lead_407_veg_er_for_pets_desktop.png | Mobile: screenshots/lead_407_veg_er_for_pets_mobile.png",
+      "created_at": "2026-12-11 10:06:23"
+    },
+    {
+      "id": 3441,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'VEG ER for Pets' (https://www.veg.com/locations/colorado/denver-tech-center?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=denver_tech_center) & capturing screenshots...",
+      "created_at": "2026-12-11 10:06:14"
+    },
+    {
+      "id": 3440,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Veterinary Hospitals' in 'Denver, CO, USA': Saved 12 new unique leads to database.",
+      "created_at": "2026-12-11 10:06:14"
+    },
+    {
+      "id": 3439,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 5 without IG).",
+      "created_at": "2026-12-11 10:06:14"
+    },
+    {
+      "id": 3438,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Downtown Animal Care Center' — no real client Instagram ID found.",
+      "created_at": "2026-12-11 10:06:14"
+    },
+    {
+      "id": 3437,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'The Center for Animal Wellness' — no real client Instagram ID found.",
+      "created_at": "2026-12-11 10:06:13"
+    },
+    {
+      "id": 3436,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'RiNoVet Animal Emergency Care' — no real client Instagram ID found.",
+      "created_at": "2026-12-11 10:06:11"
+    },
+    {
+      "id": 3435,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Denver Animal Hospital' — no real client Instagram ID found.",
+      "created_at": "2026-12-11 10:04:32"
+    },
+    {
+      "id": 3434,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'VRCC Veterinary Specialty and Emergency Hospital' — no real client Instagram ID found.",
+      "created_at": "2026-12-11 10:04:24"
+    },
+    {
+      "id": 3433,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 30 new real businesses.",
+      "created_at": "2026-12-11 10:04:24"
+    },
+    {
+      "id": 3432,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #30: Wellshire Animal Hospital | Veterinarian | Phone: (866) 579-3281 | Address: 2553 S Colorado Blvd, Denver, CO 80222 | Rating: 4.9 (380 reviews) | Website: https://wellshirevet.com/",
+      "created_at": "2026-12-11 10:04:23"
+    },
+    {
+      "id": 3431,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #29: Urban Vet Care | Veterinarian | Phone: (303) 477-1984 | Address: 2815 Clay St, Denver, CO 80211 | Rating: 4.7 (869 reviews) | Website: http://www.urbanvetcare.com/",
+      "created_at": "2026-12-11 10:04:15"
+    },
+    {
+      "id": 3430,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #28: Northfield Veterinary Hospital | Veterinarian | Phone: (303) 375-1735 | Address: 8733 E Northfield Blvd, Denver, CO 80238 | Rating: 4.7 (590 reviews) | Website: https://northfieldvethospital.com/",
+      "created_at": "2026-12-11 10:03:23"
+    },
+    {
+      "id": 3429,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #27: Valley Veterinary Hospital Denver | Veterinarian | Phone: (303) 986-0262 | Address: 5600 W Dartmouth Ave #105, Denver, CO 80227 | Rating: 4.8 (338 reviews) | Website: https://valleyvetdenver.wixsite.com/mysite",
+      "created_at": "2026-12-11 10:03:17"
+    },
+    {
+      "id": 3428,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #26: Evans East Animal Hospital | Veterinarian | Phone: (303) 757-7881 | Address: 5470 E Evans Ave, Denver, CO 80222 | Rating: 4.6 (1102 reviews) | Website: http://evanseastvet.com/",
+      "created_at": "2026-12-11 10:03:10"
+    },
+    {
+      "id": 3427,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #25: Park Hill Veterinary Medical Center | Animal hospital | Phone: (303) 388-2255 | Address: 2255 Oneida St, Denver, CO 80207 | Rating: 4.4 (365 reviews) | Website: https://parkhillvet.com/",
+      "created_at": "2026-12-11 10:03:02"
+    },
+    {
+      "id": 3426,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: VetCare Animal Hospital | Veterinarian | Phone: (303) 962-4885 | Address: 560 S Holly St Ste 10, Denver, CO 80246 | Rating: 4.8 (590 reviews) | Website: https://vetcaredenver.com/",
+      "created_at": "2026-12-11 10:02:56"
+    },
+    {
+      "id": 3425,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: VCA Park Hill Animal Hospital | Animal hospital | Phone: (303) 830-7387 | Address: 5304 E Colfax Ave, Denver, CO 80220 | Rating: 4.2 (236 reviews) | Website: https://vcahospitals.com/park-hill?utm_source=maps&utm_medium=organic&utm_campaign=AU_844",
+      "created_at": "2026-12-11 10:02:33"
+    },
+    {
+      "id": 3424,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Bear Valley Veterinary Care Center | Animal hospital | Phone: (303) 985-3316 | Address: 2111 S Sheridan Blvd, Denver, CO 80227 | Rating: 4.3 (403 reviews) | Website: https://bearvalleyvet.com/?utm_source=GMB-Website&utm_medium=GMB%20Page&utm_campaign=GMB%20Page",
+      "created_at": "2026-12-11 10:02:25"
+    },
+    {
+      "id": 3423,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: Urban Paw Veterinary Health and Rehabilitation | Veterinarian | Phone: (720) 500-5855 | Address: 501 Lincoln St, Denver, CO 80203 | Rating: 4.8 (295 reviews) | Website: https://urbanpawvet.com/",
+      "created_at": "2026-12-11 10:02:17"
+    },
+    {
+      "id": 3422,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: Humane Colorado, formerly the Dumb Friends League - Veterinary Hospital at CSU Spur | Veterinarian | Phone: (303) 722-5800 | Address: 4817 National Western Dr, Denver, CO 80216 | Rating: 4.4 (1220 reviews) | Website: https://humanecolorado.org/locations/veterinary-hospital-at-csu-spur/",
+      "created_at": "2026-12-11 10:02:09"
+    },
+    {
+      "id": 3421,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Sploot Veterinary Care - RiNo | Veterinarian | Phone: (720) 778-2098 | Address: 3767 N Downing St, Denver, CO 80205 | Rating: 4.8 (872 reviews) | Website: https://www.splootvets.com/locations/denver/rino?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_content=rino",
+      "created_at": "2026-12-11 10:01:59"
+    },
+    {
+      "id": 3420,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: Animal Health Care Denver | Veterinarian | Phone: (303) 288-6800 | Address: 6701 Washington St, Denver, CO 80229 | Rating: 4.7 (596 reviews) | Website: https://www.ahcd.vet/",
+      "created_at": "2026-12-11 10:01:52"
+    },
+    {
+      "id": 3419,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: VEG ER for Pets | Emergency veterinarian service | Phone: (720) 996-1200 | Address: 5485 W 20th Ave, Edgewater, CO 80214 | Rating: 4.8 (1005 reviews) | Website: https://www.veg.com/locations/new-jersey/edgewater?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=edgewater",
+      "created_at": "2026-12-11 10:01:46"
+    },
+    {
+      "id": 3418,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Downtown Animal Care Center | Animal hospital | Phone: (303) 595-3561 | Address: 1041 Galapago St, Denver, CO 80204 | Rating: 4.3 (1289 reviews) | Website: https://downtownanimalcarecenter.com/",
+      "created_at": "2026-12-11 10:01:37"
+    },
+    {
+      "id": 3417,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Goodheart Animal Health Center | Veterinarian | Phone: (720) 647-2727 | Address: 389 S Broadway, Denver, CO 80209 | Rating: 4.8 (586 reviews) | Website: https://goodheartbroadway.com/",
+      "created_at": "2026-12-11 10:01:28"
+    },
+    {
+      "id": 3416,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Evolution Veterinary Specialty and Emergency Hospital | Emergency veterinarian service | Phone: (720) 510-7707 | Address: 34 Van Gordon St Ste 160, Lakewood, CO 80228 | Rating: 4.0 (997 reviews) | Website: https://evolutionvet.com/",
+      "created_at": "2026-12-11 10:01:22"
+    },
+    {
+      "id": 3415,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Goodheart Animal Health Center | Veterinarian | Phone: (720) 780-7766 | Address: 2306 E 6th Ave, Denver, CO 80206 | Rating: 4.9 (514 reviews) | Website: https://goodheartcherrycreek.com/",
+      "created_at": "2026-12-11 10:01:13"
+    },
+    {
+      "id": 3414,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: VCA Firehouse Animal Hospital | Animal hospital | Phone: (303) 733-2226 | Address: 1038 E 6th Ave Unit B, Denver, CO 80218 | Rating: 4.4 (459 reviews) | Website: https://vcahospitals.com/firehouse?utm_source=maps&utm_medium=organic&utm_campaign=AU_842",
+      "created_at": "2026-12-11 10:01:06"
+    },
+    {
+      "id": 3413,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Overland Animal Hospital | Veterinarian | Phone: (303) 922-5500 | Address: 2658 W Florida Ave, Denver, CO 80219 | Rating: 4.7 (939 reviews) | Website: https://www.overlandanimalhospital.com/?y_source=1_MjQ0NDU4NzctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+      "created_at": "2026-12-11 10:00:59"
+    },
+    {
+      "id": 3412,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: The Center for Animal Wellness | Animal hospital | Phone: (303) 534-1875 | Address: 1167 Santa Fe Dr, Denver, CO 80204 | Rating: 4.9 (921 reviews) | Website: https://thecenterforanimalwellness.com/?utm_source=gmb&utm_medium=organic",
+      "created_at": "2026-12-11 10:00:53"
+    },
+    {
+      "id": 3411,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: RiNoVet Animal Emergency Care | Veterinarian | Phone: (303) 458-5555 | Address: 4495 Washington St Unit A, Denver, CO 80216 | Rating: 4.1 (239 reviews) | Website: http://www.rinovet.com/",
+      "created_at": "2026-12-11 10:00:45"
+    },
+    {
+      "id": 3410,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: VEG ER for Pets | Emergency veterinarian service | Phone: (720) 739-6003 | Address: 6305 E Hampden Ave #101, Denver, CO 80222 | Rating: 4.7 (529 reviews) | Website: https://www.veg.com/locations/colorado/denver-tech-center?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=denver_tech_center",
+      "created_at": "2026-12-11 10:00:34"
+    },
+    {
+      "id": 3409,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: VIDA Veterinary Care - Denver | Veterinarian | Phone: (303) 757-5638 | Address: 4175 E Warren Ave, Denver, CO 80222 | Rating: 4.4 (946 reviews) | Website: https://vidavetdenver.com/?utm_source=gmb&utm_medium=organic",
+      "created_at": "2026-12-11 10:00:26"
+    },
+    {
+      "id": 3408,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Park Animal Hospital and Wellness Center | Veterinarian | Phone: (303) 534-5440 | Address: 710 E Louisiana Ave, Denver, CO 80210 | Rating: 4.7 (519 reviews) | Website: http://parkanimalwellness.com/",
+      "created_at": "2026-12-11 10:00:19"
+    },
+    {
+      "id": 3407,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Denver Animal Hospital | Animal hospital | Phone: (303) 871-8719 | Address: 2103 E Virginia Ave, Denver, CO 80209 | Rating: 4.7 (297 reviews) | Website: http://denveranimalhospital.org/",
+      "created_at": "2026-12-11 10:00:14"
+    },
+    {
+      "id": 3406,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Wheat Ridge Animal Hospital | Emergency veterinarian service | Phone: (303) 424-3325 | Address: 10140 W 44th Ave, Wheat Ridge, CO 80033 | Rating: 4.2 (1736 reviews) | Website: https://wrah.com/wheat-ridge-co/emergency-vet/?utm_source=google-business-profile&utm_medium=organic",
+      "created_at": "2026-12-11 10:00:01"
+    },
+    {
+      "id": 3405,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: VCA Alameda East Veterinary Hospital | Emergency veterinarian service | Phone: (303) 366-2639 | Address: 9770 E Alameda Ave, Denver, CO 80247 | Rating: 3.3 (995 reviews) | Website: https://vcahospitals.com/alameda-east?utm_source=maps&utm_medium=organic&utm_campaign=AU_688",
+      "created_at": "2026-12-11 09:59:55"
+    },
+    {
+      "id": 3404,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: VEG ER for Pets | Emergency veterinarian service | Phone: (720) 574-9834 | Address: 3845 E Colfax Ave, Denver, CO 80206 | Rating: 4.8 (2175 reviews) | Website: https://www.veg.com/locations/colorado/denver-tech-center?utm_source=organic_google&utm_medium=gbp_link&utm_campaign=locations_page&utm_content=denver_tech_center",
+      "created_at": "2026-12-11 09:59:47"
+    },
+    {
+      "id": 3403,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: VRCC Veterinary Specialty and Emergency Hospital | Animal hospital | Phone: (303) 874-7387 | Address: 3550 S Jason St, Englewood, CO 80110 | Rating: 4.2 (1563 reviews) | Website: https://www.vrcc.com/site/emergency-veterinary-care-englewood",
+      "created_at": "2026-12-11 09:59:38"
+    },
+    {
+      "id": 3402,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 90 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-11 09:59:31"
+    },
+    {
+      "id": 3401,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Veterinary Hospitals in Denver, CO, USA' (target 30 new leads)",
+      "created_at": "2026-12-11 09:58:21"
+    },
+    {
+      "id": 3400,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #32: 'Veterinary Hospitals' in 'Denver, CO, USA' (Batch Goal: 12 leads).",
+      "created_at": "2026-12-11 09:58:21"
+    },
+    {
+      "id": 3399,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@alorestaurant.com: Connection unexpectedly closed",
+      "created_at": "2026-12-11 09:58:21"
+    },
+    {
+      "id": 3398,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@kosttoronto.com: Connection unexpectedly closed",
+      "created_at": "2026-12-11 09:58:21"
+    },
+    {
+      "id": 3397,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@byblosdowntown.com: Connection unexpectedly closed",
+      "created_at": "2026-12-11 09:58:21"
+    },
+    {
+      "id": 3396,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-11 09:58:20"
+    },
+    {
+      "id": 3395,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
+      "created_at": "2026-12-11 09:58:20"
+    },
+    {
       "id": 3394,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -28075,695 +29678,16 @@
       "module": "AUTOPILOT",
       "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Wellman Fitness Studio' at info@wellmanfitness.net",
       "created_at": "2026-12-10 19:24:09"
-    },
-    {
-      "id": 3391,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@wellmanfitness.net",
-      "created_at": "2026-12-10 19:24:09"
-    },
-    {
-      "id": 3390,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Wellman Fitness Studio' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/wellman-fitness-studio-406.html",
-      "created_at": "2026-12-10 19:24:08"
-    },
-    {
-      "id": 3389,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Wellman Fitness Studio' -> Desktop: screenshots/lead_406_wellman_fitness_studio_desktop.png | Mobile: screenshots/lead_406_wellman_fitness_studio_mobile.png",
-      "created_at": "2026-12-10 19:23:55"
-    },
-    {
-      "id": 3388,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Wellman Fitness Studio' (http://www.wellmanfitness.net/) & capturing screenshots...",
-      "created_at": "2026-12-10 19:23:38"
-    },
-    {
-      "id": 3387,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 8/9] Contacted 'LIVFIT Personal Training Gym' via WhatsApp/Phone at +44 7361 591761",
-      "created_at": "2026-12-10 19:23:06"
-    },
-    {
-      "id": 3386,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 7361 591761 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-10 19:23:06"
-    },
-    {
-      "id": 3385,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'LIVFIT Personal Training Gym' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/livfit-personal-training-gym-405.html",
-      "created_at": "2026-12-10 19:23:06"
-    },
-    {
-      "id": 3384,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'LIVFIT Personal Training Gym' -> Desktop: screenshots/lead_405_livfit_personal_training_gym_desktop.png | Mobile: screenshots/lead_405_livfit_personal_training_gym_mobile.png",
-      "created_at": "2026-12-10 19:23:04"
-    },
-    {
-      "id": 3383,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'LIVFIT Personal Training Gym' (http://www.livfit-training.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-10 19:22:55"
-    },
-    {
-      "id": 3382,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Absolute Body Solutions' at info@absolutebodysolutions.com",
-      "created_at": "2026-12-10 19:22:22"
-    },
-    {
-      "id": 3381,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@absolutebodysolutions.com",
-      "created_at": "2026-12-10 19:22:22"
-    },
-    {
-      "id": 3380,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Absolute Body Solutions' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/absolute-body-solutions-404.html",
-      "created_at": "2026-12-10 19:22:21"
-    },
-    {
-      "id": 3379,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Absolute Body Solutions' -> Desktop: screenshots/lead_404_absolute_body_solutions_desktop.png | Mobile: screenshots/lead_404_absolute_body_solutions_mobile.png",
-      "created_at": "2026-12-10 19:22:18"
-    },
-    {
-      "id": 3378,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Absolute Body Solutions' (https://absolutebodysolutions.com/gyms/liverpool-city-centre/) & capturing screenshots...",
-      "created_at": "2026-12-10 19:22:08"
-    },
-    {
-      "id": 3377,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'G42 Studios' at g42studios@hotmail.com",
-      "created_at": "2026-12-10 19:21:45"
-    },
-    {
-      "id": 3376,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to g42studios@hotmail.com",
-      "created_at": "2026-12-10 19:21:45"
-    },
-    {
-      "id": 3375,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'G42 Studios' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/g42-studios-403.html",
-      "created_at": "2026-12-10 19:21:44"
-    },
-    {
-      "id": 3374,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'G42 Studios' -> Desktop: screenshots/lead_403_g42_studios_desktop.png | Mobile: screenshots/lead_403_g42_studios_mobile.png",
-      "created_at": "2026-12-10 19:21:44"
-    },
-    {
-      "id": 3373,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'G42 Studios' (http://www.g42studiosliverpool.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-10 19:21:38"
-    },
-    {
-      "id": 3372,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Liverpool Personal Trainer' at info@liverpoolpersonaltrainer.com",
-      "created_at": "2026-12-10 19:21:06"
-    },
-    {
-      "id": 3371,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@liverpoolpersonaltrainer.com",
-      "created_at": "2026-12-10 19:21:06"
-    },
-    {
-      "id": 3370,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Liverpool Personal Trainer' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/liverpool-personal-trainer-402.html",
-      "created_at": "2026-12-10 19:21:05"
-    },
-    {
-      "id": 3369,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Liverpool Personal Trainer' -> Desktop: screenshots/lead_402_liverpool_personal_trainer_desktop.png | Mobile: screenshots/lead_402_liverpool_personal_trainer_mobile.png",
-      "created_at": "2026-12-10 19:20:50"
-    },
-    {
-      "id": 3368,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Liverpool Personal Trainer' (http://www.liverpoolpersonaltrainer.com/) & capturing screenshots...",
-      "created_at": "2026-12-10 19:20:33"
-    },
-    {
-      "id": 3367,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Nutrifit Gym' at info@nutrifitgym.co.uk",
-      "created_at": "2026-12-10 19:20:16"
-    },
-    {
-      "id": 3366,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@nutrifitgym.co.uk",
-      "created_at": "2026-12-10 19:20:16"
-    },
-    {
-      "id": 3365,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Nutrifit Gym' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/nutrifit-gym-401.html",
-      "created_at": "2026-12-10 19:20:15"
-    },
-    {
-      "id": 3364,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Nutrifit Gym' -> Desktop: screenshots/lead_401_nutrifit_gym_desktop.png | Mobile: screenshots/lead_401_nutrifit_gym_mobile.png",
-      "created_at": "2026-12-10 19:20:14"
-    },
-    {
-      "id": 3363,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Nutrifit Gym' (https://nutrifitgym.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-10 19:20:05"
-    },
-    {
-      "id": 3362,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 3/9] Contacted 'Ultimate Performance Personal Trainers Liverpool' via WhatsApp/Phone at +44 151 659 1115",
-      "created_at": "2026-12-10 19:19:45"
-    },
-    {
-      "id": 3361,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 151 659 1115 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-10 19:19:45"
-    },
-    {
-      "id": 3360,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Ultimate Performance Personal Trainers Liverpool' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/ultimate-performance-personal-trainers-liverp-400.html",
-      "created_at": "2026-12-10 19:19:45"
-    },
-    {
-      "id": 3359,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Ultimate Performance Personal Trainers Liverpool' -> Desktop: screenshots/lead_400_ultimate_performance_personal_trainers_liverpool_desktop.png | Mobile: screenshots/lead_400_ultimate_performance_personal_trainers_liverpool_mobile.png",
-      "created_at": "2026-12-10 19:19:45"
-    },
-    {
-      "id": 3358,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Ultimate Performance Personal Trainers Liverpool' (https://ultimateperformance.com/personal-trainer/liverpool?utm_source=google+business&utm_medium=organic&utm_campaign=gmb+liverpool) & capturing screenshots...",
-      "created_at": "2026-12-10 19:19:38"
-    },
-    {
-      "id": 3357,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Reshape Infinity Fitness' at jack@reshapeinfinityfitness.co.uk",
-      "created_at": "2026-12-10 19:19:08"
-    },
-    {
-      "id": 3356,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to jack@reshapeinfinityfitness.co.uk",
-      "created_at": "2026-12-10 19:19:08"
-    },
-    {
-      "id": 3355,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Reshape Infinity Fitness' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/reshape-infinity-fitness-399.html",
-      "created_at": "2026-12-10 19:19:08"
-    },
-    {
-      "id": 3354,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Reshape Infinity Fitness' -> Desktop: screenshots/lead_399_reshape_infinity_fitness_desktop.png | Mobile: screenshots/lead_399_reshape_infinity_fitness_mobile.png",
-      "created_at": "2026-12-10 19:19:07"
-    },
-    {
-      "id": 3353,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Reshape Infinity Fitness' (https://reshapeinfinityfitness.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-10 19:19:02"
-    },
-    {
-      "id": 3352,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Essential Strength Personal Training & Strength Training Gym' at hello@essentialstrength.co.uk",
-      "created_at": "2026-12-10 19:18:35"
-    },
-    {
-      "id": 3351,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@essentialstrength.co.uk",
-      "created_at": "2026-12-10 19:18:35"
-    },
-    {
-      "id": 3350,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Essential Strength Personal Training & Strength Training Gym' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/essential-strength-personal-training-strength-398.html",
-      "created_at": "2026-12-10 19:18:34"
-    },
-    {
-      "id": 3349,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Essential Strength Personal Training & Strength Training Gym' -> Desktop: screenshots/lead_398_essential_strength_personal_training_strength_training_gym_desktop.png | Mobile: screenshots/lead_398_essential_strength_personal_training_strength_training_gym_mobile.png",
-      "created_at": "2026-12-10 19:18:33"
-    },
-    {
-      "id": 3348,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Essential Strength Personal Training & Strength Training Gym' (https://www.essentialstrength.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-10 19:18:26"
-    },
-    {
-      "id": 3347,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Fitness Studios & Personal Trainers' in 'Liverpool, UK': Saved 9 new unique leads to database.",
-      "created_at": "2026-12-10 19:18:26"
-    },
-    {
-      "id": 3346,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 8 without IG).",
-      "created_at": "2026-12-10 19:18:26"
-    },
-    {
-      "id": 3345,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Unit 7' — no real client Instagram ID found.",
-      "created_at": "2026-12-10 19:18:26"
-    },
-    {
-      "id": 3344,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Limitless Lifestyle Community' — no real client Instagram ID found.",
-      "created_at": "2026-12-10 19:18:24"
-    },
-    {
-      "id": 3343,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Training Station 2' — no real client Instagram ID found.",
-      "created_at": "2026-12-10 19:18:23"
-    },
-    {
-      "id": 3342,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Synergy Strength Studio - Private Training Gym' — no real client Instagram ID found.",
-      "created_at": "2026-12-10 19:18:22"
-    },
-    {
-      "id": 3341,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Liverpool Personal Training Studios' — no real client Instagram ID found.",
-      "created_at": "2026-12-10 19:18:21"
-    },
-    {
-      "id": 3340,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'ELEV8 Performance Gym Liverpool' — no real client Instagram ID found.",
-      "created_at": "2026-12-10 19:18:21"
-    },
-    {
-      "id": 3339,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Perform Functional Fitness' — no real client Instagram ID found.",
-      "created_at": "2026-12-10 19:18:18"
-    },
-    {
-      "id": 3338,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Rever Fitness Studio' — no real client Instagram ID found.",
-      "created_at": "2026-12-10 19:18:16"
-    },
-    {
-      "id": 3337,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 24 new real businesses.",
-      "created_at": "2026-12-10 19:18:15"
-    },
-    {
-      "id": 3336,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Alma Fitness Studio | Fitness center | Phone: +44 7342 168535 | Address: 18A W Derby Village, Liverpool L12 5HW, United Kingdom | Rating: 5.0 (28 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-10 19:18:15"
-    },
-    {
-      "id": 3335,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Alma Fitness Studio' -> Google Maps listing screenshot saved: screenshots/alma_fitness_studio_532774_maps.png",
-      "created_at": "2026-12-10 19:18:15"
-    },
-    {
-      "id": 3334,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Top Knotch Fitness | Personal trainer | Phone: +44 7495 919566 | Address: Rose Ln, Liverpool L18 8AG, United Kingdom | Rating: 5.0 (43 reviews) | Website: http://topknotchfitness.co.uk/",
-      "created_at": "2026-12-10 19:18:08"
-    },
-    {
-      "id": 3333,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Transform with Kerry's Fitness | Fitness center | Phone: +44 7754 163379 | Address: 253 Woolton Rd, Childwall, Liverpool L16 8NA, United Kingdom | Rating: 4.9 (63 reviews) | Website: http://kerrysfitness.com/",
-      "created_at": "2026-12-10 19:18:00"
-    },
-    {
-      "id": 3332,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: PHOENIX FITNESS | Gym | Phone: +44 7802 214801 | Address: Prescot Rd, Old Swan, Liverpool L13 3AS, United Kingdom | Rating: 5.0 (36 reviews) | Website: http://phoenixfitnessliverpool.co.uk/",
-      "created_at": "2026-12-10 19:17:52"
-    },
-    {
-      "id": 3331,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Unite Health fitness HQ | Fitness center | Phone: +44 7873 552969 | Address: 5 Birchall St, Liverpool L20 8PD, United Kingdom | Rating: 5.0 (45 reviews) | Website: https://www.unitehealthfitness.co.uk/",
-      "created_at": "2026-12-10 19:17:43"
-    },
-    {
-      "id": 3330,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: OriGym | Training provider | Phone: +44 800 002 9599 | Address: 1 Dale St, Exchange Flags, Liverpool L2 2PP, United Kingdom | Rating: 4.8 (787 reviews) | Website: https://origym.co.uk/locations/liverpool/?utm_source=google&utm_medium=gmb&utm_campaign=liverpool",
-      "created_at": "2026-12-10 19:17:36"
-    },
-    {
-      "id": 3329,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: RYDE STUDIOS | LIVERPOOL | Gym | Phone: N/A | Address: 89 Victoria St, Liverpool L1 6ER, United Kingdom | Rating: 4.9 (54 reviews) | Website: https://www.rydestudios.com/",
-      "created_at": "2026-12-10 19:17:23"
-    },
-    {
-      "id": 3328,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Wellman Fitness Studio | Personal trainer | Phone: +44 7938 542108 | Address: Business First, 23 Goodlass Rd, Liverpool L24 9HJ, United Kingdom | Rating: 4.8 (26 reviews) | Website: http://www.wellmanfitness.net/",
-      "created_at": "2026-12-10 19:17:15"
-    },
-    {
-      "id": 3327,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Unit 7 | Personal trainer | Phone: N/A | Address: Brunswick Dock, Unit 7 Summers Rd, Liverpool L3 4BJ, United Kingdom | Rating: 5.0 (276 reviews) | Website: http://unit7pt.co.uk/",
-      "created_at": "2026-12-10 19:16:59"
-    },
-    {
-      "id": 3326,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Limitless Lifestyle Community | Personal trainer | Phone: +44 7731 818673 | Address: 89 Dale St, Liverpool L2 2JD, United Kingdom | Rating: 5.0 (183 reviews) | Website: https://www.limitlesslifestylecommunity.com/",
-      "created_at": "2026-12-10 19:16:51"
-    },
-    {
-      "id": 3325,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Training Station 2 | Gym | Phone: +44 151 733 5600 | Address: 3 Alfred St, Liverpool L15 2JJ, United Kingdom | Rating: 4.9 (138 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-10 19:16:38"
-    },
-    {
-      "id": 3324,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Training Station 2' -> Google Maps listing screenshot saved: screenshots/training_station_2_097f26_maps.png",
-      "created_at": "2026-12-10 19:16:38"
-    },
-    {
-      "id": 3323,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: LIVFIT Personal Training Gym | Personal trainer | Phone: +44 7361 591761 | Address: 3 Wellington Rd, Liverpool L15 4JN, United Kingdom | Rating: 5.0 (49 reviews) | Website: http://www.livfit-training.co.uk/",
-      "created_at": "2026-12-10 19:16:32"
-    },
-    {
-      "id": 3322,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Absolute Body Solutions | Personal trainer | Phone: +44 7902 016958 | Address: 14 Castle St, Liverpool L2 0NE, United Kingdom | Rating: 5.0 (171 reviews) | Website: https://absolutebodysolutions.com/gyms/liverpool-city-centre/",
-      "created_at": "2026-12-10 19:16:21"
-    },
-    {
-      "id": 3321,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: G42 Studios | Personal trainer | Phone: +44 7834 857748 | Address: 42 Russell Rd, Garston, Liverpool L19 1RJ, United Kingdom | Rating: 5.0 (70 reviews) | Website: http://www.g42studiosliverpool.co.uk/",
-      "created_at": "2026-12-10 19:16:08"
-    },
-    {
-      "id": 3320,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Liverpool Personal Trainer | Personal trainer | Phone: +44 7887 868872 | Address: Strictly Boxing Fitness studio, Mercer St, Garston, Liverpool L19 2NR, United Kingdom | Rating: 5.0 (177 reviews) | Website: http://www.liverpoolpersonaltrainer.com/",
-      "created_at": "2026-12-10 19:16:00"
-    },
-    {
-      "id": 3319,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Synergy Strength Studio - Private Training Gym | Gym | Phone: N/A | Address: 154 E Prescot Rd, Liverpool L14 5ND, United Kingdom | Rating: 5.0 (12 reviews) | Website: http://synergystrength.co.uk/",
-      "created_at": "2026-12-10 19:15:41"
-    },
-    {
-      "id": 3318,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Liverpool Personal Training Studios | Personal trainer | Phone: +44 7903 370973 | Address: 49 Woolton Rd, Garston, Liverpool L19 5ND, United Kingdom | Rating: 5.0 (46 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-10 19:15:33"
-    },
-    {
-      "id": 3317,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Liverpool Personal Training Studios' -> Google Maps listing screenshot saved: screenshots/liverpool_personal_training_studios_e80645_maps.png",
-      "created_at": "2026-12-10 19:15:33"
-    },
-    {
-      "id": 3316,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: ELEV8 Performance Gym Liverpool | Gym | Phone: +44 7454 593051 | Address: 17 Vulcan St, Liverpool L3 7BG, United Kingdom | Rating: 5.0 (165 reviews) | Website: https://elev8performance.co.uk/",
-      "created_at": "2026-12-10 19:15:26"
-    },
-    {
-      "id": 3315,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Perform Functional Fitness | Personal trainer | Phone: +44 7796 121506 | Address: Spc B, 20 Edward's Ln, Hunt's Cross, Liverpool L24 9HW, United Kingdom | Rating: 5.0 (122 reviews) | Website: http://performgym.co.uk/",
-      "created_at": "2026-12-10 19:15:19"
-    },
-    {
-      "id": 3314,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Nutrifit Gym | Gym | Phone: N/A | Address: 5 Brook St, Liverpool L3 9PP, United Kingdom | Rating: 5.0 (13 reviews) | Website: https://nutrifitgym.co.uk/",
-      "created_at": "2026-12-10 19:15:10"
-    },
-    {
-      "id": 3313,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Ultimate Performance Personal Trainers Liverpool | Personal trainer | Phone: +44 151 659 1115 | Address: 5 St Paul's Square, Liverpool L3 9SJ, United Kingdom | Rating: 5.0 (174 reviews) | Website: https://ultimateperformance.com/personal-trainer/liverpool?utm_source=google+business&utm_medium=organic&utm_campaign=gmb+liverpool",
-      "created_at": "2026-12-10 19:15:02"
-    },
-    {
-      "id": 3312,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Reshape Infinity Fitness | Personal trainer | Phone: +44 7948 751888 | Address: Reshape Infinity fitness, 14 Dale St, Liverpool L2 4TH, United Kingdom | Rating: 5.0 (70 reviews) | Website: https://reshapeinfinityfitness.co.uk/",
-      "created_at": "2026-12-10 19:14:56"
-    },
-    {
-      "id": 3311,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Essential Strength Personal Training & Strength Training Gym | Personal trainer | Phone: N/A | Address: Works 16, Wellington Yard, 3 Wellington Rd, Wavertree, Liverpool L15 4JH, United Kingdom | Rating: 5.0 (25 reviews) | Website: https://www.essentialstrength.co.uk/",
-      "created_at": "2026-12-10 19:14:49"
-    },
-    {
-      "id": 3310,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Rever Fitness Studio | Fitness center | Phone: N/A | Address: 114 St Mary's Rd, Liverpool L19 2JG, United Kingdom | Rating: 5.0 (20 reviews) | Website: https://www.reverfitnessstudio.com/",
-      "created_at": "2026-12-10 19:14:43"
-    },
-    {
-      "id": 3309,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 80 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-10 19:14:35"
-    },
-    {
-      "id": 3308,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Fitness Studios & Personal Trainers in Liverpool, UK' (target 24 new leads)",
-      "created_at": "2026-12-10 19:13:46"
-    },
-    {
-      "id": 3307,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #31: 'Fitness Studios & Personal Trainers' in 'Liverpool, UK' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-10 19:13:46"
-    },
-    {
-      "id": 3306,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Nicky Oliver Hairdressing' at info@nickyoliver.com",
-      "created_at": "2026-12-10 19:13:46"
-    },
-    {
-      "id": 3305,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@nickyoliver.com",
-      "created_at": "2026-12-10 19:13:46"
-    },
-    {
-      "id": 3304,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Dalton Salon' at hello@daltonstreetsalon.com",
-      "created_at": "2026-12-10 19:13:45"
-    },
-    {
-      "id": 3303,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@daltonstreetsalon.com",
-      "created_at": "2026-12-10 19:13:45"
-    },
-    {
-      "id": 3302,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Melissa Timperley Hair Salon' at appointments@melissa-salons.com",
-      "created_at": "2026-12-10 19:13:44"
-    },
-    {
-      "id": 3301,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to appointments@melissa-salons.com",
-      "created_at": "2026-12-10 19:13:44"
-    },
-    {
-      "id": 3300,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-10 19:13:35"
-    },
-    {
-      "id": 3299,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Event Planners & Venues' in 'Las Vegas, NV, USA'. Dispatched 9 outreach messages. Daily emails: 22/60.",
-      "created_at": "2026-12-09 23:13:52"
-    },
-    {
-      "id": 3298,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'CME Event Studio' at info@createmelv.com",
-      "created_at": "2026-12-09 23:13:19"
-    },
-    {
-      "id": 3297,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@createmelv.com",
-      "created_at": "2026-12-09 23:13:19"
-    },
-    {
-      "id": 3296,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'CME Event Studio' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/cme-event-studio-397.html",
-      "created_at": "2026-12-09 23:13:18"
-    },
-    {
-      "id": 3295,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'CME Event Studio' -> Desktop: screenshots/lead_397_cme_event_studio_desktop.png | Mobile: screenshots/lead_397_cme_event_studio_mobile.png",
-      "created_at": "2026-12-09 23:13:17"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 31,
-    "current_city": "Liverpool, UK",
-    "current_category": "Fitness Studios & Personal Trainers",
-    "total_cycles_completed": 31,
-    "last_run_at": "2026-12-10 19:24:15",
+    "rotation_index": 32,
+    "current_city": "Denver, CO, USA",
+    "current_category": "Veterinary Hospitals",
+    "total_cycles_completed": 32,
+    "last_run_at": "2026-12-11 10:12:34",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
