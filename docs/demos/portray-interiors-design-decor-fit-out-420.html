@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portray Interiors Design &amp; Decor Fit Out — Luxury Boutique Stay in Abu Dhabi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Roboto', sans-serif; color: #585b6b; background: #ffffff; }
+    .font-playfair { font-family: 'Playfair Display', serif; }
+    /* Curtain Fill Hover (.thm-btn) */
+    .thm-btn {
+      position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: #b99c87; color: #ffffff; border-radius: 0; overflow: hidden; z-index: 1;
+      transition: color 0.5s ease;
+    }
+    .thm-btn::before {
+      content: ""; position: absolute; inset: 0; background: #191628; z-index: -1;
+      transform: scaleX(0); transform-origin: right; transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .thm-btn:hover::before { transform: scaleX(1); transform-origin: left; }
+    /* Pulsing Ripple Play Keyframes */
+    @keyframes ripple {
+      0% { box-shadow: 0 0 0 0 rgba(255,255,255,0.45), 0 0 0 14px rgba(255,255,255,0.2); }
+      100% { box-shadow: 0 0 0 18px rgba(255,255,255,0.2), 0 0 0 42px rgba(255,255,255,0); }
+    }
+    .ripple-play { animation: ripple 2s linear infinite; }
+    /* Diagonal Shine Sweep on Room Cards */
+    .room-img-wrap::after {
+      content: ""; position: absolute; top: 0; left: -85%; width: 55%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.32), transparent);
+      transform: skewX(-25deg); transition: left 0.75s ease;
+    }
+    .room-card:hover .room-img-wrap::after { left: 135%; }
+    /* Infinite Room Marquee */
+    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .hotel-marquee { display: flex; width: max-content; animation: marquee 24s linear infinite; }
+    .reveal { opacity: 0; transform: translateY(28px); transition: all 0.75s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- DUAL-TONE ANGLED TOPBAR -->
+  <div class="hidden md:grid grid-cols-12 text-xs text-white overflow-hidden">
+    <div class="col-span-7 bg-[#191628] py-2.5 pl-8 pr-6 flex items-center gap-6">
+      <span class="inline-flex items-center gap-2 text-white/85"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +971 50 442 3100</span>
+      <span class="inline-flex items-center gap-2 text-white/85 truncate"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Emirates real estate corp - Office 109 - building number 20 - beside liwa university - Al Danah - E11 - Abu Dhabi - United Arab Emirates</span>
+    </div>
+    <div class="col-span-5 bg-[#b99c87] py-2.5 px-8 flex items-center justify-end gap-5 -ml-6" style="clip-path: polygon(22px 0, 100% 0, 100% 100%, 0 100%);">
+      <span class="font-medium">Welcome to Portray Interiors Design &amp; Decor Fit Out</span>
+      <span class="opacity-85">24/7 Concierge</span>
+    </div>
+  </div>
+
+  <!-- STICKY WHITE NAVBAR WITH FLUSH TAUPE LOGO TAB -->
+  <header class="sticky top-0 z-40 bg-white shadow-sm">
+    <div class="flex items-center justify-between pr-4 sm:pr-10 h-20">
+      <a href="#" class="bg-[#b99c87] h-full px-6 sm:px-9 flex items-center rounded-r-full text-base sm:text-lg max-w-[280px] sm:max-w-none">
+        <span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect x="1" y="1" width="38" height="38" stroke="#b99c87" stroke-width="1.5" fill="#191628"/><path d="M12 28V15l8-5 8 5v13M17 28v-6h6v6" stroke="#b99c87" stroke-width="1.8" stroke-linejoin="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Portray Interiors Design &amp; Decor Fit Out</span></span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 font-playfair text-[17px] font-medium text-[#191628]">
+        <a href="#" class="border-b-2 border-[#b99c87] pb-0.5 text-[#b99c87]">Home</a>
+        <a href="#about" class="hover:text-[#b99c87] transition-colors duration-300">About</a>
+        <a href="#rooms" class="hover:text-[#b99c87] transition-colors duration-300">Suites</a>
+        <a href="#amenities" class="hover:text-[#b99c87] transition-colors duration-300">Facilities</a>
+        <a href="#reviews" class="hover:text-[#b99c87] transition-colors duration-300">Guests</a>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <a href="tel:971504423100" class="hidden xl:flex items-center gap-2.5">
+          <span class="w-10 h-10 rounded-full bg-[#b99c87] text-white flex items-center justify-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span class="text-xs leading-tight"><span class="block text-[#585b6b]">Call Anytime</span><strong class="text-[#191628]">+971 50 442 3100</strong></span>
+        </a>
+        <button onclick="openBookingModal('Direct Room Reservation')" class="thm-btn px-6 py-3.5 text-sm font-medium">
+          Booking Online
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- FULL-BLEED RESORT HERO -->
+  <section class="relative min-h-[640px] flex items-center bg-[#191628] text-white overflow-hidden">
+    <img src="../assets/themes/hotel_hero.jpg" alt="Portray Interiors Design &amp; Decor Fit Out" class="absolute inset-0 w-full h-full object-cover opacity-55" />
+    <div class="absolute inset-0 bg-gradient-to-r from-[#191628]/90 via-[#191628]/55 to-transparent"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-10 py-24 w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-8">
+        <div class="font-playfair italic text-[#b99c87] text-lg mb-3">Welcome To Abu Dhabi's Finest Sanctuary</div>
+        <h1 class="font-playfair text-4xl sm:text-6xl lg:text-[66px] font-semibold leading-[1.15]">
+          Timeless Comfort &amp; <span class="text-[#b99c87]">Boutique Elegance</span>
+        </h1>
+        <p class="mt-5 text-white/75 text-base max-w-xl leading-relaxed">
+          Experience curated suites, serene hospitality, and effortless direct reservations at Portray Interiors Design &amp; Decor Fit Out — right in the heart of Abu Dhabi.
+        </p>
+
+        <div class="mt-9 flex flex-wrap items-center gap-6">
+          <button onclick="openBookingModal('Discover & Book Suite')" class="thm-btn px-8 py-4 text-sm font-medium">
+            Discover More
+          </button>
+          <div class="flex items-center gap-3">
+            <span class="inline-flex items-center gap-0.5 text-[#b99c87]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+            <span class="text-sm text-white/90 font-medium">4.8★ (168+ Guest Reviews)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pulsing Ripple Play Trigger -->
+      <div class="lg:col-span-4 flex lg:justify-center">
+        <button onclick="openBookingModal('Private Suite Tour')" class="ripple-play w-20 h-20 rounded-full bg-white text-[#191628] hover:bg-[#b99c87] hover:text-white transition flex items-center justify-center shadow-2xl" aria-label="Tour">
+          <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERLAPPING HORIZONTAL CHECK-AVAILABILITY BAR -->
+  <section class="relative z-20 max-w-6xl mx-auto px-5 -mt-12">
+    <form onsubmit="submitPreviewForm(event)" class="bg-white shadow-2xl border-t-4 border-[#b99c87] p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end">
+      <div>
+        <label class="block text-[11px] uppercase tracking-wider font-semibold text-[#585b6b] mb-1.5">Check In</label>
+        <input type="date" required class="w-full px-3.5 py-3 text-sm bg-[#f7f7f7] border border-black/10" />
+      </div>
+      <div>
+        <label class="block text-[11px] uppercase tracking-wider font-semibold text-[#585b6b] mb-1.5">Check Out</label>
+        <input type="date" required class="w-full px-3.5 py-3 text-sm bg-[#f7f7f7] border border-black/10" />
+      </div>
+      <div>
+        <label class="block text-[11px] uppercase tracking-wider font-semibold text-[#585b6b] mb-1.5">Suite Type</label>
+        <select class="w-full px-3.5 py-3 text-sm bg-[#f7f7f7] border border-black/10">
+          <option>Signature King Suite</option>
+          <option>Executive Terrace Room</option>
+          <option>Grand Heritage Suite</option>
+        </select>
+      </div>
+      <div>
+        <label class="block text-[11px] uppercase tracking-wider font-semibold text-[#585b6b] mb-1.5">Guests</label>
+        <select class="w-full px-3.5 py-3 text-sm bg-[#f7f7f7] border border-black/10">
+          <option>2 Adults</option>
+          <option>1 Adult</option>
+          <option>2 Adults, 1 Child</option>
+        </select>
+      </div>
+      <button type="submit" class="thm-btn h-[46px] text-sm font-medium w-full">Check Availability</button>
+    </form>
+  </section>
+
+  <!-- ROOMS & SUITES CAROUSEL GRID -->
+  <section id="rooms" class="max-w-7xl mx-auto px-5 sm:px-10 py-24 reveal">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+      <div>
+        <div class="text-xs uppercase tracking-[0.2em] text-[#b99c87] font-semibold mb-2">OUR FAVORITE ROOMS</div>
+        <h2 class="font-playfair text-3xl sm:text-5xl font-semibold text-[#191628]">Curated Suites &amp; Stays</h2>
+      </div>
+      <button onclick="openBookingModal('Direct Best-Rate Stay')" class="thm-btn px-7 py-3.5 text-sm font-medium self-start">
+        Book Best Direct Rate
+      </button>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+        <article class="room-card group bg-white border border-black/5 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+          <div class="room-img-wrap relative overflow-hidden aspect-[4/3]">
+            <img src="../assets/themes/hotel_room.jpg" alt="Signature King Suite" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <span class="absolute top-4 left-4 px-4 py-1.5 bg-[#191628] text-white text-xs font-medium tracking-wider">
+              <strong class="text-[#b99c87] text-sm">$245</strong> / night
+            </span>
+          </div>
+          <div class="p-7">
+            <div class="text-xs uppercase tracking-widest text-[#b99c87] font-medium mb-2">48 m² · 2 Guests · Balcony View</div>
+            <h3 class="font-playfair text-2xl font-semibold text-[#191628] group-hover:text-[#b99c87] transition-colors">Signature King Suite</h3>
+            <p class="mt-2.5 text-sm text-[#585b6b] leading-relaxed">Bespoke Italian linens, rainfall marble shower, curated mini-bar, and complimentary morning breakfast.</p>
+            <button onclick="openBookingModal('Signature King Suite')" class="mt-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#191628] hover:text-[#b99c87] transition">
+              Reserve Suite <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </article>
+        
+        <article class="room-card group bg-white border border-black/5 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+          <div class="room-img-wrap relative overflow-hidden aspect-[4/3]">
+            <img src="../assets/themes/hotel_hero.jpg" alt="Executive Terrace Room" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <span class="absolute top-4 left-4 px-4 py-1.5 bg-[#191628] text-white text-xs font-medium tracking-wider">
+              <strong class="text-[#b99c87] text-sm">$310</strong> / night
+            </span>
+          </div>
+          <div class="p-7">
+            <div class="text-xs uppercase tracking-widest text-[#b99c87] font-medium mb-2">62 m² · 3 Guests · Lounge Access</div>
+            <h3 class="font-playfair text-2xl font-semibold text-[#191628] group-hover:text-[#b99c87] transition-colors">Executive Terrace Room</h3>
+            <p class="mt-2.5 text-sm text-[#585b6b] leading-relaxed">Bespoke Italian linens, rainfall marble shower, curated mini-bar, and complimentary morning breakfast.</p>
+            <button onclick="openBookingModal('Executive Terrace Room')" class="mt-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#191628] hover:text-[#b99c87] transition">
+              Reserve Suite <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </article>
+        
+        <article class="room-card group bg-white border border-black/5 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+          <div class="room-img-wrap relative overflow-hidden aspect-[4/3]">
+            <img src="../assets/themes/hotel_room.jpg" alt="Grand Heritage Suite" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <span class="absolute top-4 left-4 px-4 py-1.5 bg-[#191628] text-white text-xs font-medium tracking-wider">
+              <strong class="text-[#b99c87] text-sm">$420</strong> / night
+            </span>
+          </div>
+          <div class="p-7">
+            <div class="text-xs uppercase tracking-widest text-[#b99c87] font-medium mb-2">85 m² · 4 Guests · Private Concierge</div>
+            <h3 class="font-playfair text-2xl font-semibold text-[#191628] group-hover:text-[#b99c87] transition-colors">Grand Heritage Suite</h3>
+            <p class="mt-2.5 text-sm text-[#585b6b] leading-relaxed">Bespoke Italian linens, rainfall marble shower, curated mini-bar, and complimentary morning breakfast.</p>
+            <button onclick="openBookingModal('Grand Heritage Suite')" class="mt-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#191628] hover:text-[#b99c87] transition">
+              Reserve Suite <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </article>
+        
+    </div>
+  </section>
+
+  <!-- SCROLLING ROOM-TYPE MARQUEE STRIP -->
+  <div id="amenities" class="bg-[#191628] text-white py-5 overflow-hidden border-y border-[#b99c87]/30">
+    <div class="hotel-marquee font-playfair text-2xl sm:text-3xl tracking-wide text-white/90 gap-10">
+      <span>King Suite</span><span class="text-[#b99c87]">✦</span>
+      <span>Private Concierge</span><span class="text-[#b99c87]">✦</span>
+      <span>Fine Dining &amp; Terrace</span><span class="text-[#b99c87]">✦</span>
+      <span>Airport Transfers</span><span class="text-[#b99c87]">✦</span>
+      <span>Wellness &amp; Spa</span><span class="text-[#b99c87]">✦</span>
+      <span>King Suite</span><span class="text-[#b99c87]">✦</span>
+      <span>Private Concierge</span><span class="text-[#b99c87]">✦</span>
+      <span>Fine Dining &amp; Terrace</span><span class="text-[#b99c87]">✦</span>
+      <span>Airport Transfers</span><span class="text-[#b99c87]">✦</span>
+      <span>Wellness &amp; Spa</span><span class="text-[#b99c87]">✦</span>
+    </div>
+  </div>
+
+  <!-- ABOUT & GUEST TESTIMONIAL -->
+  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-10 py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+    <div class="lg:col-span-6">
+      <img src="../assets/themes/hotel_room.jpg" alt="Suite at Portray Interiors Design &amp; Decor Fit Out" class="w-full object-cover aspect-[4/3] shadow-xl" />
+    </div>
+    <div id="reviews" class="lg:col-span-6">
+      <div class="text-xs uppercase tracking-[0.2em] text-[#b99c87] font-semibold mb-2">GUEST EXPERIENCES</div>
+      <h2 class="font-playfair text-3xl sm:text-4xl font-semibold text-[#191628] mb-5">Thoughtful Details at Every Turn</h2>
+      <div class="mb-4"><span class="inline-flex items-center gap-0.5 text-[#b99c87]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+      <blockquote class="font-playfair italic text-xl sm:text-2xl text-[#191628] leading-relaxed">
+        “Absolutely INCREDIBLE work. Ayman and his team were EXCEPTIONAL.
+
+My wife and I moved to Abu Dhabi from the UK as expats and being from abroad we …”
+      </blockquote>
+      <div class="mt-6 text-xs uppercase tracking-widest text-[#585b6b]">
+        Verified Guest · Portray Interiors Design &amp; Decor Fit Out (Abu Dhabi)
+      </div>
+    </div>
+  </section>
+
+  <!-- DARK OBSIDIAN FOOTER -->
+  <footer class="bg-[#191628] text-white/75 py-14">
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <div class="text-lg mb-2"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect x="1" y="1" width="38" height="38" stroke="#b99c87" stroke-width="1.5" fill="#231f38"/><path d="M12 28V15l8-5 8 5v13M17 28v-6h6v6" stroke="#b99c87" stroke-width="1.8" stroke-linejoin="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Portray Interiors Design &amp; Decor Fit Out</span></span></div>
+        <div class="text-xs">Emirates real estate corp - Office 109 - building number 20 - beside liwa university - Al Danah - E11 - Abu Dhabi - United Arab Emirates · +971 50 442 3100</div>
+      </div>
+      <div class="text-xs text-white/60">© 2026 Portray Interiors Design &amp; Decor Fit Out. Direct Booking Guarantee.</div>
+    </div>
+  </footer>
+  
+  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
+    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
+      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
+      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#b99c87;">Portray Interiors Design &amp; Decor Fit Out</div>
+      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Direct Suite Reservation</h3>
+      <p class="text-xs text-slate-500 mb-6">Book directly with Portray Interiors Design &amp; Decor Fit Out for best available rates.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
+        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#b99c87;color:#ffffff;">
+          Confirm Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
+  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
+    <div class="leading-snug min-w-0">
+      <div class="font-semibold text-white truncate">Preview for Portray Interiors Design &amp; Decor Fit Out</div>
+      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
+    </div>
+    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20Portray%20Interiors%20Design%20%26%20Decor%20Fit%20Out%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
+      Launch Site
+    </a>
+    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
+  </div>
+
+  <script>
+    function openBookingModal(serviceName) {
+      const m = document.getElementById('booking-modal');
+      const inp = document.getElementById('modal-service-input');
+      if (inp && serviceName) inp.value = serviceName;
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeBookingModal() {
+      const m = document.getElementById('booking-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    function submitPreviewForm(e) {
+      e.preventDefault();
+      closeBookingModal();
+      const t = document.createElement('div');
+      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
+      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on Portray Interiors Design & Decor Fit Out\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 5500);
+    }
+    // Smooth Scroll-Reveal Observer
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          revObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
+  </script>
+
+</body>
+</html>
