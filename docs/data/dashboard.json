@@ -1,19 +1,19 @@
 {
   "stats": {
-    "date": "2026-12-12",
-    "current_dow": 6,
-    "total_leads": 434,
-    "today_leads": 24,
+    "date": "2026-12-13",
+    "current_dow": 0,
+    "total_leads": 446,
+    "today_leads": 12,
     "high_priority": 132,
     "hot_leads": 1,
     "emails_today": 0,
     "daily_email_limit": 60,
-    "whatsapps_today": 3,
+    "whatsapps_today": 0,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 8,
     "leads_dow": {
-      "0": 63,
+      "0": 75,
       "1": 53,
       "2": 81,
       "3": 64,
@@ -22,7 +22,7 @@
       "6": 82
     },
     "outreach_dow": {
-      "0": 99,
+      "0": 114,
       "1": 63,
       "2": 67,
       "3": 81,
@@ -30,22 +30,22 @@
       "5": 87,
       "6": 126
     },
-    "lead_growth": "+43.9%",
-    "outreach_growth": "+44.8%",
+    "lead_growth": "-8.5%",
+    "outreach_growth": "-9.5%",
     "filter_counts": {
-      "all": 434,
+      "all": 446,
       "high_priority": 132,
       "hot": 1,
       "email_sent": 241,
       "wa_sent": 108,
-      "high_score": 198
+      "high_score": 206
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "San Diego, CA, USA",
-      "category": "Yacht & Boat Services",
+      "location": "Leeds, UK",
+      "category": "Digital Agencies & Media Studios",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -280,6 +280,310 @@
           "Website is broken, offline, or failing to load ()",
           "Visitors clicking from Google Maps hit an error page",
           "Missing working online ordering or appointment booking system"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 448,
+      "business_name": "SML Solutions LTD | Multi-Award Winning Digital Agency",
+      "category": "Website designer",
+      "location": "Leeds, UK",
+      "phone": "+44 113 821 4545",
+      "email": "info@smlsolutions.co.uk",
+      "website": "https://www.smlsolutions.co.uk/",
+      "place_url": "https://www.google.com/maps/place/SML+Solutions+LTD+%7C+Multi-Award+Winning+Digital+Agency/data=!4m7!3m6!1s0x48795b8d48434be5:0xd5325aa77885f5b0!8m2!3d53.7977521!4d-1.5728464!16s%2Fg%2F1hm5m9_6z!19sChIJ5UtDSI1beUgRsPWFeKdaMtU",
+      "address": "Crown House, 94 Armley Rd, Armley, Leeds LS12 2EJ, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 104,
+      "reviews_snippet": "I honestly cannot recommend SML Solutions enough! The service I received when having my new business website designed and built was absolutely outstanding. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 85,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 85, \"load_time_ms\": 3032, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Slow website response time (3032 ms) causing 40%+ mobile visitors to bounce\"], \"page_title\": \"SML: Digital Marketing, Web Design & SEO Agency in Leeds\"}, \"buying_signal\": \"💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)\", \"buying_signal_score\": 90, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/sml-solutions-ltd-multi-award-winning-digital-448.html\", \"instagram_url\": \"https://www.instagram.com/smlsolutionsuk/\", \"facebook_url\": \"https://www.facebook.com/smlsolutionsltduk\", \"contact_form_url\": \"https://www.smlsolutions.co.uk/contact-us/\", \"screenshot_url\": \"/screenshots/lead_448_sml_solutions_ltd_multi_award_winning_digital_agency_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_448_sml_solutions_ltd_multi_award_winning_digital_agency_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_448_sml_solutions_ltd_multi_award_winning_digital_agency_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.smlsolutions.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including Slow website response time (3032 ms) causing 40%+ mobile visitors to bounce.\", \"issues_found\": [\"Slow website response time (3032 ms) causing 40%+ mobile visitors to bounce\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for SML Solutions LTD | Multi-Award Winning Digital Agency",
+      "draft_email_body": "Hi SML Solutions LTD | Multi-Award Winning Digital Agency team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Leeds, UK, so I checked out smlsolutions.co.uk on my phone and noticed slow website response time (3032 ms) causing 40%+ mobile visitors to bounce.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for SML Solutions LTD | Multi-Award Winning Digital Agency:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/sml-solutions-ltd-multi-award-winning-digital-448.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi SML Solutions LTD | Multi-Award Winning Digital Agency team! Saw your 5.0★ reviews in Leeds, UK and noticed a quick mobile conversion gap on smlsolutions.co.uk. I put together a free modernized website preview for SML Solutions LTD | Multi-Award Winning Digital Agency — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/sml-solutions-ltd-multi-award-winning-digital-448.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-13 18:56:40",
+      "updated_at": "2026-12-13 19:00:00",
+      "screenshot_desktop": "/screenshots/lead_448_sml_solutions_ltd_multi_award_winning_digital_agency_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_448_sml_solutions_ltd_multi_award_winning_digital_agency_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/smlsolutionsuk/",
+      "facebook_url": "https://www.facebook.com/smlsolutionsltduk",
+      "contact_form_url": "https://www.smlsolutions.co.uk/contact-us/",
+      "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+      "buying_signal_score": 90,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/sml-solutions-ltd-multi-award-winning-digital-448.html",
+      "draft_dm_msg": "Hey SML Solutions LTD | Multi-Award Winning Digital Agency! Saw your 5.0★ reviews in Leeds, UK and whipped up a free modern mobile redesign preview for smlsolutions.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/sml-solutions-ltd-multi-award-winning-digital-448.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 85,
+          "load_time_ms": 3032,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Slow website response time (3032 ms) causing 40%+ mobile visitors to bounce"
+          ],
+          "page_title": "SML: Digital Marketing, Web Design & SEO Agency in Leeds"
+        },
+        "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+        "buying_signal_score": 90,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/sml-solutions-ltd-multi-award-winning-digital-448.html",
+        "instagram_url": "https://www.instagram.com/smlsolutionsuk/",
+        "facebook_url": "https://www.facebook.com/smlsolutionsltduk",
+        "contact_form_url": "https://www.smlsolutions.co.uk/contact-us/",
+        "screenshot_url": "/screenshots/lead_448_sml_solutions_ltd_multi_award_winning_digital_agency_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_448_sml_solutions_ltd_multi_award_winning_digital_agency_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_448_sml_solutions_ltd_multi_award_winning_digital_agency_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.smlsolutions.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including Slow website response time (3032 ms) causing 40%+ mobile visitors to bounce.",
+        "issues_found": [
+          "Slow website response time (3032 ms) causing 40%+ mobile visitors to bounce"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 447,
+      "business_name": "Swype® Creative Digital Agency",
+      "category": "Marketing agency",
+      "location": "Leeds, UK",
+      "phone": "+44 113 873 0623",
+      "email": "hello@swypecreative.com",
+      "website": "https://www.swypecreative.com/",
+      "place_url": "https://www.google.com/maps/place/Swype%C2%AE+Creative+Digital+Agency/data=!4m7!3m6!1s0x487982ebabfc23d1:0x32eee9972d05b60!8m2!3d53.7976568!4d-1.54691!16s%2Fg%2F11dxb1wt2p!19sChIJ0SP8q-uCeUgRYFvQcpnuLgM",
+      "address": "7 Park Row, Leeds LS1 5HD, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 34,
+      "reviews_snippet": "Highly recommend Swype Creative! They built a fantastic new website for Unity Graphics and their SEO work has been excellent. A special mention to Wesley, who has been brilliant throughout the process. Professional, knowledgeable, …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 154, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Swype® Creative Digital Agency | Brand, Web & Marketing | Leeds & Sheffield\"}, \"buying_signal\": \"💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)\", \"buying_signal_score\": 90, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/swype-creative-digital-agency-447.html\", \"instagram_url\": \"https://www.instagram.com/swypecreative/\", \"facebook_url\": \"https://www.facebook.com/SwypeCreative\", \"contact_form_url\": \"https://www.swypecreative.com/contact\", \"screenshot_url\": \"/screenshots/lead_447_swype_creative_digital_agency_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_447_swype_creative_digital_agency_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_447_swype_creative_digital_agency_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.swypecreative.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Swype® Creative Digital Agency",
+      "draft_email_body": "Hi Swype® Creative Digital Agency team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Leeds, UK, so I checked out swypecreative.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Swype® Creative Digital Agency:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/swype-creative-digital-agency-447.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Swype® Creative Digital Agency team! Saw your 5.0★ reviews in Leeds, UK and noticed a quick mobile conversion gap on swypecreative.com. I put together a free modernized website preview for Swype® Creative Digital Agency — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/swype-creative-digital-agency-447.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-13 18:56:40",
+      "updated_at": "2026-12-13 18:58:59",
+      "screenshot_desktop": "/screenshots/lead_447_swype_creative_digital_agency_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_447_swype_creative_digital_agency_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/swypecreative/",
+      "facebook_url": "https://www.facebook.com/SwypeCreative",
+      "contact_form_url": "https://www.swypecreative.com/contact",
+      "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+      "buying_signal_score": 90,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/swype-creative-digital-agency-447.html",
+      "draft_dm_msg": "Hey Swype® Creative Digital Agency! Saw your 5.0★ reviews in Leeds, UK and whipped up a free modern mobile redesign preview for swypecreative.com: 👉 https://ebadali007.github.io/lead-hunter/demos/swype-creative-digital-agency-447.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 154,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Swype® Creative Digital Agency | Brand, Web & Marketing | Leeds & Sheffield"
+        },
+        "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+        "buying_signal_score": 90,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/swype-creative-digital-agency-447.html",
+        "instagram_url": "https://www.instagram.com/swypecreative/",
+        "facebook_url": "https://www.facebook.com/SwypeCreative",
+        "contact_form_url": "https://www.swypecreative.com/contact",
+        "screenshot_url": "/screenshots/lead_447_swype_creative_digital_agency_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_447_swype_creative_digital_agency_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_447_swype_creative_digital_agency_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.swypecreative.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 445,
+      "business_name": "Trio Media",
+      "category": "Marketing agency",
+      "location": "Leeds, UK",
+      "phone": "+44 113 733 2020",
+      "email": "info@trio-media.co.uk",
+      "website": "https://trio-media.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Trio+Media/data=!4m7!3m6!1s0x48795c127693ab11:0x897c9fd3e07f3264!8m2!3d53.8281039!4d-1.5376296!16s%2Fg%2F11fz9y44ck!19sChIJEauTdhJceUgRZDJ_4NOffIk",
+      "address": "Regents Court, Harrogate Rd, Chapel Allerton, Leeds LS7 3PD, United Kingdom",
+      "rating": 4.9,
+      "reviews_count": 43,
+      "reviews_snippet": "We've had a brilliant experience working with Trio. They've built two Shopify websites for us and also manage our WordPress site. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 93, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Website & Performance Marketing Agency | Trio Media\"}, \"buying_signal\": \"💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)\", \"buying_signal_score\": 90, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/trio-media-445.html\", \"instagram_url\": \"https://www.instagram.com/triomediauk/\", \"facebook_url\": \"https://www.facebook.com/TrioMediaUK\", \"contact_form_url\": \"https://trio-media.co.uk/contact/\", \"screenshot_url\": \"/screenshots/lead_445_trio_media_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_445_trio_media_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_445_trio_media_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://trio-media.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Trio Media",
+      "draft_email_body": "Hi Trio Media team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Leeds, UK, so I checked out trio-media.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Trio Media:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/trio-media-445.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Trio Media team! Saw your 4.9★ reviews in Leeds, UK and noticed a quick mobile conversion gap on trio-media.co.uk. I put together a free modernized website preview for Trio Media — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/trio-media-445.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-13 18:56:40",
+      "updated_at": "2026-12-13 18:57:58",
+      "screenshot_desktop": "/screenshots/lead_445_trio_media_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_445_trio_media_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/triomediauk/",
+      "facebook_url": "https://www.facebook.com/TrioMediaUK",
+      "contact_form_url": "https://trio-media.co.uk/contact/",
+      "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+      "buying_signal_score": 90,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/trio-media-445.html",
+      "draft_dm_msg": "Hey Trio Media! Saw your 4.9★ reviews in Leeds, UK and whipped up a free modern mobile redesign preview for trio-media.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/trio-media-445.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 93,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Website & Performance Marketing Agency | Trio Media"
+        },
+        "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+        "buying_signal_score": 90,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/trio-media-445.html",
+        "instagram_url": "https://www.instagram.com/triomediauk/",
+        "facebook_url": "https://www.facebook.com/TrioMediaUK",
+        "contact_form_url": "https://trio-media.co.uk/contact/",
+        "screenshot_url": "/screenshots/lead_445_trio_media_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_445_trio_media_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_445_trio_media_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://trio-media.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 443,
+      "business_name": "Creode",
+      "category": "Marketing agency",
+      "location": "Leeds, UK",
+      "phone": "+44 113 834 3635",
+      "email": "hello@creode.co.uk",
+      "website": "https://creode.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Creode/data=!4m7!3m6!1s0x48795c02544461ef:0xaa43d66cd7b2ff23!8m2!3d53.798882!4d-1.5483!16s%2Fg%2F1tq8j1sf!19sChIJ72FEVAJceUgRI_-y12zWQ6o",
+      "address": "Creode Ltd, 12 S Parade, Leeds LS1 5QS, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 7,
+      "reviews_snippet": "I've had the pleasure to work with Guy and the Creode team for the last 3 years, having originally been on boarded to take on website development, the team quickly showed their dynamism and eagerness to add value across the digital and …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 237, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Creode | Digital, Creative and Marketing Agency in Leeds\"}, \"buying_signal\": \"💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)\", \"buying_signal_score\": 90, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/creode-443.html\", \"instagram_url\": \"https://www.instagram.com/creode/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://creode.co.uk/contact/\", \"screenshot_url\": \"/screenshots/lead_443_creode_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_443_creode_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_443_creode_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://creode.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Creode",
+      "draft_email_body": "Hi Creode team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Leeds, UK, so I checked out creode.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Creode:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/creode-443.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Creode team! Saw your 4.7★ reviews in Leeds, UK and noticed a quick mobile conversion gap on creode.co.uk. I put together a free modernized website preview for Creode — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/creode-443.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-13 18:56:40",
+      "updated_at": "2026-12-13 18:56:50",
+      "screenshot_desktop": "/screenshots/lead_443_creode_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_443_creode_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/creode/",
+      "facebook_url": "",
+      "contact_form_url": "https://creode.co.uk/contact/",
+      "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+      "buying_signal_score": 90,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/creode-443.html",
+      "draft_dm_msg": "Hey Creode! Saw your 4.7★ reviews in Leeds, UK and whipped up a free modern mobile redesign preview for creode.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/creode-443.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 237,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Creode | Digital, Creative and Marketing Agency in Leeds"
+        },
+        "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+        "buying_signal_score": 90,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/creode-443.html",
+        "instagram_url": "https://www.instagram.com/creode/",
+        "facebook_url": "",
+        "contact_form_url": "https://creode.co.uk/contact/",
+        "screenshot_url": "/screenshots/lead_443_creode_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_443_creode_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_443_creode_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://creode.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -7111,6 +7415,84 @@
       }
     },
     {
+      "id": 451,
+      "business_name": "21 Degrees Digital",
+      "category": "Marketing agency",
+      "location": "Leeds, UK",
+      "phone": "+44 113 531 5081",
+      "email": "hello@21degreesdigital.com",
+      "website": "https://www.21degreesdigital.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing",
+      "place_url": "https://www.google.com/maps/place/21+Degrees+Digital/data=!4m7!3m6!1s0x48795f79b129a2cb:0xdf947233f7e74fd7!8m2!3d53.776641!4d-1.5821697!16s%2Fg%2F11j34n4krr!19sChIJy6IpsXlfeUgR10_n9zNylN8",
+      "address": "Biz Hub, One City West, Holbeck, Leeds LS12 6NJ, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 30,
+      "reviews_snippet": "We paid 21 Degrees Digital £4,200 a month including VAT for 3 months from August 2026, and most of what they promised never happened. TikTok was pitched with revenue projections and never set up. CRO, landing pages, funnel analysis and …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 5043, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Slow website response time (5043 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Digital Marketing Agency Leeds | 21 Degrees Digital\"}, \"buying_signal\": \"📱 SLOW / NON-MOBILE WEBSITE\", \"buying_signal_score\": 82, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/21-degrees-digital-451.html\", \"instagram_url\": \"https://www.instagram.com/weare21degrees/\", \"facebook_url\": \"https://www.facebook.com/21degreesdigital\", \"contact_form_url\": \"https://www.21degreesdigital.com/lets-talk/\", \"screenshot_url\": \"/screenshots/lead_451_21_degrees_digital_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_451_21_degrees_digital_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_451_21_degrees_digital_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.21degreesdigital.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing) is live, but our technical audit found 2 conversion bottlenecks including Slow website response time (5043 ms) causing 40%+ mobile visitors to bounce, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Slow website response time (5043 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for 21 Degrees Digital",
+      "draft_email_body": "Hi 21 Degrees Digital team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Leeds, UK, so I checked out 21degreesdigital.com on my phone and noticed slow website response time (5043 ms) causing 40%+ mobile visitors to bounce.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for 21 Degrees Digital:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/21-degrees-digital-451.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi 21 Degrees Digital team! Saw your 4.7★ reviews in Leeds, UK and noticed a quick mobile conversion gap on 21degreesdigital.com. I put together a free modernized website preview for 21 Degrees Digital — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/21-degrees-digital-451.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-13 18:56:40",
+      "updated_at": "2026-12-13 19:01:42",
+      "screenshot_desktop": "/screenshots/lead_451_21_degrees_digital_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_451_21_degrees_digital_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/weare21degrees/",
+      "facebook_url": "https://www.facebook.com/21degreesdigital",
+      "contact_form_url": "https://www.21degreesdigital.com/lets-talk/",
+      "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+      "buying_signal_score": 82,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/21-degrees-digital-451.html",
+      "draft_dm_msg": "Hey 21 Degrees Digital! Saw your 4.7★ reviews in Leeds, UK and whipped up a free modern mobile redesign preview for 21degreesdigital.com: 👉 https://ebadali007.github.io/lead-hunter/demos/21-degrees-digital-451.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 5043,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Slow website response time (5043 ms) causing 40%+ mobile visitors to bounce",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Digital Marketing Agency Leeds | 21 Degrees Digital"
+        },
+        "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+        "buying_signal_score": 82,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/21-degrees-digital-451.html",
+        "instagram_url": "https://www.instagram.com/weare21degrees/",
+        "facebook_url": "https://www.facebook.com/21degreesdigital",
+        "contact_form_url": "https://www.21degreesdigital.com/lets-talk/",
+        "screenshot_url": "/screenshots/lead_451_21_degrees_digital_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_451_21_degrees_digital_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_451_21_degrees_digital_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.21degreesdigital.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing) is live, but our technical audit found 2 conversion bottlenecks including Slow website response time (5043 ms) causing 40%+ mobile visitors to bounce, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Slow website response time (5043 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
       "id": 423,
       "business_name": "Al Bahri Engineering Consultancy & Interior Design - Abu Dhabi | البحرى للإستشارات الهندسيه والتصميم الداخلي - أبوظبى",
       "category": "Engineering consultant",
@@ -9048,6 +9430,318 @@
         "summary": "Website (https://thecarbonbar.ca/) is live, but our technical audit found 2 conversion bottlenecks including Slow website response time (2725 ms) causing 40%+ mobile visitors to bounce, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "Slow website response time (2725 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 454,
+      "business_name": "Show + Tell | Branding & Digital Agency",
+      "category": "Website designer",
+      "location": "Leeds, UK",
+      "phone": "+44 113 487 6655",
+      "email": "contact@showandtell.agency",
+      "website": "https://showandtell.agency/",
+      "place_url": "https://www.google.com/maps/place/Show+%2B+Tell+%7C+Branding+%26+Digital+Agency/data=!4m7!3m6!1s0x487953e1109611c5:0x5cf9729e3a2d5e14!8m2!3d53.7952632!4d-1.555516!16s%2Fg%2F11ngqdbvhr!19sChIJxRGWEOFTeUgRFF4tOp5y-Vw",
+      "address": "3rd Floor, 6 Wellington Pl, Leeds LS1 4AP, United Kingdom",
+      "rating": 4.9,
+      "reviews_count": 48,
+      "reviews_snippet": "My organisation has worked with Show + Tell to produce infographics which communicate complex environmental science concepts to a non-expert audience. We’ve been impressed with how well the Show + Tell team have developed the visualisation",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 716, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Website designer\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Show+Tell | A Creative Digital Agency in Yorkshire\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/show-tell-branding-digital-agency-454.html\", \"instagram_url\": \"https://www.instagram.com/showandtell_agency/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://showandtell.agency/contact-us\", \"screenshot_url\": \"/screenshots/lead_454_show_tell_branding_digital_agency_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_454_show_tell_branding_digital_agency_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_454_show_tell_branding_digital_agency_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://showandtell.agency/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Website designer, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Website designer\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Show + Tell | Branding & Digital Agency",
+      "draft_email_body": "Hi Show + Tell | Branding & Digital Agency team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Leeds, UK, so I checked out showandtell.agency on my phone and noticed no direct commission-free online ordering or instant booking workflow found for website designer.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Show + Tell | Branding & Digital Agency:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/show-tell-branding-digital-agency-454.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Show + Tell | Branding & Digital Agency team! Saw your 4.9★ reviews in Leeds, UK and noticed a quick mobile conversion gap on showandtell.agency. I put together a free modernized website preview for Show + Tell | Branding & Digital Agency — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/show-tell-branding-digital-agency-454.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-13 18:56:40",
+      "updated_at": "2026-12-13 19:03:11",
+      "screenshot_desktop": "/screenshots/lead_454_show_tell_branding_digital_agency_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_454_show_tell_branding_digital_agency_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/showandtell_agency/",
+      "facebook_url": "",
+      "contact_form_url": "https://showandtell.agency/contact-us",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/show-tell-branding-digital-agency-454.html",
+      "draft_dm_msg": "Hey Show + Tell | Branding & Digital Agency! Saw your 4.9★ reviews in Leeds, UK and whipped up a free modern mobile redesign preview for showandtell.agency: 👉 https://ebadali007.github.io/lead-hunter/demos/show-tell-branding-digital-agency-454.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 716,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Website designer",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Show+Tell | A Creative Digital Agency in Yorkshire"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/show-tell-branding-digital-agency-454.html",
+        "instagram_url": "https://www.instagram.com/showandtell_agency/",
+        "facebook_url": "",
+        "contact_form_url": "https://showandtell.agency/contact-us",
+        "screenshot_url": "/screenshots/lead_454_show_tell_branding_digital_agency_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_454_show_tell_branding_digital_agency_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_454_show_tell_branding_digital_agency_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://showandtell.agency/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Website designer, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Website designer",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 452,
+      "business_name": "E-Marketing Agency",
+      "category": "Marketing agency",
+      "location": "Leeds, UK",
+      "phone": "+44 7811 983866",
+      "email": "emily@e-marketingagency.co.uk",
+      "website": "https://www.e-marketingagency.co.uk/",
+      "place_url": "https://www.google.com/maps/place/E-Marketing+Agency/data=!4m7!3m6!1s0x3e878909116da9:0x9fc48bf2513a14a!8m2!3d53.8313885!4d-1.4380005!16s%2Fg%2F11y6b3gq1q!19sChIJqW0RCYmHPgARSqETJb9I_Ak",
+      "address": "Unit 5B, Morwick Hall, York Rd, Leeds LS15 4TA, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 58,
+      "reviews_snippet": "We have had a great experience with E-Marketing so far. The team is professional, proactive, and reliable, and they are consistently responsive when something needs attention. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 443, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Marketing agency\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Social Media, Video & Photo, Leeds/London | E-Marketing\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/e-marketing-agency-452.html\", \"instagram_url\": \"https://www.instagram.com/e.marketinguk/\", \"facebook_url\": \"https://www.facebook.com/emarketingagencyuk\", \"contact_form_url\": \"https://www.e-marketingagency.co.uk/contact\", \"screenshot_url\": \"/screenshots/lead_452_e_marketing_agency_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_452_e_marketing_agency_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_452_e_marketing_agency_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.e-marketingagency.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Marketing agency, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Marketing agency\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for E-Marketing Agency",
+      "draft_email_body": "Hi E-Marketing Agency team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Leeds, UK, so I checked out e-marketingagency.co.uk on my phone and noticed no direct commission-free online ordering or instant booking workflow found for marketing agency.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for E-Marketing Agency:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/e-marketing-agency-452.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi E-Marketing Agency team! Saw your 5.0★ reviews in Leeds, UK and noticed a quick mobile conversion gap on e-marketingagency.co.uk. I put together a free modernized website preview for E-Marketing Agency — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/e-marketing-agency-452.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-13 18:56:40",
+      "updated_at": "2026-12-13 19:02:05",
+      "screenshot_desktop": "/screenshots/lead_452_e_marketing_agency_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_452_e_marketing_agency_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/e.marketinguk/",
+      "facebook_url": "https://www.facebook.com/emarketingagencyuk",
+      "contact_form_url": "https://www.e-marketingagency.co.uk/contact",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/e-marketing-agency-452.html",
+      "draft_dm_msg": "Hey E-Marketing Agency! Saw your 5.0★ reviews in Leeds, UK and whipped up a free modern mobile redesign preview for e-marketingagency.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/e-marketing-agency-452.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 443,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Marketing agency",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Social Media, Video & Photo, Leeds/London | E-Marketing"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/e-marketing-agency-452.html",
+        "instagram_url": "https://www.instagram.com/e.marketinguk/",
+        "facebook_url": "https://www.facebook.com/emarketingagencyuk",
+        "contact_form_url": "https://www.e-marketingagency.co.uk/contact",
+        "screenshot_url": "/screenshots/lead_452_e_marketing_agency_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_452_e_marketing_agency_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_452_e_marketing_agency_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.e-marketingagency.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Marketing agency, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Marketing agency",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 446,
+      "business_name": "Bolser Digital Agency",
+      "category": "Marketing agency",
+      "location": "Leeds, UK",
+      "phone": "+44 113 250 3335",
+      "email": "dominic@bolser.co.uk",
+      "website": "https://bolser.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Bolser+Digital+Agency/data=!4m7!3m6!1s0x487be28f970dd0a5:0xc772b5b6d2edc9cf!8m2!3d53.791483!4d-1.553862!16s%2Fg%2F11cnsnnhh_!19sChIJpdANl4_ie0gRz8nt0ra1csc",
+      "address": "Ground Floor, MARSHALL COURT, Marshall St, Holbeck, Leeds LS11 9YP, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 30,
+      "reviews_snippet": "Bolser's creativeness, technical knowledge, attention to detail, and responsiveness have been the key to my successful relationship with them. They are very customer driven and will go to all ends to bring creative solutions to the …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 409, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Marketing agency\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Digital Agency Leeds | Bolser\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/bolser-digital-agency-446.html\", \"instagram_url\": \"https://www.instagram.com/bolseragency/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://bolser.co.uk/contact\", \"screenshot_url\": \"/screenshots/lead_446_bolser_digital_agency_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_446_bolser_digital_agency_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_446_bolser_digital_agency_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://bolser.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Marketing agency, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Marketing agency\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Bolser Digital Agency",
+      "draft_email_body": "Hi Bolser Digital Agency team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Leeds, UK, so I checked out bolser.co.uk on my phone and noticed no direct commission-free online ordering or instant booking workflow found for marketing agency.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Bolser Digital Agency:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/bolser-digital-agency-446.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Bolser Digital Agency team! Saw your 5.0★ reviews in Leeds, UK and noticed a quick mobile conversion gap on bolser.co.uk. I put together a free modernized website preview for Bolser Digital Agency — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/bolser-digital-agency-446.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-13 18:56:40",
+      "updated_at": "2026-12-13 18:58:30",
+      "screenshot_desktop": "/screenshots/lead_446_bolser_digital_agency_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_446_bolser_digital_agency_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/bolseragency/",
+      "facebook_url": "",
+      "contact_form_url": "https://bolser.co.uk/contact",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bolser-digital-agency-446.html",
+      "draft_dm_msg": "Hey Bolser Digital Agency! Saw your 5.0★ reviews in Leeds, UK and whipped up a free modern mobile redesign preview for bolser.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/bolser-digital-agency-446.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 409,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Marketing agency",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Digital Agency Leeds | Bolser"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bolser-digital-agency-446.html",
+        "instagram_url": "https://www.instagram.com/bolseragency/",
+        "facebook_url": "",
+        "contact_form_url": "https://bolser.co.uk/contact",
+        "screenshot_url": "/screenshots/lead_446_bolser_digital_agency_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_446_bolser_digital_agency_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_446_bolser_digital_agency_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://bolser.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Marketing agency, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Marketing agency",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 444,
+      "business_name": "Enjoy Digital",
+      "category": "Marketing agency",
+      "location": "Leeds, UK",
+      "phone": "+44 113 389 9770",
+      "email": "hello@enjoy-digital.co.uk",
+      "website": "https://www.enjoy-digital.co.uk/?utm_source=google&utm_medium=gmb",
+      "place_url": "https://www.google.com/maps/place/Enjoy+Digital/data=!4m7!3m6!1s0x48795c1852dca10d:0x60aeae2e0bb39ef3!8m2!3d53.7951539!4d-1.5380945!16s%2Fg%2F1tdmv3zm!19sChIJDaHcUhhceUgR856zCy6urmA",
+      "address": "23 The Calls, Leeds LS2 7EH, United Kingdom",
+      "rating": 4.9,
+      "reviews_count": 31,
+      "reviews_snippet": "We've enjoyed working with the Enjoy team. They have helped us turn our integrated digital marketing strategy from a documented plan into live campaigns, which we're already seeing encouraging signs from. While there is still plenty to do,",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 1474, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Marketing agency\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Digital Marketing Agency Leeds | Enjoy Digital\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/enjoy-digital-444.html\", \"instagram_url\": \"https://www.instagram.com/enjoy_digital/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://www.enjoy-digital.co.uk/contact/\", \"screenshot_url\": \"/screenshots/lead_444_enjoy_digital_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_444_enjoy_digital_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_444_enjoy_digital_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.enjoy-digital.co.uk/?utm_source=google&utm_medium=gmb) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Marketing agency, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Marketing agency\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Enjoy Digital",
+      "draft_email_body": "Hi Enjoy Digital team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Leeds, UK, so I checked out enjoy-digital.co.uk on my phone and noticed no direct commission-free online ordering or instant booking workflow found for marketing agency.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Enjoy Digital:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/enjoy-digital-444.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Enjoy Digital team! Saw your 4.9★ reviews in Leeds, UK and noticed a quick mobile conversion gap on enjoy-digital.co.uk. I put together a free modernized website preview for Enjoy Digital — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/enjoy-digital-444.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-13 18:56:40",
+      "updated_at": "2026-12-13 18:57:28",
+      "screenshot_desktop": "/screenshots/lead_444_enjoy_digital_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_444_enjoy_digital_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/enjoy_digital/",
+      "facebook_url": "",
+      "contact_form_url": "https://www.enjoy-digital.co.uk/contact/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/enjoy-digital-444.html",
+      "draft_dm_msg": "Hey Enjoy Digital! Saw your 4.9★ reviews in Leeds, UK and whipped up a free modern mobile redesign preview for enjoy-digital.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/enjoy-digital-444.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 1474,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Marketing agency",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Digital Marketing Agency Leeds | Enjoy Digital"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/enjoy-digital-444.html",
+        "instagram_url": "https://www.instagram.com/enjoy_digital/",
+        "facebook_url": "",
+        "contact_form_url": "https://www.enjoy-digital.co.uk/contact/",
+        "screenshot_url": "/screenshots/lead_444_enjoy_digital_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_444_enjoy_digital_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_444_enjoy_digital_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.enjoy-digital.co.uk/?utm_source=google&utm_medium=gmb) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Marketing agency, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Marketing agency",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -12938,6 +13632,234 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 453,
+      "business_name": "Everything Digital Ltd",
+      "category": "Marketing agency",
+      "location": "Leeds, UK",
+      "phone": "+44 7745 528158",
+      "email": "sales@everything-digital.co.uk",
+      "website": "https://everything-digital.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Everything+Digital+Ltd/data=!4m7!3m6!1s0x48795de7fbde2a7f:0xc89e310a9a95d7cd!8m2!3d53.8028462!4d-1.5300717!16s%2Fg%2F11h4rf3_4y!19sChIJfyre--ddeUgRzdeVmgoxnsg",
+      "address": "Everything Digital, 93-99 Mabgate, Leeds LS9 7DR, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 16,
+      "reviews_snippet": "We’ve been working with Everything Digital for around 18 months on Google Ads and Meta, and they’ve consistently delivered strong results. We’ve seen clear improvements in ROI, average order value, site traffic, and a consistently high …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 506, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Everything Digital | eCommerce Digital Marketing Done Right\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/everything-digital-ltd-453.html\", \"instagram_url\": \"https://www.instagram.com/EverythingDigitalOfficial/\", \"facebook_url\": \"https://www.facebook.com/EverythingDigitalOfficial\", \"contact_form_url\": \"https://everything-digital.co.uk/contact.html\", \"screenshot_url\": \"/screenshots/lead_453_everything_digital_ltd_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_453_everything_digital_ltd_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_453_everything_digital_ltd_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://everything-digital.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Everything Digital Ltd",
+      "draft_email_body": "Hi Everything Digital Ltd team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Leeds, UK, so I checked out everything-digital.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Everything Digital Ltd:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/everything-digital-ltd-453.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Everything Digital Ltd team! Saw your 4.7★ reviews in Leeds, UK and noticed a quick mobile conversion gap on everything-digital.co.uk. I put together a free modernized website preview for Everything Digital Ltd — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/everything-digital-ltd-453.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-13 18:56:40",
+      "updated_at": "2026-12-13 19:02:38",
+      "screenshot_desktop": "/screenshots/lead_453_everything_digital_ltd_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_453_everything_digital_ltd_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/EverythingDigitalOfficial/",
+      "facebook_url": "https://www.facebook.com/EverythingDigitalOfficial",
+      "contact_form_url": "https://everything-digital.co.uk/contact.html",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/everything-digital-ltd-453.html",
+      "draft_dm_msg": "Hey Everything Digital Ltd! Saw your 4.7★ reviews in Leeds, UK and whipped up a free modern mobile redesign preview for everything-digital.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/everything-digital-ltd-453.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 506,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Everything Digital | eCommerce Digital Marketing Done Right"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/everything-digital-ltd-453.html",
+        "instagram_url": "https://www.instagram.com/EverythingDigitalOfficial/",
+        "facebook_url": "https://www.facebook.com/EverythingDigitalOfficial",
+        "contact_form_url": "https://everything-digital.co.uk/contact.html",
+        "screenshot_url": "/screenshots/lead_453_everything_digital_ltd_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_453_everything_digital_ltd_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_453_everything_digital_ltd_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://everything-digital.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 450,
+      "business_name": "Another Concept Digital Agency",
+      "category": "Marketing agency",
+      "location": "Leeds, UK",
+      "phone": "",
+      "email": "hello@anotherconcept.co.uk",
+      "website": "https://anotherconcept.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Another+Concept+Digital+Agency/data=!4m7!3m6!1s0xf200d54ebd18665:0x752456a6d23ae1f8!8m2!3d53.794926!4d-1.5405221!16s%2Fg%2F11v5qf52nh!19sChIJZYbR61QNIA8R-OE60qZWJHU",
+      "address": "calls wharf, 2 The Calls, Leeds LS2 7JU, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 21,
+      "reviews_snippet": "Alex and the team are a pleasure to work with : expert; proactive and commercially-oriented.Their advice is always practical, data-driven and tightly aligned with business objectives. They offer a great mix of strategic direction and …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 114, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Another Concept: Digital Marketing Agency based in Leeds\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/another-concept-digital-agency-450.html\", \"instagram_url\": \"https://www.instagram.com/anotherconcept_digital/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://anotherconcept.co.uk/get-in-touch\", \"screenshot_url\": \"/screenshots/lead_450_another_concept_digital_agency_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_450_another_concept_digital_agency_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_450_another_concept_digital_agency_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://anotherconcept.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Another Concept Digital Agency",
+      "draft_email_body": "Hi Another Concept Digital Agency team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Leeds, UK, so I checked out anotherconcept.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Another Concept Digital Agency:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/another-concept-digital-agency-450.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Another Concept Digital Agency team! Saw your 5.0★ reviews in Leeds, UK and noticed a quick mobile conversion gap on anotherconcept.co.uk. I put together a free modernized website preview for Another Concept Digital Agency — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/another-concept-digital-agency-450.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-13 18:56:40",
+      "updated_at": "2026-12-13 19:00:47",
+      "screenshot_desktop": "/screenshots/lead_450_another_concept_digital_agency_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_450_another_concept_digital_agency_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/anotherconcept_digital/",
+      "facebook_url": "",
+      "contact_form_url": "https://anotherconcept.co.uk/get-in-touch",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/another-concept-digital-agency-450.html",
+      "draft_dm_msg": "Hey Another Concept Digital Agency! Saw your 5.0★ reviews in Leeds, UK and whipped up a free modern mobile redesign preview for anotherconcept.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/another-concept-digital-agency-450.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 114,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Another Concept: Digital Marketing Agency based in Leeds"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/another-concept-digital-agency-450.html",
+        "instagram_url": "https://www.instagram.com/anotherconcept_digital/",
+        "facebook_url": "",
+        "contact_form_url": "https://anotherconcept.co.uk/get-in-touch",
+        "screenshot_url": "/screenshots/lead_450_another_concept_digital_agency_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_450_another_concept_digital_agency_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_450_another_concept_digital_agency_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://anotherconcept.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 449,
+      "business_name": "Bobble Digital",
+      "category": "Marketing agency",
+      "location": "Leeds, UK",
+      "phone": "+44 113 468 3902",
+      "email": "media@bobbledigital.com",
+      "website": "https://www.bobbledigital.com/",
+      "place_url": "https://www.google.com/maps/place/Bobble+Digital/data=!4m7!3m6!1s0x48795c11f274915d:0xb1bedfd2731730c1!8m2!3d53.7904853!4d-1.5315667!16s%2Fg%2F11g8ctw64v!19sChIJXZF08hFceUgRwTAXc9LfvrE",
+      "address": "Ste 1.07, Department, 4 The Blvd, Leeds LS10 1PZ, United Kingdom",
+      "rating": 4.9,
+      "reviews_count": 37,
+      "reviews_snippet": "We’re extremely satisfied with Bobble Digital’s SEO services, having seen a 60% increase in organic traffic in a matter of months. Tyesha in particular has gone above and beyond to support our team. Bobble have become a trusted partner of B",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 145, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Digital Marketing Leeds | PPC & SEO Leeds | Bobble Digital\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/bobble-digital-449.html\", \"instagram_url\": \"https://www.instagram.com/bobble_digital/\", \"facebook_url\": \"https://www.facebook.com/bobbledigital\", \"contact_form_url\": \"https://bobbledigital.com/contact-us\", \"screenshot_url\": \"/screenshots/lead_449_bobble_digital_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_449_bobble_digital_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_449_bobble_digital_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.bobbledigital.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Bobble Digital",
+      "draft_email_body": "Hi Bobble Digital team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Leeds, UK, so I checked out bobbledigital.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Bobble Digital:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/bobble-digital-449.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Bobble Digital team! Saw your 4.9★ reviews in Leeds, UK and noticed a quick mobile conversion gap on bobbledigital.com. I put together a free modernized website preview for Bobble Digital — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/bobble-digital-449.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-13 18:56:40",
+      "updated_at": "2026-12-13 19:00:22",
+      "screenshot_desktop": "/screenshots/lead_449_bobble_digital_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_449_bobble_digital_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/bobble_digital/",
+      "facebook_url": "https://www.facebook.com/bobbledigital",
+      "contact_form_url": "https://bobbledigital.com/contact-us",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bobble-digital-449.html",
+      "draft_dm_msg": "Hey Bobble Digital! Saw your 4.9★ reviews in Leeds, UK and whipped up a free modern mobile redesign preview for bobbledigital.com: 👉 https://ebadali007.github.io/lead-hunter/demos/bobble-digital-449.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 145,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Digital Marketing Leeds | PPC & SEO Leeds | Bobble Digital"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bobble-digital-449.html",
+        "instagram_url": "https://www.instagram.com/bobble_digital/",
+        "facebook_url": "https://www.facebook.com/bobbledigital",
+        "contact_form_url": "https://bobbledigital.com/contact-us",
+        "screenshot_url": "/screenshots/lead_449_bobble_digital_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_449_bobble_digital_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_449_bobble_digital_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.bobbledigital.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -30836,6 +31758,678 @@
   ],
   "logs": [
     {
+      "id": 3797,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Digital Agencies & Media Studios' in 'Leeds, UK'. Dispatched 0 outreach messages. Daily emails: 0/60.",
+      "created_at": "2026-12-13 19:03:12"
+    },
+    {
+      "id": 3796,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-13 19:03:12"
+    },
+    {
+      "id": 3795,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for contact@showandtell.agency: Connection unexpectedly closed",
+      "created_at": "2026-12-13 19:03:11"
+    },
+    {
+      "id": 3794,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Show + Tell | Branding & Digital Agency' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/show-tell-branding-digital-agency-454.html",
+      "created_at": "2026-12-13 19:03:11"
+    },
+    {
+      "id": 3793,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Show + Tell | Branding & Digital Agency' -> Desktop: screenshots/lead_454_show_tell_branding_digital_agency_desktop.png | Mobile: screenshots/lead_454_show_tell_branding_digital_agency_mobile.png",
+      "created_at": "2026-12-13 19:03:10"
+    },
+    {
+      "id": 3792,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Show + Tell | Branding & Digital Agency' (https://showandtell.agency/) & capturing screenshots...",
+      "created_at": "2026-12-13 19:03:03"
+    },
+    {
+      "id": 3791,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for sales@everything-digital.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-13 19:02:38"
+    },
+    {
+      "id": 3790,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Everything Digital Ltd' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/everything-digital-ltd-453.html",
+      "created_at": "2026-12-13 19:02:38"
+    },
+    {
+      "id": 3789,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Everything Digital Ltd' -> Desktop: screenshots/lead_453_everything_digital_ltd_desktop.png | Mobile: screenshots/lead_453_everything_digital_ltd_mobile.png",
+      "created_at": "2026-12-13 19:02:35"
+    },
+    {
+      "id": 3788,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Everything Digital Ltd' (https://everything-digital.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-13 19:02:27"
+    },
+    {
+      "id": 3787,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for emily@e-marketingagency.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-13 19:02:05"
+    },
+    {
+      "id": 3786,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'E-Marketing Agency' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/e-marketing-agency-452.html",
+      "created_at": "2026-12-13 19:02:05"
+    },
+    {
+      "id": 3785,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'E-Marketing Agency' -> Desktop: screenshots/lead_452_e_marketing_agency_desktop.png | Mobile: screenshots/lead_452_e_marketing_agency_mobile.png",
+      "created_at": "2026-12-13 19:02:04"
+    },
+    {
+      "id": 3784,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'E-Marketing Agency' (https://www.e-marketingagency.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-13 19:01:58"
+    },
+    {
+      "id": 3783,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for hello@21degreesdigital.com: Connection unexpectedly closed",
+      "created_at": "2026-12-13 19:01:43"
+    },
+    {
+      "id": 3782,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for '21 Degrees Digital' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/21-degrees-digital-451.html",
+      "created_at": "2026-12-13 19:01:42"
+    },
+    {
+      "id": 3781,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for '21 Degrees Digital' -> Desktop: screenshots/lead_451_21_degrees_digital_desktop.png | Mobile: screenshots/lead_451_21_degrees_digital_mobile.png",
+      "created_at": "2026-12-13 19:01:39"
+    },
+    {
+      "id": 3780,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing '21 Degrees Digital' (https://www.21degreesdigital.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing) & capturing screenshots...",
+      "created_at": "2026-12-13 19:01:22"
+    },
+    {
+      "id": 3779,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for hello@anotherconcept.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-13 19:00:48"
+    },
+    {
+      "id": 3778,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Another Concept Digital Agency' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/another-concept-digital-agency-450.html",
+      "created_at": "2026-12-13 19:00:47"
+    },
+    {
+      "id": 3777,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Another Concept Digital Agency' -> Desktop: screenshots/lead_450_another_concept_digital_agency_desktop.png | Mobile: screenshots/lead_450_another_concept_digital_agency_mobile.png",
+      "created_at": "2026-12-13 19:00:46"
+    },
+    {
+      "id": 3776,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Another Concept Digital Agency' (https://anotherconcept.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-13 19:00:41"
+    },
+    {
+      "id": 3775,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for media@bobbledigital.com: Connection unexpectedly closed",
+      "created_at": "2026-12-13 19:00:22"
+    },
+    {
+      "id": 3774,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Bobble Digital' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/bobble-digital-449.html",
+      "created_at": "2026-12-13 19:00:22"
+    },
+    {
+      "id": 3773,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Bobble Digital' -> Desktop: screenshots/lead_449_bobble_digital_desktop.png | Mobile: screenshots/lead_449_bobble_digital_mobile.png",
+      "created_at": "2026-12-13 19:00:21"
+    },
+    {
+      "id": 3772,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Bobble Digital' (https://www.bobbledigital.com/) & capturing screenshots...",
+      "created_at": "2026-12-13 19:00:15"
+    },
+    {
+      "id": 3771,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@smlsolutions.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-13 19:00:00"
+    },
+    {
+      "id": 3770,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'SML Solutions LTD | Multi-Award Winning Digital Agency' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/sml-solutions-ltd-multi-award-winning-digital-448.html",
+      "created_at": "2026-12-13 19:00:00"
+    },
+    {
+      "id": 3769,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'SML Solutions LTD | Multi-Award Winning Digital Agency' -> Desktop: screenshots/lead_448_sml_solutions_ltd_multi_award_winning_digital_agency_desktop.png | Mobile: screenshots/lead_448_sml_solutions_ltd_multi_award_winning_digital_agency_mobile.png",
+      "created_at": "2026-12-13 18:59:40"
+    },
+    {
+      "id": 3768,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'SML Solutions LTD | Multi-Award Winning Digital Agency' (https://www.smlsolutions.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-13 18:59:16"
+    },
+    {
+      "id": 3767,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for hello@swypecreative.com: Connection unexpectedly closed",
+      "created_at": "2026-12-13 18:58:59"
+    },
+    {
+      "id": 3766,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Swype® Creative Digital Agency' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/swype-creative-digital-agency-447.html",
+      "created_at": "2026-12-13 18:58:59"
+    },
+    {
+      "id": 3765,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Swype® Creative Digital Agency' -> Desktop: screenshots/lead_447_swype_creative_digital_agency_desktop.png | Mobile: screenshots/lead_447_swype_creative_digital_agency_mobile.png",
+      "created_at": "2026-12-13 18:58:58"
+    },
+    {
+      "id": 3764,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Swype® Creative Digital Agency' (https://www.swypecreative.com/) & capturing screenshots...",
+      "created_at": "2026-12-13 18:58:52"
+    },
+    {
+      "id": 3763,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for dominic@bolser.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-13 18:58:31"
+    },
+    {
+      "id": 3762,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Bolser Digital Agency' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/bolser-digital-agency-446.html",
+      "created_at": "2026-12-13 18:58:30"
+    },
+    {
+      "id": 3761,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Bolser Digital Agency' -> Desktop: screenshots/lead_446_bolser_digital_agency_desktop.png | Mobile: screenshots/lead_446_bolser_digital_agency_mobile.png",
+      "created_at": "2026-12-13 18:58:30"
+    },
+    {
+      "id": 3760,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Bolser Digital Agency' (https://bolser.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-13 18:58:24"
+    },
+    {
+      "id": 3759,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@trio-media.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-13 18:57:59"
+    },
+    {
+      "id": 3758,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Trio Media' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/trio-media-445.html",
+      "created_at": "2026-12-13 18:57:58"
+    },
+    {
+      "id": 3757,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Trio Media' -> Desktop: screenshots/lead_445_trio_media_desktop.png | Mobile: screenshots/lead_445_trio_media_mobile.png",
+      "created_at": "2026-12-13 18:57:54"
+    },
+    {
+      "id": 3756,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Trio Media' (https://trio-media.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-13 18:57:47"
+    },
+    {
+      "id": 3755,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for hello@enjoy-digital.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-13 18:57:28"
+    },
+    {
+      "id": 3754,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Enjoy Digital' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/enjoy-digital-444.html",
+      "created_at": "2026-12-13 18:57:28"
+    },
+    {
+      "id": 3753,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Enjoy Digital' -> Desktop: screenshots/lead_444_enjoy_digital_desktop.png | Mobile: screenshots/lead_444_enjoy_digital_mobile.png",
+      "created_at": "2026-12-13 18:57:26"
+    },
+    {
+      "id": 3752,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Enjoy Digital' (https://www.enjoy-digital.co.uk/?utm_source=google&utm_medium=gmb) & capturing screenshots...",
+      "created_at": "2026-12-13 18:57:17"
+    },
+    {
+      "id": 3751,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for hello@creode.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-13 18:56:50"
+    },
+    {
+      "id": 3750,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Creode' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/creode-443.html",
+      "created_at": "2026-12-13 18:56:50"
+    },
+    {
+      "id": 3749,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Creode' -> Desktop: screenshots/lead_443_creode_desktop.png | Mobile: screenshots/lead_443_creode_mobile.png",
+      "created_at": "2026-12-13 18:56:48"
+    },
+    {
+      "id": 3748,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Creode' (https://creode.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-13 18:56:40"
+    },
+    {
+      "id": 3747,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Digital Agencies & Media Studios' in 'Leeds, UK': Saved 12 new unique leads to database.",
+      "created_at": "2026-12-13 18:56:40"
+    },
+    {
+      "id": 3746,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 3 without IG).",
+      "created_at": "2026-12-13 18:56:40"
+    },
+    {
+      "id": 3745,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Daniel Latto Digital Marketing Agency' — no real client Instagram ID found.",
+      "created_at": "2026-12-13 18:56:40"
+    },
+    {
+      "id": 3744,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Spike®' — no real client Instagram ID found.",
+      "created_at": "2026-12-13 18:56:37"
+    },
+    {
+      "id": 3743,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'SOS Marketing' — no real client Instagram ID found.",
+      "created_at": "2026-12-13 18:56:35"
+    },
+    {
+      "id": 3742,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 30 new real businesses.",
+      "created_at": "2026-12-13 18:56:33"
+    },
+    {
+      "id": 3741,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #30: Flaunt Digital | Marketing agency | Phone: +44 113 460 1232 | Address: Marshalls Mill, Holbeck, Leeds LS11 9YJ, United Kingdom | Rating: 5.0 (4 reviews) | Website: https://flauntdigital.com/",
+      "created_at": "2026-12-13 18:56:33"
+    },
+    {
+      "id": 3740,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #29: One Nine Nine | Marketing agency | Phone: +44 113 844 4111 | Address: The Leeming Building, Vicar Ln, Leeds LS2 7JF, United Kingdom | Rating: 5.0 (14 reviews) | Website: https://www.oneninenine.agency/",
+      "created_at": "2026-12-13 18:56:23"
+    },
+    {
+      "id": 3739,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #28: Rejuvenate Digital | Marketing agency | Phone: +44 113 275 9580 | Address: The Waterscape, 42 Leeds and Bradford Rd, Kirkstall, Leeds LS5 3EG, United Kingdom | Rating: 4.7 (12 reviews) | Website: http://www.rejuvenate.digital/",
+      "created_at": "2026-12-13 18:56:16"
+    },
+    {
+      "id": 3738,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #27: Zeal | Marketing agency | Phone: +44 113 887 3070 | Address: 26 York Pl, Leeds LS1 2EY, United Kingdom | Rating: 4.7 (26 reviews) | Website: https://wehavezeal.com/",
+      "created_at": "2026-12-13 18:56:08"
+    },
+    {
+      "id": 3737,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #26: CD Digital Marketing | Marketing agency | Phone: +44 7934 970965 | Address: Woodlands House, Off Station Rd, Horsforth, Leeds LS18 5NL, United Kingdom | Rating: 5.0 (20 reviews) | Website: http://cddigitalmarketing.co.uk/",
+      "created_at": "2026-12-13 18:54:50"
+    },
+    {
+      "id": 3736,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #25: Ascensor | Marketing agency | Phone: +44 113 831 4400 | Address: Ascensor Digital Agency, Block 1, City West Office Park, The Blvd, Leeds LS12 6FB, United Kingdom | Rating: 5.0 (29 reviews) | Website: http://www.ascensor.com/",
+      "created_at": "2026-12-13 18:54:43"
+    },
+    {
+      "id": 3735,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Agency Forty | Marketing agency | Phone: +44 845 519 8540 | Address: Platform, New Station St, Leeds LS1 4JB, United Kingdom | Rating: 5.0 (11 reviews) | Website: http://www.agencyforty.com/",
+      "created_at": "2026-12-13 18:54:38"
+    },
+    {
+      "id": 3734,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: ilk Agency | Marketing agency | Phone: +44 113 242 9174 | Address: 3 The Blvd, Leeds LS10 1PZ, United Kingdom | Rating: 4.8 (13 reviews) | Website: https://ilk.agency/?utm_source=google&utm_medium=organic&utm_term=gbp-listing",
+      "created_at": "2026-12-13 18:54:30"
+    },
+    {
+      "id": 3733,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: The Wonder Agency | Marketing agency | Phone: +44 113 467 3666 | Address: Studio 27, 46 The Calls, Leeds LS2 7EY, United Kingdom | Rating: 5.0 (8 reviews) | Website: https://wonderagency.co.uk/",
+      "created_at": "2026-12-13 18:54:22"
+    },
+    {
+      "id": 3732,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: Bee Social Marketing | Internet marketing service | Phone: +44 333 344 4424 | Address: 3rd Floor, Cubo, 6 Wellington Pl, Leeds LS1 4AP, United Kingdom | Rating: 4.9 (35 reviews) | Website: http://beesocialmarketing.co.uk/",
+      "created_at": "2026-12-13 18:54:14"
+    },
+    {
+      "id": 3731,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: Engage | Marketing agency | Phone: +44 113 457 4090 | Address: Munro House, Duke St, Leeds LS9 8AG, United Kingdom | Rating: 5.0 (39 reviews) | Website: http://engage.agency/?utm_source=google&utm_medium=organic&utm_campaign=local_seo&utm_content=gbp",
+      "created_at": "2026-12-13 18:54:07"
+    },
+    {
+      "id": 3730,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Fleek Marketing | Marketing agency | Phone: +44 113 493 1819 | Address: 5, Carrwood Park, Selby Rd, Leeds LS15 4LG, United Kingdom | Rating: 4.9 (114 reviews) | Website: https://fleek.marketing/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "created_at": "2026-12-13 18:53:59"
+    },
+    {
+      "id": 3729,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: Our Agency | Marketing agency | Phone: +44 113 519 8884 | Address: White Rose Park, Millshaw Park Ln, Leeds LS11 0NE, United Kingdom | Rating: 5.0 (26 reviews) | Website: https://www.our-agency.co.uk/",
+      "created_at": "2026-12-13 18:53:52"
+    },
+    {
+      "id": 3728,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Rise Digital Marketing | Marketing agency | Phone: +44 113 292 6920 | Address: Suite 9, Madison Offices, Nursery Ln, Leeds LS17 7HW, United Kingdom | Rating: 4.8 (22 reviews) | Website: https://www.risedigitalmarketing.co.uk/",
+      "created_at": "2026-12-13 18:53:19"
+    },
+    {
+      "id": 3727,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Leeds Digital® | Marketing agency | Phone: +44 7833 622944 | Address: 125 Albion St, Leeds LS2 8ES, United Kingdom | Rating: 4.4 (7 reviews) | Website: https://www.leedsdigital.com/?utm_source=googlelocal&utm_medium=listing&utm_campaign=googleplaceslisting",
+      "created_at": "2026-12-13 18:53:11"
+    },
+    {
+      "id": 3726,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Show + Tell | Branding & Digital Agency | Website designer | Phone: +44 113 487 6655 | Address: 3rd Floor, 6 Wellington Pl, Leeds LS1 4AP, United Kingdom | Rating: 4.9 (48 reviews) | Website: https://showandtell.agency/",
+      "created_at": "2026-12-13 18:53:04"
+    },
+    {
+      "id": 3725,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Daniel Latto Digital Marketing Agency | Marketing agency | Phone: +44 7888 860132 | Address: Ste 59, 33 Great George St, Leeds LS1 3AJ, United Kingdom | Rating: 4.9 (45 reviews) | Website: https://daniellatto.co.uk/digital-marketing-agency-leeds/",
+      "created_at": "2026-12-13 18:52:58"
+    },
+    {
+      "id": 3724,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Spike® | Marketing agency | Phone: +44 113 278 0689 | Address: Marshall St, Holbeck, Leeds LS11 9YP, United Kingdom | Rating: 4.9 (19 reviews) | Website: https://spike.digital/?utm_source=google&utm_medium=gmb&utm_campaign=gmbleeds",
+      "created_at": "2026-12-13 18:52:48"
+    },
+    {
+      "id": 3723,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Everything Digital Ltd | Marketing agency | Phone: +44 7745 528158 | Address: Everything Digital, 93-99 Mabgate, Leeds LS9 7DR, United Kingdom | Rating: 4.7 (16 reviews) | Website: https://everything-digital.co.uk/",
+      "created_at": "2026-12-13 18:52:41"
+    },
+    {
+      "id": 3722,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: E-Marketing Agency | Marketing agency | Phone: +44 7811 983866 | Address: Unit 5B, Morwick Hall, York Rd, Leeds LS15 4TA, United Kingdom | Rating: 5.0 (58 reviews) | Website: https://www.e-marketingagency.co.uk/",
+      "created_at": "2026-12-13 18:52:33"
+    },
+    {
+      "id": 3721,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: 21 Degrees Digital | Marketing agency | Phone: +44 113 531 5081 | Address: Biz Hub, One City West, Holbeck, Leeds LS12 6NJ, United Kingdom | Rating: 4.7 (30 reviews) | Website: https://www.21degreesdigital.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing",
+      "created_at": "2026-12-13 18:52:28"
+    },
+    {
+      "id": 3720,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Another Concept Digital Agency | Marketing agency | Phone: N/A | Address: calls wharf, 2 The Calls, Leeds LS2 7JU, United Kingdom | Rating: 5.0 (21 reviews) | Website: https://anotherconcept.co.uk/",
+      "created_at": "2026-12-13 18:52:19"
+    },
+    {
+      "id": 3719,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Bobble Digital | Marketing agency | Phone: +44 113 468 3902 | Address: Ste 1.07, Department, 4 The Blvd, Leeds LS10 1PZ, United Kingdom | Rating: 4.9 (37 reviews) | Website: https://www.bobbledigital.com/",
+      "created_at": "2026-12-13 18:52:11"
+    },
+    {
+      "id": 3718,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: SOS Marketing | Marketing agency | Phone: +44 113 294 8871 | Address: The Leeming Building, Ludgate Hill, Leeds LS2 7HZ, United Kingdom | Rating: 5.0 (43 reviews) | Website: http://www.sosmarketing.uk/",
+      "created_at": "2026-12-13 18:52:04"
+    },
+    {
+      "id": 3717,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: SML Solutions LTD | Multi-Award Winning Digital Agency | Website designer | Phone: +44 113 821 4545 | Address: Crown House, 94 Armley Rd, Armley, Leeds LS12 2EJ, United Kingdom | Rating: 5.0 (104 reviews) | Website: https://www.smlsolutions.co.uk/",
+      "created_at": "2026-12-13 18:51:55"
+    },
+    {
+      "id": 3716,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Swype® Creative Digital Agency | Marketing agency | Phone: +44 113 873 0623 | Address: 7 Park Row, Leeds LS1 5HD, United Kingdom | Rating: 5.0 (34 reviews) | Website: https://www.swypecreative.com/",
+      "created_at": "2026-12-13 18:51:30"
+    },
+    {
+      "id": 3715,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Bolser Digital Agency | Marketing agency | Phone: +44 113 250 3335 | Address: Ground Floor, MARSHALL COURT, Marshall St, Holbeck, Leeds LS11 9YP, United Kingdom | Rating: 5.0 (30 reviews) | Website: https://bolser.co.uk/",
+      "created_at": "2026-12-13 18:51:23"
+    },
+    {
+      "id": 3714,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Trio Media | Marketing agency | Phone: +44 113 733 2020 | Address: Regents Court, Harrogate Rd, Chapel Allerton, Leeds LS7 3PD, United Kingdom | Rating: 4.9 (43 reviews) | Website: https://trio-media.co.uk/",
+      "created_at": "2026-12-13 18:51:17"
+    },
+    {
+      "id": 3713,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Enjoy Digital | Marketing agency | Phone: +44 113 389 9770 | Address: 23 The Calls, Leeds LS2 7EH, United Kingdom | Rating: 4.9 (31 reviews) | Website: https://www.enjoy-digital.co.uk/?utm_source=google&utm_medium=gmb",
+      "created_at": "2026-12-13 18:51:07"
+    },
+    {
+      "id": 3712,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Creode | Marketing agency | Phone: +44 113 834 3635 | Address: Creode Ltd, 12 S Parade, Leeds LS1 5QS, United Kingdom | Rating: 4.7 (7 reviews) | Website: https://creode.co.uk/",
+      "created_at": "2026-12-13 18:50:59"
+    },
+    {
+      "id": 3711,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 90 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-13 18:50:52"
+    },
+    {
+      "id": 3710,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Digital Agencies & Media Studios in Leeds, UK' (target 30 new leads)",
+      "created_at": "2026-12-13 18:49:30"
+    },
+    {
+      "id": 3709,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #35: 'Digital Agencies & Media Studios' in 'Leeds, UK' (Batch Goal: 12 leads).",
+      "created_at": "2026-12-13 18:49:30"
+    },
+    {
+      "id": 3708,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@alorestaurant.com: Connection unexpectedly closed",
+      "created_at": "2026-12-13 18:49:30"
+    },
+    {
+      "id": 3707,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@kosttoronto.com: Connection unexpectedly closed",
+      "created_at": "2026-12-13 18:49:30"
+    },
+    {
+      "id": 3706,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@byblosdowntown.com: Connection unexpectedly closed",
+      "created_at": "2026-12-13 18:49:30"
+    },
+    {
+      "id": 3705,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-13 18:49:29"
+    },
+    {
+      "id": 3704,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
+      "created_at": "2026-12-13 18:49:29"
+    },
+    {
+      "id": 3703,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-13 16:58:58"
+    },
+    {
+      "id": 3702,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-13 02:32:43"
+    },
+    {
       "id": 3701,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -30862,688 +32456,16 @@
       "module": "AUDITOR",
       "message": "Audit + Live Demo complete for 'All Bay Marine Services' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/all-bay-marine-services-442.html",
       "created_at": "2026-12-12 23:58:48"
-    },
-    {
-      "id": 3697,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'All Bay Marine Services' -> Desktop: screenshots/lead_442_all_bay_marine_services_desktop.png | Mobile: screenshots/lead_442_all_bay_marine_services_mobile.png",
-      "created_at": "2026-12-12 23:58:46"
-    },
-    {
-      "id": 3696,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'All Bay Marine Services' (https://allbaymarineservice.com/) & capturing screenshots...",
-      "created_at": "2026-12-12 23:58:37"
-    },
-    {
-      "id": 3695,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for bookings@sandiegobaycruises.com: Connection unexpectedly closed",
-      "created_at": "2026-12-12 23:58:19"
-    },
-    {
-      "id": 3694,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Bella Luna Yacht' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/bella-luna-yacht-441.html",
-      "created_at": "2026-12-12 23:58:19"
-    },
-    {
-      "id": 3693,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Bella Luna Yacht' -> Desktop: screenshots/lead_441_bella_luna_yacht_desktop.png | Mobile: screenshots/lead_441_bella_luna_yacht_mobile.png",
-      "created_at": "2026-12-12 23:58:19"
-    },
-    {
-      "id": 3692,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Bella Luna Yacht' (https://www.bellalunayacht.com/) & capturing screenshots...",
-      "created_at": "2026-12-12 23:58:13"
-    },
-    {
-      "id": 3691,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@seaforthboatrental.com: Connection unexpectedly closed",
-      "created_at": "2026-12-12 23:57:53"
-    },
-    {
-      "id": 3690,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Seaforth Boat Rentals & Yacht Charters - Mission Bay' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/seaforth-boat-rentals-yacht-charters-mission--440.html",
-      "created_at": "2026-12-12 23:57:53"
-    },
-    {
-      "id": 3689,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Seaforth Boat Rentals & Yacht Charters - Mission Bay' -> Desktop: screenshots/lead_440_seaforth_boat_rentals_yacht_charters_mission_bay_desktop.png | Mobile: screenshots/lead_440_seaforth_boat_rentals_yacht_charters_mission_bay_mobile.png",
-      "created_at": "2026-12-12 23:57:51"
-    },
-    {
-      "id": 3688,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Seaforth Boat Rentals & Yacht Charters - Mission Bay' (http://www.seaforthboatrental.com/) & capturing screenshots...",
-      "created_at": "2026-12-12 23:57:46"
-    },
-    {
-      "id": 3687,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for andrew@sd-gyro.com: Connection unexpectedly closed",
-      "created_at": "2026-12-12 23:57:22"
-    },
-    {
-      "id": 3686,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Yacht Stability Service' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/yacht-stability-service-439.html",
-      "created_at": "2026-12-12 23:57:21"
-    },
-    {
-      "id": 3685,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Yacht Stability Service' -> Desktop: screenshots/lead_439_yacht_stability_service_desktop.png | Mobile: screenshots/lead_439_yacht_stability_service_mobile.png",
-      "created_at": "2026-12-12 23:57:20"
-    },
-    {
-      "id": 3684,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Yacht Stability Service' (https://www.yachtstabilityservice.com/) & capturing screenshots...",
-      "created_at": "2026-12-12 23:57:14"
-    },
-    {
-      "id": 3683,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/12] Contacted 'Safe Harbor Shelter Island' via WhatsApp/Phone at (619) 222-0481",
-      "created_at": "2026-12-12 23:56:49"
-    },
-    {
-      "id": 3682,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (619) 222-0481 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-12 23:56:49"
-    },
-    {
-      "id": 3681,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Safe Harbor Shelter Island' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/safe-harbor-shelter-island-438.html",
-      "created_at": "2026-12-12 23:56:49"
-    },
-    {
-      "id": 3680,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Safe Harbor Shelter Island' -> Desktop: screenshots/lead_438_safe_harbor_shelter_island_desktop.png | Mobile: screenshots/lead_438_safe_harbor_shelter_island_mobile.png",
-      "created_at": "2026-12-12 23:56:48"
-    },
-    {
-      "id": 3679,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Safe Harbor Shelter Island' (https://safeharbor.com/locations/safe-harbor-shelter-island/) & capturing screenshots...",
-      "created_at": "2026-12-12 23:56:41"
-    },
-    {
-      "id": 3678,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for team@legacycruisessd.com: Connection unexpectedly closed",
-      "created_at": "2026-12-12 23:56:07"
-    },
-    {
-      "id": 3677,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Legacy Cruises and Events' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/legacy-cruises-and-events-437.html",
-      "created_at": "2026-12-12 23:56:07"
-    },
-    {
-      "id": 3676,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Legacy Cruises and Events' -> Desktop: screenshots/lead_437_legacy_cruises_and_events_desktop.png | Mobile: screenshots/lead_437_legacy_cruises_and_events_mobile.png",
-      "created_at": "2026-12-12 23:56:06"
-    },
-    {
-      "id": 3675,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Legacy Cruises and Events' (https://legacycruisessd.com/) & capturing screenshots...",
-      "created_at": "2026-12-12 23:56:00"
-    },
-    {
-      "id": 3674,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@alanayachtrental.com: Connection unexpectedly closed",
-      "created_at": "2026-12-12 23:55:38"
-    },
-    {
-      "id": 3673,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Alana Yacht Rental' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/alana-yacht-rental-436.html",
-      "created_at": "2026-12-12 23:55:38"
-    },
-    {
-      "id": 3672,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Alana Yacht Rental' -> Desktop: screenshots/lead_436_alana_yacht_rental_desktop.png | Mobile: screenshots/lead_436_alana_yacht_rental_mobile.png",
-      "created_at": "2026-12-12 23:55:37"
-    },
-    {
-      "id": 3671,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Alana Yacht Rental' (https://alanayachtrental.com/) & capturing screenshots...",
-      "created_at": "2026-12-12 23:55:32"
-    },
-    {
-      "id": 3670,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@champagneyachtsd.com: Connection unexpectedly closed",
-      "created_at": "2026-12-12 23:55:10"
-    },
-    {
-      "id": 3669,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Champagne Yacht Rental and Charter' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/champagne-yacht-rental-and-charter-435.html",
-      "created_at": "2026-12-12 23:55:09"
-    },
-    {
-      "id": 3668,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Champagne Yacht Rental and Charter' -> Desktop: screenshots/lead_435_champagne_yacht_rental_and_charter_desktop.png | Mobile: screenshots/lead_435_champagne_yacht_rental_and_charter_mobile.png",
-      "created_at": "2026-12-12 23:54:54"
-    },
-    {
-      "id": 3667,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Champagne Yacht Rental and Charter' (http://champagneyachtsd.com/) & capturing screenshots...",
-      "created_at": "2026-12-12 23:54:47"
-    },
-    {
-      "id": 3666,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@cdmyachts.com: Connection unexpectedly closed",
-      "created_at": "2026-12-12 23:54:13"
-    },
-    {
-      "id": 3665,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'CDM Yachts' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/cdm-yachts-434.html",
-      "created_at": "2026-12-12 23:54:13"
-    },
-    {
-      "id": 3664,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'CDM Yachts' -> Desktop: screenshots/lead_434_cdm_yachts_desktop.png | Mobile: screenshots/lead_434_cdm_yachts_mobile.png",
-      "created_at": "2026-12-12 23:54:11"
-    },
-    {
-      "id": 3663,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'CDM Yachts' (https://cdmyachts.com/) & capturing screenshots...",
-      "created_at": "2026-12-12 23:54:05"
-    },
-    {
-      "id": 3662,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 1/12] Contacted 'San Diego Yacht Charters' via WhatsApp/Phone at (619) 307-9534",
-      "created_at": "2026-12-12 23:53:33"
-    },
-    {
-      "id": 3661,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (619) 307-9534 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-12 23:53:33"
-    },
-    {
-      "id": 3660,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'San Diego Yacht Charters' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/san-diego-yacht-charters-433.html",
-      "created_at": "2026-12-12 23:53:33"
-    },
-    {
-      "id": 3659,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'San Diego Yacht Charters' -> Desktop: screenshots/lead_433_san_diego_yacht_charters_desktop.png | Mobile: screenshots/lead_433_san_diego_yacht_charters_mobile.png",
-      "created_at": "2026-12-12 23:53:32"
-    },
-    {
-      "id": 3658,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'San Diego Yacht Charters' (https://www.sdyachtcharters.com/) & capturing screenshots...",
-      "created_at": "2026-12-12 23:53:25"
-    },
-    {
-      "id": 3657,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for waveride@qodeinteractive.com: Connection unexpectedly closed",
-      "created_at": "2026-12-12 23:53:01"
-    },
-    {
-      "id": 3656,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Aquarius Yacht Services Inc.' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/aquarius-yacht-services-inc-432.html",
-      "created_at": "2026-12-12 23:53:01"
-    },
-    {
-      "id": 3655,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Aquarius Yacht Services Inc.' -> Desktop: screenshots/lead_432_aquarius_yacht_services_inc_desktop.png | Mobile: screenshots/lead_432_aquarius_yacht_services_inc_mobile.png",
-      "created_at": "2026-12-12 23:53:00"
-    },
-    {
-      "id": 3654,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Aquarius Yacht Services Inc.' (https://www.aquariusyacht.com/) & capturing screenshots...",
-      "created_at": "2026-12-12 23:52:51"
-    },
-    {
-      "id": 3653,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for islandboatsd@gmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-12 23:52:20"
-    },
-    {
-      "id": 3652,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Island Boat SD: 62ft Yacht Rental| #1 Party Deck| Dance Floor| Karaoke| TVs| Swim' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/island-boat-sd-62ft-yacht-rental-1-party-deck-431.html",
-      "created_at": "2026-12-12 23:52:20"
-    },
-    {
-      "id": 3651,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Island Boat SD: 62ft Yacht Rental| #1 Party Deck| Dance Floor| Karaoke| TVs| Swim' -> Desktop: screenshots/lead_431_island_boat_sd_62ft_yacht_rental_1_party_deck_dance_floor_ka_desktop.png | Mobile: screenshots/lead_431_island_boat_sd_62ft_yacht_rental_1_party_deck_dance_floor_ka_mobile.png",
-      "created_at": "2026-12-12 23:52:19"
-    },
-    {
-      "id": 3650,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Island Boat SD: 62ft Yacht Rental| #1 Party Deck| Dance Floor| Karaoke| TVs| Swim' (https://islandboatsd.com/) & capturing screenshots...",
-      "created_at": "2026-12-12 23:52:13"
-    },
-    {
-      "id": 3649,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Yacht & Boat Services' in 'San Diego, CA, USA': Saved 12 new unique leads to database.",
-      "created_at": "2026-12-12 23:52:13"
-    },
-    {
-      "id": 3648,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 14 without IG).",
-      "created_at": "2026-12-12 23:52:13"
-    },
-    {
-      "id": 3647,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Zolna Yachts' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:52:13"
-    },
-    {
-      "id": 3646,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Boat Rental San Diego' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:50:32"
-    },
-    {
-      "id": 3645,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Lykos Yacht Services & Solutions' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:50:18"
-    },
-    {
-      "id": 3644,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Coast to Coast Marine Service' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:50:18"
-    },
-    {
-      "id": 3643,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Mission Bay Yacht Co.' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:50:16"
-    },
-    {
-      "id": 3642,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'A To Z Marine Services' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:50:15"
-    },
-    {
-      "id": 3641,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Morton Marine Services' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:50:14"
-    },
-    {
-      "id": 3640,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Blue Moon Yacht Services' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:50:13"
-    },
-    {
-      "id": 3639,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Explorer Marine Services' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:50:12"
-    },
-    {
-      "id": 3638,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Mai Tai Yacht Charters San Diego' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:50:10"
-    },
-    {
-      "id": 3637,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Point Loma Yacht Services, LLC' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:50:07"
-    },
-    {
-      "id": 3636,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'The Yacht Docktor' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:50:04"
-    },
-    {
-      "id": 3635,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'JC Yacht Services' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:50:03"
-    },
-    {
-      "id": 3634,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Royal Marine - Yacht & Boat Repair' — no real client Instagram ID found.",
-      "created_at": "2026-12-12 23:50:02"
-    },
-    {
-      "id": 3633,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 30 new real businesses.",
-      "created_at": "2026-12-12 23:49:53"
-    },
-    {
-      "id": 3632,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #30: South Coast Yachts | Yacht broker | Phone: (619) 224-7784 | Address: 955 Harbor Island Dr Ste 140, San Diego, CA 92101 | Rating: 4.9 (98 reviews) | Website: http://www.scyachts.com/",
-      "created_at": "2026-12-12 23:49:52"
-    },
-    {
-      "id": 3631,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #29: Triton Charters and Yacht Rental | Boat rental service | Phone: (844) 587-4866 | Address: 2700 Shelter Island Dr, San Diego, CA 92106 | Rating: 4.9 (2749 reviews) | Website: https://triton-charters.com/",
-      "created_at": "2026-12-12 23:49:41"
-    },
-    {
-      "id": 3630,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #28: Harbor Island Yacht Club | Boat rental service | Phone: (619) 291-7245 | Address: 1880 Harbor Island Dr, San Diego, CA 92101 | Rating: 4.4 (110 reviews) | Website: http://harboryc.com/",
-      "created_at": "2026-12-12 23:49:33"
-    },
-    {
-      "id": 3629,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #27: Sea Elite Yacht Services | Boat cleaning service | Phone: (619) 653-0584 | Address: 2726 Shelter Island Dr #217, San Diego, CA 92106 | Rating: 3.0 (2 reviews) | Website: https://www.seaeliteyachtservices.com/",
-      "created_at": "2026-12-12 23:47:49"
-    },
-    {
-      "id": 3628,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #26: All Bay Marine Services | Waste management service | Phone: (619) 298-4568 | Address: 2726 Shelter Island Dr #98, San Diego, CA 92106 | Rating: 5.0 (1 reviews) | Website: https://allbaymarineservice.com/",
-      "created_at": "2026-12-12 23:47:43"
-    },
-    {
-      "id": 3627,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #25: Zolna Yachts | Boat tour agency | Phone: (858) 688-2694 | Address: 1380 Harbor Island Dr, San Diego, CA 92101 | Rating: 5.0 (298 reviews) | Website: https://www.zolnayachts.com/",
-      "created_at": "2026-12-12 23:47:35"
-    },
-    {
-      "id": 3626,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Bella Luna Yacht | Boat rental service | Phone: (619) 928-2441 | Address: 2803 Emerson St, San Diego, CA 92106 | Rating: 5.0 (408 reviews) | Website: https://www.bellalunayacht.com/",
-      "created_at": "2026-12-12 23:45:50"
-    },
-    {
-      "id": 3625,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Seaforth Boat Rentals & Yacht Charters - Mission Bay | Boat rental service | Phone: (888) 834-2628 | Address: 1641 Quivira Rd, San Diego, CA 92109 | Rating: 4.4 (255 reviews) | Website: http://www.seaforthboatrental.com/",
-      "created_at": "2026-12-12 23:45:44"
-    },
-    {
-      "id": 3624,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Yacht Stability Service | Marine supply store | Phone: (619) 272-8331 | Address: 2608 Shelter Island Dr Ste 300, San Diego, CA 92106 | Rating: 5.0 (15 reviews) | Website: https://www.yachtstabilityservice.com/",
-      "created_at": "2026-12-12 23:45:38"
-    },
-    {
-      "id": 3623,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Boat Rental San Diego | Boat rental service | Phone: (619) 693-8706 | Address: 350 W Ash St Unit 1005, San Diego, CA 92101 | Rating: 4.9 (41 reviews) | Website: http://sandiegoyachtcharterco.com/",
-      "created_at": "2026-12-12 23:45:31"
-    },
-    {
-      "id": 3622,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Lykos Yacht Services & Solutions | Boat repair shop | Phone: (619) 333-8091 | Address: 2305 Historic Decatur Rd, San Diego, CA 92106 | Rating: 5.0 (21 reviews) | Website: https://lykosyachtsns.com/",
-      "created_at": "2026-12-12 23:45:05"
-    },
-    {
-      "id": 3621,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Coast to Coast Marine Service | Boat repair shop | Phone: (619) 678-2628 | Address: 1257 Rosecrans St, San Diego, CA 92106 | Rating: 4.8 (32 reviews) | Website: http://www.coasttocoastmarineservice.com/",
-      "created_at": "2026-12-12 23:44:59"
-    },
-    {
-      "id": 3620,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: Mission Bay Yacht Co. | Boat repair shop | Phone: (774) 488-9278 | Address: 1812 Pacific Beach Dr, San Diego, CA 92109 | Rating: N/A (0 reviews) | Website: https://camsouza13.github.io/MBYC/",
-      "created_at": "2026-12-12 23:44:51"
-    },
-    {
-      "id": 3619,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Safe Harbor Shelter Island | Boat repair shop | Phone: (619) 222-0481 | Address: 2330 Shelter Island Dr #1, San Diego, CA 92106 | Rating: 4.7 (101 reviews) | Website: https://safeharbor.com/locations/safe-harbor-shelter-island/",
-      "created_at": "2026-12-12 23:44:42"
-    },
-    {
-      "id": 3618,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Legacy Cruises and Events | Boat rental service | Phone: (619) 550-3800 | Address: 2803 Emerson St, San Diego, CA 92106 | Rating: 5.0 (252 reviews) | Website: https://legacycruisessd.com/",
-      "created_at": "2026-12-12 23:44:34"
-    },
-    {
-      "id": 3617,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: A To Z Marine Services | Boat repair shop | Phone: (619) 224-1606 | Address: 1214 Rosecrans St, San Diego, CA 92106 | Rating: 4.5 (26 reviews) | Website: http://www.atozmarine.net/",
-      "created_at": "2026-12-12 23:44:28"
-    },
-    {
-      "id": 3616,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Morton Marine Services | Boat repair shop | Phone: (619) 944-0741 | Address: 2390 Shelter Island Dr Unit 114, San Diego, CA 92106 | Rating: 4.5 (11 reviews) | Website: https://www.mortonmarineservices.com/",
-      "created_at": "2026-12-12 23:44:23"
-    },
-    {
-      "id": 3615,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Blue Moon Yacht Services | Boat cleaning service | Phone: (760) 798-9292 | Address: 2907 Shelter Island Dr Ste 105, San Diego, CA 92106 | Rating: 5.0 (3 reviews) | Website: https://www.bluemoonyachtservices.com/",
-      "created_at": "2026-12-12 23:44:16"
-    },
-    {
-      "id": 3614,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Alana Yacht Rental | Boat rental service | Phone: (844) 320-1237 | Address: 2700 Shelter Island Dr, San Diego, CA 92106 | Rating: 5.0 (971 reviews) | Website: https://alanayachtrental.com/",
-      "created_at": "2026-12-12 23:44:11"
-    },
-    {
-      "id": 3613,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Champagne Yacht Rental and Charter | Boat rental service | Phone: (833) 739-2248 | Address: 4980 N Harbor Dr, San Diego, CA 92106 | Rating: 5.0 (258 reviews) | Website: http://champagneyachtsd.com/",
-      "created_at": "2026-12-12 23:44:04"
-    },
-    {
-      "id": 3612,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: CDM Yachts | Boat rental service | Phone: (619) 866-6966 | Address: 1561 Shelter Island Dr #106, San Diego, CA 92106 | Rating: 5.0 (27 reviews) | Website: https://cdmyachts.com/",
-      "created_at": "2026-12-12 23:43:44"
-    },
-    {
-      "id": 3611,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Explorer Marine Services | Boat repair shop | Phone: (619) 679-9584 | Address: 2819 Cañon St, San Diego, CA 92106 | Rating: 4.6 (79 reviews) | Website: https://explorermarineservices.com/?utm_campaign=gmb&utm_medium=organic&utm_source=google",
-      "created_at": "2026-12-12 23:43:37"
-    },
-    {
-      "id": 3610,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: San Diego Yacht Charters | Boat tour agency | Phone: (619) 307-9534 | Address: 2803 Emerson St, San Diego, CA 92106 | Rating: 5.0 (224 reviews) | Website: https://www.sdyachtcharters.com/",
-      "created_at": "2026-12-12 23:43:30"
-    },
-    {
-      "id": 3609,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Mai Tai Yacht Charters San Diego | Boat rental service | Phone: (888) 624-8247 | Address: 1880 Harbor Island Dr Unit E, San Diego, CA 92101 | Rating: 4.9 (313 reviews) | Website: https://www.maitaicharters.com/",
-      "created_at": "2026-12-12 23:43:23"
-    },
-    {
-      "id": 3608,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Point Loma Yacht Services, LLC | Boat repair shop | Phone: (619) 320-8615 | Address: N/A | Rating: 5.0 (7 reviews) | Website: https://www.pointlomayachtservices.com/",
-      "created_at": "2026-12-12 23:43:13"
-    },
-    {
-      "id": 3607,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Aquarius Yacht Services Inc. | Boat cleaning service | Phone: (619) 222-4147 | Address: 2726 Shelter Island Dr #98, San Diego, CA 92106 | Rating: 4.5 (17 reviews) | Website: https://www.aquariusyacht.com/",
-      "created_at": "2026-12-12 23:43:04"
-    },
-    {
-      "id": 3606,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: The Yacht Docktor | Boat repair shop | Phone: (619) 223-9190 | Address: 2390 Shelter Island Dr Unit 109, San Diego, CA 92106 | Rating: 4.9 (52 reviews) | Website: https://www.theyachtdocktor.com/",
-      "created_at": "2026-12-12 23:42:56"
-    },
-    {
-      "id": 3605,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: JC Yacht Services | Boat cleaning service | Phone: (626) 620-0053 | Address: 3962 Jewell St, San Diego, CA 92109 | Rating: 5.0 (6 reviews) | Website: http://jcyachtservices.com/",
-      "created_at": "2026-12-12 23:42:49"
-    },
-    {
-      "id": 3604,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Royal Marine - Yacht & Boat Repair | Boat repair shop | Phone: (619) 352-5031 | Address: 2390 Shelter Island Dr Unit 212, San Diego, CA 92106 | Rating: 5.0 (68 reviews) | Website: http://www.royalmarinesd.com/",
-      "created_at": "2026-12-12 23:42:43"
-    },
-    {
-      "id": 3603,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Island Boat SD: 62ft Yacht Rental| #1 Party Deck| Dance Floor| Karaoke| TVs| Swim | Boat rental service | Phone: (310) 906-0092 | Address: 1380 Harbor Island Dr, San Diego, CA 92101 | Rating: 5.0 (440 reviews) | Website: https://islandboatsd.com/",
-      "created_at": "2026-12-12 23:42:26"
-    },
-    {
-      "id": 3602,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 98 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-12 23:42:20"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 34,
-    "current_city": "San Diego, CA, USA",
-    "current_category": "Yacht & Boat Services",
-    "total_cycles_completed": 34,
-    "last_run_at": "2026-12-12 23:58:48",
+    "rotation_index": 35,
+    "current_city": "Leeds, UK",
+    "current_category": "Digital Agencies & Media Studios",
+    "total_cycles_completed": 35,
+    "last_run_at": "2026-12-13 19:03:12",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
