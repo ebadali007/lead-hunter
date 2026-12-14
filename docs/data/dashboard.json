@@ -1,20 +1,20 @@
 {
   "stats": {
-    "date": "2026-12-13",
-    "current_dow": 0,
-    "total_leads": 446,
+    "date": "2026-12-14",
+    "current_dow": 1,
+    "total_leads": 458,
     "today_leads": 12,
-    "high_priority": 132,
+    "high_priority": 133,
     "hot_leads": 1,
     "emails_today": 0,
     "daily_email_limit": 60,
-    "whatsapps_today": 0,
+    "whatsapps_today": 1,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 8,
     "leads_dow": {
       "0": 75,
-      "1": 53,
+      "1": 65,
       "2": 81,
       "3": 64,
       "4": 34,
@@ -23,29 +23,29 @@
     },
     "outreach_dow": {
       "0": 114,
-      "1": 63,
+      "1": 78,
       "2": 67,
       "3": 81,
       "4": 58,
       "5": 87,
       "6": 126
     },
-    "lead_growth": "-8.5%",
-    "outreach_growth": "-9.5%",
+    "lead_growth": "-13.3%",
+    "outreach_growth": "-31.6%",
     "filter_counts": {
-      "all": 446,
-      "high_priority": 132,
+      "all": 458,
+      "high_priority": 133,
       "hot": 1,
       "email_sent": 241,
-      "wa_sent": 108,
-      "high_score": 206
+      "wa_sent": 109,
+      "high_score": 214
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Leeds, UK",
-      "category": "Digital Agencies & Media Studios",
+      "location": "Tampa, FL, USA",
+      "category": "Home Remodeling & Contractors",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -817,6 +817,318 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 466,
+      "business_name": "Gomez Remodeling",
+      "category": "Remodeler",
+      "location": "Tampa, FL, USA",
+      "phone": "(813) 846-6505",
+      "email": "office@gomezremodeling.com",
+      "website": "http://gomezremodeling.com/",
+      "place_url": "https://www.google.com/maps/place/Gomez+Remodeling/data=!4m7!3m6!1s0x88c2c11012eebcb3:0x9b795a96c94fc6e6!8m2!3d28.0356484!4d-82.5060942!16s%2Fg%2F11fml9yf2k!19sChIJs7zuEhDBwogR5sZPyZZaeZs",
+      "address": "9213 Lazy Ln, Tampa, FL 33614",
+      "rating": 5.0,
+      "reviews_count": 40,
+      "reviews_snippet": "Gomez remodeling did and excellent job with our 2 bathroom renovations. We are extremely pleased with the work, detail, and professionalism.",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 412, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Remodeling | Gomez Remodeling | Tampa\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/gomez-remodeling-466.html\", \"instagram_url\": \"https://www.instagram.com/gomezremodeling/\", \"facebook_url\": \"https://www.facebook.com/gomezremodelingtampa\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_466_gomez_remodeling_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_466_gomez_remodeling_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_466_gomez_remodeling_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://gomezremodeling.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Gomez Remodeling",
+      "draft_email_body": "Hi Gomez Remodeling team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Tampa, FL, USA, so I checked out gomezremodeling.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Gomez Remodeling:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/gomez-remodeling-466.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Gomez Remodeling team! Saw your 5.0★ reviews in Tampa, FL, USA and noticed a quick mobile conversion gap on gomezremodeling.com. I put together a free modernized website preview for Gomez Remodeling — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/gomez-remodeling-466.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-14 09:00:08",
+      "updated_at": "2026-12-14 09:06:07",
+      "screenshot_desktop": "/screenshots/lead_466_gomez_remodeling_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_466_gomez_remodeling_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/gomezremodeling/",
+      "facebook_url": "https://www.facebook.com/gomezremodelingtampa",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/gomez-remodeling-466.html",
+      "draft_dm_msg": "Hey Gomez Remodeling! Saw your 5.0★ reviews in Tampa, FL, USA and whipped up a free modern mobile redesign preview for gomezremodeling.com: 👉 https://ebadali007.github.io/lead-hunter/demos/gomez-remodeling-466.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 412,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Remodeling | Gomez Remodeling | Tampa"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/gomez-remodeling-466.html",
+        "instagram_url": "https://www.instagram.com/gomezremodeling/",
+        "facebook_url": "https://www.facebook.com/gomezremodelingtampa",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_466_gomez_remodeling_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_466_gomez_remodeling_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_466_gomez_remodeling_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://gomezremodeling.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 462,
+      "business_name": "YDY Professional Construction LLC",
+      "category": "Kitchen remodeler",
+      "location": "Tampa, FL, USA",
+      "phone": "(813) 451-9780",
+      "email": "ydyconstruction@hotmail.com",
+      "website": "http://www.ydyconstruction.com/",
+      "place_url": "https://www.google.com/maps/place/YDY+Professional+Construction+LLC/data=!4m7!3m6!1s0x88c2c639ced971df:0xc87c70ced742bcab!8m2!3d28.0300981!4d-82.407123!16s%2Fg%2F11cm_q7vf8!19sChIJ33HZzjnGwogRq7xC185wfMg",
+      "address": "8711 N Temple Ave, Tampa, FL 33617",
+      "rating": 4.8,
+      "reviews_count": 100,
+      "reviews_snippet": "Five Stars – Absolute Perfection!\nI couldn't be happier with my beautiful new kitchen! From the initial consultation to the final walkthrough, the team was absolutely incredible to work with. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 212, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"YDY Professional Construction LLC | Kitchen Remodeling | Tampa, FL, USA\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/ydy-professional-construction-llc-462.html\", \"instagram_url\": \"https://www.instagram.com/ydyconstruction/\", \"facebook_url\": \"https://www.facebook.com/YDY-Professional-Construction-335286123847644\", \"contact_form_url\": \"https://www.ydyconstruction.com/book-online\", \"screenshot_url\": \"/screenshots/lead_462_ydy_professional_construction_llc_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_462_ydy_professional_construction_llc_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_462_ydy_professional_construction_llc_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.ydyconstruction.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for YDY Professional Construction LLC",
+      "draft_email_body": "Hi YDY Professional Construction LLC team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Tampa, FL, USA, so I checked out ydyconstruction.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for YDY Professional Construction LLC:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/ydy-professional-construction-llc-462.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi YDY Professional Construction LLC team! Saw your 4.8★ reviews in Tampa, FL, USA and noticed a quick mobile conversion gap on ydyconstruction.com. I put together a free modernized website preview for YDY Professional Construction LLC — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/ydy-professional-construction-llc-462.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-14 09:00:08",
+      "updated_at": "2026-12-14 09:03:57",
+      "screenshot_desktop": "/screenshots/lead_462_ydy_professional_construction_llc_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_462_ydy_professional_construction_llc_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/ydyconstruction/",
+      "facebook_url": "https://www.facebook.com/YDY-Professional-Construction-335286123847644",
+      "contact_form_url": "https://www.ydyconstruction.com/book-online",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ydy-professional-construction-llc-462.html",
+      "draft_dm_msg": "Hey YDY Professional Construction LLC! Saw your 4.8★ reviews in Tampa, FL, USA and whipped up a free modern mobile redesign preview for ydyconstruction.com: 👉 https://ebadali007.github.io/lead-hunter/demos/ydy-professional-construction-llc-462.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 212,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "YDY Professional Construction LLC | Kitchen Remodeling | Tampa, FL, USA"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ydy-professional-construction-llc-462.html",
+        "instagram_url": "https://www.instagram.com/ydyconstruction/",
+        "facebook_url": "https://www.facebook.com/YDY-Professional-Construction-335286123847644",
+        "contact_form_url": "https://www.ydyconstruction.com/book-online",
+        "screenshot_url": "/screenshots/lead_462_ydy_professional_construction_llc_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_462_ydy_professional_construction_llc_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_462_ydy_professional_construction_llc_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.ydyconstruction.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 458,
+      "business_name": "Step Up Home Improvements",
+      "category": "Remodeler",
+      "location": "Tampa, FL, USA",
+      "phone": "(561) 660-0997",
+      "email": "info@stepuphomeimprovements.com",
+      "website": "http://stepuphomeimprovements.com/",
+      "place_url": "https://www.google.com/maps/place/Step+Up+Home+Improvements/data=!4m7!3m6!1s0x88c2c5637d03c2a9:0xd4526e4d1e8ed14d!8m2!3d27.9956943!4d-82.4081371!16s%2Fg%2F11vz8kzkx8!19sChIJqcIDfWPFwogRTdGOHk1uUtQ",
+      "address": "4401 E Hillsborough Ave, Tampa, FL 33610",
+      "rating": 4.9,
+      "reviews_count": 336,
+      "reviews_snippet": "Matt and his team were absolutely amazing from start to finish. We purchased an older home which needed so much work, it was overwhelming. Matt made the process easy, and we were out of State doing it as well.\nGreat communication with him a",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 160, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Professional Home Improvement Services | Step Up Home Improvements\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/step-up-home-improvements-458.html\", \"instagram_url\": \"https://www.instagram.com/stepuphomeimprovements/\", \"facebook_url\": \"https://facebook.com/stepuphomeimprovements\", \"contact_form_url\": \"http://stepuphomeimprovements.com/contact\", \"screenshot_url\": \"/screenshots/lead_458_step_up_home_improvements_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_458_step_up_home_improvements_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_458_step_up_home_improvements_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://stepuphomeimprovements.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Step Up Home Improvements",
+      "draft_email_body": "Hi Step Up Home Improvements team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Tampa, FL, USA, so I checked out stepuphomeimprovements.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Step Up Home Improvements:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/step-up-home-improvements-458.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Step Up Home Improvements team! Saw your 4.9★ reviews in Tampa, FL, USA and noticed a quick mobile conversion gap on stepuphomeimprovements.com. I put together a free modernized website preview for Step Up Home Improvements — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/step-up-home-improvements-458.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-14 09:00:08",
+      "updated_at": "2026-12-14 09:01:42",
+      "screenshot_desktop": "/screenshots/lead_458_step_up_home_improvements_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_458_step_up_home_improvements_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/stepuphomeimprovements/",
+      "facebook_url": "https://facebook.com/stepuphomeimprovements",
+      "contact_form_url": "http://stepuphomeimprovements.com/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/step-up-home-improvements-458.html",
+      "draft_dm_msg": "Hey Step Up Home Improvements! Saw your 4.9★ reviews in Tampa, FL, USA and whipped up a free modern mobile redesign preview for stepuphomeimprovements.com: 👉 https://ebadali007.github.io/lead-hunter/demos/step-up-home-improvements-458.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 160,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Professional Home Improvement Services | Step Up Home Improvements"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/step-up-home-improvements-458.html",
+        "instagram_url": "https://www.instagram.com/stepuphomeimprovements/",
+        "facebook_url": "https://facebook.com/stepuphomeimprovements",
+        "contact_form_url": "http://stepuphomeimprovements.com/contact",
+        "screenshot_url": "/screenshots/lead_458_step_up_home_improvements_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_458_step_up_home_improvements_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_458_step_up_home_improvements_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://stepuphomeimprovements.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 455,
+      "business_name": "Bay Area Contracting and Construction",
+      "category": "General contractor",
+      "location": "Tampa, FL, USA",
+      "phone": "(813) 385-7242",
+      "email": "tampabayareacc@gmail.com",
+      "website": "http://bayareacnc.com/",
+      "place_url": "https://www.google.com/maps/place/Bay+Area+Contracting+and+Construction/data=!4m7!3m6!1s0x88c2ddc3d38f0b49:0x2c829c23878d9b3!8m2!3d28.0314714!4d-82.4630693!16s%2Fg%2F11gy1k59cc!19sChIJSQuP08PdwogRs9l4OMIpyAI",
+      "address": "8907 N Ola Ave, Tampa, FL 33604",
+      "rating": 5.0,
+      "reviews_count": 24,
+      "reviews_snippet": "Andy and Kevin did a careful, efficient and precise job of replacing every window in my house over two days. I was pleased with their great attitudes and the quality of their work. I had to stay in the house during the remodeling which …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 344, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Construction | Tampa | Bay Area Contracting & Construction\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/bay-area-contracting-and-construction-455.html\", \"instagram_url\": \"https://www.instagram.com/bayareacontractingconstruction/\", \"facebook_url\": \"https://www.facebook.com/TampaBayAreaCC\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_455_bay_area_contracting_and_construction_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_455_bay_area_contracting_and_construction_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_455_bay_area_contracting_and_construction_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://bayareacnc.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Bay Area Contracting and Construction",
+      "draft_email_body": "Hi Bay Area Contracting and Construction team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Tampa, FL, USA, so I checked out bayareacnc.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Bay Area Contracting and Construction:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/bay-area-contracting-and-construction-455.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Bay Area Contracting and Construction team! Saw your 5.0★ reviews in Tampa, FL, USA and noticed a quick mobile conversion gap on bayareacnc.com. I put together a free modernized website preview for Bay Area Contracting and Construction — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/bay-area-contracting-and-construction-455.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-14 09:00:08",
+      "updated_at": "2026-12-14 09:00:16",
+      "screenshot_desktop": "/screenshots/lead_455_bay_area_contracting_and_construction_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_455_bay_area_contracting_and_construction_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/bayareacontractingconstruction/",
+      "facebook_url": "https://www.facebook.com/TampaBayAreaCC",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bay-area-contracting-and-construction-455.html",
+      "draft_dm_msg": "Hey Bay Area Contracting and Construction! Saw your 5.0★ reviews in Tampa, FL, USA and whipped up a free modern mobile redesign preview for bayareacnc.com: 👉 https://ebadali007.github.io/lead-hunter/demos/bay-area-contracting-and-construction-455.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 344,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Construction | Tampa | Bay Area Contracting & Construction"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bay-area-contracting-and-construction-455.html",
+        "instagram_url": "https://www.instagram.com/bayareacontractingconstruction/",
+        "facebook_url": "https://www.facebook.com/TampaBayAreaCC",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_455_bay_area_contracting_and_construction_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_455_bay_area_contracting_and_construction_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_455_bay_area_contracting_and_construction_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://bayareacnc.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -9441,6 +9753,320 @@
       }
     },
     {
+      "id": 464,
+      "business_name": "Home Leader Renovation",
+      "category": "Kitchen remodeler",
+      "location": "Tampa, FL, USA",
+      "phone": "(813) 697-2226",
+      "email": "homeleader.renovation@gmail.com",
+      "website": "https://homeleaderrenovation.com/",
+      "place_url": "https://www.google.com/maps/place/Home+Leader+Renovation/data=!4m7!3m6!1s0x98ea103ad15c413:0x2526f92adb9141d5!8m2!3d27.9820718!4d-82.3778281!16s%2Fg%2F11y3v6v6qm!19sChIJE8QVrQOhjgkR1UGR2yr5JiU",
+      "address": "6813 E Ida St, Tampa, FL 33610",
+      "rating": 4.8,
+      "reviews_count": 56,
+      "reviews_snippet": "I’m very happy with the shower tub renovation and the shower glass door done by Home Leader Renovation in Tampa. The tile work came out beautiful, with a clean modern look and great attention to detail. Everything was done professionally …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 58,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 58, \"load_time_ms\": 135, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Kitchen remodeler\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Checking your browser before accessing. Just a moment...\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/home-leader-renovation-464.html\", \"instagram_url\": \"https://www.instagram.com/homeleader.renovation/\", \"facebook_url\": \"https://www.facebook.com/HomeLeaderRenovation\", \"contact_form_url\": \"https://homeleaderrenovation.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_464_home_leader_renovation_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_464_home_leader_renovation_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_464_home_leader_renovation_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://homeleaderrenovation.com/) is live, but our technical audit found 3 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Kitchen remodeler, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Kitchen remodeler\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Home Leader Renovation",
+      "draft_email_body": "Hi Home Leader Renovation team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Tampa, FL, USA, so I checked out homeleaderrenovation.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for kitchen remodeler.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Home Leader Renovation:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/home-leader-renovation-464.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Home Leader Renovation team! Saw your 4.8★ reviews in Tampa, FL, USA and noticed a quick mobile conversion gap on homeleaderrenovation.com. I put together a free modernized website preview for Home Leader Renovation — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/home-leader-renovation-464.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-14 09:00:08",
+      "updated_at": "2026-12-14 09:05:07",
+      "screenshot_desktop": "/screenshots/lead_464_home_leader_renovation_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_464_home_leader_renovation_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/homeleader.renovation/",
+      "facebook_url": "https://www.facebook.com/HomeLeaderRenovation",
+      "contact_form_url": "https://homeleaderrenovation.com/contact-us/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/home-leader-renovation-464.html",
+      "draft_dm_msg": "Hey Home Leader Renovation! Saw your 4.8★ reviews in Tampa, FL, USA and whipped up a free modern mobile redesign preview for homeleaderrenovation.com: 👉 https://ebadali007.github.io/lead-hunter/demos/home-leader-renovation-464.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 58,
+          "load_time_ms": 135,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Kitchen remodeler",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Checking your browser before accessing. Just a moment..."
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/home-leader-renovation-464.html",
+        "instagram_url": "https://www.instagram.com/homeleader.renovation/",
+        "facebook_url": "https://www.facebook.com/HomeLeaderRenovation",
+        "contact_form_url": "https://homeleaderrenovation.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_464_home_leader_renovation_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_464_home_leader_renovation_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_464_home_leader_renovation_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://homeleaderrenovation.com/) is live, but our technical audit found 3 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Kitchen remodeler, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Kitchen remodeler",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 463,
+      "business_name": "Peacock Alley Remodeling",
+      "category": "Bathroom remodeler",
+      "location": "Tampa, FL, USA",
+      "phone": "(813) 392-8180",
+      "email": "michael@peacockalleyremodeling.com",
+      "website": "https://peacockalleyremodeling.com/",
+      "place_url": "https://www.google.com/maps/place/Peacock+Alley+Remodeling/data=!4m7!3m6!1s0x88c2e1d2f1c295ed:0x7d81a95676b76f97!8m2!3d27.9351636!4d-82.4766347!16s%2Fg%2F11vsvjb990!19sChIJ7ZXC8dLhwogRl2-3dlapgX0",
+      "address": "1646 W Snow Ave #129, Tampa, FL 33606",
+      "rating": 5.0,
+      "reviews_count": 183,
+      "reviews_snippet": "I can't say enough great things about Peacock Alley Remodeling! They handled several projects throughout my home, including flooring, painting, a custom bar area, kitchen backsplash, lighting, and fireplace renovations. The quality of their",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 388, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Bathroom remodeler\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Interior Remodeling | Peacock Alley Design & Renovations\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/peacock-alley-remodeling-463.html\", \"instagram_url\": \"https://www.instagram.com/peacockalleydesign/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://peacockalleyremodeling.com/#contact\", \"screenshot_url\": \"/screenshots/lead_463_peacock_alley_remodeling_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_463_peacock_alley_remodeling_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_463_peacock_alley_remodeling_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://peacockalleyremodeling.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Bathroom remodeler, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Bathroom remodeler\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Peacock Alley Remodeling",
+      "draft_email_body": "Hi Peacock Alley Remodeling team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Tampa, FL, USA, so I checked out peacockalleyremodeling.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for bathroom remodeler.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Peacock Alley Remodeling:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/peacock-alley-remodeling-463.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Peacock Alley Remodeling team! Saw your 5.0★ reviews in Tampa, FL, USA and noticed a quick mobile conversion gap on peacockalleyremodeling.com. I put together a free modernized website preview for Peacock Alley Remodeling — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/peacock-alley-remodeling-463.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-14 09:00:08",
+      "updated_at": "2026-12-14 09:04:37",
+      "screenshot_desktop": "/screenshots/lead_463_peacock_alley_remodeling_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_463_peacock_alley_remodeling_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/peacockalleydesign/",
+      "facebook_url": "",
+      "contact_form_url": "https://peacockalleyremodeling.com/#contact",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/peacock-alley-remodeling-463.html",
+      "draft_dm_msg": "Hey Peacock Alley Remodeling! Saw your 5.0★ reviews in Tampa, FL, USA and whipped up a free modern mobile redesign preview for peacockalleyremodeling.com: 👉 https://ebadali007.github.io/lead-hunter/demos/peacock-alley-remodeling-463.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 388,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Bathroom remodeler",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Interior Remodeling | Peacock Alley Design & Renovations"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/peacock-alley-remodeling-463.html",
+        "instagram_url": "https://www.instagram.com/peacockalleydesign/",
+        "facebook_url": "",
+        "contact_form_url": "https://peacockalleyremodeling.com/#contact",
+        "screenshot_url": "/screenshots/lead_463_peacock_alley_remodeling_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_463_peacock_alley_remodeling_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_463_peacock_alley_remodeling_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://peacockalleyremodeling.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Bathroom remodeler, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Bathroom remodeler",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 461,
+      "business_name": "Green Home Remodeling FL",
+      "category": "Kitchen remodeler",
+      "location": "Tampa, FL, USA",
+      "phone": "(656) 226-9787",
+      "email": "info@greenremodelinghome.com",
+      "website": "https://tampa.greenremodelinghome.com/",
+      "place_url": "https://www.google.com/maps/place/Green+Home+Remodeling+FL/data=!4m7!3m6!1s0x88c2e9dc741181cd:0x5124f87d32a33193!8m2!3d27.9932063!4d-82.5775018!16s%2Fg%2F11ywc2155p!19sChIJzYERdNzpwogRkzGjMn34JFE",
+      "address": "6601 Memorial Hwy Ste 216, Tampa, FL 33615",
+      "rating": 5.0,
+      "reviews_count": 21,
+      "reviews_snippet": "I recently had my kitchen remodeled by Adam from Green Home Remodeling, and I’m really happy with how everything turned out. The crew did a great job, everyone was friendly, communication was easy, and they always showed up on time. The …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 192, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Kitchen remodeler\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Tampa Kitchen and Bathroom Remodeling Contractor\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/green-home-remodeling-fl-461.html\", \"instagram_url\": \"https://www.instagram.com/greenhomeremodelingfl/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://tampa.greenremodelinghome.com/contact/\", \"screenshot_url\": \"/screenshots/lead_461_green_home_remodeling_fl_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_461_green_home_remodeling_fl_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_461_green_home_remodeling_fl_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://tampa.greenremodelinghome.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Kitchen remodeler, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Kitchen remodeler\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Green Home Remodeling FL",
+      "draft_email_body": "Hi Green Home Remodeling FL team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Tampa, FL, USA, so I checked out tampa.greenremodelinghome.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for kitchen remodeler.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Green Home Remodeling FL:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/green-home-remodeling-fl-461.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Green Home Remodeling FL team! Saw your 5.0★ reviews in Tampa, FL, USA and noticed a quick mobile conversion gap on tampa.greenremodelinghome.com. I put together a free modernized website preview for Green Home Remodeling FL — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/green-home-remodeling-fl-461.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-14 09:00:08",
+      "updated_at": "2026-12-14 09:03:31",
+      "screenshot_desktop": "/screenshots/lead_461_green_home_remodeling_fl_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_461_green_home_remodeling_fl_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/greenhomeremodelingfl/",
+      "facebook_url": "",
+      "contact_form_url": "https://tampa.greenremodelinghome.com/contact/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/green-home-remodeling-fl-461.html",
+      "draft_dm_msg": "Hey Green Home Remodeling FL! Saw your 5.0★ reviews in Tampa, FL, USA and whipped up a free modern mobile redesign preview for tampa.greenremodelinghome.com: 👉 https://ebadali007.github.io/lead-hunter/demos/green-home-remodeling-fl-461.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 192,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Kitchen remodeler",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Tampa Kitchen and Bathroom Remodeling Contractor"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/green-home-remodeling-fl-461.html",
+        "instagram_url": "https://www.instagram.com/greenhomeremodelingfl/",
+        "facebook_url": "",
+        "contact_form_url": "https://tampa.greenremodelinghome.com/contact/",
+        "screenshot_url": "/screenshots/lead_461_green_home_remodeling_fl_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_461_green_home_remodeling_fl_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_461_green_home_remodeling_fl_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://tampa.greenremodelinghome.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Kitchen remodeler, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Kitchen remodeler",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 459,
+      "business_name": "Elite Builder Renovation",
+      "category": "Remodeler",
+      "location": "Tampa, FL, USA",
+      "phone": "(813) 743-5354",
+      "email": "admin@elitebuilderrenovation.com",
+      "website": "https://elitebuilderrenovation.com/",
+      "place_url": "https://www.google.com/maps/place/Elite+Builder+Renovation/data=!4m7!3m6!1s0x288c2cae20a92a39:0xdc25be7369acf0c8!8m2!3d28.0191651!4d-82.4852163!16s%2Fg%2F11yc8szr93!19sChIJOSqpIK4sjCgRyPCsaXO-Jdw",
+      "address": "2510 Lorraine St, Tampa, FL 33614",
+      "rating": 5.0,
+      "reviews_count": 64,
+      "reviews_snippet": "Jacob and his team are fantastic! They are professional, reliable, and consistently deliver high-quality work. Communication is excellent throughout the entire process, and both projects I've worked on with Jacob were completed on time and",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 117, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Remodeler\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Remodeling Contractor Tampa Bay | Free Consultation\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/elite-builder-renovation-459.html\", \"instagram_url\": \"https://www.instagram.com/elitebuilderrenovation/\", \"facebook_url\": \"https://www.facebook.com/elitebuilderrenovation\", \"contact_form_url\": \"https://elitebuilderrenovation.com/contact/\", \"screenshot_url\": \"/screenshots/lead_459_elite_builder_renovation_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_459_elite_builder_renovation_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_459_elite_builder_renovation_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://elitebuilderrenovation.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Remodeler, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Remodeler\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Elite Builder Renovation",
+      "draft_email_body": "Hi Elite Builder Renovation team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Tampa, FL, USA, so I checked out elitebuilderrenovation.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for remodeler.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Elite Builder Renovation:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/elite-builder-renovation-459.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Elite Builder Renovation team! Saw your 5.0★ reviews in Tampa, FL, USA and noticed a quick mobile conversion gap on elitebuilderrenovation.com. I put together a free modernized website preview for Elite Builder Renovation — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/elite-builder-renovation-459.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-14 09:00:08",
+      "updated_at": "2026-12-14 09:02:19",
+      "screenshot_desktop": "/screenshots/lead_459_elite_builder_renovation_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_459_elite_builder_renovation_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/elitebuilderrenovation/",
+      "facebook_url": "https://www.facebook.com/elitebuilderrenovation",
+      "contact_form_url": "https://elitebuilderrenovation.com/contact/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/elite-builder-renovation-459.html",
+      "draft_dm_msg": "Hey Elite Builder Renovation! Saw your 5.0★ reviews in Tampa, FL, USA and whipped up a free modern mobile redesign preview for elitebuilderrenovation.com: 👉 https://ebadali007.github.io/lead-hunter/demos/elite-builder-renovation-459.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 117,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Remodeler",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Remodeling Contractor Tampa Bay | Free Consultation"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/elite-builder-renovation-459.html",
+        "instagram_url": "https://www.instagram.com/elitebuilderrenovation/",
+        "facebook_url": "https://www.facebook.com/elitebuilderrenovation",
+        "contact_form_url": "https://elitebuilderrenovation.com/contact/",
+        "screenshot_url": "/screenshots/lead_459_elite_builder_renovation_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_459_elite_builder_renovation_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_459_elite_builder_renovation_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://elitebuilderrenovation.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Remodeler, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Remodeler",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
       "id": 454,
       "business_name": "Show + Tell | Branding & Digital Agency",
       "category": "Website designer",
@@ -13632,6 +14258,310 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 465,
+      "business_name": "CraftLine Remodeling",
+      "category": "Kitchen remodeler",
+      "location": "Tampa, FL, USA",
+      "phone": "(813) 522-4359",
+      "email": "info@craftlineremodeling.com",
+      "website": "https://craftlineremodeling.com/",
+      "place_url": "https://www.google.com/maps/place/CraftLine+Remodeling/data=!4m7!3m6!1s0x88c2c518298140e9:0xe32e363ee04257a5!8m2!3d27.9525105!4d-82.4595148!16s%2Fg%2F11xkfyz49y!19sChIJ6UCBKRjFwogRpVdC4D42LuM",
+      "address": "306 E Tyler St, Tampa, FL 33602",
+      "rating": 5.0,
+      "reviews_count": 127,
+      "reviews_snippet": "I found craftline when I was looking for a contractor to repair from a small electrical fire in my home. From the time I met Yuri, he gave me such a sense of confidence that I hired them on the spot. Throughout the process, their workers …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 173, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Kitchen, Bathroom & Home Remodeling Contractor in Tampa, FL\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/craftline-remodeling-465.html\", \"instagram_url\": \"https://www.instagram.com/craftlineremodeling/\", \"facebook_url\": \"https://www.facebook.com/CraftLineRemodeling\", \"contact_form_url\": \"https://craftlineremodeling.com/schedule-a-free-quote/\", \"screenshot_url\": \"/screenshots/lead_465_craftline_remodeling_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_465_craftline_remodeling_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_465_craftline_remodeling_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://craftlineremodeling.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for CraftLine Remodeling",
+      "draft_email_body": "Hi CraftLine Remodeling team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Tampa, FL, USA, so I checked out craftlineremodeling.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for CraftLine Remodeling:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/craftline-remodeling-465.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi CraftLine Remodeling team! Saw your 5.0★ reviews in Tampa, FL, USA and noticed a quick mobile conversion gap on craftlineremodeling.com. I put together a free modernized website preview for CraftLine Remodeling — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/craftline-remodeling-465.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-14 09:00:08",
+      "updated_at": "2026-12-14 09:05:37",
+      "screenshot_desktop": "/screenshots/lead_465_craftline_remodeling_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_465_craftline_remodeling_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/craftlineremodeling/",
+      "facebook_url": "https://www.facebook.com/CraftLineRemodeling",
+      "contact_form_url": "https://craftlineremodeling.com/schedule-a-free-quote/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/craftline-remodeling-465.html",
+      "draft_dm_msg": "Hey CraftLine Remodeling! Saw your 5.0★ reviews in Tampa, FL, USA and whipped up a free modern mobile redesign preview for craftlineremodeling.com: 👉 https://ebadali007.github.io/lead-hunter/demos/craftline-remodeling-465.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 173,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Kitchen, Bathroom & Home Remodeling Contractor in Tampa, FL"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/craftline-remodeling-465.html",
+        "instagram_url": "https://www.instagram.com/craftlineremodeling/",
+        "facebook_url": "https://www.facebook.com/CraftLineRemodeling",
+        "contact_form_url": "https://craftlineremodeling.com/schedule-a-free-quote/",
+        "screenshot_url": "/screenshots/lead_465_craftline_remodeling_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_465_craftline_remodeling_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_465_craftline_remodeling_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://craftlineremodeling.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 460,
+      "business_name": "Mike Mudd Management",
+      "category": "Contractor",
+      "location": "Tampa, FL, USA",
+      "phone": "(813) 214-5053",
+      "email": "ryan@mikemuddm.com",
+      "website": "https://www.mikemuddm.com/",
+      "place_url": "https://www.google.com/maps/place/Mike+Mudd+Management/data=!4m7!3m6!1s0x87acbb0ff891be5:0x72b7d9fd22aea6d0!8m2!3d27.9632129!4d-82.4829411!16s%2Fg%2F11wmpwx1dr!19sChIJ5RuJ_7DLeggR0KauIv3Zt3I",
+      "address": "2502 N Howard Ave #209, Tampa, FL 33607",
+      "rating": 5.0,
+      "reviews_count": 104,
+      "reviews_snippet": "Mike and his team at Mike Mudd Management did an absolutely amazing job completely remodeling our kitchen and master bathroom. From start to finish, they were incredibly transparent, respectful of our budget, and delivered exceptional …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 165, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Tampa Bay General Contractor | Kitchens, Baths & Remodels – Mike Mudd Management\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/mike-mudd-management-460.html\", \"instagram_url\": \"https://www.instagram.com/mikemuddmanagement/\", \"facebook_url\": \"https://www.facebook.com/61569955866978\", \"contact_form_url\": \"https://www.mikemuddm.com/tampa-contact-home-remodeling\", \"screenshot_url\": \"/screenshots/lead_460_mike_mudd_management_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_460_mike_mudd_management_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_460_mike_mudd_management_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.mikemuddm.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Mike Mudd Management",
+      "draft_email_body": "Hi Mike Mudd Management team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Tampa, FL, USA, so I checked out mikemuddm.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Mike Mudd Management:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/mike-mudd-management-460.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Mike Mudd Management team! Saw your 5.0★ reviews in Tampa, FL, USA and noticed a quick mobile conversion gap on mikemuddm.com. I put together a free modernized website preview for Mike Mudd Management — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/mike-mudd-management-460.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-14 09:00:08",
+      "updated_at": "2026-12-14 09:02:51",
+      "screenshot_desktop": "/screenshots/lead_460_mike_mudd_management_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_460_mike_mudd_management_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/mikemuddmanagement/",
+      "facebook_url": "https://www.facebook.com/61569955866978",
+      "contact_form_url": "https://www.mikemuddm.com/tampa-contact-home-remodeling",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/mike-mudd-management-460.html",
+      "draft_dm_msg": "Hey Mike Mudd Management! Saw your 5.0★ reviews in Tampa, FL, USA and whipped up a free modern mobile redesign preview for mikemuddm.com: 👉 https://ebadali007.github.io/lead-hunter/demos/mike-mudd-management-460.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 165,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Tampa Bay General Contractor | Kitchens, Baths & Remodels – Mike Mudd Management"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/mike-mudd-management-460.html",
+        "instagram_url": "https://www.instagram.com/mikemuddmanagement/",
+        "facebook_url": "https://www.facebook.com/61569955866978",
+        "contact_form_url": "https://www.mikemuddm.com/tampa-contact-home-remodeling",
+        "screenshot_url": "/screenshots/lead_460_mike_mudd_management_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_460_mike_mudd_management_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_460_mike_mudd_management_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.mikemuddm.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 457,
+      "business_name": "Salt & Pepper Construction",
+      "category": "Remodeler",
+      "location": "Tampa, FL, USA",
+      "phone": "(813) 536-5344",
+      "email": "info@spdc.net",
+      "website": "https://www.saltandpepperconstruction.com/tampa/?utm_source=GBP&utm_medium=GBP&utm_campaign=GBP+Tampa+Website+Click&utm_id=tampa",
+      "place_url": "https://www.google.com/maps/place/Salt+%26+Pepper+Construction/data=!4m7!3m6!1s0x88c2c3ccb6db94d7:0xad0c615311512985!8m2!3d27.9680238!4d-82.4846338!16s%2Fg%2F11vhysn191!19sChIJ15TbtszDwogRhSlREVNhDK0",
+      "address": "3113 N Armenia Ave, Tampa, FL 33607",
+      "rating": 4.8,
+      "reviews_count": 123,
+      "reviews_snippet": "We recently had our guest bathroom completely remodeled by Salt & Pepper, and we couldn’t be happier with both the experience and the finished result! …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 111, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Remodeling Company in Tampa, FL | Salt & Pepper Construction\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/salt-pepper-construction-457.html\", \"instagram_url\": \"https://www.instagram.com/saltpepperfl/\", \"facebook_url\": \"https://www.facebook.com/saltpepperconstruction\", \"contact_form_url\": \"https://www.saltandpepperconstruction.com/contact/#consultation\", \"screenshot_url\": \"/screenshots/lead_457_salt_pepper_construction_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_457_salt_pepper_construction_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_457_salt_pepper_construction_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.saltandpepperconstruction.com/tampa/?utm_source=GBP&utm_medium=GBP&utm_campaign=GBP+Tampa+Website+Click&utm_id=tampa) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Salt & Pepper Construction",
+      "draft_email_body": "Hi Salt & Pepper Construction team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Tampa, FL, USA, so I checked out saltandpepperconstruction.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Salt & Pepper Construction:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/salt-pepper-construction-457.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Salt & Pepper Construction team! Saw your 4.8★ reviews in Tampa, FL, USA and noticed a quick mobile conversion gap on saltandpepperconstruction.com. I put together a free modernized website preview for Salt & Pepper Construction — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/salt-pepper-construction-457.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-14 09:00:08",
+      "updated_at": "2026-12-14 09:01:19",
+      "screenshot_desktop": "/screenshots/lead_457_salt_pepper_construction_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_457_salt_pepper_construction_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/saltpepperfl/",
+      "facebook_url": "https://www.facebook.com/saltpepperconstruction",
+      "contact_form_url": "https://www.saltandpepperconstruction.com/contact/#consultation",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/salt-pepper-construction-457.html",
+      "draft_dm_msg": "Hey Salt & Pepper Construction! Saw your 4.8★ reviews in Tampa, FL, USA and whipped up a free modern mobile redesign preview for saltandpepperconstruction.com: 👉 https://ebadali007.github.io/lead-hunter/demos/salt-pepper-construction-457.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 111,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Remodeling Company in Tampa, FL | Salt & Pepper Construction"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/salt-pepper-construction-457.html",
+        "instagram_url": "https://www.instagram.com/saltpepperfl/",
+        "facebook_url": "https://www.facebook.com/saltpepperconstruction",
+        "contact_form_url": "https://www.saltandpepperconstruction.com/contact/#consultation",
+        "screenshot_url": "/screenshots/lead_457_salt_pepper_construction_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_457_salt_pepper_construction_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_457_salt_pepper_construction_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.saltandpepperconstruction.com/tampa/?utm_source=GBP&utm_medium=GBP&utm_campaign=GBP+Tampa+Website+Click&utm_id=tampa) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 456,
+      "business_name": "CMK Construction, Inc",
+      "category": "Kitchen remodeler",
+      "location": "Tampa, FL, USA",
+      "phone": "(813) 379-2116",
+      "email": "",
+      "website": "https://www.cmkconstructioninc.com/?utm_source=google&utm_medium=organic&utm_campaign=Google%20Business%20Profile&utm_content=Google%20Business%20Profile",
+      "place_url": "https://www.google.com/maps/place/CMK+Construction,+Inc/data=!4m7!3m6!1s0x88c2ec7752f50ed5:0x7d6f7ce9addb201f!8m2!3d28.0332704!4d-82.6387118!16s%2Fg%2F11b5wf4d5c!19sChIJ1Q71UnfswogRHyDbrel8b30",
+      "address": "13329 W Hillsborough Ave #104, Tampa, FL 33635",
+      "rating": 4.9,
+      "reviews_count": 424,
+      "reviews_snippet": "Very happy with how our primary bath remodel went. From our sales rep Chris, our design consultant Emily, the office staff at the showroom, project manager Zach N, and each tradesperson who worked on the project, everyone was professional,",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 102, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"CMK Construction: Kitchen & Bath Remodeling in Tampa, FL\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/cmk-construction-inc-456.html\", \"instagram_url\": \"https://www.instagram.com/cmkconstructioninc/\", \"facebook_url\": \"https://www.facebook.com/cmkconstructioninc\", \"contact_form_url\": \"https://www.cmkconstructioninc.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_456_cmk_construction_inc_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_456_cmk_construction_inc_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_456_cmk_construction_inc_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.cmkconstructioninc.com/?utm_source=google&utm_medium=organic&utm_campaign=Google%20Business%20Profile&utm_content=Google%20Business%20Profile) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for CMK Construction, Inc",
+      "draft_email_body": "Hi CMK Construction, Inc team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Tampa, FL, USA, so I checked out cmkconstructioninc.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for CMK Construction, Inc:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/cmk-construction-inc-456.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi CMK Construction, Inc team! Saw your 4.9★ reviews in Tampa, FL, USA and noticed a quick mobile conversion gap on cmkconstructioninc.com. I put together a free modernized website preview for CMK Construction, Inc — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/cmk-construction-inc-456.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-14 09:00:08",
+      "updated_at": "2026-12-14 09:00:53",
+      "screenshot_desktop": "/screenshots/lead_456_cmk_construction_inc_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_456_cmk_construction_inc_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/cmkconstructioninc/",
+      "facebook_url": "https://www.facebook.com/cmkconstructioninc",
+      "contact_form_url": "https://www.cmkconstructioninc.com/contact-us/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cmk-construction-inc-456.html",
+      "draft_dm_msg": "Hey CMK Construction, Inc! Saw your 4.9★ reviews in Tampa, FL, USA and whipped up a free modern mobile redesign preview for cmkconstructioninc.com: 👉 https://ebadali007.github.io/lead-hunter/demos/cmk-construction-inc-456.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 102,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "CMK Construction: Kitchen & Bath Remodeling in Tampa, FL"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cmk-construction-inc-456.html",
+        "instagram_url": "https://www.instagram.com/cmkconstructioninc/",
+        "facebook_url": "https://www.facebook.com/cmkconstructioninc",
+        "contact_form_url": "https://www.cmkconstructioninc.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_456_cmk_construction_inc_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_456_cmk_construction_inc_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_456_cmk_construction_inc_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.cmkconstructioninc.com/?utm_source=google&utm_medium=organic&utm_campaign=Google%20Business%20Profile&utm_content=Google%20Business%20Profile) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -31758,714 +32688,714 @@
   ],
   "logs": [
     {
-      "id": 3797,
+      "id": 3900,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Digital Agencies & Media Studios' in 'Leeds, UK'. Dispatched 0 outreach messages. Daily emails: 0/60.",
-      "created_at": "2026-12-13 19:03:12"
+      "message": "🏁 AutoPilot Cycle completed for 'Home Remodeling & Contractors' in 'Tampa, FL, USA'. Dispatched 1 outreach messages. Daily emails: 1/60.",
+      "created_at": "2026-12-14 09:06:07"
     },
     {
-      "id": 3796,
+      "id": 3899,
       "level": "WARN",
       "module": "EMAIL",
       "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-13 19:03:12"
+      "created_at": "2026-12-14 09:06:07"
     },
     {
-      "id": 3795,
+      "id": 3898,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for contact@showandtell.agency: Connection unexpectedly closed",
-      "created_at": "2026-12-13 19:03:11"
+      "message": "Gmail SMTP error for office@gomezremodeling.com: Connection unexpectedly closed",
+      "created_at": "2026-12-14 09:06:07"
     },
     {
-      "id": 3794,
+      "id": 3897,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Show + Tell | Branding & Digital Agency' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/show-tell-branding-digital-agency-454.html",
-      "created_at": "2026-12-13 19:03:11"
+      "message": "Audit + Live Demo complete for 'Gomez Remodeling' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/gomez-remodeling-466.html",
+      "created_at": "2026-12-14 09:06:07"
     },
     {
-      "id": 3793,
+      "id": 3896,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Show + Tell | Branding & Digital Agency' -> Desktop: screenshots/lead_454_show_tell_branding_digital_agency_desktop.png | Mobile: screenshots/lead_454_show_tell_branding_digital_agency_mobile.png",
-      "created_at": "2026-12-13 19:03:10"
+      "message": "Live Website Screenshots captured for 'Gomez Remodeling' -> Desktop: screenshots/lead_466_gomez_remodeling_desktop.png | Mobile: screenshots/lead_466_gomez_remodeling_mobile.png",
+      "created_at": "2026-12-14 09:06:05"
     },
     {
-      "id": 3792,
+      "id": 3895,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Show + Tell | Branding & Digital Agency' (https://showandtell.agency/) & capturing screenshots...",
-      "created_at": "2026-12-13 19:03:03"
+      "message": "Auditing 'Gomez Remodeling' (http://gomezremodeling.com/) & capturing screenshots...",
+      "created_at": "2026-12-14 09:05:59"
     },
     {
-      "id": 3791,
+      "id": 3894,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for sales@everything-digital.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-13 19:02:38"
+      "message": "Gmail SMTP error for info@craftlineremodeling.com: Connection unexpectedly closed",
+      "created_at": "2026-12-14 09:05:37"
     },
     {
-      "id": 3790,
+      "id": 3893,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Everything Digital Ltd' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/everything-digital-ltd-453.html",
-      "created_at": "2026-12-13 19:02:38"
+      "message": "Audit + Live Demo complete for 'CraftLine Remodeling' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/craftline-remodeling-465.html",
+      "created_at": "2026-12-14 09:05:37"
     },
     {
-      "id": 3789,
+      "id": 3892,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Everything Digital Ltd' -> Desktop: screenshots/lead_453_everything_digital_ltd_desktop.png | Mobile: screenshots/lead_453_everything_digital_ltd_mobile.png",
-      "created_at": "2026-12-13 19:02:35"
+      "message": "Live Website Screenshots captured for 'CraftLine Remodeling' -> Desktop: screenshots/lead_465_craftline_remodeling_desktop.png | Mobile: screenshots/lead_465_craftline_remodeling_mobile.png",
+      "created_at": "2026-12-14 09:05:30"
     },
     {
-      "id": 3788,
+      "id": 3891,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Everything Digital Ltd' (https://everything-digital.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-13 19:02:27"
+      "message": "Auditing 'CraftLine Remodeling' (https://craftlineremodeling.com/) & capturing screenshots...",
+      "created_at": "2026-12-14 09:05:25"
     },
     {
-      "id": 3787,
+      "id": 3890,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for emily@e-marketingagency.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-13 19:02:05"
+      "message": "Gmail SMTP error for homeleader.renovation@gmail.com: Connection unexpectedly closed",
+      "created_at": "2026-12-14 09:05:07"
     },
     {
-      "id": 3786,
+      "id": 3889,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'E-Marketing Agency' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/e-marketing-agency-452.html",
-      "created_at": "2026-12-13 19:02:05"
+      "message": "Audit + Live Demo complete for 'Home Leader Renovation' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/home-leader-renovation-464.html",
+      "created_at": "2026-12-14 09:05:07"
     },
     {
-      "id": 3785,
+      "id": 3888,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'E-Marketing Agency' -> Desktop: screenshots/lead_452_e_marketing_agency_desktop.png | Mobile: screenshots/lead_452_e_marketing_agency_mobile.png",
-      "created_at": "2026-12-13 19:02:04"
+      "message": "Live Website Screenshots captured for 'Home Leader Renovation' -> Desktop: screenshots/lead_464_home_leader_renovation_desktop.png | Mobile: screenshots/lead_464_home_leader_renovation_mobile.png",
+      "created_at": "2026-12-14 09:04:57"
     },
     {
-      "id": 3784,
+      "id": 3887,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'E-Marketing Agency' (https://www.e-marketingagency.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-13 19:01:58"
+      "message": "Auditing 'Home Leader Renovation' (https://homeleaderrenovation.com/) & capturing screenshots...",
+      "created_at": "2026-12-14 09:04:52"
     },
     {
-      "id": 3783,
+      "id": 3886,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for hello@21degreesdigital.com: Connection unexpectedly closed",
-      "created_at": "2026-12-13 19:01:43"
+      "message": "Gmail SMTP error for michael@peacockalleyremodeling.com: Connection unexpectedly closed",
+      "created_at": "2026-12-14 09:04:37"
     },
     {
-      "id": 3782,
+      "id": 3885,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for '21 Degrees Digital' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/21-degrees-digital-451.html",
-      "created_at": "2026-12-13 19:01:42"
+      "message": "Audit + Live Demo complete for 'Peacock Alley Remodeling' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/peacock-alley-remodeling-463.html",
+      "created_at": "2026-12-14 09:04:37"
     },
     {
-      "id": 3781,
+      "id": 3884,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for '21 Degrees Digital' -> Desktop: screenshots/lead_451_21_degrees_digital_desktop.png | Mobile: screenshots/lead_451_21_degrees_digital_mobile.png",
-      "created_at": "2026-12-13 19:01:39"
+      "message": "Live Website Screenshots captured for 'Peacock Alley Remodeling' -> Desktop: screenshots/lead_463_peacock_alley_remodeling_desktop.png | Mobile: screenshots/lead_463_peacock_alley_remodeling_mobile.png",
+      "created_at": "2026-12-14 09:04:36"
     },
     {
-      "id": 3780,
+      "id": 3883,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing '21 Degrees Digital' (https://www.21degreesdigital.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing) & capturing screenshots...",
-      "created_at": "2026-12-13 19:01:22"
+      "message": "Auditing 'Peacock Alley Remodeling' (https://peacockalleyremodeling.com/) & capturing screenshots...",
+      "created_at": "2026-12-14 09:04:24"
     },
     {
-      "id": 3779,
+      "id": 3882,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for hello@anotherconcept.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-13 19:00:48"
+      "message": "Gmail SMTP error for ydyconstruction@hotmail.com: Connection unexpectedly closed",
+      "created_at": "2026-12-14 09:03:57"
     },
     {
-      "id": 3778,
+      "id": 3881,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Another Concept Digital Agency' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/another-concept-digital-agency-450.html",
-      "created_at": "2026-12-13 19:00:47"
+      "message": "Audit + Live Demo complete for 'YDY Professional Construction LLC' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/ydy-professional-construction-llc-462.html",
+      "created_at": "2026-12-14 09:03:57"
     },
     {
-      "id": 3777,
+      "id": 3880,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Another Concept Digital Agency' -> Desktop: screenshots/lead_450_another_concept_digital_agency_desktop.png | Mobile: screenshots/lead_450_another_concept_digital_agency_mobile.png",
-      "created_at": "2026-12-13 19:00:46"
+      "message": "Live Website Screenshots captured for 'YDY Professional Construction LLC' -> Desktop: screenshots/lead_462_ydy_professional_construction_llc_desktop.png | Mobile: screenshots/lead_462_ydy_professional_construction_llc_mobile.png",
+      "created_at": "2026-12-14 09:03:57"
     },
     {
-      "id": 3776,
+      "id": 3879,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Another Concept Digital Agency' (https://anotherconcept.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-13 19:00:41"
+      "message": "Auditing 'YDY Professional Construction LLC' (http://www.ydyconstruction.com/) & capturing screenshots...",
+      "created_at": "2026-12-14 09:03:51"
     },
     {
-      "id": 3775,
+      "id": 3878,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for media@bobbledigital.com: Connection unexpectedly closed",
-      "created_at": "2026-12-13 19:00:22"
+      "message": "Gmail SMTP error for info@greenremodelinghome.com: Connection unexpectedly closed",
+      "created_at": "2026-12-14 09:03:31"
     },
     {
-      "id": 3774,
+      "id": 3877,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Bobble Digital' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/bobble-digital-449.html",
-      "created_at": "2026-12-13 19:00:22"
+      "message": "Audit + Live Demo complete for 'Green Home Remodeling FL' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/green-home-remodeling-fl-461.html",
+      "created_at": "2026-12-14 09:03:31"
     },
     {
-      "id": 3773,
+      "id": 3876,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Bobble Digital' -> Desktop: screenshots/lead_449_bobble_digital_desktop.png | Mobile: screenshots/lead_449_bobble_digital_mobile.png",
-      "created_at": "2026-12-13 19:00:21"
+      "message": "Live Website Screenshots captured for 'Green Home Remodeling FL' -> Desktop: screenshots/lead_461_green_home_remodeling_fl_desktop.png | Mobile: screenshots/lead_461_green_home_remodeling_fl_mobile.png",
+      "created_at": "2026-12-14 09:03:30"
     },
     {
-      "id": 3772,
+      "id": 3875,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Bobble Digital' (https://www.bobbledigital.com/) & capturing screenshots...",
-      "created_at": "2026-12-13 19:00:15"
+      "message": "Auditing 'Green Home Remodeling FL' (https://tampa.greenremodelinghome.com/) & capturing screenshots...",
+      "created_at": "2026-12-14 09:03:24"
     },
     {
-      "id": 3771,
+      "id": 3874,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@smlsolutions.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-13 19:00:00"
+      "message": "Gmail SMTP error for ryan@mikemuddm.com: Connection unexpectedly closed",
+      "created_at": "2026-12-14 09:02:51"
     },
     {
-      "id": 3770,
+      "id": 3873,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'SML Solutions LTD | Multi-Award Winning Digital Agency' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/sml-solutions-ltd-multi-award-winning-digital-448.html",
-      "created_at": "2026-12-13 19:00:00"
+      "message": "Audit + Live Demo complete for 'Mike Mudd Management' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/mike-mudd-management-460.html",
+      "created_at": "2026-12-14 09:02:51"
     },
     {
-      "id": 3769,
+      "id": 3872,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'SML Solutions LTD | Multi-Award Winning Digital Agency' -> Desktop: screenshots/lead_448_sml_solutions_ltd_multi_award_winning_digital_agency_desktop.png | Mobile: screenshots/lead_448_sml_solutions_ltd_multi_award_winning_digital_agency_mobile.png",
-      "created_at": "2026-12-13 18:59:40"
+      "message": "Live Website Screenshots captured for 'Mike Mudd Management' -> Desktop: screenshots/lead_460_mike_mudd_management_desktop.png | Mobile: screenshots/lead_460_mike_mudd_management_mobile.png",
+      "created_at": "2026-12-14 09:02:50"
     },
     {
-      "id": 3768,
+      "id": 3871,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'SML Solutions LTD | Multi-Award Winning Digital Agency' (https://www.smlsolutions.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-13 18:59:16"
+      "message": "Auditing 'Mike Mudd Management' (https://www.mikemuddm.com/) & capturing screenshots...",
+      "created_at": "2026-12-14 09:02:44"
     },
     {
-      "id": 3767,
+      "id": 3870,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for hello@swypecreative.com: Connection unexpectedly closed",
-      "created_at": "2026-12-13 18:58:59"
+      "message": "Gmail SMTP error for admin@elitebuilderrenovation.com: Connection unexpectedly closed",
+      "created_at": "2026-12-14 09:02:19"
     },
     {
-      "id": 3766,
+      "id": 3869,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Swype® Creative Digital Agency' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/swype-creative-digital-agency-447.html",
-      "created_at": "2026-12-13 18:58:59"
+      "message": "Audit + Live Demo complete for 'Elite Builder Renovation' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/elite-builder-renovation-459.html",
+      "created_at": "2026-12-14 09:02:19"
     },
     {
-      "id": 3765,
+      "id": 3868,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Swype® Creative Digital Agency' -> Desktop: screenshots/lead_447_swype_creative_digital_agency_desktop.png | Mobile: screenshots/lead_447_swype_creative_digital_agency_mobile.png",
-      "created_at": "2026-12-13 18:58:58"
+      "message": "Live Website Screenshots captured for 'Elite Builder Renovation' -> Desktop: screenshots/lead_459_elite_builder_renovation_desktop.png | Mobile: screenshots/lead_459_elite_builder_renovation_mobile.png",
+      "created_at": "2026-12-14 09:02:18"
     },
     {
-      "id": 3764,
+      "id": 3867,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Swype® Creative Digital Agency' (https://www.swypecreative.com/) & capturing screenshots...",
-      "created_at": "2026-12-13 18:58:52"
+      "message": "Auditing 'Elite Builder Renovation' (https://elitebuilderrenovation.com/) & capturing screenshots...",
+      "created_at": "2026-12-14 09:02:13"
     },
     {
-      "id": 3763,
+      "id": 3866,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for dominic@bolser.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-13 18:58:31"
+      "message": "Gmail SMTP error for info@stepuphomeimprovements.com: Connection unexpectedly closed",
+      "created_at": "2026-12-14 09:01:42"
     },
     {
-      "id": 3762,
+      "id": 3865,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Bolser Digital Agency' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/bolser-digital-agency-446.html",
-      "created_at": "2026-12-13 18:58:30"
+      "message": "Audit + Live Demo complete for 'Step Up Home Improvements' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/step-up-home-improvements-458.html",
+      "created_at": "2026-12-14 09:01:42"
     },
     {
-      "id": 3761,
+      "id": 3864,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Bolser Digital Agency' -> Desktop: screenshots/lead_446_bolser_digital_agency_desktop.png | Mobile: screenshots/lead_446_bolser_digital_agency_mobile.png",
-      "created_at": "2026-12-13 18:58:30"
+      "message": "Live Website Screenshots captured for 'Step Up Home Improvements' -> Desktop: screenshots/lead_458_step_up_home_improvements_desktop.png | Mobile: screenshots/lead_458_step_up_home_improvements_mobile.png",
+      "created_at": "2026-12-14 09:01:41"
     },
     {
-      "id": 3760,
+      "id": 3863,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Bolser Digital Agency' (https://bolser.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-13 18:58:24"
+      "message": "Auditing 'Step Up Home Improvements' (http://stepuphomeimprovements.com/) & capturing screenshots...",
+      "created_at": "2026-12-14 09:01:35"
     },
     {
-      "id": 3759,
+      "id": 3862,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@trio-media.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-13 18:57:59"
+      "message": "Gmail SMTP error for info@spdc.net: Connection unexpectedly closed",
+      "created_at": "2026-12-14 09:01:20"
     },
     {
-      "id": 3758,
+      "id": 3861,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Trio Media' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/trio-media-445.html",
-      "created_at": "2026-12-13 18:57:58"
+      "message": "Audit + Live Demo complete for 'Salt & Pepper Construction' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/salt-pepper-construction-457.html",
+      "created_at": "2026-12-14 09:01:19"
     },
     {
-      "id": 3757,
+      "id": 3860,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Trio Media' -> Desktop: screenshots/lead_445_trio_media_desktop.png | Mobile: screenshots/lead_445_trio_media_mobile.png",
-      "created_at": "2026-12-13 18:57:54"
+      "message": "Live Website Screenshots captured for 'Salt & Pepper Construction' -> Desktop: screenshots/lead_457_salt_pepper_construction_desktop.png | Mobile: screenshots/lead_457_salt_pepper_construction_mobile.png",
+      "created_at": "2026-12-14 09:01:18"
     },
     {
-      "id": 3756,
+      "id": 3859,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Trio Media' (https://trio-media.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-13 18:57:47"
+      "message": "Auditing 'Salt & Pepper Construction' (https://www.saltandpepperconstruction.com/tampa/?utm_source=GBP&utm_medium=GBP&utm_campaign=GBP+Tampa+Website+Click&utm_id=tampa) & capturing screenshots...",
+      "created_at": "2026-12-14 09:01:13"
     },
     {
-      "id": 3755,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for hello@enjoy-digital.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-13 18:57:28"
-    },
-    {
-      "id": 3754,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Enjoy Digital' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/enjoy-digital-444.html",
-      "created_at": "2026-12-13 18:57:28"
-    },
-    {
-      "id": 3753,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Enjoy Digital' -> Desktop: screenshots/lead_444_enjoy_digital_desktop.png | Mobile: screenshots/lead_444_enjoy_digital_mobile.png",
-      "created_at": "2026-12-13 18:57:26"
-    },
-    {
-      "id": 3752,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Enjoy Digital' (https://www.enjoy-digital.co.uk/?utm_source=google&utm_medium=gmb) & capturing screenshots...",
-      "created_at": "2026-12-13 18:57:17"
-    },
-    {
-      "id": 3751,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for hello@creode.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-13 18:56:50"
-    },
-    {
-      "id": 3750,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Creode' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/creode-443.html",
-      "created_at": "2026-12-13 18:56:50"
-    },
-    {
-      "id": 3749,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Creode' -> Desktop: screenshots/lead_443_creode_desktop.png | Mobile: screenshots/lead_443_creode_mobile.png",
-      "created_at": "2026-12-13 18:56:48"
-    },
-    {
-      "id": 3748,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Creode' (https://creode.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-13 18:56:40"
-    },
-    {
-      "id": 3747,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Digital Agencies & Media Studios' in 'Leeds, UK': Saved 12 new unique leads to database.",
-      "created_at": "2026-12-13 18:56:40"
-    },
-    {
-      "id": 3746,
+      "id": 3858,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 3 without IG).",
-      "created_at": "2026-12-13 18:56:40"
+      "message": "📱 [OUTREACH 1/12] Contacted 'CMK Construction, Inc' via WhatsApp/Phone at (813) 379-2116",
+      "created_at": "2026-12-14 09:00:53"
     },
     {
-      "id": 3745,
+      "id": 3857,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (813) 379-2116 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-14 09:00:53"
+    },
+    {
+      "id": 3856,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'CMK Construction, Inc' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/cmk-construction-inc-456.html",
+      "created_at": "2026-12-14 09:00:53"
+    },
+    {
+      "id": 3855,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'CMK Construction, Inc' -> Desktop: screenshots/lead_456_cmk_construction_inc_desktop.png | Mobile: screenshots/lead_456_cmk_construction_inc_mobile.png",
+      "created_at": "2026-12-14 09:00:51"
+    },
+    {
+      "id": 3854,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'CMK Construction, Inc' (https://www.cmkconstructioninc.com/?utm_source=google&utm_medium=organic&utm_campaign=Google%20Business%20Profile&utm_content=Google%20Business%20Profile) & capturing screenshots...",
+      "created_at": "2026-12-14 09:00:44"
+    },
+    {
+      "id": 3853,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for tampabayareacc@gmail.com: Connection unexpectedly closed",
+      "created_at": "2026-12-14 09:00:17"
+    },
+    {
+      "id": 3852,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Bay Area Contracting and Construction' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/bay-area-contracting-and-construction-455.html",
+      "created_at": "2026-12-14 09:00:16"
+    },
+    {
+      "id": 3851,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Bay Area Contracting and Construction' -> Desktop: screenshots/lead_455_bay_area_contracting_and_construction_desktop.png | Mobile: screenshots/lead_455_bay_area_contracting_and_construction_mobile.png",
+      "created_at": "2026-12-14 09:00:14"
+    },
+    {
+      "id": 3850,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Bay Area Contracting and Construction' (http://bayareacnc.com/) & capturing screenshots...",
+      "created_at": "2026-12-14 09:00:08"
+    },
+    {
+      "id": 3849,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Home Remodeling & Contractors' in 'Tampa, FL, USA': Saved 12 new unique leads to database.",
+      "created_at": "2026-12-14 09:00:08"
+    },
+    {
+      "id": 3848,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Daniel Latto Digital Marketing Agency' — no real client Instagram ID found.",
-      "created_at": "2026-12-13 18:56:40"
+      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 10 without IG).",
+      "created_at": "2026-12-14 09:00:08"
     },
     {
-      "id": 3744,
+      "id": 3847,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Spike®' — no real client Instagram ID found.",
-      "created_at": "2026-12-13 18:56:37"
+      "message": "Skipped 'Top Notch Remodelers LLC' — no real client Instagram ID found.",
+      "created_at": "2026-12-14 09:00:08"
     },
     {
-      "id": 3743,
+      "id": 3846,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'SOS Marketing' — no real client Instagram ID found.",
-      "created_at": "2026-12-13 18:56:35"
+      "message": "Skipped 'Capital Home Builders LLC | Tampa' — no real client Instagram ID found.",
+      "created_at": "2026-12-14 09:00:07"
     },
     {
-      "id": 3742,
+      "id": 3845,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Onsite Construction & Restoration' — no real client Instagram ID found.",
+      "created_at": "2026-12-14 08:59:55"
+    },
+    {
+      "id": 3844,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Limitless Construction & Remodel LLC.' — no real client Instagram ID found.",
+      "created_at": "2026-12-14 08:59:54"
+    },
+    {
+      "id": 3843,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'EXPERT General Contractors Tampa Bay' — no real client Instagram ID found.",
+      "created_at": "2026-12-14 08:59:53"
+    },
+    {
+      "id": 3842,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Revive Design and Renovation' — no real client Instagram ID found.",
+      "created_at": "2026-12-14 08:59:51"
+    },
+    {
+      "id": 3841,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Mason Homes Inc.' — no real client Instagram ID found.",
+      "created_at": "2026-12-14 08:59:50"
+    },
+    {
+      "id": 3840,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Premiere Builders & Remodeling' — no real client Instagram ID found.",
+      "created_at": "2026-12-14 08:59:50"
+    },
+    {
+      "id": 3839,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Pombo's Screen Enclosures' — no real client Instagram ID found.",
+      "created_at": "2026-12-14 08:59:48"
+    },
+    {
+      "id": 3838,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'North Tampa Rescreening' — no real client Instagram ID found.",
+      "created_at": "2026-12-14 08:59:36"
+    },
+    {
+      "id": 3837,
       "level": "INFO",
       "module": "SCRAPER",
       "message": "Google Maps scraping finished: 30 new real businesses.",
-      "created_at": "2026-12-13 18:56:33"
+      "created_at": "2026-12-14 08:59:27"
     },
     {
-      "id": 3741,
+      "id": 3836,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #30: Flaunt Digital | Marketing agency | Phone: +44 113 460 1232 | Address: Marshalls Mill, Holbeck, Leeds LS11 9YJ, United Kingdom | Rating: 5.0 (4 reviews) | Website: https://flauntdigital.com/",
-      "created_at": "2026-12-13 18:56:33"
+      "message": "REAL BUSINESS #30: Lindross Remodeling | Contractor | Phone: (727) 330-3995 | Address: 8473 W Linebaugh Ave, Tampa, FL 33625 | Rating: 5.0 (21 reviews) | Website: http://www.lindrossremodeling.com/",
+      "created_at": "2026-12-14 08:59:27"
     },
     {
-      "id": 3740,
+      "id": 3835,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #29: One Nine Nine | Marketing agency | Phone: +44 113 844 4111 | Address: The Leeming Building, Vicar Ln, Leeds LS2 7JF, United Kingdom | Rating: 5.0 (14 reviews) | Website: https://www.oneninenine.agency/",
-      "created_at": "2026-12-13 18:56:23"
+      "message": "REAL BUSINESS #29: Renuity Home Improvement of Tampa | Bathroom remodeler | Phone: (813) 822-4105 | Address: 5910 Benjamin Center Dr Ste 110, Tampa, FL 33634 | Rating: 4.7 (665 reviews) | Website: https://renuityhome.com/florida/tampa-fl/?utm_source=gmb&utm_medium=Yext&y_source=1_NjY1MDE4OTAtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+      "created_at": "2026-12-14 08:59:21"
     },
     {
-      "id": 3739,
+      "id": 3834,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #28: Rejuvenate Digital | Marketing agency | Phone: +44 113 275 9580 | Address: The Waterscape, 42 Leeds and Bradford Rd, Kirkstall, Leeds LS5 3EG, United Kingdom | Rating: 4.7 (12 reviews) | Website: http://www.rejuvenate.digital/",
-      "created_at": "2026-12-13 18:56:16"
+      "message": "REAL BUSINESS #28: GM Construction Tampa | General contractor | Phone: (813) 437-9431 | Address: 6506 N Florida Ave #204, Tampa, FL 33604 | Rating: 4.8 (16 reviews) | Website: https://www.gmconstructiontpa.com/",
+      "created_at": "2026-12-14 08:59:16"
     },
     {
-      "id": 3738,
+      "id": 3833,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #27: Zeal | Marketing agency | Phone: +44 113 887 3070 | Address: 26 York Pl, Leeds LS1 2EY, United Kingdom | Rating: 4.7 (26 reviews) | Website: https://wehavezeal.com/",
-      "created_at": "2026-12-13 18:56:08"
+      "message": "REAL BUSINESS #27: BAYCORE BUILDERS & REMODELING | Remodeler | Phone: (352) 804-2995 | Address: N/A | Rating: 5.0 (25 reviews) | Website: https://baycorebuild.com/",
+      "created_at": "2026-12-14 08:59:09"
     },
     {
-      "id": 3737,
+      "id": 3832,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #26: CD Digital Marketing | Marketing agency | Phone: +44 7934 970965 | Address: Woodlands House, Off Station Rd, Horsforth, Leeds LS18 5NL, United Kingdom | Rating: 5.0 (20 reviews) | Website: http://cddigitalmarketing.co.uk/",
-      "created_at": "2026-12-13 18:54:50"
+      "message": "REAL BUSINESS #26: Eminence Constructions Corp | Remodeler | Phone: (813) 784-2706 | Address: 3030 N Rocky Point Dr W Ste 150, Tampa, FL 33607 | Rating: 5.0 (56 reviews) | Website: https://www.kitchenandbathremodel.pro/",
+      "created_at": "2026-12-14 08:59:03"
     },
     {
-      "id": 3736,
+      "id": 3831,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #25: Ascensor | Marketing agency | Phone: +44 113 831 4400 | Address: Ascensor Digital Agency, Block 1, City West Office Park, The Blvd, Leeds LS12 6FB, United Kingdom | Rating: 5.0 (29 reviews) | Website: http://www.ascensor.com/",
-      "created_at": "2026-12-13 18:54:43"
+      "message": "REAL BUSINESS #25: Tampa Bay General Contractors | General contractor | Phone: (813) 335-5562 | Address: 4532 W Kennedy Blvd #500, Tampa, FL 33609 | Rating: 5.0 (112 reviews) | Website: http://www.tampabaygeneralcontractors.com/",
+      "created_at": "2026-12-14 08:58:56"
     },
     {
-      "id": 3735,
+      "id": 3830,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Agency Forty | Marketing agency | Phone: +44 845 519 8540 | Address: Platform, New Station St, Leeds LS1 4JB, United Kingdom | Rating: 5.0 (11 reviews) | Website: http://www.agencyforty.com/",
-      "created_at": "2026-12-13 18:54:38"
+      "message": "REAL BUSINESS #24: TomCo Solutions Inc | Home builder | Phone: (813) 922-2299 | Address: 412 E Madison St #1209, Tampa, FL 33602 | Rating: 4.9 (34 reviews) | Website: https://tomcosolutions.com/",
+      "created_at": "2026-12-14 08:58:50"
     },
     {
-      "id": 3734,
+      "id": 3829,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: ilk Agency | Marketing agency | Phone: +44 113 242 9174 | Address: 3 The Blvd, Leeds LS10 1PZ, United Kingdom | Rating: 4.8 (13 reviews) | Website: https://ilk.agency/?utm_source=google&utm_medium=organic&utm_term=gbp-listing",
-      "created_at": "2026-12-13 18:54:30"
+      "message": "REAL BUSINESS #23: CASK Construction | Custom home builder | Phone: (727) 201-2551 | Address: 900 16th St N, St. Petersburg, FL 33705 | Rating: 5.0 (33 reviews) | Website: https://caskconstruction.com/",
+      "created_at": "2026-12-14 08:58:41"
     },
     {
-      "id": 3733,
+      "id": 3828,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: The Wonder Agency | Marketing agency | Phone: +44 113 467 3666 | Address: Studio 27, 46 The Calls, Leeds LS2 7EY, United Kingdom | Rating: 5.0 (8 reviews) | Website: https://wonderagency.co.uk/",
-      "created_at": "2026-12-13 18:54:22"
+      "message": "REAL BUSINESS #22: Gomez Remodeling | Remodeler | Phone: (813) 846-6505 | Address: 9213 Lazy Ln, Tampa, FL 33614 | Rating: 5.0 (40 reviews) | Website: http://gomezremodeling.com/",
+      "created_at": "2026-12-14 08:58:33"
     },
     {
-      "id": 3732,
+      "id": 3827,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Bee Social Marketing | Internet marketing service | Phone: +44 333 344 4424 | Address: 3rd Floor, Cubo, 6 Wellington Pl, Leeds LS1 4AP, United Kingdom | Rating: 4.9 (35 reviews) | Website: http://beesocialmarketing.co.uk/",
-      "created_at": "2026-12-13 18:54:14"
+      "message": "REAL BUSINESS #21: CraftLine Remodeling | Kitchen remodeler | Phone: (813) 522-4359 | Address: 306 E Tyler St, Tampa, FL 33602 | Rating: 5.0 (127 reviews) | Website: https://craftlineremodeling.com/",
+      "created_at": "2026-12-14 08:58:24"
     },
     {
-      "id": 3731,
+      "id": 3826,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Engage | Marketing agency | Phone: +44 113 457 4090 | Address: Munro House, Duke St, Leeds LS9 8AG, United Kingdom | Rating: 5.0 (39 reviews) | Website: http://engage.agency/?utm_source=google&utm_medium=organic&utm_campaign=local_seo&utm_content=gbp",
-      "created_at": "2026-12-13 18:54:07"
+      "message": "REAL BUSINESS #20: Home Leader Renovation | Kitchen remodeler | Phone: (813) 697-2226 | Address: 6813 E Ida St, Tampa, FL 33610 | Rating: 4.8 (56 reviews) | Website: https://homeleaderrenovation.com/",
+      "created_at": "2026-12-14 08:58:12"
     },
     {
-      "id": 3730,
+      "id": 3825,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Fleek Marketing | Marketing agency | Phone: +44 113 493 1819 | Address: 5, Carrwood Park, Selby Rd, Leeds LS15 4LG, United Kingdom | Rating: 4.9 (114 reviews) | Website: https://fleek.marketing/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
-      "created_at": "2026-12-13 18:53:59"
+      "message": "REAL BUSINESS #19: Peacock Alley Remodeling | Bathroom remodeler | Phone: (813) 392-8180 | Address: 1646 W Snow Ave #129, Tampa, FL 33606 | Rating: 5.0 (183 reviews) | Website: https://peacockalleyremodeling.com/",
+      "created_at": "2026-12-14 08:57:59"
     },
     {
-      "id": 3729,
+      "id": 3824,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: Our Agency | Marketing agency | Phone: +44 113 519 8884 | Address: White Rose Park, Millshaw Park Ln, Leeds LS11 0NE, United Kingdom | Rating: 5.0 (26 reviews) | Website: https://www.our-agency.co.uk/",
-      "created_at": "2026-12-13 18:53:52"
+      "message": "REAL BUSINESS #18: YDY Professional Construction LLC | Kitchen remodeler | Phone: (813) 451-9780 | Address: 8711 N Temple Ave, Tampa, FL 33617 | Rating: 4.8 (100 reviews) | Website: http://www.ydyconstruction.com/",
+      "created_at": "2026-12-14 08:57:52"
     },
     {
-      "id": 3728,
+      "id": 3823,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Rise Digital Marketing | Marketing agency | Phone: +44 113 292 6920 | Address: Suite 9, Madison Offices, Nursery Ln, Leeds LS17 7HW, United Kingdom | Rating: 4.8 (22 reviews) | Website: https://www.risedigitalmarketing.co.uk/",
-      "created_at": "2026-12-13 18:53:19"
+      "message": "REAL BUSINESS #17: Top Notch Remodelers LLC | Remodeler | Phone: (813) 513-0029 | Address: 5688 W Crenshaw St #100, Tampa, FL 33634 | Rating: 4.9 (226 reviews) | Website: https://www.topnotchremodelers.com/?utm_source=google&utm_medium=profile",
+      "created_at": "2026-12-14 08:57:46"
     },
     {
-      "id": 3727,
+      "id": 3822,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Leeds Digital® | Marketing agency | Phone: +44 7833 622944 | Address: 125 Albion St, Leeds LS2 8ES, United Kingdom | Rating: 4.4 (7 reviews) | Website: https://www.leedsdigital.com/?utm_source=googlelocal&utm_medium=listing&utm_campaign=googleplaceslisting",
-      "created_at": "2026-12-13 18:53:11"
+      "message": "REAL BUSINESS #16: Capital Home Builders LLC | Tampa | Kitchen remodeler | Phone: (727) 428-6664 | Address: 7616 W Courtney Campbell Cswy Unit 601, Tampa, FL 33607 | Rating: 5.0 (28 reviews) | Website: https://capitalhomebuild.com/",
+      "created_at": "2026-12-14 08:57:39"
     },
     {
-      "id": 3726,
+      "id": 3821,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Show + Tell | Branding & Digital Agency | Website designer | Phone: +44 113 487 6655 | Address: 3rd Floor, 6 Wellington Pl, Leeds LS1 4AP, United Kingdom | Rating: 4.9 (48 reviews) | Website: https://showandtell.agency/",
-      "created_at": "2026-12-13 18:53:04"
+      "message": "REAL BUSINESS #15: Green Home Remodeling FL | Kitchen remodeler | Phone: (656) 226-9787 | Address: 6601 Memorial Hwy Ste 216, Tampa, FL 33615 | Rating: 5.0 (21 reviews) | Website: https://tampa.greenremodelinghome.com/",
+      "created_at": "2026-12-14 08:57:22"
     },
     {
-      "id": 3725,
+      "id": 3820,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Daniel Latto Digital Marketing Agency | Marketing agency | Phone: +44 7888 860132 | Address: Ste 59, 33 Great George St, Leeds LS1 3AJ, United Kingdom | Rating: 4.9 (45 reviews) | Website: https://daniellatto.co.uk/digital-marketing-agency-leeds/",
-      "created_at": "2026-12-13 18:52:58"
+      "message": "REAL BUSINESS #14: Mike Mudd Management | Contractor | Phone: (813) 214-5053 | Address: 2502 N Howard Ave #209, Tampa, FL 33607 | Rating: 5.0 (104 reviews) | Website: https://www.mikemuddm.com/",
+      "created_at": "2026-12-14 08:57:16"
     },
     {
-      "id": 3724,
+      "id": 3819,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Spike® | Marketing agency | Phone: +44 113 278 0689 | Address: Marshall St, Holbeck, Leeds LS11 9YP, United Kingdom | Rating: 4.9 (19 reviews) | Website: https://spike.digital/?utm_source=google&utm_medium=gmb&utm_campaign=gmbleeds",
-      "created_at": "2026-12-13 18:52:48"
+      "message": "REAL BUSINESS #13: Elite Builder Renovation | Remodeler | Phone: (813) 743-5354 | Address: 2510 Lorraine St, Tampa, FL 33614 | Rating: 5.0 (64 reviews) | Website: https://elitebuilderrenovation.com/",
+      "created_at": "2026-12-14 08:57:10"
     },
     {
-      "id": 3723,
+      "id": 3818,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Everything Digital Ltd | Marketing agency | Phone: +44 7745 528158 | Address: Everything Digital, 93-99 Mabgate, Leeds LS9 7DR, United Kingdom | Rating: 4.7 (16 reviews) | Website: https://everything-digital.co.uk/",
-      "created_at": "2026-12-13 18:52:41"
+      "message": "REAL BUSINESS #12: Onsite Construction & Restoration | Construction company | Phone: (813) 394-8783 | Address: 1305 N Armenia Ave, Tampa, FL 33607 | Rating: 4.8 (96 reviews) | Website: https://onsiteconstructionllc.com/",
+      "created_at": "2026-12-14 08:57:04"
     },
     {
-      "id": 3722,
+      "id": 3817,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: E-Marketing Agency | Marketing agency | Phone: +44 7811 983866 | Address: Unit 5B, Morwick Hall, York Rd, Leeds LS15 4TA, United Kingdom | Rating: 5.0 (58 reviews) | Website: https://www.e-marketingagency.co.uk/",
-      "created_at": "2026-12-13 18:52:33"
+      "message": "REAL BUSINESS #11: Limitless Construction & Remodel LLC. | Construction company | Phone: (813) 928-2438 | Address: 16610 Mandy Ln, Tampa, FL 33618 | Rating: 5.0 (48 reviews) | Website: http://limitlessresto.com/",
+      "created_at": "2026-12-14 08:56:56"
     },
     {
-      "id": 3721,
+      "id": 3816,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: 21 Degrees Digital | Marketing agency | Phone: +44 113 531 5081 | Address: Biz Hub, One City West, Holbeck, Leeds LS12 6NJ, United Kingdom | Rating: 4.7 (30 reviews) | Website: https://www.21degreesdigital.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing",
-      "created_at": "2026-12-13 18:52:28"
+      "message": "REAL BUSINESS #10: EXPERT General Contractors Tampa Bay | General contractor | Phone: (813) 921-2664 | Address: 601 S Harbour Island Blvd Ste 113, Tampa, FL 33602 | Rating: 5.0 (43 reviews) | Website: https://www.generalcontractorstampabay.site/",
+      "created_at": "2026-12-14 08:56:51"
     },
     {
-      "id": 3720,
+      "id": 3815,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Another Concept Digital Agency | Marketing agency | Phone: N/A | Address: calls wharf, 2 The Calls, Leeds LS2 7JU, United Kingdom | Rating: 5.0 (21 reviews) | Website: https://anotherconcept.co.uk/",
-      "created_at": "2026-12-13 18:52:19"
+      "message": "REAL BUSINESS #9: Step Up Home Improvements | Remodeler | Phone: (561) 660-0997 | Address: 4401 E Hillsborough Ave, Tampa, FL 33610 | Rating: 4.9 (336 reviews) | Website: http://stepuphomeimprovements.com/",
+      "created_at": "2026-12-14 08:56:44"
     },
     {
-      "id": 3719,
+      "id": 3814,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Bobble Digital | Marketing agency | Phone: +44 113 468 3902 | Address: Ste 1.07, Department, 4 The Blvd, Leeds LS10 1PZ, United Kingdom | Rating: 4.9 (37 reviews) | Website: https://www.bobbledigital.com/",
-      "created_at": "2026-12-13 18:52:11"
+      "message": "REAL BUSINESS #8: Salt & Pepper Construction | Remodeler | Phone: (813) 536-5344 | Address: 3113 N Armenia Ave, Tampa, FL 33607 | Rating: 4.8 (123 reviews) | Website: https://www.saltandpepperconstruction.com/tampa/?utm_source=GBP&utm_medium=GBP&utm_campaign=GBP+Tampa+Website+Click&utm_id=tampa",
+      "created_at": "2026-12-14 08:56:38"
     },
     {
-      "id": 3718,
+      "id": 3813,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: SOS Marketing | Marketing agency | Phone: +44 113 294 8871 | Address: The Leeming Building, Ludgate Hill, Leeds LS2 7HZ, United Kingdom | Rating: 5.0 (43 reviews) | Website: http://www.sosmarketing.uk/",
-      "created_at": "2026-12-13 18:52:04"
+      "message": "REAL BUSINESS #7: CMK Construction, Inc | Kitchen remodeler | Phone: (813) 379-2116 | Address: 13329 W Hillsborough Ave #104, Tampa, FL 33635 | Rating: 4.9 (424 reviews) | Website: https://www.cmkconstructioninc.com/?utm_source=google&utm_medium=organic&utm_campaign=Google%20Business%20Profile&utm_content=Google%20Business%20Profile",
+      "created_at": "2026-12-14 08:56:32"
     },
     {
-      "id": 3717,
+      "id": 3812,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: SML Solutions LTD | Multi-Award Winning Digital Agency | Website designer | Phone: +44 113 821 4545 | Address: Crown House, 94 Armley Rd, Armley, Leeds LS12 2EJ, United Kingdom | Rating: 5.0 (104 reviews) | Website: https://www.smlsolutions.co.uk/",
-      "created_at": "2026-12-13 18:51:55"
+      "message": "REAL BUSINESS #6: Bay Area Contracting and Construction | General contractor | Phone: (813) 385-7242 | Address: 8907 N Ola Ave, Tampa, FL 33604 | Rating: 5.0 (24 reviews) | Website: http://bayareacnc.com/",
+      "created_at": "2026-12-14 08:56:25"
     },
     {
-      "id": 3716,
+      "id": 3811,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Swype® Creative Digital Agency | Marketing agency | Phone: +44 113 873 0623 | Address: 7 Park Row, Leeds LS1 5HD, United Kingdom | Rating: 5.0 (34 reviews) | Website: https://www.swypecreative.com/",
-      "created_at": "2026-12-13 18:51:30"
+      "message": "REAL BUSINESS #5: Revive Design and Renovation | Remodeler | Phone: (813) 730-4954 | Address: 3102 W Kennedy Blvd, Tampa, FL 33609 | Rating: 4.9 (434 reviews) | Website: https://www.revivedesignandrenovation.com/?utm_source=gmb&utm_medium=organic&utm_campaign=tampa",
+      "created_at": "2026-12-14 08:56:16"
     },
     {
-      "id": 3715,
+      "id": 3810,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Bolser Digital Agency | Marketing agency | Phone: +44 113 250 3335 | Address: Ground Floor, MARSHALL COURT, Marshall St, Holbeck, Leeds LS11 9YP, United Kingdom | Rating: 5.0 (30 reviews) | Website: https://bolser.co.uk/",
-      "created_at": "2026-12-13 18:51:23"
+      "message": "REAL BUSINESS #4: Mason Homes Inc. | Construction company | Phone: (813) 999-5910 | Address: 5816 Little River Dr, Tampa, FL 33615 | Rating: 5.0 (71 reviews) | Website: https://masonhomesconstruction.com/",
+      "created_at": "2026-12-14 08:56:10"
     },
     {
-      "id": 3714,
+      "id": 3809,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Trio Media | Marketing agency | Phone: +44 113 733 2020 | Address: Regents Court, Harrogate Rd, Chapel Allerton, Leeds LS7 3PD, United Kingdom | Rating: 4.9 (43 reviews) | Website: https://trio-media.co.uk/",
-      "created_at": "2026-12-13 18:51:17"
+      "message": "REAL BUSINESS #3: Premiere Builders & Remodeling | Remodeler | Phone: (813) 998-4828 | Address: 5103 Memorial Hwy, Tampa, FL 33634 | Rating: 4.9 (219 reviews) | Website: https://premiere-builders.net/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+      "created_at": "2026-12-14 08:56:04"
     },
     {
-      "id": 3713,
+      "id": 3808,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Enjoy Digital | Marketing agency | Phone: +44 113 389 9770 | Address: 23 The Calls, Leeds LS2 7EH, United Kingdom | Rating: 4.9 (31 reviews) | Website: https://www.enjoy-digital.co.uk/?utm_source=google&utm_medium=gmb",
-      "created_at": "2026-12-13 18:51:07"
+      "message": "REAL BUSINESS #2: Pombo's Screen Enclosures | Contractor | Phone: (813) 323-7433 | Address: 5704 W Sligh Ave, Tampa, FL 33634 | Rating: 4.7 (118 reviews) | Website: http://www.pomboscontracting.com/",
+      "created_at": "2026-12-14 08:55:57"
     },
     {
-      "id": 3712,
+      "id": 3807,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Creode | Marketing agency | Phone: +44 113 834 3635 | Address: Creode Ltd, 12 S Parade, Leeds LS1 5QS, United Kingdom | Rating: 4.7 (7 reviews) | Website: https://creode.co.uk/",
-      "created_at": "2026-12-13 18:50:59"
+      "message": "REAL BUSINESS #1: North Tampa Rescreening | Screen repair service | Phone: (813) 598-0269 | Address: 19222 Wind Dancer St, Lutz, FL 33558 | Rating: 4.9 (128 reviews) | Website: http://www.northtamparescreening.com/",
+      "created_at": "2026-12-14 08:55:38"
     },
     {
-      "id": 3711,
+      "id": 3806,
       "level": "INFO",
       "module": "SCRAPER",
-      "message": "Collected 90 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-13 18:50:52"
+      "message": "Collected 92 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-14 08:55:04"
     },
     {
-      "id": 3710,
+      "id": 3805,
       "level": "INFO",
       "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Digital Agencies & Media Studios in Leeds, UK' (target 30 new leads)",
-      "created_at": "2026-12-13 18:49:30"
+      "message": "Opening real Google Maps and searching: 'Home Remodeling & Contractors in Tampa, FL, USA' (target 30 new leads)",
+      "created_at": "2026-12-14 08:53:40"
     },
     {
-      "id": 3709,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #35: 'Digital Agencies & Media Studios' in 'Leeds, UK' (Batch Goal: 12 leads).",
-      "created_at": "2026-12-13 18:49:30"
-    },
-    {
-      "id": 3708,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@alorestaurant.com: Connection unexpectedly closed",
-      "created_at": "2026-12-13 18:49:30"
-    },
-    {
-      "id": 3707,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@kosttoronto.com: Connection unexpectedly closed",
-      "created_at": "2026-12-13 18:49:30"
-    },
-    {
-      "id": 3706,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@byblosdowntown.com: Connection unexpectedly closed",
-      "created_at": "2026-12-13 18:49:30"
-    },
-    {
-      "id": 3705,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-13 18:49:29"
-    },
-    {
-      "id": 3704,
+      "id": 3804,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-13 18:49:29"
+      "message": "🌍 Auto-Rotating to Target #36: 'Home Remodeling & Contractors' in 'Tampa, FL, USA' (Batch Goal: 12 leads).",
+      "created_at": "2026-12-14 08:53:40"
     },
     {
-      "id": 3703,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-13 16:58:58"
-    },
-    {
-      "id": 3702,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-13 02:32:43"
-    },
-    {
-      "id": 3701,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Yacht & Boat Services' in 'San Diego, CA, USA'. Dispatched 2 outreach messages. Daily emails: 2/60.",
-      "created_at": "2026-12-12 23:58:48"
-    },
-    {
-      "id": 3700,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-12 23:58:48"
-    },
-    {
-      "id": 3699,
+      "id": 3803,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for waveride@qodeinteractive.com: Connection unexpectedly closed",
-      "created_at": "2026-12-12 23:58:48"
+      "message": "Gmail SMTP error for donations@oliverbonacini.com: Connection unexpectedly closed",
+      "created_at": "2026-12-14 08:53:40"
     },
     {
-      "id": 3698,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'All Bay Marine Services' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/all-bay-marine-services-442.html",
-      "created_at": "2026-12-12 23:58:48"
+      "id": 3802,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@antlerkitchenbar.com: Connection unexpectedly closed",
+      "created_at": "2026-12-14 08:53:40"
+    },
+    {
+      "id": 3801,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for redmoonbakeryfdk@gmail.com: Connection unexpectedly closed",
+      "created_at": "2026-12-14 08:53:39"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 35,
-    "current_city": "Leeds, UK",
-    "current_category": "Digital Agencies & Media Studios",
-    "total_cycles_completed": 35,
-    "last_run_at": "2026-12-13 19:03:12",
+    "rotation_index": 36,
+    "current_city": "Tampa, FL, USA",
+    "current_category": "Home Remodeling & Contractors",
+    "total_cycles_completed": 36,
+    "last_run_at": "2026-12-14 09:06:07",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
