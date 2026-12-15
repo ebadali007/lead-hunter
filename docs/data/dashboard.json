@@ -1,21 +1,21 @@
 {
   "stats": {
-    "date": "2026-12-14",
-    "current_dow": 1,
-    "total_leads": 458,
+    "date": "2026-12-15",
+    "current_dow": 2,
+    "total_leads": 470,
     "today_leads": 12,
     "high_priority": 133,
     "hot_leads": 1,
     "emails_today": 0,
     "daily_email_limit": 60,
-    "whatsapps_today": 1,
+    "whatsapps_today": 0,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 8,
     "leads_dow": {
       "0": 75,
       "1": 65,
-      "2": 81,
+      "2": 93,
       "3": 64,
       "4": 34,
       "5": 57,
@@ -24,28 +24,28 @@
     "outreach_dow": {
       "0": 114,
       "1": 78,
-      "2": 67,
+      "2": 82,
       "3": 81,
       "4": 58,
       "5": 87,
       "6": 126
     },
-    "lead_growth": "-13.3%",
-    "outreach_growth": "-31.6%",
+    "lead_growth": "+43.1%",
+    "outreach_growth": "+5.1%",
     "filter_counts": {
-      "all": 458,
+      "all": 470,
       "high_priority": 133,
       "hot": 1,
       "email_sent": 241,
       "wa_sent": 109,
-      "high_score": 214
+      "high_score": 225
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Tampa, FL, USA",
-      "category": "Home Remodeling & Contractors",
+      "location": "Glasgow, Scotland, UK",
+      "category": "Boutique Hotels & Inns",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -817,6 +817,238 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 476,
+      "business_name": "The Argyll Hotel",
+      "category": "Boutique Hotels & Inns",
+      "location": "Glasgow, Scotland, UK",
+      "phone": "+44 141 337 3313",
+      "email": "info@argyllhotelglasgow.co.uk",
+      "website": "http://www.argyllhotelglasgow.co.uk/",
+      "place_url": "https://www.google.com/maps/place/The+Argyll+Hotel/data=!4m10!3m9!1s0x48884429156808e1:0x3a0396b4d071adb9!5m2!4m1!1i2!8m2!3d55.866006!4d-4.286596!16s%2Fg%2F1tsr2sj9!19sChIJ4QhoFSlEiEgRua1x0LSWAzo",
+      "address": "973 Sauchiehall St, Finnieston, Glasgow G3 7TQ, United Kingdom",
+      "rating": 4.0,
+      "reviews_count": 990,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 85,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 85, \"load_time_ms\": 1162, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\"], \"page_title\": \"Argyll Hotel Glasgow - Family-run hotel, Glasgow West End\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-argyll-hotel-476.html\", \"instagram_url\": \"https://www.instagram.com/argyllhotelglasgow/\", \"facebook_url\": \"https://www.facebook.com/ARGYLLHOTELGLASGOW\", \"contact_form_url\": \"https://www.argyllhotelglasgow.co.uk/contact/\", \"screenshot_url\": \"/screenshots/lead_476_the_argyll_hotel_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_476_the_argyll_hotel_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_476_the_argyll_hotel_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.argyllhotelglasgow.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning).\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for The Argyll Hotel",
+      "draft_email_body": "Hi The Argyll Hotel team (quick note for the owner),\n\nLoved seeing your 4.0★ reviews in Glasgow, Scotland, UK, so I checked out argyllhotelglasgow.co.uk on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for The Argyll Hotel:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/the-argyll-hotel-476.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi The Argyll Hotel team! Saw your 4.0★ reviews in Glasgow, Scotland, UK and noticed a quick mobile conversion gap on argyllhotelglasgow.co.uk. I put together a free modernized website preview for The Argyll Hotel — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-argyll-hotel-476.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-15 09:35:30",
+      "updated_at": "2026-12-15 09:41:13",
+      "screenshot_desktop": "/screenshots/lead_476_the_argyll_hotel_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_476_the_argyll_hotel_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/argyllhotelglasgow/",
+      "facebook_url": "https://www.facebook.com/ARGYLLHOTELGLASGOW",
+      "contact_form_url": "https://www.argyllhotelglasgow.co.uk/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-argyll-hotel-476.html",
+      "draft_dm_msg": "Hey The Argyll Hotel! Saw your 4.0★ reviews in Glasgow, Scotland, UK and whipped up a free modern mobile redesign preview for argyllhotelglasgow.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/the-argyll-hotel-476.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 85,
+          "load_time_ms": 1162,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)"
+          ],
+          "page_title": "Argyll Hotel Glasgow - Family-run hotel, Glasgow West End"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-argyll-hotel-476.html",
+        "instagram_url": "https://www.instagram.com/argyllhotelglasgow/",
+        "facebook_url": "https://www.facebook.com/ARGYLLHOTELGLASGOW",
+        "contact_form_url": "https://www.argyllhotelglasgow.co.uk/contact/",
+        "screenshot_url": "/screenshots/lead_476_the_argyll_hotel_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_476_the_argyll_hotel_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_476_the_argyll_hotel_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.argyllhotelglasgow.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning).",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 469,
+      "business_name": "Boutique 50",
+      "category": "Boutique Hotels & Inns",
+      "location": "Glasgow, Scotland, UK",
+      "phone": "+44 141 338 6666",
+      "email": "info@boutique50.co.uk",
+      "website": "http://boutique50.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Boutique+50/data=!4m10!3m9!1s0x4888457a3ef7c4c1:0x9d6edf1ef8b28548!5m2!4m1!1i2!8m2!3d55.8667958!4d-4.285898!16s%2Fg%2F11n_xyyj65!19sChIJwcT3PnpFiEgRSIWy-B7fbp0",
+      "address": "50 Bentinck St, Glasgow G3 7TT, United Kingdom",
+      "rating": 4.3,
+      "reviews_count": 133,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 802, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Boutique 50 | Heart of Glasgow’s West End\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/boutique-50-469.html\", \"instagram_url\": \"https://www.instagram.com/boutique50glasgow/\", \"facebook_url\": \"\", \"contact_form_url\": \"http://boutique50.co.uk/book\", \"screenshot_url\": \"/screenshots/lead_469_boutique_50_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_469_boutique_50_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_469_boutique_50_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://boutique50.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Boutique 50",
+      "draft_email_body": "Hi Boutique 50 team (quick note for the owner),\n\nLoved seeing your 4.3★ reviews in Glasgow, Scotland, UK, so I checked out boutique50.co.uk on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Boutique 50:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/boutique-50-469.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Boutique 50 team! Saw your 4.3★ reviews in Glasgow, Scotland, UK and noticed a quick mobile conversion gap on boutique50.co.uk. I put together a free modernized website preview for Boutique 50 — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/boutique-50-469.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-15 09:35:30",
+      "updated_at": "2026-12-15 09:36:59",
+      "screenshot_desktop": "/screenshots/lead_469_boutique_50_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_469_boutique_50_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/boutique50glasgow/",
+      "facebook_url": "",
+      "contact_form_url": "http://boutique50.co.uk/book",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/boutique-50-469.html",
+      "draft_dm_msg": "Hey Boutique 50! Saw your 4.3★ reviews in Glasgow, Scotland, UK and whipped up a free modern mobile redesign preview for boutique50.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/boutique-50-469.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 802,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Boutique 50 | Heart of Glasgow’s West End"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/boutique-50-469.html",
+        "instagram_url": "https://www.instagram.com/boutique50glasgow/",
+        "facebook_url": "",
+        "contact_form_url": "http://boutique50.co.uk/book",
+        "screenshot_url": "/screenshots/lead_469_boutique_50_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_469_boutique_50_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_469_boutique_50_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://boutique50.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 467,
+      "business_name": "Alamo Guest House",
+      "category": "Boutique Hotels & Inns",
+      "location": "Glasgow, Scotland, UK",
+      "phone": "+44 141 339 2395",
+      "email": "info@alamoguesthouse.com",
+      "website": "http://www.alamoguesthouse.com/",
+      "place_url": "https://www.google.com/maps/place/Alamo+Guest+House/data=!4m10!3m9!1s0x488845d47f63cc77:0xdcc58b4f9570abbb!5m2!4m1!1i2!8m2!3d55.8669345!4d-4.2860916!16s%2Fg%2F1w_vmvth!19sChIJd8xjf9RFiEgRu6twlU-Lxdw",
+      "address": "46 Gray St, Kelvingrove, Glasgow G3 7SE, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 212,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 426, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"The Alamo Guest House | Book Your Stay Today\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/alamo-guest-house-467.html\", \"instagram_url\": \"https://www.instagram.com/thealamoguesthouse/\", \"facebook_url\": \"http://facebook.com/alamoguesthouse\", \"contact_form_url\": \"http://www.alamoguesthouse.com/contact\", \"screenshot_url\": \"/screenshots/lead_467_alamo_guest_house_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_467_alamo_guest_house_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_467_alamo_guest_house_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.alamoguesthouse.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Alamo Guest House",
+      "draft_email_body": "Hi Alamo Guest House team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Glasgow, Scotland, UK, so I checked out alamoguesthouse.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Alamo Guest House:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/alamo-guest-house-467.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Alamo Guest House team! Saw your 4.8★ reviews in Glasgow, Scotland, UK and noticed a quick mobile conversion gap on alamoguesthouse.com. I put together a free modernized website preview for Alamo Guest House — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/alamo-guest-house-467.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-15 09:35:30",
+      "updated_at": "2026-12-15 09:35:39",
+      "screenshot_desktop": "/screenshots/lead_467_alamo_guest_house_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_467_alamo_guest_house_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/thealamoguesthouse/",
+      "facebook_url": "http://facebook.com/alamoguesthouse",
+      "contact_form_url": "http://www.alamoguesthouse.com/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/alamo-guest-house-467.html",
+      "draft_dm_msg": "Hey Alamo Guest House! Saw your 4.8★ reviews in Glasgow, Scotland, UK and whipped up a free modern mobile redesign preview for alamoguesthouse.com: 👉 https://ebadali007.github.io/lead-hunter/demos/alamo-guest-house-467.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 426,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "The Alamo Guest House | Book Your Stay Today"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/alamo-guest-house-467.html",
+        "instagram_url": "https://www.instagram.com/thealamoguesthouse/",
+        "facebook_url": "http://facebook.com/alamoguesthouse",
+        "contact_form_url": "http://www.alamoguesthouse.com/contact",
+        "screenshot_url": "/screenshots/lead_467_alamo_guest_house_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_467_alamo_guest_house_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_467_alamo_guest_house_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.alamoguesthouse.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -9753,6 +9985,84 @@
       }
     },
     {
+      "id": 474,
+      "business_name": "The Z Hotel Glasgow",
+      "category": "Boutique Hotels & Inns",
+      "location": "Glasgow, Scotland, UK",
+      "phone": "+44 141 212 4550",
+      "email": "trafalgar@thezhotels.com",
+      "website": "https://www.thezhotels.com/hotels/glasgow",
+      "place_url": "https://www.google.com/maps/place/The+Z+Hotel+Glasgow/data=!4m10!3m9!1s0x488846a065a4da81:0x1a1f3aa7fe6c6520!5m2!4m1!1i2!8m2!3d55.8617492!4d-4.2485585!16s%2Fg%2F1z44xyr3s!19sChIJgdqkZaBGiEgRIGVs_qc6Hxo",
+      "address": "36 North Frederick Street, Glasgow G1 2BS, United Kingdom",
+      "rating": 4.4,
+      "reviews_count": 1781,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 1122, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Inns\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Hotels in Glasgow | Affordable Hotels Scotland | Z Hotels\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-z-hotel-glasgow-474.html\", \"instagram_url\": \"https://www.instagram.com/zhotelsuk/\", \"facebook_url\": \"https://www.facebook.com/TheZHotels\", \"contact_form_url\": \"https://www.thezhotels.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_474_the_z_hotel_glasgow_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_474_the_z_hotel_glasgow_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_474_the_z_hotel_glasgow_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.thezhotels.com/hotels/glasgow) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Inns, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Inns\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for The Z Hotel Glasgow",
+      "draft_email_body": "Hi The Z Hotel Glasgow team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Glasgow, Scotland, UK, so I checked out thezhotels.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for boutique hotels & inns.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for The Z Hotel Glasgow:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/the-z-hotel-glasgow-474.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi The Z Hotel Glasgow team! Saw your 4.4★ reviews in Glasgow, Scotland, UK and noticed a quick mobile conversion gap on thezhotels.com. I put together a free modernized website preview for The Z Hotel Glasgow — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-z-hotel-glasgow-474.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-15 09:35:30",
+      "updated_at": "2026-12-15 09:39:52",
+      "screenshot_desktop": "/screenshots/lead_474_the_z_hotel_glasgow_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_474_the_z_hotel_glasgow_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/zhotelsuk/",
+      "facebook_url": "https://www.facebook.com/TheZHotels",
+      "contact_form_url": "https://www.thezhotels.com/contact-us/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-z-hotel-glasgow-474.html",
+      "draft_dm_msg": "Hey The Z Hotel Glasgow! Saw your 4.4★ reviews in Glasgow, Scotland, UK and whipped up a free modern mobile redesign preview for thezhotels.com: 👉 https://ebadali007.github.io/lead-hunter/demos/the-z-hotel-glasgow-474.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 1122,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Inns",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Hotels in Glasgow | Affordable Hotels Scotland | Z Hotels"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-z-hotel-glasgow-474.html",
+        "instagram_url": "https://www.instagram.com/zhotelsuk/",
+        "facebook_url": "https://www.facebook.com/TheZHotels",
+        "contact_form_url": "https://www.thezhotels.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_474_the_z_hotel_glasgow_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_474_the_z_hotel_glasgow_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_474_the_z_hotel_glasgow_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.thezhotels.com/hotels/glasgow) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Inns, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Boutique Hotels & Inns",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
       "id": 464,
       "business_name": "Home Leader Renovation",
       "category": "Kitchen remodeler",
@@ -14259,6 +14569,614 @@
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 478,
+      "business_name": "Carlton George Hotel",
+      "category": "Boutique Hotels & Inns",
+      "location": "Glasgow, Scotland, UK",
+      "phone": "+44 141 353 6373",
+      "email": "info@carltongeorge.co.uk",
+      "website": "https://www.carltongeorge.co.uk/?utm_source=local_search&utm_medium=google_my_business&utm_campaign=GMB",
+      "place_url": "https://www.google.com/maps/place/Carlton+George+Hotel/data=!4m10!3m9!1s0x487ca8c14007ac31:0x1618d89825dc848f!5m2!4m1!1i2!8m2!3d55.8620342!4d-4.2529206!16s%2Fg%2F1vvdts9d!19sChIJMawHQMGofEgRj4TcJZjYGBY",
+      "address": "44 W George St, Glasgow G2 1DH, United Kingdom",
+      "rating": 4.4,
+      "reviews_count": 1076,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 907, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Boutique Hotel in Glasgow City Centre | Carlton George Hotel\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/carlton-george-hotel-478.html\", \"instagram_url\": \"https://www.instagram.com/carltongeorgehotel/\", \"facebook_url\": \"https://www.facebook.com/carltongeorge\", \"contact_form_url\": \"https://www.carltongeorge.co.uk/contact_us\", \"screenshot_url\": \"/screenshots/lead_478_carlton_george_hotel_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_478_carlton_george_hotel_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_478_carlton_george_hotel_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.carltongeorge.co.uk/?utm_source=local_search&utm_medium=google_my_business&utm_campaign=GMB) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Carlton George Hotel",
+      "draft_email_body": "Hi Carlton George Hotel team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Glasgow, Scotland, UK, so I checked out carltongeorge.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Carlton George Hotel:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/carlton-george-hotel-478.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Carlton George Hotel team! Saw your 4.4★ reviews in Glasgow, Scotland, UK and noticed a quick mobile conversion gap on carltongeorge.co.uk. I put together a free modernized website preview for Carlton George Hotel — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/carlton-george-hotel-478.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-15 09:35:30",
+      "updated_at": "2026-12-15 09:42:27",
+      "screenshot_desktop": "/screenshots/lead_478_carlton_george_hotel_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_478_carlton_george_hotel_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/carltongeorgehotel/",
+      "facebook_url": "https://www.facebook.com/carltongeorge",
+      "contact_form_url": "https://www.carltongeorge.co.uk/contact_us",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/carlton-george-hotel-478.html",
+      "draft_dm_msg": "Hey Carlton George Hotel! Saw your 4.4★ reviews in Glasgow, Scotland, UK and whipped up a free modern mobile redesign preview for carltongeorge.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/carlton-george-hotel-478.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 907,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Boutique Hotel in Glasgow City Centre | Carlton George Hotel"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/carlton-george-hotel-478.html",
+        "instagram_url": "https://www.instagram.com/carltongeorgehotel/",
+        "facebook_url": "https://www.facebook.com/carltongeorge",
+        "contact_form_url": "https://www.carltongeorge.co.uk/contact_us",
+        "screenshot_url": "/screenshots/lead_478_carlton_george_hotel_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_478_carlton_george_hotel_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_478_carlton_george_hotel_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.carltongeorge.co.uk/?utm_source=local_search&utm_medium=google_my_business&utm_campaign=GMB) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 477,
+      "business_name": "Malmaison Glasgow",
+      "category": "Boutique Hotels & Inns",
+      "location": "Glasgow, Scotland, UK",
+      "phone": "+44 141 572 1000",
+      "email": "newcastle@malmaison.com",
+      "website": "https://www.malmaison.com/locations/glasgow/?utm_source=google&utm_medium=organic&utm_campaign=glasgow-gmb",
+      "place_url": "https://www.google.com/maps/place/Malmaison+Glasgow/data=!4m10!3m9!1s0x4888442795495e65:0xd559233d628e8b2a!5m2!4m1!1i2!8m2!3d55.8634408!4d-4.2648743!16s%2Fg%2F1tdyf67n!19sChIJZV5JlSdEiEgRKouOYj0jWdU",
+      "address": "278 W George St, Glasgow G2 4LL, United Kingdom",
+      "rating": 4.3,
+      "reviews_count": 1198,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 826, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"page_title\": \"Boutique Hotel on West George Street, Glasgow City Centre | Malmaison\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/malmaison-glasgow-477.html\", \"instagram_url\": \"https://www.instagram.com/malmaisonhotels/\", \"facebook_url\": \"https://www.facebook.com/malmaisonhotels\", \"contact_form_url\": \"https://www.malmaison.com/contact-us/?SelectedHotel=MALGLA\", \"screenshot_url\": \"/screenshots/lead_477_malmaison_glasgow_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_477_malmaison_glasgow_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_477_malmaison_glasgow_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.malmaison.com/locations/glasgow/?utm_source=google&utm_medium=organic&utm_campaign=glasgow-gmb) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.\", \"issues_found\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Malmaison Glasgow",
+      "draft_email_body": "Hi Malmaison Glasgow team (quick note for the owner),\n\nLoved seeing your 4.3★ reviews in Glasgow, Scotland, UK, so I checked out malmaison.com on my phone and noticed missing dedicated ios/android mobile loyalty app & automated ai customer retention.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Malmaison Glasgow:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/malmaison-glasgow-477.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Malmaison Glasgow team! Saw your 4.3★ reviews in Glasgow, Scotland, UK and noticed a quick mobile conversion gap on malmaison.com. I put together a free modernized website preview for Malmaison Glasgow — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/malmaison-glasgow-477.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-15 09:35:30",
+      "updated_at": "2026-12-15 09:41:57",
+      "screenshot_desktop": "/screenshots/lead_477_malmaison_glasgow_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_477_malmaison_glasgow_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/malmaisonhotels/",
+      "facebook_url": "https://www.facebook.com/malmaisonhotels",
+      "contact_form_url": "https://www.malmaison.com/contact-us/?SelectedHotel=MALGLA",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/malmaison-glasgow-477.html",
+      "draft_dm_msg": "Hey Malmaison Glasgow! Saw your 4.3★ reviews in Glasgow, Scotland, UK and whipped up a free modern mobile redesign preview for malmaison.com: 👉 https://ebadali007.github.io/lead-hunter/demos/malmaison-glasgow-477.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 826,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+          ],
+          "page_title": "Boutique Hotel on West George Street, Glasgow City Centre | Malmaison"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/malmaison-glasgow-477.html",
+        "instagram_url": "https://www.instagram.com/malmaisonhotels/",
+        "facebook_url": "https://www.facebook.com/malmaisonhotels",
+        "contact_form_url": "https://www.malmaison.com/contact-us/?SelectedHotel=MALGLA",
+        "screenshot_url": "/screenshots/lead_477_malmaison_glasgow_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_477_malmaison_glasgow_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_477_malmaison_glasgow_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.malmaison.com/locations/glasgow/?utm_source=google&utm_medium=organic&utm_campaign=glasgow-gmb) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.",
+        "issues_found": [
+          "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 475,
+      "business_name": "Dakota Hotel Glasgow",
+      "category": "Boutique Hotels & Inns",
+      "location": "Glasgow, Scotland, UK",
+      "phone": "+44 141 404 3680",
+      "email": "reservations@gla.dakotahotels.co.uk",
+      "website": "https://dakotahotels.co.uk/glasgow/",
+      "place_url": "https://www.google.com/maps/place/Dakota+Hotel+Glasgow/data=!4m10!3m9!1s0x48884427c6c07faf:0x23e36aae1a880fd9!5m2!4m1!1i2!8m2!3d55.8639748!4d-4.2648412!16s%2Fg%2F11bx1c0tkl!19sChIJr3_AxidEiEgR2Q-IGq5q4yM",
+      "address": "179 W Regent St, Glasgow G2 4DP, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 1676,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 1006, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"page_title\": \"Luxury Hotel in Glasgow | Dakota Hotel Glasgow\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/dakota-hotel-glasgow-475.html\", \"instagram_url\": \"https://www.instagram.com/dakotahotelsuk/\", \"facebook_url\": \"https://www.facebook.com/DakotaHotelsUK\", \"contact_form_url\": \"https://dakotahotels.co.uk/contact/glasgow\", \"screenshot_url\": \"/screenshots/lead_475_dakota_hotel_glasgow_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_475_dakota_hotel_glasgow_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_475_dakota_hotel_glasgow_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://dakotahotels.co.uk/glasgow/) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.\", \"issues_found\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Dakota Hotel Glasgow",
+      "draft_email_body": "Hi Dakota Hotel Glasgow team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Glasgow, Scotland, UK, so I checked out dakotahotels.co.uk on my phone and noticed missing dedicated ios/android mobile loyalty app & automated ai customer retention.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Dakota Hotel Glasgow:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/dakota-hotel-glasgow-475.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Dakota Hotel Glasgow team! Saw your 4.7★ reviews in Glasgow, Scotland, UK and noticed a quick mobile conversion gap on dakotahotels.co.uk. I put together a free modernized website preview for Dakota Hotel Glasgow — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/dakota-hotel-glasgow-475.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-15 09:35:30",
+      "updated_at": "2026-12-15 09:40:29",
+      "screenshot_desktop": "/screenshots/lead_475_dakota_hotel_glasgow_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_475_dakota_hotel_glasgow_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/dakotahotelsuk/",
+      "facebook_url": "https://www.facebook.com/DakotaHotelsUK",
+      "contact_form_url": "https://dakotahotels.co.uk/contact/glasgow",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/dakota-hotel-glasgow-475.html",
+      "draft_dm_msg": "Hey Dakota Hotel Glasgow! Saw your 4.7★ reviews in Glasgow, Scotland, UK and whipped up a free modern mobile redesign preview for dakotahotels.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/dakota-hotel-glasgow-475.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 1006,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+          ],
+          "page_title": "Luxury Hotel in Glasgow | Dakota Hotel Glasgow"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/dakota-hotel-glasgow-475.html",
+        "instagram_url": "https://www.instagram.com/dakotahotelsuk/",
+        "facebook_url": "https://www.facebook.com/DakotaHotelsUK",
+        "contact_form_url": "https://dakotahotels.co.uk/contact/glasgow",
+        "screenshot_url": "/screenshots/lead_475_dakota_hotel_glasgow_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_475_dakota_hotel_glasgow_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_475_dakota_hotel_glasgow_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://dakotahotels.co.uk/glasgow/) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.",
+        "issues_found": [
+          "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 473,
+      "business_name": "Arthouse Glasgow",
+      "category": "Boutique Hotels & Inns",
+      "location": "Glasgow, Scotland, UK",
+      "phone": "+44 141 442 0988",
+      "email": "partnerships@arthousehotelglasgow.com",
+      "website": "https://arthousehotelglasgow.com/",
+      "place_url": "https://www.google.com/maps/place/Arthouse+Glasgow/data=!4m10!3m9!1s0x4888452b1a10c05d:0xbd7761532b1a516d!5m2!4m1!1i2!8m2!3d55.8640162!4d-4.2599086!16s%2Fg%2F11njmn95w2!19sChIJXcAQGitFiEgRbVEaK1Nhd70",
+      "address": "129 Bath St, Glasgow G2 2SZ, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 62,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 302, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Arthouse Hotel Glasgow\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/arthouse-glasgow-473.html\", \"instagram_url\": \"https://www.instagram.com/arthouseglasgow/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://arthousehotelglasgow.com/contact\", \"screenshot_url\": \"/screenshots/lead_473_arthouse_glasgow_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_473_arthouse_glasgow_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_473_arthouse_glasgow_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://arthousehotelglasgow.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Arthouse Glasgow",
+      "draft_email_body": "Hi Arthouse Glasgow team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Glasgow, Scotland, UK, so I checked out arthousehotelglasgow.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Arthouse Glasgow:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/arthouse-glasgow-473.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Arthouse Glasgow team! Saw your 4.7★ reviews in Glasgow, Scotland, UK and noticed a quick mobile conversion gap on arthousehotelglasgow.com. I put together a free modernized website preview for Arthouse Glasgow — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/arthouse-glasgow-473.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-15 09:35:30",
+      "updated_at": "2026-12-15 09:39:05",
+      "screenshot_desktop": "/screenshots/lead_473_arthouse_glasgow_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_473_arthouse_glasgow_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/arthouseglasgow/",
+      "facebook_url": "",
+      "contact_form_url": "https://arthousehotelglasgow.com/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/arthouse-glasgow-473.html",
+      "draft_dm_msg": "Hey Arthouse Glasgow! Saw your 4.7★ reviews in Glasgow, Scotland, UK and whipped up a free modern mobile redesign preview for arthousehotelglasgow.com: 👉 https://ebadali007.github.io/lead-hunter/demos/arthouse-glasgow-473.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 302,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Arthouse Hotel Glasgow"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/arthouse-glasgow-473.html",
+        "instagram_url": "https://www.instagram.com/arthouseglasgow/",
+        "facebook_url": "",
+        "contact_form_url": "https://arthousehotelglasgow.com/contact",
+        "screenshot_url": "/screenshots/lead_473_arthouse_glasgow_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_473_arthouse_glasgow_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_473_arthouse_glasgow_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://arthousehotelglasgow.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 472,
+      "business_name": "One Devonshire Gardens by Hotel du Vin",
+      "category": "Boutique Hotels & Inns",
+      "location": "Glasgow, Scotland, UK",
+      "phone": "+44 141 378 0385",
+      "email": "frasers@thissrl.co.uk",
+      "website": "https://www.hotelduvin.com/locations/glasgow/",
+      "place_url": "https://www.google.com/maps/place/One+Devonshire+Gardens+by+Hotel+du+Vin/data=!4m10!3m9!1s0x488845c7643b23b1:0x357e8d554333a9d2!5m2!4m1!1i2!8m2!3d55.8823665!4d-4.3040461!16zL20vMGNxX2Zs!19sChIJsSM7ZMdFiEgR0qkzQ1WNfjU",
+      "address": "1 Devonshire Gardens, Glasgow G12 0UX, United Kingdom",
+      "rating": 4.6,
+      "reviews_count": 1109,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 798, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Luxury Boutique Hotel at One Devonshire Gardens Glasgow | Hotel du Vin\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/one-devonshire-gardens-by-hotel-du-vin-472.html\", \"instagram_url\": \"https://www.instagram.com/hotelduvin/\", \"facebook_url\": \"https://www.facebook.com/hdv.brand\", \"contact_form_url\": \"https://www.hotelduvin.com/contact-us/?SelectedHotel=HDVGLA\", \"screenshot_url\": \"/screenshots/lead_472_one_devonshire_gardens_by_hotel_du_vin_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_472_one_devonshire_gardens_by_hotel_du_vin_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_472_one_devonshire_gardens_by_hotel_du_vin_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.hotelduvin.com/locations/glasgow/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for One Devonshire Gardens by Hotel du Vin",
+      "draft_email_body": "Hi One Devonshire Gardens by Hotel du Vin team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Glasgow, Scotland, UK, so I checked out hotelduvin.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for One Devonshire Gardens by Hotel du Vin:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/one-devonshire-gardens-by-hotel-du-vin-472.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi One Devonshire Gardens by Hotel du Vin team! Saw your 4.6★ reviews in Glasgow, Scotland, UK and noticed a quick mobile conversion gap on hotelduvin.com. I put together a free modernized website preview for One Devonshire Gardens by Hotel du Vin — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/one-devonshire-gardens-by-hotel-du-vin-472.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-15 09:35:30",
+      "updated_at": "2026-12-15 09:38:25",
+      "screenshot_desktop": "/screenshots/lead_472_one_devonshire_gardens_by_hotel_du_vin_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_472_one_devonshire_gardens_by_hotel_du_vin_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/hotelduvin/",
+      "facebook_url": "https://www.facebook.com/hdv.brand",
+      "contact_form_url": "https://www.hotelduvin.com/contact-us/?SelectedHotel=HDVGLA",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/one-devonshire-gardens-by-hotel-du-vin-472.html",
+      "draft_dm_msg": "Hey One Devonshire Gardens by Hotel du Vin! Saw your 4.6★ reviews in Glasgow, Scotland, UK and whipped up a free modern mobile redesign preview for hotelduvin.com: 👉 https://ebadali007.github.io/lead-hunter/demos/one-devonshire-gardens-by-hotel-du-vin-472.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 798,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Luxury Boutique Hotel at One Devonshire Gardens Glasgow | Hotel du Vin"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/one-devonshire-gardens-by-hotel-du-vin-472.html",
+        "instagram_url": "https://www.instagram.com/hotelduvin/",
+        "facebook_url": "https://www.facebook.com/hdv.brand",
+        "contact_form_url": "https://www.hotelduvin.com/contact-us/?SelectedHotel=HDVGLA",
+        "screenshot_url": "/screenshots/lead_472_one_devonshire_gardens_by_hotel_du_vin_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_472_one_devonshire_gardens_by_hotel_du_vin_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_472_one_devonshire_gardens_by_hotel_du_vin_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.hotelduvin.com/locations/glasgow/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 471,
+      "business_name": "Native Glasgow",
+      "category": "Boutique Hotels & Inns",
+      "location": "Glasgow, Scotland, UK",
+      "phone": "+44 20 7221 2028",
+      "email": "enquiries@nativeplaces.com",
+      "website": "https://numastays.com/locations/united-kingdom/glasgow/glasgow-city-centre/glasgow?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=glasgow",
+      "place_url": "https://www.google.com/maps/place/Native+Glasgow/data=!4m10!3m9!1s0x488847491995e08f:0xa625b907cebc706a!5m2!4m1!1i2!8m2!3d55.8611074!4d-4.2523472!16s%2Fg%2F11ghdjrr08!19sChIJj-CVGUlHiEgRanC8zge5JaY",
+      "address": "14 St Vincent Pl, Glasgow G1 2EU, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 577,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 242, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"page_title\": \"Native Glasgow by Numa – Official Site | 15% Off\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/native-glasgow-471.html\", \"instagram_url\": \"https://www.instagram.com/numastays/\", \"facebook_url\": \"https://www.facebook.com/numastays\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_471_native_glasgow_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_471_native_glasgow_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_471_native_glasgow_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://numastays.com/locations/united-kingdom/glasgow/glasgow-city-centre/glasgow?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=glasgow) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.\", \"issues_found\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Native Glasgow",
+      "draft_email_body": "Hi Native Glasgow team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Glasgow, Scotland, UK, so I checked out numastays.com on my phone and noticed missing dedicated ios/android mobile loyalty app & automated ai customer retention.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Native Glasgow:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/native-glasgow-471.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Native Glasgow team! Saw your 4.7★ reviews in Glasgow, Scotland, UK and noticed a quick mobile conversion gap on numastays.com. I put together a free modernized website preview for Native Glasgow — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/native-glasgow-471.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-15 09:35:30",
+      "updated_at": "2026-12-15 09:37:55",
+      "screenshot_desktop": "/screenshots/lead_471_native_glasgow_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_471_native_glasgow_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/numastays/",
+      "facebook_url": "https://www.facebook.com/numastays",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/native-glasgow-471.html",
+      "draft_dm_msg": "Hey Native Glasgow! Saw your 4.7★ reviews in Glasgow, Scotland, UK and whipped up a free modern mobile redesign preview for numastays.com: 👉 https://ebadali007.github.io/lead-hunter/demos/native-glasgow-471.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 242,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+          ],
+          "page_title": "Native Glasgow by Numa – Official Site | 15% Off"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/native-glasgow-471.html",
+        "instagram_url": "https://www.instagram.com/numastays/",
+        "facebook_url": "https://www.facebook.com/numastays",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_471_native_glasgow_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_471_native_glasgow_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_471_native_glasgow_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://numastays.com/locations/united-kingdom/glasgow/glasgow-city-centre/glasgow?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=glasgow) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.",
+        "issues_found": [
+          "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 470,
+      "business_name": "House of Gods - Glasgow",
+      "category": "Boutique Hotels & Inns",
+      "location": "Glasgow, Scotland, UK",
+      "phone": "+44 131 230 0445",
+      "email": "hello@houseofgodshotel.com",
+      "website": "https://www.houseofgodshotel.com/",
+      "place_url": "https://www.google.com/maps/place/House+of+Gods+-+Glasgow/data=!4m10!3m9!1s0x488846a1b93b5657:0x7092e44e51ebef00!5m2!4m1!1i2!8m2!3d55.8589613!4d-4.2490685!16s%2Fg%2F11vm5yf5tp!19sChIJV1Y7uaFGiEgRAO_rUU7kknA",
+      "address": "65 Glassford St, Glasgow G1 1UP, United Kingdom",
+      "rating": 4.1,
+      "reviews_count": 346,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 361, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"page_title\": \"House of Gods\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/house-of-gods-glasgow-470.html\", \"instagram_url\": \"https://www.instagram.com/houseofgodshotel/\", \"facebook_url\": \"https://www.facebook.com/HouseofGodsHotel\", \"contact_form_url\": \"https://www.houseofgodshotel.com/contact\", \"screenshot_url\": \"/screenshots/lead_470_house_of_gods_glasgow_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_470_house_of_gods_glasgow_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_470_house_of_gods_glasgow_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.houseofgodshotel.com/) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.\", \"issues_found\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for House of Gods - Glasgow",
+      "draft_email_body": "Hi House of Gods - Glasgow team (quick note for the owner),\n\nLoved seeing your 4.1★ reviews in Glasgow, Scotland, UK, so I checked out houseofgodshotel.com on my phone and noticed missing dedicated ios/android mobile loyalty app & automated ai customer retention.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for House of Gods - Glasgow:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/house-of-gods-glasgow-470.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi House of Gods - Glasgow team! Saw your 4.1★ reviews in Glasgow, Scotland, UK and noticed a quick mobile conversion gap on houseofgodshotel.com. I put together a free modernized website preview for House of Gods - Glasgow — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/house-of-gods-glasgow-470.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-15 09:35:30",
+      "updated_at": "2026-12-15 09:37:23",
+      "screenshot_desktop": "/screenshots/lead_470_house_of_gods_glasgow_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_470_house_of_gods_glasgow_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/houseofgodshotel/",
+      "facebook_url": "https://www.facebook.com/HouseofGodsHotel",
+      "contact_form_url": "https://www.houseofgodshotel.com/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/house-of-gods-glasgow-470.html",
+      "draft_dm_msg": "Hey House of Gods - Glasgow! Saw your 4.1★ reviews in Glasgow, Scotland, UK and whipped up a free modern mobile redesign preview for houseofgodshotel.com: 👉 https://ebadali007.github.io/lead-hunter/demos/house-of-gods-glasgow-470.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 361,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+          ],
+          "page_title": "House of Gods"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/house-of-gods-glasgow-470.html",
+        "instagram_url": "https://www.instagram.com/houseofgodshotel/",
+        "facebook_url": "https://www.facebook.com/HouseofGodsHotel",
+        "contact_form_url": "https://www.houseofgodshotel.com/contact",
+        "screenshot_url": "/screenshots/lead_470_house_of_gods_glasgow_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_470_house_of_gods_glasgow_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_470_house_of_gods_glasgow_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.houseofgodshotel.com/) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.",
+        "issues_found": [
+          "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 468,
+      "business_name": "Sherbrooke Castle Hotel Glasgow",
+      "category": "Boutique Hotels & Inns",
+      "location": "Glasgow, Scotland, UK",
+      "phone": "+44 141 427 4227",
+      "email": "customerservice@sherbrookecastlehotel.com",
+      "website": "https://sherbrookecastlehotel.com/",
+      "place_url": "https://www.google.com/maps/place/Sherbrooke+Castle+Hotel+Glasgow/data=!4m10!3m9!1s0x488846693c0eb5f3:0x3272f2afcd313e1b!5m2!4m1!1i2!8m2!3d55.8432621!4d-4.2970456!16s%2Fg%2F1tx8ssvy!19sChIJ87UOPGlGiEgRGz4xza_ycjI",
+      "address": "11 Sherbrooke Ave, Bellahouston, Glasgow G41 4PG, United Kingdom",
+      "rating": 4.6,
+      "reviews_count": 1116,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 1236, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"page_title\": \"Home - Sherbrooke Castle Hotel Luxury Castle Hotel in Scotland\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/sherbrooke-castle-hotel-glasgow-468.html\", \"instagram_url\": \"https://www.instagram.com/sherbrookecastlehotel/\", \"facebook_url\": \"https://www.facebook.com/sherbrookecastle\", \"contact_form_url\": \"https://sherbrookecastlehotel.com/contact/\", \"screenshot_url\": \"/screenshots/lead_468_sherbrooke_castle_hotel_glasgow_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_468_sherbrooke_castle_hotel_glasgow_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_468_sherbrooke_castle_hotel_glasgow_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://sherbrookecastlehotel.com/) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.\", \"issues_found\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Sherbrooke Castle Hotel Glasgow",
+      "draft_email_body": "Hi Sherbrooke Castle Hotel Glasgow team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Glasgow, Scotland, UK, so I checked out sherbrookecastlehotel.com on my phone and noticed missing dedicated ios/android mobile loyalty app & automated ai customer retention.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Sherbrooke Castle Hotel Glasgow:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/sherbrooke-castle-hotel-glasgow-468.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Sherbrooke Castle Hotel Glasgow team! Saw your 4.6★ reviews in Glasgow, Scotland, UK and noticed a quick mobile conversion gap on sherbrookecastlehotel.com. I put together a free modernized website preview for Sherbrooke Castle Hotel Glasgow — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/sherbrooke-castle-hotel-glasgow-468.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-15 09:35:30",
+      "updated_at": "2026-12-15 09:36:18",
+      "screenshot_desktop": "/screenshots/lead_468_sherbrooke_castle_hotel_glasgow_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_468_sherbrooke_castle_hotel_glasgow_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/sherbrookecastlehotel/",
+      "facebook_url": "https://www.facebook.com/sherbrookecastle",
+      "contact_form_url": "https://sherbrookecastlehotel.com/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/sherbrooke-castle-hotel-glasgow-468.html",
+      "draft_dm_msg": "Hey Sherbrooke Castle Hotel Glasgow! Saw your 4.6★ reviews in Glasgow, Scotland, UK and whipped up a free modern mobile redesign preview for sherbrookecastlehotel.com: 👉 https://ebadali007.github.io/lead-hunter/demos/sherbrooke-castle-hotel-glasgow-468.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 1236,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+          ],
+          "page_title": "Home - Sherbrooke Castle Hotel Luxury Castle Hotel in Scotland"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/sherbrooke-castle-hotel-glasgow-468.html",
+        "instagram_url": "https://www.instagram.com/sherbrookecastlehotel/",
+        "facebook_url": "https://www.facebook.com/sherbrookecastle",
+        "contact_form_url": "https://sherbrookecastlehotel.com/contact/",
+        "screenshot_url": "/screenshots/lead_468_sherbrooke_castle_hotel_glasgow_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_468_sherbrooke_castle_hotel_glasgow_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_468_sherbrooke_castle_hotel_glasgow_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://sherbrookecastlehotel.com/) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.",
+        "issues_found": [
+          "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -32688,714 +33606,714 @@
   ],
   "logs": [
     {
-      "id": 3900,
+      "id": 4004,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Home Remodeling & Contractors' in 'Tampa, FL, USA'. Dispatched 1 outreach messages. Daily emails: 1/60.",
-      "created_at": "2026-12-14 09:06:07"
+      "message": "🏁 AutoPilot Cycle completed for 'Boutique Hotels & Inns' in 'Glasgow, Scotland, UK'. Dispatched 0 outreach messages. Daily emails: 0/60.",
+      "created_at": "2026-12-15 09:42:29"
     },
     {
-      "id": 3899,
+      "id": 4003,
       "level": "WARN",
       "module": "EMAIL",
       "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-14 09:06:07"
+      "created_at": "2026-12-15 09:42:29"
     },
     {
-      "id": 3898,
+      "id": 4002,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for office@gomezremodeling.com: Connection unexpectedly closed",
-      "created_at": "2026-12-14 09:06:07"
+      "message": "Gmail SMTP error for info@carltongeorge.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:42:28"
     },
     {
-      "id": 3897,
+      "id": 4001,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Gomez Remodeling' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/gomez-remodeling-466.html",
-      "created_at": "2026-12-14 09:06:07"
+      "message": "Audit + Live Demo complete for 'Carlton George Hotel' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/carlton-george-hotel-478.html",
+      "created_at": "2026-12-15 09:42:27"
     },
     {
-      "id": 3896,
+      "id": 4000,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Gomez Remodeling' -> Desktop: screenshots/lead_466_gomez_remodeling_desktop.png | Mobile: screenshots/lead_466_gomez_remodeling_mobile.png",
-      "created_at": "2026-12-14 09:06:05"
+      "message": "Live Website Screenshots captured for 'Carlton George Hotel' -> Desktop: screenshots/lead_478_carlton_george_hotel_desktop.png | Mobile: screenshots/lead_478_carlton_george_hotel_mobile.png",
+      "created_at": "2026-12-15 09:42:23"
     },
     {
-      "id": 3895,
+      "id": 3999,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Gomez Remodeling' (http://gomezremodeling.com/) & capturing screenshots...",
-      "created_at": "2026-12-14 09:05:59"
+      "message": "Auditing 'Carlton George Hotel' (https://www.carltongeorge.co.uk/?utm_source=local_search&utm_medium=google_my_business&utm_campaign=GMB) & capturing screenshots...",
+      "created_at": "2026-12-15 09:42:14"
     },
     {
-      "id": 3894,
+      "id": 3998,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@craftlineremodeling.com: Connection unexpectedly closed",
-      "created_at": "2026-12-14 09:05:37"
+      "message": "Gmail SMTP error for newcastle@malmaison.com: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:41:57"
     },
     {
-      "id": 3893,
+      "id": 3997,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'CraftLine Remodeling' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/craftline-remodeling-465.html",
-      "created_at": "2026-12-14 09:05:37"
+      "message": "Audit + Live Demo complete for 'Malmaison Glasgow' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/malmaison-glasgow-477.html",
+      "created_at": "2026-12-15 09:41:57"
     },
     {
-      "id": 3892,
+      "id": 3996,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'CraftLine Remodeling' -> Desktop: screenshots/lead_465_craftline_remodeling_desktop.png | Mobile: screenshots/lead_465_craftline_remodeling_mobile.png",
-      "created_at": "2026-12-14 09:05:30"
+      "message": "Live Website Screenshots captured for 'Malmaison Glasgow' -> Desktop: screenshots/lead_477_malmaison_glasgow_desktop.png | Mobile: screenshots/lead_477_malmaison_glasgow_mobile.png",
+      "created_at": "2026-12-15 09:41:55"
     },
     {
-      "id": 3891,
+      "id": 3995,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'CraftLine Remodeling' (https://craftlineremodeling.com/) & capturing screenshots...",
-      "created_at": "2026-12-14 09:05:25"
+      "message": "Auditing 'Malmaison Glasgow' (https://www.malmaison.com/locations/glasgow/?utm_source=google&utm_medium=organic&utm_campaign=glasgow-gmb) & capturing screenshots...",
+      "created_at": "2026-12-15 09:41:47"
     },
     {
-      "id": 3890,
+      "id": 3994,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for homeleader.renovation@gmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-14 09:05:07"
+      "message": "Gmail SMTP error for info@argyllhotelglasgow.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:41:14"
     },
     {
-      "id": 3889,
+      "id": 3993,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Home Leader Renovation' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/home-leader-renovation-464.html",
-      "created_at": "2026-12-14 09:05:07"
+      "message": "Audit + Live Demo complete for 'The Argyll Hotel' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-argyll-hotel-476.html",
+      "created_at": "2026-12-15 09:41:13"
     },
     {
-      "id": 3888,
+      "id": 3992,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Home Leader Renovation' -> Desktop: screenshots/lead_464_home_leader_renovation_desktop.png | Mobile: screenshots/lead_464_home_leader_renovation_mobile.png",
-      "created_at": "2026-12-14 09:04:57"
+      "message": "Live Website Screenshots captured for 'The Argyll Hotel' -> Desktop: screenshots/lead_476_the_argyll_hotel_desktop.png | Mobile: screenshots/lead_476_the_argyll_hotel_mobile.png",
+      "created_at": "2026-12-15 09:41:09"
     },
     {
-      "id": 3887,
+      "id": 3991,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Home Leader Renovation' (https://homeleaderrenovation.com/) & capturing screenshots...",
-      "created_at": "2026-12-14 09:04:52"
+      "message": "Auditing 'The Argyll Hotel' (http://www.argyllhotelglasgow.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-15 09:41:01"
     },
     {
-      "id": 3886,
+      "id": 3990,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for michael@peacockalleyremodeling.com: Connection unexpectedly closed",
-      "created_at": "2026-12-14 09:04:37"
+      "message": "Gmail SMTP error for reservations@gla.dakotahotels.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:40:29"
     },
     {
-      "id": 3885,
+      "id": 3989,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Peacock Alley Remodeling' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/peacock-alley-remodeling-463.html",
-      "created_at": "2026-12-14 09:04:37"
+      "message": "Audit + Live Demo complete for 'Dakota Hotel Glasgow' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/dakota-hotel-glasgow-475.html",
+      "created_at": "2026-12-15 09:40:29"
     },
     {
-      "id": 3884,
+      "id": 3988,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Peacock Alley Remodeling' -> Desktop: screenshots/lead_463_peacock_alley_remodeling_desktop.png | Mobile: screenshots/lead_463_peacock_alley_remodeling_mobile.png",
-      "created_at": "2026-12-14 09:04:36"
+      "message": "Live Website Screenshots captured for 'Dakota Hotel Glasgow' -> Desktop: screenshots/lead_475_dakota_hotel_glasgow_desktop.png | Mobile: screenshots/lead_475_dakota_hotel_glasgow_mobile.png",
+      "created_at": "2026-12-15 09:40:27"
     },
     {
-      "id": 3883,
+      "id": 3987,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Peacock Alley Remodeling' (https://peacockalleyremodeling.com/) & capturing screenshots...",
-      "created_at": "2026-12-14 09:04:24"
+      "message": "Auditing 'Dakota Hotel Glasgow' (https://dakotahotels.co.uk/glasgow/) & capturing screenshots...",
+      "created_at": "2026-12-15 09:40:17"
     },
     {
-      "id": 3882,
+      "id": 3986,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for ydyconstruction@hotmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-14 09:03:57"
+      "message": "Gmail SMTP error for trafalgar@thezhotels.com: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:39:52"
     },
     {
-      "id": 3881,
+      "id": 3985,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'YDY Professional Construction LLC' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/ydy-professional-construction-llc-462.html",
-      "created_at": "2026-12-14 09:03:57"
+      "message": "Audit + Live Demo complete for 'The Z Hotel Glasgow' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/the-z-hotel-glasgow-474.html",
+      "created_at": "2026-12-15 09:39:52"
     },
     {
-      "id": 3880,
+      "id": 3984,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'YDY Professional Construction LLC' -> Desktop: screenshots/lead_462_ydy_professional_construction_llc_desktop.png | Mobile: screenshots/lead_462_ydy_professional_construction_llc_mobile.png",
-      "created_at": "2026-12-14 09:03:57"
+      "message": "Live Website Screenshots captured for 'The Z Hotel Glasgow' -> Desktop: screenshots/lead_474_the_z_hotel_glasgow_desktop.png | Mobile: screenshots/lead_474_the_z_hotel_glasgow_mobile.png",
+      "created_at": "2026-12-15 09:39:50"
     },
     {
-      "id": 3879,
+      "id": 3983,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'YDY Professional Construction LLC' (http://www.ydyconstruction.com/) & capturing screenshots...",
-      "created_at": "2026-12-14 09:03:51"
+      "message": "Auditing 'The Z Hotel Glasgow' (https://www.thezhotels.com/hotels/glasgow) & capturing screenshots...",
+      "created_at": "2026-12-15 09:39:41"
     },
     {
-      "id": 3878,
+      "id": 3982,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@greenremodelinghome.com: Connection unexpectedly closed",
-      "created_at": "2026-12-14 09:03:31"
+      "message": "Gmail SMTP error for partnerships@arthousehotelglasgow.com: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:39:06"
     },
     {
-      "id": 3877,
+      "id": 3981,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Green Home Remodeling FL' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/green-home-remodeling-fl-461.html",
-      "created_at": "2026-12-14 09:03:31"
+      "message": "Audit + Live Demo complete for 'Arthouse Glasgow' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/arthouse-glasgow-473.html",
+      "created_at": "2026-12-15 09:39:05"
     },
     {
-      "id": 3876,
+      "id": 3980,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Green Home Remodeling FL' -> Desktop: screenshots/lead_461_green_home_remodeling_fl_desktop.png | Mobile: screenshots/lead_461_green_home_remodeling_fl_mobile.png",
-      "created_at": "2026-12-14 09:03:30"
+      "message": "Live Website Screenshots captured for 'Arthouse Glasgow' -> Desktop: screenshots/lead_473_arthouse_glasgow_desktop.png | Mobile: screenshots/lead_473_arthouse_glasgow_mobile.png",
+      "created_at": "2026-12-15 09:39:05"
     },
     {
-      "id": 3875,
+      "id": 3979,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Green Home Remodeling FL' (https://tampa.greenremodelinghome.com/) & capturing screenshots...",
-      "created_at": "2026-12-14 09:03:24"
+      "message": "Auditing 'Arthouse Glasgow' (https://arthousehotelglasgow.com/) & capturing screenshots...",
+      "created_at": "2026-12-15 09:38:59"
     },
     {
-      "id": 3874,
+      "id": 3978,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for ryan@mikemuddm.com: Connection unexpectedly closed",
-      "created_at": "2026-12-14 09:02:51"
+      "message": "Gmail SMTP error for frasers@thissrl.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:38:25"
     },
     {
-      "id": 3873,
+      "id": 3977,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Mike Mudd Management' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/mike-mudd-management-460.html",
-      "created_at": "2026-12-14 09:02:51"
+      "message": "Audit + Live Demo complete for 'One Devonshire Gardens by Hotel du Vin' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/one-devonshire-gardens-by-hotel-du-vin-472.html",
+      "created_at": "2026-12-15 09:38:25"
     },
     {
-      "id": 3872,
+      "id": 3976,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Mike Mudd Management' -> Desktop: screenshots/lead_460_mike_mudd_management_desktop.png | Mobile: screenshots/lead_460_mike_mudd_management_mobile.png",
-      "created_at": "2026-12-14 09:02:50"
+      "message": "Live Website Screenshots captured for 'One Devonshire Gardens by Hotel du Vin' -> Desktop: screenshots/lead_472_one_devonshire_gardens_by_hotel_du_vin_desktop.png | Mobile: screenshots/lead_472_one_devonshire_gardens_by_hotel_du_vin_mobile.png",
+      "created_at": "2026-12-15 09:38:24"
     },
     {
-      "id": 3871,
+      "id": 3975,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Mike Mudd Management' (https://www.mikemuddm.com/) & capturing screenshots...",
-      "created_at": "2026-12-14 09:02:44"
+      "message": "Auditing 'One Devonshire Gardens by Hotel du Vin' (https://www.hotelduvin.com/locations/glasgow/) & capturing screenshots...",
+      "created_at": "2026-12-15 09:38:14"
     },
     {
-      "id": 3870,
+      "id": 3974,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for admin@elitebuilderrenovation.com: Connection unexpectedly closed",
-      "created_at": "2026-12-14 09:02:19"
+      "message": "Gmail SMTP error for enquiries@nativeplaces.com: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:37:55"
     },
     {
-      "id": 3869,
+      "id": 3973,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Elite Builder Renovation' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/elite-builder-renovation-459.html",
-      "created_at": "2026-12-14 09:02:19"
+      "message": "Audit + Live Demo complete for 'Native Glasgow' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/native-glasgow-471.html",
+      "created_at": "2026-12-15 09:37:55"
     },
     {
-      "id": 3868,
+      "id": 3972,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Elite Builder Renovation' -> Desktop: screenshots/lead_459_elite_builder_renovation_desktop.png | Mobile: screenshots/lead_459_elite_builder_renovation_mobile.png",
-      "created_at": "2026-12-14 09:02:18"
+      "message": "Live Website Screenshots captured for 'Native Glasgow' -> Desktop: screenshots/lead_471_native_glasgow_desktop.png | Mobile: screenshots/lead_471_native_glasgow_mobile.png",
+      "created_at": "2026-12-15 09:37:54"
     },
     {
-      "id": 3867,
+      "id": 3971,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Elite Builder Renovation' (https://elitebuilderrenovation.com/) & capturing screenshots...",
-      "created_at": "2026-12-14 09:02:13"
+      "message": "Auditing 'Native Glasgow' (https://numastays.com/locations/united-kingdom/glasgow/glasgow-city-centre/glasgow?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=glasgow) & capturing screenshots...",
+      "created_at": "2026-12-15 09:37:49"
     },
     {
-      "id": 3866,
+      "id": 3970,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@stepuphomeimprovements.com: Connection unexpectedly closed",
-      "created_at": "2026-12-14 09:01:42"
+      "message": "Gmail SMTP error for hello@houseofgodshotel.com: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:37:23"
     },
     {
-      "id": 3865,
+      "id": 3969,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Step Up Home Improvements' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/step-up-home-improvements-458.html",
-      "created_at": "2026-12-14 09:01:42"
+      "message": "Audit + Live Demo complete for 'House of Gods - Glasgow' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/house-of-gods-glasgow-470.html",
+      "created_at": "2026-12-15 09:37:23"
     },
     {
-      "id": 3864,
+      "id": 3968,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Step Up Home Improvements' -> Desktop: screenshots/lead_458_step_up_home_improvements_desktop.png | Mobile: screenshots/lead_458_step_up_home_improvements_mobile.png",
-      "created_at": "2026-12-14 09:01:41"
+      "message": "Live Website Screenshots captured for 'House of Gods - Glasgow' -> Desktop: screenshots/lead_470_house_of_gods_glasgow_desktop.png | Mobile: screenshots/lead_470_house_of_gods_glasgow_mobile.png",
+      "created_at": "2026-12-15 09:37:22"
     },
     {
-      "id": 3863,
+      "id": 3967,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Step Up Home Improvements' (http://stepuphomeimprovements.com/) & capturing screenshots...",
-      "created_at": "2026-12-14 09:01:35"
+      "message": "Auditing 'House of Gods - Glasgow' (https://www.houseofgodshotel.com/) & capturing screenshots...",
+      "created_at": "2026-12-15 09:37:15"
     },
     {
-      "id": 3862,
+      "id": 3966,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@spdc.net: Connection unexpectedly closed",
-      "created_at": "2026-12-14 09:01:20"
+      "message": "Gmail SMTP error for info@boutique50.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:36:59"
     },
     {
-      "id": 3861,
+      "id": 3965,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Salt & Pepper Construction' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/salt-pepper-construction-457.html",
-      "created_at": "2026-12-14 09:01:19"
+      "message": "Audit + Live Demo complete for 'Boutique 50' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/boutique-50-469.html",
+      "created_at": "2026-12-15 09:36:59"
     },
     {
-      "id": 3860,
+      "id": 3964,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Salt & Pepper Construction' -> Desktop: screenshots/lead_457_salt_pepper_construction_desktop.png | Mobile: screenshots/lead_457_salt_pepper_construction_mobile.png",
-      "created_at": "2026-12-14 09:01:18"
+      "message": "Live Website Screenshots captured for 'Boutique 50' -> Desktop: screenshots/lead_469_boutique_50_desktop.png | Mobile: screenshots/lead_469_boutique_50_mobile.png",
+      "created_at": "2026-12-15 09:36:57"
     },
     {
-      "id": 3859,
+      "id": 3963,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Salt & Pepper Construction' (https://www.saltandpepperconstruction.com/tampa/?utm_source=GBP&utm_medium=GBP&utm_campaign=GBP+Tampa+Website+Click&utm_id=tampa) & capturing screenshots...",
-      "created_at": "2026-12-14 09:01:13"
+      "message": "Auditing 'Boutique 50' (http://boutique50.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-15 09:36:50"
     },
     {
-      "id": 3858,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 1/12] Contacted 'CMK Construction, Inc' via WhatsApp/Phone at (813) 379-2116",
-      "created_at": "2026-12-14 09:00:53"
-    },
-    {
-      "id": 3857,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (813) 379-2116 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-14 09:00:53"
-    },
-    {
-      "id": 3856,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'CMK Construction, Inc' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/cmk-construction-inc-456.html",
-      "created_at": "2026-12-14 09:00:53"
-    },
-    {
-      "id": 3855,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'CMK Construction, Inc' -> Desktop: screenshots/lead_456_cmk_construction_inc_desktop.png | Mobile: screenshots/lead_456_cmk_construction_inc_mobile.png",
-      "created_at": "2026-12-14 09:00:51"
-    },
-    {
-      "id": 3854,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'CMK Construction, Inc' (https://www.cmkconstructioninc.com/?utm_source=google&utm_medium=organic&utm_campaign=Google%20Business%20Profile&utm_content=Google%20Business%20Profile) & capturing screenshots...",
-      "created_at": "2026-12-14 09:00:44"
-    },
-    {
-      "id": 3853,
+      "id": 3962,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for tampabayareacc@gmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-14 09:00:17"
+      "message": "Gmail SMTP error for customerservice@sherbrookecastlehotel.com: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:36:18"
     },
     {
-      "id": 3852,
+      "id": 3961,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Bay Area Contracting and Construction' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/bay-area-contracting-and-construction-455.html",
-      "created_at": "2026-12-14 09:00:16"
+      "message": "Audit + Live Demo complete for 'Sherbrooke Castle Hotel Glasgow' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/sherbrooke-castle-hotel-glasgow-468.html",
+      "created_at": "2026-12-15 09:36:18"
     },
     {
-      "id": 3851,
+      "id": 3960,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Bay Area Contracting and Construction' -> Desktop: screenshots/lead_455_bay_area_contracting_and_construction_desktop.png | Mobile: screenshots/lead_455_bay_area_contracting_and_construction_mobile.png",
-      "created_at": "2026-12-14 09:00:14"
+      "message": "Live Website Screenshots captured for 'Sherbrooke Castle Hotel Glasgow' -> Desktop: screenshots/lead_468_sherbrooke_castle_hotel_glasgow_desktop.png | Mobile: screenshots/lead_468_sherbrooke_castle_hotel_glasgow_mobile.png",
+      "created_at": "2026-12-15 09:36:15"
     },
     {
-      "id": 3850,
+      "id": 3959,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Bay Area Contracting and Construction' (http://bayareacnc.com/) & capturing screenshots...",
-      "created_at": "2026-12-14 09:00:08"
+      "message": "Auditing 'Sherbrooke Castle Hotel Glasgow' (https://sherbrookecastlehotel.com/) & capturing screenshots...",
+      "created_at": "2026-12-15 09:36:06"
     },
     {
-      "id": 3849,
+      "id": 3958,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@alamoguesthouse.com: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:35:39"
+    },
+    {
+      "id": 3957,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Alamo Guest House' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/alamo-guest-house-467.html",
+      "created_at": "2026-12-15 09:35:39"
+    },
+    {
+      "id": 3956,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Alamo Guest House' -> Desktop: screenshots/lead_467_alamo_guest_house_desktop.png | Mobile: screenshots/lead_467_alamo_guest_house_mobile.png",
+      "created_at": "2026-12-15 09:35:37"
+    },
+    {
+      "id": 3955,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Alamo Guest House' (http://www.alamoguesthouse.com/) & capturing screenshots...",
+      "created_at": "2026-12-15 09:35:30"
+    },
+    {
+      "id": 3954,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
-      "message": "Target 'Home Remodeling & Contractors' in 'Tampa, FL, USA': Saved 12 new unique leads to database.",
-      "created_at": "2026-12-14 09:00:08"
+      "message": "Target 'Boutique Hotels & Inns' in 'Glasgow, Scotland, UK': Saved 12 new unique leads to database.",
+      "created_at": "2026-12-15 09:35:30"
     },
     {
-      "id": 3848,
+      "id": 3953,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 10 without IG).",
-      "created_at": "2026-12-14 09:00:08"
+      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 11 without IG).",
+      "created_at": "2026-12-15 09:35:30"
     },
     {
-      "id": 3847,
+      "id": 3952,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Top Notch Remodelers LLC' — no real client Instagram ID found.",
-      "created_at": "2026-12-14 09:00:08"
+      "message": "Skipped 'Kimpton Blythswood Square Hotel & Spa' — no real client Instagram ID found.",
+      "created_at": "2026-12-15 09:35:30"
     },
     {
-      "id": 3846,
+      "id": 3951,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Capital Home Builders LLC | Tampa' — no real client Instagram ID found.",
-      "created_at": "2026-12-14 09:00:07"
+      "message": "Skipped 'The Social Hub Glasgow' — no real client Instagram ID found.",
+      "created_at": "2026-12-15 09:35:29"
     },
     {
-      "id": 3845,
+      "id": 3950,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Onsite Construction & Restoration' — no real client Instagram ID found.",
-      "created_at": "2026-12-14 08:59:55"
+      "message": "Skipped 'The Belhaven Hotel' — no real client Instagram ID found.",
+      "created_at": "2026-12-15 09:35:27"
     },
     {
-      "id": 3844,
+      "id": 3949,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Limitless Construction & Remodel LLC.' — no real client Instagram ID found.",
-      "created_at": "2026-12-14 08:59:54"
+      "message": "Skipped 'The Address Glasgow' — no real client Instagram ID found.",
+      "created_at": "2026-12-15 09:35:25"
     },
     {
-      "id": 3843,
+      "id": 3948,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'EXPERT General Contractors Tampa Bay' — no real client Instagram ID found.",
-      "created_at": "2026-12-14 08:59:53"
+      "message": "Skipped 'Kelvingrove Hotel - Book Direct for Best Rates. We're cheaper than online travel agents.' — no real client Instagram ID found.",
+      "created_at": "2026-12-15 09:35:24"
     },
     {
-      "id": 3842,
+      "id": 3947,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Revive Design and Renovation' — no real client Instagram ID found.",
-      "created_at": "2026-12-14 08:59:51"
+      "message": "Skipped 'Hotel Indigo Glasgow by IHG' — no real client Instagram ID found.",
+      "created_at": "2026-12-15 09:35:22"
     },
     {
-      "id": 3841,
+      "id": 3946,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Mason Homes Inc.' — no real client Instagram ID found.",
-      "created_at": "2026-12-14 08:59:50"
+      "message": "Skipped 'voco Grand Central Glasgow by IHG' — no real client Instagram ID found.",
+      "created_at": "2026-12-15 09:35:22"
     },
     {
-      "id": 3840,
+      "id": 3945,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Premiere Builders & Remodeling' — no real client Instagram ID found.",
-      "created_at": "2026-12-14 08:59:50"
+      "message": "Skipped 'Number 10 Hotel' — no real client Instagram ID found.",
+      "created_at": "2026-12-15 09:35:21"
     },
     {
-      "id": 3839,
+      "id": 3944,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Pombo's Screen Enclosures' — no real client Instagram ID found.",
-      "created_at": "2026-12-14 08:59:48"
+      "message": "Skipped 'AC Hotel Glasgow' — no real client Instagram ID found.",
+      "created_at": "2026-12-15 09:35:20"
     },
     {
-      "id": 3838,
+      "id": 3943,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'North Tampa Rescreening' — no real client Instagram ID found.",
-      "created_at": "2026-12-14 08:59:36"
+      "message": "Skipped 'Premier Inn Glasgow City Centre South hotel' — no real client Instagram ID found.",
+      "created_at": "2026-12-15 09:35:14"
     },
     {
-      "id": 3837,
+      "id": 3942,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Holiday Inn Glasgow Airport by IHG' — no real client Instagram ID found.",
+      "created_at": "2026-12-15 09:33:36"
+    },
+    {
+      "id": 3941,
       "level": "INFO",
       "module": "SCRAPER",
       "message": "Google Maps scraping finished: 30 new real businesses.",
-      "created_at": "2026-12-14 08:59:27"
+      "created_at": "2026-12-15 09:33:35"
     },
     {
-      "id": 3836,
+      "id": 3940,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #30: Lindross Remodeling | Contractor | Phone: (727) 330-3995 | Address: 8473 W Linebaugh Ave, Tampa, FL 33625 | Rating: 5.0 (21 reviews) | Website: http://www.lindrossremodeling.com/",
-      "created_at": "2026-12-14 08:59:27"
+      "message": "REAL BUSINESS #30: Revolver Glasgow | Boutique Hotels & Inns | Phone: +44 141 260 5001 | Address: 62 Virginia St, Glasgow G1 1TX, United Kingdom | Rating: 4.0 (918 reviews) | Website: http://revolverhotel.co.uk/",
+      "created_at": "2026-12-15 09:33:35"
     },
     {
-      "id": 3835,
+      "id": 3939,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #29: Renuity Home Improvement of Tampa | Bathroom remodeler | Phone: (813) 822-4105 | Address: 5910 Benjamin Center Dr Ste 110, Tampa, FL 33634 | Rating: 4.7 (665 reviews) | Website: https://renuityhome.com/florida/tampa-fl/?utm_source=gmb&utm_medium=Yext&y_source=1_NjY1MDE4OTAtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "created_at": "2026-12-14 08:59:21"
+      "message": "REAL BUSINESS #29: Roam Glasgow, City Centre Hostel & Private Rooms | Boutique Hotels & Inns | Phone: +44 141 227 2772 | Address: 25-27 Elmbank St, Glasgow G2 4PB, United Kingdom | Rating: 4.0 (1773 reviews) | Website: https://roamglasgow.com/",
+      "created_at": "2026-12-15 09:33:25"
     },
     {
-      "id": 3834,
+      "id": 3938,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #28: GM Construction Tampa | General contractor | Phone: (813) 437-9431 | Address: 6506 N Florida Ave #204, Tampa, FL 33604 | Rating: 4.8 (16 reviews) | Website: https://www.gmconstructiontpa.com/",
-      "created_at": "2026-12-14 08:59:16"
+      "message": "REAL BUSINESS #28: Ambassador Hotel | Boutique Hotels & Inns | Phone: +44 141 946 1018 | Address: 7 Kelvin Dr, Glasgow G20 8QG, United Kingdom | Rating: 4.5 (827 reviews) | Website: https://www.ambassador-hotel.net/",
+      "created_at": "2026-12-15 09:33:08"
     },
     {
-      "id": 3833,
+      "id": 3937,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #27: BAYCORE BUILDERS & REMODELING | Remodeler | Phone: (352) 804-2995 | Address: N/A | Rating: 5.0 (25 reviews) | Website: https://baycorebuild.com/",
-      "created_at": "2026-12-14 08:59:09"
+      "message": "REAL BUSINESS #27: Nelson Mandela Place Apartments | Boutique Hotels & Inns | Phone: +44 7484 069888 | Address: 23 Nelson Mandela Pl, Glasgow G2 1QY, United Kingdom | Rating: 4.6 (159 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-15 09:33:00"
     },
     {
-      "id": 3832,
+      "id": 3936,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Nelson Mandela Place Apartments' -> Google Maps listing screenshot saved: screenshots/nelson_mandela_place_apartments_35c895_maps.png",
+      "created_at": "2026-12-15 09:33:00"
+    },
+    {
+      "id": 3935,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #26: Eminence Constructions Corp | Remodeler | Phone: (813) 784-2706 | Address: 3030 N Rocky Point Dr W Ste 150, Tampa, FL 33607 | Rating: 5.0 (56 reviews) | Website: https://www.kitchenandbathremodel.pro/",
-      "created_at": "2026-12-14 08:59:03"
+      "message": "REAL BUSINESS #26: Glasgow Grosvenor Hotel | Boutique Hotels & Inns | Phone: +44 141 339 8811 | Address: 1-9 Grosvenor Terrace, Glasgow G12 0TB, United Kingdom | Rating: 4.1 (1339 reviews) | Website: http://www.gghotel.co.uk/",
+      "created_at": "2026-12-15 09:32:54"
     },
     {
-      "id": 3831,
+      "id": 3934,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #25: Tampa Bay General Contractors | General contractor | Phone: (813) 335-5562 | Address: 4532 W Kennedy Blvd #500, Tampa, FL 33609 | Rating: 5.0 (112 reviews) | Website: http://www.tampabaygeneralcontractors.com/",
-      "created_at": "2026-12-14 08:58:56"
+      "message": "REAL BUSINESS #25: The Wellington Glasgow by Adina | Boutique Hotels & Inns | Phone: +44 141 536 0072 | Address: 134-136 Wellington St, Glasgow G2 2XW, United Kingdom | Rating: 4.5 (95 reviews) | Website: https://thewellingtonglasgow.com/?utm_source=googleplaces&utm_medium=organic&utm_campaign=hotellink&utm_content=wellington-glasgow",
+      "created_at": "2026-12-15 09:32:46"
     },
     {
-      "id": 3830,
+      "id": 3933,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: TomCo Solutions Inc | Home builder | Phone: (813) 922-2299 | Address: 412 E Madison St #1209, Tampa, FL 33602 | Rating: 4.9 (34 reviews) | Website: https://tomcosolutions.com/",
-      "created_at": "2026-12-14 08:58:50"
+      "message": "REAL BUSINESS #24: Clayton Hotel Glasgow | Boutique Hotels & Inns | Phone: +44 141 340 9620 | Address: 298 Clyde St, Glasgow G1 4NP, United Kingdom | Rating: 4.5 (1468 reviews) | Website: https://ad.doubleclick.net/ddm/trackclk/N1074062.3844254CLAYTONHOTELS-OR/B24186235.315709907;dc_trk_aid=508551304;dc_trk_cid=159017067;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1",
+      "created_at": "2026-12-15 09:32:32"
     },
     {
-      "id": 3829,
+      "id": 3932,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: CASK Construction | Custom home builder | Phone: (727) 201-2551 | Address: 900 16th St N, St. Petersburg, FL 33705 | Rating: 5.0 (33 reviews) | Website: https://caskconstruction.com/",
-      "created_at": "2026-12-14 08:58:41"
+      "message": "REAL BUSINESS #23: Carlton George Hotel | Boutique Hotels & Inns | Phone: +44 141 353 6373 | Address: 44 W George St, Glasgow G2 1DH, United Kingdom | Rating: 4.4 (1076 reviews) | Website: https://www.carltongeorge.co.uk/?utm_source=local_search&utm_medium=google_my_business&utm_campaign=GMB",
+      "created_at": "2026-12-15 09:32:23"
     },
     {
-      "id": 3828,
+      "id": 3931,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Gomez Remodeling | Remodeler | Phone: (813) 846-6505 | Address: 9213 Lazy Ln, Tampa, FL 33614 | Rating: 5.0 (40 reviews) | Website: http://gomezremodeling.com/",
-      "created_at": "2026-12-14 08:58:33"
+      "message": "REAL BUSINESS #22: Kimpton Blythswood Square Hotel & Spa | Boutique Hotels & Inns | Phone: +44 141 248 8888 | Address: 11 Blythswood Square, Glasgow G2 4AD, United Kingdom | Rating: 4.5 (1709 reviews) | Website: http://www.ihg.com/kimptonhotels/hotels/us/en/blythswood-square-hotel-glasgow-uk/glapg/hoteldetail",
+      "created_at": "2026-12-15 09:32:14"
     },
     {
-      "id": 3827,
+      "id": 3930,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: CraftLine Remodeling | Kitchen remodeler | Phone: (813) 522-4359 | Address: 306 E Tyler St, Tampa, FL 33602 | Rating: 5.0 (127 reviews) | Website: https://craftlineremodeling.com/",
-      "created_at": "2026-12-14 08:58:24"
+      "message": "REAL BUSINESS #21: The Social Hub Glasgow | Boutique Hotels & Inns | Phone: +44 141 536 0788 | Address: 15 Candleriggs, Glasgow G1 1TQ, United Kingdom | Rating: 4.4 (893 reviews) | Website: https://www.thesocialhub.co/glasgow/?utm_source=googlemybusiness&utm_medium=organic&y_source=1_MTAyNjI4ODYyOS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+      "created_at": "2026-12-15 09:32:08"
     },
     {
-      "id": 3826,
+      "id": 3929,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Home Leader Renovation | Kitchen remodeler | Phone: (813) 697-2226 | Address: 6813 E Ida St, Tampa, FL 33610 | Rating: 4.8 (56 reviews) | Website: https://homeleaderrenovation.com/",
-      "created_at": "2026-12-14 08:58:12"
+      "message": "REAL BUSINESS #20: The Belhaven Hotel | Boutique Hotels & Inns | Phone: +44 141 339 3222 | Address: 15 Belhaven Terrace, Glasgow G12 0TG, United Kingdom | Rating: 4.1 (195 reviews) | Website: https://www.belhavenhotel.com/",
+      "created_at": "2026-12-15 09:32:00"
     },
     {
-      "id": 3825,
+      "id": 3928,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Peacock Alley Remodeling | Bathroom remodeler | Phone: (813) 392-8180 | Address: 1646 W Snow Ave #129, Tampa, FL 33606 | Rating: 5.0 (183 reviews) | Website: https://peacockalleyremodeling.com/",
-      "created_at": "2026-12-14 08:57:59"
+      "message": "REAL BUSINESS #19: The Address Glasgow | Boutique Hotels & Inns | Phone: +44 141 260 6470 | Address: 39-45 Renfield St, Glasgow G2 1JS, United Kingdom | Rating: 4.2 (253 reviews) | Website: http://www.theaddressglasgow.com/",
+      "created_at": "2026-12-15 09:31:52"
     },
     {
-      "id": 3824,
+      "id": 3927,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: YDY Professional Construction LLC | Kitchen remodeler | Phone: (813) 451-9780 | Address: 8711 N Temple Ave, Tampa, FL 33617 | Rating: 4.8 (100 reviews) | Website: http://www.ydyconstruction.com/",
-      "created_at": "2026-12-14 08:57:52"
+      "message": "REAL BUSINESS #18: Malmaison Glasgow | Boutique Hotels & Inns | Phone: +44 141 572 1000 | Address: 278 W George St, Glasgow G2 4LL, United Kingdom | Rating: 4.3 (1198 reviews) | Website: https://www.malmaison.com/locations/glasgow/?utm_source=google&utm_medium=organic&utm_campaign=glasgow-gmb",
+      "created_at": "2026-12-15 09:31:44"
     },
     {
-      "id": 3823,
+      "id": 3926,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Top Notch Remodelers LLC | Remodeler | Phone: (813) 513-0029 | Address: 5688 W Crenshaw St #100, Tampa, FL 33634 | Rating: 4.9 (226 reviews) | Website: https://www.topnotchremodelers.com/?utm_source=google&utm_medium=profile",
-      "created_at": "2026-12-14 08:57:46"
+      "message": "REAL BUSINESS #17: The Argyll Hotel | Boutique Hotels & Inns | Phone: +44 141 337 3313 | Address: 973 Sauchiehall St, Finnieston, Glasgow G3 7TQ, United Kingdom | Rating: 4.0 (990 reviews) | Website: http://www.argyllhotelglasgow.co.uk/",
+      "created_at": "2026-12-15 09:31:36"
     },
     {
-      "id": 3822,
+      "id": 3925,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Capital Home Builders LLC | Tampa | Kitchen remodeler | Phone: (727) 428-6664 | Address: 7616 W Courtney Campbell Cswy Unit 601, Tampa, FL 33607 | Rating: 5.0 (28 reviews) | Website: https://capitalhomebuild.com/",
-      "created_at": "2026-12-14 08:57:39"
+      "message": "REAL BUSINESS #16: Kelvingrove Hotel - Book Direct for Best Rates. We're cheaper than online travel agents. | Boutique Hotels & Inns | Phone: +44 141 339 5011 | Address: 944 Sauchiehall St, Kelvingrove St, Finnieston, Glasgow G3 7TH, United Kingdom | Rating: 4.6 (963 reviews) | Website: https://kelvingrove-hotel.co.uk/",
+      "created_at": "2026-12-15 09:31:26"
     },
     {
-      "id": 3821,
+      "id": 3924,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Green Home Remodeling FL | Kitchen remodeler | Phone: (656) 226-9787 | Address: 6601 Memorial Hwy Ste 216, Tampa, FL 33615 | Rating: 5.0 (21 reviews) | Website: https://tampa.greenremodelinghome.com/",
-      "created_at": "2026-12-14 08:57:22"
+      "message": "REAL BUSINESS #15: Dakota Hotel Glasgow | Boutique Hotels & Inns | Phone: +44 141 404 3680 | Address: 179 W Regent St, Glasgow G2 4DP, United Kingdom | Rating: 4.7 (1676 reviews) | Website: https://dakotahotels.co.uk/glasgow/",
+      "created_at": "2026-12-15 09:31:19"
     },
     {
-      "id": 3820,
+      "id": 3923,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Mike Mudd Management | Contractor | Phone: (813) 214-5053 | Address: 2502 N Howard Ave #209, Tampa, FL 33607 | Rating: 5.0 (104 reviews) | Website: https://www.mikemuddm.com/",
-      "created_at": "2026-12-14 08:57:16"
+      "message": "REAL BUSINESS #14: Hotel Indigo Glasgow by IHG | Boutique Hotels & Inns | Phone: +44 141 230 3414 | Address: 75 Waterloo St, Glasgow G2 7DA, United Kingdom | Rating: 4.4 (1284 reviews) | Website: https://www.ihg.com/hotelindigo/hotels/gb/en/glasgow/glwin/hoteldetail?cm_mmc=GoogleMaps-_-IN-_-GB-_-GLWIN",
+      "created_at": "2026-12-15 09:31:12"
     },
     {
-      "id": 3819,
+      "id": 3922,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Elite Builder Renovation | Remodeler | Phone: (813) 743-5354 | Address: 2510 Lorraine St, Tampa, FL 33614 | Rating: 5.0 (64 reviews) | Website: https://elitebuilderrenovation.com/",
-      "created_at": "2026-12-14 08:57:10"
+      "message": "REAL BUSINESS #13: The Z Hotel Glasgow | Boutique Hotels & Inns | Phone: +44 141 212 4550 | Address: 36 North Frederick Street, Glasgow G1 2BS, United Kingdom | Rating: 4.4 (1781 reviews) | Website: https://www.thezhotels.com/hotels/glasgow",
+      "created_at": "2026-12-15 09:31:06"
     },
     {
-      "id": 3818,
+      "id": 3921,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Onsite Construction & Restoration | Construction company | Phone: (813) 394-8783 | Address: 1305 N Armenia Ave, Tampa, FL 33607 | Rating: 4.8 (96 reviews) | Website: https://onsiteconstructionllc.com/",
-      "created_at": "2026-12-14 08:57:04"
+      "message": "REAL BUSINESS #12: voco Grand Central Glasgow by IHG | Boutique Hotels & Inns | Phone: +44 141 221 3388 | Address: 99 Gordon St, Glasgow G1 3SF, United Kingdom | Rating: 4.4 (2962 reviews) | Website: https://www.ihg.com/voco/hotels/gb/en/glasgow/glags/hoteldetail?cm_mmc=GoogleMaps-_-VX-_-GB-_-GLAGS",
+      "created_at": "2026-12-15 09:30:58"
     },
     {
-      "id": 3817,
+      "id": 3920,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Limitless Construction & Remodel LLC. | Construction company | Phone: (813) 928-2438 | Address: 16610 Mandy Ln, Tampa, FL 33618 | Rating: 5.0 (48 reviews) | Website: http://limitlessresto.com/",
-      "created_at": "2026-12-14 08:56:56"
+      "message": "REAL BUSINESS #11: Arthouse Glasgow | Boutique Hotels & Inns | Phone: +44 141 442 0988 | Address: 129 Bath St, Glasgow G2 2SZ, United Kingdom | Rating: 4.7 (62 reviews) | Website: https://arthousehotelglasgow.com/",
+      "created_at": "2026-12-15 09:30:51"
     },
     {
-      "id": 3816,
+      "id": 3919,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: EXPERT General Contractors Tampa Bay | General contractor | Phone: (813) 921-2664 | Address: 601 S Harbour Island Blvd Ste 113, Tampa, FL 33602 | Rating: 5.0 (43 reviews) | Website: https://www.generalcontractorstampabay.site/",
-      "created_at": "2026-12-14 08:56:51"
+      "message": "REAL BUSINESS #10: Number 10 Hotel | Boutique Hotels & Inns | Phone: +44 141 424 0160 | Address: 10, 16 Queen's Dr, Govanhill, Glasgow G42 8BS, United Kingdom | Rating: 4.3 (833 reviews) | Website: https://www.10hotel.co.uk/",
+      "created_at": "2026-12-15 09:30:45"
     },
     {
-      "id": 3815,
+      "id": 3918,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Step Up Home Improvements | Remodeler | Phone: (561) 660-0997 | Address: 4401 E Hillsborough Ave, Tampa, FL 33610 | Rating: 4.9 (336 reviews) | Website: http://stepuphomeimprovements.com/",
-      "created_at": "2026-12-14 08:56:44"
+      "message": "REAL BUSINESS #9: One Devonshire Gardens by Hotel du Vin | Boutique Hotels & Inns | Phone: +44 141 378 0385 | Address: 1 Devonshire Gardens, Glasgow G12 0UX, United Kingdom | Rating: 4.6 (1109 reviews) | Website: https://www.hotelduvin.com/locations/glasgow/",
+      "created_at": "2026-12-15 09:30:38"
     },
     {
-      "id": 3814,
+      "id": 3917,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Salt & Pepper Construction | Remodeler | Phone: (813) 536-5344 | Address: 3113 N Armenia Ave, Tampa, FL 33607 | Rating: 4.8 (123 reviews) | Website: https://www.saltandpepperconstruction.com/tampa/?utm_source=GBP&utm_medium=GBP&utm_campaign=GBP+Tampa+Website+Click&utm_id=tampa",
-      "created_at": "2026-12-14 08:56:38"
+      "message": "REAL BUSINESS #8: Native Glasgow | Boutique Hotels & Inns | Phone: +44 20 7221 2028 | Address: 14 St Vincent Pl, Glasgow G1 2EU, United Kingdom | Rating: 4.7 (577 reviews) | Website: https://numastays.com/locations/united-kingdom/glasgow/glasgow-city-centre/glasgow?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=glasgow",
+      "created_at": "2026-12-15 09:30:30"
     },
     {
-      "id": 3813,
+      "id": 3916,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: CMK Construction, Inc | Kitchen remodeler | Phone: (813) 379-2116 | Address: 13329 W Hillsborough Ave #104, Tampa, FL 33635 | Rating: 4.9 (424 reviews) | Website: https://www.cmkconstructioninc.com/?utm_source=google&utm_medium=organic&utm_campaign=Google%20Business%20Profile&utm_content=Google%20Business%20Profile",
-      "created_at": "2026-12-14 08:56:32"
+      "message": "REAL BUSINESS #7: AC Hotel Glasgow | Boutique Hotels & Inns | Phone: +44 141 726 0340 | Address: 260 George St, Glasgow G1 1QX, United Kingdom | Rating: 4.4 (582 reviews) | Website: https://www.marriott.com/en-us/hotels/glaar-ac-hotel-glasgow/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+      "created_at": "2026-12-15 09:30:24"
     },
     {
-      "id": 3812,
+      "id": 3915,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Bay Area Contracting and Construction | General contractor | Phone: (813) 385-7242 | Address: 8907 N Ola Ave, Tampa, FL 33604 | Rating: 5.0 (24 reviews) | Website: http://bayareacnc.com/",
-      "created_at": "2026-12-14 08:56:25"
+      "message": "REAL BUSINESS #6: House of Gods - Glasgow | Boutique Hotels & Inns | Phone: +44 131 230 0445 | Address: 65 Glassford St, Glasgow G1 1UP, United Kingdom | Rating: 4.1 (346 reviews) | Website: https://www.houseofgodshotel.com/",
+      "created_at": "2026-12-15 09:30:12"
     },
     {
-      "id": 3811,
+      "id": 3914,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Revive Design and Renovation | Remodeler | Phone: (813) 730-4954 | Address: 3102 W Kennedy Blvd, Tampa, FL 33609 | Rating: 4.9 (434 reviews) | Website: https://www.revivedesignandrenovation.com/?utm_source=gmb&utm_medium=organic&utm_campaign=tampa",
-      "created_at": "2026-12-14 08:56:16"
+      "message": "REAL BUSINESS #5: Boutique 50 | Boutique Hotels & Inns | Phone: +44 141 338 6666 | Address: 50 Bentinck St, Glasgow G3 7TT, United Kingdom | Rating: 4.3 (133 reviews) | Website: http://boutique50.co.uk/",
+      "created_at": "2026-12-15 09:30:06"
     },
     {
-      "id": 3810,
+      "id": 3913,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Mason Homes Inc. | Construction company | Phone: (813) 999-5910 | Address: 5816 Little River Dr, Tampa, FL 33615 | Rating: 5.0 (71 reviews) | Website: https://masonhomesconstruction.com/",
-      "created_at": "2026-12-14 08:56:10"
+      "message": "REAL BUSINESS #4: Sherbrooke Castle Hotel Glasgow | Boutique Hotels & Inns | Phone: +44 141 427 4227 | Address: 11 Sherbrooke Ave, Bellahouston, Glasgow G41 4PG, United Kingdom | Rating: 4.6 (1116 reviews) | Website: https://sherbrookecastlehotel.com/",
+      "created_at": "2026-12-15 09:29:56"
     },
     {
-      "id": 3809,
+      "id": 3912,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Premiere Builders & Remodeling | Remodeler | Phone: (813) 998-4828 | Address: 5103 Memorial Hwy, Tampa, FL 33634 | Rating: 4.9 (219 reviews) | Website: https://premiere-builders.net/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
-      "created_at": "2026-12-14 08:56:04"
+      "message": "REAL BUSINESS #3: Alamo Guest House | Boutique Hotels & Inns | Phone: +44 141 339 2395 | Address: 46 Gray St, Kelvingrove, Glasgow G3 7SE, United Kingdom | Rating: 4.8 (212 reviews) | Website: http://www.alamoguesthouse.com/",
+      "created_at": "2026-12-15 09:29:46"
     },
     {
-      "id": 3808,
+      "id": 3911,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Pombo's Screen Enclosures | Contractor | Phone: (813) 323-7433 | Address: 5704 W Sligh Ave, Tampa, FL 33634 | Rating: 4.7 (118 reviews) | Website: http://www.pomboscontracting.com/",
-      "created_at": "2026-12-14 08:55:57"
+      "message": "REAL BUSINESS #2: Premier Inn Glasgow City Centre South hotel | Boutique Hotels & Inns | Phone: +44 333 777 7295 | Address: 80 Ballater St, Gorbals, Glasgow G5 0TW, United Kingdom | Rating: 4.1 (1415 reviews) | Website: https://www.premierinn.com/gb/en/hotels/scotland/strathclyde/glasgow/glasgow-city-centre-south.html?cid=GLBC_GLABAL",
+      "created_at": "2026-12-15 09:29:38"
     },
     {
-      "id": 3807,
+      "id": 3910,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: North Tampa Rescreening | Screen repair service | Phone: (813) 598-0269 | Address: 19222 Wind Dancer St, Lutz, FL 33558 | Rating: 4.9 (128 reviews) | Website: http://www.northtamparescreening.com/",
-      "created_at": "2026-12-14 08:55:38"
+      "message": "REAL BUSINESS #1: Holiday Inn Glasgow Airport by IHG | Boutique Hotels & Inns | Phone: +44 371 942 9031 | Address: Paisley, Glasgow PA3 2TE, United Kingdom | Rating: 3.9 (2241 reviews) | Website: https://www.ihg.com/holidayinn/hotels/gb/en/glasgow/glwre/hoteldetail?cm_mmc=GoogleMaps-_-HI-_-GB-_-GLWRE",
+      "created_at": "2026-12-15 09:27:54"
     },
     {
-      "id": 3806,
+      "id": 3909,
       "level": "INFO",
       "module": "SCRAPER",
       "message": "Collected 92 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-14 08:55:04"
+      "created_at": "2026-12-15 09:27:47"
     },
     {
-      "id": 3805,
+      "id": 3908,
       "level": "INFO",
       "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Home Remodeling & Contractors in Tampa, FL, USA' (target 30 new leads)",
-      "created_at": "2026-12-14 08:53:40"
+      "message": "Opening real Google Maps and searching: 'Boutique Hotels & Inns in Glasgow, Scotland, UK' (target 30 new leads)",
+      "created_at": "2026-12-15 09:26:11"
     },
     {
-      "id": 3804,
+      "id": 3907,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #36: 'Home Remodeling & Contractors' in 'Tampa, FL, USA' (Batch Goal: 12 leads).",
-      "created_at": "2026-12-14 08:53:40"
+      "message": "🌍 Auto-Rotating to Target #37: 'Boutique Hotels & Inns' in 'Glasgow, Scotland, UK' (Batch Goal: 12 leads).",
+      "created_at": "2026-12-15 09:26:11"
     },
     {
-      "id": 3803,
+      "id": 3906,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for donations@oliverbonacini.com: Connection unexpectedly closed",
-      "created_at": "2026-12-14 08:53:40"
+      "message": "Gmail SMTP error for info@eihairextensions.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:26:11"
     },
     {
-      "id": 3802,
+      "id": 3905,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@antlerkitchenbar.com: Connection unexpectedly closed",
-      "created_at": "2026-12-14 08:53:40"
-    },
-    {
-      "id": 3801,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for redmoonbakeryfdk@gmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-14 08:53:39"
+      "message": "Gmail SMTP error for hello@newscafesouthbeach.com: Connection unexpectedly closed",
+      "created_at": "2026-12-15 09:26:11"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 36,
-    "current_city": "Tampa, FL, USA",
-    "current_category": "Home Remodeling & Contractors",
-    "total_cycles_completed": 36,
-    "last_run_at": "2026-12-14 09:06:07",
+    "rotation_index": 37,
+    "current_city": "Glasgow, Scotland, UK",
+    "current_category": "Boutique Hotels & Inns",
+    "total_cycles_completed": 37,
+    "last_run_at": "2026-12-15 09:42:29",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
