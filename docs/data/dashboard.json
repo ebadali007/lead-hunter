@@ -2,13 +2,13 @@
   "stats": {
     "date": "2026-12-16",
     "current_dow": 3,
-    "total_leads": 482,
-    "today_leads": 12,
-    "high_priority": 137,
+    "total_leads": 493,
+    "today_leads": 23,
+    "high_priority": 138,
     "hot_leads": 1,
     "emails_today": 0,
     "daily_email_limit": 60,
-    "whatsapps_today": 7,
+    "whatsapps_today": 8,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 8,
@@ -16,7 +16,7 @@
       "0": 75,
       "1": 65,
       "2": 93,
-      "3": 76,
+      "3": 87,
       "4": 34,
       "5": 57,
       "6": 82
@@ -25,27 +25,27 @@
       "0": 114,
       "1": 78,
       "2": 82,
-      "3": 95,
+      "3": 109,
       "4": 58,
       "5": 87,
       "6": 126
     },
-    "lead_growth": "-18.3%",
-    "outreach_growth": "+15.9%",
+    "lead_growth": "-6.5%",
+    "outreach_growth": "+32.9%",
     "filter_counts": {
-      "all": 482,
-      "high_priority": 137,
+      "all": 493,
+      "high_priority": 138,
       "hot": 1,
       "email_sent": 241,
-      "wa_sent": 116,
-      "high_score": 230
+      "wa_sent": 117,
+      "high_score": 237
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Nashville, TN, USA",
-      "category": "Music & Entertainment Venues",
+      "location": "Edmonton, AB, Canada",
+      "category": "Auto Body & Collision Shops",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -817,6 +817,162 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 497,
+      "business_name": "CSN Collision Herbers East",
+      "category": "Auto body shop",
+      "location": "Edmonton, AB, Canada",
+      "phone": "+1 780-469-8888 ext. 5264",
+      "email": "info@csncollision.com",
+      "website": "http://csnherbers.com/",
+      "place_url": "https://www.google.com/maps/place/CSN+Collision+Herbers+East/data=!4m7!3m6!1s0x53a0188f205ee707:0xf9be69fa946ec841!8m2!3d53.5049882!4d-113.4432982!16s%2Fg%2F1tjpq58g!19sChIJB-deII8YoFMRQchulPppvvk",
+      "address": "6804 75 Street NW, Edmonton, AB T6E 5A9, Canada",
+      "rating": 4.6,
+      "reviews_count": 734,
+      "reviews_snippet": "My car was involved in a hit-and-run accident recently, and it’s incredibly difficult for me to look at it because it’s a new Nissan S2025. After contacting my insurance company and settling the investigations, I decided to find a reputable",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 65,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 65, \"load_time_ms\": 238, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Auto body shop\"], \"page_title\": \"Collision Repair & Auto Body Shops in Edmonton, AB | CSN Collision\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-east-497.html\", \"instagram_url\": \"https://www.instagram.com/csncollisioncentres/\", \"facebook_url\": \"https://www.facebook.com/CSNinc\", \"contact_form_url\": \"https://csncollision.com/auto-body-shop-edmonton/\", \"screenshot_url\": \"/screenshots/lead_497_csn_collision_herbers_east_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_497_csn_collision_herbers_east_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_497_csn_collision_herbers_east_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://csnherbers.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Auto body shop.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Auto body shop\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for CSN Collision Herbers East",
+      "draft_email_body": "Hi CSN Collision Herbers East team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Edmonton, AB, Canada, so I checked out csnherbers.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for CSN Collision Herbers East:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-east-497.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi CSN Collision Herbers East team! Saw your 4.6★ reviews in Edmonton, AB, Canada and noticed a quick mobile conversion gap on csnherbers.com. I put together a free modernized website preview for CSN Collision Herbers East — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-east-497.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 18:47:00",
+      "updated_at": "2026-12-16 18:49:59",
+      "screenshot_desktop": "/screenshots/lead_497_csn_collision_herbers_east_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_497_csn_collision_herbers_east_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/csncollisioncentres/",
+      "facebook_url": "https://www.facebook.com/CSNinc",
+      "contact_form_url": "https://csncollision.com/auto-body-shop-edmonton/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-east-497.html",
+      "draft_dm_msg": "Hey CSN Collision Herbers East! Saw your 4.6★ reviews in Edmonton, AB, Canada and whipped up a free modern mobile redesign preview for csnherbers.com: 👉 https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-east-497.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 65,
+          "load_time_ms": 238,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Auto body shop"
+          ],
+          "page_title": "Collision Repair & Auto Body Shops in Edmonton, AB | CSN Collision"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-east-497.html",
+        "instagram_url": "https://www.instagram.com/csncollisioncentres/",
+        "facebook_url": "https://www.facebook.com/CSNinc",
+        "contact_form_url": "https://csncollision.com/auto-body-shop-edmonton/",
+        "screenshot_url": "/screenshots/lead_497_csn_collision_herbers_east_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_497_csn_collision_herbers_east_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_497_csn_collision_herbers_east_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://csnherbers.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Auto body shop.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Auto body shop"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 496,
+      "business_name": "THCAR Autobody Shop",
+      "category": "Auto body shop",
+      "location": "Edmonton, AB, Canada",
+      "phone": "+1 249-468-3455",
+      "email": "coastlinetree@gmail.com",
+      "website": "http://thcar.ca/",
+      "place_url": "https://www.google.com/maps/place/THCAR+Autobody+Shop/data=!4m7!3m6!1s0x53a023d301209aef:0xbffb9dc750a44286!8m2!3d53.5824472!4d-113.481696!16s%2Fg%2F11l3kg67xj!19sChIJ75ogAdMjoFMRhkKkUMed-78",
+      "address": "9136 Yellowhead Trail, Edmonton, AB T5B 1G2, Canada",
+      "rating": 4.9,
+      "reviews_count": 65,
+      "reviews_snippet": "My 4Runner had a nasty dent right on the edge of the tailgate. Most dent repair places wouldn't touch it, and both body shops and Toyota said the whole tailgate needed replacing, at about double what THCAR charged. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 131, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"THCAR | Auto Body, Frame & Paint Shop in Edmonton\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/thcar-autobody-shop-496.html\", \"instagram_url\": \"https://www.instagram.com/thcar_ca/\", \"facebook_url\": \"https://www.facebook.com/THCar.YEG\", \"contact_form_url\": \"https://thcar.ca/contact-us\", \"screenshot_url\": \"/screenshots/lead_496_thcar_autobody_shop_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_496_thcar_autobody_shop_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_496_thcar_autobody_shop_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://thcar.ca/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for THCAR Autobody Shop",
+      "draft_email_body": "Hi THCAR Autobody Shop team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Edmonton, AB, Canada, so I checked out thcar.ca on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for THCAR Autobody Shop:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/thcar-autobody-shop-496.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi THCAR Autobody Shop team! Saw your 4.9★ reviews in Edmonton, AB, Canada and noticed a quick mobile conversion gap on thcar.ca. I put together a free modernized website preview for THCAR Autobody Shop — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/thcar-autobody-shop-496.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 18:47:00",
+      "updated_at": "2026-12-16 18:49:36",
+      "screenshot_desktop": "/screenshots/lead_496_thcar_autobody_shop_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_496_thcar_autobody_shop_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/thcar_ca/",
+      "facebook_url": "https://www.facebook.com/THCar.YEG",
+      "contact_form_url": "https://thcar.ca/contact-us",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/thcar-autobody-shop-496.html",
+      "draft_dm_msg": "Hey THCAR Autobody Shop! Saw your 4.9★ reviews in Edmonton, AB, Canada and whipped up a free modern mobile redesign preview for thcar.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/thcar-autobody-shop-496.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 131,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "THCAR | Auto Body, Frame & Paint Shop in Edmonton"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/thcar-autobody-shop-496.html",
+        "instagram_url": "https://www.instagram.com/thcar_ca/",
+        "facebook_url": "https://www.facebook.com/THCar.YEG",
+        "contact_form_url": "https://thcar.ca/contact-us",
+        "screenshot_url": "/screenshots/lead_496_thcar_autobody_shop_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_496_thcar_autobody_shop_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_496_thcar_autobody_shop_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://thcar.ca/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -8277,6 +8433,84 @@
       }
     },
     {
+      "id": 498,
+      "business_name": "Freeway Auto Body Ltd",
+      "category": "Auto body shop",
+      "location": "Edmonton, AB, Canada",
+      "phone": "+1 780-465-4181",
+      "email": "",
+      "website": "https://www.freewayautobody.ca/",
+      "place_url": "https://www.google.com/maps/place/Freeway+Auto+Body+Ltd/data=!4m7!3m6!1s0x53a0187cf9b58b85:0x641ee4c22b351d5a!8m2!3d53.5126613!4d-113.432549!16s%2Fg%2F1tfb1p0h!19sChIJhYu1-XwYoFMRWh01K8LkHmQ",
+      "address": "6840 76 Ave NW, Edmonton, AB T6B 0A8, Canada",
+      "rating": 4.5,
+      "reviews_count": 177,
+      "reviews_snippet": "John and his team did a fantastic job on our Maxima. Stepping up and dealing with the insurance company to get us all OEM parts was great. Color matching and blending tri-color white pearl isn't easy but it looks super. Communication …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 3350, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Slow website response time (3350 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Auto Body Shop & Collision Repair in Edmonton, AB | Freeway Auto Body\"}, \"buying_signal\": \"📱 SLOW / NON-MOBILE WEBSITE\", \"buying_signal_score\": 82, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/freeway-auto-body-ltd-498.html\", \"instagram_url\": \"https://www.instagram.com/freewayautobody/\", \"facebook_url\": \"https://www.facebook.com/FreewayAutobody\", \"contact_form_url\": \"https://www.freewayautobody.ca/contact-us/\", \"screenshot_url\": \"/screenshots/lead_498_freeway_auto_body_ltd_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_498_freeway_auto_body_ltd_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_498_freeway_auto_body_ltd_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.freewayautobody.ca/) is live, but our technical audit found 2 conversion bottlenecks including Slow website response time (3350 ms) causing 40%+ mobile visitors to bounce, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Slow website response time (3350 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Freeway Auto Body Ltd",
+      "draft_email_body": "Hi Freeway Auto Body Ltd team (quick note for the owner),\n\nLoved seeing your 4.5★ reviews in Edmonton, AB, Canada, so I checked out freewayautobody.ca on my phone and noticed slow website response time (3350 ms) causing 40%+ mobile visitors to bounce.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Freeway Auto Body Ltd:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/freeway-auto-body-ltd-498.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Freeway Auto Body Ltd team! Saw your 4.5★ reviews in Edmonton, AB, Canada and noticed a quick mobile conversion gap on freewayautobody.ca. I put together a free modernized website preview for Freeway Auto Body Ltd — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/freeway-auto-body-ltd-498.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 18:47:00",
+      "updated_at": "2026-12-16 18:50:38",
+      "screenshot_desktop": "/screenshots/lead_498_freeway_auto_body_ltd_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_498_freeway_auto_body_ltd_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/freewayautobody/",
+      "facebook_url": "https://www.facebook.com/FreewayAutobody",
+      "contact_form_url": "https://www.freewayautobody.ca/contact-us/",
+      "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+      "buying_signal_score": 82,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/freeway-auto-body-ltd-498.html",
+      "draft_dm_msg": "Hey Freeway Auto Body Ltd! Saw your 4.5★ reviews in Edmonton, AB, Canada and whipped up a free modern mobile redesign preview for freewayautobody.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/freeway-auto-body-ltd-498.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 3350,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Slow website response time (3350 ms) causing 40%+ mobile visitors to bounce",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Auto Body Shop & Collision Repair in Edmonton, AB | Freeway Auto Body"
+        },
+        "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+        "buying_signal_score": 82,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/freeway-auto-body-ltd-498.html",
+        "instagram_url": "https://www.instagram.com/freewayautobody/",
+        "facebook_url": "https://www.facebook.com/FreewayAutobody",
+        "contact_form_url": "https://www.freewayautobody.ca/contact-us/",
+        "screenshot_url": "/screenshots/lead_498_freeway_auto_body_ltd_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_498_freeway_auto_body_ltd_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_498_freeway_auto_body_ltd_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.freewayautobody.ca/) is live, but our technical audit found 2 conversion bottlenecks including Slow website response time (3350 ms) causing 40%+ mobile visitors to bounce, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Slow website response time (3350 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
       "id": 451,
       "business_name": "21 Degrees Digital",
       "category": "Marketing agency",
@@ -10293,6 +10527,392 @@
         "issues_found": [
           "Slow website response time (2725 ms) causing 40%+ mobile visitors to bounce",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 499,
+      "business_name": "ACX Modern (156 st)",
+      "category": "Auto body shop",
+      "location": "Edmonton, AB, Canada",
+      "phone": "+1 780-732-6990",
+      "email": "modern@acx.auto",
+      "website": "https://acx.auto/modern",
+      "place_url": "https://www.google.com/maps/place/ACX+Modern+%28156+st%29/data=!4m7!3m6!1s0x53a021458d2b7c4f:0x97a0266c7f4af849!8m2!3d53.568311!4d-113.5888229!16s%2Fg%2F11b5wp6jw7!19sChIJT3wrjUUhoFMRSfhKf2wmoJc",
+      "address": "11725 156 St, Edmonton, AB T5M 3N4, Canada",
+      "rating": 4.7,
+      "reviews_count": 180,
+      "reviews_snippet": "I would never recommend this body shop.\n\nThey charged me my insurance deductible but failed to complete the repairs …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 212, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Auto body shop\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Collision Repair in Edmonton | ACX Modern\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/acx-modern-156-st-499.html\", \"instagram_url\": \"https://www.instagram.com/modernautobodyyeg/\", \"facebook_url\": \"https://www.facebook.com/acxauto\", \"contact_form_url\": \"https://www.acx.auto/contact\", \"screenshot_url\": \"/screenshots/lead_499_acx_modern_156_st_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_499_acx_modern_156_st_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_499_acx_modern_156_st_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://acx.auto/modern) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Auto body shop, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Auto body shop\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for ACX Modern (156 st)",
+      "draft_email_body": "Hi ACX Modern (156 st) team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Edmonton, AB, Canada, so I checked out acx.auto on my phone and noticed no direct commission-free online ordering or instant booking workflow found for auto body shop.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for ACX Modern (156 st):\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/acx-modern-156-st-499.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi ACX Modern (156 st) team! Saw your 4.7★ reviews in Edmonton, AB, Canada and noticed a quick mobile conversion gap on acx.auto. I put together a free modernized website preview for ACX Modern (156 st) — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/acx-modern-156-st-499.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 18:47:00",
+      "updated_at": "2026-12-16 18:51:02",
+      "screenshot_desktop": "/screenshots/lead_499_acx_modern_156_st_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_499_acx_modern_156_st_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/modernautobodyyeg/",
+      "facebook_url": "https://www.facebook.com/acxauto",
+      "contact_form_url": "https://www.acx.auto/contact",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/acx-modern-156-st-499.html",
+      "draft_dm_msg": "Hey ACX Modern (156 st)! Saw your 4.7★ reviews in Edmonton, AB, Canada and whipped up a free modern mobile redesign preview for acx.auto: 👉 https://ebadali007.github.io/lead-hunter/demos/acx-modern-156-st-499.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 212,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Auto body shop",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Collision Repair in Edmonton | ACX Modern"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/acx-modern-156-st-499.html",
+        "instagram_url": "https://www.instagram.com/modernautobodyyeg/",
+        "facebook_url": "https://www.facebook.com/acxauto",
+        "contact_form_url": "https://www.acx.auto/contact",
+        "screenshot_url": "/screenshots/lead_499_acx_modern_156_st_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_499_acx_modern_156_st_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_499_acx_modern_156_st_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://acx.auto/modern) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Auto body shop, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Auto body shop",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 495,
+      "business_name": "CSN Harold's",
+      "category": "Auto body shop",
+      "location": "Edmonton, AB, Canada",
+      "phone": "+1 780-478-4671",
+      "email": "join@csncollision.com",
+      "website": "https://csncollision.com/locations/csn-harolds/",
+      "place_url": "https://www.google.com/maps/place/CSN+Harold%27s/data=!4m7!3m6!1s0x53a03cc96445d91b:0xe1d38ffc135dbd5f!8m2!3d53.5889804!4d-113.4206146!16s%2Fg%2F1tk1mp3y!19sChIJG9lFZMk8oFMRX71dE_yP0-E",
+      "address": "12939 52 St NW, Edmonton, AB T5A 0B7, Canada",
+      "rating": 4.7,
+      "reviews_count": 229,
+      "reviews_snippet": "If you would like everything taken apart to be wrecked and or not put back properly go here. If you want your headlight washers disconnected go here. If you want your headlights adjusted to point as low as they can go here. If you want your",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 80,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 80, \"load_time_ms\": 97, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Auto body shop\"], \"page_title\": \"Collision Repair & Auto Body Shop Edmonton NW | CSN Harold’s\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/csn-harold-s-495.html\", \"instagram_url\": \"https://www.instagram.com/csncollisioncentres/\", \"facebook_url\": \"https://www.facebook.com/CSNinc\", \"contact_form_url\": \"https://csncollision.com/contact/\", \"screenshot_url\": \"/screenshots/lead_495_csn_harold_s_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_495_csn_harold_s_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_495_csn_harold_s_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://csncollision.com/locations/csn-harolds/) is live, but our technical audit found 1 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Auto body shop.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Auto body shop\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for CSN Harold's",
+      "draft_email_body": "Hi CSN Harold's team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Edmonton, AB, Canada, so I checked out csncollision.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for auto body shop.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for CSN Harold's:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/csn-harold-s-495.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi CSN Harold's team! Saw your 4.7★ reviews in Edmonton, AB, Canada and noticed a quick mobile conversion gap on csncollision.com. I put together a free modernized website preview for CSN Harold's — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/csn-harold-s-495.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 18:47:00",
+      "updated_at": "2026-12-16 18:49:13",
+      "screenshot_desktop": "/screenshots/lead_495_csn_harold_s_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_495_csn_harold_s_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/csncollisioncentres/",
+      "facebook_url": "https://www.facebook.com/CSNinc",
+      "contact_form_url": "https://csncollision.com/contact/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/csn-harold-s-495.html",
+      "draft_dm_msg": "Hey CSN Harold's! Saw your 4.7★ reviews in Edmonton, AB, Canada and whipped up a free modern mobile redesign preview for csncollision.com: 👉 https://ebadali007.github.io/lead-hunter/demos/csn-harold-s-495.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 80,
+          "load_time_ms": 97,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Auto body shop"
+          ],
+          "page_title": "Collision Repair & Auto Body Shop Edmonton NW | CSN Harold’s"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/csn-harold-s-495.html",
+        "instagram_url": "https://www.instagram.com/csncollisioncentres/",
+        "facebook_url": "https://www.facebook.com/CSNinc",
+        "contact_form_url": "https://csncollision.com/contact/",
+        "screenshot_url": "/screenshots/lead_495_csn_harold_s_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_495_csn_harold_s_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_495_csn_harold_s_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://csncollision.com/locations/csn-harolds/) is live, but our technical audit found 1 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Auto body shop.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Auto body shop"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 493,
+      "business_name": "Lakewood Auto Body & Collision Centre",
+      "category": "Auto body shop",
+      "location": "Edmonton, AB, Canada",
+      "phone": "+1 780-800-4814",
+      "email": "jane@gmail.com",
+      "website": "https://www.lakewoodchev.com/body-shop/get-an-estimate/?utm_source=google_my_business&utm_medium=organic&utm_campaign=local",
+      "place_url": "https://www.google.com/maps/place/Lakewood+Auto+Body+%26+Collision+Centre/data=!4m7!3m6!1s0x53a019654076615b:0x421506cdd93d3384!8m2!3d53.4602331!4d-113.469116!16s%2Fg%2F11jl3fvp2m!19sChIJW2F2QGUZoFMRhDM92c0GFUI",
+      "address": "2807 92 St NW, Edmonton, AB T6N 0A6, Canada",
+      "rating": 4.9,
+      "reviews_count": 173,
+      "reviews_snippet": "I worked in the painting industry for over 16 years so my standards are high, and I'm not afraid to be direct. The team at Lakewood Auto Body truly gave a shining 5 star performance, from beginning to end. Communication was top notch from …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 2340, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Auto body shop\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Get an Estimate | Lakewood Chevrolet\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/lakewood-auto-body-collision-centre-493.html\", \"instagram_url\": \"https://www.instagram.com/lakewoodchev/\", \"facebook_url\": \"https://www.facebook.com/LakewoodChevrolet\", \"contact_form_url\": \"https://www.lakewoodchev.com/contact/\", \"screenshot_url\": \"/screenshots/lead_493_lakewood_auto_body_collision_centre_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_493_lakewood_auto_body_collision_centre_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_493_lakewood_auto_body_collision_centre_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.lakewoodchev.com/body-shop/get-an-estimate/?utm_source=google_my_business&utm_medium=organic&utm_campaign=local) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Auto body shop, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Auto body shop\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Lakewood Auto Body & Collision Centre",
+      "draft_email_body": "Hi Lakewood Auto Body & Collision Centre team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Edmonton, AB, Canada, so I checked out lakewoodchev.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for auto body shop.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Lakewood Auto Body & Collision Centre:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/lakewood-auto-body-collision-centre-493.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Lakewood Auto Body & Collision Centre team! Saw your 4.9★ reviews in Edmonton, AB, Canada and noticed a quick mobile conversion gap on lakewoodchev.com. I put together a free modernized website preview for Lakewood Auto Body & Collision Centre — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/lakewood-auto-body-collision-centre-493.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 18:47:00",
+      "updated_at": "2026-12-16 18:48:06",
+      "screenshot_desktop": "/screenshots/lead_493_lakewood_auto_body_collision_centre_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_493_lakewood_auto_body_collision_centre_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/lakewoodchev/",
+      "facebook_url": "https://www.facebook.com/LakewoodChevrolet",
+      "contact_form_url": "https://www.lakewoodchev.com/contact/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/lakewood-auto-body-collision-centre-493.html",
+      "draft_dm_msg": "Hey Lakewood Auto Body & Collision Centre! Saw your 4.9★ reviews in Edmonton, AB, Canada and whipped up a free modern mobile redesign preview for lakewoodchev.com: 👉 https://ebadali007.github.io/lead-hunter/demos/lakewood-auto-body-collision-centre-493.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 2340,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Auto body shop",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Get an Estimate | Lakewood Chevrolet"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/lakewood-auto-body-collision-centre-493.html",
+        "instagram_url": "https://www.instagram.com/lakewoodchev/",
+        "facebook_url": "https://www.facebook.com/LakewoodChevrolet",
+        "contact_form_url": "https://www.lakewoodchev.com/contact/",
+        "screenshot_url": "/screenshots/lead_493_lakewood_auto_body_collision_centre_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_493_lakewood_auto_body_collision_centre_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_493_lakewood_auto_body_collision_centre_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.lakewoodchev.com/body-shop/get-an-estimate/?utm_source=google_my_business&utm_medium=organic&utm_campaign=local) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Auto body shop, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Auto body shop",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 492,
+      "business_name": "ACX Modern (154 st)",
+      "category": "Auto repair shop",
+      "location": "Edmonton, AB, Canada",
+      "phone": "+1 780-451-4757",
+      "email": "modern@acx.auto",
+      "website": "https://acx.auto/modern",
+      "place_url": "https://www.google.com/maps/place/ACX+Modern+%28154+st%29/data=!4m7!3m6!1s0x53a02143faf87e17:0x484a8a201dce53cb!8m2!3d53.5628577!4d-113.5876211!16s%2Fg%2F1v0lkg3t!19sChIJF374-kMhoFMRy1POHSCKSkg",
+      "address": "11330 154 St, Edmonton, AB T5M 1X7, Canada",
+      "rating": 4.8,
+      "reviews_count": 391,
+      "reviews_snippet": "Excellent service from Modern Auto! They did a fantastic job repairing my Tesla, and it looks brand new again. I really appreciated being kept informed every two days throughout the repair process. Their communication and professionalism …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 254, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Auto repair shop\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Collision Repair in Edmonton | ACX Modern\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/acx-modern-154-st-492.html\", \"instagram_url\": \"https://www.instagram.com/modernautobodyyeg/\", \"facebook_url\": \"https://www.facebook.com/acxauto\", \"contact_form_url\": \"https://www.acx.auto/contact\", \"screenshot_url\": \"/screenshots/lead_492_acx_modern_154_st_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_492_acx_modern_154_st_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_492_acx_modern_154_st_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://acx.auto/modern) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Auto repair shop, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Auto repair shop\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for ACX Modern (154 st)",
+      "draft_email_body": "Hi ACX Modern (154 st) team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Edmonton, AB, Canada, so I checked out acx.auto on my phone and noticed no direct commission-free online ordering or instant booking workflow found for auto repair shop.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for ACX Modern (154 st):\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/acx-modern-154-st-492.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi ACX Modern (154 st) team! Saw your 4.8★ reviews in Edmonton, AB, Canada and noticed a quick mobile conversion gap on acx.auto. I put together a free modernized website preview for ACX Modern (154 st) — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/acx-modern-154-st-492.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 18:47:00",
+      "updated_at": "2026-12-16 18:47:33",
+      "screenshot_desktop": "/screenshots/lead_492_acx_modern_154_st_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_492_acx_modern_154_st_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/modernautobodyyeg/",
+      "facebook_url": "https://www.facebook.com/acxauto",
+      "contact_form_url": "https://www.acx.auto/contact",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/acx-modern-154-st-492.html",
+      "draft_dm_msg": "Hey ACX Modern (154 st)! Saw your 4.8★ reviews in Edmonton, AB, Canada and whipped up a free modern mobile redesign preview for acx.auto: 👉 https://ebadali007.github.io/lead-hunter/demos/acx-modern-154-st-492.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 254,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Auto repair shop",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Collision Repair in Edmonton | ACX Modern"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/acx-modern-154-st-492.html",
+        "instagram_url": "https://www.instagram.com/modernautobodyyeg/",
+        "facebook_url": "https://www.facebook.com/acxauto",
+        "contact_form_url": "https://www.acx.auto/contact",
+        "screenshot_url": "/screenshots/lead_492_acx_modern_154_st_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_492_acx_modern_154_st_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_492_acx_modern_154_st_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://acx.auto/modern) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Auto repair shop, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Auto repair shop",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 491,
+      "business_name": "CSN Collision Herbers Downtown",
+      "category": "Auto body shop",
+      "location": "Edmonton, AB, Canada",
+      "phone": "+1 780-944-6917",
+      "email": "join@csncollision.com",
+      "website": "https://csncollision.com/lift-edmonton/",
+      "place_url": "https://www.google.com/maps/place/CSN+Collision+Herbers+Downtown/data=!4m7!3m6!1s0x53a0223346f25a47:0x1705b5aa1aed7bfe!8m2!3d53.5481282!4d-113.5197595!16s%2Fg%2F11g017l1yw!19sChIJR1ryRjMioFMR_nvtGqq1BRc",
+      "address": "11505 105 Ave NW, Edmonton, AB T5H 3Y5, Canada",
+      "rating": 4.8,
+      "reviews_count": 613,
+      "reviews_snippet": "Friendly and informative front desk staff. The repairs were done in a timely and efficient manner. When my vehicles was returned to me, it had been cleaned inside and out. I would highly recommend taking your vehicle here for fast, efficien",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 80,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 80, \"load_time_ms\": 133, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Auto body shop\"], \"page_title\": \"Collision Repair & Auto Body Shops in Edmonton, AB | CSN Collision\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-downtown-491.html\", \"instagram_url\": \"https://www.instagram.com/csncollisioncentres/\", \"facebook_url\": \"https://www.facebook.com/CSNinc\", \"contact_form_url\": \"https://csncollision.com/contact/\", \"screenshot_url\": \"/screenshots/lead_491_csn_collision_herbers_downtown_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_491_csn_collision_herbers_downtown_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_491_csn_collision_herbers_downtown_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://csncollision.com/lift-edmonton/) is live, but our technical audit found 1 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Auto body shop.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Auto body shop\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for CSN Collision Herbers Downtown",
+      "draft_email_body": "Hi CSN Collision Herbers Downtown team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Edmonton, AB, Canada, so I checked out csncollision.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for auto body shop.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for CSN Collision Herbers Downtown:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-downtown-491.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi CSN Collision Herbers Downtown team! Saw your 4.8★ reviews in Edmonton, AB, Canada and noticed a quick mobile conversion gap on csncollision.com. I put together a free modernized website preview for CSN Collision Herbers Downtown — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-downtown-491.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 18:47:00",
+      "updated_at": "2026-12-16 18:47:06",
+      "screenshot_desktop": "/screenshots/lead_491_csn_collision_herbers_downtown_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_491_csn_collision_herbers_downtown_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/csncollisioncentres/",
+      "facebook_url": "https://www.facebook.com/CSNinc",
+      "contact_form_url": "https://csncollision.com/contact/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-downtown-491.html",
+      "draft_dm_msg": "Hey CSN Collision Herbers Downtown! Saw your 4.8★ reviews in Edmonton, AB, Canada and whipped up a free modern mobile redesign preview for csncollision.com: 👉 https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-downtown-491.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 80,
+          "load_time_ms": 133,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Auto body shop"
+          ],
+          "page_title": "Collision Repair & Auto Body Shops in Edmonton, AB | CSN Collision"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-downtown-491.html",
+        "instagram_url": "https://www.instagram.com/csncollisioncentres/",
+        "facebook_url": "https://www.facebook.com/CSNinc",
+        "contact_form_url": "https://csncollision.com/contact/",
+        "screenshot_url": "/screenshots/lead_491_csn_collision_herbers_downtown_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_491_csn_collision_herbers_downtown_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_491_csn_collision_herbers_downtown_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://csncollision.com/lift-edmonton/) is live, but our technical audit found 1 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Auto body shop.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Auto body shop"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -15201,6 +15821,236 @@
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 501,
+      "business_name": "Anthony's Auto Body",
+      "category": "Auto body shop",
+      "location": "Edmonton, AB, Canada",
+      "phone": "+1 780-469-6032",
+      "email": "anthonysautobody777@gmail.com",
+      "website": "https://anthonysautobody.ca/",
+      "place_url": "https://www.google.com/maps/place/Anthony%27s+Auto+Body/data=!4m7!3m6!1s0x53a0186e34c6124b:0x6e87542e92e7ccc6!8m2!3d53.5130342!4d-113.4147614!16s%2Fg%2F1tv23v4b!19sChIJSxLGNG4YoFMRxsznki5Uh24",
+      "address": "4742 76 Ave NW, Edmonton, AB T6B 0A5, Canada",
+      "rating": 4.9,
+      "reviews_count": 82,
+      "reviews_snippet": "Excellent service from start to finish! The team was professional, friendly, and incredibly honest throughout the entire process. They did an amazing job repairing my car, and the quality of the work exceeded my expectations—it looks brand",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 90, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Auto Body Shop Edmonton | Anthony's Autobody\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/anthony-s-auto-body-501.html\", \"instagram_url\": \"https://www.instagram.com/anthonysautobody_yeg/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://anthonysautobody.ca/contact\", \"screenshot_url\": \"/screenshots/lead_501_anthony_s_auto_body_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_501_anthony_s_auto_body_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_501_anthony_s_auto_body_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://anthonysautobody.ca/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Anthony's Auto Body",
+      "draft_email_body": "Hi Anthony's Auto Body team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Edmonton, AB, Canada, so I checked out anthonysautobody.ca on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Anthony's Auto Body:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/anthony-s-auto-body-501.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Anthony's Auto Body team! Saw your 4.9★ reviews in Edmonton, AB, Canada and noticed a quick mobile conversion gap on anthonysautobody.ca. I put together a free modernized website preview for Anthony's Auto Body — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/anthony-s-auto-body-501.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 18:47:00",
+      "updated_at": "2026-12-16 18:51:47",
+      "screenshot_desktop": "/screenshots/lead_501_anthony_s_auto_body_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_501_anthony_s_auto_body_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/anthonysautobody_yeg/",
+      "facebook_url": "",
+      "contact_form_url": "https://anthonysautobody.ca/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/anthony-s-auto-body-501.html",
+      "draft_dm_msg": "Hey Anthony's Auto Body! Saw your 4.9★ reviews in Edmonton, AB, Canada and whipped up a free modern mobile redesign preview for anthonysautobody.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/anthony-s-auto-body-501.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 90,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Auto Body Shop Edmonton | Anthony's Autobody"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/anthony-s-auto-body-501.html",
+        "instagram_url": "https://www.instagram.com/anthonysautobody_yeg/",
+        "facebook_url": "",
+        "contact_form_url": "https://anthonysautobody.ca/contact",
+        "screenshot_url": "/screenshots/lead_501_anthony_s_auto_body_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_501_anthony_s_auto_body_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_501_anthony_s_auto_body_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://anthonysautobody.ca/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 500,
+      "business_name": "ACX Southgate (formerly Doug's Place Southgate)",
+      "category": "Auto body shop",
+      "location": "Edmonton, AB, Canada",
+      "phone": "+1 780-435-0450",
+      "email": "southgate@dougsplace.com",
+      "website": "https://acx.auto/southgate",
+      "place_url": "https://www.google.com/maps/place/ACX+Southgate+%28formerly+Doug%27s+Place+Southgate%29/data=!4m7!3m6!1s0x53a018b33ad6e5c3:0x726ef4459e52309b!8m2!3d53.4933918!4d-113.4948187!16s%2Fg%2F1td1d2n6!19sChIJw-XWOrMYoFMRmzBSnkX0bnI",
+      "address": "5610 103a St NW, Edmonton, AB T6H 2J5, Canada",
+      "rating": 4.4,
+      "reviews_count": 91,
+      "reviews_snippet": "I put my trust in Doug’s Place Southgate to repair damage from a collision on my Acura RDX A-Spec because they specialize in Acura and Honda. I am extremely happy with repair! The paint, and glitter in the paint, was matched perfectly. All",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 234, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Doug’s Place Southgate is now ACX Southgate | Doug’s Place Collision Repair is now ACX\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/acx-southgate-formerly-doug-s-place-southgate-500.html\", \"instagram_url\": \"https://www.instagram.com/acxauto/\", \"facebook_url\": \"https://www.facebook.com/dougsplacesouthgate\", \"contact_form_url\": \"https://acx.auto/book-southgate\", \"screenshot_url\": \"/screenshots/lead_500_acx_southgate_formerly_doug_s_place_southgate_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_500_acx_southgate_formerly_doug_s_place_southgate_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_500_acx_southgate_formerly_doug_s_place_southgate_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://acx.auto/southgate) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for ACX Southgate (formerly Doug's Place Southgate)",
+      "draft_email_body": "Hi ACX Southgate (formerly Doug's Place Southgate) team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Edmonton, AB, Canada, so I checked out acx.auto on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for ACX Southgate (formerly Doug's Place Southgate):\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/acx-southgate-formerly-doug-s-place-southgate-500.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi ACX Southgate (formerly Doug's Place Southgate) team! Saw your 4.4★ reviews in Edmonton, AB, Canada and noticed a quick mobile conversion gap on acx.auto. I put together a free modernized website preview for ACX Southgate (formerly Doug's Place Southgate) — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/acx-southgate-formerly-doug-s-place-southgate-500.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 18:47:00",
+      "updated_at": "2026-12-16 18:51:25",
+      "screenshot_desktop": "/screenshots/lead_500_acx_southgate_formerly_doug_s_place_southgate_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_500_acx_southgate_formerly_doug_s_place_southgate_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/acxauto/",
+      "facebook_url": "https://www.facebook.com/dougsplacesouthgate",
+      "contact_form_url": "https://acx.auto/book-southgate",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/acx-southgate-formerly-doug-s-place-southgate-500.html",
+      "draft_dm_msg": "Hey ACX Southgate (formerly Doug's Place Southgate)! Saw your 4.4★ reviews in Edmonton, AB, Canada and whipped up a free modern mobile redesign preview for acx.auto: 👉 https://ebadali007.github.io/lead-hunter/demos/acx-southgate-formerly-doug-s-place-southgate-500.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 234,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Doug’s Place Southgate is now ACX Southgate | Doug’s Place Collision Repair is now ACX"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/acx-southgate-formerly-doug-s-place-southgate-500.html",
+        "instagram_url": "https://www.instagram.com/acxauto/",
+        "facebook_url": "https://www.facebook.com/dougsplacesouthgate",
+        "contact_form_url": "https://acx.auto/book-southgate",
+        "screenshot_url": "/screenshots/lead_500_acx_southgate_formerly_doug_s_place_southgate_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_500_acx_southgate_formerly_doug_s_place_southgate_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_500_acx_southgate_formerly_doug_s_place_southgate_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://acx.auto/southgate) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 494,
+      "business_name": "Edmonton Truck & Auto Body Shop",
+      "category": "Auto body shop",
+      "location": "Edmonton, AB, Canada",
+      "phone": "+1 780-265-2500",
+      "email": "accounting@etabs.ca",
+      "website": "https://etabs.ca/",
+      "place_url": "https://www.google.com/maps/place/Edmonton+Truck+%26+Auto+Body+Shop/data=!4m7!3m6!1s0x53a019e598a267af:0xd9e0bd87d253dccd!8m2!3d53.5199653!4d-113.370894!16s%2Fg%2F11pkfs3cyg!19sChIJr2eimOUZoFMRzdxT0oe94Nk",
+      "address": "8525 18 St, Edmonton, AB T6P 1K4, Canada",
+      "rating": 5.0,
+      "reviews_count": 113,
+      "reviews_snippet": "These guys are amazing at what they do. Took my 2020 quicksand tacoma in for a deep scratch repair and the paintwork is absolutely phenomenal and they gave me an amazing price to top it off! They even applied a new set of decals free of …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 138, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"page_title\": \"ETABS | Truck & Auto Body Shop in Edmonton: Semis, Trailers, RVs\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/edmonton-truck-auto-body-shop-494.html\", \"instagram_url\": \"https://www.instagram.com/edm_truck_and_autobody_shop/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://etabs.ca/pages/book-an-estimate\", \"screenshot_url\": \"/screenshots/lead_494_edmonton_truck_auto_body_shop_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_494_edmonton_truck_auto_body_shop_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_494_edmonton_truck_auto_body_shop_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://etabs.ca/) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.\", \"issues_found\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Edmonton Truck & Auto Body Shop",
+      "draft_email_body": "Hi Edmonton Truck & Auto Body Shop team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Edmonton, AB, Canada, so I checked out etabs.ca on my phone and noticed missing dedicated ios/android mobile loyalty app & automated ai customer retention.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Edmonton Truck & Auto Body Shop:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/edmonton-truck-auto-body-shop-494.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Edmonton Truck & Auto Body Shop team! Saw your 5.0★ reviews in Edmonton, AB, Canada and noticed a quick mobile conversion gap on etabs.ca. I put together a free modernized website preview for Edmonton Truck & Auto Body Shop — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/edmonton-truck-auto-body-shop-494.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 18:47:00",
+      "updated_at": "2026-12-16 18:48:43",
+      "screenshot_desktop": "/screenshots/lead_494_edmonton_truck_auto_body_shop_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_494_edmonton_truck_auto_body_shop_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/edm_truck_and_autobody_shop/",
+      "facebook_url": "",
+      "contact_form_url": "https://etabs.ca/pages/book-an-estimate",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/edmonton-truck-auto-body-shop-494.html",
+      "draft_dm_msg": "Hey Edmonton Truck & Auto Body Shop! Saw your 5.0★ reviews in Edmonton, AB, Canada and whipped up a free modern mobile redesign preview for etabs.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/edmonton-truck-auto-body-shop-494.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 138,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+          ],
+          "page_title": "ETABS | Truck & Auto Body Shop in Edmonton: Semis, Trailers, RVs"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/edmonton-truck-auto-body-shop-494.html",
+        "instagram_url": "https://www.instagram.com/edm_truck_and_autobody_shop/",
+        "facebook_url": "",
+        "contact_form_url": "https://etabs.ca/pages/book-an-estimate",
+        "screenshot_url": "/screenshots/lead_494_edmonton_truck_auto_body_shop_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_494_edmonton_truck_auto_body_shop_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_494_edmonton_truck_auto_body_shop_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://etabs.ca/) is live, but our technical audit found 1 conversion bottlenecks including Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention.",
+        "issues_found": [
+          "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -34548,714 +35398,714 @@
   ],
   "logs": [
     {
-      "id": 4103,
+      "id": 4218,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Music & Entertainment Venues' in 'Nashville, TN, USA'. Dispatched 7 outreach messages. Daily emails: 7/60.",
-      "created_at": "2026-12-16 05:46:29"
+      "message": "🏁 AutoPilot Cycle completed for 'Auto Body & Collision Shops' in 'Edmonton, AB, Canada'. Dispatched 1 outreach messages. Daily emails: 1/60.",
+      "created_at": "2026-12-16 18:51:47"
     },
     {
-      "id": 4102,
+      "id": 4217,
       "level": "WARN",
       "module": "EMAIL",
       "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-16 05:46:29"
+      "created_at": "2026-12-16 18:51:47"
     },
     {
-      "id": 4101,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 7/12] Contacted 'CMA Theater' via WhatsApp/Phone at (615) 760-6556",
-      "created_at": "2026-12-16 05:46:29"
-    },
-    {
-      "id": 4100,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 760-6556 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-16 05:46:29"
-    },
-    {
-      "id": 4099,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'CMA Theater' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/cma-theater-490.html",
-      "created_at": "2026-12-16 05:46:29"
-    },
-    {
-      "id": 4098,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'CMA Theater' -> Desktop: screenshots/lead_490_cma_theater_desktop.png | Mobile: screenshots/lead_490_cma_theater_mobile.png",
-      "created_at": "2026-12-16 05:46:25"
-    },
-    {
-      "id": 4097,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'CMA Theater' (https://cmatheater.com/) & capturing screenshots...",
-      "created_at": "2026-12-16 05:46:10"
-    },
-    {
-      "id": 4096,
+      "id": 4216,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for example@mysite.com: Connection unexpectedly closed",
-      "created_at": "2026-12-16 05:45:44"
+      "message": "Gmail SMTP error for anthonysautobody777@gmail.com: Connection unexpectedly closed",
+      "created_at": "2026-12-16 18:51:47"
     },
     {
-      "id": 4095,
+      "id": 4215,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Robert's Western World' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/robert-s-western-world-489.html",
-      "created_at": "2026-12-16 05:45:43"
+      "message": "Audit + Live Demo complete for 'Anthony's Auto Body' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/anthony-s-auto-body-501.html",
+      "created_at": "2026-12-16 18:51:47"
     },
     {
-      "id": 4094,
+      "id": 4214,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Robert's Western World' -> Desktop: screenshots/lead_489_robert_s_western_world_desktop.png | Mobile: screenshots/lead_489_robert_s_western_world_mobile.png",
-      "created_at": "2026-12-16 05:45:43"
+      "message": "Live Website Screenshots captured for 'Anthony's Auto Body' -> Desktop: screenshots/lead_501_anthony_s_auto_body_desktop.png | Mobile: screenshots/lead_501_anthony_s_auto_body_mobile.png",
+      "created_at": "2026-12-16 18:51:46"
     },
     {
-      "id": 4093,
+      "id": 4213,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Robert's Western World' (https://robertswesternworld.com/) & capturing screenshots...",
-      "created_at": "2026-12-16 05:45:35"
+      "message": "Auditing 'Anthony's Auto Body' (https://anthonysautobody.ca/) & capturing screenshots...",
+      "created_at": "2026-12-16 18:51:40"
     },
     {
-      "id": 4092,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 6/12] Contacted 'The Basement' via WhatsApp/Phone at (615) 645-9174",
-      "created_at": "2026-12-16 05:45:07"
-    },
-    {
-      "id": 4091,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 645-9174 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-16 05:45:07"
-    },
-    {
-      "id": 4090,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Basement' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-basement-488.html",
-      "created_at": "2026-12-16 05:45:07"
-    },
-    {
-      "id": 4089,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Basement' -> Desktop: screenshots/lead_488_the_basement_desktop.png | Mobile: screenshots/lead_488_the_basement_mobile.png",
-      "created_at": "2026-12-16 05:45:03"
-    },
-    {
-      "id": 4088,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Basement' (http://www.thebasementnashville.com/) & capturing screenshots...",
-      "created_at": "2026-12-16 05:44:50"
-    },
-    {
-      "id": 4087,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 5/12] Contacted 'The Basement East' via WhatsApp/Phone at (615) 645-9174",
-      "created_at": "2026-12-16 05:44:30"
-    },
-    {
-      "id": 4086,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 645-9174 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-16 05:44:30"
-    },
-    {
-      "id": 4085,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Basement East' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-basement-east-487.html",
-      "created_at": "2026-12-16 05:44:30"
-    },
-    {
-      "id": 4084,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Basement East' -> Desktop: screenshots/lead_487_the_basement_east_desktop.png | Mobile: screenshots/lead_487_the_basement_east_mobile.png",
-      "created_at": "2026-12-16 05:44:24"
-    },
-    {
-      "id": 4083,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Basement East' (http://www.thebasementnashville.com/) & capturing screenshots...",
-      "created_at": "2026-12-16 05:44:12"
-    },
-    {
-      "id": 4082,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 4/12] Contacted 'The Stage on Broadway' via WhatsApp/Phone at (615) 726-0504",
-      "created_at": "2026-12-16 05:43:46"
-    },
-    {
-      "id": 4081,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 726-0504 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-16 05:43:46"
-    },
-    {
-      "id": 4080,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Stage on Broadway' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/the-stage-on-broadway-486.html",
-      "created_at": "2026-12-16 05:43:46"
-    },
-    {
-      "id": 4079,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Stage on Broadway' -> Desktop: screenshots/lead_486_the_stage_on_broadway_desktop.png | Mobile: screenshots/lead_486_the_stage_on_broadway_mobile.png",
-      "created_at": "2026-12-16 05:43:39"
-    },
-    {
-      "id": 4078,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Stage on Broadway' (https://www.thestageonbroadway.com/) & capturing screenshots...",
-      "created_at": "2026-12-16 05:43:24"
-    },
-    {
-      "id": 4077,
+      "id": 4212,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for blueroombar@thirdmanrecords.com: Connection unexpectedly closed",
-      "created_at": "2026-12-16 05:42:53"
+      "message": "Gmail SMTP error for southgate@dougsplace.com: Connection unexpectedly closed",
+      "created_at": "2026-12-16 18:51:25"
     },
     {
-      "id": 4076,
+      "id": 4211,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Blue Room' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/the-blue-room-485.html",
-      "created_at": "2026-12-16 05:42:53"
+      "message": "Audit + Live Demo complete for 'ACX Southgate (formerly Doug's Place Southgate)' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/acx-southgate-formerly-doug-s-place-southgate-500.html",
+      "created_at": "2026-12-16 18:51:25"
     },
     {
-      "id": 4075,
+      "id": 4210,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Blue Room' -> Desktop: screenshots/lead_485_the_blue_room_desktop.png | Mobile: screenshots/lead_485_the_blue_room_mobile.png",
-      "created_at": "2026-12-16 05:42:52"
+      "message": "Live Website Screenshots captured for 'ACX Southgate (formerly Doug's Place Southgate)' -> Desktop: screenshots/lead_500_acx_southgate_formerly_doug_s_place_southgate_desktop.png | Mobile: screenshots/lead_500_acx_southgate_formerly_doug_s_place_southgate_mobile.png",
+      "created_at": "2026-12-16 18:51:25"
     },
     {
-      "id": 4074,
+      "id": 4209,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'The Blue Room' (https://theblueroombar.com/) & capturing screenshots...",
-      "created_at": "2026-12-16 05:42:47"
+      "message": "Auditing 'ACX Southgate (formerly Doug's Place Southgate)' (https://acx.auto/southgate) & capturing screenshots...",
+      "created_at": "2026-12-16 18:51:19"
     },
     {
-      "id": 4073,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 3/12] Contacted 'Listening Room Cafe - Nashville' via WhatsApp/Phone at (615) 259-3600",
-      "created_at": "2026-12-16 05:42:21"
-    },
-    {
-      "id": 4072,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 259-3600 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-16 05:42:21"
-    },
-    {
-      "id": 4071,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Listening Room Cafe - Nashville' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/listening-room-cafe-nashville-484.html",
-      "created_at": "2026-12-16 05:42:21"
-    },
-    {
-      "id": 4070,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Listening Room Cafe - Nashville' -> Desktop: screenshots/lead_484_listening_room_cafe_nashville_desktop.png | Mobile: screenshots/lead_484_listening_room_cafe_nashville_mobile.png",
-      "created_at": "2026-12-16 05:42:15"
-    },
-    {
-      "id": 4069,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Listening Room Cafe - Nashville' (http://www.listeningroomcafe.com/nashville) & capturing screenshots...",
-      "created_at": "2026-12-16 05:41:58"
-    },
-    {
-      "id": 4068,
+      "id": 4208,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for john.doe@example.net: Connection unexpectedly closed",
-      "created_at": "2026-12-16 05:41:43"
+      "message": "Gmail SMTP error for modern@acx.auto: Connection unexpectedly closed",
+      "created_at": "2026-12-16 18:51:02"
     },
     {
-      "id": 4067,
+      "id": 4207,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Cannery Hall' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/cannery-hall-483.html",
-      "created_at": "2026-12-16 05:41:43"
+      "message": "Audit + Live Demo complete for 'ACX Modern (156 st)' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/acx-modern-156-st-499.html",
+      "created_at": "2026-12-16 18:51:02"
     },
     {
-      "id": 4066,
+      "id": 4206,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Cannery Hall' -> Desktop: screenshots/lead_483_cannery_hall_desktop.png | Mobile: screenshots/lead_483_cannery_hall_mobile.png",
-      "created_at": "2026-12-16 05:41:41"
+      "message": "Live Website Screenshots captured for 'ACX Modern (156 st)' -> Desktop: screenshots/lead_499_acx_modern_156_st_desktop.png | Mobile: screenshots/lead_499_acx_modern_156_st_mobile.png",
+      "created_at": "2026-12-16 18:51:01"
     },
     {
-      "id": 4065,
+      "id": 4205,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Cannery Hall' (https://www.canneryhall.com/) & capturing screenshots...",
-      "created_at": "2026-12-16 05:41:33"
+      "message": "Auditing 'ACX Modern (156 st)' (https://acx.auto/modern) & capturing screenshots...",
+      "created_at": "2026-12-16 18:50:56"
     },
     {
-      "id": 4064,
+      "id": 4204,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 1/11] Contacted 'Freeway Auto Body Ltd' via WhatsApp/Phone at +1 780-465-4181",
+      "created_at": "2026-12-16 18:50:38"
+    },
+    {
+      "id": 4203,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 780-465-4181 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-16 18:50:38"
+    },
+    {
+      "id": 4202,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Freeway Auto Body Ltd' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/freeway-auto-body-ltd-498.html",
+      "created_at": "2026-12-16 18:50:38"
+    },
+    {
+      "id": 4201,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Freeway Auto Body Ltd' -> Desktop: screenshots/lead_498_freeway_auto_body_ltd_desktop.png | Mobile: screenshots/lead_498_freeway_auto_body_ltd_mobile.png",
+      "created_at": "2026-12-16 18:50:33"
+    },
+    {
+      "id": 4200,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Freeway Auto Body Ltd' (https://www.freewayautobody.ca/) & capturing screenshots...",
+      "created_at": "2026-12-16 18:50:17"
+    },
+    {
+      "id": 4199,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@marathonmusicworks.com: Connection unexpectedly closed",
-      "created_at": "2026-12-16 05:41:14"
+      "message": "Gmail SMTP error for info@csncollision.com: Connection unexpectedly closed",
+      "created_at": "2026-12-16 18:49:59"
     },
     {
-      "id": 4063,
+      "id": 4198,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Marathon Music Works' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/marathon-music-works-482.html",
-      "created_at": "2026-12-16 05:41:13"
+      "message": "Audit + Live Demo complete for 'CSN Collision Herbers East' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-east-497.html",
+      "created_at": "2026-12-16 18:49:59"
     },
     {
-      "id": 4062,
+      "id": 4197,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Marathon Music Works' -> Desktop: screenshots/lead_482_marathon_music_works_desktop.png | Mobile: screenshots/lead_482_marathon_music_works_mobile.png",
-      "created_at": "2026-12-16 05:41:11"
+      "message": "Live Website Screenshots captured for 'CSN Collision Herbers East' -> Desktop: screenshots/lead_497_csn_collision_herbers_east_desktop.png | Mobile: screenshots/lead_497_csn_collision_herbers_east_mobile.png",
+      "created_at": "2026-12-16 18:49:57"
     },
     {
-      "id": 4061,
+      "id": 4196,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Marathon Music Works' (http://marathonmusicworks.com/) & capturing screenshots...",
-      "created_at": "2026-12-16 05:41:04"
+      "message": "Auditing 'CSN Collision Herbers East' (http://csnherbers.com/) & capturing screenshots...",
+      "created_at": "2026-12-16 18:49:51"
     },
     {
-      "id": 4060,
+      "id": 4195,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for coastlinetree@gmail.com: Connection unexpectedly closed",
+      "created_at": "2026-12-16 18:49:36"
+    },
+    {
+      "id": 4194,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'THCAR Autobody Shop' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/thcar-autobody-shop-496.html",
+      "created_at": "2026-12-16 18:49:36"
+    },
+    {
+      "id": 4193,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'THCAR Autobody Shop' -> Desktop: screenshots/lead_496_thcar_autobody_shop_desktop.png | Mobile: screenshots/lead_496_thcar_autobody_shop_mobile.png",
+      "created_at": "2026-12-16 18:49:35"
+    },
+    {
+      "id": 4192,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'THCAR Autobody Shop' (http://thcar.ca/) & capturing screenshots...",
+      "created_at": "2026-12-16 18:49:29"
+    },
+    {
+      "id": 4191,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for join@csncollision.com: Connection unexpectedly closed",
+      "created_at": "2026-12-16 18:49:13"
+    },
+    {
+      "id": 4190,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'CSN Harold's' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/csn-harold-s-495.html",
+      "created_at": "2026-12-16 18:49:13"
+    },
+    {
+      "id": 4189,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'CSN Harold's' -> Desktop: screenshots/lead_495_csn_harold_s_desktop.png | Mobile: screenshots/lead_495_csn_harold_s_mobile.png",
+      "created_at": "2026-12-16 18:49:13"
+    },
+    {
+      "id": 4188,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'CSN Harold's' (https://csncollision.com/locations/csn-harolds/) & capturing screenshots...",
+      "created_at": "2026-12-16 18:49:06"
+    },
+    {
+      "id": 4187,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for accounting@etabs.ca: Connection unexpectedly closed",
+      "created_at": "2026-12-16 18:48:43"
+    },
+    {
+      "id": 4186,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Edmonton Truck & Auto Body Shop' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/edmonton-truck-auto-body-shop-494.html",
+      "created_at": "2026-12-16 18:48:43"
+    },
+    {
+      "id": 4185,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Edmonton Truck & Auto Body Shop' -> Desktop: screenshots/lead_494_edmonton_truck_auto_body_shop_desktop.png | Mobile: screenshots/lead_494_edmonton_truck_auto_body_shop_mobile.png",
+      "created_at": "2026-12-16 18:48:42"
+    },
+    {
+      "id": 4184,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Edmonton Truck & Auto Body Shop' (https://etabs.ca/) & capturing screenshots...",
+      "created_at": "2026-12-16 18:48:37"
+    },
+    {
+      "id": 4183,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for jane@gmail.com: Connection unexpectedly closed",
+      "created_at": "2026-12-16 18:48:06"
+    },
+    {
+      "id": 4182,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Lakewood Auto Body & Collision Centre' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/lakewood-auto-body-collision-centre-493.html",
+      "created_at": "2026-12-16 18:48:06"
+    },
+    {
+      "id": 4181,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Lakewood Auto Body & Collision Centre' -> Desktop: screenshots/lead_493_lakewood_auto_body_collision_centre_desktop.png | Mobile: screenshots/lead_493_lakewood_auto_body_collision_centre_mobile.png",
+      "created_at": "2026-12-16 18:48:04"
+    },
+    {
+      "id": 4180,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Lakewood Auto Body & Collision Centre' (https://www.lakewoodchev.com/body-shop/get-an-estimate/?utm_source=google_my_business&utm_medium=organic&utm_campaign=local) & capturing screenshots...",
+      "created_at": "2026-12-16 18:47:53"
+    },
+    {
+      "id": 4179,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for modern@acx.auto: Connection unexpectedly closed",
+      "created_at": "2026-12-16 18:47:33"
+    },
+    {
+      "id": 4178,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'ACX Modern (154 st)' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/acx-modern-154-st-492.html",
+      "created_at": "2026-12-16 18:47:33"
+    },
+    {
+      "id": 4177,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'ACX Modern (154 st)' -> Desktop: screenshots/lead_492_acx_modern_154_st_desktop.png | Mobile: screenshots/lead_492_acx_modern_154_st_mobile.png",
+      "created_at": "2026-12-16 18:47:33"
+    },
+    {
+      "id": 4176,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'ACX Modern (154 st)' (https://acx.auto/modern) & capturing screenshots...",
+      "created_at": "2026-12-16 18:47:27"
+    },
+    {
+      "id": 4175,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for join@csncollision.com: Connection unexpectedly closed",
+      "created_at": "2026-12-16 18:47:06"
+    },
+    {
+      "id": 4174,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'CSN Collision Herbers Downtown' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-downtown-491.html",
+      "created_at": "2026-12-16 18:47:06"
+    },
+    {
+      "id": 4173,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'CSN Collision Herbers Downtown' -> Desktop: screenshots/lead_491_csn_collision_herbers_downtown_desktop.png | Mobile: screenshots/lead_491_csn_collision_herbers_downtown_mobile.png",
+      "created_at": "2026-12-16 18:47:06"
+    },
+    {
+      "id": 4172,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'CSN Collision Herbers Downtown' (https://csncollision.com/lift-edmonton/) & capturing screenshots...",
+      "created_at": "2026-12-16 18:47:00"
+    },
+    {
+      "id": 4171,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Auto Body & Collision Shops' in 'Edmonton, AB, Canada': Saved 11 new unique leads to database.",
+      "created_at": "2026-12-16 18:47:00"
+    },
+    {
+      "id": 4170,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/12] Contacted 'The Station Inn' via WhatsApp/Phone at (615) 255-3307",
-      "created_at": "2026-12-16 05:40:45"
+      "message": "Instagram Filter: Kept 11 leads with verified real @IG IDs (skipped 19 without IG).",
+      "created_at": "2026-12-16 18:47:00"
     },
     {
-      "id": 4059,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 255-3307 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-16 05:40:45"
-    },
-    {
-      "id": 4058,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Station Inn' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/the-station-inn-481.html",
-      "created_at": "2026-12-16 05:40:45"
-    },
-    {
-      "id": 4057,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Station Inn' -> Desktop: screenshots/lead_481_the_station_inn_desktop.png | Mobile: screenshots/lead_481_the_station_inn_mobile.png",
-      "created_at": "2026-12-16 05:40:38"
-    },
-    {
-      "id": 4056,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Station Inn' (https://www.stationinn.com/) & capturing screenshots...",
-      "created_at": "2026-12-16 05:40:17"
-    },
-    {
-      "id": 4055,
+      "id": 4169,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 1/12] Contacted 'EXIT/IN' via WhatsApp/Phone at (615) 274-9372",
-      "created_at": "2026-12-16 05:39:47"
+      "message": "Skipped 'Expert Auto Collision' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:47:00"
     },
     {
-      "id": 4054,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 274-9372 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-16 05:39:47"
-    },
-    {
-      "id": 4053,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'EXIT/IN' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/exit-in-480.html",
-      "created_at": "2026-12-16 05:39:47"
-    },
-    {
-      "id": 4052,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'EXIT/IN' -> Desktop: screenshots/lead_480_exit_in_desktop.png | Mobile: screenshots/lead_480_exit_in_mobile.png",
-      "created_at": "2026-12-16 05:39:46"
-    },
-    {
-      "id": 4051,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'EXIT/IN' (https://exitin.com/) & capturing screenshots...",
-      "created_at": "2026-12-16 05:39:38"
-    },
-    {
-      "id": 4050,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Ryman Auditorium' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/ryman-auditorium-479.html",
-      "created_at": "2026-12-16 05:39:04"
-    },
-    {
-      "id": 4049,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Ryman Auditorium' -> Desktop: screenshots/lead_479_ryman_auditorium_desktop.png | Mobile: screenshots/lead_479_ryman_auditorium_mobile.png",
-      "created_at": "2026-12-16 05:39:03"
-    },
-    {
-      "id": 4048,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Ryman Auditorium' (https://www.ryman.com/?utm_campaign=ryman&utm_medium=organicsearch&utm_source=googlemybusiness&utm_audience=tofu_googlemybusiness&utm_content=brandstory_google_my_business_website_link) & capturing screenshots...",
-      "created_at": "2026-12-16 05:38:56"
-    },
-    {
-      "id": 4047,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Music & Entertainment Venues' in 'Nashville, TN, USA': Saved 12 new unique leads to database.",
-      "created_at": "2026-12-16 05:38:56"
-    },
-    {
-      "id": 4046,
+      "id": 4168,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 1 without IG).",
-      "created_at": "2026-12-16 05:38:56"
+      "message": "Skipped 'FIX AUTO EDMONTON STRATHCONA' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:47:00"
     },
     {
-      "id": 4045,
+      "id": 4167,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'The Truth' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 05:38:56"
+      "message": "Skipped 'CARSTAR Edmonton South East' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:46:59"
     },
     {
-      "id": 4044,
+      "id": 4166,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Extreme Effect Autobody' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:46:57"
+    },
+    {
+      "id": 4165,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Brunei Autobody Ltd' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:46:57"
+    },
+    {
+      "id": 4164,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Wheaton Collision Edmonton' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:46:56"
+    },
+    {
+      "id": 4163,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Southgate Collision Centre' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:46:56"
+    },
+    {
+      "id": 4162,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Galaxy Autobody' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:46:54"
+    },
+    {
+      "id": 4161,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'CJ Auto & Body Shop' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:45:50"
+    },
+    {
+      "id": 4160,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Turbo Autobody' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:45:49"
+    },
+    {
+      "id": 4159,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'City Collision' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:45:48"
+    },
+    {
+      "id": 4158,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Simplicity Car Care Edmonton SE Collision Centre' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:45:45"
+    },
+    {
+      "id": 4157,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Public Auto Body' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:45:36"
+    },
+    {
+      "id": 4156,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Royal Auto Body' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:45:36"
+    },
+    {
+      "id": 4155,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Southern Auto Body Inc' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:45:32"
+    },
+    {
+      "id": 4154,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Collision Repair Experts South' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:45:32"
+    },
+    {
+      "id": 4153,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Simplicity Car Care Edmonton Downtown Collision Centre' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:45:32"
+    },
+    {
+      "id": 4152,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Grand Prix Auto Collision Repair & Painting' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:45:21"
+    },
+    {
+      "id": 4151,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Frank's Auto Body - Best Auto Body Repair Shop in Edmonton | Accidental or Collision Repair | Rust Repair | Car Paint' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 18:45:19"
+    },
+    {
+      "id": 4150,
       "level": "INFO",
       "module": "SCRAPER",
       "message": "Google Maps scraping finished: 30 new real businesses.",
-      "created_at": "2026-12-16 05:38:55"
+      "created_at": "2026-12-16 18:45:08"
     },
     {
-      "id": 4043,
+      "id": 4149,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #30: The Electric Jane | Restaurant | Phone: (615) 964-7175 | Address: 1301 Division St, Nashville, TN 37203 | Rating: 4.2 (272 reviews) | Website: https://theelectricjane.com/",
-      "created_at": "2026-12-16 05:38:55"
+      "message": "REAL BUSINESS #30: Anthony's Auto Body | Auto body shop | Phone: +1 780-469-6032 | Address: 4742 76 Ave NW, Edmonton, AB T6B 0A5, Canada | Rating: 4.9 (82 reviews) | Website: https://anthonysautobody.ca/",
+      "created_at": "2026-12-16 18:45:08"
     },
     {
-      "id": 4042,
+      "id": 4148,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #29: The 5 Spot | Live music venue | Phone: (615) 650-9333 | Address: 1006 Forest Ave, Nashville, TN 37206 | Rating: 4.4 (794 reviews) | Website: http://www.the5spotnashville.com/",
-      "created_at": "2026-12-16 05:38:45"
+      "message": "REAL BUSINESS #29: Expert Auto Collision | Auto body shop | Phone: +1 780-440-0405 | Address: 8420 45th St NW, Edmonton, AB T6B 2N5, Canada | Rating: 5.0 (46 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-16 18:45:00"
     },
     {
-      "id": 4041,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #28: Musicians Hall of Fame and Museum | Museum | Phone: (615) 244-3263 | Address: 401 Gay St, Nashville, TN 37219 | Rating: 4.7 (2590 reviews) | Website: https://www.musicianshalloffame.com/",
-      "created_at": "2026-12-16 05:38:37"
-    },
-    {
-      "id": 4040,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #27: Whiskey River Saloon | Live music bar | Phone: (629) 250-3396 | Address: 111 Broadway, Nashville, TN 37201 | Rating: 4.4 (1087 reviews) | Website: https://www.whiskeyriversaloon.com/",
-      "created_at": "2026-12-16 05:38:28"
-    },
-    {
-      "id": 4039,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #26: The Bluebird Cafe | Live music venue | Phone: (615) 383-1461 | Address: 4104 Hillsboro Pike, Nashville, TN 37215 | Rating: 4.6 (2798 reviews) | Website: http://www.bluebirdcafe.com/",
-      "created_at": "2026-12-16 05:38:20"
-    },
-    {
-      "id": 4038,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #25: Live Oak | Bar | Phone: (615) 866-9716 | Address: 1522 Demonbreun St, Nashville, TN 37203 | Rating: 4.5 (851 reviews) | Website: https://liveoaknashville.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing",
-      "created_at": "2026-12-16 05:38:10"
-    },
-    {
-      "id": 4037,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: The Local Nashville | Live music bar | Phone: (615) 320-4339 | Address: 110 28th Ave N, Nashville, TN 37203 | Rating: 4.7 (1682 reviews) | Website: https://www.localnash.com/",
-      "created_at": "2026-12-16 05:38:02"
-    },
-    {
-      "id": 4036,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Grand Ole Opry | Live music venue | Phone: N/A | Address: 600 Opry Mills Dr, Nashville, TN 37214 | Rating: 4.8 (33751 reviews) | Website: https://www.opry.com/?utm_campaign=opry&utm_medium=organicsearch&utm_source=googlemybusiness&utm_audience=tofu_googlemybusiness&utm_content=brandstory_google_my_business_website_link",
-      "created_at": "2026-12-16 05:37:49"
-    },
-    {
-      "id": 4035,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Analog at Hutton Hotel | Live music venue | Phone: (615) 340-9333 | Address: 1808 West End Ave 2nd Floor, Nashville, TN 37203 | Rating: 4.7 (343 reviews) | Website: https://www.analognashville.com/?utm_source=local-listings&utm_medium=organic&utm_campaign=local-listings",
-      "created_at": "2026-12-16 05:37:43"
-    },
-    {
-      "id": 4034,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: The Pinnacle | Live music venue | Phone: N/A | Address: 910 Exchange Lane, Nashville, TN 37203 | Rating: 4.6 (844 reviews) | Website: https://thepinnaclenashville.com/",
-      "created_at": "2026-12-16 05:37:35"
-    },
-    {
-      "id": 4033,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Music City Center | Convention center | Phone: (615) 401-1400 | Address: 201 Rep. John Lewis Way S, Nashville, TN 37203 | Rating: 4.7 (5896 reviews) | Website: http://www.nashvillemusiccitycenter.com/",
-      "created_at": "2026-12-16 05:37:30"
-    },
-    {
-      "id": 4032,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Ascend Federal Credit Union Amphitheater | Amphitheater | Phone: N/A | Address: 310 1st Ave S, Nashville, TN 37201 | Rating: 4.6 (4965 reviews) | Website: https://www.ascendamphitheater.com/?utm_source=GMBlisting&utm_medium=organic",
-      "created_at": "2026-12-16 05:37:22"
-    },
-    {
-      "id": 4031,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: The End | Bar | Phone: (615) 321-4457 | Address: 2219 Elliston Pl, Nashville, TN 37203 | Rating: 4.4 (594 reviews) | Website: http://endnashville.com/",
-      "created_at": "2026-12-16 05:37:13"
-    },
-    {
-      "id": 4030,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Legends Corner | Live music bar | Phone: N/A | Address: 428 Broadway, Nashville, TN 37203 | Rating: 4.6 (2173 reviews) | Website: https://www.legendscorner.com/",
-      "created_at": "2026-12-16 05:37:00"
-    },
-    {
-      "id": 4029,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: The Cowan | Event venue | Phone: (615) 777-3007 | Address: 500 Cowan St, Nashville, TN 37207 | Rating: 4.6 (520 reviews) | Website: https://topgolf.com/us/nashville/",
-      "created_at": "2026-12-16 05:36:34"
-    },
-    {
-      "id": 4028,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Nashville Symphony Schermerhorn Symphony Center | Concert hall | Phone: (615) 687-6400 | Address: 1 Symphony Pl, Nashville, TN 37201 | Rating: 4.9 (3668 reviews) | Website: http://www.nashvillesymphony.org/",
-      "created_at": "2026-12-16 05:36:26"
-    },
-    {
-      "id": 4027,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Honky Tonk Highway | Tourist attraction | Phone: (800) 657-6910 | Address: 501 Broadway, Nashville, TN 37203 | Rating: 4.6 (7840 reviews) | Website: https://www.visitmusiccity.com/visitors/honkytonkhighway",
-      "created_at": "2026-12-16 05:36:17"
-    },
-    {
-      "id": 4026,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: CMA Theater | Live music venue | Phone: (615) 760-6556 | Address: 224 Rep. John Lewis Way S, Nashville, TN 37203 | Rating: 4.9 (189 reviews) | Website: https://cmatheater.com/",
-      "created_at": "2026-12-16 05:36:10"
-    },
-    {
-      "id": 4025,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Robert's Western World | Live music bar | Phone: (615) 244-9552 | Address: 416 Broadway # B, Nashville, TN 37203 | Rating: 4.7 (5913 reviews) | Website: https://robertswesternworld.com/",
-      "created_at": "2026-12-16 05:36:01"
-    },
-    {
-      "id": 4024,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: The Basement | Live music venue | Phone: (615) 645-9174 | Address: 1604 8th Ave S Ste 330, Nashville, TN 37203 | Rating: 4.6 (584 reviews) | Website: http://www.thebasementnashville.com/",
-      "created_at": "2026-12-16 05:35:53"
-    },
-    {
-      "id": 4023,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: The Basement East | Live music venue | Phone: (615) 645-9174 | Address: 917 Woodland St, Nashville, TN 37206 | Rating: 4.7 (1698 reviews) | Website: http://www.thebasementnashville.com/",
-      "created_at": "2026-12-16 05:35:43"
-    },
-    {
-      "id": 4022,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: The Stage on Broadway | Live music bar | Phone: (615) 726-0504 | Address: 412 Broadway, Nashville, TN 37203 | Rating: 4.5 (3106 reviews) | Website: https://www.thestageonbroadway.com/",
-      "created_at": "2026-12-16 05:35:30"
-    },
-    {
-      "id": 4021,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: The Blue Room | Live music venue | Phone: (615) 891-4393 | Address: 623 7th Ave S, Nashville, TN 37203 | Rating: 4.7 (163 reviews) | Website: https://theblueroombar.com/",
-      "created_at": "2026-12-16 05:35:18"
-    },
-    {
-      "id": 4020,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Listening Room Cafe - Nashville | Event venue | Phone: (615) 259-3600 | Address: 618 4th Ave S, Nashville, TN 37210 | Rating: 4.7 (3622 reviews) | Website: http://www.listeningroomcafe.com/nashville",
-      "created_at": "2026-12-16 05:35:10"
-    },
-    {
-      "id": 4019,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Cannery Hall | Live music venue | Phone: (615) 919-9960 | Address: 1 Cannery Row, Nashville, TN 37203 | Rating: 4.6 (1231 reviews) | Website: https://www.canneryhall.com/",
-      "created_at": "2026-12-16 05:34:53"
-    },
-    {
-      "id": 4018,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Marathon Music Works | Event venue | Phone: (615) 891-1781 | Address: 1402 Clinton St, Nashville, TN 37203 | Rating: 4.7 (2885 reviews) | Website: http://marathonmusicworks.com/",
-      "created_at": "2026-12-16 05:34:46"
-    },
-    {
-      "id": 4017,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: The Truth | Live music venue | Phone: (615) 933-5600 | Address: 440 Chestnut St, Nashville, TN 37203 | Rating: 4.3 (350 reviews) | Website: https://www.thetruthnashville.com/",
-      "created_at": "2026-12-16 05:34:39"
-    },
-    {
-      "id": 4016,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: The Station Inn | Live music venue | Phone: (615) 255-3307 | Address: 402 12th Ave S, Nashville, TN 37203 | Rating: 4.8 (1397 reviews) | Website: https://www.stationinn.com/",
-      "created_at": "2026-12-16 05:34:33"
-    },
-    {
-      "id": 4015,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: EXIT/IN | Live music venue | Phone: (615) 274-9372 | Address: 2208 Elliston Pl, Nashville, TN 37203 | Rating: 4.6 (1453 reviews) | Website: https://exitin.com/",
-      "created_at": "2026-12-16 05:34:14"
-    },
-    {
-      "id": 4014,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Ryman Auditorium | Live music venue | Phone: N/A | Address: 116 Rep. John Lewis Way N, Nashville, TN 37219 | Rating: 4.8 (21626 reviews) | Website: https://www.ryman.com/?utm_campaign=ryman&utm_medium=organicsearch&utm_source=googlemybusiness&utm_audience=tofu_googlemybusiness&utm_content=brandstory_google_my_business_website_link",
-      "created_at": "2026-12-16 05:34:05"
-    },
-    {
-      "id": 4013,
+      "id": 4147,
       "level": "INFO",
       "module": "SCRAPER",
-      "message": "Collected 81 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-16 05:34:00"
+      "message": "No website for 'Expert Auto Collision' -> Google Maps listing screenshot saved: screenshots/expert_auto_collision_c28165_maps.png",
+      "created_at": "2026-12-16 18:45:00"
     },
     {
-      "id": 4012,
+      "id": 4146,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #28: FIX AUTO EDMONTON STRATHCONA | Auto body shop | Phone: +1 780-424-9736 | Address: 4750 101 St NW, Edmonton, AB T6E 5G9, Canada | Rating: 4.5 (265 reviews) | Website: https://www.fixauto.com/ca/en/shop/fix-auto-edmonton-strathcona/",
+      "created_at": "2026-12-16 18:44:55"
+    },
+    {
+      "id": 4145,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #27: CARSTAR Edmonton South East | Auto body shop | Phone: +1 780-466-9827 | Address: 7420 76 Ave NW, Edmonton, AB T6B 0B3, Canada | Rating: 4.5 (179 reviews) | Website: https://www.carstar.ca/en/locations/ab/edmonton/carstar-edmonton-south-east-16128",
+      "created_at": "2026-12-16 18:44:49"
+    },
+    {
+      "id": 4144,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #26: Extreme Effect Autobody | Auto body shop | Phone: +1 780-430-4336 | Address: 10356 59 Ave NW, Edmonton, AB T6H 1E6, Canada | Rating: 4.8 (30 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-16 18:44:43"
+    },
+    {
+      "id": 4143,
       "level": "INFO",
       "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Music & Entertainment Venues in Nashville, TN, USA' (target 30 new leads)",
-      "created_at": "2026-12-16 05:32:44"
+      "message": "No website for 'Extreme Effect Autobody' -> Google Maps listing screenshot saved: screenshots/extreme_effect_autobody_3c8359_maps.png",
+      "created_at": "2026-12-16 18:44:43"
     },
     {
-      "id": 4011,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #38: 'Music & Entertainment Venues' in 'Nashville, TN, USA' (Batch Goal: 12 leads).",
-      "created_at": "2026-12-16 05:32:44"
-    },
-    {
-      "id": 4010,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@alorestaurant.com: Connection unexpectedly closed",
-      "created_at": "2026-12-16 05:32:44"
-    },
-    {
-      "id": 4009,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@kosttoronto.com: Connection unexpectedly closed",
-      "created_at": "2026-12-16 05:32:44"
-    },
-    {
-      "id": 4008,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@byblosdowntown.com: Connection unexpectedly closed",
-      "created_at": "2026-12-16 05:32:43"
-    },
-    {
-      "id": 4007,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-16 05:32:43"
-    },
-    {
-      "id": 4006,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-16 05:32:42"
-    },
-    {
-      "id": 4005,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-15 23:37:47"
-    },
-    {
-      "id": 4004,
+      "id": 4142,
       "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Boutique Hotels & Inns' in 'Glasgow, Scotland, UK'. Dispatched 0 outreach messages. Daily emails: 0/60.",
-      "created_at": "2026-12-15 09:42:29"
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #25: Brunei Autobody Ltd | Auto repair shop | Phone: +1 780-438-0637 | Address: 10359 61 Ave NW, Edmonton, AB T6H 1L1, Canada | Rating: 4.5 (15 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-16 18:44:38"
+    },
+    {
+      "id": 4141,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Brunei Autobody Ltd' -> Google Maps listing screenshot saved: screenshots/brunei_autobody_ltd_070c4c_maps.png",
+      "created_at": "2026-12-16 18:44:38"
+    },
+    {
+      "id": 4140,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Wheaton Collision Edmonton | Auto body shop | Phone: +1 780-431-5530 | Address: 10727 Whyte Ave NW, Edmonton, AB T6E 2B1, Canada | Rating: 5.0 (3 reviews) | Website: http://wheatoncollisionedmonton.com/",
+      "created_at": "2026-12-16 18:44:32"
+    },
+    {
+      "id": 4139,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Southgate Collision Centre | Auto repair shop | Phone: +1 780-432-9499 | Address: 9550 51 Ave NW, Edmonton, AB T6E 5A6, Canada | Rating: 4.5 (106 reviews) | Website: https://www.southgatecollisioncentre.ca/",
+      "created_at": "2026-12-16 18:44:25"
+    },
+    {
+      "id": 4138,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Galaxy Autobody | Auto body shop | Phone: +1 780-468-3066 | Address: 7117 Argyll Rd NW, Edmonton, AB T6C 4A5, Canada | Rating: 4.6 (35 reviews) | Website: https://www.galaxyautobody.ca/",
+      "created_at": "2026-12-16 18:44:18"
+    },
+    {
+      "id": 4137,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: ACX Southgate (formerly Doug's Place Southgate) | Auto body shop | Phone: +1 780-435-0450 | Address: 5610 103a St NW, Edmonton, AB T6H 2J5, Canada | Rating: 4.4 (91 reviews) | Website: https://acx.auto/southgate",
+      "created_at": "2026-12-16 18:43:02"
+    },
+    {
+      "id": 4136,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: CJ Auto & Body Shop | Auto repair shop | Phone: +1 780-434-9912 | Address: 9504 62 Ave NW, Edmonton, AB T6E 0C9, Canada | Rating: 3.9 (149 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-16 18:42:56"
+    },
+    {
+      "id": 4135,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'CJ Auto & Body Shop' -> Google Maps listing screenshot saved: screenshots/cj_auto_body_shop_f2e5d7_maps.png",
+      "created_at": "2026-12-16 18:42:56"
+    },
+    {
+      "id": 4134,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Turbo Autobody | Auto body shop | Phone: +1 639-916-1007 | Address: 6305 34 St NW, Edmonton, AB T6B 2V6, Canada | Rating: 4.9 (50 reviews) | Website: https://turboab.com/",
+      "created_at": "2026-12-16 18:42:50"
+    },
+    {
+      "id": 4133,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: ACX Modern (156 st) | Auto body shop | Phone: +1 780-732-6990 | Address: 11725 156 St, Edmonton, AB T5M 3N4, Canada | Rating: 4.7 (180 reviews) | Website: https://acx.auto/modern",
+      "created_at": "2026-12-16 18:42:44"
+    },
+    {
+      "id": 4132,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: City Collision | Auto body shop | Phone: +1 780-438-2879 | Address: 4507 55 Ave NW, Edmonton, AB T6B 3S8, Canada | Rating: 4.9 (154 reviews) | Website: http://www.citycollision.ca/",
+      "created_at": "2026-12-16 18:42:37"
+    },
+    {
+      "id": 4131,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Freeway Auto Body Ltd | Auto body shop | Phone: +1 780-465-4181 | Address: 6840 76 Ave NW, Edmonton, AB T6B 0A8, Canada | Rating: 4.5 (177 reviews) | Website: https://www.freewayautobody.ca/",
+      "created_at": "2026-12-16 18:42:29"
+    },
+    {
+      "id": 4130,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: CSN Collision Herbers East | Auto body shop | Phone: +1 780-469-8888 ext. 5264 | Address: 6804 75 Street NW, Edmonton, AB T6E 5A9, Canada | Rating: 4.6 (734 reviews) | Website: http://csnherbers.com/",
+      "created_at": "2026-12-16 18:42:15"
+    },
+    {
+      "id": 4129,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: THCAR Autobody Shop | Auto body shop | Phone: +1 249-468-3455 | Address: 9136 Yellowhead Trail, Edmonton, AB T5B 1G2, Canada | Rating: 4.9 (65 reviews) | Website: http://thcar.ca/",
+      "created_at": "2026-12-16 18:42:07"
+    },
+    {
+      "id": 4128,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: CSN Harold's | Auto body shop | Phone: +1 780-478-4671 | Address: 12939 52 St NW, Edmonton, AB T5A 0B7, Canada | Rating: 4.7 (229 reviews) | Website: https://csncollision.com/locations/csn-harolds/",
+      "created_at": "2026-12-16 18:42:02"
+    },
+    {
+      "id": 4127,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Edmonton Truck & Auto Body Shop | Auto body shop | Phone: +1 780-265-2500 | Address: 8525 18 St, Edmonton, AB T6P 1K4, Canada | Rating: 5.0 (113 reviews) | Website: https://etabs.ca/",
+      "created_at": "2026-12-16 18:41:55"
+    },
+    {
+      "id": 4126,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Lakewood Auto Body & Collision Centre | Auto body shop | Phone: +1 780-800-4814 | Address: 2807 92 St NW, Edmonton, AB T6N 0A6, Canada | Rating: 4.9 (173 reviews) | Website: https://www.lakewoodchev.com/body-shop/get-an-estimate/?utm_source=google_my_business&utm_medium=organic&utm_campaign=local",
+      "created_at": "2026-12-16 18:41:48"
+    },
+    {
+      "id": 4125,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Simplicity Car Care Edmonton SE Collision Centre | Auto repair shop | Phone: +1 780-469-4418 | Address: 9000 60 Ave NW, Edmonton, AB T6E 6A6, Canada | Rating: 4.8 (656 reviews) | Website: https://simplicitycc.com/auto-collision-center-locations/simplicity-car-care-edmonton-south-east/",
+      "created_at": "2026-12-16 18:41:37"
+    },
+    {
+      "id": 4124,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Public Auto Body | Auto repair shop | Phone: +1 780-436-9210 | Address: 5849 104 Street NW, Edmonton, AB T6H 2K4, Canada | Rating: 4.7 (122 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-16 18:41:21"
+    },
+    {
+      "id": 4123,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Public Auto Body' -> Google Maps listing screenshot saved: screenshots/public_auto_body_60315c_maps.png",
+      "created_at": "2026-12-16 18:41:21"
+    },
+    {
+      "id": 4122,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Royal Auto Body | Auto body shop | Phone: +1 780-447-0099 | Address: 16831 107 Ave NW, Edmonton, AB T5P 0Y8, Canada | Rating: 4.8 (303 reviews) | Website: https://royalab.ca/",
+      "created_at": "2026-12-16 18:41:14"
+    },
+    {
+      "id": 4121,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: ACX Modern (154 st) | Auto repair shop | Phone: +1 780-451-4757 | Address: 11330 154 St, Edmonton, AB T5M 1X7, Canada | Rating: 4.8 (391 reviews) | Website: https://acx.auto/modern",
+      "created_at": "2026-12-16 18:40:53"
+    },
+    {
+      "id": 4120,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: CSN Collision Herbers Downtown | Auto body shop | Phone: +1 780-944-6917 | Address: 11505 105 Ave NW, Edmonton, AB T5H 3Y5, Canada | Rating: 4.8 (613 reviews) | Website: https://csncollision.com/lift-edmonton/",
+      "created_at": "2026-12-16 18:40:47"
+    },
+    {
+      "id": 4119,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Southern Auto Body Inc | Auto body shop | Phone: +1 780-433-2402 | Address: 10130 81 Ave NW, Edmonton, AB T6E 1X1, Canada | Rating: 4.9 (262 reviews) | Website: https://southernautobody.com/",
+      "created_at": "2026-12-16 18:40:41"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 38,
-    "current_city": "Nashville, TN, USA",
-    "current_category": "Music & Entertainment Venues",
-    "total_cycles_completed": 38,
-    "last_run_at": "2026-12-16 05:46:29",
+    "rotation_index": 39,
+    "current_city": "Edmonton, AB, Canada",
+    "current_category": "Auto Body & Collision Shops",
+    "total_cycles_completed": 39,
+    "last_run_at": "2026-12-16 18:51:47",
     "is_enabled": 1,
     "daily_quota_target": 60
   }

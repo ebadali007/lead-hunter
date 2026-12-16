@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACX Modern (154 st) — Automotive Servicing &amp; Diagnostics in Edmonton</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    * { transition-timing-function: cubic-bezier(0.645, 0.045, 0.355, 1); }
+    body { font-family: 'Roboto', sans-serif; color: #222222; background: #ffffff; }
+    .font-rajdhani { font-family: 'Rajdhani', sans-serif; }
+    /* Carserv Signature Button Flip with 2px Crimson Lip */
+    .car-btn {
+      background: #ee0f39; color: #ffffff; border-radius: 8px; height: 50px; padding: 0 28px;
+      font-family: 'Rajdhani', sans-serif; font-size: 18px; font-weight: 600;
+      border: 1px solid #ee0f39; border-bottom: 2px solid #ee0f39;
+      display: inline-flex; align-items: center; gap: 8px; transition: all 0.5s cubic-bezier(0.645, 0.045, 0.355, 1);
+    }
+    .car-btn:hover { background: #0046e2; border-color: #0046e2; border-bottom: 2px solid #ee0f39; color: #ffffff; }
+    /* Service Card Hover: Floating Shadow + 4px Crimson Bottom Border + Link Shift */
+    .car-card { transition: all 0.5s cubic-bezier(0.645, 0.045, 0.355, 1); }
+    .car-card:hover { background: #ffffff; border-bottom-color: #ee0f39; box-shadow: 0 18px 40px rgba(0,70,226,0.12); transform: translateY(-4px); }
+    .car-card:hover .car-link { color: #ee0f39; }
+    #car-nav-shell { transition: all 0.35s ease; }
+    #car-nav-shell.is-stuck { max-width: 100%; padding-left: 0; padding-right: 0; }
+    #car-nav-shell.is-stuck #car-nav-bar { border-radius: 0; }
+    .reveal { opacity: 0; transform: translateY(28px); transition: all 0.75s cubic-bezier(0.645, 0.045, 0.355, 1); }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- TOP INFO STRIP -->
+  <div class="bg-[#e8f3fe] text-xs text-[#333333]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-3">
+        <span>11330 154 St, Edmonton, AB T5M 1X7, Canada</span>
+        <span class="text-[#0046e2] font-bold">||</span>
+        <span>Call us: <a href="tel:17804514757" class="font-bold text-[#ee0f39] hover:underline">+1 780-451-4757</a></span>
+      </div>
+      <div class="flex items-center gap-2 font-medium">
+        <span class="inline-flex items-center gap-0.5 text-[#ffba00]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span> <span>4.8★ (391+ Verified Drivers)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING ROUNDED COBALT NAVBAR -> FULL-WIDTH STICKY SNAP -->
+  <div id="car-nav-shell" class="sticky top-0 z-40 max-w-7xl mx-auto px-4 sm:px-8 bg-transparent">
+    <header id="car-nav-bar" class="bg-[#0046e2] text-white rounded-[10px] px-5 sm:px-8 h-[70px] flex items-center justify-between shadow-lg shadow-[#0046e2]/20 transition-all">
+      <a href="#" class="font-rajdhani text-xl sm:text-2xl font-bold"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M10 23l2.5-6.5A3 3 0 0 1 15.3 14.5h9.4a3 3 0 0 1 2.8 2L30 23v4h-2.5v-2h-15v2H10v-4z" fill="#0046e2"/><circle cx="14.5" cy="22" r="1.8" fill="#ee0f39"/><circle cx="25.5" cy="22" r="1.8" fill="#ee0f39"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">ACX Modern (154 st)</span></span></a>
+
+      <nav class="hidden lg:flex items-center gap-7 font-rajdhani text-[18px] font-semibold">
+        <a href="#" class="border-b-2 border-white pb-0.5">Home</a>
+        <a href="#about" class="hover:text-[#cde9ff] transition">About</a>
+        <a href="#services" class="hover:text-[#cde9ff] transition">Services</a>
+        <a href="#process" class="hover:text-[#cde9ff] transition">Process</a>
+        <a href="#reviews" class="hover:text-[#cde9ff] transition">Reviews</a>
+      </nav>
+
+      <button onclick="openBookingModal('Car Service Appointment')" class="px-5 py-2.5 rounded-lg bg-[#ee0f39] hover:bg-white hover:text-[#0046e2] text-white font-rajdhani font-bold text-base transition">
+        Book Now
+      </button>
+    </header>
+  </div>
+
+  <!-- AIRY SPLIT ICE-BLUE HERO -->
+  <section class="bg-gradient-to-b from-[#d6e6f5] via-[#e8f3fe] to-white pt-10 pb-20 -mt-[35px]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6">
+        <div class="inline-flex items-center gap-2 text-xs font-rajdhani font-bold uppercase tracking-[0.2em] text-[#222222] mb-4">
+          <span class="text-[#ee0f39] text-base font-extrabold">|</span>
+          <span>A GARAGE FOR ALL MAKES &amp; MODELS</span>
+        </div>
+
+        <h1 class="font-rajdhani text-5xl sm:text-6xl lg:text-[74px] font-bold text-[#0046e2] leading-[1.02]">
+          Need to Service or Repair Your Car?
+        </h1>
+
+        <p class="mt-5 text-base text-[#333333] leading-relaxed max-w-lg">
+          ACX Modern (154 st) keeps Edmonton drivers safely on the road with accurate diagnostics, upfront quotes, and certified mechanical care.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <button onclick="openBookingModal('Diagnostic & Service')" class="car-btn">
+            <span>Book Service</span> <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+          <a href="tel:17804514757" class="inline-flex items-center gap-2 font-rajdhani font-bold text-lg text-[#0046e2] hover:text-[#ee0f39] px-4 py-2 transition">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +1 780-451-4757
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <img src="../assets/themes/auto_hero.jpg" alt="ACX Modern (154 st) Service Bay" class="w-full rounded-2xl shadow-xl border-4 border-white object-cover aspect-[16/10]" />
+      </div>
+    </div>
+  </section>
+
+  <!-- STAGGERED 3x2 ICE-BLUE SERVICES GRID -->
+  <section id="services" class="max-w-7xl mx-auto px-5 sm:px-8 py-20 reveal">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <div class="inline-flex items-center gap-2 text-xs font-rajdhani font-bold uppercase tracking-[0.2em] text-[#333333] mb-2">
+        <span class="text-[#ee0f39] font-extrabold">|</span> WHAT WE DO
+      </div>
+      <h2 class="font-rajdhani text-4xl sm:text-5xl font-bold text-[#0046e2]">Our Services That We Provide</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-7 pb-8">
+      
+        <article onclick="openBookingModal('Brake &amp; Clutch Service')" class="car-card  cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
+          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
+          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Brake &amp; Clutch Service</h3>
+          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">OEM discs, pads, hydraulic fluid flush, and full safety calibration for confident stopping power.</p>
+          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
+            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </article>
+        
+        <article onclick="openBookingModal('Engine Diagnostics')" class="car-card md:translate-y-6 cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
+          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
+          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Engine Diagnostics</h3>
+          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Dealer-grade OBD-II fault scanning, timing belts, cooling systems, and full engine repair.</p>
+          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
+            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </article>
+        
+        <article onclick="openBookingModal('Oil &amp; Full Servicing')" class="car-card  cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
+          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
+          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Oil &amp; Full Servicing</h3>
+          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Manufacturer-spec synthetic oil, filter replacements, and 40-point preventative servicing.</p>
+          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
+            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </article>
+        
+        <article onclick="openBookingModal('Tyres &amp; Wheel Alignment')" class="car-card  cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
+          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
+          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Tyres &amp; Wheel Alignment</h3>
+          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Precision laser alignment, balancing, puncture repair, and major-brand tyre fitting.</p>
+          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
+            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </article>
+        
+        <article onclick="openBookingModal('Battery &amp; Auto Electrical')" class="car-card md:translate-y-6 cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
+          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
+          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Battery &amp; Auto Electrical</h3>
+          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Alternator testing, starter motors, ECU diagnostics, and instant battery replacement.</p>
+          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
+            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </article>
+        
+        <article onclick="openBookingModal('MOT &amp; Pre-Inspection')" class="car-card  cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
+          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
+          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">MOT &amp; Pre-Inspection</h3>
+          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Comprehensive roadworthiness checks, emissions testing, and same-day repair sign-off.</p>
+          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
+            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </span>
+        </article>
+        
+    </div>
+  </section>
+
+  <!-- ROUNDED 50/50 EMERGENCY 24/7 SPLIT BANNER -->
+  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-8 py-12 reveal">
+    <div class="rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-2 shadow-xl">
+      <div class="bg-[#0046e2] text-white p-9 sm:p-14 flex flex-col justify-center">
+        <div class="inline-flex items-center gap-2 text-xs font-rajdhani font-bold uppercase tracking-[0.2em] text-[#cde9ff] mb-3">
+          <span class="text-[#ee0f39] font-extrabold">|</span> FAST TURNAROUND &amp; SUPPORT
+        </div>
+        <h2 class="font-rajdhani text-3xl sm:text-4xl font-bold leading-tight">Urgent Breakdown or Warning Light?</h2>
+        <a href="tel:17804514757" class="mt-4 font-rajdhani text-3xl sm:text-5xl font-bold text-white hover:text-[#ffba00] transition">
+          +1 780-451-4757
+        </a>
+        <p class="mt-3 text-sm text-white/80 max-w-md">Same-day diagnostic bays open across Edmonton with transparent pricing before we start.</p>
+        <div class="mt-7">
+          <button onclick="openBookingModal('Urgent Diagnostic Quote')" class="car-btn">Get A Free Quote</button>
+        </div>
+      </div>
+      <div class="min-h-[300px]">
+        <img src="../assets/themes/auto_bay.jpg" alt="Mechanic inspecting vehicle at ACX Modern (154 st)" class="w-full h-full object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-STEP WORKING PROCESS -->
+  <section id="process" class="max-w-7xl mx-auto px-5 sm:px-8 py-20 reveal">
+    <div class="text-center max-w-xl mx-auto mb-12">
+      <div class="inline-flex items-center gap-2 text-xs font-rajdhani font-bold uppercase tracking-[0.2em] text-[#333333] mb-2">
+        <span class="text-[#ee0f39] font-extrabold">|</span> WORKING PROCESS
+      </div>
+      <h2 class="font-rajdhani text-4xl font-bold text-[#0046e2]">How We Work</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+        <div class="p-6 rounded-[10px] bg-white border border-[#cde9ff] text-center hover:shadow-lg transition-all duration-500">
+          <div class="font-rajdhani text-5xl font-bold text-[#0046e2]/20 leading-none mb-3">01</div>
+          <h3 class="font-rajdhani text-xl font-bold text-[#222222] mb-1.5">Book Appointment</h3>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">Pick a convenient slot online or call our workshop desk directly.</p>
+        </div>
+        
+        <div class="p-6 rounded-[10px] bg-white border border-[#cde9ff] text-center hover:shadow-lg transition-all duration-500">
+          <div class="font-rajdhani text-5xl font-bold text-[#0046e2]/20 leading-none mb-3">02</div>
+          <h3 class="font-rajdhani text-xl font-bold text-[#222222] mb-1.5">Bring Your Vehicle</h3>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">Drop off your car for a transparent, upfront diagnostic inspection.</p>
+        </div>
+        
+        <div class="p-6 rounded-[10px] bg-white border border-[#cde9ff] text-center hover:shadow-lg transition-all duration-500">
+          <div class="font-rajdhani text-5xl font-bold text-[#0046e2]/20 leading-none mb-3">03</div>
+          <h3 class="font-rajdhani text-xl font-bold text-[#222222] mb-1.5">Expert Repair</h3>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">Certified technicians complete repairs using OEM-grade parts.</p>
+        </div>
+        
+        <div class="p-6 rounded-[10px] bg-white border border-[#cde9ff] text-center hover:shadow-lg transition-all duration-500">
+          <div class="font-rajdhani text-5xl font-bold text-[#0046e2]/20 leading-none mb-3">04</div>
+          <h3 class="font-rajdhani text-xl font-bold text-[#222222] mb-1.5">Ready to Drive</h3>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">Final road-safety check and spotless handover — back on the road.</p>
+        </div>
+        
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section id="reviews" class="bg-[#e8f3fe] py-20 reveal">
+    <div class="max-w-4xl mx-auto px-5 text-center">
+      <div class="mb-4"><span class="inline-flex items-center gap-0.5 text-[#ffba00]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+      <blockquote class="font-rajdhani text-2xl sm:text-3xl font-bold text-[#222222] leading-snug">“Excellent service from Modern Auto! They did a fantastic job repairing my Tesla, and it looks brand new again. I really appreciated being kept informed every two days throughout the repair process. Their communication and professionalism …”</blockquote>
+      <div class="mt-4 text-xs uppercase tracking-widest text-[#0046e2] font-bold">
+        Verified Edmonton Driver · 4.8★ (391+ Reviews)
+      </div>
+    </div>
+  </section>
+
+  <!-- COBALT FOOTER + DEEP BLUE COPYRIGHT BAR -->
+  <footer class="bg-[#0046e2] text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-14 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <div class="font-rajdhani text-2xl font-bold mb-3"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M10 23l2.5-6.5A3 3 0 0 1 15.3 14.5h9.4a3 3 0 0 1 2.8 2L30 23v4h-2.5v-2h-15v2H10v-4z" fill="#0046e2"/><circle cx="14.5" cy="22" r="1.8" fill="#ee0f39"/><circle cx="25.5" cy="22" r="1.8" fill="#ee0f39"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">ACX Modern (154 st)</span></span></div>
+        <p class="text-sm text-white/80 leading-relaxed">Dependable diagnostics, servicing, and repairs for all makes &amp; models in Edmonton.</p>
+      </div>
+      <div class="text-sm space-y-2 text-white/85">
+        <div class="font-rajdhani text-lg font-bold text-white mb-2">Workshop Contact</div>
+        <p>11330 154 St, Edmonton, AB T5M 1X7, Canada</p>
+        <p><a href="tel:17804514757" class="font-bold hover:text-[#ffba00]">+1 780-451-4757</a></p>
+      </div>
+      <div class="text-sm space-y-1.5 text-white/85">
+        <div class="font-rajdhani text-lg font-bold text-white mb-2">Opening Hours</div>
+        <p>Mon – Fri: 8:00 AM – 6:00 PM</p>
+        <p>Saturday: 8:30 AM – 4:00 PM</p>
+      </div>
+    </div>
+    <div class="bg-[#0039bd] py-4 text-center text-xs text-white/80">
+      © 2026 ACX Modern (154 st). All Rights Reserved.
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const s = document.getElementById('car-nav-shell');
+      if (s) s.classList.toggle('is-stuck', window.scrollY > 45);
+    });
+  </script>
+  
+  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
+    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
+      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
+      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#ee0f39;">ACX Modern (154 st)</div>
+      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Book Your Service Bay</h3>
+      <p class="text-xs text-slate-500 mb-6">Share your vehicle model and preferred day — ACX Modern (154 st) will confirm promptly.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
+        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#ee0f39;color:#ffffff;">
+          Confirm Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
+  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
+    <div class="leading-snug min-w-0">
+      <div class="font-semibold text-white truncate">Preview for ACX Modern (154 st)</div>
+      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
+    </div>
+    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20ACX%20Modern%20%28154%20st%29%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
+      Launch Site
+    </a>
+    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
+  </div>
+
+  <script>
+    function openBookingModal(serviceName) {
+      const m = document.getElementById('booking-modal');
+      const inp = document.getElementById('modal-service-input');
+      if (inp && serviceName) inp.value = serviceName;
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeBookingModal() {
+      const m = document.getElementById('booking-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    function submitPreviewForm(e) {
+      e.preventDefault();
+      closeBookingModal();
+      const t = document.createElement('div');
+      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
+      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on ACX Modern (154 st)\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 5500);
+    }
+    // Smooth Scroll-Reveal Observer
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          revObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
+  </script>
+
+</body>
+</html>
