@@ -1,14 +1,14 @@
 {
   "stats": {
-    "date": "2026-12-15",
-    "current_dow": 2,
-    "total_leads": 470,
+    "date": "2026-12-16",
+    "current_dow": 3,
+    "total_leads": 482,
     "today_leads": 12,
-    "high_priority": 133,
+    "high_priority": 137,
     "hot_leads": 1,
     "emails_today": 0,
     "daily_email_limit": 60,
-    "whatsapps_today": 0,
+    "whatsapps_today": 7,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 8,
@@ -16,7 +16,7 @@
       "0": 75,
       "1": 65,
       "2": 93,
-      "3": 64,
+      "3": 76,
       "4": 34,
       "5": 57,
       "6": 82
@@ -25,27 +25,27 @@
       "0": 114,
       "1": 78,
       "2": 82,
-      "3": 81,
+      "3": 95,
       "4": 58,
       "5": 87,
       "6": 126
     },
-    "lead_growth": "+43.1%",
-    "outreach_growth": "+5.1%",
+    "lead_growth": "-18.3%",
+    "outreach_growth": "+15.9%",
     "filter_counts": {
-      "all": 470,
-      "high_priority": 133,
+      "all": 482,
+      "high_priority": 137,
       "hot": 1,
       "email_sent": 241,
-      "wa_sent": 109,
-      "high_score": 225
+      "wa_sent": 116,
+      "high_score": 230
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Glasgow, Scotland, UK",
-      "category": "Boutique Hotels & Inns",
+      "location": "Nashville, TN, USA",
+      "category": "Music & Entertainment Venues",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -817,6 +817,324 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 488,
+      "business_name": "The Basement",
+      "category": "Live music venue",
+      "location": "Nashville, TN, USA",
+      "phone": "(615) 645-9174",
+      "email": "",
+      "website": "http://www.thebasementnashville.com/",
+      "place_url": "https://www.google.com/maps/place/The+Basement/data=!4m7!3m6!1s0x8864667eec89021f:0x3af9b97e98c51d4!8m2!3d36.1370504!4d-86.778486!16s%2Fg%2F1vxf_xdm!19sChIJHwKJ7H5mZIgR1FGM6ZebrwM",
+      "address": "1604 8th Ave S Ste 330, Nashville, TN 37203",
+      "rating": 4.6,
+      "reviews_count": 584,
+      "reviews_snippet": "Had an amazing time at The Basement in Nashville catching Anella perform live! Anella absolutely killed it on stage with incredible energy, great music, and an awesome connection with the crowd. Definitely an artist worth seeing live! …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 231, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Landing - The Basement Nashville\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-basement-488.html\", \"instagram_url\": \"https://www.instagram.com/thebasementnash/\", \"facebook_url\": \"https://www.facebook.com/The-Basement-Nashville-124952377518873\", \"contact_form_url\": \"https://www.thebasementnashville.com/contact/\", \"screenshot_url\": \"/screenshots/lead_488_the_basement_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_488_the_basement_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_488_the_basement_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.thebasementnashville.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for The Basement",
+      "draft_email_body": "Hi The Basement team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Nashville, TN, USA, so I checked out thebasementnashville.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for The Basement:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/the-basement-488.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi The Basement team! Saw your 4.6★ reviews in Nashville, TN, USA and noticed a quick mobile conversion gap on thebasementnashville.com. I put together a free modernized website preview for The Basement — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-basement-488.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 05:38:56",
+      "updated_at": "2026-12-16 05:45:07",
+      "screenshot_desktop": "/screenshots/lead_488_the_basement_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_488_the_basement_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/thebasementnash/",
+      "facebook_url": "https://www.facebook.com/The-Basement-Nashville-124952377518873",
+      "contact_form_url": "https://www.thebasementnashville.com/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-basement-488.html",
+      "draft_dm_msg": "Hey The Basement! Saw your 4.6★ reviews in Nashville, TN, USA and whipped up a free modern mobile redesign preview for thebasementnashville.com: 👉 https://ebadali007.github.io/lead-hunter/demos/the-basement-488.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 231,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Landing - The Basement Nashville"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-basement-488.html",
+        "instagram_url": "https://www.instagram.com/thebasementnash/",
+        "facebook_url": "https://www.facebook.com/The-Basement-Nashville-124952377518873",
+        "contact_form_url": "https://www.thebasementnashville.com/contact/",
+        "screenshot_url": "/screenshots/lead_488_the_basement_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_488_the_basement_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_488_the_basement_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.thebasementnashville.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 487,
+      "business_name": "The Basement East",
+      "category": "Live music venue",
+      "location": "Nashville, TN, USA",
+      "phone": "(615) 645-9174",
+      "email": "",
+      "website": "http://www.thebasementnashville.com/",
+      "place_url": "https://www.google.com/maps/place/The+Basement+East/data=!4m7!3m6!1s0x886466334bb7caed:0x7d32d7f9cf5cac87!8m2!3d36.175686!4d-86.75559!16s%2Fg%2F11bcdhv60f!19sChIJ7cq3SzNmZIgRh6xcz_nXMn0",
+      "address": "917 Woodland St, Nashville, TN 37206",
+      "rating": 4.7,
+      "reviews_count": 1698,
+      "reviews_snippet": "We went to The Basement East for The Taylor Party last night and had an amazing time! The venue is spacious and clean, and the staff members are friendly. The venue is the perfect size. I loved that it was busy and such a great vibe, but …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 395, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Landing - The Basement Nashville\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-basement-east-487.html\", \"instagram_url\": \"https://www.instagram.com/thebasementnash/\", \"facebook_url\": \"https://www.facebook.com/The-Basement-Nashville-124952377518873\", \"contact_form_url\": \"https://www.thebasementnashville.com/contact/\", \"screenshot_url\": \"/screenshots/lead_487_the_basement_east_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_487_the_basement_east_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_487_the_basement_east_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.thebasementnashville.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for The Basement East",
+      "draft_email_body": "Hi The Basement East team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Nashville, TN, USA, so I checked out thebasementnashville.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for The Basement East:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/the-basement-east-487.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi The Basement East team! Saw your 4.7★ reviews in Nashville, TN, USA and noticed a quick mobile conversion gap on thebasementnashville.com. I put together a free modernized website preview for The Basement East — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-basement-east-487.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 05:38:56",
+      "updated_at": "2026-12-16 05:44:30",
+      "screenshot_desktop": "/screenshots/lead_487_the_basement_east_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_487_the_basement_east_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/thebasementnash/",
+      "facebook_url": "https://www.facebook.com/The-Basement-Nashville-124952377518873",
+      "contact_form_url": "https://www.thebasementnashville.com/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-basement-east-487.html",
+      "draft_dm_msg": "Hey The Basement East! Saw your 4.7★ reviews in Nashville, TN, USA and whipped up a free modern mobile redesign preview for thebasementnashville.com: 👉 https://ebadali007.github.io/lead-hunter/demos/the-basement-east-487.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 395,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Landing - The Basement Nashville"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-basement-east-487.html",
+        "instagram_url": "https://www.instagram.com/thebasementnash/",
+        "facebook_url": "https://www.facebook.com/The-Basement-Nashville-124952377518873",
+        "contact_form_url": "https://www.thebasementnashville.com/contact/",
+        "screenshot_url": "/screenshots/lead_487_the_basement_east_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_487_the_basement_east_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_487_the_basement_east_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.thebasementnashville.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 484,
+      "business_name": "Listening Room Cafe - Nashville",
+      "category": "Event venue",
+      "location": "Nashville, TN, USA",
+      "phone": "(615) 259-3600",
+      "email": "",
+      "website": "http://www.listeningroomcafe.com/nashville",
+      "place_url": "https://www.google.com/maps/place/Listening+Room+Cafe+-+Nashville/data=!4m7!3m6!1s0x8864668aada9be1b:0x19421e90000ccbca!8m2!3d36.153835!4d-86.772268!16s%2Fm%2F0k30fs1!19sChIJG76prYpmZIgRyssMAJAeQhk",
+      "address": "618 4th Ave S, Nashville, TN 37210",
+      "rating": 4.7,
+      "reviews_count": 3622,
+      "reviews_snippet": "I was looking for a place away from the hubbub on Broadway and found it here. The 6:00 show was three songwriters playing their songs and they were fantastic. I loved hearing their stories about how they wrote the songs and which performers",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 58,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 58, \"load_time_ms\": 2880, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (2880 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Live Music Venues in Nashville | The Listening Room\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/listening-room-cafe-nashville-484.html\", \"instagram_url\": \"https://www.instagram.com/listeningroomcafe/\", \"facebook_url\": \"https://www.facebook.com/ListeningRoomCafe\", \"contact_form_url\": \"https://listeningroomcafe.com/contact-tlr/\", \"screenshot_url\": \"/screenshots/lead_484_listening_room_cafe_nashville_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_484_listening_room_cafe_nashville_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_484_listening_room_cafe_nashville_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.listeningroomcafe.com/nashville) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (2880 ms) causing 40%+ mobile visitors to bounce.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (2880 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Listening Room Cafe - Nashville",
+      "draft_email_body": "Hi Listening Room Cafe - Nashville team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Nashville, TN, USA, so I checked out listeningroomcafe.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Listening Room Cafe - Nashville:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/listening-room-cafe-nashville-484.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Listening Room Cafe - Nashville team! Saw your 4.7★ reviews in Nashville, TN, USA and noticed a quick mobile conversion gap on listeningroomcafe.com. I put together a free modernized website preview for Listening Room Cafe - Nashville — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/listening-room-cafe-nashville-484.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 05:38:56",
+      "updated_at": "2026-12-16 05:42:21",
+      "screenshot_desktop": "/screenshots/lead_484_listening_room_cafe_nashville_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_484_listening_room_cafe_nashville_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/listeningroomcafe/",
+      "facebook_url": "https://www.facebook.com/ListeningRoomCafe",
+      "contact_form_url": "https://listeningroomcafe.com/contact-tlr/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/listening-room-cafe-nashville-484.html",
+      "draft_dm_msg": "Hey Listening Room Cafe - Nashville! Saw your 4.7★ reviews in Nashville, TN, USA and whipped up a free modern mobile redesign preview for listeningroomcafe.com: 👉 https://ebadali007.github.io/lead-hunter/demos/listening-room-cafe-nashville-484.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 58,
+          "load_time_ms": 2880,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "Slow website response time (2880 ms) causing 40%+ mobile visitors to bounce",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Live Music Venues in Nashville | The Listening Room"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/listening-room-cafe-nashville-484.html",
+        "instagram_url": "https://www.instagram.com/listeningroomcafe/",
+        "facebook_url": "https://www.facebook.com/ListeningRoomCafe",
+        "contact_form_url": "https://listeningroomcafe.com/contact-tlr/",
+        "screenshot_url": "/screenshots/lead_484_listening_room_cafe_nashville_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_484_listening_room_cafe_nashville_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_484_listening_room_cafe_nashville_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.listeningroomcafe.com/nashville) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (2880 ms) causing 40%+ mobile visitors to bounce.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "Slow website response time (2880 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 482,
+      "business_name": "Marathon Music Works",
+      "category": "Event venue",
+      "location": "Nashville, TN, USA",
+      "phone": "(615) 891-1781",
+      "email": "info@marathonmusicworks.com",
+      "website": "http://marathonmusicworks.com/",
+      "place_url": "https://www.google.com/maps/place/Marathon+Music+Works/data=!4m7!3m6!1s0x886466e8cfd6624f:0xc032c52bd0eda3!8m2!3d36.1639196!4d-86.7973694!16s%2Fm%2F0k06jwr!19sChIJT2LWz-hmZIgRo-3QK8UywAA",
+      "address": "1402 Clinton St, Nashville, TN 37203",
+      "rating": 4.7,
+      "reviews_count": 2885,
+      "reviews_snippet": "Great venue! We saw Chelsea Wolfe, and there was sitting and standing. We got front roll seats. Don't expect expensive seats though. Everyone working there was so nice, and the place had plenty of room. We parked free on the side of the …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 376, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Marathon Music Works | Home | Marathon Music Works\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/marathon-music-works-482.html\", \"instagram_url\": \"https://www.instagram.com/mmusicworks/\", \"facebook_url\": \"https://www.facebook.com/marathonmusicworks\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_482_marathon_music_works_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_482_marathon_music_works_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_482_marathon_music_works_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://marathonmusicworks.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Marathon Music Works",
+      "draft_email_body": "Hi Marathon Music Works team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Nashville, TN, USA, so I checked out marathonmusicworks.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Marathon Music Works:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/marathon-music-works-482.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Marathon Music Works team! Saw your 4.7★ reviews in Nashville, TN, USA and noticed a quick mobile conversion gap on marathonmusicworks.com. I put together a free modernized website preview for Marathon Music Works — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/marathon-music-works-482.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 05:38:56",
+      "updated_at": "2026-12-16 05:41:13",
+      "screenshot_desktop": "/screenshots/lead_482_marathon_music_works_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_482_marathon_music_works_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/mmusicworks/",
+      "facebook_url": "https://www.facebook.com/marathonmusicworks",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/marathon-music-works-482.html",
+      "draft_dm_msg": "Hey Marathon Music Works! Saw your 4.7★ reviews in Nashville, TN, USA and whipped up a free modern mobile redesign preview for marathonmusicworks.com: 👉 https://ebadali007.github.io/lead-hunter/demos/marathon-music-works-482.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 376,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Marathon Music Works | Home | Marathon Music Works"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/marathon-music-works-482.html",
+        "instagram_url": "https://www.instagram.com/mmusicworks/",
+        "facebook_url": "https://www.facebook.com/marathonmusicworks",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_482_marathon_music_works_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_482_marathon_music_works_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_482_marathon_music_works_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://marathonmusicworks.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -9985,6 +10303,320 @@
       }
     },
     {
+      "id": 490,
+      "business_name": "CMA Theater",
+      "category": "Live music venue",
+      "location": "Nashville, TN, USA",
+      "phone": "(615) 760-6556",
+      "email": "",
+      "website": "https://cmatheater.com/",
+      "place_url": "https://www.google.com/maps/place/CMA+Theater/data=!4m7!3m6!1s0x8864665c2c303f57:0x7174743ad384274c!8m2!3d36.1578536!4d-86.7765724!16s%2Fg%2F11f0wnm5n5!19sChIJVz8wLFxmZIgRTCeE0zp0dHE",
+      "address": "224 Rep. John Lewis Way S, Nashville, TN 37203",
+      "rating": 4.9,
+      "reviews_count": 189,
+      "reviews_snippet": "Sarah Jarosz Undercurrent tour, fantastic performances by Sarah, Jeff Picker, and Tedd Hughes as a trio. I was in row 7 and had a fantastic view but I would think that all of the seats on the main floor are great because it slopes upwards …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 856, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Live music venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"CMA Theater at the Country Music Hall of Fame | Live Music in Nashville\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/cma-theater-490.html\", \"instagram_url\": \"https://www.instagram.com/countrymusichof/\", \"facebook_url\": \"https://www.facebook.com/countrymusichof\", \"contact_form_url\": \"https://cmatheater.com/contact\", \"screenshot_url\": \"/screenshots/lead_490_cma_theater_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_490_cma_theater_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_490_cma_theater_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://cmatheater.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Live music venue, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Live music venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for CMA Theater",
+      "draft_email_body": "Hi CMA Theater team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Nashville, TN, USA, so I checked out cmatheater.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for live music venue.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for CMA Theater:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/cma-theater-490.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi CMA Theater team! Saw your 4.9★ reviews in Nashville, TN, USA and noticed a quick mobile conversion gap on cmatheater.com. I put together a free modernized website preview for CMA Theater — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/cma-theater-490.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 05:38:56",
+      "updated_at": "2026-12-16 05:46:29",
+      "screenshot_desktop": "/screenshots/lead_490_cma_theater_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_490_cma_theater_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/countrymusichof/",
+      "facebook_url": "https://www.facebook.com/countrymusichof",
+      "contact_form_url": "https://cmatheater.com/contact",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cma-theater-490.html",
+      "draft_dm_msg": "Hey CMA Theater! Saw your 4.9★ reviews in Nashville, TN, USA and whipped up a free modern mobile redesign preview for cmatheater.com: 👉 https://ebadali007.github.io/lead-hunter/demos/cma-theater-490.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 856,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Live music venue",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "CMA Theater at the Country Music Hall of Fame | Live Music in Nashville"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cma-theater-490.html",
+        "instagram_url": "https://www.instagram.com/countrymusichof/",
+        "facebook_url": "https://www.facebook.com/countrymusichof",
+        "contact_form_url": "https://cmatheater.com/contact",
+        "screenshot_url": "/screenshots/lead_490_cma_theater_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_490_cma_theater_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_490_cma_theater_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://cmatheater.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Live music venue, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Live music venue",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 483,
+      "business_name": "Cannery Hall",
+      "category": "Live music venue",
+      "location": "Nashville, TN, USA",
+      "phone": "(615) 919-9960",
+      "email": "john.doe@example.net",
+      "website": "https://www.canneryhall.com/",
+      "place_url": "https://www.google.com/maps/place/Cannery+Hall/data=!4m7!3m6!1s0x8864666047d271ad:0xf6e40e6f9aa37653!8m2!3d36.1529728!4d-86.7804979!16s%2Fm%2F02r35_m!19sChIJrXHSR2BmZIgRU3ajmm8O5PY",
+      "address": "1 Cannery Row, Nashville, TN 37203",
+      "rating": 4.6,
+      "reviews_count": 1231,
+      "reviews_snippet": "I started by communicating with Jake Roguskie, (who's in charge of ticketing and marketing) since August I was interested in purchasing tix for Stryper for October, but I've never been there, so, I asked him if they have an area for …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 418, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Live music venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Music Venue Nashville TN Live Events Cannery Hall\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/cannery-hall-483.html\", \"instagram_url\": \"https://www.instagram.com/canneryhallnashville/\", \"facebook_url\": \"https://www.facebook.com/canneryhallnashville\", \"contact_form_url\": \"https://canneryhall.com/contact/\", \"screenshot_url\": \"/screenshots/lead_483_cannery_hall_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_483_cannery_hall_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_483_cannery_hall_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.canneryhall.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Live music venue, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Live music venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Cannery Hall",
+      "draft_email_body": "Hi Cannery Hall team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Nashville, TN, USA, so I checked out canneryhall.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for live music venue.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Cannery Hall:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/cannery-hall-483.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Cannery Hall team! Saw your 4.6★ reviews in Nashville, TN, USA and noticed a quick mobile conversion gap on canneryhall.com. I put together a free modernized website preview for Cannery Hall — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/cannery-hall-483.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 05:38:56",
+      "updated_at": "2026-12-16 05:41:43",
+      "screenshot_desktop": "/screenshots/lead_483_cannery_hall_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_483_cannery_hall_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/canneryhallnashville/",
+      "facebook_url": "https://www.facebook.com/canneryhallnashville",
+      "contact_form_url": "https://canneryhall.com/contact/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cannery-hall-483.html",
+      "draft_dm_msg": "Hey Cannery Hall! Saw your 4.6★ reviews in Nashville, TN, USA and whipped up a free modern mobile redesign preview for canneryhall.com: 👉 https://ebadali007.github.io/lead-hunter/demos/cannery-hall-483.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 418,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Live music venue",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Music Venue Nashville TN Live Events Cannery Hall"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cannery-hall-483.html",
+        "instagram_url": "https://www.instagram.com/canneryhallnashville/",
+        "facebook_url": "https://www.facebook.com/canneryhallnashville",
+        "contact_form_url": "https://canneryhall.com/contact/",
+        "screenshot_url": "/screenshots/lead_483_cannery_hall_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_483_cannery_hall_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_483_cannery_hall_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.canneryhall.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Live music venue, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Live music venue",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 480,
+      "business_name": "EXIT/IN",
+      "category": "Live music venue",
+      "location": "Nashville, TN, USA",
+      "phone": "(615) 274-9372",
+      "email": "",
+      "website": "https://exitin.com/",
+      "place_url": "https://www.google.com/maps/place/EXIT%2FIN/data=!4m7!3m6!1s0x886466be60ed526f:0x539983f48bb6e76c!8m2!3d36.1513996!4d-86.80434!16s%2Fm%2F02vwn2w!19sChIJb1LtYL5mZIgRbOe2i_SDmVM",
+      "address": "2208 Elliston Pl, Nashville, TN 37203",
+      "rating": 4.6,
+      "reviews_count": 1453,
+      "reviews_snippet": "A really good venue, one of the best I've been too!!\n\nThe line to get in was very quick, they have people checking IDs and tickets …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 58,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 58, \"load_time_ms\": 105, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Live music venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Exit/In | Nashville's Music Forum Since 1971\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/exit-in-480.html\", \"instagram_url\": \"https://www.instagram.com/exit_in/\", \"facebook_url\": \"https://www.facebook.com/exitinnashville\", \"contact_form_url\": \"https://exitin.com/contact/\", \"screenshot_url\": \"/screenshots/lead_480_exit_in_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_480_exit_in_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_480_exit_in_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://exitin.com/) is live, but our technical audit found 3 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Live music venue, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Live music venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for EXIT/IN",
+      "draft_email_body": "Hi EXIT/IN team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Nashville, TN, USA, so I checked out exitin.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for live music venue.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for EXIT/IN:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/exit-in-480.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi EXIT/IN team! Saw your 4.6★ reviews in Nashville, TN, USA and noticed a quick mobile conversion gap on exitin.com. I put together a free modernized website preview for EXIT/IN — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/exit-in-480.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 05:38:56",
+      "updated_at": "2026-12-16 05:39:47",
+      "screenshot_desktop": "/screenshots/lead_480_exit_in_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_480_exit_in_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/exit_in/",
+      "facebook_url": "https://www.facebook.com/exitinnashville",
+      "contact_form_url": "https://exitin.com/contact/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/exit-in-480.html",
+      "draft_dm_msg": "Hey EXIT/IN! Saw your 4.6★ reviews in Nashville, TN, USA and whipped up a free modern mobile redesign preview for exitin.com: 👉 https://ebadali007.github.io/lead-hunter/demos/exit-in-480.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 58,
+          "load_time_ms": 105,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Live music venue",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Exit/In | Nashville's Music Forum Since 1971"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/exit-in-480.html",
+        "instagram_url": "https://www.instagram.com/exit_in/",
+        "facebook_url": "https://www.facebook.com/exitinnashville",
+        "contact_form_url": "https://exitin.com/contact/",
+        "screenshot_url": "/screenshots/lead_480_exit_in_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_480_exit_in_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_480_exit_in_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://exitin.com/) is live, but our technical audit found 3 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Live music venue, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Live music venue",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 479,
+      "business_name": "Ryman Auditorium",
+      "category": "Live music venue",
+      "location": "Nashville, TN, USA",
+      "phone": "",
+      "email": "",
+      "website": "https://www.ryman.com/?utm_campaign=ryman&utm_medium=organicsearch&utm_source=googlemybusiness&utm_audience=tofu_googlemybusiness&utm_content=brandstory_google_my_business_website_link",
+      "place_url": "https://www.google.com/maps/place/Ryman+Auditorium/data=!4m7!3m6!1s0x886466593b49eb95:0x63007995492245ab!8m2!3d36.1612481!4d-86.7784714!16zL20vMDQwNDFy!19sChIJletJO1lmZIgRq0UiSZV5AGM",
+      "address": "116 Rep. John Lewis Way N, Nashville, TN 37219",
+      "rating": 4.8,
+      "reviews_count": 21626,
+      "reviews_snippet": "What a wonderful night. We had been looking forward to seeing Andrew Peterson at the Ryman at Christmas for many years, and it certainly didn’t disappoint. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 186, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Live music venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Nashville Concert Tickets & Live Music Venue | Ryman Auditorium\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/ryman-auditorium-479.html\", \"instagram_url\": \"https://www.instagram.com/theryman/\", \"facebook_url\": \"https://www.facebook.com/RymanAuditorium\", \"contact_form_url\": \"https://www.ryman.com/contact\", \"screenshot_url\": \"/screenshots/lead_479_ryman_auditorium_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_479_ryman_auditorium_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_479_ryman_auditorium_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.ryman.com/?utm_campaign=ryman&utm_medium=organicsearch&utm_source=googlemybusiness&utm_audience=tofu_googlemybusiness&utm_content=brandstory_google_my_business_website_link) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Live music venue, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Live music venue\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Ryman Auditorium",
+      "draft_email_body": "Hi Ryman Auditorium team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Nashville, TN, USA, so I checked out ryman.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for live music venue.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Ryman Auditorium:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/ryman-auditorium-479.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Ryman Auditorium team! Saw your 4.8★ reviews in Nashville, TN, USA and noticed a quick mobile conversion gap on ryman.com. I put together a free modernized website preview for Ryman Auditorium — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/ryman-auditorium-479.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 05:38:56",
+      "updated_at": "2026-12-16 05:39:04",
+      "screenshot_desktop": "/screenshots/lead_479_ryman_auditorium_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_479_ryman_auditorium_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/theryman/",
+      "facebook_url": "https://www.facebook.com/RymanAuditorium",
+      "contact_form_url": "https://www.ryman.com/contact",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ryman-auditorium-479.html",
+      "draft_dm_msg": "Hey Ryman Auditorium! Saw your 4.8★ reviews in Nashville, TN, USA and whipped up a free modern mobile redesign preview for ryman.com: 👉 https://ebadali007.github.io/lead-hunter/demos/ryman-auditorium-479.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 186,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Live music venue",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Nashville Concert Tickets & Live Music Venue | Ryman Auditorium"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ryman-auditorium-479.html",
+        "instagram_url": "https://www.instagram.com/theryman/",
+        "facebook_url": "https://www.facebook.com/RymanAuditorium",
+        "contact_form_url": "https://www.ryman.com/contact",
+        "screenshot_url": "/screenshots/lead_479_ryman_auditorium_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_479_ryman_auditorium_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_479_ryman_auditorium_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.ryman.com/?utm_campaign=ryman&utm_medium=organicsearch&utm_source=googlemybusiness&utm_audience=tofu_googlemybusiness&utm_content=brandstory_google_my_business_website_link) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Live music venue, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Live music venue",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
       "id": 474,
       "business_name": "The Z Hotel Glasgow",
       "category": "Boutique Hotels & Inns",
@@ -14568,6 +15200,316 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 489,
+      "business_name": "Robert's Western World",
+      "category": "Live music bar",
+      "location": "Nashville, TN, USA",
+      "phone": "(615) 244-9552",
+      "email": "example@mysite.com",
+      "website": "https://robertswesternworld.com/",
+      "place_url": "https://www.google.com/maps/place/Robert%27s+Western+World/data=!4m7!3m6!1s0x88646659487d7bbb:0x3a1e0f5401152fc0!8m2!3d36.160993!4d-86.7779989!16s%2Fm%2F0gmbllj!19sChIJu3t9SFlmZIgRwC8VAVQPHjo",
+      "address": "416 Broadway # B, Nashville, TN 37203",
+      "rating": 4.7,
+      "reviews_count": 5913,
+      "reviews_snippet": "Roberts Western World is one of my top three favorite bars on Broadway, and every visit reminds me why. We stopped in on a Saturday afternoon, and the place had that fun, welcoming energy that makes you want to stay awhile. We also had the",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 337, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"HOME | RWW New Site\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/robert-s-western-world-489.html\", \"instagram_url\": \"https://www.instagram.com/robertswesternworld/\", \"facebook_url\": \"https://www.facebook.com/robertswesternworld\", \"contact_form_url\": \"https://www.robertswesternworld.com/contact\", \"screenshot_url\": \"/screenshots/lead_489_robert_s_western_world_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_489_robert_s_western_world_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_489_robert_s_western_world_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://robertswesternworld.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Robert's Western World",
+      "draft_email_body": "Hi Robert's Western World team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Nashville, TN, USA, so I checked out robertswesternworld.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Robert's Western World:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/robert-s-western-world-489.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Robert's Western World team! Saw your 4.7★ reviews in Nashville, TN, USA and noticed a quick mobile conversion gap on robertswesternworld.com. I put together a free modernized website preview for Robert's Western World — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/robert-s-western-world-489.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 05:38:56",
+      "updated_at": "2026-12-16 05:45:43",
+      "screenshot_desktop": "/screenshots/lead_489_robert_s_western_world_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_489_robert_s_western_world_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/robertswesternworld/",
+      "facebook_url": "https://www.facebook.com/robertswesternworld",
+      "contact_form_url": "https://www.robertswesternworld.com/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/robert-s-western-world-489.html",
+      "draft_dm_msg": "Hey Robert's Western World! Saw your 4.7★ reviews in Nashville, TN, USA and whipped up a free modern mobile redesign preview for robertswesternworld.com: 👉 https://ebadali007.github.io/lead-hunter/demos/robert-s-western-world-489.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 337,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "HOME | RWW New Site"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/robert-s-western-world-489.html",
+        "instagram_url": "https://www.instagram.com/robertswesternworld/",
+        "facebook_url": "https://www.facebook.com/robertswesternworld",
+        "contact_form_url": "https://www.robertswesternworld.com/contact",
+        "screenshot_url": "/screenshots/lead_489_robert_s_western_world_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_489_robert_s_western_world_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_489_robert_s_western_world_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://robertswesternworld.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 486,
+      "business_name": "The Stage on Broadway",
+      "category": "Live music bar",
+      "location": "Nashville, TN, USA",
+      "phone": "(615) 726-0504",
+      "email": "",
+      "website": "https://www.thestageonbroadway.com/",
+      "place_url": "https://www.google.com/maps/place/The+Stage+on+Broadway/data=!4m7!3m6!1s0x8864665946207d7f:0x6c2adbab6e98b117!8m2!3d36.160906!4d-86.777846!16s%2Fm%2F0k2vt_h!19sChIJf30gRllmZIgRF7GYbqvbKmw",
+      "address": "412 Broadway, Nashville, TN 37203",
+      "rating": 4.5,
+      "reviews_count": 3106,
+      "reviews_snippet": "As we walked down Broadway on a Monday evening, we noticed no people on the rooftop of The Stage and unfortunately quickly found out why. While the band was amazing, service at the bar was virtually non-existent. Being the only group of …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 1076, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Home - The Stage\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-stage-on-broadway-486.html\", \"instagram_url\": \"https://www.instagram.com/stageonbroadway/\", \"facebook_url\": \"https://www.facebook.com/TheStageNashville\", \"contact_form_url\": \"https://thestageonbroadway.com/contact/\", \"screenshot_url\": \"/screenshots/lead_486_the_stage_on_broadway_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_486_the_stage_on_broadway_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_486_the_stage_on_broadway_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.thestageonbroadway.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for The Stage on Broadway",
+      "draft_email_body": "Hi The Stage on Broadway team (quick note for the owner),\n\nLoved seeing your 4.5★ reviews in Nashville, TN, USA, so I checked out thestageonbroadway.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for The Stage on Broadway:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/the-stage-on-broadway-486.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi The Stage on Broadway team! Saw your 4.5★ reviews in Nashville, TN, USA and noticed a quick mobile conversion gap on thestageonbroadway.com. I put together a free modernized website preview for The Stage on Broadway — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-stage-on-broadway-486.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 05:38:56",
+      "updated_at": "2026-12-16 05:43:46",
+      "screenshot_desktop": "/screenshots/lead_486_the_stage_on_broadway_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_486_the_stage_on_broadway_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/stageonbroadway/",
+      "facebook_url": "https://www.facebook.com/TheStageNashville",
+      "contact_form_url": "https://thestageonbroadway.com/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-stage-on-broadway-486.html",
+      "draft_dm_msg": "Hey The Stage on Broadway! Saw your 4.5★ reviews in Nashville, TN, USA and whipped up a free modern mobile redesign preview for thestageonbroadway.com: 👉 https://ebadali007.github.io/lead-hunter/demos/the-stage-on-broadway-486.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 1076,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Home - The Stage"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-stage-on-broadway-486.html",
+        "instagram_url": "https://www.instagram.com/stageonbroadway/",
+        "facebook_url": "https://www.facebook.com/TheStageNashville",
+        "contact_form_url": "https://thestageonbroadway.com/contact/",
+        "screenshot_url": "/screenshots/lead_486_the_stage_on_broadway_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_486_the_stage_on_broadway_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_486_the_stage_on_broadway_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.thestageonbroadway.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 485,
+      "business_name": "The Blue Room",
+      "category": "Live music venue",
+      "location": "Nashville, TN, USA",
+      "phone": "(615) 891-4393",
+      "email": "blueroombar@thirdmanrecords.com",
+      "website": "https://theblueroombar.com/",
+      "place_url": "https://www.google.com/maps/place/The+Blue+Room/data=!4m7!3m6!1s0x886467ba17ac6515:0x8718bc5f2b1779e2!8m2!3d36.1522138!4d-86.7782049!16s%2Fg%2F11nx6tfc74!19sChIJFWWsF7pnZIgR4nkXK1-8GIc",
+      "address": "623 7th Ave S, Nashville, TN 37203",
+      "rating": 4.7,
+      "reviews_count": 163,
+      "reviews_snippet": "Great sound. Great listening room. Stage is high enough that it is fairly easy to see the band. Only drawback for me is as an older Americana Fester, i like to have a seated option and theirs is only ADA. Other than that, lovely place",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 150, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"The Blue Room Bar | Nashville, TN\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-blue-room-485.html\", \"instagram_url\": \"https://www.instagram.com/theblueroomnashville/\", \"facebook_url\": \"https://www.facebook.com/theblueroomnashville\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_485_the_blue_room_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_485_the_blue_room_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_485_the_blue_room_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://theblueroombar.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for The Blue Room",
+      "draft_email_body": "Hi The Blue Room team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Nashville, TN, USA, so I checked out theblueroombar.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for The Blue Room:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/the-blue-room-485.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi The Blue Room team! Saw your 4.7★ reviews in Nashville, TN, USA and noticed a quick mobile conversion gap on theblueroombar.com. I put together a free modernized website preview for The Blue Room — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-blue-room-485.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 05:38:56",
+      "updated_at": "2026-12-16 05:42:53",
+      "screenshot_desktop": "/screenshots/lead_485_the_blue_room_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_485_the_blue_room_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/theblueroomnashville/",
+      "facebook_url": "https://www.facebook.com/theblueroomnashville",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-blue-room-485.html",
+      "draft_dm_msg": "Hey The Blue Room! Saw your 4.7★ reviews in Nashville, TN, USA and whipped up a free modern mobile redesign preview for theblueroombar.com: 👉 https://ebadali007.github.io/lead-hunter/demos/the-blue-room-485.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 150,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "The Blue Room Bar | Nashville, TN"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-blue-room-485.html",
+        "instagram_url": "https://www.instagram.com/theblueroomnashville/",
+        "facebook_url": "https://www.facebook.com/theblueroomnashville",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_485_the_blue_room_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_485_the_blue_room_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_485_the_blue_room_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://theblueroombar.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 481,
+      "business_name": "The Station Inn",
+      "category": "Live music venue",
+      "location": "Nashville, TN, USA",
+      "phone": "(615) 255-3307",
+      "email": "",
+      "website": "https://www.stationinn.com/",
+      "place_url": "https://www.google.com/maps/place/The+Station+Inn/data=!4m7!3m6!1s0x8864668b0192a8df:0xabae437b0d4d3d82!8m2!3d36.152532!4d-86.784533!16s%2Fm%2F09v9tkv!19sChIJ36iSAYtmZIgRgj1NDXtDrqs",
+      "address": "402 12th Ave S, Nashville, TN 37203",
+      "rating": 4.8,
+      "reviews_count": 1397,
+      "reviews_snippet": "A little hole in the wall, must see place away from the busy streets and bright lights of Broadway.\nSunday Night Jam Session is such a great time. No cover. House band is joined by …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 1151, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Station Inn\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-station-inn-481.html\", \"instagram_url\": \"https://www.instagram.com/stationinn1974/\", \"facebook_url\": \"https://www.facebook.com/stationinn1974\", \"contact_form_url\": \"https://www.stationinn.com/contact/\", \"screenshot_url\": \"/screenshots/lead_481_the_station_inn_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_481_the_station_inn_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_481_the_station_inn_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.stationinn.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for The Station Inn",
+      "draft_email_body": "Hi The Station Inn team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Nashville, TN, USA, so I checked out stationinn.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for The Station Inn:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/the-station-inn-481.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi The Station Inn team! Saw your 4.8★ reviews in Nashville, TN, USA and noticed a quick mobile conversion gap on stationinn.com. I put together a free modernized website preview for The Station Inn — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-station-inn-481.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-16 05:38:56",
+      "updated_at": "2026-12-16 05:40:45",
+      "screenshot_desktop": "/screenshots/lead_481_the_station_inn_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_481_the_station_inn_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/stationinn1974/",
+      "facebook_url": "https://www.facebook.com/stationinn1974",
+      "contact_form_url": "https://www.stationinn.com/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-station-inn-481.html",
+      "draft_dm_msg": "Hey The Station Inn! Saw your 4.8★ reviews in Nashville, TN, USA and whipped up a free modern mobile redesign preview for stationinn.com: 👉 https://ebadali007.github.io/lead-hunter/demos/the-station-inn-481.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 1151,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Station Inn"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-station-inn-481.html",
+        "instagram_url": "https://www.instagram.com/stationinn1974/",
+        "facebook_url": "https://www.facebook.com/stationinn1974",
+        "contact_form_url": "https://www.stationinn.com/contact/",
+        "screenshot_url": "/screenshots/lead_481_the_station_inn_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_481_the_station_inn_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_481_the_station_inn_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.stationinn.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -33606,714 +34548,714 @@
   ],
   "logs": [
     {
+      "id": 4103,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Music & Entertainment Venues' in 'Nashville, TN, USA'. Dispatched 7 outreach messages. Daily emails: 7/60.",
+      "created_at": "2026-12-16 05:46:29"
+    },
+    {
+      "id": 4102,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-16 05:46:29"
+    },
+    {
+      "id": 4101,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 7/12] Contacted 'CMA Theater' via WhatsApp/Phone at (615) 760-6556",
+      "created_at": "2026-12-16 05:46:29"
+    },
+    {
+      "id": 4100,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 760-6556 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-16 05:46:29"
+    },
+    {
+      "id": 4099,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'CMA Theater' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/cma-theater-490.html",
+      "created_at": "2026-12-16 05:46:29"
+    },
+    {
+      "id": 4098,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'CMA Theater' -> Desktop: screenshots/lead_490_cma_theater_desktop.png | Mobile: screenshots/lead_490_cma_theater_mobile.png",
+      "created_at": "2026-12-16 05:46:25"
+    },
+    {
+      "id": 4097,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'CMA Theater' (https://cmatheater.com/) & capturing screenshots...",
+      "created_at": "2026-12-16 05:46:10"
+    },
+    {
+      "id": 4096,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for example@mysite.com: Connection unexpectedly closed",
+      "created_at": "2026-12-16 05:45:44"
+    },
+    {
+      "id": 4095,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Robert's Western World' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/robert-s-western-world-489.html",
+      "created_at": "2026-12-16 05:45:43"
+    },
+    {
+      "id": 4094,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Robert's Western World' -> Desktop: screenshots/lead_489_robert_s_western_world_desktop.png | Mobile: screenshots/lead_489_robert_s_western_world_mobile.png",
+      "created_at": "2026-12-16 05:45:43"
+    },
+    {
+      "id": 4093,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Robert's Western World' (https://robertswesternworld.com/) & capturing screenshots...",
+      "created_at": "2026-12-16 05:45:35"
+    },
+    {
+      "id": 4092,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 6/12] Contacted 'The Basement' via WhatsApp/Phone at (615) 645-9174",
+      "created_at": "2026-12-16 05:45:07"
+    },
+    {
+      "id": 4091,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 645-9174 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-16 05:45:07"
+    },
+    {
+      "id": 4090,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'The Basement' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-basement-488.html",
+      "created_at": "2026-12-16 05:45:07"
+    },
+    {
+      "id": 4089,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'The Basement' -> Desktop: screenshots/lead_488_the_basement_desktop.png | Mobile: screenshots/lead_488_the_basement_mobile.png",
+      "created_at": "2026-12-16 05:45:03"
+    },
+    {
+      "id": 4088,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'The Basement' (http://www.thebasementnashville.com/) & capturing screenshots...",
+      "created_at": "2026-12-16 05:44:50"
+    },
+    {
+      "id": 4087,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 5/12] Contacted 'The Basement East' via WhatsApp/Phone at (615) 645-9174",
+      "created_at": "2026-12-16 05:44:30"
+    },
+    {
+      "id": 4086,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 645-9174 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-16 05:44:30"
+    },
+    {
+      "id": 4085,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'The Basement East' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-basement-east-487.html",
+      "created_at": "2026-12-16 05:44:30"
+    },
+    {
+      "id": 4084,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'The Basement East' -> Desktop: screenshots/lead_487_the_basement_east_desktop.png | Mobile: screenshots/lead_487_the_basement_east_mobile.png",
+      "created_at": "2026-12-16 05:44:24"
+    },
+    {
+      "id": 4083,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'The Basement East' (http://www.thebasementnashville.com/) & capturing screenshots...",
+      "created_at": "2026-12-16 05:44:12"
+    },
+    {
+      "id": 4082,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 4/12] Contacted 'The Stage on Broadway' via WhatsApp/Phone at (615) 726-0504",
+      "created_at": "2026-12-16 05:43:46"
+    },
+    {
+      "id": 4081,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 726-0504 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-16 05:43:46"
+    },
+    {
+      "id": 4080,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'The Stage on Broadway' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/the-stage-on-broadway-486.html",
+      "created_at": "2026-12-16 05:43:46"
+    },
+    {
+      "id": 4079,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'The Stage on Broadway' -> Desktop: screenshots/lead_486_the_stage_on_broadway_desktop.png | Mobile: screenshots/lead_486_the_stage_on_broadway_mobile.png",
+      "created_at": "2026-12-16 05:43:39"
+    },
+    {
+      "id": 4078,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'The Stage on Broadway' (https://www.thestageonbroadway.com/) & capturing screenshots...",
+      "created_at": "2026-12-16 05:43:24"
+    },
+    {
+      "id": 4077,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for blueroombar@thirdmanrecords.com: Connection unexpectedly closed",
+      "created_at": "2026-12-16 05:42:53"
+    },
+    {
+      "id": 4076,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'The Blue Room' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/the-blue-room-485.html",
+      "created_at": "2026-12-16 05:42:53"
+    },
+    {
+      "id": 4075,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'The Blue Room' -> Desktop: screenshots/lead_485_the_blue_room_desktop.png | Mobile: screenshots/lead_485_the_blue_room_mobile.png",
+      "created_at": "2026-12-16 05:42:52"
+    },
+    {
+      "id": 4074,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'The Blue Room' (https://theblueroombar.com/) & capturing screenshots...",
+      "created_at": "2026-12-16 05:42:47"
+    },
+    {
+      "id": 4073,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 3/12] Contacted 'Listening Room Cafe - Nashville' via WhatsApp/Phone at (615) 259-3600",
+      "created_at": "2026-12-16 05:42:21"
+    },
+    {
+      "id": 4072,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 259-3600 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-16 05:42:21"
+    },
+    {
+      "id": 4071,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Listening Room Cafe - Nashville' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/listening-room-cafe-nashville-484.html",
+      "created_at": "2026-12-16 05:42:21"
+    },
+    {
+      "id": 4070,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Listening Room Cafe - Nashville' -> Desktop: screenshots/lead_484_listening_room_cafe_nashville_desktop.png | Mobile: screenshots/lead_484_listening_room_cafe_nashville_mobile.png",
+      "created_at": "2026-12-16 05:42:15"
+    },
+    {
+      "id": 4069,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Listening Room Cafe - Nashville' (http://www.listeningroomcafe.com/nashville) & capturing screenshots...",
+      "created_at": "2026-12-16 05:41:58"
+    },
+    {
+      "id": 4068,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for john.doe@example.net: Connection unexpectedly closed",
+      "created_at": "2026-12-16 05:41:43"
+    },
+    {
+      "id": 4067,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Cannery Hall' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/cannery-hall-483.html",
+      "created_at": "2026-12-16 05:41:43"
+    },
+    {
+      "id": 4066,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Cannery Hall' -> Desktop: screenshots/lead_483_cannery_hall_desktop.png | Mobile: screenshots/lead_483_cannery_hall_mobile.png",
+      "created_at": "2026-12-16 05:41:41"
+    },
+    {
+      "id": 4065,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Cannery Hall' (https://www.canneryhall.com/) & capturing screenshots...",
+      "created_at": "2026-12-16 05:41:33"
+    },
+    {
+      "id": 4064,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@marathonmusicworks.com: Connection unexpectedly closed",
+      "created_at": "2026-12-16 05:41:14"
+    },
+    {
+      "id": 4063,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Marathon Music Works' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/marathon-music-works-482.html",
+      "created_at": "2026-12-16 05:41:13"
+    },
+    {
+      "id": 4062,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Marathon Music Works' -> Desktop: screenshots/lead_482_marathon_music_works_desktop.png | Mobile: screenshots/lead_482_marathon_music_works_mobile.png",
+      "created_at": "2026-12-16 05:41:11"
+    },
+    {
+      "id": 4061,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Marathon Music Works' (http://marathonmusicworks.com/) & capturing screenshots...",
+      "created_at": "2026-12-16 05:41:04"
+    },
+    {
+      "id": 4060,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 2/12] Contacted 'The Station Inn' via WhatsApp/Phone at (615) 255-3307",
+      "created_at": "2026-12-16 05:40:45"
+    },
+    {
+      "id": 4059,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 255-3307 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-16 05:40:45"
+    },
+    {
+      "id": 4058,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'The Station Inn' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/the-station-inn-481.html",
+      "created_at": "2026-12-16 05:40:45"
+    },
+    {
+      "id": 4057,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'The Station Inn' -> Desktop: screenshots/lead_481_the_station_inn_desktop.png | Mobile: screenshots/lead_481_the_station_inn_mobile.png",
+      "created_at": "2026-12-16 05:40:38"
+    },
+    {
+      "id": 4056,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'The Station Inn' (https://www.stationinn.com/) & capturing screenshots...",
+      "created_at": "2026-12-16 05:40:17"
+    },
+    {
+      "id": 4055,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 1/12] Contacted 'EXIT/IN' via WhatsApp/Phone at (615) 274-9372",
+      "created_at": "2026-12-16 05:39:47"
+    },
+    {
+      "id": 4054,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (615) 274-9372 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-16 05:39:47"
+    },
+    {
+      "id": 4053,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'EXIT/IN' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/exit-in-480.html",
+      "created_at": "2026-12-16 05:39:47"
+    },
+    {
+      "id": 4052,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'EXIT/IN' -> Desktop: screenshots/lead_480_exit_in_desktop.png | Mobile: screenshots/lead_480_exit_in_mobile.png",
+      "created_at": "2026-12-16 05:39:46"
+    },
+    {
+      "id": 4051,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'EXIT/IN' (https://exitin.com/) & capturing screenshots...",
+      "created_at": "2026-12-16 05:39:38"
+    },
+    {
+      "id": 4050,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Ryman Auditorium' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/ryman-auditorium-479.html",
+      "created_at": "2026-12-16 05:39:04"
+    },
+    {
+      "id": 4049,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Ryman Auditorium' -> Desktop: screenshots/lead_479_ryman_auditorium_desktop.png | Mobile: screenshots/lead_479_ryman_auditorium_mobile.png",
+      "created_at": "2026-12-16 05:39:03"
+    },
+    {
+      "id": 4048,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Ryman Auditorium' (https://www.ryman.com/?utm_campaign=ryman&utm_medium=organicsearch&utm_source=googlemybusiness&utm_audience=tofu_googlemybusiness&utm_content=brandstory_google_my_business_website_link) & capturing screenshots...",
+      "created_at": "2026-12-16 05:38:56"
+    },
+    {
+      "id": 4047,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Music & Entertainment Venues' in 'Nashville, TN, USA': Saved 12 new unique leads to database.",
+      "created_at": "2026-12-16 05:38:56"
+    },
+    {
+      "id": 4046,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 1 without IG).",
+      "created_at": "2026-12-16 05:38:56"
+    },
+    {
+      "id": 4045,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'The Truth' — no real client Instagram ID found.",
+      "created_at": "2026-12-16 05:38:56"
+    },
+    {
+      "id": 4044,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 30 new real businesses.",
+      "created_at": "2026-12-16 05:38:55"
+    },
+    {
+      "id": 4043,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #30: The Electric Jane | Restaurant | Phone: (615) 964-7175 | Address: 1301 Division St, Nashville, TN 37203 | Rating: 4.2 (272 reviews) | Website: https://theelectricjane.com/",
+      "created_at": "2026-12-16 05:38:55"
+    },
+    {
+      "id": 4042,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #29: The 5 Spot | Live music venue | Phone: (615) 650-9333 | Address: 1006 Forest Ave, Nashville, TN 37206 | Rating: 4.4 (794 reviews) | Website: http://www.the5spotnashville.com/",
+      "created_at": "2026-12-16 05:38:45"
+    },
+    {
+      "id": 4041,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #28: Musicians Hall of Fame and Museum | Museum | Phone: (615) 244-3263 | Address: 401 Gay St, Nashville, TN 37219 | Rating: 4.7 (2590 reviews) | Website: https://www.musicianshalloffame.com/",
+      "created_at": "2026-12-16 05:38:37"
+    },
+    {
+      "id": 4040,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #27: Whiskey River Saloon | Live music bar | Phone: (629) 250-3396 | Address: 111 Broadway, Nashville, TN 37201 | Rating: 4.4 (1087 reviews) | Website: https://www.whiskeyriversaloon.com/",
+      "created_at": "2026-12-16 05:38:28"
+    },
+    {
+      "id": 4039,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #26: The Bluebird Cafe | Live music venue | Phone: (615) 383-1461 | Address: 4104 Hillsboro Pike, Nashville, TN 37215 | Rating: 4.6 (2798 reviews) | Website: http://www.bluebirdcafe.com/",
+      "created_at": "2026-12-16 05:38:20"
+    },
+    {
+      "id": 4038,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #25: Live Oak | Bar | Phone: (615) 866-9716 | Address: 1522 Demonbreun St, Nashville, TN 37203 | Rating: 4.5 (851 reviews) | Website: https://liveoaknashville.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing",
+      "created_at": "2026-12-16 05:38:10"
+    },
+    {
+      "id": 4037,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: The Local Nashville | Live music bar | Phone: (615) 320-4339 | Address: 110 28th Ave N, Nashville, TN 37203 | Rating: 4.7 (1682 reviews) | Website: https://www.localnash.com/",
+      "created_at": "2026-12-16 05:38:02"
+    },
+    {
+      "id": 4036,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Grand Ole Opry | Live music venue | Phone: N/A | Address: 600 Opry Mills Dr, Nashville, TN 37214 | Rating: 4.8 (33751 reviews) | Website: https://www.opry.com/?utm_campaign=opry&utm_medium=organicsearch&utm_source=googlemybusiness&utm_audience=tofu_googlemybusiness&utm_content=brandstory_google_my_business_website_link",
+      "created_at": "2026-12-16 05:37:49"
+    },
+    {
+      "id": 4035,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Analog at Hutton Hotel | Live music venue | Phone: (615) 340-9333 | Address: 1808 West End Ave 2nd Floor, Nashville, TN 37203 | Rating: 4.7 (343 reviews) | Website: https://www.analognashville.com/?utm_source=local-listings&utm_medium=organic&utm_campaign=local-listings",
+      "created_at": "2026-12-16 05:37:43"
+    },
+    {
+      "id": 4034,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: The Pinnacle | Live music venue | Phone: N/A | Address: 910 Exchange Lane, Nashville, TN 37203 | Rating: 4.6 (844 reviews) | Website: https://thepinnaclenashville.com/",
+      "created_at": "2026-12-16 05:37:35"
+    },
+    {
+      "id": 4033,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: Music City Center | Convention center | Phone: (615) 401-1400 | Address: 201 Rep. John Lewis Way S, Nashville, TN 37203 | Rating: 4.7 (5896 reviews) | Website: http://www.nashvillemusiccitycenter.com/",
+      "created_at": "2026-12-16 05:37:30"
+    },
+    {
+      "id": 4032,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Ascend Federal Credit Union Amphitheater | Amphitheater | Phone: N/A | Address: 310 1st Ave S, Nashville, TN 37201 | Rating: 4.6 (4965 reviews) | Website: https://www.ascendamphitheater.com/?utm_source=GMBlisting&utm_medium=organic",
+      "created_at": "2026-12-16 05:37:22"
+    },
+    {
+      "id": 4031,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: The End | Bar | Phone: (615) 321-4457 | Address: 2219 Elliston Pl, Nashville, TN 37203 | Rating: 4.4 (594 reviews) | Website: http://endnashville.com/",
+      "created_at": "2026-12-16 05:37:13"
+    },
+    {
+      "id": 4030,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Legends Corner | Live music bar | Phone: N/A | Address: 428 Broadway, Nashville, TN 37203 | Rating: 4.6 (2173 reviews) | Website: https://www.legendscorner.com/",
+      "created_at": "2026-12-16 05:37:00"
+    },
+    {
+      "id": 4029,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: The Cowan | Event venue | Phone: (615) 777-3007 | Address: 500 Cowan St, Nashville, TN 37207 | Rating: 4.6 (520 reviews) | Website: https://topgolf.com/us/nashville/",
+      "created_at": "2026-12-16 05:36:34"
+    },
+    {
+      "id": 4028,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Nashville Symphony Schermerhorn Symphony Center | Concert hall | Phone: (615) 687-6400 | Address: 1 Symphony Pl, Nashville, TN 37201 | Rating: 4.9 (3668 reviews) | Website: http://www.nashvillesymphony.org/",
+      "created_at": "2026-12-16 05:36:26"
+    },
+    {
+      "id": 4027,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Honky Tonk Highway | Tourist attraction | Phone: (800) 657-6910 | Address: 501 Broadway, Nashville, TN 37203 | Rating: 4.6 (7840 reviews) | Website: https://www.visitmusiccity.com/visitors/honkytonkhighway",
+      "created_at": "2026-12-16 05:36:17"
+    },
+    {
+      "id": 4026,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: CMA Theater | Live music venue | Phone: (615) 760-6556 | Address: 224 Rep. John Lewis Way S, Nashville, TN 37203 | Rating: 4.9 (189 reviews) | Website: https://cmatheater.com/",
+      "created_at": "2026-12-16 05:36:10"
+    },
+    {
+      "id": 4025,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Robert's Western World | Live music bar | Phone: (615) 244-9552 | Address: 416 Broadway # B, Nashville, TN 37203 | Rating: 4.7 (5913 reviews) | Website: https://robertswesternworld.com/",
+      "created_at": "2026-12-16 05:36:01"
+    },
+    {
+      "id": 4024,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: The Basement | Live music venue | Phone: (615) 645-9174 | Address: 1604 8th Ave S Ste 330, Nashville, TN 37203 | Rating: 4.6 (584 reviews) | Website: http://www.thebasementnashville.com/",
+      "created_at": "2026-12-16 05:35:53"
+    },
+    {
+      "id": 4023,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: The Basement East | Live music venue | Phone: (615) 645-9174 | Address: 917 Woodland St, Nashville, TN 37206 | Rating: 4.7 (1698 reviews) | Website: http://www.thebasementnashville.com/",
+      "created_at": "2026-12-16 05:35:43"
+    },
+    {
+      "id": 4022,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: The Stage on Broadway | Live music bar | Phone: (615) 726-0504 | Address: 412 Broadway, Nashville, TN 37203 | Rating: 4.5 (3106 reviews) | Website: https://www.thestageonbroadway.com/",
+      "created_at": "2026-12-16 05:35:30"
+    },
+    {
+      "id": 4021,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: The Blue Room | Live music venue | Phone: (615) 891-4393 | Address: 623 7th Ave S, Nashville, TN 37203 | Rating: 4.7 (163 reviews) | Website: https://theblueroombar.com/",
+      "created_at": "2026-12-16 05:35:18"
+    },
+    {
+      "id": 4020,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Listening Room Cafe - Nashville | Event venue | Phone: (615) 259-3600 | Address: 618 4th Ave S, Nashville, TN 37210 | Rating: 4.7 (3622 reviews) | Website: http://www.listeningroomcafe.com/nashville",
+      "created_at": "2026-12-16 05:35:10"
+    },
+    {
+      "id": 4019,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Cannery Hall | Live music venue | Phone: (615) 919-9960 | Address: 1 Cannery Row, Nashville, TN 37203 | Rating: 4.6 (1231 reviews) | Website: https://www.canneryhall.com/",
+      "created_at": "2026-12-16 05:34:53"
+    },
+    {
+      "id": 4018,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Marathon Music Works | Event venue | Phone: (615) 891-1781 | Address: 1402 Clinton St, Nashville, TN 37203 | Rating: 4.7 (2885 reviews) | Website: http://marathonmusicworks.com/",
+      "created_at": "2026-12-16 05:34:46"
+    },
+    {
+      "id": 4017,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: The Truth | Live music venue | Phone: (615) 933-5600 | Address: 440 Chestnut St, Nashville, TN 37203 | Rating: 4.3 (350 reviews) | Website: https://www.thetruthnashville.com/",
+      "created_at": "2026-12-16 05:34:39"
+    },
+    {
+      "id": 4016,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: The Station Inn | Live music venue | Phone: (615) 255-3307 | Address: 402 12th Ave S, Nashville, TN 37203 | Rating: 4.8 (1397 reviews) | Website: https://www.stationinn.com/",
+      "created_at": "2026-12-16 05:34:33"
+    },
+    {
+      "id": 4015,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: EXIT/IN | Live music venue | Phone: (615) 274-9372 | Address: 2208 Elliston Pl, Nashville, TN 37203 | Rating: 4.6 (1453 reviews) | Website: https://exitin.com/",
+      "created_at": "2026-12-16 05:34:14"
+    },
+    {
+      "id": 4014,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Ryman Auditorium | Live music venue | Phone: N/A | Address: 116 Rep. John Lewis Way N, Nashville, TN 37219 | Rating: 4.8 (21626 reviews) | Website: https://www.ryman.com/?utm_campaign=ryman&utm_medium=organicsearch&utm_source=googlemybusiness&utm_audience=tofu_googlemybusiness&utm_content=brandstory_google_my_business_website_link",
+      "created_at": "2026-12-16 05:34:05"
+    },
+    {
+      "id": 4013,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 81 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-16 05:34:00"
+    },
+    {
+      "id": 4012,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Music & Entertainment Venues in Nashville, TN, USA' (target 30 new leads)",
+      "created_at": "2026-12-16 05:32:44"
+    },
+    {
+      "id": 4011,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #38: 'Music & Entertainment Venues' in 'Nashville, TN, USA' (Batch Goal: 12 leads).",
+      "created_at": "2026-12-16 05:32:44"
+    },
+    {
+      "id": 4010,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@alorestaurant.com: Connection unexpectedly closed",
+      "created_at": "2026-12-16 05:32:44"
+    },
+    {
+      "id": 4009,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@kosttoronto.com: Connection unexpectedly closed",
+      "created_at": "2026-12-16 05:32:44"
+    },
+    {
+      "id": 4008,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@byblosdowntown.com: Connection unexpectedly closed",
+      "created_at": "2026-12-16 05:32:43"
+    },
+    {
+      "id": 4007,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-16 05:32:43"
+    },
+    {
+      "id": 4006,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
+      "created_at": "2026-12-16 05:32:42"
+    },
+    {
+      "id": 4005,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-15 23:37:47"
+    },
+    {
       "id": 4004,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
       "message": "🏁 AutoPilot Cycle completed for 'Boutique Hotels & Inns' in 'Glasgow, Scotland, UK'. Dispatched 0 outreach messages. Daily emails: 0/60.",
       "created_at": "2026-12-15 09:42:29"
-    },
-    {
-      "id": 4003,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-15 09:42:29"
-    },
-    {
-      "id": 4002,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@carltongeorge.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:42:28"
-    },
-    {
-      "id": 4001,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Carlton George Hotel' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/carlton-george-hotel-478.html",
-      "created_at": "2026-12-15 09:42:27"
-    },
-    {
-      "id": 4000,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Carlton George Hotel' -> Desktop: screenshots/lead_478_carlton_george_hotel_desktop.png | Mobile: screenshots/lead_478_carlton_george_hotel_mobile.png",
-      "created_at": "2026-12-15 09:42:23"
-    },
-    {
-      "id": 3999,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Carlton George Hotel' (https://www.carltongeorge.co.uk/?utm_source=local_search&utm_medium=google_my_business&utm_campaign=GMB) & capturing screenshots...",
-      "created_at": "2026-12-15 09:42:14"
-    },
-    {
-      "id": 3998,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for newcastle@malmaison.com: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:41:57"
-    },
-    {
-      "id": 3997,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Malmaison Glasgow' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/malmaison-glasgow-477.html",
-      "created_at": "2026-12-15 09:41:57"
-    },
-    {
-      "id": 3996,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Malmaison Glasgow' -> Desktop: screenshots/lead_477_malmaison_glasgow_desktop.png | Mobile: screenshots/lead_477_malmaison_glasgow_mobile.png",
-      "created_at": "2026-12-15 09:41:55"
-    },
-    {
-      "id": 3995,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Malmaison Glasgow' (https://www.malmaison.com/locations/glasgow/?utm_source=google&utm_medium=organic&utm_campaign=glasgow-gmb) & capturing screenshots...",
-      "created_at": "2026-12-15 09:41:47"
-    },
-    {
-      "id": 3994,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@argyllhotelglasgow.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:41:14"
-    },
-    {
-      "id": 3993,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Argyll Hotel' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-argyll-hotel-476.html",
-      "created_at": "2026-12-15 09:41:13"
-    },
-    {
-      "id": 3992,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Argyll Hotel' -> Desktop: screenshots/lead_476_the_argyll_hotel_desktop.png | Mobile: screenshots/lead_476_the_argyll_hotel_mobile.png",
-      "created_at": "2026-12-15 09:41:09"
-    },
-    {
-      "id": 3991,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Argyll Hotel' (http://www.argyllhotelglasgow.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-15 09:41:01"
-    },
-    {
-      "id": 3990,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for reservations@gla.dakotahotels.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:40:29"
-    },
-    {
-      "id": 3989,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Dakota Hotel Glasgow' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/dakota-hotel-glasgow-475.html",
-      "created_at": "2026-12-15 09:40:29"
-    },
-    {
-      "id": 3988,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Dakota Hotel Glasgow' -> Desktop: screenshots/lead_475_dakota_hotel_glasgow_desktop.png | Mobile: screenshots/lead_475_dakota_hotel_glasgow_mobile.png",
-      "created_at": "2026-12-15 09:40:27"
-    },
-    {
-      "id": 3987,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Dakota Hotel Glasgow' (https://dakotahotels.co.uk/glasgow/) & capturing screenshots...",
-      "created_at": "2026-12-15 09:40:17"
-    },
-    {
-      "id": 3986,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for trafalgar@thezhotels.com: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:39:52"
-    },
-    {
-      "id": 3985,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Z Hotel Glasgow' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/the-z-hotel-glasgow-474.html",
-      "created_at": "2026-12-15 09:39:52"
-    },
-    {
-      "id": 3984,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Z Hotel Glasgow' -> Desktop: screenshots/lead_474_the_z_hotel_glasgow_desktop.png | Mobile: screenshots/lead_474_the_z_hotel_glasgow_mobile.png",
-      "created_at": "2026-12-15 09:39:50"
-    },
-    {
-      "id": 3983,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Z Hotel Glasgow' (https://www.thezhotels.com/hotels/glasgow) & capturing screenshots...",
-      "created_at": "2026-12-15 09:39:41"
-    },
-    {
-      "id": 3982,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for partnerships@arthousehotelglasgow.com: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:39:06"
-    },
-    {
-      "id": 3981,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Arthouse Glasgow' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/arthouse-glasgow-473.html",
-      "created_at": "2026-12-15 09:39:05"
-    },
-    {
-      "id": 3980,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Arthouse Glasgow' -> Desktop: screenshots/lead_473_arthouse_glasgow_desktop.png | Mobile: screenshots/lead_473_arthouse_glasgow_mobile.png",
-      "created_at": "2026-12-15 09:39:05"
-    },
-    {
-      "id": 3979,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Arthouse Glasgow' (https://arthousehotelglasgow.com/) & capturing screenshots...",
-      "created_at": "2026-12-15 09:38:59"
-    },
-    {
-      "id": 3978,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for frasers@thissrl.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:38:25"
-    },
-    {
-      "id": 3977,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'One Devonshire Gardens by Hotel du Vin' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/one-devonshire-gardens-by-hotel-du-vin-472.html",
-      "created_at": "2026-12-15 09:38:25"
-    },
-    {
-      "id": 3976,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'One Devonshire Gardens by Hotel du Vin' -> Desktop: screenshots/lead_472_one_devonshire_gardens_by_hotel_du_vin_desktop.png | Mobile: screenshots/lead_472_one_devonshire_gardens_by_hotel_du_vin_mobile.png",
-      "created_at": "2026-12-15 09:38:24"
-    },
-    {
-      "id": 3975,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'One Devonshire Gardens by Hotel du Vin' (https://www.hotelduvin.com/locations/glasgow/) & capturing screenshots...",
-      "created_at": "2026-12-15 09:38:14"
-    },
-    {
-      "id": 3974,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for enquiries@nativeplaces.com: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:37:55"
-    },
-    {
-      "id": 3973,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Native Glasgow' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/native-glasgow-471.html",
-      "created_at": "2026-12-15 09:37:55"
-    },
-    {
-      "id": 3972,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Native Glasgow' -> Desktop: screenshots/lead_471_native_glasgow_desktop.png | Mobile: screenshots/lead_471_native_glasgow_mobile.png",
-      "created_at": "2026-12-15 09:37:54"
-    },
-    {
-      "id": 3971,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Native Glasgow' (https://numastays.com/locations/united-kingdom/glasgow/glasgow-city-centre/glasgow?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=glasgow) & capturing screenshots...",
-      "created_at": "2026-12-15 09:37:49"
-    },
-    {
-      "id": 3970,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for hello@houseofgodshotel.com: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:37:23"
-    },
-    {
-      "id": 3969,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'House of Gods - Glasgow' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/house-of-gods-glasgow-470.html",
-      "created_at": "2026-12-15 09:37:23"
-    },
-    {
-      "id": 3968,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'House of Gods - Glasgow' -> Desktop: screenshots/lead_470_house_of_gods_glasgow_desktop.png | Mobile: screenshots/lead_470_house_of_gods_glasgow_mobile.png",
-      "created_at": "2026-12-15 09:37:22"
-    },
-    {
-      "id": 3967,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'House of Gods - Glasgow' (https://www.houseofgodshotel.com/) & capturing screenshots...",
-      "created_at": "2026-12-15 09:37:15"
-    },
-    {
-      "id": 3966,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@boutique50.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:36:59"
-    },
-    {
-      "id": 3965,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Boutique 50' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/boutique-50-469.html",
-      "created_at": "2026-12-15 09:36:59"
-    },
-    {
-      "id": 3964,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Boutique 50' -> Desktop: screenshots/lead_469_boutique_50_desktop.png | Mobile: screenshots/lead_469_boutique_50_mobile.png",
-      "created_at": "2026-12-15 09:36:57"
-    },
-    {
-      "id": 3963,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Boutique 50' (http://boutique50.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-15 09:36:50"
-    },
-    {
-      "id": 3962,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for customerservice@sherbrookecastlehotel.com: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:36:18"
-    },
-    {
-      "id": 3961,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Sherbrooke Castle Hotel Glasgow' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/sherbrooke-castle-hotel-glasgow-468.html",
-      "created_at": "2026-12-15 09:36:18"
-    },
-    {
-      "id": 3960,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Sherbrooke Castle Hotel Glasgow' -> Desktop: screenshots/lead_468_sherbrooke_castle_hotel_glasgow_desktop.png | Mobile: screenshots/lead_468_sherbrooke_castle_hotel_glasgow_mobile.png",
-      "created_at": "2026-12-15 09:36:15"
-    },
-    {
-      "id": 3959,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Sherbrooke Castle Hotel Glasgow' (https://sherbrookecastlehotel.com/) & capturing screenshots...",
-      "created_at": "2026-12-15 09:36:06"
-    },
-    {
-      "id": 3958,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@alamoguesthouse.com: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:35:39"
-    },
-    {
-      "id": 3957,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Alamo Guest House' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/alamo-guest-house-467.html",
-      "created_at": "2026-12-15 09:35:39"
-    },
-    {
-      "id": 3956,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Alamo Guest House' -> Desktop: screenshots/lead_467_alamo_guest_house_desktop.png | Mobile: screenshots/lead_467_alamo_guest_house_mobile.png",
-      "created_at": "2026-12-15 09:35:37"
-    },
-    {
-      "id": 3955,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Alamo Guest House' (http://www.alamoguesthouse.com/) & capturing screenshots...",
-      "created_at": "2026-12-15 09:35:30"
-    },
-    {
-      "id": 3954,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Boutique Hotels & Inns' in 'Glasgow, Scotland, UK': Saved 12 new unique leads to database.",
-      "created_at": "2026-12-15 09:35:30"
-    },
-    {
-      "id": 3953,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 11 without IG).",
-      "created_at": "2026-12-15 09:35:30"
-    },
-    {
-      "id": 3952,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Kimpton Blythswood Square Hotel & Spa' — no real client Instagram ID found.",
-      "created_at": "2026-12-15 09:35:30"
-    },
-    {
-      "id": 3951,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'The Social Hub Glasgow' — no real client Instagram ID found.",
-      "created_at": "2026-12-15 09:35:29"
-    },
-    {
-      "id": 3950,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'The Belhaven Hotel' — no real client Instagram ID found.",
-      "created_at": "2026-12-15 09:35:27"
-    },
-    {
-      "id": 3949,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'The Address Glasgow' — no real client Instagram ID found.",
-      "created_at": "2026-12-15 09:35:25"
-    },
-    {
-      "id": 3948,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Kelvingrove Hotel - Book Direct for Best Rates. We're cheaper than online travel agents.' — no real client Instagram ID found.",
-      "created_at": "2026-12-15 09:35:24"
-    },
-    {
-      "id": 3947,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Hotel Indigo Glasgow by IHG' — no real client Instagram ID found.",
-      "created_at": "2026-12-15 09:35:22"
-    },
-    {
-      "id": 3946,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'voco Grand Central Glasgow by IHG' — no real client Instagram ID found.",
-      "created_at": "2026-12-15 09:35:22"
-    },
-    {
-      "id": 3945,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Number 10 Hotel' — no real client Instagram ID found.",
-      "created_at": "2026-12-15 09:35:21"
-    },
-    {
-      "id": 3944,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'AC Hotel Glasgow' — no real client Instagram ID found.",
-      "created_at": "2026-12-15 09:35:20"
-    },
-    {
-      "id": 3943,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Premier Inn Glasgow City Centre South hotel' — no real client Instagram ID found.",
-      "created_at": "2026-12-15 09:35:14"
-    },
-    {
-      "id": 3942,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Holiday Inn Glasgow Airport by IHG' — no real client Instagram ID found.",
-      "created_at": "2026-12-15 09:33:36"
-    },
-    {
-      "id": 3941,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 30 new real businesses.",
-      "created_at": "2026-12-15 09:33:35"
-    },
-    {
-      "id": 3940,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #30: Revolver Glasgow | Boutique Hotels & Inns | Phone: +44 141 260 5001 | Address: 62 Virginia St, Glasgow G1 1TX, United Kingdom | Rating: 4.0 (918 reviews) | Website: http://revolverhotel.co.uk/",
-      "created_at": "2026-12-15 09:33:35"
-    },
-    {
-      "id": 3939,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #29: Roam Glasgow, City Centre Hostel & Private Rooms | Boutique Hotels & Inns | Phone: +44 141 227 2772 | Address: 25-27 Elmbank St, Glasgow G2 4PB, United Kingdom | Rating: 4.0 (1773 reviews) | Website: https://roamglasgow.com/",
-      "created_at": "2026-12-15 09:33:25"
-    },
-    {
-      "id": 3938,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #28: Ambassador Hotel | Boutique Hotels & Inns | Phone: +44 141 946 1018 | Address: 7 Kelvin Dr, Glasgow G20 8QG, United Kingdom | Rating: 4.5 (827 reviews) | Website: https://www.ambassador-hotel.net/",
-      "created_at": "2026-12-15 09:33:08"
-    },
-    {
-      "id": 3937,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #27: Nelson Mandela Place Apartments | Boutique Hotels & Inns | Phone: +44 7484 069888 | Address: 23 Nelson Mandela Pl, Glasgow G2 1QY, United Kingdom | Rating: 4.6 (159 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-15 09:33:00"
-    },
-    {
-      "id": 3936,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Nelson Mandela Place Apartments' -> Google Maps listing screenshot saved: screenshots/nelson_mandela_place_apartments_35c895_maps.png",
-      "created_at": "2026-12-15 09:33:00"
-    },
-    {
-      "id": 3935,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #26: Glasgow Grosvenor Hotel | Boutique Hotels & Inns | Phone: +44 141 339 8811 | Address: 1-9 Grosvenor Terrace, Glasgow G12 0TB, United Kingdom | Rating: 4.1 (1339 reviews) | Website: http://www.gghotel.co.uk/",
-      "created_at": "2026-12-15 09:32:54"
-    },
-    {
-      "id": 3934,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #25: The Wellington Glasgow by Adina | Boutique Hotels & Inns | Phone: +44 141 536 0072 | Address: 134-136 Wellington St, Glasgow G2 2XW, United Kingdom | Rating: 4.5 (95 reviews) | Website: https://thewellingtonglasgow.com/?utm_source=googleplaces&utm_medium=organic&utm_campaign=hotellink&utm_content=wellington-glasgow",
-      "created_at": "2026-12-15 09:32:46"
-    },
-    {
-      "id": 3933,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Clayton Hotel Glasgow | Boutique Hotels & Inns | Phone: +44 141 340 9620 | Address: 298 Clyde St, Glasgow G1 4NP, United Kingdom | Rating: 4.5 (1468 reviews) | Website: https://ad.doubleclick.net/ddm/trackclk/N1074062.3844254CLAYTONHOTELS-OR/B24186235.315709907;dc_trk_aid=508551304;dc_trk_cid=159017067;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1",
-      "created_at": "2026-12-15 09:32:32"
-    },
-    {
-      "id": 3932,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Carlton George Hotel | Boutique Hotels & Inns | Phone: +44 141 353 6373 | Address: 44 W George St, Glasgow G2 1DH, United Kingdom | Rating: 4.4 (1076 reviews) | Website: https://www.carltongeorge.co.uk/?utm_source=local_search&utm_medium=google_my_business&utm_campaign=GMB",
-      "created_at": "2026-12-15 09:32:23"
-    },
-    {
-      "id": 3931,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Kimpton Blythswood Square Hotel & Spa | Boutique Hotels & Inns | Phone: +44 141 248 8888 | Address: 11 Blythswood Square, Glasgow G2 4AD, United Kingdom | Rating: 4.5 (1709 reviews) | Website: http://www.ihg.com/kimptonhotels/hotels/us/en/blythswood-square-hotel-glasgow-uk/glapg/hoteldetail",
-      "created_at": "2026-12-15 09:32:14"
-    },
-    {
-      "id": 3930,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: The Social Hub Glasgow | Boutique Hotels & Inns | Phone: +44 141 536 0788 | Address: 15 Candleriggs, Glasgow G1 1TQ, United Kingdom | Rating: 4.4 (893 reviews) | Website: https://www.thesocialhub.co/glasgow/?utm_source=googlemybusiness&utm_medium=organic&y_source=1_MTAyNjI4ODYyOS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
-      "created_at": "2026-12-15 09:32:08"
-    },
-    {
-      "id": 3929,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: The Belhaven Hotel | Boutique Hotels & Inns | Phone: +44 141 339 3222 | Address: 15 Belhaven Terrace, Glasgow G12 0TG, United Kingdom | Rating: 4.1 (195 reviews) | Website: https://www.belhavenhotel.com/",
-      "created_at": "2026-12-15 09:32:00"
-    },
-    {
-      "id": 3928,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: The Address Glasgow | Boutique Hotels & Inns | Phone: +44 141 260 6470 | Address: 39-45 Renfield St, Glasgow G2 1JS, United Kingdom | Rating: 4.2 (253 reviews) | Website: http://www.theaddressglasgow.com/",
-      "created_at": "2026-12-15 09:31:52"
-    },
-    {
-      "id": 3927,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: Malmaison Glasgow | Boutique Hotels & Inns | Phone: +44 141 572 1000 | Address: 278 W George St, Glasgow G2 4LL, United Kingdom | Rating: 4.3 (1198 reviews) | Website: https://www.malmaison.com/locations/glasgow/?utm_source=google&utm_medium=organic&utm_campaign=glasgow-gmb",
-      "created_at": "2026-12-15 09:31:44"
-    },
-    {
-      "id": 3926,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: The Argyll Hotel | Boutique Hotels & Inns | Phone: +44 141 337 3313 | Address: 973 Sauchiehall St, Finnieston, Glasgow G3 7TQ, United Kingdom | Rating: 4.0 (990 reviews) | Website: http://www.argyllhotelglasgow.co.uk/",
-      "created_at": "2026-12-15 09:31:36"
-    },
-    {
-      "id": 3925,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Kelvingrove Hotel - Book Direct for Best Rates. We're cheaper than online travel agents. | Boutique Hotels & Inns | Phone: +44 141 339 5011 | Address: 944 Sauchiehall St, Kelvingrove St, Finnieston, Glasgow G3 7TH, United Kingdom | Rating: 4.6 (963 reviews) | Website: https://kelvingrove-hotel.co.uk/",
-      "created_at": "2026-12-15 09:31:26"
-    },
-    {
-      "id": 3924,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Dakota Hotel Glasgow | Boutique Hotels & Inns | Phone: +44 141 404 3680 | Address: 179 W Regent St, Glasgow G2 4DP, United Kingdom | Rating: 4.7 (1676 reviews) | Website: https://dakotahotels.co.uk/glasgow/",
-      "created_at": "2026-12-15 09:31:19"
-    },
-    {
-      "id": 3923,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Hotel Indigo Glasgow by IHG | Boutique Hotels & Inns | Phone: +44 141 230 3414 | Address: 75 Waterloo St, Glasgow G2 7DA, United Kingdom | Rating: 4.4 (1284 reviews) | Website: https://www.ihg.com/hotelindigo/hotels/gb/en/glasgow/glwin/hoteldetail?cm_mmc=GoogleMaps-_-IN-_-GB-_-GLWIN",
-      "created_at": "2026-12-15 09:31:12"
-    },
-    {
-      "id": 3922,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: The Z Hotel Glasgow | Boutique Hotels & Inns | Phone: +44 141 212 4550 | Address: 36 North Frederick Street, Glasgow G1 2BS, United Kingdom | Rating: 4.4 (1781 reviews) | Website: https://www.thezhotels.com/hotels/glasgow",
-      "created_at": "2026-12-15 09:31:06"
-    },
-    {
-      "id": 3921,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: voco Grand Central Glasgow by IHG | Boutique Hotels & Inns | Phone: +44 141 221 3388 | Address: 99 Gordon St, Glasgow G1 3SF, United Kingdom | Rating: 4.4 (2962 reviews) | Website: https://www.ihg.com/voco/hotels/gb/en/glasgow/glags/hoteldetail?cm_mmc=GoogleMaps-_-VX-_-GB-_-GLAGS",
-      "created_at": "2026-12-15 09:30:58"
-    },
-    {
-      "id": 3920,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Arthouse Glasgow | Boutique Hotels & Inns | Phone: +44 141 442 0988 | Address: 129 Bath St, Glasgow G2 2SZ, United Kingdom | Rating: 4.7 (62 reviews) | Website: https://arthousehotelglasgow.com/",
-      "created_at": "2026-12-15 09:30:51"
-    },
-    {
-      "id": 3919,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Number 10 Hotel | Boutique Hotels & Inns | Phone: +44 141 424 0160 | Address: 10, 16 Queen's Dr, Govanhill, Glasgow G42 8BS, United Kingdom | Rating: 4.3 (833 reviews) | Website: https://www.10hotel.co.uk/",
-      "created_at": "2026-12-15 09:30:45"
-    },
-    {
-      "id": 3918,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: One Devonshire Gardens by Hotel du Vin | Boutique Hotels & Inns | Phone: +44 141 378 0385 | Address: 1 Devonshire Gardens, Glasgow G12 0UX, United Kingdom | Rating: 4.6 (1109 reviews) | Website: https://www.hotelduvin.com/locations/glasgow/",
-      "created_at": "2026-12-15 09:30:38"
-    },
-    {
-      "id": 3917,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Native Glasgow | Boutique Hotels & Inns | Phone: +44 20 7221 2028 | Address: 14 St Vincent Pl, Glasgow G1 2EU, United Kingdom | Rating: 4.7 (577 reviews) | Website: https://numastays.com/locations/united-kingdom/glasgow/glasgow-city-centre/glasgow?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=glasgow",
-      "created_at": "2026-12-15 09:30:30"
-    },
-    {
-      "id": 3916,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: AC Hotel Glasgow | Boutique Hotels & Inns | Phone: +44 141 726 0340 | Address: 260 George St, Glasgow G1 1QX, United Kingdom | Rating: 4.4 (582 reviews) | Website: https://www.marriott.com/en-us/hotels/glaar-ac-hotel-glasgow/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
-      "created_at": "2026-12-15 09:30:24"
-    },
-    {
-      "id": 3915,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: House of Gods - Glasgow | Boutique Hotels & Inns | Phone: +44 131 230 0445 | Address: 65 Glassford St, Glasgow G1 1UP, United Kingdom | Rating: 4.1 (346 reviews) | Website: https://www.houseofgodshotel.com/",
-      "created_at": "2026-12-15 09:30:12"
-    },
-    {
-      "id": 3914,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Boutique 50 | Boutique Hotels & Inns | Phone: +44 141 338 6666 | Address: 50 Bentinck St, Glasgow G3 7TT, United Kingdom | Rating: 4.3 (133 reviews) | Website: http://boutique50.co.uk/",
-      "created_at": "2026-12-15 09:30:06"
-    },
-    {
-      "id": 3913,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Sherbrooke Castle Hotel Glasgow | Boutique Hotels & Inns | Phone: +44 141 427 4227 | Address: 11 Sherbrooke Ave, Bellahouston, Glasgow G41 4PG, United Kingdom | Rating: 4.6 (1116 reviews) | Website: https://sherbrookecastlehotel.com/",
-      "created_at": "2026-12-15 09:29:56"
-    },
-    {
-      "id": 3912,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Alamo Guest House | Boutique Hotels & Inns | Phone: +44 141 339 2395 | Address: 46 Gray St, Kelvingrove, Glasgow G3 7SE, United Kingdom | Rating: 4.8 (212 reviews) | Website: http://www.alamoguesthouse.com/",
-      "created_at": "2026-12-15 09:29:46"
-    },
-    {
-      "id": 3911,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Premier Inn Glasgow City Centre South hotel | Boutique Hotels & Inns | Phone: +44 333 777 7295 | Address: 80 Ballater St, Gorbals, Glasgow G5 0TW, United Kingdom | Rating: 4.1 (1415 reviews) | Website: https://www.premierinn.com/gb/en/hotels/scotland/strathclyde/glasgow/glasgow-city-centre-south.html?cid=GLBC_GLABAL",
-      "created_at": "2026-12-15 09:29:38"
-    },
-    {
-      "id": 3910,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Holiday Inn Glasgow Airport by IHG | Boutique Hotels & Inns | Phone: +44 371 942 9031 | Address: Paisley, Glasgow PA3 2TE, United Kingdom | Rating: 3.9 (2241 reviews) | Website: https://www.ihg.com/holidayinn/hotels/gb/en/glasgow/glwre/hoteldetail?cm_mmc=GoogleMaps-_-HI-_-GB-_-GLWRE",
-      "created_at": "2026-12-15 09:27:54"
-    },
-    {
-      "id": 3909,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 92 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-15 09:27:47"
-    },
-    {
-      "id": 3908,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Boutique Hotels & Inns in Glasgow, Scotland, UK' (target 30 new leads)",
-      "created_at": "2026-12-15 09:26:11"
-    },
-    {
-      "id": 3907,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #37: 'Boutique Hotels & Inns' in 'Glasgow, Scotland, UK' (Batch Goal: 12 leads).",
-      "created_at": "2026-12-15 09:26:11"
-    },
-    {
-      "id": 3906,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@eihairextensions.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:26:11"
-    },
-    {
-      "id": 3905,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for hello@newscafesouthbeach.com: Connection unexpectedly closed",
-      "created_at": "2026-12-15 09:26:11"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 37,
-    "current_city": "Glasgow, Scotland, UK",
-    "current_category": "Boutique Hotels & Inns",
-    "total_cycles_completed": 37,
-    "last_run_at": "2026-12-15 09:42:29",
+    "rotation_index": 38,
+    "current_city": "Nashville, TN, USA",
+    "current_category": "Music & Entertainment Venues",
+    "total_cycles_completed": 38,
+    "last_run_at": "2026-12-16 05:46:29",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
