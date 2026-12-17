@@ -2,13 +2,13 @@
   "stats": {
     "date": "2026-12-17",
     "current_dow": 4,
-    "total_leads": 505,
-    "today_leads": 12,
-    "high_priority": 142,
+    "total_leads": 516,
+    "today_leads": 23,
+    "high_priority": 143,
     "hot_leads": 1,
     "emails_today": 0,
     "daily_email_limit": 60,
-    "whatsapps_today": 4,
+    "whatsapps_today": 7,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 8,
@@ -17,7 +17,7 @@
       "1": 65,
       "2": 93,
       "3": 87,
-      "4": 46,
+      "4": 57,
       "5": 57,
       "6": 82
     },
@@ -26,26 +26,26 @@
       "1": 78,
       "2": 82,
       "3": 109,
-      "4": 73,
+      "4": 87,
       "5": 87,
       "6": 126
     },
-    "lead_growth": "-47.1%",
-    "outreach_growth": "-33.0%",
+    "lead_growth": "-34.5%",
+    "outreach_growth": "-20.2%",
     "filter_counts": {
-      "all": 505,
-      "high_priority": 142,
+      "all": 516,
+      "high_priority": 143,
       "hot": 1,
       "email_sent": 241,
-      "wa_sent": 121,
-      "high_score": 245
+      "wa_sent": 124,
+      "high_score": 248
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Portland, OR, USA",
-      "category": "Artisan Bakeries & Roasters",
+      "location": "Charlotte, NC, USA",
+      "category": "Commercial Cleaning & Janitorial",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -280,6 +280,84 @@
           "Website is broken, offline, or failing to load ()",
           "Visitors clicking from Google Maps hit an error page",
           "Missing working online ordering or appointment booking system"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 515,
+      "business_name": "Jani-King | Commercial Cleaning & Janitorial Services in Charlotte",
+      "category": "Janitorial service",
+      "location": "Charlotte, NC, USA",
+      "phone": "+1 704-782-5464",
+      "email": "",
+      "website": "https://www.janiking.com/commercial-cleaning/charlotte/?utm_source=JK+Charlotte+Google+My+Business&utm_medium=referral+&utm_campaign=JK+Charlotte+Google+My+Business",
+      "place_url": "https://www.google.com/maps/place/Jani-King+%7C+Commercial+Cleaning+%26+Janitorial+Services+in+Charlotte/data=!4m7!3m6!1s0x88541b8e09fdaa63:0xec0f243178826642!8m2!3d35.3811114!4d-80.6930719!16s%2Fg%2F11fttw_xwk!19sChIJY6r9CY4bVIgRQmaCeDEkD-w",
+      "address": "7132 Weddington Rd, Concord, NC 28027, United States",
+      "rating": 4.2,
+      "reviews_count": 50,
+      "reviews_snippet": "I contacted Jani-King for janitorial services and someone came out last week to provide a quote. Unfortunately, I wasn't able to be there in person, but someone was present to meet with them. I was told I would receive either a phone call …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 1437, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Commercial Cleaning Services in Charlotte, NC | Janiking.com\"}, \"buying_signal\": \"💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)\", \"buying_signal_score\": 90, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/jani-king-commercial-cleaning-janitorial-serv-515.html\", \"instagram_url\": \"https://www.instagram.com/JaniKingClean/\", \"facebook_url\": \"https://www.facebook.com/JaniKingClean\", \"contact_form_url\": \"https://www.janiking.com/get-quote\", \"screenshot_url\": \"/screenshots/lead_515_jani_king_commercial_cleaning_janitorial_services_in_charlot_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_515_jani_king_commercial_cleaning_janitorial_services_in_charlot_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_515_jani_king_commercial_cleaning_janitorial_services_in_charlot_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.janiking.com/commercial-cleaning/charlotte/?utm_source=JK+Charlotte+Google+My+Business&utm_medium=referral+&utm_campaign=JK+Charlotte+Google+My+Business) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Jani-King | Commercial Cleaning & Janitorial Services in Charlotte",
+      "draft_email_body": "Hi Jani-King | Commercial Cleaning & Janitorial Services in Charlotte team (quick note for the owner),\n\nLoved seeing your 4.2★ reviews in Charlotte, NC, USA, so I checked out janiking.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for janitorial service.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Jani-King | Commercial Cleaning & Janitorial Services in Charlotte:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/jani-king-commercial-cleaning-janitorial-serv-515.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Jani-King | Commercial Cleaning & Janitorial Services in Charlotte team! Saw your 4.2★ reviews in Charlotte, NC, USA and noticed a quick mobile conversion gap on janiking.com. I put together a free modernized website preview for Jani-King | Commercial Cleaning & Janitorial Services in Charlotte — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/jani-king-commercial-cleaning-janitorial-serv-515.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 10:52:07",
+      "updated_at": "2026-12-17 10:53:05",
+      "screenshot_desktop": "/screenshots/lead_515_jani_king_commercial_cleaning_janitorial_services_in_charlot_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_515_jani_king_commercial_cleaning_janitorial_services_in_charlot_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/JaniKingClean/",
+      "facebook_url": "https://www.facebook.com/JaniKingClean",
+      "contact_form_url": "https://www.janiking.com/get-quote",
+      "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+      "buying_signal_score": 90,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/jani-king-commercial-cleaning-janitorial-serv-515.html",
+      "draft_dm_msg": "Hey Jani-King | Commercial Cleaning & Janitorial Services in Charlotte! Saw your 4.2★ reviews in Charlotte, NC, USA and whipped up a free modern mobile redesign preview for janiking.com: 👉 https://ebadali007.github.io/lead-hunter/demos/jani-king-commercial-cleaning-janitorial-serv-515.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 1437,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Commercial Cleaning Services in Charlotte, NC | Janiking.com"
+        },
+        "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+        "buying_signal_score": 90,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/jani-king-commercial-cleaning-janitorial-serv-515.html",
+        "instagram_url": "https://www.instagram.com/JaniKingClean/",
+        "facebook_url": "https://www.facebook.com/JaniKingClean",
+        "contact_form_url": "https://www.janiking.com/get-quote",
+        "screenshot_url": "/screenshots/lead_515_jani_king_commercial_cleaning_janitorial_services_in_charlot_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_515_jani_king_commercial_cleaning_janitorial_services_in_charlot_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_515_jani_king_commercial_cleaning_janitorial_services_in_charlot_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.janiking.com/commercial-cleaning/charlotte/?utm_source=JK+Charlotte+Google+My+Business&utm_medium=referral+&utm_campaign=JK+Charlotte+Google+My+Business) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -817,6 +895,88 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 518,
+      "business_name": "CA Clean",
+      "category": "Janitorial service",
+      "location": "Charlotte, NC, USA",
+      "phone": "+1 704-787-3829",
+      "email": "info@cacleangroup.com",
+      "website": "http://cacleangroup.com/",
+      "place_url": "https://www.google.com/maps/place/CA+Clean/data=!4m7!3m6!1s0x4d9ba23f5011a8bf:0x218e74ca0b3228a4!8m2!3d35.269906!4d-81.064451!16s%2Fg%2F11ssl8vm4b!19sChIJv6gRUD-im00RpCgyC8p0jiE",
+      "address": "",
+      "rating": 5.0,
+      "reviews_count": 40,
+      "reviews_snippet": "Exceptional commercial cleaning for my new build office. CA Clean completed a\npost construction cleaning for my space and has since provided an excellent janitorial team to maintain it daily for me! Communication and consistency are hard to",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 38,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 38, \"load_time_ms\": 3943, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (3943 ms) causing 40%+ mobile visitors to bounce\", \"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Cleaning services in Charlotte, North Carolina\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/ca-clean-518.html\", \"instagram_url\": \"https://www.instagram.com/cacleangroup/\", \"facebook_url\": \"https://www.facebook.com/profile.php\", \"contact_form_url\": \"https://cacleangroup.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_518_ca_clean_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_518_ca_clean_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_518_ca_clean_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://cacleangroup.com/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (3943 ms) causing 40%+ mobile visitors to bounce.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (3943 ms) causing 40%+ mobile visitors to bounce\", \"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for CA Clean",
+      "draft_email_body": "Hi CA Clean team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Charlotte, NC, USA, so I checked out cacleangroup.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for CA Clean:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/ca-clean-518.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi CA Clean team! Saw your 5.0★ reviews in Charlotte, NC, USA and noticed a quick mobile conversion gap on cacleangroup.com. I put together a free modernized website preview for CA Clean — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/ca-clean-518.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 10:52:07",
+      "updated_at": "2026-12-17 10:54:44",
+      "screenshot_desktop": "/screenshots/lead_518_ca_clean_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_518_ca_clean_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/cacleangroup/",
+      "facebook_url": "https://www.facebook.com/profile.php",
+      "contact_form_url": "https://cacleangroup.com/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ca-clean-518.html",
+      "draft_dm_msg": "Hey CA Clean! Saw your 5.0★ reviews in Charlotte, NC, USA and whipped up a free modern mobile redesign preview for cacleangroup.com: 👉 https://ebadali007.github.io/lead-hunter/demos/ca-clean-518.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 38,
+          "load_time_ms": 3943,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "Slow website response time (3943 ms) causing 40%+ mobile visitors to bounce",
+            "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Cleaning services in Charlotte, North Carolina"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ca-clean-518.html",
+        "instagram_url": "https://www.instagram.com/cacleangroup/",
+        "facebook_url": "https://www.facebook.com/profile.php",
+        "contact_form_url": "https://cacleangroup.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_518_ca_clean_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_518_ca_clean_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_518_ca_clean_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://cacleangroup.com/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (3943 ms) causing 40%+ mobile visitors to bounce.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "Slow website response time (3943 ms) causing 40%+ mobile visitors to bounce",
+          "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -11403,6 +11563,474 @@
       }
     },
     {
+      "id": 523,
+      "business_name": "JAN-PRO Cleaning & Disinfecting in Charlotte",
+      "category": "Janitorial service",
+      "location": "Charlotte, NC, USA",
+      "phone": "+1 704-553-8007",
+      "email": "",
+      "website": "https://jan-pro.com/charlotte/",
+      "place_url": "https://www.google.com/maps/place/JAN-PRO+Cleaning+%26+Disinfecting+in+Charlotte/data=!4m7!3m6!1s0x88569c597801a231:0x444dda5ff5f9649e!8m2!3d35.0888317!4d-80.8427523!16s%2Fg%2F1tfjg7dn!19sChIJMaIBeFmcVogRnmT59V_aTUQ",
+      "address": "7400 Carmel Executive Park Dr Ste 350, Charlotte, NC 28226, United States",
+      "rating": 4.5,
+      "reviews_count": 82,
+      "reviews_snippet": "We couldn't be happier with the cleaning services provided by Breana Yacoob and her team! They consistently go above and beyond to ensure our office is spotless, welcoming, and well-maintained. The crew cleans our office twice a week, and …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 225, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Commercial Cleaning Services Charlotte, NC | JAN-PRO Cleaning & Disinfecting\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/jan-pro-cleaning-disinfecting-in-charlotte-523.html\", \"instagram_url\": \"https://www.instagram.com/janprointernational/\", \"facebook_url\": \"https://www.facebook.com/JANPROCharlotteNC\", \"contact_form_url\": \"https://jan-pro.com/how-we-quote/\", \"screenshot_url\": \"/screenshots/lead_523_jan_pro_cleaning_disinfecting_in_charlotte_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_523_jan_pro_cleaning_disinfecting_in_charlotte_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_523_jan_pro_cleaning_disinfecting_in_charlotte_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://jan-pro.com/charlotte/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for JAN-PRO Cleaning & Disinfecting in Charlotte",
+      "draft_email_body": "Hi JAN-PRO Cleaning & Disinfecting in Charlotte team (quick note for the owner),\n\nLoved seeing your 4.5★ reviews in Charlotte, NC, USA, so I checked out jan-pro.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for janitorial service.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for JAN-PRO Cleaning & Disinfecting in Charlotte:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/jan-pro-cleaning-disinfecting-in-charlotte-523.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi JAN-PRO Cleaning & Disinfecting in Charlotte team! Saw your 4.5★ reviews in Charlotte, NC, USA and noticed a quick mobile conversion gap on jan-pro.com. I put together a free modernized website preview for JAN-PRO Cleaning & Disinfecting in Charlotte — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/jan-pro-cleaning-disinfecting-in-charlotte-523.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 10:52:07",
+      "updated_at": "2026-12-17 10:57:52",
+      "screenshot_desktop": "/screenshots/lead_523_jan_pro_cleaning_disinfecting_in_charlotte_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_523_jan_pro_cleaning_disinfecting_in_charlotte_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/janprointernational/",
+      "facebook_url": "https://www.facebook.com/JANPROCharlotteNC",
+      "contact_form_url": "https://jan-pro.com/how-we-quote/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/jan-pro-cleaning-disinfecting-in-charlotte-523.html",
+      "draft_dm_msg": "Hey JAN-PRO Cleaning & Disinfecting in Charlotte! Saw your 4.5★ reviews in Charlotte, NC, USA and whipped up a free modern mobile redesign preview for jan-pro.com: 👉 https://ebadali007.github.io/lead-hunter/demos/jan-pro-cleaning-disinfecting-in-charlotte-523.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 225,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Commercial Cleaning Services Charlotte, NC | JAN-PRO Cleaning & Disinfecting"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/jan-pro-cleaning-disinfecting-in-charlotte-523.html",
+        "instagram_url": "https://www.instagram.com/janprointernational/",
+        "facebook_url": "https://www.facebook.com/JANPROCharlotteNC",
+        "contact_form_url": "https://jan-pro.com/how-we-quote/",
+        "screenshot_url": "/screenshots/lead_523_jan_pro_cleaning_disinfecting_in_charlotte_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_523_jan_pro_cleaning_disinfecting_in_charlotte_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_523_jan_pro_cleaning_disinfecting_in_charlotte_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://jan-pro.com/charlotte/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 521,
+      "business_name": "Pioneer Cleaning Company LLC",
+      "category": "Janitorial service",
+      "location": "Charlotte, NC, USA",
+      "phone": "+1 980-415-5400",
+      "email": "lemonad@jovanny.ru",
+      "website": "https://www.pioneercleaningcompany.com/",
+      "place_url": "https://www.google.com/maps/place/Pioneer+Cleaning+Company+LLC/data=!4m7!3m6!1s0x8856a152eb5bd831:0x279a1f23e7d0dd76!8m2!3d35.2288302!4d-80.8615623!16s%2Fg%2F11ftf2dblr!19sChIJMdhb61KhVogRdt3Q5yMfmic",
+      "address": "1213 W Morehead St, Charlotte, NC 28208, United States",
+      "rating": 4.9,
+      "reviews_count": 41,
+      "reviews_snippet": "Pioneer Cleaning Company was THE BEST decision I have ever made! From start to finish, the experience was outstanding. Owner LeQyan Wilson was incredibly pleasant, professional, and extremely knowledgeable about the products and services he",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 270, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Professional Cleaning Services by Pioneer Cleaning Company\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/pioneer-cleaning-company-llc-521.html\", \"instagram_url\": \"https://www.instagram.com/pioneercleaningcompanyllc/\", \"facebook_url\": \"https://www.facebook.com/PioneerCleaningCo\", \"contact_form_url\": \"https://www.pioneercleaningcompany.com/contact\", \"screenshot_url\": \"/screenshots/lead_521_pioneer_cleaning_company_llc_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_521_pioneer_cleaning_company_llc_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_521_pioneer_cleaning_company_llc_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.pioneercleaningcompany.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Pioneer Cleaning Company LLC",
+      "draft_email_body": "Hi Pioneer Cleaning Company LLC team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Charlotte, NC, USA, so I checked out pioneercleaningcompany.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for janitorial service.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Pioneer Cleaning Company LLC:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/pioneer-cleaning-company-llc-521.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Pioneer Cleaning Company LLC team! Saw your 4.9★ reviews in Charlotte, NC, USA and noticed a quick mobile conversion gap on pioneercleaningcompany.com. I put together a free modernized website preview for Pioneer Cleaning Company LLC — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/pioneer-cleaning-company-llc-521.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 10:52:07",
+      "updated_at": "2026-12-17 10:56:26",
+      "screenshot_desktop": "/screenshots/lead_521_pioneer_cleaning_company_llc_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_521_pioneer_cleaning_company_llc_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/pioneercleaningcompanyllc/",
+      "facebook_url": "https://www.facebook.com/PioneerCleaningCo",
+      "contact_form_url": "https://www.pioneercleaningcompany.com/contact",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pioneer-cleaning-company-llc-521.html",
+      "draft_dm_msg": "Hey Pioneer Cleaning Company LLC! Saw your 4.9★ reviews in Charlotte, NC, USA and whipped up a free modern mobile redesign preview for pioneercleaningcompany.com: 👉 https://ebadali007.github.io/lead-hunter/demos/pioneer-cleaning-company-llc-521.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 270,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Professional Cleaning Services by Pioneer Cleaning Company"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pioneer-cleaning-company-llc-521.html",
+        "instagram_url": "https://www.instagram.com/pioneercleaningcompanyllc/",
+        "facebook_url": "https://www.facebook.com/PioneerCleaningCo",
+        "contact_form_url": "https://www.pioneercleaningcompany.com/contact",
+        "screenshot_url": "/screenshots/lead_521_pioneer_cleaning_company_llc_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_521_pioneer_cleaning_company_llc_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_521_pioneer_cleaning_company_llc_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.pioneercleaningcompany.com/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 520,
+      "business_name": "Stratus Clean Charlotte",
+      "category": "Janitorial service",
+      "location": "Charlotte, NC, USA",
+      "phone": "+1 704-594-5941",
+      "email": "",
+      "website": "https://www.stratusclean.com/locations/charlotte",
+      "place_url": "https://www.google.com/maps/place/Stratus+Clean+Charlotte/data=!4m7!3m6!1s0x88569bfcab563df5:0xa46fde03676459e0!8m2!3d35.1173907!4d-80.9592592!16s%2Fg%2F11h8ch7wkv!19sChIJ9T1Wq_ybVogR4FlkZwPeb6Q",
+      "address": "10926 S Tryon St suite g, Charlotte, NC 28273, United States",
+      "rating": 4.6,
+      "reviews_count": 28,
+      "reviews_snippet": "Our company Great Dane uses Stratus Clean of Charlotte for our office and building cleaning. Mr.& Mrs. Walker have been wonderful to work with! They are always so friendly and willing to help in any way. Melissa is also wonderful and such a",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 127, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Commercial Cleaning Services in Charlotte, North Carolina\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/stratus-clean-charlotte-520.html\", \"instagram_url\": \"https://www.instagram.com/stratusclean/\", \"facebook_url\": \"https://www.facebook.com/stratuscleans\", \"contact_form_url\": \"https://www.stratusclean.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_520_stratus_clean_charlotte_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_520_stratus_clean_charlotte_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_520_stratus_clean_charlotte_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.stratusclean.com/locations/charlotte) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Stratus Clean Charlotte",
+      "draft_email_body": "Hi Stratus Clean Charlotte team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Charlotte, NC, USA, so I checked out stratusclean.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for janitorial service.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Stratus Clean Charlotte:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/stratus-clean-charlotte-520.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Stratus Clean Charlotte team! Saw your 4.6★ reviews in Charlotte, NC, USA and noticed a quick mobile conversion gap on stratusclean.com. I put together a free modernized website preview for Stratus Clean Charlotte — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/stratus-clean-charlotte-520.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 10:52:07",
+      "updated_at": "2026-12-17 10:55:47",
+      "screenshot_desktop": "/screenshots/lead_520_stratus_clean_charlotte_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_520_stratus_clean_charlotte_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/stratusclean/",
+      "facebook_url": "https://www.facebook.com/stratuscleans",
+      "contact_form_url": "https://www.stratusclean.com/contact-us/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/stratus-clean-charlotte-520.html",
+      "draft_dm_msg": "Hey Stratus Clean Charlotte! Saw your 4.6★ reviews in Charlotte, NC, USA and whipped up a free modern mobile redesign preview for stratusclean.com: 👉 https://ebadali007.github.io/lead-hunter/demos/stratus-clean-charlotte-520.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 127,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Commercial Cleaning Services in Charlotte, North Carolina"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/stratus-clean-charlotte-520.html",
+        "instagram_url": "https://www.instagram.com/stratusclean/",
+        "facebook_url": "https://www.facebook.com/stratuscleans",
+        "contact_form_url": "https://www.stratusclean.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_520_stratus_clean_charlotte_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_520_stratus_clean_charlotte_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_520_stratus_clean_charlotte_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.stratusclean.com/locations/charlotte) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 517,
+      "business_name": "BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC",
+      "category": "Janitorial service",
+      "location": "Charlotte, NC, USA",
+      "phone": "+1 704-291-2702",
+      "email": "info@brightcorebuildingservices.com",
+      "website": "https://brightcorebuildingservices.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp_website",
+      "place_url": "https://www.google.com/maps/place/BrightCore+Building+Services+%7C+Commercial+Cleaning+Company+in+Charlotte,+NC/data=!4m7!3m6!1s0x8c158e7abc0e029f:0x3c4d03928759426e!8m2!3d35.293224!4d-80.8982696!16s%2Fg%2F11n4271d5b!19sChIJnwIOvHqOFYwRbkJZh5IDTTw",
+      "address": "",
+      "rating": 5.0,
+      "reviews_count": 8,
+      "reviews_snippet": "I have worked closely with Najma and her crew. They are quick, clean and friendly. They perform above expectations and are a great fit for my needs! I use them regularly for services. They are fair and reasonably priced. Heavily reliable!",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 207, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"BrightCore Building Services | Commercial Cleaning Charlotte\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/brightcore-building-services-commercial-clean-517.html\", \"instagram_url\": \"https://www.instagram.com/brightcorebuildingservices/\", \"facebook_url\": \"https://www.facebook.com/profile.php\", \"contact_form_url\": \"https://brightcorebuildingservices.com/request-quote/\", \"screenshot_url\": \"/screenshots/lead_517_brightcore_building_services_commercial_cleaning_company_in__desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_517_brightcore_building_services_commercial_cleaning_company_in__desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_517_brightcore_building_services_commercial_cleaning_company_in__mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://brightcorebuildingservices.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp_website) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC",
+      "draft_email_body": "Hi BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Charlotte, NC, USA, so I checked out brightcorebuildingservices.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for janitorial service.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/brightcore-building-services-commercial-clean-517.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC team! Saw your 5.0★ reviews in Charlotte, NC, USA and noticed a quick mobile conversion gap on brightcorebuildingservices.com. I put together a free modernized website preview for BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/brightcore-building-services-commercial-clean-517.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 10:52:07",
+      "updated_at": "2026-12-17 10:54:05",
+      "screenshot_desktop": "/screenshots/lead_517_brightcore_building_services_commercial_cleaning_company_in__desktop.png",
+      "screenshot_mobile": "/screenshots/lead_517_brightcore_building_services_commercial_cleaning_company_in__mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/brightcorebuildingservices/",
+      "facebook_url": "https://www.facebook.com/profile.php",
+      "contact_form_url": "https://brightcorebuildingservices.com/request-quote/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/brightcore-building-services-commercial-clean-517.html",
+      "draft_dm_msg": "Hey BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC! Saw your 5.0★ reviews in Charlotte, NC, USA and whipped up a free modern mobile redesign preview for brightcorebuildingservices.com: 👉 https://ebadali007.github.io/lead-hunter/demos/brightcore-building-services-commercial-clean-517.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 207,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "BrightCore Building Services | Commercial Cleaning Charlotte"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/brightcore-building-services-commercial-clean-517.html",
+        "instagram_url": "https://www.instagram.com/brightcorebuildingservices/",
+        "facebook_url": "https://www.facebook.com/profile.php",
+        "contact_form_url": "https://brightcorebuildingservices.com/request-quote/",
+        "screenshot_url": "/screenshots/lead_517_brightcore_building_services_commercial_cleaning_company_in__desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_517_brightcore_building_services_commercial_cleaning_company_in__desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_517_brightcore_building_services_commercial_cleaning_company_in__mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://brightcorebuildingservices.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp_website) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 516,
+      "business_name": "Citywide Janitorial LLC",
+      "category": "Janitorial service",
+      "location": "Charlotte, NC, USA",
+      "phone": "+1 980-209-9944",
+      "email": "seo.loginuser@growth99.com",
+      "website": "https://citywidejanitors.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "place_url": "https://www.google.com/maps/place/Citywide+Janitorial+LLC/data=!4m7!3m6!1s0x88541d3eb105c591:0xe2840c9921666bd!8m2!3d35.2199541!4d-80.8091862!16s%2Fg%2F11c0xnnrmh!19sChIJkcUFsT4dVIgRvWYWkslAKA4",
+      "address": "1800 Central Ave Ste 305, Charlotte, NC 28205, United States",
+      "rating": 4.9,
+      "reviews_count": 19,
+      "reviews_snippet": "I can’t tell you how happy I am that I met Lecia and her crew at Tip Top Cleaning! She was kind enough to support sponsor me as Mrs. North Carolina on my journey to represent our great state at Mrs. America. She is involved throughout the …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 484, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Cleaning Solutions in Charlotte, NC | Citywide Janitorial\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/citywide-janitorial-llc-516.html\", \"instagram_url\": \"https://www.instagram.com/citywidejanitors/\", \"facebook_url\": \"https://www.facebook.com/citywidejanitors\", \"contact_form_url\": \"https://citywidejanitors.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_516_citywide_janitorial_llc_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_516_citywide_janitorial_llc_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_516_citywide_janitorial_llc_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://citywidejanitors.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Citywide Janitorial LLC",
+      "draft_email_body": "Hi Citywide Janitorial LLC team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Charlotte, NC, USA, so I checked out citywidejanitors.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for janitorial service.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Citywide Janitorial LLC:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/citywide-janitorial-llc-516.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Citywide Janitorial LLC team! Saw your 4.9★ reviews in Charlotte, NC, USA and noticed a quick mobile conversion gap on citywidejanitors.com. I put together a free modernized website preview for Citywide Janitorial LLC — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/citywide-janitorial-llc-516.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 10:52:07",
+      "updated_at": "2026-12-17 10:53:42",
+      "screenshot_desktop": "/screenshots/lead_516_citywide_janitorial_llc_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_516_citywide_janitorial_llc_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/citywidejanitors/",
+      "facebook_url": "https://www.facebook.com/citywidejanitors",
+      "contact_form_url": "https://citywidejanitors.com/contact-us/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/citywide-janitorial-llc-516.html",
+      "draft_dm_msg": "Hey Citywide Janitorial LLC! Saw your 4.9★ reviews in Charlotte, NC, USA and whipped up a free modern mobile redesign preview for citywidejanitors.com: 👉 https://ebadali007.github.io/lead-hunter/demos/citywide-janitorial-llc-516.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 484,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Cleaning Solutions in Charlotte, NC | Citywide Janitorial"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/citywide-janitorial-llc-516.html",
+        "instagram_url": "https://www.instagram.com/citywidejanitors/",
+        "facebook_url": "https://www.facebook.com/citywidejanitors",
+        "contact_form_url": "https://citywidejanitors.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_516_citywide_janitorial_llc_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_516_citywide_janitorial_llc_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_516_citywide_janitorial_llc_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://citywidejanitors.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 514,
+      "business_name": "Enviro-Master of Charlotte",
+      "category": "Janitorial service",
+      "location": "Charlotte, NC, USA",
+      "phone": "+1 704-486-5448",
+      "email": "dev@3ve.com",
+      "website": "https://enviro-master.com/commercial-cleaning-locations/charlotte-north-carolina/?utm_source=gbp&utm_medium=organic",
+      "place_url": "https://www.google.com/maps/place/Enviro-Master+of+Charlotte/data=!4m7!3m6!1s0x88569edc98a94e4b:0x1c45dd8e91f81646!8m2!3d35.1686538!4d-80.8816645!16s%2Fg%2F11b7221y2f!19sChIJS06pmNyeVogRRhb4kY7dRRw",
+      "address": "415 Minuet Ln Ste i, Charlotte, NC 28217, United States",
+      "rating": 5.0,
+      "reviews_count": 874,
+      "reviews_snippet": "Meek, Mo, and Mark took the time to do it right. They tried several different solutions before finding one that worked for our situation. Deep dirt in scratches were no match for this team. I’m very pleased with the end result and they clea",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 262, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Commercial Cleaning Services in Charlotte NC | Enviro-Master\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/enviro-master-of-charlotte-514.html\", \"instagram_url\": \"https://www.instagram.com/enviromaster/\", \"facebook_url\": \"https://www.facebook.com/enviromasterinternationalfranchise\", \"contact_form_url\": \"https://enviro-master.com/contact/\", \"screenshot_url\": \"/screenshots/lead_514_enviro_master_of_charlotte_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_514_enviro_master_of_charlotte_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_514_enviro_master_of_charlotte_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://enviro-master.com/commercial-cleaning-locations/charlotte-north-carolina/?utm_source=gbp&utm_medium=organic) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Janitorial service\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Enviro-Master of Charlotte",
+      "draft_email_body": "Hi Enviro-Master of Charlotte team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Charlotte, NC, USA, so I checked out enviro-master.com on my phone and noticed no direct commission-free online ordering or instant booking workflow found for janitorial service.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Enviro-Master of Charlotte:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/enviro-master-of-charlotte-514.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Enviro-Master of Charlotte team! Saw your 5.0★ reviews in Charlotte, NC, USA and noticed a quick mobile conversion gap on enviro-master.com. I put together a free modernized website preview for Enviro-Master of Charlotte — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/enviro-master-of-charlotte-514.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 10:52:07",
+      "updated_at": "2026-12-17 10:52:15",
+      "screenshot_desktop": "/screenshots/lead_514_enviro_master_of_charlotte_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_514_enviro_master_of_charlotte_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/enviromaster/",
+      "facebook_url": "https://www.facebook.com/enviromasterinternationalfranchise",
+      "contact_form_url": "https://enviro-master.com/contact/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/enviro-master-of-charlotte-514.html",
+      "draft_dm_msg": "Hey Enviro-Master of Charlotte! Saw your 5.0★ reviews in Charlotte, NC, USA and whipped up a free modern mobile redesign preview for enviro-master.com: 👉 https://ebadali007.github.io/lead-hunter/demos/enviro-master-of-charlotte-514.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 262,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Commercial Cleaning Services in Charlotte NC | Enviro-Master"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/enviro-master-of-charlotte-514.html",
+        "instagram_url": "https://www.instagram.com/enviromaster/",
+        "facebook_url": "https://www.facebook.com/enviromasterinternationalfranchise",
+        "contact_form_url": "https://enviro-master.com/contact/",
+        "screenshot_url": "/screenshots/lead_514_enviro_master_of_charlotte_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_514_enviro_master_of_charlotte_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_514_enviro_master_of_charlotte_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://enviro-master.com/commercial-cleaning-locations/charlotte-north-carolina/?utm_source=gbp&utm_medium=organic) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Janitorial service, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Janitorial service",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
       "id": 499,
       "business_name": "ACX Modern (156 st)",
       "category": "Auto body shop",
@@ -16686,6 +17314,234 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 524,
+      "business_name": "Clean Method",
+      "category": "Janitorial service",
+      "location": "Charlotte, NC, USA",
+      "phone": "+1 704-610-4063",
+      "email": "janesmith@abcinc.com",
+      "website": "https://cleanmethod.com/near-me/north-carolina/charlotte/",
+      "place_url": "https://www.google.com/maps/place/Clean+Method/data=!4m7!3m6!1s0x8856a19c7bb8f8c9:0x9bebffc9489b66eb!8m2!3d35.2311046!4d-80.8382546!16s%2Fg%2F11lz4fld6n!19sChIJyfi4e5yhVogR62abSMn_65s",
+      "address": "525 N Tryon St Suite 1600, Charlotte, NC 28202, United States",
+      "rating": 5.0,
+      "reviews_count": 5,
+      "reviews_snippet": "I hired on Clean Method to take over my buildings janitorial last year after years of dealing with sub par janitor companies. Since then, Clean Method has been OUTSTANDING! The first day they started all of my employees could tell the place",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 112, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Commercial Cleaning Services | Charlotte, NC | Clean Method\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/clean-method-524.html\", \"instagram_url\": \"https://www.instagram.com/cleanmethodhq/\", \"facebook_url\": \"https://www.facebook.com/CleanMethod\", \"contact_form_url\": \"https://cleanmethod.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_524_clean_method_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_524_clean_method_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_524_clean_method_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://cleanmethod.com/near-me/north-carolina/charlotte/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Clean Method",
+      "draft_email_body": "Hi Clean Method team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Charlotte, NC, USA, so I checked out cleanmethod.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Clean Method:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/clean-method-524.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Clean Method team! Saw your 5.0★ reviews in Charlotte, NC, USA and noticed a quick mobile conversion gap on cleanmethod.com. I put together a free modernized website preview for Clean Method — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/clean-method-524.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 10:52:07",
+      "updated_at": "2026-12-17 10:58:19",
+      "screenshot_desktop": "/screenshots/lead_524_clean_method_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_524_clean_method_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/cleanmethodhq/",
+      "facebook_url": "https://www.facebook.com/CleanMethod",
+      "contact_form_url": "https://cleanmethod.com/contact-us/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/clean-method-524.html",
+      "draft_dm_msg": "Hey Clean Method! Saw your 5.0★ reviews in Charlotte, NC, USA and whipped up a free modern mobile redesign preview for cleanmethod.com: 👉 https://ebadali007.github.io/lead-hunter/demos/clean-method-524.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 112,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Commercial Cleaning Services | Charlotte, NC | Clean Method"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/clean-method-524.html",
+        "instagram_url": "https://www.instagram.com/cleanmethodhq/",
+        "facebook_url": "https://www.facebook.com/CleanMethod",
+        "contact_form_url": "https://cleanmethod.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_524_clean_method_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_524_clean_method_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_524_clean_method_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://cleanmethod.com/near-me/north-carolina/charlotte/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 522,
+      "business_name": "Poplin Cleaners",
+      "category": "Janitorial service",
+      "location": "Charlotte, NC, USA",
+      "phone": "+1 704-749-0644",
+      "email": "services@poplincleaners.com",
+      "website": "https://www.poplincleaners.com/",
+      "place_url": "https://www.google.com/maps/place/Poplin+Cleaners/data=!4m7!3m6!1s0x4dfa46460e42b3ef:0x9153da013ae0e65e!8m2!3d35.2248004!4d-80.8487007!16s%2Fg%2F11vt4tb03p!19sChIJ77NCDkZG-k0RXubgOgHaU5E",
+      "address": "525 S Church St, Charlotte, NC 28202, United States",
+      "rating": 4.9,
+      "reviews_count": 27,
+      "reviews_snippet": "I couldn’t be happier with the service I received! The team arrived right on time, worked efficiently, and left my home looking absolutely spotless. Every room felt fresh and cared for, and they paid attention to details I didn’t even think",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 247, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Commercial Janitorial Charlotte NC | Poplin Cleaners\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/poplin-cleaners-522.html\", \"instagram_url\": \"https://www.instagram.com/poplincleaners/\", \"facebook_url\": \"https://www.facebook.com/poplincleanersclt\", \"contact_form_url\": \"https://www.poplincleaners.com/contact\", \"screenshot_url\": \"/screenshots/lead_522_poplin_cleaners_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_522_poplin_cleaners_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_522_poplin_cleaners_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.poplincleaners.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Poplin Cleaners",
+      "draft_email_body": "Hi Poplin Cleaners team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Charlotte, NC, USA, so I checked out poplincleaners.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Poplin Cleaners:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/poplin-cleaners-522.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Poplin Cleaners team! Saw your 4.9★ reviews in Charlotte, NC, USA and noticed a quick mobile conversion gap on poplincleaners.com. I put together a free modernized website preview for Poplin Cleaners — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/poplin-cleaners-522.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 10:52:07",
+      "updated_at": "2026-12-17 10:57:05",
+      "screenshot_desktop": "/screenshots/lead_522_poplin_cleaners_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_522_poplin_cleaners_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/poplincleaners/",
+      "facebook_url": "https://www.facebook.com/poplincleanersclt",
+      "contact_form_url": "https://www.poplincleaners.com/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/poplin-cleaners-522.html",
+      "draft_dm_msg": "Hey Poplin Cleaners! Saw your 4.9★ reviews in Charlotte, NC, USA and whipped up a free modern mobile redesign preview for poplincleaners.com: 👉 https://ebadali007.github.io/lead-hunter/demos/poplin-cleaners-522.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 247,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Commercial Janitorial Charlotte NC | Poplin Cleaners"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/poplin-cleaners-522.html",
+        "instagram_url": "https://www.instagram.com/poplincleaners/",
+        "facebook_url": "https://www.facebook.com/poplincleanersclt",
+        "contact_form_url": "https://www.poplincleaners.com/contact",
+        "screenshot_url": "/screenshots/lead_522_poplin_cleaners_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_522_poplin_cleaners_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_522_poplin_cleaners_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.poplincleaners.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 519,
+      "business_name": "Pure Commercial Cleaning",
+      "category": "Janitorial service",
+      "location": "Charlotte, NC, USA",
+      "phone": "+1 704-309-9681",
+      "email": "office@purecommercialcleaning.com",
+      "website": "https://purecommercialcleaning.com/",
+      "place_url": "https://www.google.com/maps/place/Pure+Commercial+Cleaning/data=!4m7!3m6!1s0xd70f40aeb49689:0x4ecef4ed433d6f08!8m2!3d35.269906!4d-80.8982696!16s%2Fg%2F11tsbm5tbw!19sChIJiZa0rkAP1wARCG89Q-30zk4",
+      "address": "",
+      "rating": 5.0,
+      "reviews_count": 142,
+      "reviews_snippet": "Best commercial cleaning company in Charlotte!! Isabel and Grant are great to work with. Super nice, professional, and responsive. It’s rare you find someone who truly cares about their clients nowadays. They check all the boxes!! Highly re",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 587, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Commercial Cleaning Charlotte, NC | Pure Commercial Cleaning\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/pure-commercial-cleaning-519.html\", \"instagram_url\": \"https://www.instagram.com/cltpcc/\", \"facebook_url\": \"https://www.facebook.com/purecommercialcleaning\", \"contact_form_url\": \"https://purecommercialcleaning.com/contact\", \"screenshot_url\": \"/screenshots/lead_519_pure_commercial_cleaning_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_519_pure_commercial_cleaning_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_519_pure_commercial_cleaning_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://purecommercialcleaning.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Pure Commercial Cleaning",
+      "draft_email_body": "Hi Pure Commercial Cleaning team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Charlotte, NC, USA, so I checked out purecommercialcleaning.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Pure Commercial Cleaning:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/pure-commercial-cleaning-519.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Pure Commercial Cleaning team! Saw your 5.0★ reviews in Charlotte, NC, USA and noticed a quick mobile conversion gap on purecommercialcleaning.com. I put together a free modernized website preview for Pure Commercial Cleaning — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/pure-commercial-cleaning-519.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 10:52:07",
+      "updated_at": "2026-12-17 10:55:13",
+      "screenshot_desktop": "/screenshots/lead_519_pure_commercial_cleaning_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_519_pure_commercial_cleaning_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/cltpcc/",
+      "facebook_url": "https://www.facebook.com/purecommercialcleaning",
+      "contact_form_url": "https://purecommercialcleaning.com/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pure-commercial-cleaning-519.html",
+      "draft_dm_msg": "Hey Pure Commercial Cleaning! Saw your 5.0★ reviews in Charlotte, NC, USA and whipped up a free modern mobile redesign preview for purecommercialcleaning.com: 👉 https://ebadali007.github.io/lead-hunter/demos/pure-commercial-cleaning-519.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 587,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Commercial Cleaning Charlotte, NC | Pure Commercial Cleaning"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pure-commercial-cleaning-519.html",
+        "instagram_url": "https://www.instagram.com/cltpcc/",
+        "facebook_url": "https://www.facebook.com/purecommercialcleaning",
+        "contact_form_url": "https://purecommercialcleaning.com/contact",
+        "screenshot_url": "/screenshots/lead_519_pure_commercial_cleaning_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_519_pure_commercial_cleaning_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_519_pure_commercial_cleaning_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://purecommercialcleaning.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -36340,714 +37196,714 @@
   ],
   "logs": [
     {
-      "id": 4320,
+      "id": 4433,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Artisan Bakeries & Roasters' in 'Portland, OR, USA'. Dispatched 4 outreach messages. Daily emails: 4/60.",
-      "created_at": "2026-12-17 01:28:15"
+      "message": "🏁 AutoPilot Cycle completed for 'Commercial Cleaning & Janitorial' in 'Charlotte, NC, USA'. Dispatched 3 outreach messages. Daily emails: 3/60.",
+      "created_at": "2026-12-17 10:58:19"
     },
     {
-      "id": 4319,
+      "id": 4432,
       "level": "WARN",
       "module": "EMAIL",
       "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-17 01:28:15"
+      "created_at": "2026-12-17 10:58:19"
     },
     {
-      "id": 4318,
+      "id": 4431,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for danasbreads@gmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 01:28:14"
+      "message": "Gmail SMTP error for janesmith@abcinc.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 10:58:19"
     },
     {
-      "id": 4317,
+      "id": 4430,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Dana's Breads' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/dana-s-breads-513.html",
-      "created_at": "2026-12-17 01:28:14"
+      "message": "Audit + Live Demo complete for 'Clean Method' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/clean-method-524.html",
+      "created_at": "2026-12-17 10:58:19"
     },
     {
-      "id": 4316,
+      "id": 4429,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Dana's Breads' -> Desktop: screenshots/lead_513_dana_s_breads_desktop.png | Mobile: screenshots/lead_513_dana_s_breads_mobile.png",
-      "created_at": "2026-12-17 01:28:12"
+      "message": "Live Website Screenshots captured for 'Clean Method' -> Desktop: screenshots/lead_524_clean_method_desktop.png | Mobile: screenshots/lead_524_clean_method_mobile.png",
+      "created_at": "2026-12-17 10:58:17"
     },
     {
-      "id": 4315,
+      "id": 4428,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Dana's Breads' (https://danasbreads.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 01:28:06"
+      "message": "Auditing 'Clean Method' (https://cleanmethod.com/near-me/north-carolina/charlotte/) & capturing screenshots...",
+      "created_at": "2026-12-17 10:58:11"
     },
     {
-      "id": 4314,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for wholesale@taborbread.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 01:27:43"
-    },
-    {
-      "id": 4313,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Tabor Bread' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/tabor-bread-512.html",
-      "created_at": "2026-12-17 01:27:42"
-    },
-    {
-      "id": 4312,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Tabor Bread' -> Desktop: screenshots/lead_512_tabor_bread_desktop.png | Mobile: screenshots/lead_512_tabor_bread_mobile.png",
-      "created_at": "2026-12-17 01:27:40"
-    },
-    {
-      "id": 4311,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Tabor Bread' (http://taborbread.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 01:27:33"
-    },
-    {
-      "id": 4310,
+      "id": 4427,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 4/12] Contacted 'Roseline Coffee Cafe & Roastery' via WhatsApp/Phone at (503) 809-2890",
-      "created_at": "2026-12-17 01:27:14"
+      "message": "📱 [OUTREACH 3/11] Contacted 'JAN-PRO Cleaning & Disinfecting in Charlotte' via WhatsApp/Phone at +1 704-553-8007",
+      "created_at": "2026-12-17 10:57:52"
     },
     {
-      "id": 4309,
+      "id": 4426,
       "level": "INFO",
       "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (503) 809-2890 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-17 01:27:14"
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 704-553-8007 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-17 10:57:52"
     },
     {
-      "id": 4308,
+      "id": 4425,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Roseline Coffee Cafe & Roastery' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/roseline-coffee-cafe-roastery-511.html",
-      "created_at": "2026-12-17 01:27:14"
+      "message": "Audit + Live Demo complete for 'JAN-PRO Cleaning & Disinfecting in Charlotte' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/jan-pro-cleaning-disinfecting-in-charlotte-523.html",
+      "created_at": "2026-12-17 10:57:52"
     },
     {
-      "id": 4307,
+      "id": 4424,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Roseline Coffee Cafe & Roastery' -> Desktop: screenshots/lead_511_roseline_coffee_cafe_roastery_desktop.png | Mobile: screenshots/lead_511_roseline_coffee_cafe_roastery_mobile.png",
-      "created_at": "2026-12-17 01:27:12"
+      "message": "Live Website Screenshots captured for 'JAN-PRO Cleaning & Disinfecting in Charlotte' -> Desktop: screenshots/lead_523_jan_pro_cleaning_disinfecting_in_charlotte_desktop.png | Mobile: screenshots/lead_523_jan_pro_cleaning_disinfecting_in_charlotte_mobile.png",
+      "created_at": "2026-12-17 10:57:49"
     },
     {
-      "id": 4306,
+      "id": 4423,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Roseline Coffee Cafe & Roastery' (http://roselinecoffee.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 01:27:02"
+      "message": "Auditing 'JAN-PRO Cleaning & Disinfecting in Charlotte' (https://jan-pro.com/charlotte/) & capturing screenshots...",
+      "created_at": "2026-12-17 10:57:40"
     },
     {
-      "id": 4305,
+      "id": 4422,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@thebrewersbread.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 01:26:29"
+      "message": "Gmail SMTP error for services@poplincleaners.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 10:57:05"
     },
     {
-      "id": 4304,
+      "id": 4421,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Brewers Bread' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-brewers-bread-510.html",
-      "created_at": "2026-12-17 01:26:29"
+      "message": "Audit + Live Demo complete for 'Poplin Cleaners' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/poplin-cleaners-522.html",
+      "created_at": "2026-12-17 10:57:05"
     },
     {
-      "id": 4303,
+      "id": 4420,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Brewers Bread' -> Desktop: screenshots/lead_510_the_brewers_bread_desktop.png | Mobile: screenshots/lead_510_the_brewers_bread_mobile.png",
-      "created_at": "2026-12-17 01:26:24"
+      "message": "Live Website Screenshots captured for 'Poplin Cleaners' -> Desktop: screenshots/lead_522_poplin_cleaners_desktop.png | Mobile: screenshots/lead_522_poplin_cleaners_mobile.png",
+      "created_at": "2026-12-17 10:57:04"
     },
     {
-      "id": 4302,
+      "id": 4419,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'The Brewers Bread' (http://thebrewersbread.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 01:26:18"
+      "message": "Auditing 'Poplin Cleaners' (https://www.poplincleaners.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 10:56:59"
     },
     {
-      "id": 4301,
+      "id": 4418,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for lemonad@jovanny.ru: Connection unexpectedly closed",
+      "created_at": "2026-12-17 10:56:27"
+    },
+    {
+      "id": 4417,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Pioneer Cleaning Company LLC' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/pioneer-cleaning-company-llc-521.html",
+      "created_at": "2026-12-17 10:56:26"
+    },
+    {
+      "id": 4416,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Pioneer Cleaning Company LLC' -> Desktop: screenshots/lead_521_pioneer_cleaning_company_llc_desktop.png | Mobile: screenshots/lead_521_pioneer_cleaning_company_llc_mobile.png",
+      "created_at": "2026-12-17 10:56:26"
+    },
+    {
+      "id": 4415,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Pioneer Cleaning Company LLC' (https://www.pioneercleaningcompany.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 10:56:19"
+    },
+    {
+      "id": 4414,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 3/12] Contacted 'St. Honoré Bakery SE Division' via WhatsApp/Phone at (971) 279-4433",
-      "created_at": "2026-12-17 01:25:57"
+      "message": "📱 [OUTREACH 2/11] Contacted 'Stratus Clean Charlotte' via WhatsApp/Phone at +1 704-594-5941",
+      "created_at": "2026-12-17 10:55:47"
     },
     {
-      "id": 4300,
+      "id": 4413,
       "level": "INFO",
       "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (971) 279-4433 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-17 01:25:57"
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 704-594-5941 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-17 10:55:47"
     },
     {
-      "id": 4299,
+      "id": 4412,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'St. Honoré Bakery SE Division' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/st-honor-bakery-se-division-509.html",
-      "created_at": "2026-12-17 01:25:57"
+      "message": "Audit + Live Demo complete for 'Stratus Clean Charlotte' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/stratus-clean-charlotte-520.html",
+      "created_at": "2026-12-17 10:55:47"
     },
     {
-      "id": 4298,
+      "id": 4411,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'St. Honoré Bakery SE Division' -> Desktop: screenshots/lead_509_st_honor_bakery_se_division_desktop.png | Mobile: screenshots/lead_509_st_honor_bakery_se_division_mobile.png",
-      "created_at": "2026-12-17 01:25:54"
+      "message": "Live Website Screenshots captured for 'Stratus Clean Charlotte' -> Desktop: screenshots/lead_520_stratus_clean_charlotte_desktop.png | Mobile: screenshots/lead_520_stratus_clean_charlotte_mobile.png",
+      "created_at": "2026-12-17 10:55:46"
     },
     {
-      "id": 4297,
+      "id": 4410,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'St. Honoré Bakery SE Division' (http://www.sainthonorebakery.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 01:25:37"
+      "message": "Auditing 'Stratus Clean Charlotte' (https://www.stratusclean.com/locations/charlotte) & capturing screenshots...",
+      "created_at": "2026-12-17 10:55:32"
     },
     {
-      "id": 4296,
+      "id": 4409,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for office@purecommercialcleaning.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 10:55:14"
+    },
+    {
+      "id": 4408,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Pure Commercial Cleaning' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/pure-commercial-cleaning-519.html",
+      "created_at": "2026-12-17 10:55:13"
+    },
+    {
+      "id": 4407,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Pure Commercial Cleaning' -> Desktop: screenshots/lead_519_pure_commercial_cleaning_desktop.png | Mobile: screenshots/lead_519_pure_commercial_cleaning_mobile.png",
+      "created_at": "2026-12-17 10:55:11"
+    },
+    {
+      "id": 4406,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Pure Commercial Cleaning' (https://purecommercialcleaning.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 10:55:04"
+    },
+    {
+      "id": 4405,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@cacleangroup.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 10:54:45"
+    },
+    {
+      "id": 4404,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'CA Clean' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/ca-clean-518.html",
+      "created_at": "2026-12-17 10:54:44"
+    },
+    {
+      "id": 4403,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'CA Clean' -> Desktop: screenshots/lead_518_ca_clean_desktop.png | Mobile: screenshots/lead_518_ca_clean_mobile.png",
+      "created_at": "2026-12-17 10:54:39"
+    },
+    {
+      "id": 4402,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'CA Clean' (http://cacleangroup.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 10:54:27"
+    },
+    {
+      "id": 4401,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@brightcorebuildingservices.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 10:54:06"
+    },
+    {
+      "id": 4400,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/brightcore-building-services-commercial-clean-517.html",
+      "created_at": "2026-12-17 10:54:05"
+    },
+    {
+      "id": 4399,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC' -> Desktop: screenshots/lead_517_brightcore_building_services_commercial_cleaning_company_in__desktop.png | Mobile: screenshots/lead_517_brightcore_building_services_commercial_cleaning_company_in__mobile.png",
+      "created_at": "2026-12-17 10:54:05"
+    },
+    {
+      "id": 4398,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC' (https://brightcorebuildingservices.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp_website) & capturing screenshots...",
+      "created_at": "2026-12-17 10:53:59"
+    },
+    {
+      "id": 4397,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for seo.loginuser@growth99.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 10:53:42"
+    },
+    {
+      "id": 4396,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Citywide Janitorial LLC' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/citywide-janitorial-llc-516.html",
+      "created_at": "2026-12-17 10:53:42"
+    },
+    {
+      "id": 4395,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Citywide Janitorial LLC' -> Desktop: screenshots/lead_516_citywide_janitorial_llc_desktop.png | Mobile: screenshots/lead_516_citywide_janitorial_llc_mobile.png",
+      "created_at": "2026-12-17 10:53:38"
+    },
+    {
+      "id": 4394,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Citywide Janitorial LLC' (https://citywidejanitors.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp) & capturing screenshots...",
+      "created_at": "2026-12-17 10:53:31"
+    },
+    {
+      "id": 4393,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/12] Contacted 'Crema Coffee + Bakery' via WhatsApp/Phone at (503) 234-0206",
-      "created_at": "2026-12-17 01:25:21"
+      "message": "📱 [OUTREACH 1/11] Contacted 'Jani-King | Commercial Cleaning & Janitorial Services in Charlotte' via WhatsApp/Phone at +1 704-782-5464",
+      "created_at": "2026-12-17 10:53:05"
     },
     {
-      "id": 4295,
+      "id": 4392,
       "level": "INFO",
       "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (503) 234-0206 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-17 01:25:21"
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 704-782-5464 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-17 10:53:05"
     },
     {
-      "id": 4294,
+      "id": 4391,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Crema Coffee + Bakery' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/crema-coffee-bakery-508.html",
-      "created_at": "2026-12-17 01:25:21"
+      "message": "Audit + Live Demo complete for 'Jani-King | Commercial Cleaning & Janitorial Services in Charlotte' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/jani-king-commercial-cleaning-janitorial-serv-515.html",
+      "created_at": "2026-12-17 10:53:05"
     },
     {
-      "id": 4293,
+      "id": 4390,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Crema Coffee + Bakery' -> Desktop: screenshots/lead_508_crema_coffee_bakery_desktop.png | Mobile: screenshots/lead_508_crema_coffee_bakery_mobile.png",
-      "created_at": "2026-12-17 01:25:20"
+      "message": "Live Website Screenshots captured for 'Jani-King | Commercial Cleaning & Janitorial Services in Charlotte' -> Desktop: screenshots/lead_515_jani_king_commercial_cleaning_janitorial_services_in_charlot_desktop.png | Mobile: screenshots/lead_515_jani_king_commercial_cleaning_janitorial_services_in_charlot_mobile.png",
+      "created_at": "2026-12-17 10:52:57"
     },
     {
-      "id": 4292,
+      "id": 4389,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Crema Coffee + Bakery' (http://cremabakery.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 01:25:12"
+      "message": "Auditing 'Jani-King | Commercial Cleaning & Janitorial Services in Charlotte' (https://www.janiking.com/commercial-cleaning/charlotte/?utm_source=JK+Charlotte+Google+My+Business&utm_medium=referral+&utm_campaign=JK+Charlotte+Google+My+Business) & capturing screenshots...",
+      "created_at": "2026-12-17 10:52:39"
     },
     {
-      "id": 4291,
+      "id": 4388,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@bakeshoppdx.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 01:24:52"
+      "message": "Gmail SMTP error for dev@3ve.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 10:52:16"
     },
     {
-      "id": 4290,
+      "id": 4387,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Bakeshop' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/bakeshop-507.html",
-      "created_at": "2026-12-17 01:24:52"
+      "message": "Audit + Live Demo complete for 'Enviro-Master of Charlotte' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/enviro-master-of-charlotte-514.html",
+      "created_at": "2026-12-17 10:52:15"
     },
     {
-      "id": 4289,
+      "id": 4386,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Bakeshop' -> Desktop: screenshots/lead_507_bakeshop_desktop.png | Mobile: screenshots/lead_507_bakeshop_mobile.png",
-      "created_at": "2026-12-17 01:24:51"
+      "message": "Live Website Screenshots captured for 'Enviro-Master of Charlotte' -> Desktop: screenshots/lead_514_enviro_master_of_charlotte_desktop.png | Mobile: screenshots/lead_514_enviro_master_of_charlotte_mobile.png",
+      "created_at": "2026-12-17 10:52:14"
     },
     {
-      "id": 4288,
+      "id": 4385,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Bakeshop' (http://www.bakeshoppdx.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 01:24:43"
+      "message": "Auditing 'Enviro-Master of Charlotte' (https://enviro-master.com/commercial-cleaning-locations/charlotte-north-carolina/?utm_source=gbp&utm_medium=organic) & capturing screenshots...",
+      "created_at": "2026-12-17 10:52:07"
     },
     {
-      "id": 4287,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for twistedportland@gmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 01:24:17"
-    },
-    {
-      "id": 4286,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Twisted Croissant & Patisserie' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-506.html",
-      "created_at": "2026-12-17 01:24:17"
-    },
-    {
-      "id": 4285,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Twisted Croissant & Patisserie' -> Desktop: screenshots/lead_506_twisted_croissant_patisserie_desktop.png | Mobile: screenshots/lead_506_twisted_croissant_patisserie_mobile.png",
-      "created_at": "2026-12-17 01:24:16"
-    },
-    {
-      "id": 4284,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Twisted Croissant & Patisserie' (http://twistedcroissant.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 01:24:10"
-    },
-    {
-      "id": 4283,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for twistedportland@gmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 01:23:47"
-    },
-    {
-      "id": 4282,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Twisted Croissant & Patisserie' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-505.html",
-      "created_at": "2026-12-17 01:23:46"
-    },
-    {
-      "id": 4281,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Twisted Croissant & Patisserie' -> Desktop: screenshots/lead_505_twisted_croissant_patisserie_desktop.png | Mobile: screenshots/lead_505_twisted_croissant_patisserie_mobile.png",
-      "created_at": "2026-12-17 01:23:45"
-    },
-    {
-      "id": 4280,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Twisted Croissant & Patisserie' (http://twistedcroissant.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 01:23:39"
-    },
-    {
-      "id": 4279,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for orders@fressenartisanbakery.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 01:23:05"
-    },
-    {
-      "id": 4278,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Fressen Artisan Bakery' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/fressen-artisan-bakery-504.html",
-      "created_at": "2026-12-17 01:23:04"
-    },
-    {
-      "id": 4277,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Fressen Artisan Bakery' -> Desktop: screenshots/lead_504_fressen_artisan_bakery_desktop.png | Mobile: screenshots/lead_504_fressen_artisan_bakery_mobile.png",
-      "created_at": "2026-12-17 01:23:04"
-    },
-    {
-      "id": 4276,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Fressen Artisan Bakery' (http://www.fressenartisanbakery.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 01:22:57"
-    },
-    {
-      "id": 4275,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@artisserie-finebakery.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 01:22:36"
-    },
-    {
-      "id": 4274,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Artisserie Fine Bakery' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/artisserie-fine-bakery-503.html",
-      "created_at": "2026-12-17 01:22:36"
-    },
-    {
-      "id": 4273,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Artisserie Fine Bakery' -> Desktop: screenshots/lead_503_artisserie_fine_bakery_desktop.png | Mobile: screenshots/lead_503_artisserie_fine_bakery_mobile.png",
-      "created_at": "2026-12-17 01:22:35"
-    },
-    {
-      "id": 4272,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Artisserie Fine Bakery' (http://www.artisserie-finebakery.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 01:22:29"
-    },
-    {
-      "id": 4271,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 1/12] Contacted 'Ken's Artisan Bakery' via WhatsApp/Phone at (503) 248-2202",
-      "created_at": "2026-12-17 01:22:09"
-    },
-    {
-      "id": 4270,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (503) 248-2202 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-17 01:22:09"
-    },
-    {
-      "id": 4269,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Ken's Artisan Bakery' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/ken-s-artisan-bakery-502.html",
-      "created_at": "2026-12-17 01:22:09"
-    },
-    {
-      "id": 4268,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Ken's Artisan Bakery' -> Desktop: screenshots/lead_502_ken_s_artisan_bakery_desktop.png | Mobile: screenshots/lead_502_ken_s_artisan_bakery_mobile.png",
-      "created_at": "2026-12-17 01:22:08"
-    },
-    {
-      "id": 4267,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Ken's Artisan Bakery' (http://kensartisan.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 01:22:01"
-    },
-    {
-      "id": 4266,
+      "id": 4384,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
-      "message": "Target 'Artisan Bakeries & Roasters' in 'Portland, OR, USA': Saved 12 new unique leads to database.",
-      "created_at": "2026-12-17 01:22:01"
+      "message": "Target 'Commercial Cleaning & Janitorial' in 'Charlotte, NC, USA': Saved 11 new unique leads to database.",
+      "created_at": "2026-12-17 10:52:07"
     },
     {
-      "id": 4265,
+      "id": 4383,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 4 without IG).",
-      "created_at": "2026-12-17 01:22:01"
+      "message": "Instagram Filter: Kept 11 leads with verified real @IG IDs (skipped 19 without IG).",
+      "created_at": "2026-12-17 10:52:07"
     },
     {
-      "id": 4264,
+      "id": 4382,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'SORO SORO Coffee & Dessert' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 01:22:01"
+      "message": "Skipped 'Star One Commercial Cleaning Service' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:52:07"
     },
     {
-      "id": 4263,
+      "id": 4381,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Nuvrei' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 01:22:00"
+      "message": "Skipped 'Cleansource Charlotte - NOW EXCEL SUPPLIES!' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:52:06"
     },
     {
-      "id": 4262,
+      "id": 4380,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Mudd Works Roastery' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 01:21:57"
+      "message": "Skipped 'Office Buddy Commercial Cleaning' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:52:06"
     },
     {
-      "id": 4261,
+      "id": 4379,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Little T American Baker' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 01:21:54"
+      "message": "Skipped 'YCP Group' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:52:05"
     },
     {
-      "id": 4260,
+      "id": 4378,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Avenza Cleaning Services' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:57"
+    },
+    {
+      "id": 4377,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Interstate Contract Cleaning Services' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:57"
+    },
+    {
+      "id": 4376,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'HQ cleaning services LLC' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:55"
+    },
+    {
+      "id": 4375,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'CleanNet® of Charlotte' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:52"
+    },
+    {
+      "id": 4374,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'HC Cleaners' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:51"
+    },
+    {
+      "id": 4373,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Smith Janitorial Service and Floor Care' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:50"
+    },
+    {
+      "id": 4372,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Elite Touch Cleaning Services' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:49"
+    },
+    {
+      "id": 4371,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Commercial Cleaning & Janitorial Group' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:48"
+    },
+    {
+      "id": 4370,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Anago Cleaning Systems of Charlotte' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:47"
+    },
+    {
+      "id": 4369,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Maid2Clean Commercial Cleaning Services' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:46"
+    },
+    {
+      "id": 4368,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Carolina Commercial Cleaning' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:45"
+    },
+    {
+      "id": 4367,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Commercial Cleaners of Charlotte' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:45"
+    },
+    {
+      "id": 4366,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Corvus Janitorial Systems' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:41"
+    },
+    {
+      "id": 4365,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'ProMaids Commercial Cleaning & Janitorial' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:40"
+    },
+    {
+      "id": 4364,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Comfort Commercial Cleaning & Janitorial' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 10:51:39"
+    },
+    {
+      "id": 4363,
       "level": "INFO",
       "module": "SCRAPER",
       "message": "Google Maps scraping finished: 30 new real businesses.",
-      "created_at": "2026-12-17 01:21:53"
+      "created_at": "2026-12-17 10:51:39"
     },
     {
-      "id": 4259,
+      "id": 4362,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #30: Great Harvest PDX Bread Co. | Bakery | Phone: (503) 224-8583 | Address: 810 SW 2nd Ave, Portland, OR 97204 | Rating: 4.5 (229 reviews) | Website: http://www.greatharvestportland.com/",
-      "created_at": "2026-12-17 01:21:53"
+      "message": "REAL BUSINESS #30: Star One Commercial Cleaning Service | Cleaning service | Phone: +1 704-284-7344 | Address: 11238 Featherbrook Rd, Charlotte, NC 28262, United States | Rating: 5.0 (3 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-17 10:51:38"
     },
     {
-      "id": 4258,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #29: Baker & Spice Bakery | Bakery | Phone: (503) 244-7573 | Address: 6330 SW Capitol Hwy, Portland, OR 97239 | Rating: 4.7 (618 reviews) | Website: http://bakerandspicepdx.com/",
-      "created_at": "2026-12-17 01:21:45"
-    },
-    {
-      "id": 4257,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #28: Farina Bakery | Bakery | Phone: (971) 279-5939 | Address: 1844 SE Hawthorne Blvd, Portland, OR 97214 | Rating: 4.6 (353 reviews) | Website: http://farinabakery.com/",
-      "created_at": "2026-12-17 01:21:37"
-    },
-    {
-      "id": 4256,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #27: Superjoy Coffee | Coffee shop | Phone: (971) 271-7185 | Address: 1401 SW Yamhill St, Portland, OR 97205 | Rating: 4.8 (260 reviews) | Website: https://www.superjoy.coffee/",
-      "created_at": "2026-12-17 01:21:30"
-    },
-    {
-      "id": 4255,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #26: Upper Left Roasters | Coffee shop | Phone: (503) 477-8469 | Address: 1204 SE Clay St, Portland, OR 97214 | Rating: 4.6 (778 reviews) | Website: http://www.upperleftroasters.com/",
-      "created_at": "2026-12-17 01:21:23"
-    },
-    {
-      "id": 4254,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #25: Grand Central Bakery - Hawthorne cafe | Bakery | Phone: (503) 445-1600 | Address: 2230 SE Hawthorne Blvd, Portland, OR 97214 | Rating: 4.5 (665 reviews) | Website: https://www.grandcentralbakery.com/hawthorne",
-      "created_at": "2026-12-17 01:21:16"
-    },
-    {
-      "id": 4253,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Barista | Coffee shop | Phone: (503) 987-2062 | Address: 539 NW 13th Ave, Portland, OR 97209 | Rating: 4.6 (608 reviews) | Website: https://baristapdx.com/",
-      "created_at": "2026-12-17 01:21:08"
-    },
-    {
-      "id": 4252,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Bipartisan Cafe | Coffee shop | Phone: (503) 253-1051 | Address: 7901 SE Stark St, Portland, OR 97215 | Rating: 4.4 (1077 reviews) | Website: http://www.bipartisancafe.com/",
-      "created_at": "2026-12-17 01:21:01"
-    },
-    {
-      "id": 4251,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Starter Bread | Bakery | Phone: N/A | Address: 7304 N Leavitt Ave Unit B, Portland, OR 97203 | Rating: 5.0 (66 reviews) | Website: http://www.starterbread.com/",
-      "created_at": "2026-12-17 01:20:53"
-    },
-    {
-      "id": 4250,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Dos Hermanos Cafe | Bakery | Phone: (971) 383-3906 | Address: 1015 SE Stark St, Portland, OR 97214 | Rating: 4.7 (425 reviews) | Website: https://www.doshermanosbakery.com/",
-      "created_at": "2026-12-17 01:20:45"
-    },
-    {
-      "id": 4249,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: VilleVelo Bake Shop & Espresso | Bakery | Phone: (503) 522-9310 | Address: 1465 NE Prescott St Ste B, Portland, OR 97211 | Rating: 4.9 (298 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-17 01:20:38"
-    },
-    {
-      "id": 4248,
+      "id": 4361,
       "level": "INFO",
       "module": "SCRAPER",
-      "message": "No website for 'VilleVelo Bake Shop & Espresso' -> Google Maps listing screenshot saved: screenshots/villevelo_bake_shop_espresso_f86cfe_maps.png",
-      "created_at": "2026-12-17 01:20:38"
+      "message": "No website for 'Star One Commercial Cleaning Service' -> Google Maps listing screenshot saved: screenshots/star_one_commercial_cleaning_service_168d3c_maps.png",
+      "created_at": "2026-12-17 10:51:38"
     },
     {
-      "id": 4247,
+      "id": 4360,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Lovejoy Bakers | Bakery | Phone: (971) 302-2322 | Address: 939 NW 10th Ave, Portland, OR 97209 | Rating: 4.3 (932 reviews) | Website: http://www.lovejoybakers.com/",
-      "created_at": "2026-12-17 01:20:31"
+      "message": "REAL BUSINESS #29: Cleansource Charlotte - NOW EXCEL SUPPLIES! | Cleaning products supplier | Phone: +1 704-525-8181 | Address: 1022 Pressley Rd Ste C, Charlotte, NC 28217, United States | Rating: 4.9 (36 reviews) | Website: https://shopexcelsupplies.com/",
+      "created_at": "2026-12-17 10:51:31"
     },
     {
-      "id": 4246,
+      "id": 4359,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: Black Rose Coffee (Delivery Only) | Coffee roastery | Phone: N/A | Address: SE 34th Ave, Portland, OR 97214 | Rating: 5.0 (43 reviews) | Website: http://brpdx.net/",
-      "created_at": "2026-12-17 01:20:23"
+      "message": "REAL BUSINESS #28: Office Buddy Commercial Cleaning | Janitorial service | Phone: +1 980-324-2709 | Address: 10130 Perimeter Pkwy #220, Charlotte, NC 28216, United States | Rating: 5.0 (2 reviews) | Website: https://officebuddycommercialcleaning.com/",
+      "created_at": "2026-12-17 10:51:26"
     },
     {
-      "id": 4245,
+      "id": 4358,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: St. Honoré Bakery Thurman | Bakery | Phone: (503) 445-4342 | Address: 2335 NW Thurman St, Portland, OR 97210 | Rating: 4.5 (1679 reviews) | Website: http://www.sainthonorebakery.com/",
-      "created_at": "2026-12-17 01:20:14"
+      "message": "REAL BUSINESS #27: Clean Method | Janitorial service | Phone: +1 704-610-4063 | Address: 525 N Tryon St Suite 1600, Charlotte, NC 28202, United States | Rating: 5.0 (5 reviews) | Website: https://cleanmethod.com/near-me/north-carolina/charlotte/",
+      "created_at": "2026-12-17 10:51:18"
     },
     {
-      "id": 4244,
+      "id": 4357,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Dana's Breads | Bakery | Phone: (503) 333-8043 | Address: 4062 NW Saltzman Rd, Portland, OR 97229 | Rating: 5.0 (81 reviews) | Website: https://danasbreads.com/",
-      "created_at": "2026-12-17 01:20:06"
+      "message": "REAL BUSINESS #26: JAN-PRO Cleaning & Disinfecting in Charlotte | Janitorial service | Phone: +1 704-553-8007 | Address: 7400 Carmel Executive Park Dr Ste 350, Charlotte, NC 28226, United States | Rating: 4.5 (82 reviews) | Website: https://jan-pro.com/charlotte/",
+      "created_at": "2026-12-17 10:51:11"
     },
     {
-      "id": 4243,
+      "id": 4356,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Tabor Bread | Bakery | Phone: (971) 279-5530 | Address: 4438 SE Belmont St, Portland, OR 97215 | Rating: 4.4 (837 reviews) | Website: http://taborbread.com/",
-      "created_at": "2026-12-17 01:19:58"
+      "message": "REAL BUSINESS #25: YCP Group | Janitorial service | Phone: +1 704-909-7194 | Address: 10718 Carmel Commons Boulevard Suite 250, 10801 Johnston Rd Ste 221, Charlotte, NC 28226, United States | Rating: 5.0 (101 reviews) | Website: https://ycpcleaning.com/",
+      "created_at": "2026-12-17 10:51:02"
     },
     {
-      "id": 4242,
+      "id": 4355,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Roseline Coffee Cafe & Roastery | Coffee shop | Phone: (503) 809-2890 | Address: 321 NE Davis St, Portland, OR 97232 | Rating: 4.7 (214 reviews) | Website: http://roselinecoffee.com/",
-      "created_at": "2026-12-17 01:19:50"
+      "message": "REAL BUSINESS #24: Avenza Cleaning Services | Janitorial service | Phone: +1 773-399-9572 | Address: 128 S Tryon St, Charlotte, NC 28202, United States | Rating: 5.0 (4 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-17 10:50:43"
     },
     {
-      "id": 4241,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: SORO SORO Coffee & Dessert | Coffee shop | Phone: (971) 449-6577 | Address: 2250 E Burnside St, Portland, OR 97214 | Rating: 4.8 (743 reviews) | Website: https://www.sorosoropdx.com/",
-      "created_at": "2026-12-17 01:19:40"
-    },
-    {
-      "id": 4240,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Nuvrei | Bakery | Phone: (971) 346-2259 | Address: 1122 SW Harvey Milk St, Portland, OR 97205 | Rating: 4.6 (855 reviews) | Website: http://www.nuvrei.com/",
-      "created_at": "2026-12-17 01:19:33"
-    },
-    {
-      "id": 4239,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: The Brewers Bread | Bakery | Phone: (503) 206-5353 | Address: 2600 NW Vaughn St, Portland, OR 97210 | Rating: 4.9 (207 reviews) | Website: http://thebrewersbread.com/",
-      "created_at": "2026-12-17 01:19:24"
-    },
-    {
-      "id": 4238,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: St. Honoré Bakery SE Division | Bakery | Phone: (971) 279-4433 | Address: 3333 SE Division St, Portland, OR 97202 | Rating: 4.4 (877 reviews) | Website: http://www.sainthonorebakery.com/",
-      "created_at": "2026-12-17 01:19:14"
-    },
-    {
-      "id": 4237,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Crema Coffee + Bakery | Bakery | Phone: (503) 234-0206 | Address: 2728 SE Ankeny St, Portland, OR 97214 | Rating: 4.4 (971 reviews) | Website: http://cremabakery.com/",
-      "created_at": "2026-12-17 01:19:04"
-    },
-    {
-      "id": 4236,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Bakeshop | Bakery | Phone: (503) 946-8884 | Address: 5351 NE Sandy Blvd, Portland, OR 97213 | Rating: 4.7 (174 reviews) | Website: http://www.bakeshoppdx.com/",
-      "created_at": "2026-12-17 01:18:57"
-    },
-    {
-      "id": 4235,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Mudd Works Roastery | Coffee shop | Phone: (503) 236-2326 | Address: 6922 NE Glisan St, Portland, OR 97213 | Rating: 4.9 (310 reviews) | Website: https://muddworks.com/",
-      "created_at": "2026-12-17 01:18:49"
-    },
-    {
-      "id": 4234,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Twisted Croissant & Patisserie | Bakery | Phone: (503) 206-4901 | Address: 1625 SE Bybee Blvd, Portland, OR 97202 | Rating: 4.7 (145 reviews) | Website: http://twistedcroissant.com/",
-      "created_at": "2026-12-17 01:18:42"
-    },
-    {
-      "id": 4233,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Little T American Baker | Bakery | Phone: (503) 238-3458 | Address: 2600 SE Division St, Portland, OR 97202 | Rating: 4.5 (426 reviews) | Website: http://www.littletbaker.com/",
-      "created_at": "2026-12-17 01:18:35"
-    },
-    {
-      "id": 4232,
+      "id": 4354,
       "level": "INFO",
       "module": "SCRAPER",
-      "message": "Skipped 'Sunny Day Coffee & Pastry' (blacklisted aggregator domain: www.instagram.com).",
-      "created_at": "2026-12-17 01:18:27"
+      "message": "No website for 'Avenza Cleaning Services' -> Google Maps listing screenshot saved: screenshots/avenza_cleaning_services_b97924_maps.png",
+      "created_at": "2026-12-17 10:50:43"
     },
     {
-      "id": 4231,
+      "id": 4353,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Twisted Croissant & Patisserie | Bakery | Phone: (503) 477-5514 | Address: 2129 NE Broadway, Portland, OR 97232 | Rating: 4.8 (748 reviews) | Website: http://twistedcroissant.com/",
-      "created_at": "2026-12-17 01:18:21"
+      "message": "REAL BUSINESS #23: Poplin Cleaners | Janitorial service | Phone: +1 704-749-0644 | Address: 525 S Church St, Charlotte, NC 28202, United States | Rating: 4.9 (27 reviews) | Website: https://www.poplincleaners.com/",
+      "created_at": "2026-12-17 10:50:37"
     },
     {
-      "id": 4230,
+      "id": 4352,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Fressen Artisan Bakery | Bakery | Phone: (503) 953-3222 | Address: 7075 NE Glisan St, Portland, OR 97213 | Rating: 4.7 (377 reviews) | Website: http://www.fressenartisanbakery.com/",
-      "created_at": "2026-12-17 01:18:14"
+      "message": "REAL BUSINESS #22: Pioneer Cleaning Company LLC | Janitorial service | Phone: +1 980-415-5400 | Address: 1213 W Morehead St, Charlotte, NC 28208, United States | Rating: 4.9 (41 reviews) | Website: https://www.pioneercleaningcompany.com/",
+      "created_at": "2026-12-17 10:50:31"
     },
     {
-      "id": 4229,
+      "id": 4351,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Artisserie Fine Bakery | Bakery | Phone: (971) 266-8894 | Address: 710 NW 23rd Ave, Portland, OR 97210 | Rating: 4.6 (313 reviews) | Website: http://www.artisserie-finebakery.com/",
-      "created_at": "2026-12-17 01:18:08"
+      "message": "REAL BUSINESS #21: Stratus Clean Charlotte | Janitorial service | Phone: +1 704-594-5941 | Address: 10926 S Tryon St suite g, Charlotte, NC 28273, United States | Rating: 4.6 (28 reviews) | Website: https://www.stratusclean.com/locations/charlotte",
+      "created_at": "2026-12-17 10:50:24"
     },
     {
-      "id": 4228,
+      "id": 4350,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Ken's Artisan Bakery | Bakery | Phone: (503) 248-2202 | Address: 338 NW 21st Ave, Portland, OR 97209 | Rating: 4.7 (1786 reviews) | Website: http://kensartisan.com/",
-      "created_at": "2026-12-17 01:18:01"
+      "message": "REAL BUSINESS #20: Pure Commercial Cleaning | Janitorial service | Phone: +1 704-309-9681 | Address: N/A | Rating: 5.0 (142 reviews) | Website: https://purecommercialcleaning.com/",
+      "created_at": "2026-12-17 10:50:16"
     },
     {
-      "id": 4227,
-      "level": "INFO",
+      "id": 4349,
+      "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "Collected 64 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-17 01:17:52"
+      "message": "REAL BUSINESS #19: Interstate Contract Cleaning Services | Cleaning service | Phone: +1 704-522-7773 | Address: 509 Blairhill Rd, Charlotte, NC 28217, United States | Rating: 4.2 (24 reviews) | Website: https://interstateccs.com/",
+      "created_at": "2026-12-17 10:50:09"
     },
     {
-      "id": 4226,
-      "level": "INFO",
+      "id": 4348,
+      "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Artisan Bakeries & Roasters in Portland, OR, USA' (target 30 new leads)",
-      "created_at": "2026-12-17 01:16:50"
+      "message": "REAL BUSINESS #18: HQ cleaning services LLC | Janitorial service | Phone: +1 267-621-1554 | Address: 8318 Hitchcock Lane, Charlotte, NC 28262, United States | Rating: 5.0 (30 reviews) | Website: https://hqcleaningnc.com/",
+      "created_at": "2026-12-17 10:49:58"
     },
     {
-      "id": 4225,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #40: 'Artisan Bakeries & Roasters' in 'Portland, OR, USA' (Batch Goal: 12 leads).",
-      "created_at": "2026-12-17 01:16:50"
+      "id": 4347,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: CleanNet® of Charlotte | Janitorial service | Phone: +1 704-837-8304 | Address: 205 Regency Executive Park Dr Ste 306, Charlotte, NC 28217, United States | Rating: 4.7 (26 reviews) | Website: https://cleannetnc.com/",
+      "created_at": "2026-12-17 10:49:46"
     },
     {
-      "id": 4224,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@nickyoliver.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 01:16:50"
+      "id": 4346,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: CA Clean | Janitorial service | Phone: +1 704-787-3829 | Address: N/A | Rating: 5.0 (40 reviews) | Website: http://cacleangroup.com/",
+      "created_at": "2026-12-17 10:49:41"
     },
     {
-      "id": 4223,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for hello@daltonstreetsalon.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 01:16:50"
+      "id": 4345,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: HC Cleaners | Janitorial service | Phone: N/A | Address: 809 E Arrowood Rd, Charlotte, NC 28217, United States | Rating: 5.0 (4 reviews) | Website: https://hccleanersnc.com/",
+      "created_at": "2026-12-17 10:49:28"
     },
     {
-      "id": 4222,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for appointments@melissa-salons.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 01:16:49"
+      "id": 4344,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC | Janitorial service | Phone: +1 704-291-2702 | Address: N/A | Rating: 5.0 (8 reviews) | Website: https://brightcorebuildingservices.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp_website",
+      "created_at": "2026-12-17 10:49:22"
     },
     {
-      "id": 4221,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-17 01:16:48"
+      "id": 4343,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Smith Janitorial Service and Floor Care | Janitorial service | Phone: +1 704-537-9644 | Address: 6612 E W.T. Harris Blvd # J, Charlotte, NC 28215, United States | Rating: 5.0 (35 reviews) | Website: https://smithjanitorial.com/",
+      "created_at": "2026-12-17 10:49:16"
+    },
+    {
+      "id": 4342,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Elite Touch Cleaning Services | Janitorial service | Phone: +1 704-266-0623 | Address: 7716 England St Suite B, Charlotte, NC 28273, United States | Rating: 4.9 (88 reviews) | Website: https://elitetouchcleaningservices.com/",
+      "created_at": "2026-12-17 10:49:11"
+    },
+    {
+      "id": 4341,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Commercial Cleaning & Janitorial Group | Cleaners | Phone: +1 704-842-3057 | Address: 1036 Branchview Dr NE, Concord, NC 28025, United States | Rating: 5.0 (23 reviews) | Website: https://commercialcleaningjanitorialgroup.com/",
+      "created_at": "2026-12-17 10:49:03"
+    },
+    {
+      "id": 4340,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Citywide Janitorial LLC | Janitorial service | Phone: +1 980-209-9944 | Address: 1800 Central Ave Ste 305, Charlotte, NC 28205, United States | Rating: 4.9 (19 reviews) | Website: https://citywidejanitors.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "created_at": "2026-12-17 10:48:57"
+    },
+    {
+      "id": 4339,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Jani-King | Commercial Cleaning & Janitorial Services in Charlotte | Janitorial service | Phone: +1 704-782-5464 | Address: 7132 Weddington Rd, Concord, NC 28027, United States | Rating: 4.2 (50 reviews) | Website: https://www.janiking.com/commercial-cleaning/charlotte/?utm_source=JK+Charlotte+Google+My+Business&utm_medium=referral+&utm_campaign=JK+Charlotte+Google+My+Business",
+      "created_at": "2026-12-17 10:48:48"
+    },
+    {
+      "id": 4338,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Anago Cleaning Systems of Charlotte | Janitorial service | Phone: +1 704-326-7576 | Address: 10130 Mallard Creek Rd Suite 300, Charlotte, NC 28262, United States | Rating: 4.8 (29 reviews) | Website: https://anagocleaning.com/charlotte/",
+      "created_at": "2026-12-17 10:48:34"
+    },
+    {
+      "id": 4337,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Maid2Clean Commercial Cleaning Services | Janitorial service | Phone: +1 704-496-2670 | Address: 5960 Fairview Rd Unit 300, Charlotte, NC 28210, United States | Rating: 5.0 (27 reviews) | Website: https://janitorialservicescharlotte.com/",
+      "created_at": "2026-12-17 10:48:28"
+    },
+    {
+      "id": 4336,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Enviro-Master of Charlotte | Janitorial service | Phone: +1 704-486-5448 | Address: 415 Minuet Ln Ste i, Charlotte, NC 28217, United States | Rating: 5.0 (874 reviews) | Website: https://enviro-master.com/commercial-cleaning-locations/charlotte-north-carolina/?utm_source=gbp&utm_medium=organic",
+      "created_at": "2026-12-17 10:48:22"
+    },
+    {
+      "id": 4335,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Carolina Commercial Cleaning | Janitorial service | Phone: +1 704-313-9406 | Address: N/A | Rating: 5.0 (7 reviews) | Website: https://www.carolinacleaningnc.com/",
+      "created_at": "2026-12-17 10:48:15"
+    },
+    {
+      "id": 4334,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Commercial Cleaners of Charlotte | Cleaning service | Phone: +1 704-499-7520 | Address: 322 Lamar Ave #205, Charlotte, NC 28204, United States | Rating: 5.0 (2 reviews) | Website: https://www.officecleanclt.com/",
+      "created_at": "2026-12-17 10:48:08"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 40,
-    "current_city": "Portland, OR, USA",
-    "current_category": "Artisan Bakeries & Roasters",
-    "total_cycles_completed": 40,
-    "last_run_at": "2026-12-17 01:28:15",
+    "rotation_index": 41,
+    "current_city": "Charlotte, NC, USA",
+    "current_category": "Commercial Cleaning & Janitorial",
+    "total_cycles_completed": 41,
+    "last_run_at": "2026-12-17 10:58:19",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
