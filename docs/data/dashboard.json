@@ -1,14 +1,14 @@
 {
   "stats": {
-    "date": "2026-12-16",
-    "current_dow": 3,
-    "total_leads": 493,
-    "today_leads": 23,
-    "high_priority": 138,
+    "date": "2026-12-17",
+    "current_dow": 4,
+    "total_leads": 505,
+    "today_leads": 12,
+    "high_priority": 142,
     "hot_leads": 1,
     "emails_today": 0,
     "daily_email_limit": 60,
-    "whatsapps_today": 8,
+    "whatsapps_today": 4,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 8,
@@ -17,7 +17,7 @@
       "1": 65,
       "2": 93,
       "3": 87,
-      "4": 34,
+      "4": 46,
       "5": 57,
       "6": 82
     },
@@ -26,26 +26,26 @@
       "1": 78,
       "2": 82,
       "3": 109,
-      "4": 58,
+      "4": 73,
       "5": 87,
       "6": 126
     },
-    "lead_growth": "-6.5%",
-    "outreach_growth": "+32.9%",
+    "lead_growth": "-47.1%",
+    "outreach_growth": "-33.0%",
     "filter_counts": {
-      "all": 493,
-      "high_priority": 138,
+      "all": 505,
+      "high_priority": 142,
       "hot": 1,
       "email_sent": 241,
-      "wa_sent": 117,
-      "high_score": 237
+      "wa_sent": 121,
+      "high_score": 245
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Edmonton, AB, Canada",
-      "category": "Auto Body & Collision Shops",
+      "location": "Portland, OR, USA",
+      "category": "Artisan Bakeries & Roasters",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -818,6 +818,872 @@
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 512,
+      "business_name": "Tabor Bread",
+      "category": "Bakery",
+      "location": "Portland, OR, USA",
+      "phone": "(971) 279-5530",
+      "email": "wholesale@taborbread.com",
+      "website": "http://taborbread.com/",
+      "place_url": "https://www.google.com/maps/place/Tabor+Bread/data=!4m7!3m6!1s0x5495a0f3ffc03b6b:0x70e555557892dc48!8m2!3d45.5164791!4d-122.6162839!16s%2Fg%2F1hg501fgf!19sChIJazvA__OglVQRSNySeFVV5XA",
+      "address": "4438 SE Belmont St, Portland, OR 97215",
+      "rating": 4.4,
+      "reviews_count": 837,
+      "reviews_snippet": "Some of the best bread I have ever had! Whole grain sourdough with a lot of care and attention to their flour sourcing, and their pastries are never too sweet. They also have daily bread specials - my favorite is the rye on Wednesdays - but",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 420, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Tabor Bread - Portland's Sourdough Bakery\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/tabor-bread-512.html\", \"instagram_url\": \"https://www.instagram.com/taborbread/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_512_tabor_bread_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_512_tabor_bread_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_512_tabor_bread_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://taborbread.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Tabor Bread",
+      "draft_email_body": "Hi Tabor Bread team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Portland, OR, USA, so I checked out taborbread.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Tabor Bread:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/tabor-bread-512.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Tabor Bread team! Saw your 4.4★ reviews in Portland, OR, USA and noticed a quick mobile conversion gap on taborbread.com. I put together a free modernized website preview for Tabor Bread — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/tabor-bread-512.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 01:22:01",
+      "updated_at": "2026-12-17 01:27:42",
+      "screenshot_desktop": "/screenshots/lead_512_tabor_bread_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_512_tabor_bread_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/taborbread/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/tabor-bread-512.html",
+      "draft_dm_msg": "Hey Tabor Bread! Saw your 4.4★ reviews in Portland, OR, USA and whipped up a free modern mobile redesign preview for taborbread.com: 👉 https://ebadali007.github.io/lead-hunter/demos/tabor-bread-512.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 420,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Tabor Bread - Portland's Sourdough Bakery"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/tabor-bread-512.html",
+        "instagram_url": "https://www.instagram.com/taborbread/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_512_tabor_bread_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_512_tabor_bread_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_512_tabor_bread_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://taborbread.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 511,
+      "business_name": "Roseline Coffee Cafe & Roastery",
+      "category": "Coffee shop",
+      "location": "Portland, OR, USA",
+      "phone": "(503) 809-2890",
+      "email": "",
+      "website": "http://roselinecoffee.com/",
+      "place_url": "https://www.google.com/maps/place/Roseline+Coffee+Cafe+%26+Roastery/data=!4m7!3m6!1s0x5495a194f48f66f1:0xd4377d7c6c6f67f!8m2!3d45.5245982!4d-122.662453!16s%2Fg%2F11ry8kpx_c!19sChIJ8WaP9JShlVQRf_bGxtd3Qw0",
+      "address": "321 NE Davis St, Portland, OR 97232",
+      "rating": 4.7,
+      "reviews_count": 214,
+      "reviews_snippet": "Roseline Coffee is undoubtedly one of Portland’s more highly regarded coffee shops, and it’s easy to see why. The interior is beautifully designed, with thoughtful decor and an inviting atmosphere that makes it a great place to settle in, …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 841, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Roseline Coffee\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/roseline-coffee-cafe-roastery-511.html\", \"instagram_url\": \"https://www.instagram.com/roselinecoffee/\", \"facebook_url\": \"https://www.facebook.com/roselinecoffee\", \"contact_form_url\": \"http://roselinecoffee.com/pages/contact-us\", \"screenshot_url\": \"/screenshots/lead_511_roseline_coffee_cafe_roastery_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_511_roseline_coffee_cafe_roastery_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_511_roseline_coffee_cafe_roastery_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://roselinecoffee.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Roseline Coffee Cafe & Roastery",
+      "draft_email_body": "Hi Roseline Coffee Cafe & Roastery team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Portland, OR, USA, so I checked out roselinecoffee.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Roseline Coffee Cafe & Roastery:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/roseline-coffee-cafe-roastery-511.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Roseline Coffee Cafe & Roastery team! Saw your 4.7★ reviews in Portland, OR, USA and noticed a quick mobile conversion gap on roselinecoffee.com. I put together a free modernized website preview for Roseline Coffee Cafe & Roastery — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/roseline-coffee-cafe-roastery-511.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 01:22:01",
+      "updated_at": "2026-12-17 01:27:14",
+      "screenshot_desktop": "/screenshots/lead_511_roseline_coffee_cafe_roastery_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_511_roseline_coffee_cafe_roastery_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/roselinecoffee/",
+      "facebook_url": "https://www.facebook.com/roselinecoffee",
+      "contact_form_url": "http://roselinecoffee.com/pages/contact-us",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/roseline-coffee-cafe-roastery-511.html",
+      "draft_dm_msg": "Hey Roseline Coffee Cafe & Roastery! Saw your 4.7★ reviews in Portland, OR, USA and whipped up a free modern mobile redesign preview for roselinecoffee.com: 👉 https://ebadali007.github.io/lead-hunter/demos/roseline-coffee-cafe-roastery-511.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 841,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Roseline Coffee"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/roseline-coffee-cafe-roastery-511.html",
+        "instagram_url": "https://www.instagram.com/roselinecoffee/",
+        "facebook_url": "https://www.facebook.com/roselinecoffee",
+        "contact_form_url": "http://roselinecoffee.com/pages/contact-us",
+        "screenshot_url": "/screenshots/lead_511_roseline_coffee_cafe_roastery_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_511_roseline_coffee_cafe_roastery_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_511_roseline_coffee_cafe_roastery_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://roselinecoffee.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 510,
+      "business_name": "The Brewers Bread",
+      "category": "Bakery",
+      "location": "Portland, OR, USA",
+      "phone": "(503) 206-5353",
+      "email": "info@thebrewersbread.com",
+      "website": "http://thebrewersbread.com/",
+      "place_url": "https://www.google.com/maps/place/The+Brewers+Bread/data=!4m7!3m6!1s0x5495093551dc6ea1:0xbf7066f75a52f1e0!8m2!3d45.5367043!4d-122.7050117!16s%2Fg%2F11tx85m4l1!19sChIJoW7cUTUJlVQR4PFSWvdmcL8",
+      "address": "2600 NW Vaughn St, Portland, OR 97210",
+      "rating": 4.9,
+      "reviews_count": 207,
+      "reviews_snippet": "Love having such a great little bakery nearby! Their sandwiches and pastries are so delicious and fresh and I have yet to try something I didn't love. I especially love the ham & gruyere sandwich and sausage & gruyere breakfast sandwich. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 288, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Home - The Brewer's Bread\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-brewers-bread-510.html\", \"instagram_url\": \"https://www.instagram.com/thebrewersbread/\", \"facebook_url\": \"https://www.facebook.com/TheBrewersBread\", \"contact_form_url\": \"https://thebrewersbread.com/contact/#\", \"screenshot_url\": \"/screenshots/lead_510_the_brewers_bread_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_510_the_brewers_bread_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_510_the_brewers_bread_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://thebrewersbread.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for The Brewers Bread",
+      "draft_email_body": "Hi The Brewers Bread team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Portland, OR, USA, so I checked out thebrewersbread.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for The Brewers Bread:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/the-brewers-bread-510.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi The Brewers Bread team! Saw your 4.9★ reviews in Portland, OR, USA and noticed a quick mobile conversion gap on thebrewersbread.com. I put together a free modernized website preview for The Brewers Bread — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-brewers-bread-510.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 01:22:01",
+      "updated_at": "2026-12-17 01:26:29",
+      "screenshot_desktop": "/screenshots/lead_510_the_brewers_bread_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_510_the_brewers_bread_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/thebrewersbread/",
+      "facebook_url": "https://www.facebook.com/TheBrewersBread",
+      "contact_form_url": "https://thebrewersbread.com/contact/#",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-brewers-bread-510.html",
+      "draft_dm_msg": "Hey The Brewers Bread! Saw your 4.9★ reviews in Portland, OR, USA and whipped up a free modern mobile redesign preview for thebrewersbread.com: 👉 https://ebadali007.github.io/lead-hunter/demos/the-brewers-bread-510.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 288,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Home - The Brewer's Bread"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-brewers-bread-510.html",
+        "instagram_url": "https://www.instagram.com/thebrewersbread/",
+        "facebook_url": "https://www.facebook.com/TheBrewersBread",
+        "contact_form_url": "https://thebrewersbread.com/contact/#",
+        "screenshot_url": "/screenshots/lead_510_the_brewers_bread_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_510_the_brewers_bread_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_510_the_brewers_bread_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://thebrewersbread.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 509,
+      "business_name": "St. Honoré Bakery SE Division",
+      "category": "Bakery",
+      "location": "Portland, OR, USA",
+      "phone": "(971) 279-4433",
+      "email": "",
+      "website": "http://www.sainthonorebakery.com/",
+      "place_url": "https://www.google.com/maps/place/St.+Honor%C3%A9+Bakery+SE+Division/data=!4m7!3m6!1s0x5495a0866dbc0eb3:0x7b7a30838c6bc7d7!8m2!3d45.5048878!4d-122.6307388!16s%2Fg%2F1ptww4z5m!19sChIJsw68bYaglVQR18drjIMwens",
+      "address": "3333 SE Division St, Portland, OR 97202",
+      "rating": 4.4,
+      "reviews_count": 877,
+      "reviews_snippet": "St. Honore has some of the best croissants in Portland. No matter which location you visit, you'll have an amazing experience. The staff is always friendly, and the bakery items are consistently fresh and unbeatable. This location is great,",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 483, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"French Bakery Portland | St. Honoré Boulangerie\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/st-honor-bakery-se-division-509.html\", \"instagram_url\": \"https://www.instagram.com/sthonorebakery/\", \"facebook_url\": \"https://www.facebook.com/SaintHonoreBakery\", \"contact_form_url\": \"http://www.sainthonorebakery.com/contact-us#collapseWholeSaleForm\", \"screenshot_url\": \"/screenshots/lead_509_st_honor_bakery_se_division_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_509_st_honor_bakery_se_division_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_509_st_honor_bakery_se_division_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.sainthonorebakery.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for St. Honoré Bakery SE Division",
+      "draft_email_body": "Hi St. Honoré Bakery SE Division team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Portland, OR, USA, so I checked out sainthonorebakery.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for St. Honoré Bakery SE Division:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/st-honor-bakery-se-division-509.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi St. Honoré Bakery SE Division team! Saw your 4.4★ reviews in Portland, OR, USA and noticed a quick mobile conversion gap on sainthonorebakery.com. I put together a free modernized website preview for St. Honoré Bakery SE Division — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/st-honor-bakery-se-division-509.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 01:22:01",
+      "updated_at": "2026-12-17 01:25:57",
+      "screenshot_desktop": "/screenshots/lead_509_st_honor_bakery_se_division_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_509_st_honor_bakery_se_division_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/sthonorebakery/",
+      "facebook_url": "https://www.facebook.com/SaintHonoreBakery",
+      "contact_form_url": "http://www.sainthonorebakery.com/contact-us#collapseWholeSaleForm",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/st-honor-bakery-se-division-509.html",
+      "draft_dm_msg": "Hey St. Honoré Bakery SE Division! Saw your 4.4★ reviews in Portland, OR, USA and whipped up a free modern mobile redesign preview for sainthonorebakery.com: 👉 https://ebadali007.github.io/lead-hunter/demos/st-honor-bakery-se-division-509.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 483,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "French Bakery Portland | St. Honoré Boulangerie"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/st-honor-bakery-se-division-509.html",
+        "instagram_url": "https://www.instagram.com/sthonorebakery/",
+        "facebook_url": "https://www.facebook.com/SaintHonoreBakery",
+        "contact_form_url": "http://www.sainthonorebakery.com/contact-us#collapseWholeSaleForm",
+        "screenshot_url": "/screenshots/lead_509_st_honor_bakery_se_division_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_509_st_honor_bakery_se_division_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_509_st_honor_bakery_se_division_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.sainthonorebakery.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 508,
+      "business_name": "Crema Coffee + Bakery",
+      "category": "Bakery",
+      "location": "Portland, OR, USA",
+      "phone": "(503) 234-0206",
+      "email": "",
+      "website": "http://cremabakery.com/",
+      "place_url": "https://www.google.com/maps/place/Crema+Coffee+%2B+Bakery/data=!4m7!3m6!1s0x5495a0bef903ee7b:0x857b8582ddbde3a!8m2!3d45.5220151!4d-122.6374655!16s%2Fg%2F1v93_sks!19sChIJe-4D-b6glVQROt7bLVi4Vwg",
+      "address": "2728 SE Ankeny St, Portland, OR 97214",
+      "rating": 4.4,
+      "reviews_count": 971,
+      "reviews_snippet": "SKY!!!! What an awesome barista at Crema in Portland Oregon. The drinks are spot on and the atmosphere is open and inviting. We got hot chocolate and quad shot coffee with a delicate Carmel touch. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 210, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Crema Coffee + Bakery\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/crema-coffee-bakery-508.html\", \"instagram_url\": \"https://www.instagram.com/CremaPDX/\", \"facebook_url\": \"https://www.facebook.com/people/Crema-Coffee-Bakery/100067063296476\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_508_crema_coffee_bakery_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_508_crema_coffee_bakery_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_508_crema_coffee_bakery_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://cremabakery.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Crema Coffee + Bakery",
+      "draft_email_body": "Hi Crema Coffee + Bakery team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Portland, OR, USA, so I checked out cremabakery.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Crema Coffee + Bakery:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/crema-coffee-bakery-508.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Crema Coffee + Bakery team! Saw your 4.4★ reviews in Portland, OR, USA and noticed a quick mobile conversion gap on cremabakery.com. I put together a free modernized website preview for Crema Coffee + Bakery — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/crema-coffee-bakery-508.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 01:22:01",
+      "updated_at": "2026-12-17 01:25:21",
+      "screenshot_desktop": "/screenshots/lead_508_crema_coffee_bakery_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_508_crema_coffee_bakery_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/CremaPDX/",
+      "facebook_url": "https://www.facebook.com/people/Crema-Coffee-Bakery/100067063296476",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/crema-coffee-bakery-508.html",
+      "draft_dm_msg": "Hey Crema Coffee + Bakery! Saw your 4.4★ reviews in Portland, OR, USA and whipped up a free modern mobile redesign preview for cremabakery.com: 👉 https://ebadali007.github.io/lead-hunter/demos/crema-coffee-bakery-508.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 210,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Crema Coffee + Bakery"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/crema-coffee-bakery-508.html",
+        "instagram_url": "https://www.instagram.com/CremaPDX/",
+        "facebook_url": "https://www.facebook.com/people/Crema-Coffee-Bakery/100067063296476",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_508_crema_coffee_bakery_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_508_crema_coffee_bakery_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_508_crema_coffee_bakery_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://cremabakery.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 507,
+      "business_name": "Bakeshop",
+      "category": "Bakery",
+      "location": "Portland, OR, USA",
+      "phone": "(503) 946-8884",
+      "email": "info@bakeshoppdx.com",
+      "website": "http://www.bakeshoppdx.com/",
+      "place_url": "https://www.google.com/maps/place/Bakeshop/data=!4m7!3m6!1s0x5495a12f11284b33:0xfae9f3cea928a0be!8m2!3d45.540971!4d-122.6081363!16s%2Fg%2F1hc6f3hdz!19sChIJM0soES-hlVQRvqAoqc7z6fo",
+      "address": "5351 NE Sandy Blvd, Portland, OR 97213",
+      "rating": 4.7,
+      "reviews_count": 174,
+      "reviews_snippet": "We ordered pies and quiches for Thanksgiving, as well as got 4 pastries and a slice of cheesecake. The pies were good (apple and pecan) but not the best I’ve had and probably not worth $45. The quiche was completely not set and fell apart,",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 266, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Bakeshop | Local Pickup & Delivery + Nationwide Shipping on Goldbelly\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/bakeshop-507.html\", \"instagram_url\": \"https://www.instagram.com/bakeshoppdx/\", \"facebook_url\": \"https://www.facebook.com/bakeshoppdx\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_507_bakeshop_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_507_bakeshop_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_507_bakeshop_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.bakeshoppdx.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Bakeshop",
+      "draft_email_body": "Hi Bakeshop team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Portland, OR, USA, so I checked out bakeshoppdx.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Bakeshop:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/bakeshop-507.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Bakeshop team! Saw your 4.7★ reviews in Portland, OR, USA and noticed a quick mobile conversion gap on bakeshoppdx.com. I put together a free modernized website preview for Bakeshop — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/bakeshop-507.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 01:22:01",
+      "updated_at": "2026-12-17 01:24:52",
+      "screenshot_desktop": "/screenshots/lead_507_bakeshop_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_507_bakeshop_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/bakeshoppdx/",
+      "facebook_url": "https://www.facebook.com/bakeshoppdx",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bakeshop-507.html",
+      "draft_dm_msg": "Hey Bakeshop! Saw your 4.7★ reviews in Portland, OR, USA and whipped up a free modern mobile redesign preview for bakeshoppdx.com: 👉 https://ebadali007.github.io/lead-hunter/demos/bakeshop-507.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 266,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Bakeshop | Local Pickup & Delivery + Nationwide Shipping on Goldbelly"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bakeshop-507.html",
+        "instagram_url": "https://www.instagram.com/bakeshoppdx/",
+        "facebook_url": "https://www.facebook.com/bakeshoppdx",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_507_bakeshop_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_507_bakeshop_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_507_bakeshop_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.bakeshoppdx.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 506,
+      "business_name": "Twisted Croissant & Patisserie",
+      "category": "Bakery",
+      "location": "Portland, OR, USA",
+      "phone": "(503) 206-4901",
+      "email": "twistedportland@gmail.com",
+      "website": "http://twistedcroissant.com/",
+      "place_url": "https://www.google.com/maps/place/Twisted+Croissant+%26+Patisserie/data=!4m7!3m6!1s0x54950b94090342df:0x4a5e48d2063c69c3!8m2!3d45.473862!4d-122.6492009!16s%2Fg%2F11s0rj8r72!19sChIJ30IDCZQLlVQRw2k8BtJIXko",
+      "address": "1625 SE Bybee Blvd, Portland, OR 97202",
+      "rating": 4.7,
+      "reviews_count": 145,
+      "reviews_snippet": "Had a bad experience at the coffee shop across the street so left there and came here in hopes of a better experience. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 231, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Twisted Patisserie\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-506.html\", \"instagram_url\": \"https://www.instagram.com/twisted_croissant/\", \"facebook_url\": \"https://www.facebook.com/twistedportland\", \"contact_form_url\": \"https://www.twistedcroissant.com/contact-us\", \"screenshot_url\": \"/screenshots/lead_506_twisted_croissant_patisserie_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_506_twisted_croissant_patisserie_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_506_twisted_croissant_patisserie_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://twistedcroissant.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Twisted Croissant & Patisserie",
+      "draft_email_body": "Hi Twisted Croissant & Patisserie team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Portland, OR, USA, so I checked out twistedcroissant.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Twisted Croissant & Patisserie:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-506.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Twisted Croissant & Patisserie team! Saw your 4.7★ reviews in Portland, OR, USA and noticed a quick mobile conversion gap on twistedcroissant.com. I put together a free modernized website preview for Twisted Croissant & Patisserie — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-506.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 01:22:01",
+      "updated_at": "2026-12-17 01:24:17",
+      "screenshot_desktop": "/screenshots/lead_506_twisted_croissant_patisserie_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_506_twisted_croissant_patisserie_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/twisted_croissant/",
+      "facebook_url": "https://www.facebook.com/twistedportland",
+      "contact_form_url": "https://www.twistedcroissant.com/contact-us",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-506.html",
+      "draft_dm_msg": "Hey Twisted Croissant & Patisserie! Saw your 4.7★ reviews in Portland, OR, USA and whipped up a free modern mobile redesign preview for twistedcroissant.com: 👉 https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-506.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 231,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Twisted Patisserie"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-506.html",
+        "instagram_url": "https://www.instagram.com/twisted_croissant/",
+        "facebook_url": "https://www.facebook.com/twistedportland",
+        "contact_form_url": "https://www.twistedcroissant.com/contact-us",
+        "screenshot_url": "/screenshots/lead_506_twisted_croissant_patisserie_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_506_twisted_croissant_patisserie_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_506_twisted_croissant_patisserie_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://twistedcroissant.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 505,
+      "business_name": "Twisted Croissant & Patisserie",
+      "category": "Bakery",
+      "location": "Portland, OR, USA",
+      "phone": "(503) 477-5514",
+      "email": "twistedportland@gmail.com",
+      "website": "http://twistedcroissant.com/",
+      "place_url": "https://www.google.com/maps/place/Twisted+Croissant+%26+Patisserie/data=!4m7!3m6!1s0x54950c2055555555:0x5460c4caa171a6a!8m2!3d45.5351736!4d-122.6441567!16s%2Fg%2F11fkll9h_d!19sChIJVVVVVSAMlVQRahoXqkwMRgU",
+      "address": "2129 NE Broadway, Portland, OR 97232",
+      "rating": 4.8,
+      "reviews_count": 748,
+      "reviews_snippet": "The gentleman who helped us was very kind and provided good conversation. He explained the choices (the ones left bc we arrived later in the day, which is a tell sign of a great establishment), he told us about the other locations, the …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 236, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Twisted Patisserie\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-505.html\", \"instagram_url\": \"https://www.instagram.com/twisted_croissant/\", \"facebook_url\": \"https://www.facebook.com/twistedportland\", \"contact_form_url\": \"https://www.twistedcroissant.com/contact-us\", \"screenshot_url\": \"/screenshots/lead_505_twisted_croissant_patisserie_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_505_twisted_croissant_patisserie_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_505_twisted_croissant_patisserie_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://twistedcroissant.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Twisted Croissant & Patisserie",
+      "draft_email_body": "Hi Twisted Croissant & Patisserie team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Portland, OR, USA, so I checked out twistedcroissant.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Twisted Croissant & Patisserie:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-505.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Twisted Croissant & Patisserie team! Saw your 4.8★ reviews in Portland, OR, USA and noticed a quick mobile conversion gap on twistedcroissant.com. I put together a free modernized website preview for Twisted Croissant & Patisserie — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-505.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 01:22:01",
+      "updated_at": "2026-12-17 01:23:46",
+      "screenshot_desktop": "/screenshots/lead_505_twisted_croissant_patisserie_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_505_twisted_croissant_patisserie_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/twisted_croissant/",
+      "facebook_url": "https://www.facebook.com/twistedportland",
+      "contact_form_url": "https://www.twistedcroissant.com/contact-us",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-505.html",
+      "draft_dm_msg": "Hey Twisted Croissant & Patisserie! Saw your 4.8★ reviews in Portland, OR, USA and whipped up a free modern mobile redesign preview for twistedcroissant.com: 👉 https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-505.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 236,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Twisted Patisserie"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-505.html",
+        "instagram_url": "https://www.instagram.com/twisted_croissant/",
+        "facebook_url": "https://www.facebook.com/twistedportland",
+        "contact_form_url": "https://www.twistedcroissant.com/contact-us",
+        "screenshot_url": "/screenshots/lead_505_twisted_croissant_patisserie_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_505_twisted_croissant_patisserie_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_505_twisted_croissant_patisserie_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://twistedcroissant.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 504,
+      "business_name": "Fressen Artisan Bakery",
+      "category": "Bakery",
+      "location": "Portland, OR, USA",
+      "phone": "(503) 953-3222",
+      "email": "orders@fressenartisanbakery.com",
+      "website": "http://www.fressenartisanbakery.com/",
+      "place_url": "https://www.google.com/maps/place/Fressen+Artisan+Bakery/data=!4m7!3m6!1s0x5495a11ba1189443:0x39610244ef4c9818!8m2!3d45.5267019!4d-122.5900822!16s%2Fg%2F1233pt88b!19sChIJQ5QYoRuhlVQRGJhM70QCYTk",
+      "address": "7075 NE Glisan St, Portland, OR 97213",
+      "rating": 4.7,
+      "reviews_count": 377,
+      "reviews_snippet": "Everything is top-notch.\nThe quality of the baked good are upper shelf for sure  The quiche Lorraine is definitely the best ever. No scrimping on ingredients here!!!. The pretzel bun …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 182, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Fressen Artisan Bakery\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/fressen-artisan-bakery-504.html\", \"instagram_url\": \"https://www.instagram.com/fressenportland/\", \"facebook_url\": \"http://facebook.com/fressenportland\", \"contact_form_url\": \"https://www.fressenartisanbakery.com/contact\", \"screenshot_url\": \"/screenshots/lead_504_fressen_artisan_bakery_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_504_fressen_artisan_bakery_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_504_fressen_artisan_bakery_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.fressenartisanbakery.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Fressen Artisan Bakery",
+      "draft_email_body": "Hi Fressen Artisan Bakery team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Portland, OR, USA, so I checked out fressenartisanbakery.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Fressen Artisan Bakery:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/fressen-artisan-bakery-504.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Fressen Artisan Bakery team! Saw your 4.7★ reviews in Portland, OR, USA and noticed a quick mobile conversion gap on fressenartisanbakery.com. I put together a free modernized website preview for Fressen Artisan Bakery — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/fressen-artisan-bakery-504.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 01:22:01",
+      "updated_at": "2026-12-17 01:23:04",
+      "screenshot_desktop": "/screenshots/lead_504_fressen_artisan_bakery_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_504_fressen_artisan_bakery_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/fressenportland/",
+      "facebook_url": "http://facebook.com/fressenportland",
+      "contact_form_url": "https://www.fressenartisanbakery.com/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/fressen-artisan-bakery-504.html",
+      "draft_dm_msg": "Hey Fressen Artisan Bakery! Saw your 4.7★ reviews in Portland, OR, USA and whipped up a free modern mobile redesign preview for fressenartisanbakery.com: 👉 https://ebadali007.github.io/lead-hunter/demos/fressen-artisan-bakery-504.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 182,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Fressen Artisan Bakery"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/fressen-artisan-bakery-504.html",
+        "instagram_url": "https://www.instagram.com/fressenportland/",
+        "facebook_url": "http://facebook.com/fressenportland",
+        "contact_form_url": "https://www.fressenartisanbakery.com/contact",
+        "screenshot_url": "/screenshots/lead_504_fressen_artisan_bakery_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_504_fressen_artisan_bakery_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_504_fressen_artisan_bakery_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.fressenartisanbakery.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 503,
+      "business_name": "Artisserie Fine Bakery",
+      "category": "Bakery",
+      "location": "Portland, OR, USA",
+      "phone": "(971) 266-8894",
+      "email": "info@artisserie-finebakery.com",
+      "website": "http://www.artisserie-finebakery.com/",
+      "place_url": "https://www.google.com/maps/place/Artisserie+Fine+Bakery/data=!4m7!3m6!1s0x54950949f11e0129:0xd003672fd5e5bd36!8m2!3d45.527903!4d-122.6983196!16s%2Fg%2F11jzw4g94v!19sChIJKQEe8UkJlVQRNr3l1S9nA9A",
+      "address": "710 NW 23rd Ave, Portland, OR 97210",
+      "rating": 4.6,
+      "reviews_count": 313,
+      "reviews_snippet": "The workers were very kind and asked about how we liked the pastries we got, the presentation was flawless! The variety was very good and the ambience was lovely. It felt like we were in a pastry shop in France. We got the chocolate …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 259, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Artisserie Fine Bakery | French Patisserie in Portland\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/artisserie-fine-bakery-503.html\", \"instagram_url\": \"https://www.instagram.com/artisserie_finebakery/\", \"facebook_url\": \"https://www.facebook.com/p/Artisserie-Fine-Bakery-100091080066120\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_503_artisserie_fine_bakery_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_503_artisserie_fine_bakery_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_503_artisserie_fine_bakery_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.artisserie-finebakery.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Artisserie Fine Bakery",
+      "draft_email_body": "Hi Artisserie Fine Bakery team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Portland, OR, USA, so I checked out artisserie-finebakery.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Artisserie Fine Bakery:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/artisserie-fine-bakery-503.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Artisserie Fine Bakery team! Saw your 4.6★ reviews in Portland, OR, USA and noticed a quick mobile conversion gap on artisserie-finebakery.com. I put together a free modernized website preview for Artisserie Fine Bakery — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/artisserie-fine-bakery-503.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 01:22:01",
+      "updated_at": "2026-12-17 01:22:36",
+      "screenshot_desktop": "/screenshots/lead_503_artisserie_fine_bakery_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_503_artisserie_fine_bakery_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/artisserie_finebakery/",
+      "facebook_url": "https://www.facebook.com/p/Artisserie-Fine-Bakery-100091080066120",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/artisserie-fine-bakery-503.html",
+      "draft_dm_msg": "Hey Artisserie Fine Bakery! Saw your 4.6★ reviews in Portland, OR, USA and whipped up a free modern mobile redesign preview for artisserie-finebakery.com: 👉 https://ebadali007.github.io/lead-hunter/demos/artisserie-fine-bakery-503.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 259,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Artisserie Fine Bakery | French Patisserie in Portland"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/artisserie-fine-bakery-503.html",
+        "instagram_url": "https://www.instagram.com/artisserie_finebakery/",
+        "facebook_url": "https://www.facebook.com/p/Artisserie-Fine-Bakery-100091080066120",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_503_artisserie_fine_bakery_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_503_artisserie_fine_bakery_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_503_artisserie_fine_bakery_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.artisserie-finebakery.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 502,
+      "business_name": "Ken's Artisan Bakery",
+      "category": "Bakery",
+      "location": "Portland, OR, USA",
+      "phone": "(503) 248-2202",
+      "email": "",
+      "website": "http://kensartisan.com/",
+      "place_url": "https://www.google.com/maps/place/Ken%27s+Artisan+Bakery/data=!4m7!3m6!1s0x549509f704572735:0x7ad948e429241faa!8m2!3d45.5254704!4d-122.6942454!16s%2Fm%2F0x2ztwd!19sChIJNSdXBPcJlVQRqh8kKeRI2Xo",
+      "address": "338 NW 21st Ave, Portland, OR 97209",
+      "rating": 4.7,
+      "reviews_count": 1786,
+      "reviews_snippet": "Really classy. Smells are amazing on entry. Stopped in after a trip to the nail salon next door. Beautiful atmosphere. Great Customer service. Got the fresh berry tart twice. So good. Had to get something savory from their menu and opted …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 298, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Ken's Artisan\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/ken-s-artisan-bakery-502.html\", \"instagram_url\": \"https://www.instagram.com/kensartisan/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_502_ken_s_artisan_bakery_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_502_ken_s_artisan_bakery_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_502_ken_s_artisan_bakery_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://kensartisan.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Ken's Artisan Bakery",
+      "draft_email_body": "Hi Ken's Artisan Bakery team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Portland, OR, USA, so I checked out kensartisan.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Ken's Artisan Bakery:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/ken-s-artisan-bakery-502.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Ken's Artisan Bakery team! Saw your 4.7★ reviews in Portland, OR, USA and noticed a quick mobile conversion gap on kensartisan.com. I put together a free modernized website preview for Ken's Artisan Bakery — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/ken-s-artisan-bakery-502.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 01:22:01",
+      "updated_at": "2026-12-17 01:22:09",
+      "screenshot_desktop": "/screenshots/lead_502_ken_s_artisan_bakery_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_502_ken_s_artisan_bakery_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/kensartisan/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ken-s-artisan-bakery-502.html",
+      "draft_dm_msg": "Hey Ken's Artisan Bakery! Saw your 4.7★ reviews in Portland, OR, USA and whipped up a free modern mobile redesign preview for kensartisan.com: 👉 https://ebadali007.github.io/lead-hunter/demos/ken-s-artisan-bakery-502.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 298,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Ken's Artisan"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ken-s-artisan-bakery-502.html",
+        "instagram_url": "https://www.instagram.com/kensartisan/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_502_ken_s_artisan_bakery_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_502_ken_s_artisan_bakery_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_502_ken_s_artisan_bakery_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://kensartisan.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -15820,6 +16686,82 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 513,
+      "business_name": "Dana's Breads",
+      "category": "Bakery",
+      "location": "Portland, OR, USA",
+      "phone": "(503) 333-8043",
+      "email": "danasbreads@gmail.com",
+      "website": "https://danasbreads.com/",
+      "place_url": "https://www.google.com/maps/place/Dana%27s+Breads/data=!4m7!3m6!1s0x380a9d3cafb92a1:0xce5e77b40f782a9d!8m2!3d45.5489741!4d-122.8102669!16s%2Fg%2F11vc840swt!19sChIJoZL7ytOpgAMRnSp4D7R3Xs4",
+      "address": "4062 NW Saltzman Rd, Portland, OR 97229",
+      "rating": 5.0,
+      "reviews_count": 81,
+      "reviews_snippet": "Sooo good. We drove by and saw the sign on the road. Got a walnut bread and cardamon bun. Came back later that day to get 3 more buns :).\nSuper nice quality baking and night to have such a place in this quite …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 277, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Dana's Breads Store\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/dana-s-breads-513.html\", \"instagram_url\": \"https://www.instagram.com/danasbreads/\", \"facebook_url\": \"https://www.facebook.com/danasbreads\", \"contact_form_url\": \"https://danasbreads.com/pages/contact\", \"screenshot_url\": \"/screenshots/lead_513_dana_s_breads_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_513_dana_s_breads_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_513_dana_s_breads_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://danasbreads.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Dana's Breads",
+      "draft_email_body": "Hi Dana's Breads team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Portland, OR, USA, so I checked out danasbreads.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Dana's Breads:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/dana-s-breads-513.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Dana's Breads team! Saw your 5.0★ reviews in Portland, OR, USA and noticed a quick mobile conversion gap on danasbreads.com. I put together a free modernized website preview for Dana's Breads — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/dana-s-breads-513.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 01:22:01",
+      "updated_at": "2026-12-17 01:28:14",
+      "screenshot_desktop": "/screenshots/lead_513_dana_s_breads_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_513_dana_s_breads_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/danasbreads/",
+      "facebook_url": "https://www.facebook.com/danasbreads",
+      "contact_form_url": "https://danasbreads.com/pages/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/dana-s-breads-513.html",
+      "draft_dm_msg": "Hey Dana's Breads! Saw your 5.0★ reviews in Portland, OR, USA and whipped up a free modern mobile redesign preview for danasbreads.com: 👉 https://ebadali007.github.io/lead-hunter/demos/dana-s-breads-513.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 277,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Dana's Breads Store"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/dana-s-breads-513.html",
+        "instagram_url": "https://www.instagram.com/danasbreads/",
+        "facebook_url": "https://www.facebook.com/danasbreads",
+        "contact_form_url": "https://danasbreads.com/pages/contact",
+        "screenshot_url": "/screenshots/lead_513_dana_s_breads_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_513_dana_s_breads_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_513_dana_s_breads_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://danasbreads.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -35398,714 +36340,714 @@
   ],
   "logs": [
     {
-      "id": 4218,
+      "id": 4320,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Auto Body & Collision Shops' in 'Edmonton, AB, Canada'. Dispatched 1 outreach messages. Daily emails: 1/60.",
-      "created_at": "2026-12-16 18:51:47"
+      "message": "🏁 AutoPilot Cycle completed for 'Artisan Bakeries & Roasters' in 'Portland, OR, USA'. Dispatched 4 outreach messages. Daily emails: 4/60.",
+      "created_at": "2026-12-17 01:28:15"
     },
     {
-      "id": 4217,
+      "id": 4319,
       "level": "WARN",
       "module": "EMAIL",
       "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-16 18:51:47"
+      "created_at": "2026-12-17 01:28:15"
     },
     {
-      "id": 4216,
+      "id": 4318,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for anthonysautobody777@gmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-16 18:51:47"
+      "message": "Gmail SMTP error for danasbreads@gmail.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 01:28:14"
     },
     {
-      "id": 4215,
+      "id": 4317,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Anthony's Auto Body' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/anthony-s-auto-body-501.html",
-      "created_at": "2026-12-16 18:51:47"
+      "message": "Audit + Live Demo complete for 'Dana's Breads' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/dana-s-breads-513.html",
+      "created_at": "2026-12-17 01:28:14"
     },
     {
-      "id": 4214,
+      "id": 4316,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Anthony's Auto Body' -> Desktop: screenshots/lead_501_anthony_s_auto_body_desktop.png | Mobile: screenshots/lead_501_anthony_s_auto_body_mobile.png",
-      "created_at": "2026-12-16 18:51:46"
+      "message": "Live Website Screenshots captured for 'Dana's Breads' -> Desktop: screenshots/lead_513_dana_s_breads_desktop.png | Mobile: screenshots/lead_513_dana_s_breads_mobile.png",
+      "created_at": "2026-12-17 01:28:12"
     },
     {
-      "id": 4213,
+      "id": 4315,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Anthony's Auto Body' (https://anthonysautobody.ca/) & capturing screenshots...",
-      "created_at": "2026-12-16 18:51:40"
+      "message": "Auditing 'Dana's Breads' (https://danasbreads.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 01:28:06"
     },
     {
-      "id": 4212,
+      "id": 4314,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for southgate@dougsplace.com: Connection unexpectedly closed",
-      "created_at": "2026-12-16 18:51:25"
+      "message": "Gmail SMTP error for wholesale@taborbread.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 01:27:43"
     },
     {
-      "id": 4211,
+      "id": 4313,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'ACX Southgate (formerly Doug's Place Southgate)' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/acx-southgate-formerly-doug-s-place-southgate-500.html",
-      "created_at": "2026-12-16 18:51:25"
+      "message": "Audit + Live Demo complete for 'Tabor Bread' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/tabor-bread-512.html",
+      "created_at": "2026-12-17 01:27:42"
     },
     {
-      "id": 4210,
+      "id": 4312,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'ACX Southgate (formerly Doug's Place Southgate)' -> Desktop: screenshots/lead_500_acx_southgate_formerly_doug_s_place_southgate_desktop.png | Mobile: screenshots/lead_500_acx_southgate_formerly_doug_s_place_southgate_mobile.png",
-      "created_at": "2026-12-16 18:51:25"
+      "message": "Live Website Screenshots captured for 'Tabor Bread' -> Desktop: screenshots/lead_512_tabor_bread_desktop.png | Mobile: screenshots/lead_512_tabor_bread_mobile.png",
+      "created_at": "2026-12-17 01:27:40"
     },
     {
-      "id": 4209,
+      "id": 4311,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'ACX Southgate (formerly Doug's Place Southgate)' (https://acx.auto/southgate) & capturing screenshots...",
-      "created_at": "2026-12-16 18:51:19"
+      "message": "Auditing 'Tabor Bread' (http://taborbread.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 01:27:33"
     },
     {
-      "id": 4208,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for modern@acx.auto: Connection unexpectedly closed",
-      "created_at": "2026-12-16 18:51:02"
-    },
-    {
-      "id": 4207,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'ACX Modern (156 st)' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/acx-modern-156-st-499.html",
-      "created_at": "2026-12-16 18:51:02"
-    },
-    {
-      "id": 4206,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'ACX Modern (156 st)' -> Desktop: screenshots/lead_499_acx_modern_156_st_desktop.png | Mobile: screenshots/lead_499_acx_modern_156_st_mobile.png",
-      "created_at": "2026-12-16 18:51:01"
-    },
-    {
-      "id": 4205,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'ACX Modern (156 st)' (https://acx.auto/modern) & capturing screenshots...",
-      "created_at": "2026-12-16 18:50:56"
-    },
-    {
-      "id": 4204,
+      "id": 4310,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 1/11] Contacted 'Freeway Auto Body Ltd' via WhatsApp/Phone at +1 780-465-4181",
-      "created_at": "2026-12-16 18:50:38"
+      "message": "📱 [OUTREACH 4/12] Contacted 'Roseline Coffee Cafe & Roastery' via WhatsApp/Phone at (503) 809-2890",
+      "created_at": "2026-12-17 01:27:14"
     },
     {
-      "id": 4203,
+      "id": 4309,
       "level": "INFO",
       "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 780-465-4181 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-16 18:50:38"
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (503) 809-2890 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-17 01:27:14"
     },
     {
-      "id": 4202,
+      "id": 4308,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Freeway Auto Body Ltd' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/freeway-auto-body-ltd-498.html",
-      "created_at": "2026-12-16 18:50:38"
+      "message": "Audit + Live Demo complete for 'Roseline Coffee Cafe & Roastery' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/roseline-coffee-cafe-roastery-511.html",
+      "created_at": "2026-12-17 01:27:14"
     },
     {
-      "id": 4201,
+      "id": 4307,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Freeway Auto Body Ltd' -> Desktop: screenshots/lead_498_freeway_auto_body_ltd_desktop.png | Mobile: screenshots/lead_498_freeway_auto_body_ltd_mobile.png",
-      "created_at": "2026-12-16 18:50:33"
+      "message": "Live Website Screenshots captured for 'Roseline Coffee Cafe & Roastery' -> Desktop: screenshots/lead_511_roseline_coffee_cafe_roastery_desktop.png | Mobile: screenshots/lead_511_roseline_coffee_cafe_roastery_mobile.png",
+      "created_at": "2026-12-17 01:27:12"
     },
     {
-      "id": 4200,
+      "id": 4306,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Freeway Auto Body Ltd' (https://www.freewayautobody.ca/) & capturing screenshots...",
-      "created_at": "2026-12-16 18:50:17"
+      "message": "Auditing 'Roseline Coffee Cafe & Roastery' (http://roselinecoffee.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 01:27:02"
     },
     {
-      "id": 4199,
+      "id": 4305,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@csncollision.com: Connection unexpectedly closed",
-      "created_at": "2026-12-16 18:49:59"
+      "message": "Gmail SMTP error for info@thebrewersbread.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 01:26:29"
     },
     {
-      "id": 4198,
+      "id": 4304,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'CSN Collision Herbers East' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-east-497.html",
-      "created_at": "2026-12-16 18:49:59"
+      "message": "Audit + Live Demo complete for 'The Brewers Bread' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-brewers-bread-510.html",
+      "created_at": "2026-12-17 01:26:29"
     },
     {
-      "id": 4197,
+      "id": 4303,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'CSN Collision Herbers East' -> Desktop: screenshots/lead_497_csn_collision_herbers_east_desktop.png | Mobile: screenshots/lead_497_csn_collision_herbers_east_mobile.png",
-      "created_at": "2026-12-16 18:49:57"
+      "message": "Live Website Screenshots captured for 'The Brewers Bread' -> Desktop: screenshots/lead_510_the_brewers_bread_desktop.png | Mobile: screenshots/lead_510_the_brewers_bread_mobile.png",
+      "created_at": "2026-12-17 01:26:24"
     },
     {
-      "id": 4196,
+      "id": 4302,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'CSN Collision Herbers East' (http://csnherbers.com/) & capturing screenshots...",
-      "created_at": "2026-12-16 18:49:51"
+      "message": "Auditing 'The Brewers Bread' (http://thebrewersbread.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 01:26:18"
     },
     {
-      "id": 4195,
+      "id": 4301,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 3/12] Contacted 'St. Honoré Bakery SE Division' via WhatsApp/Phone at (971) 279-4433",
+      "created_at": "2026-12-17 01:25:57"
+    },
+    {
+      "id": 4300,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (971) 279-4433 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-17 01:25:57"
+    },
+    {
+      "id": 4299,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'St. Honoré Bakery SE Division' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/st-honor-bakery-se-division-509.html",
+      "created_at": "2026-12-17 01:25:57"
+    },
+    {
+      "id": 4298,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'St. Honoré Bakery SE Division' -> Desktop: screenshots/lead_509_st_honor_bakery_se_division_desktop.png | Mobile: screenshots/lead_509_st_honor_bakery_se_division_mobile.png",
+      "created_at": "2026-12-17 01:25:54"
+    },
+    {
+      "id": 4297,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'St. Honoré Bakery SE Division' (http://www.sainthonorebakery.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 01:25:37"
+    },
+    {
+      "id": 4296,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 2/12] Contacted 'Crema Coffee + Bakery' via WhatsApp/Phone at (503) 234-0206",
+      "created_at": "2026-12-17 01:25:21"
+    },
+    {
+      "id": 4295,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (503) 234-0206 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-17 01:25:21"
+    },
+    {
+      "id": 4294,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Crema Coffee + Bakery' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/crema-coffee-bakery-508.html",
+      "created_at": "2026-12-17 01:25:21"
+    },
+    {
+      "id": 4293,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Crema Coffee + Bakery' -> Desktop: screenshots/lead_508_crema_coffee_bakery_desktop.png | Mobile: screenshots/lead_508_crema_coffee_bakery_mobile.png",
+      "created_at": "2026-12-17 01:25:20"
+    },
+    {
+      "id": 4292,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Crema Coffee + Bakery' (http://cremabakery.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 01:25:12"
+    },
+    {
+      "id": 4291,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for coastlinetree@gmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-16 18:49:36"
+      "message": "Gmail SMTP error for info@bakeshoppdx.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 01:24:52"
     },
     {
-      "id": 4194,
+      "id": 4290,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'THCAR Autobody Shop' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/thcar-autobody-shop-496.html",
-      "created_at": "2026-12-16 18:49:36"
+      "message": "Audit + Live Demo complete for 'Bakeshop' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/bakeshop-507.html",
+      "created_at": "2026-12-17 01:24:52"
     },
     {
-      "id": 4193,
+      "id": 4289,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'THCAR Autobody Shop' -> Desktop: screenshots/lead_496_thcar_autobody_shop_desktop.png | Mobile: screenshots/lead_496_thcar_autobody_shop_mobile.png",
-      "created_at": "2026-12-16 18:49:35"
+      "message": "Live Website Screenshots captured for 'Bakeshop' -> Desktop: screenshots/lead_507_bakeshop_desktop.png | Mobile: screenshots/lead_507_bakeshop_mobile.png",
+      "created_at": "2026-12-17 01:24:51"
     },
     {
-      "id": 4192,
+      "id": 4288,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'THCAR Autobody Shop' (http://thcar.ca/) & capturing screenshots...",
-      "created_at": "2026-12-16 18:49:29"
+      "message": "Auditing 'Bakeshop' (http://www.bakeshoppdx.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 01:24:43"
     },
     {
-      "id": 4191,
+      "id": 4287,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for join@csncollision.com: Connection unexpectedly closed",
-      "created_at": "2026-12-16 18:49:13"
+      "message": "Gmail SMTP error for twistedportland@gmail.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 01:24:17"
     },
     {
-      "id": 4190,
+      "id": 4286,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'CSN Harold's' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/csn-harold-s-495.html",
-      "created_at": "2026-12-16 18:49:13"
+      "message": "Audit + Live Demo complete for 'Twisted Croissant & Patisserie' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-506.html",
+      "created_at": "2026-12-17 01:24:17"
     },
     {
-      "id": 4189,
+      "id": 4285,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'CSN Harold's' -> Desktop: screenshots/lead_495_csn_harold_s_desktop.png | Mobile: screenshots/lead_495_csn_harold_s_mobile.png",
-      "created_at": "2026-12-16 18:49:13"
+      "message": "Live Website Screenshots captured for 'Twisted Croissant & Patisserie' -> Desktop: screenshots/lead_506_twisted_croissant_patisserie_desktop.png | Mobile: screenshots/lead_506_twisted_croissant_patisserie_mobile.png",
+      "created_at": "2026-12-17 01:24:16"
     },
     {
-      "id": 4188,
+      "id": 4284,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'CSN Harold's' (https://csncollision.com/locations/csn-harolds/) & capturing screenshots...",
-      "created_at": "2026-12-16 18:49:06"
+      "message": "Auditing 'Twisted Croissant & Patisserie' (http://twistedcroissant.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 01:24:10"
     },
     {
-      "id": 4187,
+      "id": 4283,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for accounting@etabs.ca: Connection unexpectedly closed",
-      "created_at": "2026-12-16 18:48:43"
+      "message": "Gmail SMTP error for twistedportland@gmail.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 01:23:47"
     },
     {
-      "id": 4186,
+      "id": 4282,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Edmonton Truck & Auto Body Shop' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/edmonton-truck-auto-body-shop-494.html",
-      "created_at": "2026-12-16 18:48:43"
+      "message": "Audit + Live Demo complete for 'Twisted Croissant & Patisserie' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/twisted-croissant-patisserie-505.html",
+      "created_at": "2026-12-17 01:23:46"
     },
     {
-      "id": 4185,
+      "id": 4281,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Edmonton Truck & Auto Body Shop' -> Desktop: screenshots/lead_494_edmonton_truck_auto_body_shop_desktop.png | Mobile: screenshots/lead_494_edmonton_truck_auto_body_shop_mobile.png",
-      "created_at": "2026-12-16 18:48:42"
+      "message": "Live Website Screenshots captured for 'Twisted Croissant & Patisserie' -> Desktop: screenshots/lead_505_twisted_croissant_patisserie_desktop.png | Mobile: screenshots/lead_505_twisted_croissant_patisserie_mobile.png",
+      "created_at": "2026-12-17 01:23:45"
     },
     {
-      "id": 4184,
+      "id": 4280,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Edmonton Truck & Auto Body Shop' (https://etabs.ca/) & capturing screenshots...",
-      "created_at": "2026-12-16 18:48:37"
+      "message": "Auditing 'Twisted Croissant & Patisserie' (http://twistedcroissant.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 01:23:39"
     },
     {
-      "id": 4183,
+      "id": 4279,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for jane@gmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-16 18:48:06"
+      "message": "Gmail SMTP error for orders@fressenartisanbakery.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 01:23:05"
     },
     {
-      "id": 4182,
+      "id": 4278,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Lakewood Auto Body & Collision Centre' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/lakewood-auto-body-collision-centre-493.html",
-      "created_at": "2026-12-16 18:48:06"
+      "message": "Audit + Live Demo complete for 'Fressen Artisan Bakery' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/fressen-artisan-bakery-504.html",
+      "created_at": "2026-12-17 01:23:04"
     },
     {
-      "id": 4181,
+      "id": 4277,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Lakewood Auto Body & Collision Centre' -> Desktop: screenshots/lead_493_lakewood_auto_body_collision_centre_desktop.png | Mobile: screenshots/lead_493_lakewood_auto_body_collision_centre_mobile.png",
-      "created_at": "2026-12-16 18:48:04"
+      "message": "Live Website Screenshots captured for 'Fressen Artisan Bakery' -> Desktop: screenshots/lead_504_fressen_artisan_bakery_desktop.png | Mobile: screenshots/lead_504_fressen_artisan_bakery_mobile.png",
+      "created_at": "2026-12-17 01:23:04"
     },
     {
-      "id": 4180,
+      "id": 4276,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Lakewood Auto Body & Collision Centre' (https://www.lakewoodchev.com/body-shop/get-an-estimate/?utm_source=google_my_business&utm_medium=organic&utm_campaign=local) & capturing screenshots...",
-      "created_at": "2026-12-16 18:47:53"
+      "message": "Auditing 'Fressen Artisan Bakery' (http://www.fressenartisanbakery.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 01:22:57"
     },
     {
-      "id": 4179,
+      "id": 4275,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for modern@acx.auto: Connection unexpectedly closed",
-      "created_at": "2026-12-16 18:47:33"
+      "message": "Gmail SMTP error for info@artisserie-finebakery.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 01:22:36"
     },
     {
-      "id": 4178,
+      "id": 4274,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'ACX Modern (154 st)' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/acx-modern-154-st-492.html",
-      "created_at": "2026-12-16 18:47:33"
+      "message": "Audit + Live Demo complete for 'Artisserie Fine Bakery' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/artisserie-fine-bakery-503.html",
+      "created_at": "2026-12-17 01:22:36"
     },
     {
-      "id": 4177,
+      "id": 4273,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'ACX Modern (154 st)' -> Desktop: screenshots/lead_492_acx_modern_154_st_desktop.png | Mobile: screenshots/lead_492_acx_modern_154_st_mobile.png",
-      "created_at": "2026-12-16 18:47:33"
+      "message": "Live Website Screenshots captured for 'Artisserie Fine Bakery' -> Desktop: screenshots/lead_503_artisserie_fine_bakery_desktop.png | Mobile: screenshots/lead_503_artisserie_fine_bakery_mobile.png",
+      "created_at": "2026-12-17 01:22:35"
     },
     {
-      "id": 4176,
+      "id": 4272,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'ACX Modern (154 st)' (https://acx.auto/modern) & capturing screenshots...",
-      "created_at": "2026-12-16 18:47:27"
+      "message": "Auditing 'Artisserie Fine Bakery' (http://www.artisserie-finebakery.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 01:22:29"
     },
     {
-      "id": 4175,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for join@csncollision.com: Connection unexpectedly closed",
-      "created_at": "2026-12-16 18:47:06"
+      "id": 4271,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 1/12] Contacted 'Ken's Artisan Bakery' via WhatsApp/Phone at (503) 248-2202",
+      "created_at": "2026-12-17 01:22:09"
     },
     {
-      "id": 4174,
+      "id": 4270,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (503) 248-2202 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-17 01:22:09"
+    },
+    {
+      "id": 4269,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'CSN Collision Herbers Downtown' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/csn-collision-herbers-downtown-491.html",
-      "created_at": "2026-12-16 18:47:06"
+      "message": "Audit + Live Demo complete for 'Ken's Artisan Bakery' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/ken-s-artisan-bakery-502.html",
+      "created_at": "2026-12-17 01:22:09"
     },
     {
-      "id": 4173,
+      "id": 4268,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'CSN Collision Herbers Downtown' -> Desktop: screenshots/lead_491_csn_collision_herbers_downtown_desktop.png | Mobile: screenshots/lead_491_csn_collision_herbers_downtown_mobile.png",
-      "created_at": "2026-12-16 18:47:06"
+      "message": "Live Website Screenshots captured for 'Ken's Artisan Bakery' -> Desktop: screenshots/lead_502_ken_s_artisan_bakery_desktop.png | Mobile: screenshots/lead_502_ken_s_artisan_bakery_mobile.png",
+      "created_at": "2026-12-17 01:22:08"
     },
     {
-      "id": 4172,
+      "id": 4267,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'CSN Collision Herbers Downtown' (https://csncollision.com/lift-edmonton/) & capturing screenshots...",
-      "created_at": "2026-12-16 18:47:00"
+      "message": "Auditing 'Ken's Artisan Bakery' (http://kensartisan.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 01:22:01"
     },
     {
-      "id": 4171,
+      "id": 4266,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
-      "message": "Target 'Auto Body & Collision Shops' in 'Edmonton, AB, Canada': Saved 11 new unique leads to database.",
-      "created_at": "2026-12-16 18:47:00"
+      "message": "Target 'Artisan Bakeries & Roasters' in 'Portland, OR, USA': Saved 12 new unique leads to database.",
+      "created_at": "2026-12-17 01:22:01"
     },
     {
-      "id": 4170,
+      "id": 4265,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 11 leads with verified real @IG IDs (skipped 19 without IG).",
-      "created_at": "2026-12-16 18:47:00"
+      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 4 without IG).",
+      "created_at": "2026-12-17 01:22:01"
     },
     {
-      "id": 4169,
+      "id": 4264,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Expert Auto Collision' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:47:00"
+      "message": "Skipped 'SORO SORO Coffee & Dessert' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 01:22:01"
     },
     {
-      "id": 4168,
+      "id": 4263,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'FIX AUTO EDMONTON STRATHCONA' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:47:00"
+      "message": "Skipped 'Nuvrei' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 01:22:00"
     },
     {
-      "id": 4167,
+      "id": 4262,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'CARSTAR Edmonton South East' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:46:59"
+      "message": "Skipped 'Mudd Works Roastery' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 01:21:57"
     },
     {
-      "id": 4166,
+      "id": 4261,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Extreme Effect Autobody' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:46:57"
+      "message": "Skipped 'Little T American Baker' — no real client Instagram ID found.",
+      "created_at": "2026-12-17 01:21:54"
     },
     {
-      "id": 4165,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Brunei Autobody Ltd' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:46:57"
-    },
-    {
-      "id": 4164,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Wheaton Collision Edmonton' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:46:56"
-    },
-    {
-      "id": 4163,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Southgate Collision Centre' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:46:56"
-    },
-    {
-      "id": 4162,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Galaxy Autobody' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:46:54"
-    },
-    {
-      "id": 4161,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'CJ Auto & Body Shop' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:45:50"
-    },
-    {
-      "id": 4160,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Turbo Autobody' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:45:49"
-    },
-    {
-      "id": 4159,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'City Collision' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:45:48"
-    },
-    {
-      "id": 4158,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Simplicity Car Care Edmonton SE Collision Centre' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:45:45"
-    },
-    {
-      "id": 4157,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Public Auto Body' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:45:36"
-    },
-    {
-      "id": 4156,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Royal Auto Body' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:45:36"
-    },
-    {
-      "id": 4155,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Southern Auto Body Inc' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:45:32"
-    },
-    {
-      "id": 4154,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Collision Repair Experts South' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:45:32"
-    },
-    {
-      "id": 4153,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Simplicity Car Care Edmonton Downtown Collision Centre' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:45:32"
-    },
-    {
-      "id": 4152,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Grand Prix Auto Collision Repair & Painting' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:45:21"
-    },
-    {
-      "id": 4151,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Frank's Auto Body - Best Auto Body Repair Shop in Edmonton | Accidental or Collision Repair | Rust Repair | Car Paint' — no real client Instagram ID found.",
-      "created_at": "2026-12-16 18:45:19"
-    },
-    {
-      "id": 4150,
+      "id": 4260,
       "level": "INFO",
       "module": "SCRAPER",
       "message": "Google Maps scraping finished: 30 new real businesses.",
-      "created_at": "2026-12-16 18:45:08"
+      "created_at": "2026-12-17 01:21:53"
     },
     {
-      "id": 4149,
+      "id": 4259,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #30: Anthony's Auto Body | Auto body shop | Phone: +1 780-469-6032 | Address: 4742 76 Ave NW, Edmonton, AB T6B 0A5, Canada | Rating: 4.9 (82 reviews) | Website: https://anthonysautobody.ca/",
-      "created_at": "2026-12-16 18:45:08"
+      "message": "REAL BUSINESS #30: Great Harvest PDX Bread Co. | Bakery | Phone: (503) 224-8583 | Address: 810 SW 2nd Ave, Portland, OR 97204 | Rating: 4.5 (229 reviews) | Website: http://www.greatharvestportland.com/",
+      "created_at": "2026-12-17 01:21:53"
     },
     {
-      "id": 4148,
+      "id": 4258,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #29: Expert Auto Collision | Auto body shop | Phone: +1 780-440-0405 | Address: 8420 45th St NW, Edmonton, AB T6B 2N5, Canada | Rating: 5.0 (46 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-16 18:45:00"
+      "message": "REAL BUSINESS #29: Baker & Spice Bakery | Bakery | Phone: (503) 244-7573 | Address: 6330 SW Capitol Hwy, Portland, OR 97239 | Rating: 4.7 (618 reviews) | Website: http://bakerandspicepdx.com/",
+      "created_at": "2026-12-17 01:21:45"
     },
     {
-      "id": 4147,
+      "id": 4257,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #28: Farina Bakery | Bakery | Phone: (971) 279-5939 | Address: 1844 SE Hawthorne Blvd, Portland, OR 97214 | Rating: 4.6 (353 reviews) | Website: http://farinabakery.com/",
+      "created_at": "2026-12-17 01:21:37"
+    },
+    {
+      "id": 4256,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #27: Superjoy Coffee | Coffee shop | Phone: (971) 271-7185 | Address: 1401 SW Yamhill St, Portland, OR 97205 | Rating: 4.8 (260 reviews) | Website: https://www.superjoy.coffee/",
+      "created_at": "2026-12-17 01:21:30"
+    },
+    {
+      "id": 4255,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #26: Upper Left Roasters | Coffee shop | Phone: (503) 477-8469 | Address: 1204 SE Clay St, Portland, OR 97214 | Rating: 4.6 (778 reviews) | Website: http://www.upperleftroasters.com/",
+      "created_at": "2026-12-17 01:21:23"
+    },
+    {
+      "id": 4254,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #25: Grand Central Bakery - Hawthorne cafe | Bakery | Phone: (503) 445-1600 | Address: 2230 SE Hawthorne Blvd, Portland, OR 97214 | Rating: 4.5 (665 reviews) | Website: https://www.grandcentralbakery.com/hawthorne",
+      "created_at": "2026-12-17 01:21:16"
+    },
+    {
+      "id": 4253,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Barista | Coffee shop | Phone: (503) 987-2062 | Address: 539 NW 13th Ave, Portland, OR 97209 | Rating: 4.6 (608 reviews) | Website: https://baristapdx.com/",
+      "created_at": "2026-12-17 01:21:08"
+    },
+    {
+      "id": 4252,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Bipartisan Cafe | Coffee shop | Phone: (503) 253-1051 | Address: 7901 SE Stark St, Portland, OR 97215 | Rating: 4.4 (1077 reviews) | Website: http://www.bipartisancafe.com/",
+      "created_at": "2026-12-17 01:21:01"
+    },
+    {
+      "id": 4251,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Starter Bread | Bakery | Phone: N/A | Address: 7304 N Leavitt Ave Unit B, Portland, OR 97203 | Rating: 5.0 (66 reviews) | Website: http://www.starterbread.com/",
+      "created_at": "2026-12-17 01:20:53"
+    },
+    {
+      "id": 4250,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: Dos Hermanos Cafe | Bakery | Phone: (971) 383-3906 | Address: 1015 SE Stark St, Portland, OR 97214 | Rating: 4.7 (425 reviews) | Website: https://www.doshermanosbakery.com/",
+      "created_at": "2026-12-17 01:20:45"
+    },
+    {
+      "id": 4249,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: VilleVelo Bake Shop & Espresso | Bakery | Phone: (503) 522-9310 | Address: 1465 NE Prescott St Ste B, Portland, OR 97211 | Rating: 4.9 (298 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-17 01:20:38"
+    },
+    {
+      "id": 4248,
       "level": "INFO",
       "module": "SCRAPER",
-      "message": "No website for 'Expert Auto Collision' -> Google Maps listing screenshot saved: screenshots/expert_auto_collision_c28165_maps.png",
-      "created_at": "2026-12-16 18:45:00"
+      "message": "No website for 'VilleVelo Bake Shop & Espresso' -> Google Maps listing screenshot saved: screenshots/villevelo_bake_shop_espresso_f86cfe_maps.png",
+      "created_at": "2026-12-17 01:20:38"
     },
     {
-      "id": 4146,
+      "id": 4247,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #28: FIX AUTO EDMONTON STRATHCONA | Auto body shop | Phone: +1 780-424-9736 | Address: 4750 101 St NW, Edmonton, AB T6E 5G9, Canada | Rating: 4.5 (265 reviews) | Website: https://www.fixauto.com/ca/en/shop/fix-auto-edmonton-strathcona/",
-      "created_at": "2026-12-16 18:44:55"
+      "message": "REAL BUSINESS #19: Lovejoy Bakers | Bakery | Phone: (971) 302-2322 | Address: 939 NW 10th Ave, Portland, OR 97209 | Rating: 4.3 (932 reviews) | Website: http://www.lovejoybakers.com/",
+      "created_at": "2026-12-17 01:20:31"
     },
     {
-      "id": 4145,
+      "id": 4246,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #27: CARSTAR Edmonton South East | Auto body shop | Phone: +1 780-466-9827 | Address: 7420 76 Ave NW, Edmonton, AB T6B 0B3, Canada | Rating: 4.5 (179 reviews) | Website: https://www.carstar.ca/en/locations/ab/edmonton/carstar-edmonton-south-east-16128",
-      "created_at": "2026-12-16 18:44:49"
+      "message": "REAL BUSINESS #18: Black Rose Coffee (Delivery Only) | Coffee roastery | Phone: N/A | Address: SE 34th Ave, Portland, OR 97214 | Rating: 5.0 (43 reviews) | Website: http://brpdx.net/",
+      "created_at": "2026-12-17 01:20:23"
     },
     {
-      "id": 4144,
+      "id": 4245,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #26: Extreme Effect Autobody | Auto body shop | Phone: +1 780-430-4336 | Address: 10356 59 Ave NW, Edmonton, AB T6H 1E6, Canada | Rating: 4.8 (30 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-16 18:44:43"
+      "message": "REAL BUSINESS #17: St. Honoré Bakery Thurman | Bakery | Phone: (503) 445-4342 | Address: 2335 NW Thurman St, Portland, OR 97210 | Rating: 4.5 (1679 reviews) | Website: http://www.sainthonorebakery.com/",
+      "created_at": "2026-12-17 01:20:14"
     },
     {
-      "id": 4143,
+      "id": 4244,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Dana's Breads | Bakery | Phone: (503) 333-8043 | Address: 4062 NW Saltzman Rd, Portland, OR 97229 | Rating: 5.0 (81 reviews) | Website: https://danasbreads.com/",
+      "created_at": "2026-12-17 01:20:06"
+    },
+    {
+      "id": 4243,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Tabor Bread | Bakery | Phone: (971) 279-5530 | Address: 4438 SE Belmont St, Portland, OR 97215 | Rating: 4.4 (837 reviews) | Website: http://taborbread.com/",
+      "created_at": "2026-12-17 01:19:58"
+    },
+    {
+      "id": 4242,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Roseline Coffee Cafe & Roastery | Coffee shop | Phone: (503) 809-2890 | Address: 321 NE Davis St, Portland, OR 97232 | Rating: 4.7 (214 reviews) | Website: http://roselinecoffee.com/",
+      "created_at": "2026-12-17 01:19:50"
+    },
+    {
+      "id": 4241,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: SORO SORO Coffee & Dessert | Coffee shop | Phone: (971) 449-6577 | Address: 2250 E Burnside St, Portland, OR 97214 | Rating: 4.8 (743 reviews) | Website: https://www.sorosoropdx.com/",
+      "created_at": "2026-12-17 01:19:40"
+    },
+    {
+      "id": 4240,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Nuvrei | Bakery | Phone: (971) 346-2259 | Address: 1122 SW Harvey Milk St, Portland, OR 97205 | Rating: 4.6 (855 reviews) | Website: http://www.nuvrei.com/",
+      "created_at": "2026-12-17 01:19:33"
+    },
+    {
+      "id": 4239,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: The Brewers Bread | Bakery | Phone: (503) 206-5353 | Address: 2600 NW Vaughn St, Portland, OR 97210 | Rating: 4.9 (207 reviews) | Website: http://thebrewersbread.com/",
+      "created_at": "2026-12-17 01:19:24"
+    },
+    {
+      "id": 4238,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: St. Honoré Bakery SE Division | Bakery | Phone: (971) 279-4433 | Address: 3333 SE Division St, Portland, OR 97202 | Rating: 4.4 (877 reviews) | Website: http://www.sainthonorebakery.com/",
+      "created_at": "2026-12-17 01:19:14"
+    },
+    {
+      "id": 4237,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Crema Coffee + Bakery | Bakery | Phone: (503) 234-0206 | Address: 2728 SE Ankeny St, Portland, OR 97214 | Rating: 4.4 (971 reviews) | Website: http://cremabakery.com/",
+      "created_at": "2026-12-17 01:19:04"
+    },
+    {
+      "id": 4236,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Bakeshop | Bakery | Phone: (503) 946-8884 | Address: 5351 NE Sandy Blvd, Portland, OR 97213 | Rating: 4.7 (174 reviews) | Website: http://www.bakeshoppdx.com/",
+      "created_at": "2026-12-17 01:18:57"
+    },
+    {
+      "id": 4235,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Mudd Works Roastery | Coffee shop | Phone: (503) 236-2326 | Address: 6922 NE Glisan St, Portland, OR 97213 | Rating: 4.9 (310 reviews) | Website: https://muddworks.com/",
+      "created_at": "2026-12-17 01:18:49"
+    },
+    {
+      "id": 4234,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Twisted Croissant & Patisserie | Bakery | Phone: (503) 206-4901 | Address: 1625 SE Bybee Blvd, Portland, OR 97202 | Rating: 4.7 (145 reviews) | Website: http://twistedcroissant.com/",
+      "created_at": "2026-12-17 01:18:42"
+    },
+    {
+      "id": 4233,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Little T American Baker | Bakery | Phone: (503) 238-3458 | Address: 2600 SE Division St, Portland, OR 97202 | Rating: 4.5 (426 reviews) | Website: http://www.littletbaker.com/",
+      "created_at": "2026-12-17 01:18:35"
+    },
+    {
+      "id": 4232,
       "level": "INFO",
       "module": "SCRAPER",
-      "message": "No website for 'Extreme Effect Autobody' -> Google Maps listing screenshot saved: screenshots/extreme_effect_autobody_3c8359_maps.png",
-      "created_at": "2026-12-16 18:44:43"
+      "message": "Skipped 'Sunny Day Coffee & Pastry' (blacklisted aggregator domain: www.instagram.com).",
+      "created_at": "2026-12-17 01:18:27"
     },
     {
-      "id": 4142,
+      "id": 4231,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #25: Brunei Autobody Ltd | Auto repair shop | Phone: +1 780-438-0637 | Address: 10359 61 Ave NW, Edmonton, AB T6H 1L1, Canada | Rating: 4.5 (15 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-16 18:44:38"
+      "message": "REAL BUSINESS #4: Twisted Croissant & Patisserie | Bakery | Phone: (503) 477-5514 | Address: 2129 NE Broadway, Portland, OR 97232 | Rating: 4.8 (748 reviews) | Website: http://twistedcroissant.com/",
+      "created_at": "2026-12-17 01:18:21"
     },
     {
-      "id": 4141,
+      "id": 4230,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Fressen Artisan Bakery | Bakery | Phone: (503) 953-3222 | Address: 7075 NE Glisan St, Portland, OR 97213 | Rating: 4.7 (377 reviews) | Website: http://www.fressenartisanbakery.com/",
+      "created_at": "2026-12-17 01:18:14"
+    },
+    {
+      "id": 4229,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Artisserie Fine Bakery | Bakery | Phone: (971) 266-8894 | Address: 710 NW 23rd Ave, Portland, OR 97210 | Rating: 4.6 (313 reviews) | Website: http://www.artisserie-finebakery.com/",
+      "created_at": "2026-12-17 01:18:08"
+    },
+    {
+      "id": 4228,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Ken's Artisan Bakery | Bakery | Phone: (503) 248-2202 | Address: 338 NW 21st Ave, Portland, OR 97209 | Rating: 4.7 (1786 reviews) | Website: http://kensartisan.com/",
+      "created_at": "2026-12-17 01:18:01"
+    },
+    {
+      "id": 4227,
       "level": "INFO",
       "module": "SCRAPER",
-      "message": "No website for 'Brunei Autobody Ltd' -> Google Maps listing screenshot saved: screenshots/brunei_autobody_ltd_070c4c_maps.png",
-      "created_at": "2026-12-16 18:44:38"
+      "message": "Collected 64 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-17 01:17:52"
     },
     {
-      "id": 4140,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Wheaton Collision Edmonton | Auto body shop | Phone: +1 780-431-5530 | Address: 10727 Whyte Ave NW, Edmonton, AB T6E 2B1, Canada | Rating: 5.0 (3 reviews) | Website: http://wheatoncollisionedmonton.com/",
-      "created_at": "2026-12-16 18:44:32"
-    },
-    {
-      "id": 4139,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Southgate Collision Centre | Auto repair shop | Phone: +1 780-432-9499 | Address: 9550 51 Ave NW, Edmonton, AB T6E 5A6, Canada | Rating: 4.5 (106 reviews) | Website: https://www.southgatecollisioncentre.ca/",
-      "created_at": "2026-12-16 18:44:25"
-    },
-    {
-      "id": 4138,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Galaxy Autobody | Auto body shop | Phone: +1 780-468-3066 | Address: 7117 Argyll Rd NW, Edmonton, AB T6C 4A5, Canada | Rating: 4.6 (35 reviews) | Website: https://www.galaxyautobody.ca/",
-      "created_at": "2026-12-16 18:44:18"
-    },
-    {
-      "id": 4137,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: ACX Southgate (formerly Doug's Place Southgate) | Auto body shop | Phone: +1 780-435-0450 | Address: 5610 103a St NW, Edmonton, AB T6H 2J5, Canada | Rating: 4.4 (91 reviews) | Website: https://acx.auto/southgate",
-      "created_at": "2026-12-16 18:43:02"
-    },
-    {
-      "id": 4136,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: CJ Auto & Body Shop | Auto repair shop | Phone: +1 780-434-9912 | Address: 9504 62 Ave NW, Edmonton, AB T6E 0C9, Canada | Rating: 3.9 (149 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-16 18:42:56"
-    },
-    {
-      "id": 4135,
+      "id": 4226,
       "level": "INFO",
       "module": "SCRAPER",
-      "message": "No website for 'CJ Auto & Body Shop' -> Google Maps listing screenshot saved: screenshots/cj_auto_body_shop_f2e5d7_maps.png",
-      "created_at": "2026-12-16 18:42:56"
+      "message": "Opening real Google Maps and searching: 'Artisan Bakeries & Roasters in Portland, OR, USA' (target 30 new leads)",
+      "created_at": "2026-12-17 01:16:50"
     },
     {
-      "id": 4134,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Turbo Autobody | Auto body shop | Phone: +1 639-916-1007 | Address: 6305 34 St NW, Edmonton, AB T6B 2V6, Canada | Rating: 4.9 (50 reviews) | Website: https://turboab.com/",
-      "created_at": "2026-12-16 18:42:50"
-    },
-    {
-      "id": 4133,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: ACX Modern (156 st) | Auto body shop | Phone: +1 780-732-6990 | Address: 11725 156 St, Edmonton, AB T5M 3N4, Canada | Rating: 4.7 (180 reviews) | Website: https://acx.auto/modern",
-      "created_at": "2026-12-16 18:42:44"
-    },
-    {
-      "id": 4132,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: City Collision | Auto body shop | Phone: +1 780-438-2879 | Address: 4507 55 Ave NW, Edmonton, AB T6B 3S8, Canada | Rating: 4.9 (154 reviews) | Website: http://www.citycollision.ca/",
-      "created_at": "2026-12-16 18:42:37"
-    },
-    {
-      "id": 4131,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Freeway Auto Body Ltd | Auto body shop | Phone: +1 780-465-4181 | Address: 6840 76 Ave NW, Edmonton, AB T6B 0A8, Canada | Rating: 4.5 (177 reviews) | Website: https://www.freewayautobody.ca/",
-      "created_at": "2026-12-16 18:42:29"
-    },
-    {
-      "id": 4130,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: CSN Collision Herbers East | Auto body shop | Phone: +1 780-469-8888 ext. 5264 | Address: 6804 75 Street NW, Edmonton, AB T6E 5A9, Canada | Rating: 4.6 (734 reviews) | Website: http://csnherbers.com/",
-      "created_at": "2026-12-16 18:42:15"
-    },
-    {
-      "id": 4129,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: THCAR Autobody Shop | Auto body shop | Phone: +1 249-468-3455 | Address: 9136 Yellowhead Trail, Edmonton, AB T5B 1G2, Canada | Rating: 4.9 (65 reviews) | Website: http://thcar.ca/",
-      "created_at": "2026-12-16 18:42:07"
-    },
-    {
-      "id": 4128,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: CSN Harold's | Auto body shop | Phone: +1 780-478-4671 | Address: 12939 52 St NW, Edmonton, AB T5A 0B7, Canada | Rating: 4.7 (229 reviews) | Website: https://csncollision.com/locations/csn-harolds/",
-      "created_at": "2026-12-16 18:42:02"
-    },
-    {
-      "id": 4127,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Edmonton Truck & Auto Body Shop | Auto body shop | Phone: +1 780-265-2500 | Address: 8525 18 St, Edmonton, AB T6P 1K4, Canada | Rating: 5.0 (113 reviews) | Website: https://etabs.ca/",
-      "created_at": "2026-12-16 18:41:55"
-    },
-    {
-      "id": 4126,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Lakewood Auto Body & Collision Centre | Auto body shop | Phone: +1 780-800-4814 | Address: 2807 92 St NW, Edmonton, AB T6N 0A6, Canada | Rating: 4.9 (173 reviews) | Website: https://www.lakewoodchev.com/body-shop/get-an-estimate/?utm_source=google_my_business&utm_medium=organic&utm_campaign=local",
-      "created_at": "2026-12-16 18:41:48"
-    },
-    {
-      "id": 4125,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Simplicity Car Care Edmonton SE Collision Centre | Auto repair shop | Phone: +1 780-469-4418 | Address: 9000 60 Ave NW, Edmonton, AB T6E 6A6, Canada | Rating: 4.8 (656 reviews) | Website: https://simplicitycc.com/auto-collision-center-locations/simplicity-car-care-edmonton-south-east/",
-      "created_at": "2026-12-16 18:41:37"
-    },
-    {
-      "id": 4124,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Public Auto Body | Auto repair shop | Phone: +1 780-436-9210 | Address: 5849 104 Street NW, Edmonton, AB T6H 2K4, Canada | Rating: 4.7 (122 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-16 18:41:21"
-    },
-    {
-      "id": 4123,
+      "id": 4225,
       "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Public Auto Body' -> Google Maps listing screenshot saved: screenshots/public_auto_body_60315c_maps.png",
-      "created_at": "2026-12-16 18:41:21"
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #40: 'Artisan Bakeries & Roasters' in 'Portland, OR, USA' (Batch Goal: 12 leads).",
+      "created_at": "2026-12-17 01:16:50"
     },
     {
-      "id": 4122,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Royal Auto Body | Auto body shop | Phone: +1 780-447-0099 | Address: 16831 107 Ave NW, Edmonton, AB T5P 0Y8, Canada | Rating: 4.8 (303 reviews) | Website: https://royalab.ca/",
-      "created_at": "2026-12-16 18:41:14"
+      "id": 4224,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@nickyoliver.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 01:16:50"
     },
     {
-      "id": 4121,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: ACX Modern (154 st) | Auto repair shop | Phone: +1 780-451-4757 | Address: 11330 154 St, Edmonton, AB T5M 1X7, Canada | Rating: 4.8 (391 reviews) | Website: https://acx.auto/modern",
-      "created_at": "2026-12-16 18:40:53"
+      "id": 4223,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for hello@daltonstreetsalon.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 01:16:50"
     },
     {
-      "id": 4120,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: CSN Collision Herbers Downtown | Auto body shop | Phone: +1 780-944-6917 | Address: 11505 105 Ave NW, Edmonton, AB T5H 3Y5, Canada | Rating: 4.8 (613 reviews) | Website: https://csncollision.com/lift-edmonton/",
-      "created_at": "2026-12-16 18:40:47"
+      "id": 4222,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for appointments@melissa-salons.com: Connection unexpectedly closed",
+      "created_at": "2026-12-17 01:16:49"
     },
     {
-      "id": 4119,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Southern Auto Body Inc | Auto body shop | Phone: +1 780-433-2402 | Address: 10130 81 Ave NW, Edmonton, AB T6E 1X1, Canada | Rating: 4.9 (262 reviews) | Website: https://southernautobody.com/",
-      "created_at": "2026-12-16 18:40:41"
+      "id": 4221,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-17 01:16:48"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 39,
-    "current_city": "Edmonton, AB, Canada",
-    "current_category": "Auto Body & Collision Shops",
-    "total_cycles_completed": 39,
-    "last_run_at": "2026-12-16 18:51:47",
+    "rotation_index": 40,
+    "current_city": "Portland, OR, USA",
+    "current_category": "Artisan Bakeries & Roasters",
+    "total_cycles_completed": 40,
+    "last_run_at": "2026-12-17 01:28:15",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
