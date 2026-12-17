@@ -2,13 +2,13 @@
   "stats": {
     "date": "2026-12-17",
     "current_dow": 4,
-    "total_leads": 516,
-    "today_leads": 23,
-    "high_priority": 143,
+    "total_leads": 528,
+    "today_leads": 35,
+    "high_priority": 147,
     "hot_leads": 1,
-    "emails_today": 0,
+    "emails_today": 1,
     "daily_email_limit": 60,
-    "whatsapps_today": 7,
+    "whatsapps_today": 9,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 8,
@@ -17,7 +17,7 @@
       "1": 65,
       "2": 93,
       "3": 87,
-      "4": 57,
+      "4": 69,
       "5": 57,
       "6": 82
     },
@@ -26,26 +26,26 @@
       "1": 78,
       "2": 82,
       "3": 109,
-      "4": 87,
+      "4": 102,
       "5": 87,
       "6": 126
     },
-    "lead_growth": "-34.5%",
-    "outreach_growth": "-20.2%",
+    "lead_growth": "-20.7%",
+    "outreach_growth": "-6.4%",
     "filter_counts": {
-      "all": 516,
-      "high_priority": 143,
+      "all": 528,
+      "high_priority": 147,
       "hot": 1,
-      "email_sent": 241,
-      "wa_sent": 124,
-      "high_score": 248
+      "email_sent": 242,
+      "wa_sent": 126,
+      "high_score": 255
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Charlotte, NC, USA",
-      "category": "Commercial Cleaning & Janitorial",
+      "location": "Adelaide, SA, Australia",
+      "category": "Wineries & Fine Dining",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -895,6 +895,248 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 536,
+      "business_name": "Chianti",
+      "category": "Italian restaurant",
+      "location": "Adelaide, SA, Australia",
+      "phone": "+61 8 8232 7955",
+      "email": "",
+      "website": "http://www.chianti.au/",
+      "place_url": "https://www.google.com/maps/place/Chianti/data=!4m7!3m6!1s0x6ab0cecf6b9f0203:0x8353df162ad058e!8m2!3d-34.930751!4d138.6125725!16s%2Fg%2F1trcgk6r!19sChIJAwKfa8_OsGoRjgWtYvE9NQg",
+      "address": "160 Hutt St, Adelaide SA 5000, Australia",
+      "rating": 4.5,
+      "reviews_count": 1141,
+      "reviews_snippet": "We ordered tasting menu of 5 courses + drinks. The highlight of it is the prawn which is cooked just perfectly right together with the sauce and the last course, when we first looked at it, thinking its soy sauce chicken. Its surprisingly …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 396, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Chianti\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/chianti-536.html\", \"instagram_url\": \"https://www.instagram.com/chiantiadl/\", \"facebook_url\": \"https://www.facebook.com/chiantiadelaide\", \"contact_form_url\": \"https://www.chianti.au/contact\", \"screenshot_url\": \"/screenshots/lead_536_chianti_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_536_chianti_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_536_chianti_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.chianti.au/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Chianti",
+      "draft_email_body": "Hi Chianti team (quick note for the owner),\n\nLoved seeing your 4.5★ reviews in Adelaide, SA, Australia, so I checked out chianti.au on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Chianti:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/chianti-536.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Chianti team! Saw your 4.5★ reviews in Adelaide, SA, Australia and noticed a quick mobile conversion gap on chianti.au. I put together a free modernized website preview for Chianti — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/chianti-536.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 17:44:47",
+      "updated_at": "2026-12-17 17:52:04",
+      "screenshot_desktop": "/screenshots/lead_536_chianti_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_536_chianti_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/chiantiadl/",
+      "facebook_url": "https://www.facebook.com/chiantiadelaide",
+      "contact_form_url": "https://www.chianti.au/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/chianti-536.html",
+      "draft_dm_msg": "Hey Chianti! Saw your 4.5★ reviews in Adelaide, SA, Australia and whipped up a free modern mobile redesign preview for chianti.au: 👉 https://ebadali007.github.io/lead-hunter/demos/chianti-536.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 396,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Chianti"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/chianti-536.html",
+        "instagram_url": "https://www.instagram.com/chiantiadl/",
+        "facebook_url": "https://www.facebook.com/chiantiadelaide",
+        "contact_form_url": "https://www.chianti.au/contact",
+        "screenshot_url": "/screenshots/lead_536_chianti_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_536_chianti_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_536_chianti_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.chianti.au/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 534,
+      "business_name": "Herringbone",
+      "category": "Restaurant",
+      "location": "Adelaide, SA, Australia",
+      "phone": "+61 428 926 977",
+      "email": "hello@herringbonerestaurant.com.au",
+      "website": "http://www.herringbonerestaurant.com.au/",
+      "place_url": "https://www.google.com/maps/place/Herringbone/data=!4m7!3m6!1s0x6ab0cf9c0a4835f9:0x58111a143bba85dd!8m2!3d-34.932567!4d138.6030449!16s%2Fg%2F11f7r2z0j3!19sChIJ-TVICpzPsGoR3YW6OxQaEVg",
+      "address": "72-74 Halifax St, Adelaide SA 5000, Australia",
+      "rating": 4.9,
+      "reviews_count": 789,
+      "reviews_snippet": "We had a superb dinner and despite our best intentions, we over-ordered because there were too many things we had to try. Being from the U.S., it's exciting to try the local seafood that we don't have.  And that lamb shoulder? Do not miss i",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 596, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Herringbone Restaurant\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/herringbone-534.html\", \"instagram_url\": \"https://www.instagram.com/herringbone.adl/\", \"facebook_url\": \"https://www.facebook.com/herringbone.adl\", \"contact_form_url\": \"http://www.herringbonerestaurant.com.au/bookings\", \"screenshot_url\": \"/screenshots/lead_534_herringbone_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_534_herringbone_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_534_herringbone_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.herringbonerestaurant.com.au/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Herringbone",
+      "draft_email_body": "Hi Herringbone team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Adelaide, SA, Australia, so I checked out herringbonerestaurant.com.au on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Herringbone:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/herringbone-534.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Herringbone team! Saw your 4.9★ reviews in Adelaide, SA, Australia and noticed a quick mobile conversion gap on herringbonerestaurant.com.au. I put together a free modernized website preview for Herringbone — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/herringbone-534.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 17:44:47",
+      "updated_at": "2026-12-17 17:50:48",
+      "screenshot_desktop": "/screenshots/lead_534_herringbone_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_534_herringbone_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/herringbone.adl/",
+      "facebook_url": "https://www.facebook.com/herringbone.adl",
+      "contact_form_url": "http://www.herringbonerestaurant.com.au/bookings",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/herringbone-534.html",
+      "draft_dm_msg": "Hey Herringbone! Saw your 4.9★ reviews in Adelaide, SA, Australia and whipped up a free modern mobile redesign preview for herringbonerestaurant.com.au: 👉 https://ebadali007.github.io/lead-hunter/demos/herringbone-534.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 596,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Herringbone Restaurant"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/herringbone-534.html",
+        "instagram_url": "https://www.instagram.com/herringbone.adl/",
+        "facebook_url": "https://www.facebook.com/herringbone.adl",
+        "contact_form_url": "http://www.herringbonerestaurant.com.au/bookings",
+        "screenshot_url": "/screenshots/lead_534_herringbone_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_534_herringbone_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_534_herringbone_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.herringbonerestaurant.com.au/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 531,
+      "business_name": "Lenzerheide Restaurant",
+      "category": "Restaurant",
+      "location": "Adelaide, SA, Australia",
+      "phone": "+61 8 8373 3711",
+      "email": "info@lenzerheide.com.au",
+      "website": "http://www.lenzerheide.com.au/",
+      "place_url": "https://www.google.com/maps/place/Lenzerheide+Restaurant/data=!4m7!3m6!1s0x6ab0ce48a64a590b:0xb81ccf5da330f753!8m2!3d-34.9721111!4d138.6086698!16s%2Fg%2F1tc_l87b!19sChIJC1lKpkjOsGoRU_cwo13PHLg",
+      "address": "146 Belair Rd, Hawthorn SA 5062, Australia",
+      "rating": 4.7,
+      "reviews_count": 806,
+      "reviews_snippet": "Awesome food and the service was Outstanding. Very friendly staff. Cocktails were the best I have ever had in the world fresh ingredients made to perfection. And I own a Brewery and  Distillery. If you have a Special Occasion or just would",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 38,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 38, \"load_time_ms\": 4620, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (4620 ms) causing 40%+ mobile visitors to bounce\", \"No direct commission-free online ordering or instant booking workflow found for Restaurant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Lenzerheide Restaurant | fine dining Adelaide\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/lenzerheide-restaurant-531.html\", \"instagram_url\": \"https://www.instagram.com/lenzerheiderestaurant/\", \"facebook_url\": \"https://www.facebook.com/LenzerheideRestaurant\", \"contact_form_url\": \"https://www.lenzerheide.com.au/contact/\", \"screenshot_url\": \"/screenshots/lead_531_lenzerheide_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_531_lenzerheide_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_531_lenzerheide_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.lenzerheide.com.au/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (4620 ms) causing 40%+ mobile visitors to bounce.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (4620 ms) causing 40%+ mobile visitors to bounce\", \"No direct commission-free online ordering or instant booking workflow found for Restaurant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Lenzerheide Restaurant",
+      "draft_email_body": "Hi Lenzerheide Restaurant team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Adelaide, SA, Australia, so I checked out lenzerheide.com.au on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Lenzerheide Restaurant:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/lenzerheide-restaurant-531.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Lenzerheide Restaurant team! Saw your 4.7★ reviews in Adelaide, SA, Australia and noticed a quick mobile conversion gap on lenzerheide.com.au. I put together a free modernized website preview for Lenzerheide Restaurant — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/lenzerheide-restaurant-531.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 17:44:47",
+      "updated_at": "2026-12-17 17:48:30",
+      "screenshot_desktop": "/screenshots/lead_531_lenzerheide_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_531_lenzerheide_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/lenzerheiderestaurant/",
+      "facebook_url": "https://www.facebook.com/LenzerheideRestaurant",
+      "contact_form_url": "https://www.lenzerheide.com.au/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/lenzerheide-restaurant-531.html",
+      "draft_dm_msg": "Hey Lenzerheide Restaurant! Saw your 4.7★ reviews in Adelaide, SA, Australia and whipped up a free modern mobile redesign preview for lenzerheide.com.au: 👉 https://ebadali007.github.io/lead-hunter/demos/lenzerheide-restaurant-531.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 38,
+          "load_time_ms": 4620,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "Slow website response time (4620 ms) causing 40%+ mobile visitors to bounce",
+            "No direct commission-free online ordering or instant booking workflow found for Restaurant",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Lenzerheide Restaurant | fine dining Adelaide"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/lenzerheide-restaurant-531.html",
+        "instagram_url": "https://www.instagram.com/lenzerheiderestaurant/",
+        "facebook_url": "https://www.facebook.com/LenzerheideRestaurant",
+        "contact_form_url": "https://www.lenzerheide.com.au/contact/",
+        "screenshot_url": "/screenshots/lead_531_lenzerheide_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_531_lenzerheide_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_531_lenzerheide_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.lenzerheide.com.au/) is live, but our technical audit found 4 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Slow website response time (4620 ms) causing 40%+ mobile visitors to bounce.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "Slow website response time (4620 ms) causing 40%+ mobile visitors to bounce",
+          "No direct commission-free online ordering or instant booking workflow found for Restaurant",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -9459,6 +9701,86 @@
       }
     },
     {
+      "id": 532,
+      "business_name": "Georges on Waymouth",
+      "category": "Mediterranean restaurant",
+      "location": "Adelaide, SA, Australia",
+      "phone": "+61 8 8211 6960",
+      "email": "info@georgesonwaymouth.com.au",
+      "website": "https://georgesonwaymouth.com.au/",
+      "place_url": "https://www.google.com/maps/place/Georges+on+Waymouth/data=!4m7!3m6!1s0x6ab0cf280278aa27:0x92bc486a37e5a48f!8m2!3d-34.9256701!4d138.5988405!16s%2Fg%2F1tcyxk6d!19sChIJJ6p4AijPsGoRj6TlN2pIvJI",
+      "address": "20 Waymouth St, Adelaide SA 5000, Australia",
+      "rating": 4.6,
+      "reviews_count": 839,
+      "reviews_snippet": "The best fine dining experience I’ve ever had in Adelaide! Excellent service by an elegant young lady, patiently introduced every dish and follow up the reviews. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 2573, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Slow website response time (2573 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Georges on Waymouth | Mediterranean Restaurant Adelaide\"}, \"buying_signal\": \"📱 SLOW / NON-MOBILE WEBSITE\", \"buying_signal_score\": 82, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/georges-on-waymouth-532.html\", \"instagram_url\": \"https://www.instagram.com/GeorgesAdelaide/\", \"facebook_url\": \"http://www.facebook.com/georgesonwaymouth\", \"contact_form_url\": \"https://georgesonwaymouth.com.au/contact/\", \"screenshot_url\": \"/screenshots/lead_532_georges_on_waymouth_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_532_georges_on_waymouth_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_532_georges_on_waymouth_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://georgesonwaymouth.com.au/) is live, but our technical audit found 3 conversion bottlenecks including Slow website response time (2573 ms) causing 40%+ mobile visitors to bounce, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Slow website response time (2573 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Georges on Waymouth",
+      "draft_email_body": "Hi Georges on Waymouth team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Adelaide, SA, Australia, so I checked out georgesonwaymouth.com.au on my phone and noticed slow website response time (2573 ms) causing 40%+ mobile visitors to bounce.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Georges on Waymouth:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/georges-on-waymouth-532.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Georges on Waymouth team! Saw your 4.6★ reviews in Adelaide, SA, Australia and noticed a quick mobile conversion gap on georgesonwaymouth.com.au. I put together a free modernized website preview for Georges on Waymouth — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/georges-on-waymouth-532.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 17:44:47",
+      "updated_at": "2026-12-17 17:49:34",
+      "screenshot_desktop": "/screenshots/lead_532_georges_on_waymouth_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_532_georges_on_waymouth_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/GeorgesAdelaide/",
+      "facebook_url": "http://www.facebook.com/georgesonwaymouth",
+      "contact_form_url": "https://georgesonwaymouth.com.au/contact/",
+      "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+      "buying_signal_score": 82,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/georges-on-waymouth-532.html",
+      "draft_dm_msg": "Hey Georges on Waymouth! Saw your 4.6★ reviews in Adelaide, SA, Australia and whipped up a free modern mobile redesign preview for georgesonwaymouth.com.au: 👉 https://ebadali007.github.io/lead-hunter/demos/georges-on-waymouth-532.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 2573,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Slow website response time (2573 ms) causing 40%+ mobile visitors to bounce",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Georges on Waymouth | Mediterranean Restaurant Adelaide"
+        },
+        "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+        "buying_signal_score": 82,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/georges-on-waymouth-532.html",
+        "instagram_url": "https://www.instagram.com/GeorgesAdelaide/",
+        "facebook_url": "http://www.facebook.com/georgesonwaymouth",
+        "contact_form_url": "https://georgesonwaymouth.com.au/contact/",
+        "screenshot_url": "/screenshots/lead_532_georges_on_waymouth_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_532_georges_on_waymouth_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_532_georges_on_waymouth_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://georgesonwaymouth.com.au/) is live, but our technical audit found 3 conversion bottlenecks including Slow website response time (2573 ms) causing 40%+ mobile visitors to bounce, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Slow website response time (2573 ms) causing 40%+ mobile visitors to bounce",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
       "id": 498,
       "business_name": "Freeway Auto Body Ltd",
       "category": "Auto body shop",
@@ -17315,6 +17637,620 @@
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 535,
+      "business_name": "Station Road Adelaide",
+      "category": "Restaurant",
+      "location": "Adelaide, SA, Australia",
+      "phone": "+61 450 986 748",
+      "email": "info@stnrd.com.au",
+      "website": "https://www.stnrd.com.au/",
+      "place_url": "https://www.google.com/maps/place/Station+Road+Adelaide/data=!4m7!3m6!1s0x6ab0cfa74b5cdc17:0xed1010ced8c02744!8m2!3d-34.9203826!4d138.5978347!16s%2Fg%2F11w36lg323!19sChIJF9xcS6fPsGoRRCfA2M4QEO0",
+      "address": "1 Station Rd, Adelaide SA 5000, Australia",
+      "rating": 4.7,
+      "reviews_count": 371,
+      "reviews_snippet": "We had a large group for a special occasion and the service was fantastic. Tasting menu helped remove the decision making. The service size for each couple was spot on. Wine selection was great. Scallops and Ceviche were great starters. Dru",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 531, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Station Road\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/station-road-adelaide-535.html\", \"instagram_url\": \"https://www.instagram.com/stationroadadelaide/\", \"facebook_url\": \"https://www.facebook.com/people/Station-Road-Adelaide/61568477426059\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_535_station_road_adelaide_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_535_station_road_adelaide_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_535_station_road_adelaide_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.stnrd.com.au/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Station Road Adelaide",
+      "draft_email_body": "Hi Station Road Adelaide team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Adelaide, SA, Australia, so I checked out stnrd.com.au on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Station Road Adelaide:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/station-road-adelaide-535.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Station Road Adelaide team! Saw your 4.7★ reviews in Adelaide, SA, Australia and noticed a quick mobile conversion gap on stnrd.com.au. I put together a free modernized website preview for Station Road Adelaide — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/station-road-adelaide-535.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 17:44:47",
+      "updated_at": "2026-12-17 17:51:18",
+      "screenshot_desktop": "/screenshots/lead_535_station_road_adelaide_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_535_station_road_adelaide_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/stationroadadelaide/",
+      "facebook_url": "https://www.facebook.com/people/Station-Road-Adelaide/61568477426059",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/station-road-adelaide-535.html",
+      "draft_dm_msg": "Hey Station Road Adelaide! Saw your 4.7★ reviews in Adelaide, SA, Australia and whipped up a free modern mobile redesign preview for stnrd.com.au: 👉 https://ebadali007.github.io/lead-hunter/demos/station-road-adelaide-535.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 531,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Station Road"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/station-road-adelaide-535.html",
+        "instagram_url": "https://www.instagram.com/stationroadadelaide/",
+        "facebook_url": "https://www.facebook.com/people/Station-Road-Adelaide/61568477426059",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_535_station_road_adelaide_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_535_station_road_adelaide_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_535_station_road_adelaide_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.stnrd.com.au/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 533,
+      "business_name": "Hardy's Verandah",
+      "category": "Fine dining restaurant",
+      "location": "Adelaide, SA, Australia",
+      "phone": "+61 8 8130 9292",
+      "email": "stay@mtloftyhouse.com.au",
+      "website": "https://hardysverandah.com.au/",
+      "place_url": "https://www.google.com/maps/place/Hardy%27s+Verandah/data=!4m7!3m6!1s0x6ab0cccf5dd7699f:0x809be8c65dda6ddf!8m2!3d-34.9867806!4d138.709417!16s%2Fg%2F1ptw0z1bt!19sChIJn2nXXc_MsGoR323aXcbom4A",
+      "address": "Mount Lofty House, 1 Mawson Dr, Crafers SA 5062, Australia",
+      "rating": 4.4,
+      "reviews_count": 309,
+      "reviews_snippet": "One of the most memorable dining experiences we have enjoyed.\n\nThe menu was a beautiful celebration of the Adelaide Hills and South Australia, …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 83,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 83, \"load_time_ms\": 1930, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Hardy’s Verandah Restaurant | 3-Hat Fine Dining at Mount Lofty House\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/hardy-s-verandah-533.html\", \"instagram_url\": \"https://www.instagram.com/hardysverandah/\", \"facebook_url\": \"https://www.facebook.com/hardysverandah\", \"contact_form_url\": \"https://www.mtloftyhouse.com.au/hardys-verandah-restaurant-hvr/\", \"screenshot_url\": \"/screenshots/lead_533_hardy_s_verandah_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_533_hardy_s_verandah_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_533_hardy_s_verandah_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://hardysverandah.com.au/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Hardy's Verandah",
+      "draft_email_body": "Hi Hardy's Verandah team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Adelaide, SA, Australia, so I checked out hardysverandah.com.au on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Hardy's Verandah:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/hardy-s-verandah-533.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Hardy's Verandah team! Saw your 4.4★ reviews in Adelaide, SA, Australia and noticed a quick mobile conversion gap on hardysverandah.com.au. I put together a free modernized website preview for Hardy's Verandah — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/hardy-s-verandah-533.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 17:44:47",
+      "updated_at": "2026-12-17 17:50:20",
+      "screenshot_desktop": "/screenshots/lead_533_hardy_s_verandah_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_533_hardy_s_verandah_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/hardysverandah/",
+      "facebook_url": "https://www.facebook.com/hardysverandah",
+      "contact_form_url": "https://www.mtloftyhouse.com.au/hardys-verandah-restaurant-hvr/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/hardy-s-verandah-533.html",
+      "draft_dm_msg": "Hey Hardy's Verandah! Saw your 4.4★ reviews in Adelaide, SA, Australia and whipped up a free modern mobile redesign preview for hardysverandah.com.au: 👉 https://ebadali007.github.io/lead-hunter/demos/hardy-s-verandah-533.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 83,
+          "load_time_ms": 1930,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Hardy’s Verandah Restaurant | 3-Hat Fine Dining at Mount Lofty House"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/hardy-s-verandah-533.html",
+        "instagram_url": "https://www.instagram.com/hardysverandah/",
+        "facebook_url": "https://www.facebook.com/hardysverandah",
+        "contact_form_url": "https://www.mtloftyhouse.com.au/hardys-verandah-restaurant-hvr/",
+        "screenshot_url": "/screenshots/lead_533_hardy_s_verandah_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_533_hardy_s_verandah_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_533_hardy_s_verandah_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://hardysverandah.com.au/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 530,
+      "business_name": "Restaurant Botanic",
+      "category": "Restaurant",
+      "location": "Adelaide, SA, Australia",
+      "phone": "+61 8 8223 3526",
+      "email": "hello@restaurantbotanic.com.au",
+      "website": "https://restaurantbotanic.com.au/",
+      "place_url": "https://www.google.com/maps/place/Restaurant+Botanic/data=!4m7!3m6!1s0x6ab0c932e6844093:0xc0c74b5fa1c64610!8m2!3d-34.9178038!4d138.6099648!16s%2Fg%2F12hl8z786!19sChIJk0CE5jLJsGoREEbGoV9Lx8A",
+      "address": "Plane Tree Dr, Adelaide SA 5000, Australia",
+      "rating": 4.5,
+      "reviews_count": 811,
+      "reviews_snippet": "The whole experience was sensational and I would highly recommend it. The location, the restaurant, the food and the matched wines were exceptional. The chef catered for my vegan diet and the dishes were amazing and very tasty. My husband …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 486, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Home | Restaurant Botanic\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/restaurant-botanic-530.html\", \"instagram_url\": \"https://www.instagram.com/restaurantbotanic_adl/\", \"facebook_url\": \"https://www.facebook.com/RestaurantBotanicAdl\", \"contact_form_url\": \"https://restaurantbotanic.com.au/contact/\", \"screenshot_url\": \"/screenshots/lead_530_restaurant_botanic_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_530_restaurant_botanic_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_530_restaurant_botanic_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://restaurantbotanic.com.au/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Restaurant Botanic",
+      "draft_email_body": "Hi Restaurant Botanic team (quick note for the owner),\n\nLoved seeing your 4.5★ reviews in Adelaide, SA, Australia, so I checked out restaurantbotanic.com.au on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Restaurant Botanic:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/restaurant-botanic-530.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Restaurant Botanic team! Saw your 4.5★ reviews in Adelaide, SA, Australia and noticed a quick mobile conversion gap on restaurantbotanic.com.au. I put together a free modernized website preview for Restaurant Botanic — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/restaurant-botanic-530.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 17:44:47",
+      "updated_at": "2026-12-17 17:47:35",
+      "screenshot_desktop": "/screenshots/lead_530_restaurant_botanic_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_530_restaurant_botanic_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/restaurantbotanic_adl/",
+      "facebook_url": "https://www.facebook.com/RestaurantBotanicAdl",
+      "contact_form_url": "https://restaurantbotanic.com.au/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/restaurant-botanic-530.html",
+      "draft_dm_msg": "Hey Restaurant Botanic! Saw your 4.5★ reviews in Adelaide, SA, Australia and whipped up a free modern mobile redesign preview for restaurantbotanic.com.au: 👉 https://ebadali007.github.io/lead-hunter/demos/restaurant-botanic-530.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 486,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Home | Restaurant Botanic"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/restaurant-botanic-530.html",
+        "instagram_url": "https://www.instagram.com/restaurantbotanic_adl/",
+        "facebook_url": "https://www.facebook.com/RestaurantBotanicAdl",
+        "contact_form_url": "https://restaurantbotanic.com.au/contact/",
+        "screenshot_url": "/screenshots/lead_530_restaurant_botanic_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_530_restaurant_botanic_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_530_restaurant_botanic_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://restaurantbotanic.com.au/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 529,
+      "business_name": "FINO VINO",
+      "category": "Restaurant",
+      "location": "Adelaide, SA, Australia",
+      "phone": "+61 8 8232 7919",
+      "email": "hello@finovino.net.au",
+      "website": "https://www.finovino.net.au/",
+      "place_url": "https://www.google.com/maps/place/FINO+VINO/data=!4m7!3m6!1s0x6ab0cfffb538a01f:0xda38bdd1d1308af8!8m2!3d-34.9267756!4d138.6036247!16s%2Fg%2F11h91bdr6f!19sChIJH6A4tf_PsGoR-Iow0dG9ONo",
+      "address": "82 Flinders St, Adelaide SA 5000, Australia",
+      "rating": 4.5,
+      "reviews_count": 366,
+      "reviews_snippet": "Nice spot. Atmosphere is lovely. Had halloumi & lamb koftas. Lamb koftas were flavourful and the best dish we had. Halloumi had a nice char flavour and went well with the honey. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 343, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\", \"Outdated website UI/UX design & legacy code structure\"], \"page_title\": \"Fino Vino\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/fino-vino-529.html\", \"instagram_url\": \"https://www.instagram.com/finovino_adelaide/\", \"facebook_url\": \"https://www.facebook.com/finovinoadelaide\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_529_fino_vino_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_529_fino_vino_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_529_fino_vino_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.finovino.net.au/) is live, but our technical audit found 3 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\", \"Outdated website UI/UX design & legacy code structure\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for FINO VINO",
+      "draft_email_body": "Hi FINO VINO team (quick note for the owner),\n\nLoved seeing your 4.5★ reviews in Adelaide, SA, Australia, so I checked out finovino.net.au on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for FINO VINO:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/fino-vino-529.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi FINO VINO team! Saw your 4.5★ reviews in Adelaide, SA, Australia and noticed a quick mobile conversion gap on finovino.net.au. I put together a free modernized website preview for FINO VINO — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/fino-vino-529.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 17:44:47",
+      "updated_at": "2026-12-17 17:47:06",
+      "screenshot_desktop": "/screenshots/lead_529_fino_vino_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_529_fino_vino_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/finovino_adelaide/",
+      "facebook_url": "https://www.facebook.com/finovinoadelaide",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/fino-vino-529.html",
+      "draft_dm_msg": "Hey FINO VINO! Saw your 4.5★ reviews in Adelaide, SA, Australia and whipped up a free modern mobile redesign preview for finovino.net.au: 👉 https://ebadali007.github.io/lead-hunter/demos/fino-vino-529.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 343,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)",
+            "Outdated website UI/UX design & legacy code structure"
+          ],
+          "page_title": "Fino Vino"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/fino-vino-529.html",
+        "instagram_url": "https://www.instagram.com/finovino_adelaide/",
+        "facebook_url": "https://www.facebook.com/finovinoadelaide",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_529_fino_vino_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_529_fino_vino_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_529_fino_vino_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.finovino.net.au/) is live, but our technical audit found 3 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)",
+          "Outdated website UI/UX design & legacy code structure"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 528,
+      "business_name": "LVN Restaurant at Bird in Hand",
+      "category": "Fine dining restaurant",
+      "location": "Adelaide, SA, Australia",
+      "phone": "",
+      "email": "cellardoor@birdinhand.com.au",
+      "website": "https://birdinhand.com.au/lvn/",
+      "place_url": "https://www.google.com/maps/place/LVN+Restaurant+at+Bird+in+Hand/data=!4m7!3m6!1s0x6ab747000224b1df:0x7c1426d7a269652c!8m2!3d-34.9572146!4d138.8958811!16s%2Fg%2F11lczr52fd!19sChIJ37EkAgBHt2oRLGVpotcmFHw",
+      "address": "150 Pfeiffer Rd, Woodside SA 5244, Australia",
+      "rating": 4.9,
+      "reviews_count": 117,
+      "reviews_snippet": "Absolutely incredible from start to finish. LVN is such a beautiful and unique dining experience. From the moment you walk through the entrance, it feels almost like stepping into a fairytale. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 886, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"LVN Restaurant - Bird in Hand\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/lvn-restaurant-at-bird-in-hand-528.html\", \"instagram_url\": \"https://www.instagram.com/birdinhandwine/\", \"facebook_url\": \"https://www.facebook.com/birdinhandwinery\", \"contact_form_url\": \"https://birdinhand.com.au/contact/\", \"screenshot_url\": \"/screenshots/lead_528_lvn_restaurant_at_bird_in_hand_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_528_lvn_restaurant_at_bird_in_hand_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_528_lvn_restaurant_at_bird_in_hand_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://birdinhand.com.au/lvn/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for LVN Restaurant at Bird in Hand",
+      "draft_email_body": "Hi LVN Restaurant at Bird in Hand team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Adelaide, SA, Australia, so I checked out birdinhand.com.au on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for LVN Restaurant at Bird in Hand:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/lvn-restaurant-at-bird-in-hand-528.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi LVN Restaurant at Bird in Hand team! Saw your 4.9★ reviews in Adelaide, SA, Australia and noticed a quick mobile conversion gap on birdinhand.com.au. I put together a free modernized website preview for LVN Restaurant at Bird in Hand — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/lvn-restaurant-at-bird-in-hand-528.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 17:44:47",
+      "updated_at": "2026-12-17 17:46:24",
+      "screenshot_desktop": "/screenshots/lead_528_lvn_restaurant_at_bird_in_hand_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_528_lvn_restaurant_at_bird_in_hand_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/birdinhandwine/",
+      "facebook_url": "https://www.facebook.com/birdinhandwinery",
+      "contact_form_url": "https://birdinhand.com.au/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/lvn-restaurant-at-bird-in-hand-528.html",
+      "draft_dm_msg": "Hey LVN Restaurant at Bird in Hand! Saw your 4.9★ reviews in Adelaide, SA, Australia and whipped up a free modern mobile redesign preview for birdinhand.com.au: 👉 https://ebadali007.github.io/lead-hunter/demos/lvn-restaurant-at-bird-in-hand-528.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 886,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "LVN Restaurant - Bird in Hand"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/lvn-restaurant-at-bird-in-hand-528.html",
+        "instagram_url": "https://www.instagram.com/birdinhandwine/",
+        "facebook_url": "https://www.facebook.com/birdinhandwinery",
+        "contact_form_url": "https://birdinhand.com.au/contact/",
+        "screenshot_url": "/screenshots/lead_528_lvn_restaurant_at_bird_in_hand_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_528_lvn_restaurant_at_bird_in_hand_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_528_lvn_restaurant_at_bird_in_hand_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://birdinhand.com.au/lvn/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 527,
+      "business_name": "Bespoke Wine Bar & Kitchen",
+      "category": "Australian restaurant",
+      "location": "Adelaide, SA, Australia",
+      "phone": "+61 8 8368 9900",
+      "email": "contactus@priorityguestrewards.com.au",
+      "website": "https://www.ovalhotel.com.au/dining/bespoke-wine-bar-kitchen/",
+      "place_url": "https://www.google.com/maps/place/Bespoke+Wine+Bar+%26+Kitchen/data=!4m7!3m6!1s0x6ab0c8d56202d5e5:0xa32177c57500abba!8m2!3d-34.9153092!4d138.597296!16s%2Fg%2F11j8mvy9l6!19sChIJ5dUCYtXIsGoRuqsAdcV3IaM",
+      "address": "Oval Hotel Adelaide Oval, King William Rd, North Adelaide SA 5006, Australia",
+      "rating": 4.4,
+      "reviews_count": 684,
+      "reviews_snippet": "Last night was our second time at Bespoke and both times have been exceptional! Delicious food and amazing service at dinner and again for breakfast the next day. We also had some platters bought to our room in the afternoon and they hit …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 242, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Bespoke Wine Bar & Kitchen | Restaurant in Adelaide | Oval Hotel\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/bespoke-wine-bar-kitchen-527.html\", \"instagram_url\": \"https://www.instagram.com/ovalhotel/\", \"facebook_url\": \"https://www.facebook.com/ovalhotel\", \"contact_form_url\": \"https://www.ovalhotel.com.au/contact/\", \"screenshot_url\": \"/screenshots/lead_527_bespoke_wine_bar_kitchen_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_527_bespoke_wine_bar_kitchen_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_527_bespoke_wine_bar_kitchen_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.ovalhotel.com.au/dining/bespoke-wine-bar-kitchen/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Bespoke Wine Bar & Kitchen",
+      "draft_email_body": "Hi Bespoke Wine Bar & Kitchen team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Adelaide, SA, Australia, so I checked out ovalhotel.com.au on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Bespoke Wine Bar & Kitchen:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/bespoke-wine-bar-kitchen-527.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Bespoke Wine Bar & Kitchen team! Saw your 4.4★ reviews in Adelaide, SA, Australia and noticed a quick mobile conversion gap on ovalhotel.com.au. I put together a free modernized website preview for Bespoke Wine Bar & Kitchen — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/bespoke-wine-bar-kitchen-527.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 17:44:47",
+      "updated_at": "2026-12-17 17:45:57",
+      "screenshot_desktop": "/screenshots/lead_527_bespoke_wine_bar_kitchen_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_527_bespoke_wine_bar_kitchen_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/ovalhotel/",
+      "facebook_url": "https://www.facebook.com/ovalhotel",
+      "contact_form_url": "https://www.ovalhotel.com.au/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bespoke-wine-bar-kitchen-527.html",
+      "draft_dm_msg": "Hey Bespoke Wine Bar & Kitchen! Saw your 4.4★ reviews in Adelaide, SA, Australia and whipped up a free modern mobile redesign preview for ovalhotel.com.au: 👉 https://ebadali007.github.io/lead-hunter/demos/bespoke-wine-bar-kitchen-527.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 242,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Bespoke Wine Bar & Kitchen | Restaurant in Adelaide | Oval Hotel"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bespoke-wine-bar-kitchen-527.html",
+        "instagram_url": "https://www.instagram.com/ovalhotel/",
+        "facebook_url": "https://www.facebook.com/ovalhotel",
+        "contact_form_url": "https://www.ovalhotel.com.au/contact/",
+        "screenshot_url": "/screenshots/lead_527_bespoke_wine_bar_kitchen_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_527_bespoke_wine_bar_kitchen_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_527_bespoke_wine_bar_kitchen_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.ovalhotel.com.au/dining/bespoke-wine-bar-kitchen/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 526,
+      "business_name": "d'Arry's Verandah Restaurant",
+      "category": "Fine dining restaurant",
+      "location": "Adelaide, SA, Australia",
+      "phone": "+61 8 8329 4848",
+      "email": "",
+      "website": "https://www.darenberg.com.au/darrys-verandah-restaurant/",
+      "place_url": "https://www.google.com/maps/place/d%27Arry%27s+Verandah+Restaurant/data=!4m7!3m6!1s0x6ab125fa95e2cf15:0xa001bb8b4acf14cf!8m2!3d-35.1972188!4d138.5510074!16s%2Fg%2F1tk637lm!19sChIJFc_ilfolsWoRzxTPSou7AaA",
+      "address": "Osborn Rd, McLaren Vale SA 5171, Australia",
+      "rating": 4.7,
+      "reviews_count": 331,
+      "reviews_snippet": "Like coming home, every single time\nWe have been coming to d'Arry's Verandah for nearly as long as Jo and Peter Reschke have been running it, which is more than 22 years now, and it is …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 1198, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"d'Arry's Verandah Restaurant | McLaren Vale, South Australia | d'Arenberg\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/d-arry-s-verandah-restaurant-526.html\", \"instagram_url\": \"https://www.instagram.com/darenbergwine/\", \"facebook_url\": \"https://www.facebook.com/darenbergwine\", \"contact_form_url\": \"https://www.darenberg.com.au/form/contact-us/\", \"screenshot_url\": \"/screenshots/lead_526_d_arry_s_verandah_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_526_d_arry_s_verandah_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_526_d_arry_s_verandah_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.darenberg.com.au/darrys-verandah-restaurant/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for d'Arry's Verandah Restaurant",
+      "draft_email_body": "Hi d'Arry's Verandah Restaurant team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Adelaide, SA, Australia, so I checked out darenberg.com.au on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for d'Arry's Verandah Restaurant:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/d-arry-s-verandah-restaurant-526.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi d'Arry's Verandah Restaurant team! Saw your 4.7★ reviews in Adelaide, SA, Australia and noticed a quick mobile conversion gap on darenberg.com.au. I put together a free modernized website preview for d'Arry's Verandah Restaurant — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/d-arry-s-verandah-restaurant-526.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 17:44:47",
+      "updated_at": "2026-12-17 17:45:31",
+      "screenshot_desktop": "/screenshots/lead_526_d_arry_s_verandah_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_526_d_arry_s_verandah_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/darenbergwine/",
+      "facebook_url": "https://www.facebook.com/darenbergwine",
+      "contact_form_url": "https://www.darenberg.com.au/form/contact-us/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/d-arry-s-verandah-restaurant-526.html",
+      "draft_dm_msg": "Hey d'Arry's Verandah Restaurant! Saw your 4.7★ reviews in Adelaide, SA, Australia and whipped up a free modern mobile redesign preview for darenberg.com.au: 👉 https://ebadali007.github.io/lead-hunter/demos/d-arry-s-verandah-restaurant-526.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 1198,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "d'Arry's Verandah Restaurant | McLaren Vale, South Australia | d'Arenberg"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/d-arry-s-verandah-restaurant-526.html",
+        "instagram_url": "https://www.instagram.com/darenbergwine/",
+        "facebook_url": "https://www.facebook.com/darenbergwine",
+        "contact_form_url": "https://www.darenberg.com.au/form/contact-us/",
+        "screenshot_url": "/screenshots/lead_526_d_arry_s_verandah_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_526_d_arry_s_verandah_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_526_d_arry_s_verandah_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.darenberg.com.au/darrys-verandah-restaurant/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 525,
+      "business_name": "Penfolds Magill Estate Restaurant",
+      "category": "Fine dining restaurant",
+      "location": "Adelaide, SA, Australia",
+      "phone": "+61 8 8301 5551",
+      "email": "mer@magillrestaurant.com",
+      "website": "https://www.magillestaterestaurant.com/",
+      "place_url": "https://www.google.com/maps/place/Penfolds+Magill+Estate+Restaurant/data=!4m7!3m6!1s0x6ab0cba827b5d8e5:0x97b66324a344179f!8m2!3d-34.9216297!4d138.679234!16s%2Fg%2F11c1njx1ns!19sChIJ5di1J6jLsGoRnxdEoyRjtpc",
+      "address": "78 Penfold Rd, Rosslyn Park SA 5072, Australia",
+      "rating": 4.6,
+      "reviews_count": 603,
+      "reviews_snippet": "We had the absolute pleasure of dining at Magill Estate Restaurant to celebrate my wife’s birthday, and it was truly an unforgettable experience from start to finish. …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 81, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Magill Estate Restaurant\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/penfolds-magill-estate-restaurant-525.html\", \"instagram_url\": \"https://www.instagram.com/magillestaterestaurant/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_525_penfolds_magill_estate_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_525_penfolds_magill_estate_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_525_penfolds_magill_estate_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.magillestaterestaurant.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Penfolds Magill Estate Restaurant",
+      "draft_email_body": "Hi Penfolds Magill Estate Restaurant team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Adelaide, SA, Australia, so I checked out magillestaterestaurant.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Penfolds Magill Estate Restaurant:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/penfolds-magill-estate-restaurant-525.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Penfolds Magill Estate Restaurant team! Saw your 4.6★ reviews in Adelaide, SA, Australia and noticed a quick mobile conversion gap on magillestaterestaurant.com. I put together a free modernized website preview for Penfolds Magill Estate Restaurant — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/penfolds-magill-estate-restaurant-525.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-17 17:44:47",
+      "updated_at": "2026-12-17 17:44:54",
+      "screenshot_desktop": "/screenshots/lead_525_penfolds_magill_estate_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_525_penfolds_magill_estate_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/magillestaterestaurant/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/penfolds-magill-estate-restaurant-525.html",
+      "draft_dm_msg": "Hey Penfolds Magill Estate Restaurant! Saw your 4.6★ reviews in Adelaide, SA, Australia and whipped up a free modern mobile redesign preview for magillestaterestaurant.com: 👉 https://ebadali007.github.io/lead-hunter/demos/penfolds-magill-estate-restaurant-525.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 81,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Magill Estate Restaurant"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/penfolds-magill-estate-restaurant-525.html",
+        "instagram_url": "https://www.instagram.com/magillestaterestaurant/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_525_penfolds_magill_estate_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_525_penfolds_magill_estate_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_525_penfolds_magill_estate_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.magillestaterestaurant.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -37196,6 +38132,664 @@
   ],
   "logs": [
     {
+      "id": 4527,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Wineries & Fine Dining' in 'Adelaide, SA, Australia'. Dispatched 3 outreach messages. Daily emails: 3/60.",
+      "created_at": "2026-12-17 17:52:05"
+    },
+    {
+      "id": 4526,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-17 17:52:05"
+    },
+    {
+      "id": 4525,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 3/12] Contacted 'Chianti' via WhatsApp/Phone at +61 8 8232 7955",
+      "created_at": "2026-12-17 17:52:04"
+    },
+    {
+      "id": 4524,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +61 8 8232 7955 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-17 17:52:04"
+    },
+    {
+      "id": 4523,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Chianti' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/chianti-536.html",
+      "created_at": "2026-12-17 17:52:04"
+    },
+    {
+      "id": 4522,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Chianti' -> Desktop: screenshots/lead_536_chianti_desktop.png | Mobile: screenshots/lead_536_chianti_mobile.png",
+      "created_at": "2026-12-17 17:52:03"
+    },
+    {
+      "id": 4521,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Chianti' (http://www.chianti.au/) & capturing screenshots...",
+      "created_at": "2026-12-17 17:51:52"
+    },
+    {
+      "id": 4520,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@stnrd.com.au: Connection unexpectedly closed",
+      "created_at": "2026-12-17 17:51:19"
+    },
+    {
+      "id": 4519,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Station Road Adelaide' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/station-road-adelaide-535.html",
+      "created_at": "2026-12-17 17:51:18"
+    },
+    {
+      "id": 4518,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Station Road Adelaide' -> Desktop: screenshots/lead_535_station_road_adelaide_desktop.png | Mobile: screenshots/lead_535_station_road_adelaide_mobile.png",
+      "created_at": "2026-12-17 17:51:17"
+    },
+    {
+      "id": 4517,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Station Road Adelaide' (https://www.stnrd.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-17 17:51:09"
+    },
+    {
+      "id": 4516,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for hello@herringbonerestaurant.com.au: Connection unexpectedly closed",
+      "created_at": "2026-12-17 17:50:48"
+    },
+    {
+      "id": 4515,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Herringbone' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/herringbone-534.html",
+      "created_at": "2026-12-17 17:50:48"
+    },
+    {
+      "id": 4514,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Herringbone' -> Desktop: screenshots/lead_534_herringbone_desktop.png | Mobile: screenshots/lead_534_herringbone_mobile.png",
+      "created_at": "2026-12-17 17:50:46"
+    },
+    {
+      "id": 4513,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Herringbone' (http://www.herringbonerestaurant.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-17 17:50:39"
+    },
+    {
+      "id": 4512,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for stay@mtloftyhouse.com.au: Connection unexpectedly closed",
+      "created_at": "2026-12-17 17:50:21"
+    },
+    {
+      "id": 4511,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Hardy's Verandah' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/hardy-s-verandah-533.html",
+      "created_at": "2026-12-17 17:50:20"
+    },
+    {
+      "id": 4510,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Hardy's Verandah' -> Desktop: screenshots/lead_533_hardy_s_verandah_desktop.png | Mobile: screenshots/lead_533_hardy_s_verandah_mobile.png",
+      "created_at": "2026-12-17 17:50:18"
+    },
+    {
+      "id": 4509,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Hardy's Verandah' (https://hardysverandah.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-17 17:50:08"
+    },
+    {
+      "id": 4508,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@georgesonwaymouth.com.au: Connection unexpectedly closed",
+      "created_at": "2026-12-17 17:49:34"
+    },
+    {
+      "id": 4507,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Georges on Waymouth' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/georges-on-waymouth-532.html",
+      "created_at": "2026-12-17 17:49:34"
+    },
+    {
+      "id": 4506,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Georges on Waymouth' -> Desktop: screenshots/lead_532_georges_on_waymouth_desktop.png | Mobile: screenshots/lead_532_georges_on_waymouth_mobile.png",
+      "created_at": "2026-12-17 17:49:20"
+    },
+    {
+      "id": 4505,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Georges on Waymouth' (https://georgesonwaymouth.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-17 17:49:02"
+    },
+    {
+      "id": 4504,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@lenzerheide.com.au: Connection unexpectedly closed",
+      "created_at": "2026-12-17 17:48:31"
+    },
+    {
+      "id": 4503,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Lenzerheide Restaurant' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/lenzerheide-restaurant-531.html",
+      "created_at": "2026-12-17 17:48:30"
+    },
+    {
+      "id": 4502,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Lenzerheide Restaurant' -> Desktop: screenshots/lead_531_lenzerheide_restaurant_desktop.png | Mobile: screenshots/lead_531_lenzerheide_restaurant_mobile.png",
+      "created_at": "2026-12-17 17:48:14"
+    },
+    {
+      "id": 4501,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Lenzerheide Restaurant' (http://www.lenzerheide.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-17 17:47:56"
+    },
+    {
+      "id": 4500,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for hello@restaurantbotanic.com.au: Connection unexpectedly closed",
+      "created_at": "2026-12-17 17:47:35"
+    },
+    {
+      "id": 4499,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Restaurant Botanic' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/restaurant-botanic-530.html",
+      "created_at": "2026-12-17 17:47:35"
+    },
+    {
+      "id": 4498,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Restaurant Botanic' -> Desktop: screenshots/lead_530_restaurant_botanic_desktop.png | Mobile: screenshots/lead_530_restaurant_botanic_mobile.png",
+      "created_at": "2026-12-17 17:47:34"
+    },
+    {
+      "id": 4497,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Restaurant Botanic' (https://restaurantbotanic.com.au/) & capturing screenshots...",
+      "created_at": "2026-12-17 17:47:26"
+    },
+    {
+      "id": 4496,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for hello@finovino.net.au: Connection unexpectedly closed",
+      "created_at": "2026-12-17 17:47:06"
+    },
+    {
+      "id": 4495,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'FINO VINO' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/fino-vino-529.html",
+      "created_at": "2026-12-17 17:47:06"
+    },
+    {
+      "id": 4494,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'FINO VINO' -> Desktop: screenshots/lead_529_fino_vino_desktop.png | Mobile: screenshots/lead_529_fino_vino_mobile.png",
+      "created_at": "2026-12-17 17:47:04"
+    },
+    {
+      "id": 4493,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'FINO VINO' (https://www.finovino.net.au/) & capturing screenshots...",
+      "created_at": "2026-12-17 17:46:58"
+    },
+    {
+      "id": 4492,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for cellardoor@birdinhand.com.au: Connection unexpectedly closed",
+      "created_at": "2026-12-17 17:46:25"
+    },
+    {
+      "id": 4491,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'LVN Restaurant at Bird in Hand' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/lvn-restaurant-at-bird-in-hand-528.html",
+      "created_at": "2026-12-17 17:46:24"
+    },
+    {
+      "id": 4490,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'LVN Restaurant at Bird in Hand' -> Desktop: screenshots/lead_528_lvn_restaurant_at_bird_in_hand_desktop.png | Mobile: screenshots/lead_528_lvn_restaurant_at_bird_in_hand_mobile.png",
+      "created_at": "2026-12-17 17:46:23"
+    },
+    {
+      "id": 4489,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'LVN Restaurant at Bird in Hand' (https://birdinhand.com.au/lvn/) & capturing screenshots...",
+      "created_at": "2026-12-17 17:46:13"
+    },
+    {
+      "id": 4488,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for contactus@priorityguestrewards.com.au: Connection unexpectedly closed",
+      "created_at": "2026-12-17 17:45:58"
+    },
+    {
+      "id": 4487,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Bespoke Wine Bar & Kitchen' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/bespoke-wine-bar-kitchen-527.html",
+      "created_at": "2026-12-17 17:45:57"
+    },
+    {
+      "id": 4486,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Bespoke Wine Bar & Kitchen' -> Desktop: screenshots/lead_527_bespoke_wine_bar_kitchen_desktop.png | Mobile: screenshots/lead_527_bespoke_wine_bar_kitchen_mobile.png",
+      "created_at": "2026-12-17 17:45:57"
+    },
+    {
+      "id": 4485,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Bespoke Wine Bar & Kitchen' (https://www.ovalhotel.com.au/dining/bespoke-wine-bar-kitchen/) & capturing screenshots...",
+      "created_at": "2026-12-17 17:45:50"
+    },
+    {
+      "id": 4484,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 2/12] Contacted 'd'Arry's Verandah Restaurant' via WhatsApp/Phone at +61 8 8329 4848",
+      "created_at": "2026-12-17 17:45:31"
+    },
+    {
+      "id": 4483,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +61 8 8329 4848 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-17 17:45:31"
+    },
+    {
+      "id": 4482,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'd'Arry's Verandah Restaurant' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/d-arry-s-verandah-restaurant-526.html",
+      "created_at": "2026-12-17 17:45:31"
+    },
+    {
+      "id": 4481,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'd'Arry's Verandah Restaurant' -> Desktop: screenshots/lead_526_d_arry_s_verandah_restaurant_desktop.png | Mobile: screenshots/lead_526_d_arry_s_verandah_restaurant_mobile.png",
+      "created_at": "2026-12-17 17:45:27"
+    },
+    {
+      "id": 4480,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'd'Arry's Verandah Restaurant' (https://www.darenberg.com.au/darrys-verandah-restaurant/) & capturing screenshots...",
+      "created_at": "2026-12-17 17:45:14"
+    },
+    {
+      "id": 4479,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/12] Email dispatched directly to 'Penfolds Magill Estate Restaurant' at mer@magillrestaurant.com",
+      "created_at": "2026-12-17 17:44:54"
+    },
+    {
+      "id": 4478,
+      "level": "INFO",
+      "module": "EMAIL",
+      "message": "[SAFE SIMULATED] mer@magillrestaurant.com (Bounce Guard: Demo/Unverified domain simulated to protect Gmail reputation)",
+      "created_at": "2026-12-17 17:44:54"
+    },
+    {
+      "id": 4477,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Penfolds Magill Estate Restaurant' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/penfolds-magill-estate-restaurant-525.html",
+      "created_at": "2026-12-17 17:44:54"
+    },
+    {
+      "id": 4476,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Penfolds Magill Estate Restaurant' -> Desktop: screenshots/lead_525_penfolds_magill_estate_restaurant_desktop.png | Mobile: screenshots/lead_525_penfolds_magill_estate_restaurant_mobile.png",
+      "created_at": "2026-12-17 17:44:54"
+    },
+    {
+      "id": 4475,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Penfolds Magill Estate Restaurant' (https://www.magillestaterestaurant.com/) & capturing screenshots...",
+      "created_at": "2026-12-17 17:44:48"
+    },
+    {
+      "id": 4474,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Wineries & Fine Dining' in 'Adelaide, SA, Australia': Saved 12 new unique leads to database.",
+      "created_at": "2026-12-17 17:44:48"
+    },
+    {
+      "id": 4473,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 30 new real businesses.",
+      "created_at": "2026-12-17 17:44:47"
+    },
+    {
+      "id": 4472,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #30: Gaucho's Argentinian Restaurant | Argentinian restaurant | Phone: +61 8 8231 2299 | Address: 91 Gouger St, Adelaide SA 5000, Australia | Rating: 4.2 (1284 reviews) | Website: http://www.gauchos.com.au/",
+      "created_at": "2026-12-17 17:44:47"
+    },
+    {
+      "id": 4471,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #29: Soi 38 Adelaide | Thai restaurant | Phone: +61 448 613 797 | Address: 74 Pirie St, Adelaide SA 5000, Australia | Rating: 4.5 (1121 reviews) | Website: http://www.soi38.com.au/",
+      "created_at": "2026-12-17 17:44:21"
+    },
+    {
+      "id": 4470,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #28: VON Thai | Thai restaurant | Phone: +61 8 7081 5878 | Address: 264 Flinders St, Adelaide SA 5000, Australia | Rating: 4.7 (1284 reviews) | Website: http://www.vonthai.com.au/",
+      "created_at": "2026-12-17 17:44:14"
+    },
+    {
+      "id": 4469,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #27: Strathmore Hotel | Pub | Phone: +61 8 8238 2900 | Address: 129 North Terrace, Adelaide SA 5000, Australia | Rating: 4.3 (3366 reviews) | Website: http://www.strath.com.au/",
+      "created_at": "2026-12-17 17:44:08"
+    },
+    {
+      "id": 4468,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #26: Lantern by Nu | Thai restaurant | Phone: +61 491 173 802 | Address: 10 Selby St, Adelaide SA 5000, Australia | Rating: 4.6 (636 reviews) | Website: http://www.lanternbynu.com.au/",
+      "created_at": "2026-12-17 17:43:57"
+    },
+    {
+      "id": 4467,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #25: Thai Room | Thai restaurant | Phone: +61 8 8198 8045 | Address: 193 Victoria Sq, Adelaide SA 5000, Australia | Rating: 4.8 (1042 reviews) | Website: https://www.thairoom.com.au/",
+      "created_at": "2026-12-17 17:43:41"
+    },
+    {
+      "id": 4466,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Golden Boy | Thai restaurant | Phone: +61 8 8227 0799 | Address: 309 North Terrace, Adelaide SA 5000, Australia | Rating: 4.6 (1776 reviews) | Website: http://www.golden-boy.com.au/",
+      "created_at": "2026-12-17 17:43:29"
+    },
+    {
+      "id": 4465,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Shiki Japanese Restaurant | Japanese restaurant | Phone: +61 8 8238 2400 | Address: InterContinental Adelaide, North Terrace, Adelaide SA 5000, Australia | Rating: 4.6 (396 reviews) | Website: https://www.shikiadelaide.com.au/",
+      "created_at": "2026-12-17 17:43:15"
+    },
+    {
+      "id": 4464,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Shobosho | Asian restaurant | Phone: +61 8 8366 2224 | Address: 17 Leigh St, Adelaide SA 5000, Australia | Rating: 4.4 (1659 reviews) | Website: http://www.shobosho.com.au/",
+      "created_at": "2026-12-17 17:42:59"
+    },
+    {
+      "id": 4463,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: The Little Rickshaw | Southeast Asian restaurant | Phone: +61 403 784 568 | Address: 24 Old Coach Rd, Aldinga SA 5173, Australia | Rating: 4.9 (553 reviews) | Website: https://www.thelittlerickshaw.com.au/",
+      "created_at": "2026-12-17 17:42:52"
+    },
+    {
+      "id": 4462,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: National Wine Centre | Tourist attraction | Phone: +61 8 8313 3355 | Address: Corner of Hackney Rd &, Botanic Rd, Adelaide SA 5000, Australia | Rating: 4.5 (1929 reviews) | Website: https://nationalwinecentre.com.au/",
+      "created_at": "2026-12-17 17:42:43"
+    },
+    {
+      "id": 4461,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Magill Estate Kitchen | Australian restaurant | Phone: +61 8 8301 5943 | Address: 78 Penfold Rd, Rosslyn Park SA 5072, Australia | Rating: 4.6 (401 reviews) | Website: http://magillestatekitchen.com.au/",
+      "created_at": "2026-12-17 17:42:34"
+    },
+    {
+      "id": 4460,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: Greenhill Wines Cellar Door | Winery | Phone: N/A | Address: 1016 B26, Summertown SA 5141, Australia | Rating: 4.7 (117 reviews) | Website: https://www.greenhillwines.com.au/",
+      "created_at": "2026-12-17 17:42:29"
+    },
+    {
+      "id": 4459,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Oliver’s Taranga Vineyards - Cellar Door and Winery | Winery | Phone: +61 8 8323 8498 | Address: 246 Seaview Rd, McLaren Vale SA 5171, Australia | Rating: 4.9 (557 reviews) | Website: http://www.oliverstaranga.com/",
+      "created_at": "2026-12-17 17:42:22"
+    },
+    {
+      "id": 4458,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Main & Cherry Cellar Door | Winery | Phone: +61 474 015 349 | Address: 60 Grants Gully Rd, Chandlers Hill SA 5159, Australia | Rating: 4.7 (447 reviews) | Website: http://mainandcherry.com.au/",
+      "created_at": "2026-12-17 17:42:15"
+    },
+    {
+      "id": 4457,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Tagai Vineyards & Cellar Door | Winery | Phone: +61 468 344 398 | Address: 128 Leslie Rd, Lenswood SA 5240, Australia | Rating: 4.7 (174 reviews) | Website: http://tagai.com.au/",
+      "created_at": "2026-12-17 17:42:01"
+    },
+    {
+      "id": 4456,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Mt Bera Cellar Door, Restaurant and Winery | Winery | Phone: +61 8 8189 6030 | Address: 198C Torrens Valley Rd, Gumeracha SA 5233, Australia | Rating: 4.8 (385 reviews) | Website: https://www.mtberavineyards.com.au/",
+      "created_at": "2026-12-17 17:41:53"
+    },
+    {
+      "id": 4455,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Le Pas Sage | French restaurant | Phone: +61 431 439 535 | Address: 24 Hindmarsh Sq, Adelaide SA 5000, Australia | Rating: 4.8 (504 reviews) | Website: http://www.lepassage.com.au/",
+      "created_at": "2026-12-17 17:41:43"
+    },
+    {
+      "id": 4454,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Chianti | Italian restaurant | Phone: +61 8 8232 7955 | Address: 160 Hutt St, Adelaide SA 5000, Australia | Rating: 4.5 (1141 reviews) | Website: http://www.chianti.au/",
+      "created_at": "2026-12-17 17:41:35"
+    },
+    {
+      "id": 4453,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Station Road Adelaide | Restaurant | Phone: +61 450 986 748 | Address: 1 Station Rd, Adelaide SA 5000, Australia | Rating: 4.7 (371 reviews) | Website: https://www.stnrd.com.au/",
+      "created_at": "2026-12-17 17:41:23"
+    },
+    {
+      "id": 4452,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Herringbone | Restaurant | Phone: +61 428 926 977 | Address: 72-74 Halifax St, Adelaide SA 5000, Australia | Rating: 4.9 (789 reviews) | Website: http://www.herringbonerestaurant.com.au/",
+      "created_at": "2026-12-17 17:41:15"
+    },
+    {
+      "id": 4451,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Hardy's Verandah | Fine dining restaurant | Phone: +61 8 8130 9292 | Address: Mount Lofty House, 1 Mawson Dr, Crafers SA 5062, Australia | Rating: 4.4 (309 reviews) | Website: https://hardysverandah.com.au/",
+      "created_at": "2026-12-17 17:41:06"
+    },
+    {
+      "id": 4450,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Georges on Waymouth | Mediterranean restaurant | Phone: +61 8 8211 6960 | Address: 20 Waymouth St, Adelaide SA 5000, Australia | Rating: 4.6 (839 reviews) | Website: https://georgesonwaymouth.com.au/",
+      "created_at": "2026-12-17 17:40:57"
+    },
+    {
+      "id": 4449,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Lenzerheide Restaurant | Restaurant | Phone: +61 8 8373 3711 | Address: 146 Belair Rd, Hawthorn SA 5062, Australia | Rating: 4.7 (806 reviews) | Website: http://www.lenzerheide.com.au/",
+      "created_at": "2026-12-17 17:40:37"
+    },
+    {
+      "id": 4448,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Restaurant Botanic | Restaurant | Phone: +61 8 8223 3526 | Address: Plane Tree Dr, Adelaide SA 5000, Australia | Rating: 4.5 (811 reviews) | Website: https://restaurantbotanic.com.au/",
+      "created_at": "2026-12-17 17:40:14"
+    },
+    {
+      "id": 4447,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: FINO VINO | Restaurant | Phone: +61 8 8232 7919 | Address: 82 Flinders St, Adelaide SA 5000, Australia | Rating: 4.5 (366 reviews) | Website: https://www.finovino.net.au/",
+      "created_at": "2026-12-17 17:40:07"
+    },
+    {
+      "id": 4446,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: LVN Restaurant at Bird in Hand | Fine dining restaurant | Phone: N/A | Address: 150 Pfeiffer Rd, Woodside SA 5244, Australia | Rating: 4.9 (117 reviews) | Website: https://birdinhand.com.au/lvn/",
+      "created_at": "2026-12-17 17:40:00"
+    },
+    {
+      "id": 4445,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Bespoke Wine Bar & Kitchen | Australian restaurant | Phone: +61 8 8368 9900 | Address: Oval Hotel Adelaide Oval, King William Rd, North Adelaide SA 5006, Australia | Rating: 4.4 (684 reviews) | Website: https://www.ovalhotel.com.au/dining/bespoke-wine-bar-kitchen/",
+      "created_at": "2026-12-17 17:39:52"
+    },
+    {
+      "id": 4444,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: d'Arry's Verandah Restaurant | Fine dining restaurant | Phone: +61 8 8329 4848 | Address: Osborn Rd, McLaren Vale SA 5171, Australia | Rating: 4.7 (331 reviews) | Website: https://www.darenberg.com.au/darrys-verandah-restaurant/",
+      "created_at": "2026-12-17 17:39:39"
+    },
+    {
+      "id": 4443,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Penfolds Magill Estate Restaurant | Fine dining restaurant | Phone: +61 8 8301 5551 | Address: 78 Penfold Rd, Rosslyn Park SA 5072, Australia | Rating: 4.6 (603 reviews) | Website: https://www.magillestaterestaurant.com/",
+      "created_at": "2026-12-17 17:39:25"
+    },
+    {
+      "id": 4442,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 86 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-17 17:39:19"
+    },
+    {
+      "id": 4441,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Wineries & Fine Dining in Adelaide, SA, Australia' (target 30 new leads)",
+      "created_at": "2026-12-17 17:37:53"
+    },
+    {
+      "id": 4440,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #42: 'Wineries & Fine Dining' in 'Adelaide, SA, Australia' (Batch Goal: 12 leads).",
+      "created_at": "2026-12-17 17:37:53"
+    },
+    {
+      "id": 4439,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for events@rasabar.ca: Connection unexpectedly closed",
+      "created_at": "2026-12-17 17:37:53"
+    },
+    {
+      "id": 4438,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@thecarbonbar.ca: Connection unexpectedly closed",
+      "created_at": "2026-12-17 17:37:53"
+    },
+    {
+      "id": 4437,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@realsports.ca: Connection unexpectedly closed",
+      "created_at": "2026-12-17 17:37:52"
+    },
+    {
+      "id": 4436,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-17 17:37:52"
+    },
+    {
+      "id": 4435,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
+      "created_at": "2026-12-17 17:37:51"
+    },
+    {
+      "id": 4434,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-17 15:00:04"
+    },
+    {
       "id": 4433,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -37236,674 +38830,16 @@
       "module": "AUDITOR",
       "message": "Auditing 'Clean Method' (https://cleanmethod.com/near-me/north-carolina/charlotte/) & capturing screenshots...",
       "created_at": "2026-12-17 10:58:11"
-    },
-    {
-      "id": 4427,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 3/11] Contacted 'JAN-PRO Cleaning & Disinfecting in Charlotte' via WhatsApp/Phone at +1 704-553-8007",
-      "created_at": "2026-12-17 10:57:52"
-    },
-    {
-      "id": 4426,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 704-553-8007 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-17 10:57:52"
-    },
-    {
-      "id": 4425,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'JAN-PRO Cleaning & Disinfecting in Charlotte' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/jan-pro-cleaning-disinfecting-in-charlotte-523.html",
-      "created_at": "2026-12-17 10:57:52"
-    },
-    {
-      "id": 4424,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'JAN-PRO Cleaning & Disinfecting in Charlotte' -> Desktop: screenshots/lead_523_jan_pro_cleaning_disinfecting_in_charlotte_desktop.png | Mobile: screenshots/lead_523_jan_pro_cleaning_disinfecting_in_charlotte_mobile.png",
-      "created_at": "2026-12-17 10:57:49"
-    },
-    {
-      "id": 4423,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'JAN-PRO Cleaning & Disinfecting in Charlotte' (https://jan-pro.com/charlotte/) & capturing screenshots...",
-      "created_at": "2026-12-17 10:57:40"
-    },
-    {
-      "id": 4422,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for services@poplincleaners.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 10:57:05"
-    },
-    {
-      "id": 4421,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Poplin Cleaners' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/poplin-cleaners-522.html",
-      "created_at": "2026-12-17 10:57:05"
-    },
-    {
-      "id": 4420,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Poplin Cleaners' -> Desktop: screenshots/lead_522_poplin_cleaners_desktop.png | Mobile: screenshots/lead_522_poplin_cleaners_mobile.png",
-      "created_at": "2026-12-17 10:57:04"
-    },
-    {
-      "id": 4419,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Poplin Cleaners' (https://www.poplincleaners.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 10:56:59"
-    },
-    {
-      "id": 4418,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for lemonad@jovanny.ru: Connection unexpectedly closed",
-      "created_at": "2026-12-17 10:56:27"
-    },
-    {
-      "id": 4417,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Pioneer Cleaning Company LLC' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/pioneer-cleaning-company-llc-521.html",
-      "created_at": "2026-12-17 10:56:26"
-    },
-    {
-      "id": 4416,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Pioneer Cleaning Company LLC' -> Desktop: screenshots/lead_521_pioneer_cleaning_company_llc_desktop.png | Mobile: screenshots/lead_521_pioneer_cleaning_company_llc_mobile.png",
-      "created_at": "2026-12-17 10:56:26"
-    },
-    {
-      "id": 4415,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Pioneer Cleaning Company LLC' (https://www.pioneercleaningcompany.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 10:56:19"
-    },
-    {
-      "id": 4414,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/11] Contacted 'Stratus Clean Charlotte' via WhatsApp/Phone at +1 704-594-5941",
-      "created_at": "2026-12-17 10:55:47"
-    },
-    {
-      "id": 4413,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 704-594-5941 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-17 10:55:47"
-    },
-    {
-      "id": 4412,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Stratus Clean Charlotte' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/stratus-clean-charlotte-520.html",
-      "created_at": "2026-12-17 10:55:47"
-    },
-    {
-      "id": 4411,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Stratus Clean Charlotte' -> Desktop: screenshots/lead_520_stratus_clean_charlotte_desktop.png | Mobile: screenshots/lead_520_stratus_clean_charlotte_mobile.png",
-      "created_at": "2026-12-17 10:55:46"
-    },
-    {
-      "id": 4410,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Stratus Clean Charlotte' (https://www.stratusclean.com/locations/charlotte) & capturing screenshots...",
-      "created_at": "2026-12-17 10:55:32"
-    },
-    {
-      "id": 4409,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for office@purecommercialcleaning.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 10:55:14"
-    },
-    {
-      "id": 4408,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Pure Commercial Cleaning' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/pure-commercial-cleaning-519.html",
-      "created_at": "2026-12-17 10:55:13"
-    },
-    {
-      "id": 4407,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Pure Commercial Cleaning' -> Desktop: screenshots/lead_519_pure_commercial_cleaning_desktop.png | Mobile: screenshots/lead_519_pure_commercial_cleaning_mobile.png",
-      "created_at": "2026-12-17 10:55:11"
-    },
-    {
-      "id": 4406,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Pure Commercial Cleaning' (https://purecommercialcleaning.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 10:55:04"
-    },
-    {
-      "id": 4405,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@cacleangroup.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 10:54:45"
-    },
-    {
-      "id": 4404,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'CA Clean' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/ca-clean-518.html",
-      "created_at": "2026-12-17 10:54:44"
-    },
-    {
-      "id": 4403,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'CA Clean' -> Desktop: screenshots/lead_518_ca_clean_desktop.png | Mobile: screenshots/lead_518_ca_clean_mobile.png",
-      "created_at": "2026-12-17 10:54:39"
-    },
-    {
-      "id": 4402,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'CA Clean' (http://cacleangroup.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 10:54:27"
-    },
-    {
-      "id": 4401,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@brightcorebuildingservices.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 10:54:06"
-    },
-    {
-      "id": 4400,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/brightcore-building-services-commercial-clean-517.html",
-      "created_at": "2026-12-17 10:54:05"
-    },
-    {
-      "id": 4399,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC' -> Desktop: screenshots/lead_517_brightcore_building_services_commercial_cleaning_company_in__desktop.png | Mobile: screenshots/lead_517_brightcore_building_services_commercial_cleaning_company_in__mobile.png",
-      "created_at": "2026-12-17 10:54:05"
-    },
-    {
-      "id": 4398,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC' (https://brightcorebuildingservices.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp_website) & capturing screenshots...",
-      "created_at": "2026-12-17 10:53:59"
-    },
-    {
-      "id": 4397,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for seo.loginuser@growth99.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 10:53:42"
-    },
-    {
-      "id": 4396,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Citywide Janitorial LLC' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/citywide-janitorial-llc-516.html",
-      "created_at": "2026-12-17 10:53:42"
-    },
-    {
-      "id": 4395,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Citywide Janitorial LLC' -> Desktop: screenshots/lead_516_citywide_janitorial_llc_desktop.png | Mobile: screenshots/lead_516_citywide_janitorial_llc_mobile.png",
-      "created_at": "2026-12-17 10:53:38"
-    },
-    {
-      "id": 4394,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Citywide Janitorial LLC' (https://citywidejanitors.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp) & capturing screenshots...",
-      "created_at": "2026-12-17 10:53:31"
-    },
-    {
-      "id": 4393,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 1/11] Contacted 'Jani-King | Commercial Cleaning & Janitorial Services in Charlotte' via WhatsApp/Phone at +1 704-782-5464",
-      "created_at": "2026-12-17 10:53:05"
-    },
-    {
-      "id": 4392,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 704-782-5464 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-17 10:53:05"
-    },
-    {
-      "id": 4391,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Jani-King | Commercial Cleaning & Janitorial Services in Charlotte' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/jani-king-commercial-cleaning-janitorial-serv-515.html",
-      "created_at": "2026-12-17 10:53:05"
-    },
-    {
-      "id": 4390,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Jani-King | Commercial Cleaning & Janitorial Services in Charlotte' -> Desktop: screenshots/lead_515_jani_king_commercial_cleaning_janitorial_services_in_charlot_desktop.png | Mobile: screenshots/lead_515_jani_king_commercial_cleaning_janitorial_services_in_charlot_mobile.png",
-      "created_at": "2026-12-17 10:52:57"
-    },
-    {
-      "id": 4389,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Jani-King | Commercial Cleaning & Janitorial Services in Charlotte' (https://www.janiking.com/commercial-cleaning/charlotte/?utm_source=JK+Charlotte+Google+My+Business&utm_medium=referral+&utm_campaign=JK+Charlotte+Google+My+Business) & capturing screenshots...",
-      "created_at": "2026-12-17 10:52:39"
-    },
-    {
-      "id": 4388,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for dev@3ve.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 10:52:16"
-    },
-    {
-      "id": 4387,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Enviro-Master of Charlotte' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/enviro-master-of-charlotte-514.html",
-      "created_at": "2026-12-17 10:52:15"
-    },
-    {
-      "id": 4386,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Enviro-Master of Charlotte' -> Desktop: screenshots/lead_514_enviro_master_of_charlotte_desktop.png | Mobile: screenshots/lead_514_enviro_master_of_charlotte_mobile.png",
-      "created_at": "2026-12-17 10:52:14"
-    },
-    {
-      "id": 4385,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Enviro-Master of Charlotte' (https://enviro-master.com/commercial-cleaning-locations/charlotte-north-carolina/?utm_source=gbp&utm_medium=organic) & capturing screenshots...",
-      "created_at": "2026-12-17 10:52:07"
-    },
-    {
-      "id": 4384,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Commercial Cleaning & Janitorial' in 'Charlotte, NC, USA': Saved 11 new unique leads to database.",
-      "created_at": "2026-12-17 10:52:07"
-    },
-    {
-      "id": 4383,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 11 leads with verified real @IG IDs (skipped 19 without IG).",
-      "created_at": "2026-12-17 10:52:07"
-    },
-    {
-      "id": 4382,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Star One Commercial Cleaning Service' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:52:07"
-    },
-    {
-      "id": 4381,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Cleansource Charlotte - NOW EXCEL SUPPLIES!' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:52:06"
-    },
-    {
-      "id": 4380,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Office Buddy Commercial Cleaning' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:52:06"
-    },
-    {
-      "id": 4379,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'YCP Group' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:52:05"
-    },
-    {
-      "id": 4378,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Avenza Cleaning Services' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:57"
-    },
-    {
-      "id": 4377,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Interstate Contract Cleaning Services' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:57"
-    },
-    {
-      "id": 4376,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'HQ cleaning services LLC' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:55"
-    },
-    {
-      "id": 4375,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'CleanNet® of Charlotte' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:52"
-    },
-    {
-      "id": 4374,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'HC Cleaners' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:51"
-    },
-    {
-      "id": 4373,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Smith Janitorial Service and Floor Care' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:50"
-    },
-    {
-      "id": 4372,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Elite Touch Cleaning Services' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:49"
-    },
-    {
-      "id": 4371,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Commercial Cleaning & Janitorial Group' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:48"
-    },
-    {
-      "id": 4370,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Anago Cleaning Systems of Charlotte' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:47"
-    },
-    {
-      "id": 4369,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Maid2Clean Commercial Cleaning Services' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:46"
-    },
-    {
-      "id": 4368,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Carolina Commercial Cleaning' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:45"
-    },
-    {
-      "id": 4367,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Commercial Cleaners of Charlotte' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:45"
-    },
-    {
-      "id": 4366,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Corvus Janitorial Systems' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:41"
-    },
-    {
-      "id": 4365,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'ProMaids Commercial Cleaning & Janitorial' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:40"
-    },
-    {
-      "id": 4364,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Comfort Commercial Cleaning & Janitorial' — no real client Instagram ID found.",
-      "created_at": "2026-12-17 10:51:39"
-    },
-    {
-      "id": 4363,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 30 new real businesses.",
-      "created_at": "2026-12-17 10:51:39"
-    },
-    {
-      "id": 4362,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #30: Star One Commercial Cleaning Service | Cleaning service | Phone: +1 704-284-7344 | Address: 11238 Featherbrook Rd, Charlotte, NC 28262, United States | Rating: 5.0 (3 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-17 10:51:38"
-    },
-    {
-      "id": 4361,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Star One Commercial Cleaning Service' -> Google Maps listing screenshot saved: screenshots/star_one_commercial_cleaning_service_168d3c_maps.png",
-      "created_at": "2026-12-17 10:51:38"
-    },
-    {
-      "id": 4360,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #29: Cleansource Charlotte - NOW EXCEL SUPPLIES! | Cleaning products supplier | Phone: +1 704-525-8181 | Address: 1022 Pressley Rd Ste C, Charlotte, NC 28217, United States | Rating: 4.9 (36 reviews) | Website: https://shopexcelsupplies.com/",
-      "created_at": "2026-12-17 10:51:31"
-    },
-    {
-      "id": 4359,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #28: Office Buddy Commercial Cleaning | Janitorial service | Phone: +1 980-324-2709 | Address: 10130 Perimeter Pkwy #220, Charlotte, NC 28216, United States | Rating: 5.0 (2 reviews) | Website: https://officebuddycommercialcleaning.com/",
-      "created_at": "2026-12-17 10:51:26"
-    },
-    {
-      "id": 4358,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #27: Clean Method | Janitorial service | Phone: +1 704-610-4063 | Address: 525 N Tryon St Suite 1600, Charlotte, NC 28202, United States | Rating: 5.0 (5 reviews) | Website: https://cleanmethod.com/near-me/north-carolina/charlotte/",
-      "created_at": "2026-12-17 10:51:18"
-    },
-    {
-      "id": 4357,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #26: JAN-PRO Cleaning & Disinfecting in Charlotte | Janitorial service | Phone: +1 704-553-8007 | Address: 7400 Carmel Executive Park Dr Ste 350, Charlotte, NC 28226, United States | Rating: 4.5 (82 reviews) | Website: https://jan-pro.com/charlotte/",
-      "created_at": "2026-12-17 10:51:11"
-    },
-    {
-      "id": 4356,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #25: YCP Group | Janitorial service | Phone: +1 704-909-7194 | Address: 10718 Carmel Commons Boulevard Suite 250, 10801 Johnston Rd Ste 221, Charlotte, NC 28226, United States | Rating: 5.0 (101 reviews) | Website: https://ycpcleaning.com/",
-      "created_at": "2026-12-17 10:51:02"
-    },
-    {
-      "id": 4355,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Avenza Cleaning Services | Janitorial service | Phone: +1 773-399-9572 | Address: 128 S Tryon St, Charlotte, NC 28202, United States | Rating: 5.0 (4 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-17 10:50:43"
-    },
-    {
-      "id": 4354,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Avenza Cleaning Services' -> Google Maps listing screenshot saved: screenshots/avenza_cleaning_services_b97924_maps.png",
-      "created_at": "2026-12-17 10:50:43"
-    },
-    {
-      "id": 4353,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Poplin Cleaners | Janitorial service | Phone: +1 704-749-0644 | Address: 525 S Church St, Charlotte, NC 28202, United States | Rating: 4.9 (27 reviews) | Website: https://www.poplincleaners.com/",
-      "created_at": "2026-12-17 10:50:37"
-    },
-    {
-      "id": 4352,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Pioneer Cleaning Company LLC | Janitorial service | Phone: +1 980-415-5400 | Address: 1213 W Morehead St, Charlotte, NC 28208, United States | Rating: 4.9 (41 reviews) | Website: https://www.pioneercleaningcompany.com/",
-      "created_at": "2026-12-17 10:50:31"
-    },
-    {
-      "id": 4351,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Stratus Clean Charlotte | Janitorial service | Phone: +1 704-594-5941 | Address: 10926 S Tryon St suite g, Charlotte, NC 28273, United States | Rating: 4.6 (28 reviews) | Website: https://www.stratusclean.com/locations/charlotte",
-      "created_at": "2026-12-17 10:50:24"
-    },
-    {
-      "id": 4350,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Pure Commercial Cleaning | Janitorial service | Phone: +1 704-309-9681 | Address: N/A | Rating: 5.0 (142 reviews) | Website: https://purecommercialcleaning.com/",
-      "created_at": "2026-12-17 10:50:16"
-    },
-    {
-      "id": 4349,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Interstate Contract Cleaning Services | Cleaning service | Phone: +1 704-522-7773 | Address: 509 Blairhill Rd, Charlotte, NC 28217, United States | Rating: 4.2 (24 reviews) | Website: https://interstateccs.com/",
-      "created_at": "2026-12-17 10:50:09"
-    },
-    {
-      "id": 4348,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: HQ cleaning services LLC | Janitorial service | Phone: +1 267-621-1554 | Address: 8318 Hitchcock Lane, Charlotte, NC 28262, United States | Rating: 5.0 (30 reviews) | Website: https://hqcleaningnc.com/",
-      "created_at": "2026-12-17 10:49:58"
-    },
-    {
-      "id": 4347,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: CleanNet® of Charlotte | Janitorial service | Phone: +1 704-837-8304 | Address: 205 Regency Executive Park Dr Ste 306, Charlotte, NC 28217, United States | Rating: 4.7 (26 reviews) | Website: https://cleannetnc.com/",
-      "created_at": "2026-12-17 10:49:46"
-    },
-    {
-      "id": 4346,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: CA Clean | Janitorial service | Phone: +1 704-787-3829 | Address: N/A | Rating: 5.0 (40 reviews) | Website: http://cacleangroup.com/",
-      "created_at": "2026-12-17 10:49:41"
-    },
-    {
-      "id": 4345,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: HC Cleaners | Janitorial service | Phone: N/A | Address: 809 E Arrowood Rd, Charlotte, NC 28217, United States | Rating: 5.0 (4 reviews) | Website: https://hccleanersnc.com/",
-      "created_at": "2026-12-17 10:49:28"
-    },
-    {
-      "id": 4344,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: BrightCore Building Services | Commercial Cleaning Company in Charlotte, NC | Janitorial service | Phone: +1 704-291-2702 | Address: N/A | Rating: 5.0 (8 reviews) | Website: https://brightcorebuildingservices.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp_website",
-      "created_at": "2026-12-17 10:49:22"
-    },
-    {
-      "id": 4343,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Smith Janitorial Service and Floor Care | Janitorial service | Phone: +1 704-537-9644 | Address: 6612 E W.T. Harris Blvd # J, Charlotte, NC 28215, United States | Rating: 5.0 (35 reviews) | Website: https://smithjanitorial.com/",
-      "created_at": "2026-12-17 10:49:16"
-    },
-    {
-      "id": 4342,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Elite Touch Cleaning Services | Janitorial service | Phone: +1 704-266-0623 | Address: 7716 England St Suite B, Charlotte, NC 28273, United States | Rating: 4.9 (88 reviews) | Website: https://elitetouchcleaningservices.com/",
-      "created_at": "2026-12-17 10:49:11"
-    },
-    {
-      "id": 4341,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Commercial Cleaning & Janitorial Group | Cleaners | Phone: +1 704-842-3057 | Address: 1036 Branchview Dr NE, Concord, NC 28025, United States | Rating: 5.0 (23 reviews) | Website: https://commercialcleaningjanitorialgroup.com/",
-      "created_at": "2026-12-17 10:49:03"
-    },
-    {
-      "id": 4340,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Citywide Janitorial LLC | Janitorial service | Phone: +1 980-209-9944 | Address: 1800 Central Ave Ste 305, Charlotte, NC 28205, United States | Rating: 4.9 (19 reviews) | Website: https://citywidejanitors.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
-      "created_at": "2026-12-17 10:48:57"
-    },
-    {
-      "id": 4339,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Jani-King | Commercial Cleaning & Janitorial Services in Charlotte | Janitorial service | Phone: +1 704-782-5464 | Address: 7132 Weddington Rd, Concord, NC 28027, United States | Rating: 4.2 (50 reviews) | Website: https://www.janiking.com/commercial-cleaning/charlotte/?utm_source=JK+Charlotte+Google+My+Business&utm_medium=referral+&utm_campaign=JK+Charlotte+Google+My+Business",
-      "created_at": "2026-12-17 10:48:48"
-    },
-    {
-      "id": 4338,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Anago Cleaning Systems of Charlotte | Janitorial service | Phone: +1 704-326-7576 | Address: 10130 Mallard Creek Rd Suite 300, Charlotte, NC 28262, United States | Rating: 4.8 (29 reviews) | Website: https://anagocleaning.com/charlotte/",
-      "created_at": "2026-12-17 10:48:34"
-    },
-    {
-      "id": 4337,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Maid2Clean Commercial Cleaning Services | Janitorial service | Phone: +1 704-496-2670 | Address: 5960 Fairview Rd Unit 300, Charlotte, NC 28210, United States | Rating: 5.0 (27 reviews) | Website: https://janitorialservicescharlotte.com/",
-      "created_at": "2026-12-17 10:48:28"
-    },
-    {
-      "id": 4336,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Enviro-Master of Charlotte | Janitorial service | Phone: +1 704-486-5448 | Address: 415 Minuet Ln Ste i, Charlotte, NC 28217, United States | Rating: 5.0 (874 reviews) | Website: https://enviro-master.com/commercial-cleaning-locations/charlotte-north-carolina/?utm_source=gbp&utm_medium=organic",
-      "created_at": "2026-12-17 10:48:22"
-    },
-    {
-      "id": 4335,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Carolina Commercial Cleaning | Janitorial service | Phone: +1 704-313-9406 | Address: N/A | Rating: 5.0 (7 reviews) | Website: https://www.carolinacleaningnc.com/",
-      "created_at": "2026-12-17 10:48:15"
-    },
-    {
-      "id": 4334,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Commercial Cleaners of Charlotte | Cleaning service | Phone: +1 704-499-7520 | Address: 322 Lamar Ave #205, Charlotte, NC 28204, United States | Rating: 5.0 (2 reviews) | Website: https://www.officecleanclt.com/",
-      "created_at": "2026-12-17 10:48:08"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 41,
-    "current_city": "Charlotte, NC, USA",
-    "current_category": "Commercial Cleaning & Janitorial",
-    "total_cycles_completed": 41,
-    "last_run_at": "2026-12-17 10:58:19",
+    "rotation_index": 42,
+    "current_city": "Adelaide, SA, Australia",
+    "current_category": "Wineries & Fine Dining",
+    "total_cycles_completed": 42,
+    "last_run_at": "2026-12-17 17:52:05",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
