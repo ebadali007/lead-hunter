@@ -1,14 +1,14 @@
 {
   "stats": {
-    "date": "2026-12-17",
-    "current_dow": 4,
-    "total_leads": 528,
-    "today_leads": 35,
-    "high_priority": 147,
+    "date": "2026-12-18",
+    "current_dow": 5,
+    "total_leads": 540,
+    "today_leads": 12,
+    "high_priority": 150,
     "hot_leads": 1,
-    "emails_today": 1,
+    "emails_today": 0,
     "daily_email_limit": 60,
-    "whatsapps_today": 9,
+    "whatsapps_today": 2,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 8,
@@ -18,7 +18,7 @@
       "2": 93,
       "3": 87,
       "4": 69,
-      "5": 57,
+      "5": 69,
       "6": 82
     },
     "outreach_dow": {
@@ -27,25 +27,25 @@
       "2": 82,
       "3": 109,
       "4": 102,
-      "5": 87,
+      "5": 102,
       "6": 126
     },
-    "lead_growth": "-20.7%",
-    "outreach_growth": "-6.4%",
+    "lead_growth": "+0.0%",
+    "outreach_growth": "+0.0%",
     "filter_counts": {
-      "all": 528,
-      "high_priority": 147,
+      "all": 540,
+      "high_priority": 150,
       "hot": 1,
       "email_sent": 242,
-      "wa_sent": 126,
-      "high_score": 255
+      "wa_sent": 128,
+      "high_score": 264
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Adelaide, SA, Australia",
-      "category": "Wineries & Fine Dining",
+      "location": "Bristol, UK",
+      "category": "Bicycle & Outdoor Sports Shops",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -896,6 +896,324 @@
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 543,
+      "business_name": "Rollquick Bicycles",
+      "category": "Bicycle Shop",
+      "location": "Bristol, UK",
+      "phone": "+44 117 251 0220",
+      "email": "info@rollquick.co.uk",
+      "website": "http://www.rollquick.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Rollquick+Bicycles/data=!4m7!3m6!1s0x486e1ce6d1816dd5:0x44c16395b1e96d5b!8m2!3d51.4793115!4d-2.5896578!16s%2Fg%2F1ptzrftn7!19sChIJ1W2B0eYcbkgRW23psZVjwUQ",
+      "address": "220 Gloucester Rd, Bishopston, Bristol BS7 8NZ, United Kingdom",
+      "rating": 4.9,
+      "reviews_count": 241,
+      "reviews_snippet": "Super happy with RollQuick fixing my bike. Efficient booking system, and once the bike was in the communication about the work needed was really clear and helpful. Initial quoted repair price was reduced at collection because parts saving …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 1272, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Rollquick Bicycles | Your Local Friendly Bike Shop\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/rollquick-bicycles-543.html\", \"instagram_url\": \"https://www.instagram.com/rollquickbicycles/\", \"facebook_url\": \"https://www.facebook.com/rollquickbristol\", \"contact_form_url\": \"http://www.rollquick.co.uk/pages/contact/\", \"screenshot_url\": \"/screenshots/lead_543_rollquick_bicycles_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_543_rollquick_bicycles_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_543_rollquick_bicycles_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.rollquick.co.uk/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Rollquick Bicycles",
+      "draft_email_body": "Hi Rollquick Bicycles team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Bristol, UK, so I checked out rollquick.co.uk on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Rollquick Bicycles:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/rollquick-bicycles-543.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Rollquick Bicycles team! Saw your 4.9★ reviews in Bristol, UK and noticed a quick mobile conversion gap on rollquick.co.uk. I put together a free modernized website preview for Rollquick Bicycles — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/rollquick-bicycles-543.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 10:28:16",
+      "updated_at": "2026-12-18 10:32:06",
+      "screenshot_desktop": "/screenshots/lead_543_rollquick_bicycles_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_543_rollquick_bicycles_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/rollquickbicycles/",
+      "facebook_url": "https://www.facebook.com/rollquickbristol",
+      "contact_form_url": "http://www.rollquick.co.uk/pages/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/rollquick-bicycles-543.html",
+      "draft_dm_msg": "Hey Rollquick Bicycles! Saw your 4.9★ reviews in Bristol, UK and whipped up a free modern mobile redesign preview for rollquick.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/rollquick-bicycles-543.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 1272,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Rollquick Bicycles | Your Local Friendly Bike Shop"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/rollquick-bicycles-543.html",
+        "instagram_url": "https://www.instagram.com/rollquickbicycles/",
+        "facebook_url": "https://www.facebook.com/rollquickbristol",
+        "contact_form_url": "http://www.rollquick.co.uk/pages/contact/",
+        "screenshot_url": "/screenshots/lead_543_rollquick_bicycles_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_543_rollquick_bicycles_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_543_rollquick_bicycles_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.rollquick.co.uk/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 542,
+      "business_name": "Bike Bristol",
+      "category": "Bicycle Shop",
+      "location": "Bristol, UK",
+      "phone": "+44 117 985 4357",
+      "email": "bristolbybike@gmail.com",
+      "website": "http://www.bikebristol.com/",
+      "place_url": "https://www.google.com/maps/place/Bike+Bristol/data=!4m7!3m6!1s0x48718f43a1eed12b:0x7d63b841ecab4f6f!8m2!3d51.459724!4d-2.547347!16s%2Fg%2F11fn6ccprd!19sChIJK9HuoUOPcUgRb0-r7EG4Y30",
+      "address": "359 Church Rd, Bristol BS5 8AQ, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 104,
+      "reviews_snippet": "As I was cycling up church road the pin on my front wheel fell off - Gabe at Bike Bristol was very helpful & kind by fixing it for me free of charge. Without that it would have been a very long walk home. I will definitely be coming back fo",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 48,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 48, \"load_time_ms\": 1560, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Bicycle Shop\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Bike Bristol - Let's get Bristol cycling!\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/bike-bristol-542.html\", \"instagram_url\": \"https://www.instagram.com/bike_bristol/\", \"facebook_url\": \"https://www.facebook.com/Bike-Bristol-339647470301953\", \"contact_form_url\": \"http://www.bikebristol.com/contact\", \"screenshot_url\": \"/screenshots/lead_542_bike_bristol_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_542_bike_bristol_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_542_bike_bristol_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.bikebristol.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Bicycle Shop.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Bicycle Shop\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Bike Bristol",
+      "draft_email_body": "Hi Bike Bristol team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Bristol, UK, so I checked out bikebristol.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Bike Bristol:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/bike-bristol-542.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Bike Bristol team! Saw your 5.0★ reviews in Bristol, UK and noticed a quick mobile conversion gap on bikebristol.com. I put together a free modernized website preview for Bike Bristol — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/bike-bristol-542.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 10:28:16",
+      "updated_at": "2026-12-18 10:31:34",
+      "screenshot_desktop": "/screenshots/lead_542_bike_bristol_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_542_bike_bristol_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/bike_bristol/",
+      "facebook_url": "https://www.facebook.com/Bike-Bristol-339647470301953",
+      "contact_form_url": "http://www.bikebristol.com/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bike-bristol-542.html",
+      "draft_dm_msg": "Hey Bike Bristol! Saw your 5.0★ reviews in Bristol, UK and whipped up a free modern mobile redesign preview for bikebristol.com: 👉 https://ebadali007.github.io/lead-hunter/demos/bike-bristol-542.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 48,
+          "load_time_ms": 1560,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Bicycle Shop",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Bike Bristol - Let's get Bristol cycling!"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bike-bristol-542.html",
+        "instagram_url": "https://www.instagram.com/bike_bristol/",
+        "facebook_url": "https://www.facebook.com/Bike-Bristol-339647470301953",
+        "contact_form_url": "http://www.bikebristol.com/contact",
+        "screenshot_url": "/screenshots/lead_542_bike_bristol_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_542_bike_bristol_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_542_bike_bristol_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.bikebristol.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Bicycle Shop.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Bicycle Shop",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 541,
+      "business_name": "Friction Cycles",
+      "category": "Bicycle Shop",
+      "location": "Bristol, UK",
+      "phone": "+44 117 966 4800",
+      "email": "info@frictioncycles.co.uk",
+      "website": "http://www.frictioncycles.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Friction+Cycles/data=!4m7!3m6!1s0x48718d622307e23f:0x229275e4427d02a5!8m2!3d51.4413083!4d-2.601171!16s%2Fg%2F11mp72z396!19sChIJP-IHI2KNcUgRpQJ9QuR1kiI",
+      "address": "30 Cannon St, Bedminster, Bristol BS3 1BN, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 155,
+      "reviews_snippet": "I've been going to this shop since it first opened and it's always been a place where I can get help with my bikes. From buying shiny bikes and lights and bits and bobs, to figuring out how to customise a frame or which tyres I need for an",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 1034, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Friction Cycles | Bike Shop - Mountain Bikes, City Bikes, E-Bikes, Repairs\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/friction-cycles-541.html\", \"instagram_url\": \"https://www.instagram.com/frictioncycles/\", \"facebook_url\": \"https://www.facebook.com/frictioncycles\", \"contact_form_url\": \"http://www.frictioncycles.co.uk/pages/contact/\", \"screenshot_url\": \"/screenshots/lead_541_friction_cycles_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_541_friction_cycles_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_541_friction_cycles_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.frictioncycles.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Friction Cycles",
+      "draft_email_body": "Hi Friction Cycles team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Bristol, UK, so I checked out frictioncycles.co.uk on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Friction Cycles:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/friction-cycles-541.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Friction Cycles team! Saw your 4.8★ reviews in Bristol, UK and noticed a quick mobile conversion gap on frictioncycles.co.uk. I put together a free modernized website preview for Friction Cycles — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/friction-cycles-541.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 10:28:16",
+      "updated_at": "2026-12-18 10:31:00",
+      "screenshot_desktop": "/screenshots/lead_541_friction_cycles_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_541_friction_cycles_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/frictioncycles/",
+      "facebook_url": "https://www.facebook.com/frictioncycles",
+      "contact_form_url": "http://www.frictioncycles.co.uk/pages/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/friction-cycles-541.html",
+      "draft_dm_msg": "Hey Friction Cycles! Saw your 4.8★ reviews in Bristol, UK and whipped up a free modern mobile redesign preview for frictioncycles.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/friction-cycles-541.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 1034,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Friction Cycles | Bike Shop - Mountain Bikes, City Bikes, E-Bikes, Repairs"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/friction-cycles-541.html",
+        "instagram_url": "https://www.instagram.com/frictioncycles/",
+        "facebook_url": "https://www.facebook.com/frictioncycles",
+        "contact_form_url": "http://www.frictioncycles.co.uk/pages/contact/",
+        "screenshot_url": "/screenshots/lead_541_friction_cycles_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_541_friction_cycles_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_541_friction_cycles_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.frictioncycles.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 540,
+      "business_name": "TLD Cycles",
+      "category": "Bicycle Shop",
+      "location": "Bristol, UK",
+      "phone": "+44 117 924 9550",
+      "email": "tldcycles@gmail.com",
+      "website": "http://www.tldcycles.co.uk/",
+      "place_url": "https://www.google.com/maps/place/TLD+Cycles/data=!4m7!3m6!1s0x48718e7383ea280b:0x2c5e89076834a5f8!8m2!3d51.4625494!4d-2.5898644!16s%2Fg%2F1tflxbkh!19sChIJCyjqg3OOcUgR-KU0aAeJXiw",
+      "address": "68 Stokes Croft, St Paul's, Bristol BS1 3QU, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 203,
+      "reviews_snippet": "Outstanding service, incredibly kind people, and very student-friendly prices!!! …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 340, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"TLD Cycles\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/tld-cycles-540.html\", \"instagram_url\": \"https://www.instagram.com/tldcycles/\", \"facebook_url\": \"\", \"contact_form_url\": \"http://www.tldcycles.co.uk/contactus\", \"screenshot_url\": \"/screenshots/lead_540_tld_cycles_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_540_tld_cycles_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_540_tld_cycles_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.tldcycles.co.uk/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for TLD Cycles",
+      "draft_email_body": "Hi TLD Cycles team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Bristol, UK, so I checked out tldcycles.co.uk on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for TLD Cycles:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/tld-cycles-540.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi TLD Cycles team! Saw your 5.0★ reviews in Bristol, UK and noticed a quick mobile conversion gap on tldcycles.co.uk. I put together a free modernized website preview for TLD Cycles — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/tld-cycles-540.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 10:28:16",
+      "updated_at": "2026-12-18 10:30:21",
+      "screenshot_desktop": "/screenshots/lead_540_tld_cycles_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_540_tld_cycles_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/tldcycles/",
+      "facebook_url": "",
+      "contact_form_url": "http://www.tldcycles.co.uk/contactus",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/tld-cycles-540.html",
+      "draft_dm_msg": "Hey TLD Cycles! Saw your 5.0★ reviews in Bristol, UK and whipped up a free modern mobile redesign preview for tldcycles.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/tld-cycles-540.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 340,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "TLD Cycles"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/tld-cycles-540.html",
+        "instagram_url": "https://www.instagram.com/tldcycles/",
+        "facebook_url": "",
+        "contact_form_url": "http://www.tldcycles.co.uk/contactus",
+        "screenshot_url": "/screenshots/lead_540_tld_cycles_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_540_tld_cycles_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_540_tld_cycles_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.tldcycles.co.uk/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -17636,6 +17954,614 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 548,
+      "business_name": "Mountain Warehouse",
+      "category": "Outdoor clothing and equipment shop",
+      "location": "Bristol, UK",
+      "phone": "+44 117 930 4301",
+      "email": "",
+      "website": "https://www.mountainwarehouse.com/stores/bri/bristol/",
+      "place_url": "https://www.google.com/maps/place/Mountain+Warehouse/data=!4m7!3m6!1s0x48718e710f4818f9:0x4404b5b308ac0d0d!8m2!3d51.4582283!4d-2.5876542!16s%2Fg%2F1vd75c9h!19sChIJ-RhID3GOcUgRDQ2sCLO1BEQ",
+      "address": "18 Broadmead, Bristol BS1 3HH, United Kingdom",
+      "rating": 4.1,
+      "reviews_count": 176,
+      "reviews_snippet": "had an excellent experience at Mountain Warehouse thanks to Hamish, the store manager. From the moment we arrived, he was friendly, welcoming, and incredibly patient. He took the time to thoroughly understand exactly what I needed and used",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 621, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Bristol | Mountain Warehouse\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/mountain-warehouse-548.html\", \"instagram_url\": \"https://www.instagram.com/mountainwarehouse/\", \"facebook_url\": \"http://www.facebook.com/MountainWarehouse\", \"contact_form_url\": \"https://www.mountainwarehouse.com/help-centre/#/articles/how-to-get-in-touch----f293f765-da3a-4b52-8744-15a22ad4a15f\", \"screenshot_url\": \"/screenshots/lead_548_mountain_warehouse_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_548_mountain_warehouse_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_548_mountain_warehouse_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.mountainwarehouse.com/stores/bri/bristol/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Mountain Warehouse",
+      "draft_email_body": "Hi Mountain Warehouse team (quick note for the owner),\n\nLoved seeing your 4.1★ reviews in Bristol, UK, so I checked out mountainwarehouse.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Mountain Warehouse:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/mountain-warehouse-548.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Mountain Warehouse team! Saw your 4.1★ reviews in Bristol, UK and noticed a quick mobile conversion gap on mountainwarehouse.com. I put together a free modernized website preview for Mountain Warehouse — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/mountain-warehouse-548.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 10:28:16",
+      "updated_at": "2026-12-18 10:35:23",
+      "screenshot_desktop": "/screenshots/lead_548_mountain_warehouse_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_548_mountain_warehouse_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/mountainwarehouse/",
+      "facebook_url": "http://www.facebook.com/MountainWarehouse",
+      "contact_form_url": "https://www.mountainwarehouse.com/help-centre/#/articles/how-to-get-in-touch----f293f765-da3a-4b52-8744-15a22ad4a15f",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/mountain-warehouse-548.html",
+      "draft_dm_msg": "Hey Mountain Warehouse! Saw your 4.1★ reviews in Bristol, UK and whipped up a free modern mobile redesign preview for mountainwarehouse.com: 👉 https://ebadali007.github.io/lead-hunter/demos/mountain-warehouse-548.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 621,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Bristol | Mountain Warehouse"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/mountain-warehouse-548.html",
+        "instagram_url": "https://www.instagram.com/mountainwarehouse/",
+        "facebook_url": "http://www.facebook.com/MountainWarehouse",
+        "contact_form_url": "https://www.mountainwarehouse.com/help-centre/#/articles/how-to-get-in-touch----f293f765-da3a-4b52-8744-15a22ad4a15f",
+        "screenshot_url": "/screenshots/lead_548_mountain_warehouse_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_548_mountain_warehouse_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_548_mountain_warehouse_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.mountainwarehouse.com/stores/bri/bristol/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 547,
+      "business_name": "Certini Bicycle Co",
+      "category": "Bicycle Shop",
+      "location": "Bristol, UK",
+      "phone": "+44 117 951 4942",
+      "email": "birmingham@certini.co.uk",
+      "website": "https://www.certini.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Certini+Bicycle+Co/data=!4m7!3m6!1s0x48718e3c8782fa29:0x74ec314bb5077c5e!8m2!3d51.4739012!4d-2.5673504!16s%2Fg%2F11c5zt1fq8!19sChIJKfqChzyOcUgRXnwHtUsx7HQ",
+      "address": "Eastgate Rd, Eastville, Bristol BS5 6XX, United Kingdom",
+      "rating": 4.6,
+      "reviews_count": 36,
+      "reviews_snippet": "My wife and I needed to buy our first cargo bike for school runs etc and had already visited a couple of bike stores before visiting Certini. Bal and his team were extremely helpful and patient recommending several options that met our …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 935, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Certini | Bike shop in Plymouth, Bristol, Birmingham and Stafford\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/certini-bicycle-co-547.html\", \"instagram_url\": \"https://www.instagram.com/certinibicycleco/\", \"facebook_url\": \"https://www.facebook.com/certinibicycleco\", \"contact_form_url\": \"https://www.certini.co.uk/pages/contact/\", \"screenshot_url\": \"/screenshots/lead_547_certini_bicycle_co_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_547_certini_bicycle_co_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_547_certini_bicycle_co_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.certini.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Certini Bicycle Co",
+      "draft_email_body": "Hi Certini Bicycle Co team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Bristol, UK, so I checked out certini.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Certini Bicycle Co:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/certini-bicycle-co-547.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Certini Bicycle Co team! Saw your 4.6★ reviews in Bristol, UK and noticed a quick mobile conversion gap on certini.co.uk. I put together a free modernized website preview for Certini Bicycle Co — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/certini-bicycle-co-547.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 10:28:16",
+      "updated_at": "2026-12-18 10:34:34",
+      "screenshot_desktop": "/screenshots/lead_547_certini_bicycle_co_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_547_certini_bicycle_co_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/certinibicycleco/",
+      "facebook_url": "https://www.facebook.com/certinibicycleco",
+      "contact_form_url": "https://www.certini.co.uk/pages/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/certini-bicycle-co-547.html",
+      "draft_dm_msg": "Hey Certini Bicycle Co! Saw your 4.6★ reviews in Bristol, UK and whipped up a free modern mobile redesign preview for certini.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/certini-bicycle-co-547.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 935,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Certini | Bike shop in Plymouth, Bristol, Birmingham and Stafford"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/certini-bicycle-co-547.html",
+        "instagram_url": "https://www.instagram.com/certinibicycleco/",
+        "facebook_url": "https://www.facebook.com/certinibicycleco",
+        "contact_form_url": "https://www.certini.co.uk/pages/contact/",
+        "screenshot_url": "/screenshots/lead_547_certini_bicycle_co_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_547_certini_bicycle_co_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_547_certini_bicycle_co_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.certini.co.uk/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 546,
+      "business_name": "Taunton Leisure",
+      "category": "Outdoor clothing and equipment shop",
+      "location": "Bristol, UK",
+      "phone": "+44 117 963 7640",
+      "email": "bristolshop@tauntonleisure.com",
+      "website": "https://www.tauntonleisure.com/",
+      "place_url": "https://www.google.com/maps/place/Taunton+Leisure/data=!4m7!3m6!1s0x48718e7fd92fa541:0xa15c8bd02e4c383d!8m2!3d51.4445044!4d-2.5927485!16s%2Fg%2F1tg_wjvl!19sChIJQaUv2X-OcUgRPThMLtCLXKE",
+      "address": "38-42 Bedminster Parade, Bedminster, Avon, Bristol BS3 4HS, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 676,
+      "reviews_snippet": "Outstanding service from Robbie – best shop assistant I’ve ever met!\nI recently visited the shop to buy a pair of Altberg Tethera boots and was looked after by Robbie. At 57 years old, I have dealt with plenty of shop assistants …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 279, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Taunton Leisure | Camping Equipment, Outdoor Clothing & Gear\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/taunton-leisure-546.html\", \"instagram_url\": \"https://www.instagram.com/tauntonleisure/\", \"facebook_url\": \"https://www.facebook.com/TauntonLeisure\", \"contact_form_url\": \"https://www.tauntonleisure.com/maps-and-books/climbing-and-bouldering-guides\", \"screenshot_url\": \"/screenshots/lead_546_taunton_leisure_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_546_taunton_leisure_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_546_taunton_leisure_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.tauntonleisure.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Taunton Leisure",
+      "draft_email_body": "Hi Taunton Leisure team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Bristol, UK, so I checked out tauntonleisure.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Taunton Leisure:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/taunton-leisure-546.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Taunton Leisure team! Saw your 4.8★ reviews in Bristol, UK and noticed a quick mobile conversion gap on tauntonleisure.com. I put together a free modernized website preview for Taunton Leisure — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/taunton-leisure-546.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 10:28:16",
+      "updated_at": "2026-12-18 10:33:58",
+      "screenshot_desktop": "/screenshots/lead_546_taunton_leisure_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_546_taunton_leisure_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/tauntonleisure/",
+      "facebook_url": "https://www.facebook.com/TauntonLeisure",
+      "contact_form_url": "https://www.tauntonleisure.com/maps-and-books/climbing-and-bouldering-guides",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/taunton-leisure-546.html",
+      "draft_dm_msg": "Hey Taunton Leisure! Saw your 4.8★ reviews in Bristol, UK and whipped up a free modern mobile redesign preview for tauntonleisure.com: 👉 https://ebadali007.github.io/lead-hunter/demos/taunton-leisure-546.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 279,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Taunton Leisure | Camping Equipment, Outdoor Clothing & Gear"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/taunton-leisure-546.html",
+        "instagram_url": "https://www.instagram.com/tauntonleisure/",
+        "facebook_url": "https://www.facebook.com/TauntonLeisure",
+        "contact_form_url": "https://www.tauntonleisure.com/maps-and-books/climbing-and-bouldering-guides",
+        "screenshot_url": "/screenshots/lead_546_taunton_leisure_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_546_taunton_leisure_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_546_taunton_leisure_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.tauntonleisure.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 545,
+      "business_name": "Ellis Brigham",
+      "category": "Outdoor sports store",
+      "location": "Bristol, UK",
+      "phone": "+44 117 974 1157",
+      "email": "bristol@ellis-brigham.com",
+      "website": "https://www.ellis-brigham.com/stores/bristol?utm_source=gbp",
+      "place_url": "https://www.google.com/maps/place/Ellis+Brigham/data=!4m7!3m6!1s0x48718de94dd2bb1b:0x2da9c882f9bb6278!8m2!3d51.4699029!4d-2.6147639!16s%2Fg%2F1tqckp2r!19sChIJG7vSTemNcUgReGK7-YLIqS0",
+      "address": "160 Whiteladies Rd, Clifton, Bristol BS8 2XZ, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 521,
+      "reviews_snippet": "Fantastic experience. Rosie did my fitting and she was amazing in helping choose the right boot for me. Boots fit like a glove and the options Ellis Brigham offer are second to none in terms of ski boots and outdoor equipment. Strongly reco",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 173, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Ellis Brigham Bristol | Camping, Hiking, Climbing & Trail Running\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/ellis-brigham-545.html\", \"instagram_url\": \"https://www.instagram.com/all.things.cuillin/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://www.ellis-brigham.com/appointments/bristol\", \"screenshot_url\": \"/screenshots/lead_545_ellis_brigham_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_545_ellis_brigham_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_545_ellis_brigham_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.ellis-brigham.com/stores/bristol?utm_source=gbp) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Ellis Brigham",
+      "draft_email_body": "Hi Ellis Brigham team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Bristol, UK, so I checked out ellis-brigham.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Ellis Brigham:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/ellis-brigham-545.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Ellis Brigham team! Saw your 4.7★ reviews in Bristol, UK and noticed a quick mobile conversion gap on ellis-brigham.com. I put together a free modernized website preview for Ellis Brigham — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/ellis-brigham-545.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 10:28:16",
+      "updated_at": "2026-12-18 10:33:18",
+      "screenshot_desktop": "/screenshots/lead_545_ellis_brigham_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_545_ellis_brigham_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/all.things.cuillin/",
+      "facebook_url": "",
+      "contact_form_url": "https://www.ellis-brigham.com/appointments/bristol",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ellis-brigham-545.html",
+      "draft_dm_msg": "Hey Ellis Brigham! Saw your 4.7★ reviews in Bristol, UK and whipped up a free modern mobile redesign preview for ellis-brigham.com: 👉 https://ebadali007.github.io/lead-hunter/demos/ellis-brigham-545.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 173,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Ellis Brigham Bristol | Camping, Hiking, Climbing & Trail Running"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ellis-brigham-545.html",
+        "instagram_url": "https://www.instagram.com/all.things.cuillin/",
+        "facebook_url": "",
+        "contact_form_url": "https://www.ellis-brigham.com/appointments/bristol",
+        "screenshot_url": "/screenshots/lead_545_ellis_brigham_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_545_ellis_brigham_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_545_ellis_brigham_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.ellis-brigham.com/stores/bristol?utm_source=gbp) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 544,
+      "business_name": "Snow+Rock Bristol Filton",
+      "category": "Ski shop",
+      "location": "Bristol, UK",
+      "phone": "+44 117 450 9940",
+      "email": "",
+      "website": "https://www.snowandrock.com/stores/bristol-filton.html?utm_source=ExtNet&utm_medium=BrightLocal",
+      "place_url": "https://www.google.com/maps/place/Snow%2BRock+Bristol+Filton/data=!4m7!3m6!1s0x487191bf9689123b:0x8af1c39e9fd2db11!8m2!3d51.5088261!4d-2.5746907!16s%2Fg%2F1tfyd09v!19sChIJOxKJlr-RcUgREdvSn57D8Yo",
+      "address": "Units 1-3, SHIELD RETAIL CENTRE, Link Rd, Filton, Bristol BS34 7BR, United Kingdom",
+      "rating": 4.1,
+      "reviews_count": 478,
+      "reviews_snippet": "Excellent experience today. Reminded me why buying clothes in store is often the best way. I'd bought a couple of coats in the hope one would fit - typically none did. I went in store to return them, and spoke with Ali, who spent some time",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 375, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Snow + Rock - Bristol Filton | Snow+Rock\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/snow-rock-bristol-filton-544.html\", \"instagram_url\": \"https://www.instagram.com/snowandrockofficial/\", \"facebook_url\": \"https://www.facebook.com/snowandrock\", \"contact_form_url\": \"https://www.snowandrock.com/expert-services-and-appointments.html\", \"screenshot_url\": \"/screenshots/lead_544_snow_rock_bristol_filton_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_544_snow_rock_bristol_filton_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_544_snow_rock_bristol_filton_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.snowandrock.com/stores/bristol-filton.html?utm_source=ExtNet&utm_medium=BrightLocal) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Snow+Rock Bristol Filton",
+      "draft_email_body": "Hi Snow+Rock Bristol Filton team (quick note for the owner),\n\nLoved seeing your 4.1★ reviews in Bristol, UK, so I checked out snowandrock.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Snow+Rock Bristol Filton:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/snow-rock-bristol-filton-544.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Snow+Rock Bristol Filton team! Saw your 4.1★ reviews in Bristol, UK and noticed a quick mobile conversion gap on snowandrock.com. I put together a free modernized website preview for Snow+Rock Bristol Filton — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/snow-rock-bristol-filton-544.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 10:28:16",
+      "updated_at": "2026-12-18 10:32:38",
+      "screenshot_desktop": "/screenshots/lead_544_snow_rock_bristol_filton_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_544_snow_rock_bristol_filton_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/snowandrockofficial/",
+      "facebook_url": "https://www.facebook.com/snowandrock",
+      "contact_form_url": "https://www.snowandrock.com/expert-services-and-appointments.html",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/snow-rock-bristol-filton-544.html",
+      "draft_dm_msg": "Hey Snow+Rock Bristol Filton! Saw your 4.1★ reviews in Bristol, UK and whipped up a free modern mobile redesign preview for snowandrock.com: 👉 https://ebadali007.github.io/lead-hunter/demos/snow-rock-bristol-filton-544.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 375,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Snow + Rock - Bristol Filton | Snow+Rock"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/snow-rock-bristol-filton-544.html",
+        "instagram_url": "https://www.instagram.com/snowandrockofficial/",
+        "facebook_url": "https://www.facebook.com/snowandrock",
+        "contact_form_url": "https://www.snowandrock.com/expert-services-and-appointments.html",
+        "screenshot_url": "/screenshots/lead_544_snow_rock_bristol_filton_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_544_snow_rock_bristol_filton_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_544_snow_rock_bristol_filton_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.snowandrock.com/stores/bristol-filton.html?utm_source=ExtNet&utm_medium=BrightLocal) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 539,
+      "business_name": "Giant Bristol",
+      "category": "Bicycle Shop",
+      "location": "Bristol, UK",
+      "phone": "+44 1454 620771",
+      "email": "info@giant-bristol.co.uk",
+      "website": "https://www.giant-bristol.co.uk/gb",
+      "place_url": "https://www.google.com/maps/place/Giant+Bristol/data=!4m7!3m6!1s0x487190fea3913953:0x1713ba1b52d695c2!8m2!3d51.5361099!4d-2.547631!16s%2Fg%2F1wg5xg4v!19sChIJUzmRo_6QcUgRwpXWUhu6Exc",
+      "address": "Unit 10, Willow brook centre, Bradley Stoke, Bristol BS32 8BS, United Kingdom",
+      "rating": 4.6,
+      "reviews_count": 210,
+      "reviews_snippet": "Since phoning up on Friday to ask about availability we have had a brilliant experience. The manager, James, told me they had got a Tempt E in the right size but wasn't sure they would be able to get it unboxed and built by Saturday …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 1138, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Giant Store Bristol - Official Giant Store Website - Bristol Bike Shop\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/giant-bristol-539.html\", \"instagram_url\": \"https://www.instagram.com/giantbristol/\", \"facebook_url\": \"https://www.facebook.com/giantbristol\", \"contact_form_url\": \"https://www.giant-bristol.co.uk/gb/contact/\", \"screenshot_url\": \"/screenshots/lead_539_giant_bristol_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_539_giant_bristol_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_539_giant_bristol_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.giant-bristol.co.uk/gb) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Giant Bristol",
+      "draft_email_body": "Hi Giant Bristol team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Bristol, UK, so I checked out giant-bristol.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Giant Bristol:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/giant-bristol-539.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Giant Bristol team! Saw your 4.6★ reviews in Bristol, UK and noticed a quick mobile conversion gap on giant-bristol.co.uk. I put together a free modernized website preview for Giant Bristol — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/giant-bristol-539.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 10:28:16",
+      "updated_at": "2026-12-18 10:29:52",
+      "screenshot_desktop": "/screenshots/lead_539_giant_bristol_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_539_giant_bristol_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/giantbristol/",
+      "facebook_url": "https://www.facebook.com/giantbristol",
+      "contact_form_url": "https://www.giant-bristol.co.uk/gb/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/giant-bristol-539.html",
+      "draft_dm_msg": "Hey Giant Bristol! Saw your 4.6★ reviews in Bristol, UK and whipped up a free modern mobile redesign preview for giant-bristol.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/giant-bristol-539.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 1138,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Giant Store Bristol - Official Giant Store Website - Bristol Bike Shop"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/giant-bristol-539.html",
+        "instagram_url": "https://www.instagram.com/giantbristol/",
+        "facebook_url": "https://www.facebook.com/giantbristol",
+        "contact_form_url": "https://www.giant-bristol.co.uk/gb/contact/",
+        "screenshot_url": "/screenshots/lead_539_giant_bristol_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_539_giant_bristol_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_539_giant_bristol_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.giant-bristol.co.uk/gb) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 538,
+      "business_name": "Trek Bicycle Bristol",
+      "category": "Bicycle Shop",
+      "location": "Bristol, UK",
+      "phone": "+44 117 457 8624",
+      "email": "bristol@trekstore.co.uk",
+      "website": "https://www.trekstore.co.uk/bristol-store/?y_source=1_MjAzNDQ2NTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+      "place_url": "https://www.google.com/maps/place/Trek+Bicycle+Bristol/data=!4m7!3m6!1s0x48718ddb2f442583:0x61c1d209208e8da6!8m2!3d51.4575982!4d-2.6078923!16s%2Fg%2F1tt1gnvg!19sChIJgyVEL9uNcUgRpo2OIAnSwWE",
+      "address": "Embassy House, Queen's Ave, Bristol BS8 1SB, United Kingdom",
+      "rating": 4.6,
+      "reviews_count": 477,
+      "reviews_snippet": "I would like to state that I attempted to reach out to the store manager but I have had no reply so i decided to tell people what happened to me in this store. I purchased a bike just over a year ago, and when I did, I was told I would get",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 921, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Bristol Trek Store\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/trek-bicycle-bristol-538.html\", \"instagram_url\": \"https://www.instagram.com/trekbicycle_stores_uk/\", \"facebook_url\": \"https://www.facebook.com/TrekBicycleBristol\", \"contact_form_url\": \"https://www.trekstore.co.uk/contact-us/\", \"screenshot_url\": \"/screenshots/lead_538_trek_bicycle_bristol_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_538_trek_bicycle_bristol_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_538_trek_bicycle_bristol_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.trekstore.co.uk/bristol-store/?y_source=1_MjAzNDQ2NTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Trek Bicycle Bristol",
+      "draft_email_body": "Hi Trek Bicycle Bristol team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Bristol, UK, so I checked out trekstore.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Trek Bicycle Bristol:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/trek-bicycle-bristol-538.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Trek Bicycle Bristol team! Saw your 4.6★ reviews in Bristol, UK and noticed a quick mobile conversion gap on trekstore.co.uk. I put together a free modernized website preview for Trek Bicycle Bristol — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/trek-bicycle-bristol-538.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 10:28:16",
+      "updated_at": "2026-12-18 10:29:08",
+      "screenshot_desktop": "/screenshots/lead_538_trek_bicycle_bristol_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_538_trek_bicycle_bristol_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/trekbicycle_stores_uk/",
+      "facebook_url": "https://www.facebook.com/TrekBicycleBristol",
+      "contact_form_url": "https://www.trekstore.co.uk/contact-us/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/trek-bicycle-bristol-538.html",
+      "draft_dm_msg": "Hey Trek Bicycle Bristol! Saw your 4.6★ reviews in Bristol, UK and whipped up a free modern mobile redesign preview for trekstore.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/trek-bicycle-bristol-538.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 921,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Bristol Trek Store"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/trek-bicycle-bristol-538.html",
+        "instagram_url": "https://www.instagram.com/trekbicycle_stores_uk/",
+        "facebook_url": "https://www.facebook.com/TrekBicycleBristol",
+        "contact_form_url": "https://www.trekstore.co.uk/contact-us/",
+        "screenshot_url": "/screenshots/lead_538_trek_bicycle_bristol_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_538_trek_bicycle_bristol_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_538_trek_bicycle_bristol_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.trekstore.co.uk/bristol-store/?y_source=1_MjAzNDQ2NTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 537,
+      "business_name": "Alpkit Bristol",
+      "category": "Outdoor clothing and equipment shop",
+      "location": "Bristol, UK",
+      "phone": "+44 117 214 1707",
+      "email": "bristol@alpkit.com",
+      "website": "https://alpkit.com/pages/bristol",
+      "place_url": "https://www.google.com/maps/place/Alpkit+Bristol/data=!4m7!3m6!1s0x48718db7448097f1:0x48eb92c3de27359d!8m2!3d51.4685319!4d-2.6132408!16s%2Fg%2F11rscj09qh!19sChIJ8ZeARLeNcUgRnTUn3sOS60g",
+      "address": "163 Whiteladies Rd, Redland, Bristol BS8 2RF, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 116,
+      "reviews_snippet": "Went in over the weekend for a bike test ride, first visit to the Bristol store. Hannah was super helpful and nothing was too much bother, the rest of the team I met were also very friendly and just made for a pleasant experience all round.",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 465, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Alpkit Bristol – Best Outdoor Gear Shop in the Southwest\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/alpkit-bristol-537.html\", \"instagram_url\": \"https://www.instagram.com/alpkit/\", \"facebook_url\": \"https://www.facebook.com/Alpkit\", \"contact_form_url\": \"https://alpkit.com/collections/books-and-magazines?sort_by=best-selling&filter.v.availability=1\", \"screenshot_url\": \"/screenshots/lead_537_alpkit_bristol_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_537_alpkit_bristol_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_537_alpkit_bristol_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://alpkit.com/pages/bristol) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Alpkit Bristol",
+      "draft_email_body": "Hi Alpkit Bristol team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Bristol, UK, so I checked out alpkit.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Alpkit Bristol:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/alpkit-bristol-537.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Alpkit Bristol team! Saw your 4.8★ reviews in Bristol, UK and noticed a quick mobile conversion gap on alpkit.com. I put together a free modernized website preview for Alpkit Bristol — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/alpkit-bristol-537.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 10:28:16",
+      "updated_at": "2026-12-18 10:28:25",
+      "screenshot_desktop": "/screenshots/lead_537_alpkit_bristol_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_537_alpkit_bristol_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/alpkit/",
+      "facebook_url": "https://www.facebook.com/Alpkit",
+      "contact_form_url": "https://alpkit.com/collections/books-and-magazines?sort_by=best-selling&filter.v.availability=1",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/alpkit-bristol-537.html",
+      "draft_dm_msg": "Hey Alpkit Bristol! Saw your 4.8★ reviews in Bristol, UK and whipped up a free modern mobile redesign preview for alpkit.com: 👉 https://ebadali007.github.io/lead-hunter/demos/alpkit-bristol-537.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 465,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Alpkit Bristol – Best Outdoor Gear Shop in the Southwest"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/alpkit-bristol-537.html",
+        "instagram_url": "https://www.instagram.com/alpkit/",
+        "facebook_url": "https://www.facebook.com/Alpkit",
+        "contact_form_url": "https://alpkit.com/collections/books-and-magazines?sort_by=best-selling&filter.v.availability=1",
+        "screenshot_url": "/screenshots/lead_537_alpkit_bristol_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_537_alpkit_bristol_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_537_alpkit_bristol_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://alpkit.com/pages/bristol) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -38132,714 +39058,714 @@
   ],
   "logs": [
     {
-      "id": 4527,
+      "id": 4632,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Wineries & Fine Dining' in 'Adelaide, SA, Australia'. Dispatched 3 outreach messages. Daily emails: 3/60.",
-      "created_at": "2026-12-17 17:52:05"
+      "message": "🏁 AutoPilot Cycle completed for 'Bicycle & Outdoor Sports Shops' in 'Bristol, UK'. Dispatched 2 outreach messages. Daily emails: 2/60.",
+      "created_at": "2026-12-18 10:35:23"
     },
     {
-      "id": 4526,
+      "id": 4631,
       "level": "WARN",
       "module": "EMAIL",
       "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-17 17:52:05"
+      "created_at": "2026-12-18 10:35:23"
     },
     {
-      "id": 4525,
+      "id": 4630,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 3/12] Contacted 'Chianti' via WhatsApp/Phone at +61 8 8232 7955",
-      "created_at": "2026-12-17 17:52:04"
+      "message": "📱 [OUTREACH 2/12] Contacted 'Mountain Warehouse' via WhatsApp/Phone at +44 117 930 4301",
+      "created_at": "2026-12-18 10:35:23"
     },
     {
-      "id": 4524,
+      "id": 4629,
       "level": "INFO",
       "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +61 8 8232 7955 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-17 17:52:04"
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 117 930 4301 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-18 10:35:23"
     },
     {
-      "id": 4523,
+      "id": 4628,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Chianti' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/chianti-536.html",
-      "created_at": "2026-12-17 17:52:04"
+      "message": "Audit + Live Demo complete for 'Mountain Warehouse' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/mountain-warehouse-548.html",
+      "created_at": "2026-12-18 10:35:23"
     },
     {
-      "id": 4522,
+      "id": 4627,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Chianti' -> Desktop: screenshots/lead_536_chianti_desktop.png | Mobile: screenshots/lead_536_chianti_mobile.png",
-      "created_at": "2026-12-17 17:52:03"
+      "message": "Live Website Screenshots captured for 'Mountain Warehouse' -> Desktop: screenshots/lead_548_mountain_warehouse_desktop.png | Mobile: screenshots/lead_548_mountain_warehouse_mobile.png",
+      "created_at": "2026-12-18 10:35:17"
     },
     {
-      "id": 4521,
+      "id": 4626,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Chianti' (http://www.chianti.au/) & capturing screenshots...",
-      "created_at": "2026-12-17 17:51:52"
+      "message": "Auditing 'Mountain Warehouse' (https://www.mountainwarehouse.com/stores/bri/bristol/) & capturing screenshots...",
+      "created_at": "2026-12-18 10:35:04"
     },
     {
-      "id": 4520,
+      "id": 4625,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@stnrd.com.au: Connection unexpectedly closed",
-      "created_at": "2026-12-17 17:51:19"
+      "message": "Gmail SMTP error for birmingham@certini.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-18 10:34:34"
     },
     {
-      "id": 4519,
+      "id": 4624,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Station Road Adelaide' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/station-road-adelaide-535.html",
-      "created_at": "2026-12-17 17:51:18"
+      "message": "Audit + Live Demo complete for 'Certini Bicycle Co' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/certini-bicycle-co-547.html",
+      "created_at": "2026-12-18 10:34:34"
     },
     {
-      "id": 4518,
+      "id": 4623,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Station Road Adelaide' -> Desktop: screenshots/lead_535_station_road_adelaide_desktop.png | Mobile: screenshots/lead_535_station_road_adelaide_mobile.png",
-      "created_at": "2026-12-17 17:51:17"
+      "message": "Live Website Screenshots captured for 'Certini Bicycle Co' -> Desktop: screenshots/lead_547_certini_bicycle_co_desktop.png | Mobile: screenshots/lead_547_certini_bicycle_co_mobile.png",
+      "created_at": "2026-12-18 10:34:30"
     },
     {
-      "id": 4517,
+      "id": 4622,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Station Road Adelaide' (https://www.stnrd.com.au/) & capturing screenshots...",
-      "created_at": "2026-12-17 17:51:09"
+      "message": "Auditing 'Certini Bicycle Co' (https://www.certini.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-18 10:34:22"
     },
     {
-      "id": 4516,
+      "id": 4621,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for hello@herringbonerestaurant.com.au: Connection unexpectedly closed",
-      "created_at": "2026-12-17 17:50:48"
+      "message": "Gmail SMTP error for bristolshop@tauntonleisure.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 10:33:59"
     },
     {
-      "id": 4515,
+      "id": 4620,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Herringbone' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/herringbone-534.html",
-      "created_at": "2026-12-17 17:50:48"
+      "message": "Audit + Live Demo complete for 'Taunton Leisure' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/taunton-leisure-546.html",
+      "created_at": "2026-12-18 10:33:58"
     },
     {
-      "id": 4514,
+      "id": 4619,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Herringbone' -> Desktop: screenshots/lead_534_herringbone_desktop.png | Mobile: screenshots/lead_534_herringbone_mobile.png",
-      "created_at": "2026-12-17 17:50:46"
+      "message": "Live Website Screenshots captured for 'Taunton Leisure' -> Desktop: screenshots/lead_546_taunton_leisure_desktop.png | Mobile: screenshots/lead_546_taunton_leisure_mobile.png",
+      "created_at": "2026-12-18 10:33:55"
     },
     {
-      "id": 4513,
+      "id": 4618,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Herringbone' (http://www.herringbonerestaurant.com.au/) & capturing screenshots...",
-      "created_at": "2026-12-17 17:50:39"
+      "message": "Auditing 'Taunton Leisure' (https://www.tauntonleisure.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 10:33:48"
     },
     {
-      "id": 4512,
+      "id": 4617,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for stay@mtloftyhouse.com.au: Connection unexpectedly closed",
-      "created_at": "2026-12-17 17:50:21"
+      "message": "Gmail SMTP error for bristol@ellis-brigham.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 10:33:18"
     },
     {
-      "id": 4511,
+      "id": 4616,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Hardy's Verandah' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/hardy-s-verandah-533.html",
-      "created_at": "2026-12-17 17:50:20"
+      "message": "Audit + Live Demo complete for 'Ellis Brigham' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/ellis-brigham-545.html",
+      "created_at": "2026-12-18 10:33:18"
     },
     {
-      "id": 4510,
+      "id": 4615,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Hardy's Verandah' -> Desktop: screenshots/lead_533_hardy_s_verandah_desktop.png | Mobile: screenshots/lead_533_hardy_s_verandah_mobile.png",
-      "created_at": "2026-12-17 17:50:18"
+      "message": "Live Website Screenshots captured for 'Ellis Brigham' -> Desktop: screenshots/lead_545_ellis_brigham_desktop.png | Mobile: screenshots/lead_545_ellis_brigham_mobile.png",
+      "created_at": "2026-12-18 10:33:17"
     },
     {
-      "id": 4509,
+      "id": 4614,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Hardy's Verandah' (https://hardysverandah.com.au/) & capturing screenshots...",
-      "created_at": "2026-12-17 17:50:08"
+      "message": "Auditing 'Ellis Brigham' (https://www.ellis-brigham.com/stores/bristol?utm_source=gbp) & capturing screenshots...",
+      "created_at": "2026-12-18 10:33:12"
     },
     {
-      "id": 4508,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@georgesonwaymouth.com.au: Connection unexpectedly closed",
-      "created_at": "2026-12-17 17:49:34"
-    },
-    {
-      "id": 4507,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Georges on Waymouth' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/georges-on-waymouth-532.html",
-      "created_at": "2026-12-17 17:49:34"
-    },
-    {
-      "id": 4506,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Georges on Waymouth' -> Desktop: screenshots/lead_532_georges_on_waymouth_desktop.png | Mobile: screenshots/lead_532_georges_on_waymouth_mobile.png",
-      "created_at": "2026-12-17 17:49:20"
-    },
-    {
-      "id": 4505,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Georges on Waymouth' (https://georgesonwaymouth.com.au/) & capturing screenshots...",
-      "created_at": "2026-12-17 17:49:02"
-    },
-    {
-      "id": 4504,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@lenzerheide.com.au: Connection unexpectedly closed",
-      "created_at": "2026-12-17 17:48:31"
-    },
-    {
-      "id": 4503,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Lenzerheide Restaurant' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/lenzerheide-restaurant-531.html",
-      "created_at": "2026-12-17 17:48:30"
-    },
-    {
-      "id": 4502,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Lenzerheide Restaurant' -> Desktop: screenshots/lead_531_lenzerheide_restaurant_desktop.png | Mobile: screenshots/lead_531_lenzerheide_restaurant_mobile.png",
-      "created_at": "2026-12-17 17:48:14"
-    },
-    {
-      "id": 4501,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Lenzerheide Restaurant' (http://www.lenzerheide.com.au/) & capturing screenshots...",
-      "created_at": "2026-12-17 17:47:56"
-    },
-    {
-      "id": 4500,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for hello@restaurantbotanic.com.au: Connection unexpectedly closed",
-      "created_at": "2026-12-17 17:47:35"
-    },
-    {
-      "id": 4499,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Restaurant Botanic' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/restaurant-botanic-530.html",
-      "created_at": "2026-12-17 17:47:35"
-    },
-    {
-      "id": 4498,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Restaurant Botanic' -> Desktop: screenshots/lead_530_restaurant_botanic_desktop.png | Mobile: screenshots/lead_530_restaurant_botanic_mobile.png",
-      "created_at": "2026-12-17 17:47:34"
-    },
-    {
-      "id": 4497,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Restaurant Botanic' (https://restaurantbotanic.com.au/) & capturing screenshots...",
-      "created_at": "2026-12-17 17:47:26"
-    },
-    {
-      "id": 4496,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for hello@finovino.net.au: Connection unexpectedly closed",
-      "created_at": "2026-12-17 17:47:06"
-    },
-    {
-      "id": 4495,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'FINO VINO' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/fino-vino-529.html",
-      "created_at": "2026-12-17 17:47:06"
-    },
-    {
-      "id": 4494,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'FINO VINO' -> Desktop: screenshots/lead_529_fino_vino_desktop.png | Mobile: screenshots/lead_529_fino_vino_mobile.png",
-      "created_at": "2026-12-17 17:47:04"
-    },
-    {
-      "id": 4493,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'FINO VINO' (https://www.finovino.net.au/) & capturing screenshots...",
-      "created_at": "2026-12-17 17:46:58"
-    },
-    {
-      "id": 4492,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for cellardoor@birdinhand.com.au: Connection unexpectedly closed",
-      "created_at": "2026-12-17 17:46:25"
-    },
-    {
-      "id": 4491,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'LVN Restaurant at Bird in Hand' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/lvn-restaurant-at-bird-in-hand-528.html",
-      "created_at": "2026-12-17 17:46:24"
-    },
-    {
-      "id": 4490,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'LVN Restaurant at Bird in Hand' -> Desktop: screenshots/lead_528_lvn_restaurant_at_bird_in_hand_desktop.png | Mobile: screenshots/lead_528_lvn_restaurant_at_bird_in_hand_mobile.png",
-      "created_at": "2026-12-17 17:46:23"
-    },
-    {
-      "id": 4489,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'LVN Restaurant at Bird in Hand' (https://birdinhand.com.au/lvn/) & capturing screenshots...",
-      "created_at": "2026-12-17 17:46:13"
-    },
-    {
-      "id": 4488,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for contactus@priorityguestrewards.com.au: Connection unexpectedly closed",
-      "created_at": "2026-12-17 17:45:58"
-    },
-    {
-      "id": 4487,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Bespoke Wine Bar & Kitchen' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/bespoke-wine-bar-kitchen-527.html",
-      "created_at": "2026-12-17 17:45:57"
-    },
-    {
-      "id": 4486,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Bespoke Wine Bar & Kitchen' -> Desktop: screenshots/lead_527_bespoke_wine_bar_kitchen_desktop.png | Mobile: screenshots/lead_527_bespoke_wine_bar_kitchen_mobile.png",
-      "created_at": "2026-12-17 17:45:57"
-    },
-    {
-      "id": 4485,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Bespoke Wine Bar & Kitchen' (https://www.ovalhotel.com.au/dining/bespoke-wine-bar-kitchen/) & capturing screenshots...",
-      "created_at": "2026-12-17 17:45:50"
-    },
-    {
-      "id": 4484,
+      "id": 4613,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/12] Contacted 'd'Arry's Verandah Restaurant' via WhatsApp/Phone at +61 8 8329 4848",
-      "created_at": "2026-12-17 17:45:31"
+      "message": "📱 [OUTREACH 1/12] Contacted 'Snow+Rock Bristol Filton' via WhatsApp/Phone at +44 117 450 9940",
+      "created_at": "2026-12-18 10:32:38"
     },
     {
-      "id": 4483,
+      "id": 4612,
       "level": "INFO",
       "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +61 8 8329 4848 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-17 17:45:31"
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 117 450 9940 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-18 10:32:38"
     },
     {
-      "id": 4482,
+      "id": 4611,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'd'Arry's Verandah Restaurant' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/d-arry-s-verandah-restaurant-526.html",
-      "created_at": "2026-12-17 17:45:31"
+      "message": "Audit + Live Demo complete for 'Snow+Rock Bristol Filton' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/snow-rock-bristol-filton-544.html",
+      "created_at": "2026-12-18 10:32:38"
     },
     {
-      "id": 4481,
+      "id": 4610,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'd'Arry's Verandah Restaurant' -> Desktop: screenshots/lead_526_d_arry_s_verandah_restaurant_desktop.png | Mobile: screenshots/lead_526_d_arry_s_verandah_restaurant_mobile.png",
-      "created_at": "2026-12-17 17:45:27"
+      "message": "Live Website Screenshots captured for 'Snow+Rock Bristol Filton' -> Desktop: screenshots/lead_544_snow_rock_bristol_filton_desktop.png | Mobile: screenshots/lead_544_snow_rock_bristol_filton_mobile.png",
+      "created_at": "2026-12-18 10:32:37"
     },
     {
-      "id": 4480,
+      "id": 4609,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'd'Arry's Verandah Restaurant' (https://www.darenberg.com.au/darrys-verandah-restaurant/) & capturing screenshots...",
-      "created_at": "2026-12-17 17:45:14"
+      "message": "Auditing 'Snow+Rock Bristol Filton' (https://www.snowandrock.com/stores/bristol-filton.html?utm_source=ExtNet&utm_medium=BrightLocal) & capturing screenshots...",
+      "created_at": "2026-12-18 10:32:28"
     },
     {
-      "id": 4479,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/12] Email dispatched directly to 'Penfolds Magill Estate Restaurant' at mer@magillrestaurant.com",
-      "created_at": "2026-12-17 17:44:54"
-    },
-    {
-      "id": 4478,
-      "level": "INFO",
+      "id": 4608,
+      "level": "ERROR",
       "module": "EMAIL",
-      "message": "[SAFE SIMULATED] mer@magillrestaurant.com (Bounce Guard: Demo/Unverified domain simulated to protect Gmail reputation)",
-      "created_at": "2026-12-17 17:44:54"
+      "message": "Gmail SMTP error for info@rollquick.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-18 10:32:06"
     },
     {
-      "id": 4477,
+      "id": 4607,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Penfolds Magill Estate Restaurant' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/penfolds-magill-estate-restaurant-525.html",
-      "created_at": "2026-12-17 17:44:54"
+      "message": "Audit + Live Demo complete for 'Rollquick Bicycles' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/rollquick-bicycles-543.html",
+      "created_at": "2026-12-18 10:32:06"
     },
     {
-      "id": 4476,
+      "id": 4606,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Penfolds Magill Estate Restaurant' -> Desktop: screenshots/lead_525_penfolds_magill_estate_restaurant_desktop.png | Mobile: screenshots/lead_525_penfolds_magill_estate_restaurant_mobile.png",
-      "created_at": "2026-12-17 17:44:54"
+      "message": "Live Website Screenshots captured for 'Rollquick Bicycles' -> Desktop: screenshots/lead_543_rollquick_bicycles_desktop.png | Mobile: screenshots/lead_543_rollquick_bicycles_mobile.png",
+      "created_at": "2026-12-18 10:32:03"
     },
     {
-      "id": 4475,
+      "id": 4605,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Penfolds Magill Estate Restaurant' (https://www.magillestaterestaurant.com/) & capturing screenshots...",
-      "created_at": "2026-12-17 17:44:48"
+      "message": "Auditing 'Rollquick Bicycles' (http://www.rollquick.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-18 10:31:54"
     },
     {
-      "id": 4474,
+      "id": 4604,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for bristolbybike@gmail.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 10:31:34"
+    },
+    {
+      "id": 4603,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Bike Bristol' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/bike-bristol-542.html",
+      "created_at": "2026-12-18 10:31:34"
+    },
+    {
+      "id": 4602,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Bike Bristol' -> Desktop: screenshots/lead_542_bike_bristol_desktop.png | Mobile: screenshots/lead_542_bike_bristol_mobile.png",
+      "created_at": "2026-12-18 10:31:31"
+    },
+    {
+      "id": 4601,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Bike Bristol' (http://www.bikebristol.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 10:31:21"
+    },
+    {
+      "id": 4600,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@frictioncycles.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-18 10:31:01"
+    },
+    {
+      "id": 4599,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Friction Cycles' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/friction-cycles-541.html",
+      "created_at": "2026-12-18 10:31:00"
+    },
+    {
+      "id": 4598,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Friction Cycles' -> Desktop: screenshots/lead_541_friction_cycles_desktop.png | Mobile: screenshots/lead_541_friction_cycles_mobile.png",
+      "created_at": "2026-12-18 10:30:57"
+    },
+    {
+      "id": 4597,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Friction Cycles' (http://www.frictioncycles.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-18 10:30:48"
+    },
+    {
+      "id": 4596,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for tldcycles@gmail.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 10:30:21"
+    },
+    {
+      "id": 4595,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'TLD Cycles' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/tld-cycles-540.html",
+      "created_at": "2026-12-18 10:30:21"
+    },
+    {
+      "id": 4594,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'TLD Cycles' -> Desktop: screenshots/lead_540_tld_cycles_desktop.png | Mobile: screenshots/lead_540_tld_cycles_mobile.png",
+      "created_at": "2026-12-18 10:30:20"
+    },
+    {
+      "id": 4593,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'TLD Cycles' (http://www.tldcycles.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-18 10:30:13"
+    },
+    {
+      "id": 4592,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@giant-bristol.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-18 10:29:52"
+    },
+    {
+      "id": 4591,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Giant Bristol' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/giant-bristol-539.html",
+      "created_at": "2026-12-18 10:29:52"
+    },
+    {
+      "id": 4590,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Giant Bristol' -> Desktop: screenshots/lead_539_giant_bristol_desktop.png | Mobile: screenshots/lead_539_giant_bristol_mobile.png",
+      "created_at": "2026-12-18 10:29:48"
+    },
+    {
+      "id": 4589,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Giant Bristol' (https://www.giant-bristol.co.uk/gb) & capturing screenshots...",
+      "created_at": "2026-12-18 10:29:39"
+    },
+    {
+      "id": 4588,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for bristol@trekstore.co.uk: Connection unexpectedly closed",
+      "created_at": "2026-12-18 10:29:08"
+    },
+    {
+      "id": 4587,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Trek Bicycle Bristol' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/trek-bicycle-bristol-538.html",
+      "created_at": "2026-12-18 10:29:08"
+    },
+    {
+      "id": 4586,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Trek Bicycle Bristol' -> Desktop: screenshots/lead_538_trek_bicycle_bristol_desktop.png | Mobile: screenshots/lead_538_trek_bicycle_bristol_mobile.png",
+      "created_at": "2026-12-18 10:29:06"
+    },
+    {
+      "id": 4585,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Trek Bicycle Bristol' (https://www.trekstore.co.uk/bristol-store/?y_source=1_MjAzNDQ2NTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) & capturing screenshots...",
+      "created_at": "2026-12-18 10:28:57"
+    },
+    {
+      "id": 4584,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for bristol@alpkit.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 10:28:25"
+    },
+    {
+      "id": 4583,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Alpkit Bristol' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/alpkit-bristol-537.html",
+      "created_at": "2026-12-18 10:28:25"
+    },
+    {
+      "id": 4582,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Alpkit Bristol' -> Desktop: screenshots/lead_537_alpkit_bristol_desktop.png | Mobile: screenshots/lead_537_alpkit_bristol_mobile.png",
+      "created_at": "2026-12-18 10:28:24"
+    },
+    {
+      "id": 4581,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Alpkit Bristol' (https://alpkit.com/pages/bristol) & capturing screenshots...",
+      "created_at": "2026-12-18 10:28:16"
+    },
+    {
+      "id": 4580,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
-      "message": "Target 'Wineries & Fine Dining' in 'Adelaide, SA, Australia': Saved 12 new unique leads to database.",
-      "created_at": "2026-12-17 17:44:48"
+      "message": "Target 'Bicycle & Outdoor Sports Shops' in 'Bristol, UK': Saved 12 new unique leads to database.",
+      "created_at": "2026-12-18 10:28:16"
     },
     {
-      "id": 4473,
+      "id": 4579,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 7 without IG).",
+      "created_at": "2026-12-18 10:28:16"
+    },
+    {
+      "id": 4578,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Briscycle ltd' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 10:28:16"
+    },
+    {
+      "id": 4577,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'GO Outdoors Cribbs Causeway' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 10:28:15"
+    },
+    {
+      "id": 4576,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Blackboy Hill Cycles' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 10:28:14"
+    },
+    {
+      "id": 4575,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Specialized Concept Store' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 10:28:07"
+    },
+    {
+      "id": 4574,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'BW Cycling' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 10:28:03"
+    },
+    {
+      "id": 4573,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Evans Cycles' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 10:28:01"
+    },
+    {
+      "id": 4572,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'GO Outdoors Bristol' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 10:26:22"
+    },
+    {
+      "id": 4571,
       "level": "INFO",
       "module": "SCRAPER",
       "message": "Google Maps scraping finished: 30 new real businesses.",
-      "created_at": "2026-12-17 17:44:47"
+      "created_at": "2026-12-18 10:26:20"
     },
     {
-      "id": 4472,
+      "id": 4570,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #30: Gaucho's Argentinian Restaurant | Argentinian restaurant | Phone: +61 8 8231 2299 | Address: 91 Gouger St, Adelaide SA 5000, Australia | Rating: 4.2 (1284 reviews) | Website: http://www.gauchos.com.au/",
-      "created_at": "2026-12-17 17:44:47"
+      "message": "REAL BUSINESS #30: Halfords - Bristol Eastgate | Auto parts store | Phone: N/A | Address: 4 Eastgate Rd, Eastville, Bristol BS5 6XX, United Kingdom | Rating: 4.1 (970 reviews) | Website: https://www.halfords.com/locations/bristol-eastgate-store/#utm_source=directorylisting&utm_medium=organic&utm_campaign=retail",
+      "created_at": "2026-12-18 10:26:20"
     },
     {
-      "id": 4471,
+      "id": 4569,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #29: Soi 38 Adelaide | Thai restaurant | Phone: +61 448 613 797 | Address: 74 Pirie St, Adelaide SA 5000, Australia | Rating: 4.5 (1121 reviews) | Website: http://www.soi38.com.au/",
-      "created_at": "2026-12-17 17:44:21"
+      "message": "REAL BUSINESS #29: The Bristol Bike Project | Used bicycle shop | Phone: +44 117 951 9692 | Address: 198-200 Stapleton Rd, Easton, Bristol BS5 0NY, United Kingdom | Rating: 4.5 (175 reviews) | Website: http://www.thebristolbikeproject.org/",
+      "created_at": "2026-12-18 10:26:10"
     },
     {
-      "id": 4470,
+      "id": 4568,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #28: VON Thai | Thai restaurant | Phone: +61 8 7081 5878 | Address: 264 Flinders St, Adelaide SA 5000, Australia | Rating: 4.7 (1284 reviews) | Website: http://www.vonthai.com.au/",
-      "created_at": "2026-12-17 17:44:14"
+      "message": "REAL BUSINESS #28: Electric Bike Sales Bristol | Bicycle Shop | Phone: +44 117 973 4046 | Address: 35a Lower Redland Rd, Redland, Bristol BS6 6TB, United Kingdom | Rating: 4.9 (307 reviews) | Website: https://www.electricbikesales.co.uk/",
+      "created_at": "2026-12-18 10:25:56"
     },
     {
-      "id": 4469,
+      "id": 4567,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #27: Strathmore Hotel | Pub | Phone: +61 8 8238 2900 | Address: 129 North Terrace, Adelaide SA 5000, Australia | Rating: 4.3 (3366 reviews) | Website: http://www.strath.com.au/",
-      "created_at": "2026-12-17 17:44:08"
+      "message": "REAL BUSINESS #27: Bristol Bikesmiths | Bicycle Shop | Phone: +44 1275 219464 | Address: 8 Lovelinch Gardens, Long Ashton, Bristol BS41 9AH, United Kingdom | Rating: 4.9 (84 reviews) | Website: https://bristolbikesmiths.com/",
+      "created_at": "2026-12-18 10:25:49"
     },
     {
-      "id": 4468,
+      "id": 4566,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #26: Lantern by Nu | Thai restaurant | Phone: +61 491 173 802 | Address: 10 Selby St, Adelaide SA 5000, Australia | Rating: 4.6 (636 reviews) | Website: http://www.lanternbynu.com.au/",
-      "created_at": "2026-12-17 17:43:57"
+      "message": "REAL BUSINESS #26: Bristol UpCycles | Used bicycle shop | Phone: +44 7786 077486 | Address: Fishponds, Bristol And Bath Railway Path, Bristol BS16 3RX, United Kingdom | Rating: 4.5 (144 reviews) | Website: https://www.gumtree.com/profile/account/03ed40f66ec6e048ea7dcf4049276f86",
+      "created_at": "2026-12-18 10:25:42"
     },
     {
-      "id": 4467,
+      "id": 4565,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #25: Thai Room | Thai restaurant | Phone: +61 8 8198 8045 | Address: 193 Victoria Sq, Adelaide SA 5000, Australia | Rating: 4.8 (1042 reviews) | Website: https://www.thairoom.com.au/",
-      "created_at": "2026-12-17 17:43:41"
+      "message": "REAL BUSINESS #25: Life Cycle Hub | Bicycle Shop | Phone: +44 7884 990920 | Address: 19 Cambridge Rd, Bishopston, Bristol BS7 8PS, United Kingdom | Rating: 4.9 (211 reviews) | Website: http://www.lifecycle.org.uk/cycle-hubs/bristol-cycle-hub",
+      "created_at": "2026-12-18 10:25:04"
     },
     {
-      "id": 4466,
+      "id": 4564,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Golden Boy | Thai restaurant | Phone: +61 8 8227 0799 | Address: 309 North Terrace, Adelaide SA 5000, Australia | Rating: 4.6 (1776 reviews) | Website: http://www.golden-boy.com.au/",
-      "created_at": "2026-12-17 17:43:29"
+      "message": "REAL BUSINESS #24: Pedal Progression | Bicycle rental service | Phone: +44 117 427 2321 | Address: Ashton Court Golf and Cycle Hub, Abbots Leigh Road, Bristol BS8 3PX, United Kingdom | Rating: 4.9 (143 reviews) | Website: http://www.pedalprogression.com/",
+      "created_at": "2026-12-18 10:24:59"
     },
     {
-      "id": 4465,
+      "id": 4563,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Shiki Japanese Restaurant | Japanese restaurant | Phone: +61 8 8238 2400 | Address: InterContinental Adelaide, North Terrace, Adelaide SA 5000, Australia | Rating: 4.6 (396 reviews) | Website: https://www.shikiadelaide.com.au/",
-      "created_at": "2026-12-17 17:43:15"
+      "message": "REAL BUSINESS #23: Mountain Warehouse | Outdoor clothing and equipment shop | Phone: +44 117 930 0851 | Address: 62 Queens Rd, Bristol BS8 1RE, United Kingdom | Rating: 4.5 (45 reviews) | Website: https://www.mountainwarehouse.com/stores/bqr/bristol-queens-road/",
+      "created_at": "2026-12-18 10:24:30"
     },
     {
-      "id": 4464,
+      "id": 4562,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Shobosho | Asian restaurant | Phone: +61 8 8366 2224 | Address: 17 Leigh St, Adelaide SA 5000, Australia | Rating: 4.4 (1659 reviews) | Website: http://www.shobosho.com.au/",
-      "created_at": "2026-12-17 17:42:59"
+      "message": "REAL BUSINESS #22: The Bike Man | Bicycle repair shop | Phone: +44 117 329 7189 | Address: 276 Gloucester Rd, Bishopston, Bristol BS7 8PB, United Kingdom | Rating: 4.9 (245 reviews) | Website: http://www.thebikemanbristol.com/",
+      "created_at": "2026-12-18 10:24:18"
     },
     {
-      "id": 4463,
+      "id": 4561,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: The Little Rickshaw | Southeast Asian restaurant | Phone: +61 403 784 568 | Address: 24 Old Coach Rd, Aldinga SA 5173, Australia | Rating: 4.9 (553 reviews) | Website: https://www.thelittlerickshaw.com.au/",
-      "created_at": "2026-12-17 17:42:52"
+      "message": "REAL BUSINESS #21: Insight Cycles | Bicycle repair shop | Phone: +44 117 329 3470 | Address: 63 Stoke Hill, Bristol BS9 1EP, United Kingdom | Rating: 5.0 (102 reviews) | Website: http://www.insightcycles.com/",
+      "created_at": "2026-12-18 10:24:10"
     },
     {
-      "id": 4462,
+      "id": 4560,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: National Wine Centre | Tourist attraction | Phone: +61 8 8313 3355 | Address: Corner of Hackney Rd &, Botanic Rd, Adelaide SA 5000, Australia | Rating: 4.5 (1929 reviews) | Website: https://nationalwinecentre.com.au/",
-      "created_at": "2026-12-17 17:42:43"
+      "message": "REAL BUSINESS #20: Argos Racing Cycles the most complete in house bike facility in the UK | Bicycle repair shop | Phone: +44 117 972 4730 | Address: Unit 12, Riverside Business Park, St Anne's, St Anne's Rd, Brislington, Bristol BS4 4ED, United Kingdom | Rating: 4.9 (105 reviews) | Website: http://www.argoscycles.com/",
+      "created_at": "2026-12-18 10:24:00"
     },
     {
-      "id": 4461,
+      "id": 4559,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Magill Estate Kitchen | Australian restaurant | Phone: +61 8 8301 5943 | Address: 78 Penfold Rd, Rosslyn Park SA 5072, Australia | Rating: 4.6 (401 reviews) | Website: http://magillestatekitchen.com.au/",
-      "created_at": "2026-12-17 17:42:34"
+      "message": "REAL BUSINESS #19: Mountain Warehouse | Outdoor clothing and equipment shop | Phone: +44 117 930 4301 | Address: 18 Broadmead, Bristol BS1 3HH, United Kingdom | Rating: 4.1 (176 reviews) | Website: https://www.mountainwarehouse.com/stores/bri/bristol/",
+      "created_at": "2026-12-18 10:23:50"
     },
     {
-      "id": 4460,
+      "id": 4558,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: Greenhill Wines Cellar Door | Winery | Phone: N/A | Address: 1016 B26, Summertown SA 5141, Australia | Rating: 4.7 (117 reviews) | Website: https://www.greenhillwines.com.au/",
-      "created_at": "2026-12-17 17:42:29"
+      "message": "REAL BUSINESS #18: Certini Bicycle Co | Bicycle Shop | Phone: +44 117 951 4942 | Address: Eastgate Rd, Eastville, Bristol BS5 6XX, United Kingdom | Rating: 4.6 (36 reviews) | Website: https://www.certini.co.uk/",
+      "created_at": "2026-12-18 10:23:38"
     },
     {
-      "id": 4459,
+      "id": 4557,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Oliver’s Taranga Vineyards - Cellar Door and Winery | Winery | Phone: +61 8 8323 8498 | Address: 246 Seaview Rd, McLaren Vale SA 5171, Australia | Rating: 4.9 (557 reviews) | Website: http://www.oliverstaranga.com/",
-      "created_at": "2026-12-17 17:42:22"
+      "message": "REAL BUSINESS #17: Briscycle ltd | Bicycle Shop | Phone: +44 7716 394633 | Address: 12 Sandy Park Rd, Brislington, Bristol BS4 3PE, United Kingdom | Rating: 5.0 (84 reviews) | Website: http://www.briscycle.co.uk/",
+      "created_at": "2026-12-18 10:23:29"
     },
     {
-      "id": 4458,
+      "id": 4556,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Main & Cherry Cellar Door | Winery | Phone: +61 474 015 349 | Address: 60 Grants Gully Rd, Chandlers Hill SA 5159, Australia | Rating: 4.7 (447 reviews) | Website: http://mainandcherry.com.au/",
-      "created_at": "2026-12-17 17:42:15"
+      "message": "REAL BUSINESS #16: Taunton Leisure | Outdoor clothing and equipment shop | Phone: +44 117 963 7640 | Address: 38-42 Bedminster Parade, Bedminster, Avon, Bristol BS3 4HS, United Kingdom | Rating: 4.8 (676 reviews) | Website: https://www.tauntonleisure.com/",
+      "created_at": "2026-12-18 10:23:23"
     },
     {
-      "id": 4457,
+      "id": 4555,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Tagai Vineyards & Cellar Door | Winery | Phone: +61 468 344 398 | Address: 128 Leslie Rd, Lenswood SA 5240, Australia | Rating: 4.7 (174 reviews) | Website: http://tagai.com.au/",
-      "created_at": "2026-12-17 17:42:01"
+      "message": "REAL BUSINESS #15: Ellis Brigham | Outdoor sports store | Phone: +44 117 974 1157 | Address: 160 Whiteladies Rd, Clifton, Bristol BS8 2XZ, United Kingdom | Rating: 4.7 (521 reviews) | Website: https://www.ellis-brigham.com/stores/bristol?utm_source=gbp",
+      "created_at": "2026-12-18 10:23:15"
     },
     {
-      "id": 4456,
+      "id": 4554,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Mt Bera Cellar Door, Restaurant and Winery | Winery | Phone: +61 8 8189 6030 | Address: 198C Torrens Valley Rd, Gumeracha SA 5233, Australia | Rating: 4.8 (385 reviews) | Website: https://www.mtberavineyards.com.au/",
-      "created_at": "2026-12-17 17:41:53"
+      "message": "REAL BUSINESS #14: GO Outdoors Cribbs Causeway | Camping store | Phone: +44 344 387 6768 | Address: Unit 1Cc, Centaurus Retail Park, Cribbs Causeway, Patchway, Bristol BS34 5TS, United Kingdom | Rating: 3.8 (295 reviews) | Website: https://www.gooutdoors.co.uk/stores/cribbs-causeway?utm_campaign=GO01445&utm_source=google+listings&utm_medium=organic",
+      "created_at": "2026-12-18 10:23:07"
     },
     {
-      "id": 4455,
+      "id": 4553,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Le Pas Sage | French restaurant | Phone: +61 431 439 535 | Address: 24 Hindmarsh Sq, Adelaide SA 5000, Australia | Rating: 4.8 (504 reviews) | Website: http://www.lepassage.com.au/",
-      "created_at": "2026-12-17 17:41:43"
+      "message": "REAL BUSINESS #13: Blackboy Hill Cycles | Bicycle Shop | Phone: +44 117 973 1420 | Address: 180 Whiteladies Rd, Clifton, Bristol BS8 2XU, United Kingdom | Rating: 3.8 (128 reviews) | Website: http://black-boy-cycles.co.uk/",
+      "created_at": "2026-12-18 10:22:59"
     },
     {
-      "id": 4454,
+      "id": 4552,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Chianti | Italian restaurant | Phone: +61 8 8232 7955 | Address: 160 Hutt St, Adelaide SA 5000, Australia | Rating: 4.5 (1141 reviews) | Website: http://www.chianti.au/",
-      "created_at": "2026-12-17 17:41:35"
+      "message": "REAL BUSINESS #12: Snow+Rock Bristol Filton | Ski shop | Phone: +44 117 450 9940 | Address: Units 1-3, SHIELD RETAIL CENTRE, Link Rd, Filton, Bristol BS34 7BR, United Kingdom | Rating: 4.1 (478 reviews) | Website: https://www.snowandrock.com/stores/bristol-filton.html?utm_source=ExtNet&utm_medium=BrightLocal",
+      "created_at": "2026-12-18 10:22:46"
     },
     {
-      "id": 4453,
+      "id": 4551,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Station Road Adelaide | Restaurant | Phone: +61 450 986 748 | Address: 1 Station Rd, Adelaide SA 5000, Australia | Rating: 4.7 (371 reviews) | Website: https://www.stnrd.com.au/",
-      "created_at": "2026-12-17 17:41:23"
+      "message": "REAL BUSINESS #11: Specialized Concept Store | Bicycle Shop | Phone: +44 117 951 4942 | Address: BS, Eastgate Rd, Eastville, Bristol BS5 6XX, United Kingdom | Rating: 4.2 (165 reviews) | Website: http://www.specializedconceptstore.co.uk/bristol-store#intro",
+      "created_at": "2026-12-18 10:22:37"
     },
     {
-      "id": 4452,
+      "id": 4550,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Herringbone | Restaurant | Phone: +61 428 926 977 | Address: 72-74 Halifax St, Adelaide SA 5000, Australia | Rating: 4.9 (789 reviews) | Website: http://www.herringbonerestaurant.com.au/",
-      "created_at": "2026-12-17 17:41:15"
+      "message": "REAL BUSINESS #10: BW Cycling | Bicycle Shop | Phone: +44 117 927 2947 | Address: Unit 1-2, Brunel Lock Development, Smeaton Rd, Bristol BS1 6SE, United Kingdom | Rating: 4.9 (161 reviews) | Website: http://www.bwcycling.co.uk/",
+      "created_at": "2026-12-18 10:22:28"
     },
     {
-      "id": 4451,
+      "id": 4549,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Hardy's Verandah | Fine dining restaurant | Phone: +61 8 8130 9292 | Address: Mount Lofty House, 1 Mawson Dr, Crafers SA 5062, Australia | Rating: 4.4 (309 reviews) | Website: https://hardysverandah.com.au/",
-      "created_at": "2026-12-17 17:41:06"
+      "message": "REAL BUSINESS #9: Rollquick Bicycles | Bicycle Shop | Phone: +44 117 251 0220 | Address: 220 Gloucester Rd, Bishopston, Bristol BS7 8NZ, United Kingdom | Rating: 4.9 (241 reviews) | Website: http://www.rollquick.co.uk/",
+      "created_at": "2026-12-18 10:22:19"
     },
     {
-      "id": 4450,
+      "id": 4548,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Georges on Waymouth | Mediterranean restaurant | Phone: +61 8 8211 6960 | Address: 20 Waymouth St, Adelaide SA 5000, Australia | Rating: 4.6 (839 reviews) | Website: https://georgesonwaymouth.com.au/",
-      "created_at": "2026-12-17 17:40:57"
+      "message": "REAL BUSINESS #8: Bike Bristol | Bicycle Shop | Phone: +44 117 985 4357 | Address: 359 Church Rd, Bristol BS5 8AQ, United Kingdom | Rating: 5.0 (104 reviews) | Website: http://www.bikebristol.com/",
+      "created_at": "2026-12-18 10:22:10"
     },
     {
-      "id": 4449,
+      "id": 4547,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Lenzerheide Restaurant | Restaurant | Phone: +61 8 8373 3711 | Address: 146 Belair Rd, Hawthorn SA 5062, Australia | Rating: 4.7 (806 reviews) | Website: http://www.lenzerheide.com.au/",
-      "created_at": "2026-12-17 17:40:37"
+      "message": "REAL BUSINESS #7: Friction Cycles | Bicycle Shop | Phone: +44 117 966 4800 | Address: 30 Cannon St, Bedminster, Bristol BS3 1BN, United Kingdom | Rating: 4.8 (155 reviews) | Website: http://www.frictioncycles.co.uk/",
+      "created_at": "2026-12-18 10:22:03"
     },
     {
-      "id": 4448,
+      "id": 4546,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Restaurant Botanic | Restaurant | Phone: +61 8 8223 3526 | Address: Plane Tree Dr, Adelaide SA 5000, Australia | Rating: 4.5 (811 reviews) | Website: https://restaurantbotanic.com.au/",
-      "created_at": "2026-12-17 17:40:14"
+      "message": "REAL BUSINESS #6: TLD Cycles | Bicycle Shop | Phone: +44 117 924 9550 | Address: 68 Stokes Croft, St Paul's, Bristol BS1 3QU, United Kingdom | Rating: 5.0 (203 reviews) | Website: http://www.tldcycles.co.uk/",
+      "created_at": "2026-12-18 10:21:54"
     },
     {
-      "id": 4447,
+      "id": 4545,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: FINO VINO | Restaurant | Phone: +61 8 8232 7919 | Address: 82 Flinders St, Adelaide SA 5000, Australia | Rating: 4.5 (366 reviews) | Website: https://www.finovino.net.au/",
-      "created_at": "2026-12-17 17:40:07"
+      "message": "REAL BUSINESS #5: Evans Cycles | Bicycle Shop | Phone: +44 343 909 3926 | Address: 45 Union St, Bristol BS1 2DL, United Kingdom | Rating: 4.3 (145 reviews) | Website: https://www.evanscycles.com/bristol-union-ev-store-3926",
+      "created_at": "2026-12-18 10:21:46"
     },
     {
-      "id": 4446,
+      "id": 4544,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: LVN Restaurant at Bird in Hand | Fine dining restaurant | Phone: N/A | Address: 150 Pfeiffer Rd, Woodside SA 5244, Australia | Rating: 4.9 (117 reviews) | Website: https://birdinhand.com.au/lvn/",
-      "created_at": "2026-12-17 17:40:00"
+      "message": "REAL BUSINESS #4: GO Outdoors Bristol | Camping store | Phone: +44 344 387 6810 | Address: Tramway Rd, Brislington, Bristol BS4 3DS, United Kingdom | Rating: 3.8 (659 reviews) | Website: https://www.gooutdoors.co.uk/stores/bristol?utm_campaign=GO01313&utm_source=google+listings&utm_medium=organic",
+      "created_at": "2026-12-18 10:20:01"
     },
     {
-      "id": 4445,
+      "id": 4543,
       "level": "SUCCESS",
       "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Bespoke Wine Bar & Kitchen | Australian restaurant | Phone: +61 8 8368 9900 | Address: Oval Hotel Adelaide Oval, King William Rd, North Adelaide SA 5006, Australia | Rating: 4.4 (684 reviews) | Website: https://www.ovalhotel.com.au/dining/bespoke-wine-bar-kitchen/",
-      "created_at": "2026-12-17 17:39:52"
+      "message": "REAL BUSINESS #3: Giant Bristol | Bicycle Shop | Phone: +44 1454 620771 | Address: Unit 10, Willow brook centre, Bradley Stoke, Bristol BS32 8BS, United Kingdom | Rating: 4.6 (210 reviews) | Website: https://www.giant-bristol.co.uk/gb",
+      "created_at": "2026-12-18 10:19:54"
     },
     {
-      "id": 4444,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: d'Arry's Verandah Restaurant | Fine dining restaurant | Phone: +61 8 8329 4848 | Address: Osborn Rd, McLaren Vale SA 5171, Australia | Rating: 4.7 (331 reviews) | Website: https://www.darenberg.com.au/darrys-verandah-restaurant/",
-      "created_at": "2026-12-17 17:39:39"
-    },
-    {
-      "id": 4443,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Penfolds Magill Estate Restaurant | Fine dining restaurant | Phone: +61 8 8301 5551 | Address: 78 Penfold Rd, Rosslyn Park SA 5072, Australia | Rating: 4.6 (603 reviews) | Website: https://www.magillestaterestaurant.com/",
-      "created_at": "2026-12-17 17:39:25"
-    },
-    {
-      "id": 4442,
+      "id": 4542,
       "level": "INFO",
       "module": "SCRAPER",
-      "message": "Collected 86 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-17 17:39:19"
+      "message": "Skipped 'Cycling Position' (blacklisted aggregator domain: www.instagram.com).",
+      "created_at": "2026-12-18 10:19:44"
     },
     {
-      "id": 4441,
+      "id": 4541,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Trek Bicycle Bristol | Bicycle Shop | Phone: +44 117 457 8624 | Address: Embassy House, Queen's Ave, Bristol BS8 1SB, United Kingdom | Rating: 4.6 (477 reviews) | Website: https://www.trekstore.co.uk/bristol-store/?y_source=1_MjAzNDQ2NTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+      "created_at": "2026-12-18 10:19:38"
+    },
+    {
+      "id": 4540,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Alpkit Bristol | Outdoor clothing and equipment shop | Phone: +44 117 214 1707 | Address: 163 Whiteladies Rd, Redland, Bristol BS8 2RF, United Kingdom | Rating: 4.8 (116 reviews) | Website: https://alpkit.com/pages/bristol",
+      "created_at": "2026-12-18 10:19:31"
+    },
+    {
+      "id": 4539,
       "level": "INFO",
       "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Wineries & Fine Dining in Adelaide, SA, Australia' (target 30 new leads)",
-      "created_at": "2026-12-17 17:37:53"
+      "message": "Collected 94 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-18 10:19:23"
     },
     {
-      "id": 4440,
+      "id": 4538,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Bicycle & Outdoor Sports Shops in Bristol, UK' (target 30 new leads)",
+      "created_at": "2026-12-18 10:18:02"
+    },
+    {
+      "id": 4537,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #42: 'Wineries & Fine Dining' in 'Adelaide, SA, Australia' (Batch Goal: 12 leads).",
-      "created_at": "2026-12-17 17:37:53"
+      "message": "🌍 Auto-Rotating to Target #43: 'Bicycle & Outdoor Sports Shops' in 'Bristol, UK' (Batch Goal: 12 leads).",
+      "created_at": "2026-12-18 10:18:02"
     },
     {
-      "id": 4439,
+      "id": 4536,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for events@rasabar.ca: Connection unexpectedly closed",
-      "created_at": "2026-12-17 17:37:53"
+      "message": "Gmail SMTP error for info@alorestaurant.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 10:18:02"
     },
     {
-      "id": 4438,
+      "id": 4535,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@thecarbonbar.ca: Connection unexpectedly closed",
-      "created_at": "2026-12-17 17:37:53"
+      "message": "Gmail SMTP error for info@kosttoronto.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 10:18:02"
     },
     {
-      "id": 4437,
+      "id": 4534,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@realsports.ca: Connection unexpectedly closed",
-      "created_at": "2026-12-17 17:37:52"
+      "message": "Gmail SMTP error for info@byblosdowntown.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 10:18:02"
     },
     {
-      "id": 4436,
+      "id": 4533,
       "level": "WARN",
       "module": "EMAIL",
       "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-17 17:37:52"
-    },
-    {
-      "id": 4435,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-17 17:37:51"
-    },
-    {
-      "id": 4434,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-17 15:00:04"
-    },
-    {
-      "id": 4433,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Commercial Cleaning & Janitorial' in 'Charlotte, NC, USA'. Dispatched 3 outreach messages. Daily emails: 3/60.",
-      "created_at": "2026-12-17 10:58:19"
-    },
-    {
-      "id": 4432,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-17 10:58:19"
-    },
-    {
-      "id": 4431,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for janesmith@abcinc.com: Connection unexpectedly closed",
-      "created_at": "2026-12-17 10:58:19"
-    },
-    {
-      "id": 4430,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Clean Method' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/clean-method-524.html",
-      "created_at": "2026-12-17 10:58:19"
-    },
-    {
-      "id": 4429,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Clean Method' -> Desktop: screenshots/lead_524_clean_method_desktop.png | Mobile: screenshots/lead_524_clean_method_mobile.png",
-      "created_at": "2026-12-17 10:58:17"
-    },
-    {
-      "id": 4428,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Clean Method' (https://cleanmethod.com/near-me/north-carolina/charlotte/) & capturing screenshots...",
-      "created_at": "2026-12-17 10:58:11"
+      "created_at": "2026-12-18 10:18:01"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 42,
-    "current_city": "Adelaide, SA, Australia",
-    "current_category": "Wineries & Fine Dining",
-    "total_cycles_completed": 42,
-    "last_run_at": "2026-12-17 17:52:05",
+    "rotation_index": 43,
+    "current_city": "Bristol, UK",
+    "current_category": "Bicycle & Outdoor Sports Shops",
+    "total_cycles_completed": 43,
+    "last_run_at": "2026-12-18 10:35:23",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
