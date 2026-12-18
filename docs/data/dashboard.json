@@ -2,13 +2,13 @@
   "stats": {
     "date": "2026-12-18",
     "current_dow": 5,
-    "total_leads": 547,
-    "today_leads": 19,
-    "high_priority": 152,
+    "total_leads": 559,
+    "today_leads": 31,
+    "high_priority": 156,
     "hot_leads": 1,
-    "emails_today": 0,
+    "emails_today": 1,
     "daily_email_limit": 60,
-    "whatsapps_today": 4,
+    "whatsapps_today": 6,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 8,
@@ -18,7 +18,7 @@
       "2": 93,
       "3": 87,
       "4": 69,
-      "5": 76,
+      "5": 88,
       "6": 82
     },
     "outreach_dow": {
@@ -27,25 +27,25 @@
       "2": 82,
       "3": 109,
       "4": 102,
-      "5": 112,
+      "5": 127,
       "6": 126
     },
-    "lead_growth": "+10.1%",
-    "outreach_growth": "+9.8%",
+    "lead_growth": "+27.5%",
+    "outreach_growth": "+24.5%",
     "filter_counts": {
-      "all": 547,
-      "high_priority": 152,
+      "all": 559,
+      "high_priority": 156,
       "hot": 1,
-      "email_sent": 242,
-      "wa_sent": 130,
-      "high_score": 269
+      "email_sent": 243,
+      "wa_sent": 132,
+      "high_score": 277
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Orlando, FL, USA",
-      "category": "Vacation Rental Property Managers",
+      "location": "Philadelphia, PA, USA",
+      "category": "Italian Restaurants & Pizzerias",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -895,6 +895,638 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 567,
+      "business_name": "Ralph's Italian Restaurant",
+      "category": "Italian restaurant",
+      "location": "Philadelphia, PA, USA",
+      "phone": "(215) 627-6011",
+      "email": "admin@ralphsrestaurant.com",
+      "website": "http://www.ralphsrestaurant.com/",
+      "place_url": "https://www.google.com/maps/place/Ralph%27s+Italian+Restaurant/data=!4m7!3m6!1s0x89c6c621b39514a5:0xbe4b27b65a37e22d!8m2!3d39.9400616!4d-75.1578533!16s%2Fg%2F1tcw4l34!19sChIJpRSVsyHGxokRLeI3WrYnS74",
+      "address": "760 S 9th St, Philadelphia, PA 19147",
+      "rating": 4.4,
+      "reviews_count": 1957,
+      "reviews_snippet": "There are restaurants that serve great food, and then there are Philadelphia institutions like Ralph’s Italian Restaurant in South Philly. Proudly recognized as America’s oldest Italian restaurant, Ralph’s is the kind of place that reminds",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 535, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Ralph’s Italian Restaurant\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/ralph-s-italian-restaurant-567.html\", \"instagram_url\": \"https://www.instagram.com/ralphsitalrest/\", \"facebook_url\": \"https://www.facebook.com/RalphsItalianRestaurant\", \"contact_form_url\": \"https://ralphsrestaurant.com/contact/\", \"screenshot_url\": \"/screenshots/lead_567_ralph_s_italian_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_567_ralph_s_italian_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_567_ralph_s_italian_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.ralphsrestaurant.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Ralph's Italian Restaurant",
+      "draft_email_body": "Hi Ralph's Italian Restaurant team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Philadelphia, PA, USA, so I checked out ralphsrestaurant.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Ralph's Italian Restaurant:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/ralph-s-italian-restaurant-567.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Ralph's Italian Restaurant team! Saw your 4.4★ reviews in Philadelphia, PA, USA and noticed a quick mobile conversion gap on ralphsrestaurant.com. I put together a free modernized website preview for Ralph's Italian Restaurant — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/ralph-s-italian-restaurant-567.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 23:25:24",
+      "updated_at": "2026-12-18 23:32:04",
+      "screenshot_desktop": "/screenshots/lead_567_ralph_s_italian_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_567_ralph_s_italian_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/ralphsitalrest/",
+      "facebook_url": "https://www.facebook.com/RalphsItalianRestaurant",
+      "contact_form_url": "https://ralphsrestaurant.com/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ralph-s-italian-restaurant-567.html",
+      "draft_dm_msg": "Hey Ralph's Italian Restaurant! Saw your 4.4★ reviews in Philadelphia, PA, USA and whipped up a free modern mobile redesign preview for ralphsrestaurant.com: 👉 https://ebadali007.github.io/lead-hunter/demos/ralph-s-italian-restaurant-567.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 535,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Ralph’s Italian Restaurant"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/ralph-s-italian-restaurant-567.html",
+        "instagram_url": "https://www.instagram.com/ralphsitalrest/",
+        "facebook_url": "https://www.facebook.com/RalphsItalianRestaurant",
+        "contact_form_url": "https://ralphsrestaurant.com/contact/",
+        "screenshot_url": "/screenshots/lead_567_ralph_s_italian_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_567_ralph_s_italian_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_567_ralph_s_italian_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.ralphsrestaurant.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 564,
+      "business_name": "Little Nonna's",
+      "category": "Italian restaurant",
+      "location": "Philadelphia, PA, USA",
+      "phone": "(215) 546-2100",
+      "email": "littlenonnas@yahoo.com",
+      "website": "http://littlenonnas.com/",
+      "place_url": "https://www.google.com/maps/place/Little+Nonna%27s/data=!4m7!3m6!1s0x89c6c625951851bd:0x82d2c07a86bc3ef9!8m2!3d39.9477899!4d-75.1618399!16s%2Fg%2F1pp2ty7c5!19sChIJvVEYlSXGxokR-T68hnrA0oI",
+      "address": "1234 Locust St, Philadelphia, PA 19107",
+      "rating": 4.5,
+      "reviews_count": 1881,
+      "reviews_snippet": "I had a great experience at Little Nonna’s! The garlic bread and arancini were delicious. The bread could have been a little crispier, but overall it was extremely flavorful. The vodka rigatoni with sausage was a pleasant surprise — such a",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 53,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 53, \"load_time_ms\": 177, \"is_https\": false, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Little Nonna's | Welcome\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/little-nonna-s-564.html\", \"instagram_url\": \"https://www.instagram.com/littlenonnas/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_564_little_nonna_s_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_564_little_nonna_s_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_564_little_nonna_s_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://littlenonnas.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Not mobile-friendly (Missing responsive mobile viewport optimization).\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Little Nonna's",
+      "draft_email_body": "Hi Little Nonna's team (quick note for the owner),\n\nLoved seeing your 4.5★ reviews in Philadelphia, PA, USA, so I checked out littlenonnas.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Little Nonna's:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/little-nonna-s-564.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Little Nonna's team! Saw your 4.5★ reviews in Philadelphia, PA, USA and noticed a quick mobile conversion gap on littlenonnas.com. I put together a free modernized website preview for Little Nonna's — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/little-nonna-s-564.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 23:25:24",
+      "updated_at": "2026-12-18 23:30:29",
+      "screenshot_desktop": "/screenshots/lead_564_little_nonna_s_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_564_little_nonna_s_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/littlenonnas/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/little-nonna-s-564.html",
+      "draft_dm_msg": "Hey Little Nonna's! Saw your 4.5★ reviews in Philadelphia, PA, USA and whipped up a free modern mobile redesign preview for littlenonnas.com: 👉 https://ebadali007.github.io/lead-hunter/demos/little-nonna-s-564.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 53,
+          "load_time_ms": 177,
+          "is_https": false,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Little Nonna's | Welcome"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/little-nonna-s-564.html",
+        "instagram_url": "https://www.instagram.com/littlenonnas/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_564_little_nonna_s_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_564_little_nonna_s_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_564_little_nonna_s_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://littlenonnas.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), Not mobile-friendly (Missing responsive mobile viewport optimization).",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 563,
+      "business_name": "Vetri Cucina",
+      "category": "Italian restaurant",
+      "location": "Philadelphia, PA, USA",
+      "phone": "(215) 732-3478",
+      "email": "events@vetricucina.com",
+      "website": "http://www.vetricucina.com/",
+      "place_url": "https://www.google.com/maps/place/Vetri+Cucina/data=!4m7!3m6!1s0x89c6c6245537c063:0x154914d2b6691440!8m2!3d39.9467259!4d-75.1631772!16s%2Fm%2F0zbkxr9!19sChIJY8A3VSTGxokRQBRpttIUSRU",
+      "address": "1312 Spruce St, Philadelphia, PA 19107",
+      "rating": 4.8,
+      "reviews_count": 881,
+      "reviews_snippet": "Vetri Cucina provided an immaculate culinary experience. I went here for my birthday with friends and was blown away. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 552, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Vetri Cucina: Home\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/vetri-cucina-563.html\", \"instagram_url\": \"https://www.instagram.com/vetricucinaphl/\", \"facebook_url\": \"https://www.facebook.com/vetricucinaphl\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_563_vetri_cucina_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_563_vetri_cucina_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_563_vetri_cucina_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.vetricucina.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Vetri Cucina",
+      "draft_email_body": "Hi Vetri Cucina team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Philadelphia, PA, USA, so I checked out vetricucina.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Vetri Cucina:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/vetri-cucina-563.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Vetri Cucina team! Saw your 4.8★ reviews in Philadelphia, PA, USA and noticed a quick mobile conversion gap on vetricucina.com. I put together a free modernized website preview for Vetri Cucina — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/vetri-cucina-563.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 23:25:24",
+      "updated_at": "2026-12-18 23:29:48",
+      "screenshot_desktop": "/screenshots/lead_563_vetri_cucina_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_563_vetri_cucina_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/vetricucinaphl/",
+      "facebook_url": "https://www.facebook.com/vetricucinaphl",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/vetri-cucina-563.html",
+      "draft_dm_msg": "Hey Vetri Cucina! Saw your 4.8★ reviews in Philadelphia, PA, USA and whipped up a free modern mobile redesign preview for vetricucina.com: 👉 https://ebadali007.github.io/lead-hunter/demos/vetri-cucina-563.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 552,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Vetri Cucina: Home"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/vetri-cucina-563.html",
+        "instagram_url": "https://www.instagram.com/vetricucinaphl/",
+        "facebook_url": "https://www.facebook.com/vetricucinaphl",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_563_vetri_cucina_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_563_vetri_cucina_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_563_vetri_cucina_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.vetricucina.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 561,
+      "business_name": "Puglia Pizza",
+      "category": "Pizza restaurant",
+      "location": "Philadelphia, PA, USA",
+      "phone": "(215) 449-0100",
+      "email": "info@pugliapizza.com",
+      "website": "http://pugliapizza.com/",
+      "place_url": "https://www.google.com/maps/place/Puglia+Pizza/data=!4m7!3m6!1s0x89c6c75fa488659f:0x30a53e6d70ab24c6!8m2!3d39.942825!4d-75.1572287!16s%2Fg%2F11x98h253k!19sChIJn2WIpF_HxokRxiSrcG0-pTA",
+      "address": "901 South St, Philadelphia, PA 19147",
+      "rating": 4.8,
+      "reviews_count": 558,
+      "reviews_snippet": "I stumbled upon this gem after skipping another place. So glad I did! After taking a look at the menu and reviews, and since my family is from Puglia I had to give them a try! Got a cheesesteak on a beautiful seed bread. I ordered mine to …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 369, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Puglia Pizza - Philadelphia, PA\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/puglia-pizza-561.html\", \"instagram_url\": \"https://www.instagram.com/pugliapizzaphilly/\", \"facebook_url\": \"https://www.facebook.com/657355050784479\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_561_puglia_pizza_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_561_puglia_pizza_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_561_puglia_pizza_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://pugliapizza.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Puglia Pizza",
+      "draft_email_body": "Hi Puglia Pizza team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Philadelphia, PA, USA, so I checked out pugliapizza.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Puglia Pizza:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/puglia-pizza-561.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Puglia Pizza team! Saw your 4.8★ reviews in Philadelphia, PA, USA and noticed a quick mobile conversion gap on pugliapizza.com. I put together a free modernized website preview for Puglia Pizza — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/puglia-pizza-561.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 23:25:24",
+      "updated_at": "2026-12-18 23:28:33",
+      "screenshot_desktop": "/screenshots/lead_561_puglia_pizza_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_561_puglia_pizza_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/pugliapizzaphilly/",
+      "facebook_url": "https://www.facebook.com/657355050784479",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/puglia-pizza-561.html",
+      "draft_dm_msg": "Hey Puglia Pizza! Saw your 4.8★ reviews in Philadelphia, PA, USA and whipped up a free modern mobile redesign preview for pugliapizza.com: 👉 https://ebadali007.github.io/lead-hunter/demos/puglia-pizza-561.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 369,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Puglia Pizza - Philadelphia, PA"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/puglia-pizza-561.html",
+        "instagram_url": "https://www.instagram.com/pugliapizzaphilly/",
+        "facebook_url": "https://www.facebook.com/657355050784479",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_561_puglia_pizza_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_561_puglia_pizza_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_561_puglia_pizza_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://pugliapizza.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 560,
+      "business_name": "Pietro's Italian",
+      "category": "Italian restaurant",
+      "location": "Philadelphia, PA, USA",
+      "phone": "(215) 735-8090",
+      "email": "",
+      "website": "http://www.pietrospizza.com/",
+      "place_url": "https://www.google.com/maps/place/Pietro%27s+Italian/data=!4m7!3m6!1s0x89c6c63a77fc9545:0x946981636f3c3f8d!8m2!3d39.9499308!4d-75.169941!16s%2Fg%2F1tfzn8_l!19sChIJRZX8dzrGxokRjT88b2OBaZQ",
+      "address": "1714 Walnut St, Philadelphia, PA 19103",
+      "rating": 4.4,
+      "reviews_count": 1833,
+      "reviews_snippet": "If I had to give up a perfectly good Sunday at home for a Monday morning business meeting in Philadelphia, at least Pietro’s made the sacrifice a little more worthwhile! …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 359, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Pietro's Pizzeria | Birreria - A Family Tradition of Great Pizza\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/pietro-s-italian-560.html\", \"instagram_url\": \"https://www.instagram.com/pietrositalian/\", \"facebook_url\": \"https://www.facebook.com/pietroscoaloven\", \"contact_form_url\": \"http://www.pietrospizza.com/contact.asp\", \"screenshot_url\": \"/screenshots/lead_560_pietro_s_italian_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_560_pietro_s_italian_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_560_pietro_s_italian_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.pietrospizza.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Pietro's Italian",
+      "draft_email_body": "Hi Pietro's Italian team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Philadelphia, PA, USA, so I checked out pietrospizza.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Pietro's Italian:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/pietro-s-italian-560.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Pietro's Italian team! Saw your 4.4★ reviews in Philadelphia, PA, USA and noticed a quick mobile conversion gap on pietrospizza.com. I put together a free modernized website preview for Pietro's Italian — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/pietro-s-italian-560.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 23:25:24",
+      "updated_at": "2026-12-18 23:27:52",
+      "screenshot_desktop": "/screenshots/lead_560_pietro_s_italian_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_560_pietro_s_italian_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/pietrositalian/",
+      "facebook_url": "https://www.facebook.com/pietroscoaloven",
+      "contact_form_url": "http://www.pietrospizza.com/contact.asp",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pietro-s-italian-560.html",
+      "draft_dm_msg": "Hey Pietro's Italian! Saw your 4.4★ reviews in Philadelphia, PA, USA and whipped up a free modern mobile redesign preview for pietrospizza.com: 👉 https://ebadali007.github.io/lead-hunter/demos/pietro-s-italian-560.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 359,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Pietro's Pizzeria | Birreria - A Family Tradition of Great Pizza"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pietro-s-italian-560.html",
+        "instagram_url": "https://www.instagram.com/pietrositalian/",
+        "facebook_url": "https://www.facebook.com/pietroscoaloven",
+        "contact_form_url": "http://www.pietrospizza.com/contact.asp",
+        "screenshot_url": "/screenshots/lead_560_pietro_s_italian_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_560_pietro_s_italian_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_560_pietro_s_italian_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.pietrospizza.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 559,
+      "business_name": "The Victor Café",
+      "category": "Italian restaurant",
+      "location": "Philadelphia, PA, USA",
+      "phone": "(215) 468-3040",
+      "email": "victorcafe@victorcafe.com",
+      "website": "http://victorcafe.com/",
+      "place_url": "https://www.google.com/maps/place/The+Victor+Caf%C3%A9/data=!4m7!3m6!1s0x89c6c61a828634b1:0xe2082c4e3da06723!8m2!3d39.93163!4d-75.1663147!16s%2Fg%2F1tr7kbqs!19sChIJsTSGghrGxokRI2egPU4sCOI",
+      "address": "1303 Dickinson St, Philadelphia, PA 19147",
+      "rating": 4.8,
+      "reviews_count": 1990,
+      "reviews_snippet": "Came here for my birthday because it was an icon in movie locations for the Rocky Franchise. The food is absolutely fantastic and the service was even better. I'm not one to do much fine dining but this was an excellent expirence. The …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 430, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"The Victor Café\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-victor-caf-559.html\", \"instagram_url\": \"https://www.instagram.com/victorcafe/\", \"facebook_url\": \"https://www.facebook.com/thevictorcafe\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_559_the_victor_caf_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_559_the_victor_caf_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_559_the_victor_caf_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://victorcafe.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for The Victor Café",
+      "draft_email_body": "Hi The Victor Café team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Philadelphia, PA, USA, so I checked out victorcafe.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for The Victor Café:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/the-victor-caf-559.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi The Victor Café team! Saw your 4.8★ reviews in Philadelphia, PA, USA and noticed a quick mobile conversion gap on victorcafe.com. I put together a free modernized website preview for The Victor Café — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-victor-caf-559.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 23:25:24",
+      "updated_at": "2026-12-18 23:27:17",
+      "screenshot_desktop": "/screenshots/lead_559_the_victor_caf_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_559_the_victor_caf_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/victorcafe/",
+      "facebook_url": "https://www.facebook.com/thevictorcafe",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-victor-caf-559.html",
+      "draft_dm_msg": "Hey The Victor Café! Saw your 4.8★ reviews in Philadelphia, PA, USA and whipped up a free modern mobile redesign preview for victorcafe.com: 👉 https://ebadali007.github.io/lead-hunter/demos/the-victor-caf-559.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 430,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "The Victor Café"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-victor-caf-559.html",
+        "instagram_url": "https://www.instagram.com/victorcafe/",
+        "facebook_url": "https://www.facebook.com/thevictorcafe",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_559_the_victor_caf_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_559_the_victor_caf_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_559_the_victor_caf_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://victorcafe.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 558,
+      "business_name": "Olea",
+      "category": "Restaurant",
+      "location": "Philadelphia, PA, USA",
+      "phone": "(267) 519-8315",
+      "email": "luis.oleaphilly@gmail.com",
+      "website": "http://oleaphilly.com/",
+      "place_url": "https://www.google.com/maps/place/Olea/data=!4m7!3m6!1s0x89c6c9e75fba994b:0x5bce4b81c04c492e!8m2!3d39.9519494!4d-75.1443869!16s%2Fg%2F11rqbhqct6!19sChIJS5m6X-fJxokRLklMwIFLzls",
+      "address": "232 Arch St, Philadelphia, PA 19106",
+      "rating": 4.8,
+      "reviews_count": 419,
+      "reviews_snippet": "I had such a wonderful experience at Olea last night! I'd just finished an improv comedy show in Old City and was a little hungry, so I wandered around the corner and happened upon this restaurant. I'm so glad I did! …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 217, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Olea\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/olea-558.html\", \"instagram_url\": \"https://www.instagram.com/oleaphilly/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_558_olea_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_558_olea_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_558_olea_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://oleaphilly.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Olea",
+      "draft_email_body": "Hi Olea team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Philadelphia, PA, USA, so I checked out oleaphilly.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Olea:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/olea-558.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Olea team! Saw your 4.8★ reviews in Philadelphia, PA, USA and noticed a quick mobile conversion gap on oleaphilly.com. I put together a free modernized website preview for Olea — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/olea-558.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 23:25:24",
+      "updated_at": "2026-12-18 23:26:42",
+      "screenshot_desktop": "/screenshots/lead_558_olea_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_558_olea_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/oleaphilly/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/olea-558.html",
+      "draft_dm_msg": "Hey Olea! Saw your 4.8★ reviews in Philadelphia, PA, USA and whipped up a free modern mobile redesign preview for oleaphilly.com: 👉 https://ebadali007.github.io/lead-hunter/demos/olea-558.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 217,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Olea"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/olea-558.html",
+        "instagram_url": "https://www.instagram.com/oleaphilly/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_558_olea_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_558_olea_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_558_olea_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://oleaphilly.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 556,
+      "business_name": "Osteria Ama Philly",
+      "category": "Italian restaurant",
+      "location": "Philadelphia, PA, USA",
+      "phone": "(484) 355-4133",
+      "email": "info@osteriaamaphilly.com",
+      "website": "http://osteriaama-philly.com/",
+      "place_url": "https://www.google.com/maps/place/Osteria+Ama+Philly/data=!4m7!3m6!1s0x89c6c78a51b22be9:0x232216ad306980fb!8m2!3d39.9520555!4d-75.1721628!16s%2Fg%2F11v5sfqc3c!19sChIJ6SuyUYrHxokR-4BpMK0WIiM",
+      "address": "1905 Chestnut St, Philadelphia, PA 19103",
+      "rating": 4.8,
+      "reviews_count": 3579,
+      "reviews_snippet": "My friend and I went on a Saturday night and we LOVED IT. The Crab Balls for an appetizer are a must - crunchy and packed with crab. The Chicken Parm in the Rose sauce is also a true stand out - I have never had a more flavorful vodka …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 350, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Authentic Italian Restaurant in Philly | Osteria Ama\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/osteria-ama-philly-556.html\", \"instagram_url\": \"https://www.instagram.com/osteriaamaphilly/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_556_osteria_ama_philly_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_556_osteria_ama_philly_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_556_osteria_ama_philly_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://osteriaama-philly.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Osteria Ama Philly",
+      "draft_email_body": "Hi Osteria Ama Philly team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Philadelphia, PA, USA, so I checked out osteriaama-philly.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Osteria Ama Philly:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/osteria-ama-philly-556.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Osteria Ama Philly team! Saw your 4.8★ reviews in Philadelphia, PA, USA and noticed a quick mobile conversion gap on osteriaama-philly.com. I put together a free modernized website preview for Osteria Ama Philly — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/osteria-ama-philly-556.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 23:25:24",
+      "updated_at": "2026-12-18 23:25:32",
+      "screenshot_desktop": "/screenshots/lead_556_osteria_ama_philly_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_556_osteria_ama_philly_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/osteriaamaphilly/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/osteria-ama-philly-556.html",
+      "draft_dm_msg": "Hey Osteria Ama Philly! Saw your 4.8★ reviews in Philadelphia, PA, USA and whipped up a free modern mobile redesign preview for osteriaama-philly.com: 👉 https://ebadali007.github.io/lead-hunter/demos/osteria-ama-philly-556.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 350,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Authentic Italian Restaurant in Philly | Osteria Ama"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/osteria-ama-philly-556.html",
+        "instagram_url": "https://www.instagram.com/osteriaamaphilly/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_556_osteria_ama_philly_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_556_osteria_ama_philly_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_556_osteria_ama_philly_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://osteriaama-philly.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -18266,6 +18898,312 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 566,
+      "business_name": "Osteria",
+      "category": "Italian restaurant",
+      "location": "Philadelphia, PA, USA",
+      "phone": "(215) 763-0920",
+      "email": "osteriacontact@amicihospitality.com",
+      "website": "https://www.osteriaphilly.com/",
+      "place_url": "https://www.google.com/maps/place/Osteria/data=!4m7!3m6!1s0x89c6c7d149dd4b65:0xbd1e811f1a81b243!8m2!3d39.9650099!4d-75.161102!16s%2Fm%2F0zcwbl2!19sChIJZUvdSdHHxokRQ7KBGh-BHr0",
+      "address": "640 N Broad St, Philadelphia, PA 19130",
+      "rating": 4.5,
+      "reviews_count": 1553,
+      "reviews_snippet": "We went as a party of 4 on a Wednesday night. Despite getting into the city later than anticipated, they honored their 15 min grace period and we were able to be seated as there were still a few empty tables remaining. We started with …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 108, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Osteria\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/osteria-566.html\", \"instagram_url\": \"https://www.instagram.com/osteriaphilly/\", \"facebook_url\": \"https://www.facebook.com/OsteriaPhiladelphia\", \"contact_form_url\": \"https://www.osteriaphilly.com/events-inquiry\", \"screenshot_url\": \"/screenshots/lead_566_osteria_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_566_osteria_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_566_osteria_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.osteriaphilly.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Osteria",
+      "draft_email_body": "Hi Osteria team (quick note for the owner),\n\nLoved seeing your 4.5★ reviews in Philadelphia, PA, USA, so I checked out osteriaphilly.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Osteria:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/osteria-566.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Osteria team! Saw your 4.5★ reviews in Philadelphia, PA, USA and noticed a quick mobile conversion gap on osteriaphilly.com. I put together a free modernized website preview for Osteria — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/osteria-566.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 23:25:24",
+      "updated_at": "2026-12-18 23:31:27",
+      "screenshot_desktop": "/screenshots/lead_566_osteria_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_566_osteria_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/osteriaphilly/",
+      "facebook_url": "https://www.facebook.com/OsteriaPhiladelphia",
+      "contact_form_url": "https://www.osteriaphilly.com/events-inquiry",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/osteria-566.html",
+      "draft_dm_msg": "Hey Osteria! Saw your 4.5★ reviews in Philadelphia, PA, USA and whipped up a free modern mobile redesign preview for osteriaphilly.com: 👉 https://ebadali007.github.io/lead-hunter/demos/osteria-566.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 108,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Osteria"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/osteria-566.html",
+        "instagram_url": "https://www.instagram.com/osteriaphilly/",
+        "facebook_url": "https://www.facebook.com/OsteriaPhiladelphia",
+        "contact_form_url": "https://www.osteriaphilly.com/events-inquiry",
+        "screenshot_url": "/screenshots/lead_566_osteria_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_566_osteria_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_566_osteria_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.osteriaphilly.com/) is live, but our technical audit found 2 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads, Weak Local SEO setup (Missing meta description or search-optimized heading tags).",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 565,
+      "business_name": "Emilia",
+      "category": "Italian restaurant",
+      "location": "Philadelphia, PA, USA",
+      "phone": "(267) 541-2360",
+      "email": "",
+      "website": "https://www.emiliaphilly.com/",
+      "place_url": "https://www.google.com/maps/place/Emilia/data=!4m7!3m6!1s0x89c6c9006fcfdaf7:0x449e6a01ab100016!8m2!3d39.9818077!4d-75.1275955!16s%2Fg%2F11ysvs9l9t!19sChIJ99rPbwDJxokRFgAQqwFqnkQ",
+      "address": "2406 Frankford Ave, Philadelphia, PA 19125",
+      "rating": 4.5,
+      "reviews_count": 175,
+      "reviews_snippet": "Emilia was a verry great place with a homey vibe snd realy good service the pasta was amazing, and for me the pesyo pasta was tje best. also, the drinks are amazing. One of the really nice waiters explained the whole menu to us and  it was",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 83, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"EMILIA\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/emilia-565.html\", \"instagram_url\": \"https://www.instagram.com/emiliaphilly/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_565_emilia_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_565_emilia_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_565_emilia_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.emiliaphilly.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Emilia",
+      "draft_email_body": "Hi Emilia team (quick note for the owner),\n\nLoved seeing your 4.5★ reviews in Philadelphia, PA, USA, so I checked out emiliaphilly.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Emilia:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/emilia-565.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Emilia team! Saw your 4.5★ reviews in Philadelphia, PA, USA and noticed a quick mobile conversion gap on emiliaphilly.com. I put together a free modernized website preview for Emilia — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/emilia-565.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 23:25:24",
+      "updated_at": "2026-12-18 23:30:59",
+      "screenshot_desktop": "/screenshots/lead_565_emilia_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_565_emilia_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/emiliaphilly/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/emilia-565.html",
+      "draft_dm_msg": "Hey Emilia! Saw your 4.5★ reviews in Philadelphia, PA, USA and whipped up a free modern mobile redesign preview for emiliaphilly.com: 👉 https://ebadali007.github.io/lead-hunter/demos/emilia-565.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 83,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "EMILIA"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/emilia-565.html",
+        "instagram_url": "https://www.instagram.com/emiliaphilly/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_565_emilia_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_565_emilia_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_565_emilia_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.emiliaphilly.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 562,
+      "business_name": "Pizzeria Stella",
+      "category": "Restaurant",
+      "location": "Philadelphia, PA, USA",
+      "phone": "(215) 320-8000",
+      "email": "pizzeriastella.events@starr-restaurants.com",
+      "website": "https://pizzeriastella.net/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+      "place_url": "https://www.google.com/maps/place/Pizzeria+Stella/data=!4m7!3m6!1s0x89c6c89a2d22343b:0xf0954c352992d6e7!8m2!3d39.9424247!4d-75.1456824!16s%2Fg%2F1v5k3_02!19sChIJOzQiLZrIxokR59aSKTVMlfA",
+      "address": "420 S 2nd St, Philadelphia, PA 19147",
+      "rating": 4.6,
+      "reviews_count": 1661,
+      "reviews_snippet": "I visited during the 2026 Philly marathon weekend and this was my pre-marathon dinner. My first impression was that it was really warm, welcoming, and bustling with service and activity. I love their open kitchen layout: it gave a homey and",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 230, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Pizzeria Stella - Authentic Neapolitan Pizzeria\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/pizzeria-stella-562.html\", \"instagram_url\": \"https://www.instagram.com/pizzeria_stella/\", \"facebook_url\": \"https://www.facebook.com/pizzeriastella\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_562_pizzeria_stella_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_562_pizzeria_stella_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_562_pizzeria_stella_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://pizzeriastella.net/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Pizzeria Stella",
+      "draft_email_body": "Hi Pizzeria Stella team (quick note for the owner),\n\nLoved seeing your 4.6★ reviews in Philadelphia, PA, USA, so I checked out pizzeriastella.net on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Pizzeria Stella:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/pizzeria-stella-562.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Pizzeria Stella team! Saw your 4.6★ reviews in Philadelphia, PA, USA and noticed a quick mobile conversion gap on pizzeriastella.net. I put together a free modernized website preview for Pizzeria Stella — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/pizzeria-stella-562.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 23:25:24",
+      "updated_at": "2026-12-18 23:29:15",
+      "screenshot_desktop": "/screenshots/lead_562_pizzeria_stella_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_562_pizzeria_stella_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/pizzeria_stella/",
+      "facebook_url": "https://www.facebook.com/pizzeriastella",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pizzeria-stella-562.html",
+      "draft_dm_msg": "Hey Pizzeria Stella! Saw your 4.6★ reviews in Philadelphia, PA, USA and whipped up a free modern mobile redesign preview for pizzeriastella.net: 👉 https://ebadali007.github.io/lead-hunter/demos/pizzeria-stella-562.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 230,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Pizzeria Stella - Authentic Neapolitan Pizzeria"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pizzeria-stella-562.html",
+        "instagram_url": "https://www.instagram.com/pizzeria_stella/",
+        "facebook_url": "https://www.facebook.com/pizzeriastella",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_562_pizzeria_stella_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_562_pizzeria_stella_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_562_pizzeria_stella_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://pizzeriastella.net/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 557,
+      "business_name": "Alice",
+      "category": "American restaurant",
+      "location": "Philadelphia, PA, USA",
+      "phone": "(215) 798-6766",
+      "email": "info@alicephiladelphia.com",
+      "website": "https://www.alicephiladelphia.com/",
+      "place_url": "https://www.google.com/maps/place/Alice/data=!4m7!3m6!1s0x89c6c7126f2e0837:0x982b2bfc618c1012!8m2!3d39.9391523!4d-75.1579221!16s%2Fg%2F11v12v8xlh!19sChIJNwgubxLHxokREhCMYfwrK5g",
+      "address": "901 Christian St, Philadelphia, PA 19147",
+      "rating": 4.7,
+      "reviews_count": 248,
+      "reviews_snippet": "Superb dishes serviced here! Provisioning is well sourced with fresh and flavorful ingredients cooked perfectly. The char adds a whole dimension of added flavor. The ribeye is tender and marbled, and the accompanying home made sauces are …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 150, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"ALICE | Seasonal American Restaurant In Philadelphia\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/alice-557.html\", \"instagram_url\": \"https://www.instagram.com/ALICE.PHILADELPHIA/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_557_alice_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_557_alice_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_557_alice_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.alicephiladelphia.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Alice",
+      "draft_email_body": "Hi Alice team (quick note for the owner),\n\nLoved seeing your 4.7★ reviews in Philadelphia, PA, USA, so I checked out alicephiladelphia.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Alice:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/alice-557.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Alice team! Saw your 4.7★ reviews in Philadelphia, PA, USA and noticed a quick mobile conversion gap on alicephiladelphia.com. I put together a free modernized website preview for Alice — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/alice-557.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 23:25:24",
+      "updated_at": "2026-12-18 23:26:07",
+      "screenshot_desktop": "/screenshots/lead_557_alice_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_557_alice_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/ALICE.PHILADELPHIA/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/alice-557.html",
+      "draft_dm_msg": "Hey Alice! Saw your 4.7★ reviews in Philadelphia, PA, USA and whipped up a free modern mobile redesign preview for alicephiladelphia.com: 👉 https://ebadali007.github.io/lead-hunter/demos/alice-557.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 150,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "ALICE | Seasonal American Restaurant In Philadelphia"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/alice-557.html",
+        "instagram_url": "https://www.instagram.com/ALICE.PHILADELPHIA/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_557_alice_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_557_alice_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_557_alice_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.alicephiladelphia.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -39598,714 +40536,714 @@
   ],
   "logs": [
     {
-      "id": 4695,
+      "id": 4799,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Vacation Rental Property Managers' in 'Orlando, FL, USA'. Dispatched 2 outreach messages. Daily emails: 2/60.",
-      "created_at": "2026-12-18 17:28:16"
+      "message": "🏁 AutoPilot Cycle completed for 'Italian Restaurants & Pizzerias' in 'Philadelphia, PA, USA'. Dispatched 3 outreach messages. Daily emails: 3/60.",
+      "created_at": "2026-12-18 23:32:04"
     },
     {
-      "id": 4694,
+      "id": 4798,
       "level": "WARN",
       "module": "EMAIL",
       "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-18 17:28:16"
+      "created_at": "2026-12-18 23:32:04"
     },
     {
-      "id": 4693,
+      "id": 4797,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for customerservice@dtbvr.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 17:28:15"
+      "message": "Gmail SMTP error for admin@ralphsrestaurant.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 23:32:04"
     },
     {
-      "id": 4692,
+      "id": 4796,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'DTB Vacation Rentals' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/dtb-vacation-rentals-555.html",
-      "created_at": "2026-12-18 17:28:15"
+      "message": "Audit + Live Demo complete for 'Ralph's Italian Restaurant' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/ralph-s-italian-restaurant-567.html",
+      "created_at": "2026-12-18 23:32:04"
     },
     {
-      "id": 4691,
+      "id": 4795,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'DTB Vacation Rentals' -> Desktop: screenshots/lead_555_dtb_vacation_rentals_desktop.png | Mobile: screenshots/lead_555_dtb_vacation_rentals_mobile.png",
-      "created_at": "2026-12-18 17:28:14"
+      "message": "Live Website Screenshots captured for 'Ralph's Italian Restaurant' -> Desktop: screenshots/lead_567_ralph_s_italian_restaurant_desktop.png | Mobile: screenshots/lead_567_ralph_s_italian_restaurant_mobile.png",
+      "created_at": "2026-12-18 23:32:00"
     },
     {
-      "id": 4690,
+      "id": 4794,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'DTB Vacation Rentals' (http://dtbvacationrentals.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 17:28:07"
+      "message": "Auditing 'Ralph's Italian Restaurant' (http://www.ralphsrestaurant.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 23:31:54"
     },
     {
-      "id": 4689,
+      "id": 4793,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for osteriacontact@amicihospitality.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 23:31:28"
+    },
+    {
+      "id": 4792,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Osteria' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/osteria-566.html",
+      "created_at": "2026-12-18 23:31:27"
+    },
+    {
+      "id": 4791,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Osteria' -> Desktop: screenshots/lead_566_osteria_desktop.png | Mobile: screenshots/lead_566_osteria_mobile.png",
+      "created_at": "2026-12-18 23:31:27"
+    },
+    {
+      "id": 4790,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Osteria' (https://www.osteriaphilly.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 23:31:20"
+    },
+    {
+      "id": 4789,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/7] Contacted 'Orlando Vacation Homes 360 - OVH360' via WhatsApp/Phone at (407) 966-4144",
-      "created_at": "2026-12-18 17:27:43"
+      "message": "📱 [OUTREACH 3/12] Contacted 'Emilia' via WhatsApp/Phone at (267) 541-2360",
+      "created_at": "2026-12-18 23:30:59"
     },
     {
-      "id": 4688,
+      "id": 4788,
       "level": "INFO",
       "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (407) 966-4144 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-18 17:27:43"
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (267) 541-2360 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-18 23:30:59"
     },
     {
-      "id": 4687,
+      "id": 4787,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Orlando Vacation Homes 360 - OVH360' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/orlando-vacation-homes-360-ovh360-554.html",
-      "created_at": "2026-12-18 17:27:43"
+      "message": "Audit + Live Demo complete for 'Emilia' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/emilia-565.html",
+      "created_at": "2026-12-18 23:30:59"
     },
     {
-      "id": 4686,
+      "id": 4786,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Orlando Vacation Homes 360 - OVH360' -> Desktop: screenshots/lead_554_orlando_vacation_homes_360_ovh360_desktop.png | Mobile: screenshots/lead_554_orlando_vacation_homes_360_ovh360_mobile.png",
-      "created_at": "2026-12-18 17:27:36"
+      "message": "Live Website Screenshots captured for 'Emilia' -> Desktop: screenshots/lead_565_emilia_desktop.png | Mobile: screenshots/lead_565_emilia_mobile.png",
+      "created_at": "2026-12-18 23:30:59"
     },
     {
-      "id": 4685,
+      "id": 4785,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Orlando Vacation Homes 360 - OVH360' (https://vistacayorlando.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 17:27:22"
+      "message": "Auditing 'Emilia' (https://www.emiliaphilly.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 23:30:52"
     },
     {
-      "id": 4684,
+      "id": 4784,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for hello@orlandohost.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 17:26:55"
+      "message": "Gmail SMTP error for littlenonnas@yahoo.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 23:30:30"
     },
     {
-      "id": 4683,
+      "id": 4783,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Grand Welcome of Greater Orlando Vacation Rental Management' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/grand-welcome-of-greater-orlando-vacation-ren-553.html",
-      "created_at": "2026-12-18 17:26:54"
+      "message": "Audit + Live Demo complete for 'Little Nonna's' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/little-nonna-s-564.html",
+      "created_at": "2026-12-18 23:30:29"
     },
     {
-      "id": 4682,
+      "id": 4782,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Grand Welcome of Greater Orlando Vacation Rental Management' -> Desktop: screenshots/lead_553_grand_welcome_of_greater_orlando_vacation_rental_management_desktop.png | Mobile: screenshots/lead_553_grand_welcome_of_greater_orlando_vacation_rental_management_mobile.png",
-      "created_at": "2026-12-18 17:26:54"
+      "message": "Live Website Screenshots captured for 'Little Nonna's' -> Desktop: screenshots/lead_564_little_nonna_s_desktop.png | Mobile: screenshots/lead_564_little_nonna_s_mobile.png",
+      "created_at": "2026-12-18 23:30:29"
     },
     {
-      "id": 4681,
+      "id": 4781,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Grand Welcome of Greater Orlando Vacation Rental Management' (https://www.orlandohost.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 17:26:48"
+      "message": "Auditing 'Little Nonna's' (http://littlenonnas.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 23:30:23"
     },
     {
-      "id": 4680,
+      "id": 4780,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for events@vetricucina.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 23:29:48"
+    },
+    {
+      "id": 4779,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Vetri Cucina' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/vetri-cucina-563.html",
+      "created_at": "2026-12-18 23:29:48"
+    },
+    {
+      "id": 4778,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Vetri Cucina' -> Desktop: screenshots/lead_563_vetri_cucina_desktop.png | Mobile: screenshots/lead_563_vetri_cucina_mobile.png",
+      "created_at": "2026-12-18 23:29:46"
+    },
+    {
+      "id": 4777,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Vetri Cucina' (http://www.vetricucina.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 23:29:39"
+    },
+    {
+      "id": 4776,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for pizzeriastella.events@starr-restaurants.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 23:29:15"
+    },
+    {
+      "id": 4775,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Pizzeria Stella' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/pizzeria-stella-562.html",
+      "created_at": "2026-12-18 23:29:15"
+    },
+    {
+      "id": 4774,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Pizzeria Stella' -> Desktop: screenshots/lead_562_pizzeria_stella_desktop.png | Mobile: screenshots/lead_562_pizzeria_stella_mobile.png",
+      "created_at": "2026-12-18 23:29:14"
+    },
+    {
+      "id": 4773,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Pizzeria Stella' (https://pizzeriastella.net/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs) & capturing screenshots...",
+      "created_at": "2026-12-18 23:29:08"
+    },
+    {
+      "id": 4772,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@pugliapizza.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 23:28:34"
+    },
+    {
+      "id": 4771,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Puglia Pizza' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/puglia-pizza-561.html",
+      "created_at": "2026-12-18 23:28:33"
+    },
+    {
+      "id": 4770,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Puglia Pizza' -> Desktop: screenshots/lead_561_puglia_pizza_desktop.png | Mobile: screenshots/lead_561_puglia_pizza_mobile.png",
+      "created_at": "2026-12-18 23:28:32"
+    },
+    {
+      "id": 4769,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Puglia Pizza' (http://pugliapizza.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 23:28:26"
+    },
+    {
+      "id": 4768,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 1/7] Contacted 'Vista Cay Resort Orlando Rentals & Reservations by OVH360' via WhatsApp/Phone at (407) 906-2580",
-      "created_at": "2026-12-18 17:26:28"
+      "message": "📱 [OUTREACH 2/12] Contacted 'Pietro's Italian' via WhatsApp/Phone at (215) 735-8090",
+      "created_at": "2026-12-18 23:27:52"
     },
     {
-      "id": 4679,
+      "id": 4767,
       "level": "INFO",
       "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (407) 906-2580 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-18 17:26:28"
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (215) 735-8090 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-18 23:27:52"
     },
     {
-      "id": 4678,
+      "id": 4766,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Vista Cay Resort Orlando Rentals & Reservations by OVH360' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/vista-cay-resort-orlando-rentals-reservations-552.html",
-      "created_at": "2026-12-18 17:26:28"
+      "message": "Audit + Live Demo complete for 'Pietro's Italian' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/pietro-s-italian-560.html",
+      "created_at": "2026-12-18 23:27:52"
     },
     {
-      "id": 4677,
+      "id": 4765,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Vista Cay Resort Orlando Rentals & Reservations by OVH360' -> Desktop: screenshots/lead_552_vista_cay_resort_orlando_rentals_reservations_by_ovh360_desktop.png | Mobile: screenshots/lead_552_vista_cay_resort_orlando_rentals_reservations_by_ovh360_mobile.png",
-      "created_at": "2026-12-18 17:26:20"
+      "message": "Live Website Screenshots captured for 'Pietro's Italian' -> Desktop: screenshots/lead_560_pietro_s_italian_desktop.png | Mobile: screenshots/lead_560_pietro_s_italian_mobile.png",
+      "created_at": "2026-12-18 23:27:51"
     },
     {
-      "id": 4676,
+      "id": 4764,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Vista Cay Resort Orlando Rentals & Reservations by OVH360' (https://vistacayorlando.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 17:25:55"
+      "message": "Auditing 'Pietro's Italian' (http://www.pietrospizza.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 23:27:45"
     },
     {
-      "id": 4675,
+      "id": 4763,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for guest@orlandoshortterm.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 17:25:34"
+      "message": "Gmail SMTP error for victorcafe@victorcafe.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 23:27:17"
     },
     {
-      "id": 4674,
+      "id": 4762,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Orlando Short Term Rentals' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-551.html",
-      "created_at": "2026-12-18 17:25:34"
+      "message": "Audit + Live Demo complete for 'The Victor Café' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-victor-caf-559.html",
+      "created_at": "2026-12-18 23:27:17"
     },
     {
-      "id": 4673,
+      "id": 4761,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Orlando Short Term Rentals' -> Desktop: screenshots/lead_551_orlando_short_term_rentals_desktop.png | Mobile: screenshots/lead_551_orlando_short_term_rentals_mobile.png",
-      "created_at": "2026-12-18 17:25:32"
+      "message": "Live Website Screenshots captured for 'The Victor Café' -> Desktop: screenshots/lead_559_the_victor_caf_desktop.png | Mobile: screenshots/lead_559_the_victor_caf_mobile.png",
+      "created_at": "2026-12-18 23:27:15"
     },
     {
-      "id": 4672,
+      "id": 4760,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Orlando Short Term Rentals' (http://orlandoshortterm.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 17:25:27"
+      "message": "Auditing 'The Victor Café' (http://victorcafe.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 23:27:09"
     },
     {
-      "id": 4671,
+      "id": 4759,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for contact@magicvhomes.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 17:24:53"
+      "message": "Gmail SMTP error for luis.oleaphilly@gmail.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 23:26:42"
     },
     {
-      "id": 4670,
+      "id": 4758,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Magic Vacation Homes | Orlando, Florida' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/magic-vacation-homes-orlando-florida-550.html",
-      "created_at": "2026-12-18 17:24:52"
+      "message": "Audit + Live Demo complete for 'Olea' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/olea-558.html",
+      "created_at": "2026-12-18 23:26:42"
     },
     {
-      "id": 4669,
+      "id": 4757,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Magic Vacation Homes | Orlando, Florida' -> Desktop: screenshots/lead_550_magic_vacation_homes_orlando_florida_desktop.png | Mobile: screenshots/lead_550_magic_vacation_homes_orlando_florida_mobile.png",
-      "created_at": "2026-12-18 17:24:50"
+      "message": "Live Website Screenshots captured for 'Olea' -> Desktop: screenshots/lead_558_olea_desktop.png | Mobile: screenshots/lead_558_olea_mobile.png",
+      "created_at": "2026-12-18 23:26:41"
     },
     {
-      "id": 4668,
+      "id": 4756,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Magic Vacation Homes | Orlando, Florida' (http://www.magicvhomes.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 17:24:42"
+      "message": "Auditing 'Olea' (http://oleaphilly.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 23:26:35"
     },
     {
-      "id": 4667,
+      "id": 4755,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for guest@orlandoshortterm.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 17:24:21"
+      "message": "Gmail SMTP error for info@alicephiladelphia.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 23:26:07"
     },
     {
-      "id": 4666,
+      "id": 4754,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Orlando Short Term Rentals' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-549.html",
-      "created_at": "2026-12-18 17:24:21"
+      "message": "Audit + Live Demo complete for 'Alice' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/alice-557.html",
+      "created_at": "2026-12-18 23:26:07"
     },
     {
-      "id": 4665,
+      "id": 4753,
       "level": "SUCCESS",
       "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Orlando Short Term Rentals' -> Desktop: screenshots/lead_549_orlando_short_term_rentals_desktop.png | Mobile: screenshots/lead_549_orlando_short_term_rentals_mobile.png",
-      "created_at": "2026-12-18 17:24:15"
+      "message": "Live Website Screenshots captured for 'Alice' -> Desktop: screenshots/lead_557_alice_desktop.png | Mobile: screenshots/lead_557_alice_mobile.png",
+      "created_at": "2026-12-18 23:26:06"
     },
     {
-      "id": 4664,
+      "id": 4752,
       "level": "INFO",
       "module": "AUDITOR",
-      "message": "Auditing 'Orlando Short Term Rentals' (http://orlandoshortterm.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 17:24:09"
+      "message": "Auditing 'Alice' (https://www.alicephiladelphia.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 23:26:00"
     },
     {
-      "id": 4663,
+      "id": 4751,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
-      "message": "Target 'Vacation Rental Property Managers' in 'Orlando, FL, USA': Saved 7 new unique leads to database.",
-      "created_at": "2026-12-18 17:24:09"
+      "message": "✉️ [OUTREACH 1/12] Email dispatched directly to 'Osteria Ama Philly' at info@osteriaamaphilly.com",
+      "created_at": "2026-12-18 23:25:32"
     },
     {
-      "id": 4662,
+      "id": 4750,
+      "level": "INFO",
+      "module": "EMAIL",
+      "message": "[SAFE SIMULATED] info@osteriaamaphilly.com (Bounce Guard: Demo/Unverified domain simulated to protect Gmail reputation)",
+      "created_at": "2026-12-18 23:25:32"
+    },
+    {
+      "id": 4749,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Osteria Ama Philly' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/osteria-ama-philly-556.html",
+      "created_at": "2026-12-18 23:25:32"
+    },
+    {
+      "id": 4748,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Osteria Ama Philly' -> Desktop: screenshots/lead_556_osteria_ama_philly_desktop.png | Mobile: screenshots/lead_556_osteria_ama_philly_mobile.png",
+      "created_at": "2026-12-18 23:25:31"
+    },
+    {
+      "id": 4747,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Osteria Ama Philly' (http://osteriaama-philly.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 23:25:24"
+    },
+    {
+      "id": 4746,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Italian Restaurants & Pizzerias' in 'Philadelphia, PA, USA': Saved 12 new unique leads to database.",
+      "created_at": "2026-12-18 23:25:24"
+    },
+    {
+      "id": 4745,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 7 leads with verified real @IG IDs (skipped 6 without IG).",
-      "created_at": "2026-12-18 17:24:09"
+      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 7 without IG).",
+      "created_at": "2026-12-18 23:25:24"
     },
     {
-      "id": 4661,
+      "id": 4744,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Vista Cay Dream Vacation Rentals' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 17:24:09"
+      "message": "Skipped 'L'Angolo Ristorante' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 23:25:24"
     },
     {
-      "id": 4660,
+      "id": 4743,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Orlando Fun Rentals' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 17:24:08"
+      "message": "Skipped 'Angelina's' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 23:25:24"
     },
     {
-      "id": 4659,
+      "id": 4742,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Best Orlando Property Management LLC' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 17:23:56"
+      "message": "Skipped 'Giorgio On Pine' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 23:25:12"
     },
     {
-      "id": 4658,
+      "id": 4741,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped '407 Vacation Home Rentals' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 17:23:55"
+      "message": "Skipped 'Fiorella Pasta' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 23:25:10"
     },
     {
-      "id": 4657,
+      "id": 4740,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'Booming Vacation Homes' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 17:23:54"
+      "message": "Skipped 'Ristorante Pesto' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 23:25:08"
     },
     {
-      "id": 4656,
+      "id": 4739,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "Skipped 'SunnySide Properties' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 17:23:53"
+      "message": "Skipped 'Dante & Luigi's' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 23:25:06"
     },
     {
-      "id": 4655,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 13 new real businesses.",
-      "created_at": "2026-12-18 17:23:49"
-    },
-    {
-      "id": 4654,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: DTB Vacation Rentals | Vacation home rental agency | Phone: (407) 768-2695 | Address: 2101 Park Center Dr Ste, 150, Orlando, FL 32835 | Rating: 4.4 (86 reviews) | Website: http://dtbvacationrentals.com/",
-      "created_at": "2026-12-18 17:23:49"
-    },
-    {
-      "id": 4653,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Vista Cay Dream Vacation Rentals | Vacation home rental agency | Phone: (855) 956-7526 | Address: 5012 Shoreway Loop, Orlando, FL 32819 | Rating: 4.7 (101 reviews) | Website: http://www.vistacaydreamvacationrentals.com/",
-      "created_at": "2026-12-18 17:23:42"
-    },
-    {
-      "id": 4652,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Orlando Vacation Homes 360 - OVH360 | Vacation Rental Property Managers | Phone: (407) 966-4144 | Address: 11 N Summerlin Ave Unit 215, Orlando, FL 32801 | Rating: 5.0 (42 reviews) | Website: https://vistacayorlando.com/",
-      "created_at": "2026-12-18 17:23:34"
-    },
-    {
-      "id": 4651,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Grand Welcome of Greater Orlando Vacation Rental Management | Property management company | Phone: (407) 698-5870 | Address: 194 Laurel Ridge Pass, Davenport, FL 33897 | Rating: 4.9 (120 reviews) | Website: https://www.orlandohost.com/",
-      "created_at": "2026-12-18 17:23:23"
-    },
-    {
-      "id": 4650,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Vista Cay Resort Orlando Rentals & Reservations by OVH360 | Vacation home rental agency | Phone: (407) 906-2580 | Address: 5064 Tideview Cir, Orlando, FL 32819 | Rating: 4.9 (110 reviews) | Website: https://vistacayorlando.com/",
-      "created_at": "2026-12-18 17:23:16"
-    },
-    {
-      "id": 4649,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Orlando Short Term Rentals | Vacation home rental agency | Phone: (321) 999-7926 | Address: 1050 Plaza Dr Ste F, Kissimmee, FL 34743 | Rating: 4.9 (789 reviews) | Website: http://orlandoshortterm.com/",
-      "created_at": "2026-12-18 17:23:01"
-    },
-    {
-      "id": 4648,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Orlando Fun Rentals | Vacation home rental agency | Phone: (407) 466-0256 | Address: 7751 Kingspointe Pkwy Ste 120, Orlando, FL 32819 | Rating: 4.6 (85 reviews) | Website: http://www.orlandofunrentals.com/",
-      "created_at": "2026-12-18 17:22:54"
-    },
-    {
-      "id": 4647,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Best Orlando Property Management LLC | Property management company | Phone: (407) 955-4158 | Address: 111 N Orange Ave Suite 800, Orlando, FL 32801 | Rating: 4.8 (250 reviews) | Website: https://www.bestorlandopm.com/",
-      "created_at": "2026-12-18 17:22:35"
-    },
-    {
-      "id": 4646,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: 407 Vacation Home Rentals | Real estate agency | Phone: (407) 544-0474 | Address: 6965 Piazza Grande Ave Ste 307, Orlando, FL 32835 | Rating: 4.4 (74 reviews) | Website: http://www.407vhr.com/",
-      "created_at": "2026-12-18 17:22:29"
-    },
-    {
-      "id": 4645,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Magic Vacation Homes | Orlando, Florida | Vacation home rental agency | Phone: (407) 795-2932 | Address: 11951 International Dr Ste 2B4, Orlando, FL 32821 | Rating: 4.8 (482 reviews) | Website: http://www.magicvhomes.com/",
-      "created_at": "2026-12-18 17:22:21"
-    },
-    {
-      "id": 4644,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Booming Vacation Homes | Vacation home rental agency | Phone: (407) 485-4180 | Address: 8600 Commodity Cir Ste 104, Orlando, FL 32819 | Rating: 4.9 (328 reviews) | Website: http://boomingvacations.com/",
-      "created_at": "2026-12-18 17:22:13"
-    },
-    {
-      "id": 4643,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Orlando Short Term Rentals | Vacation home rental agency | Phone: (321) 999-7926 | Address: 1050 Plaza Dr Ste F, Kissimmee, FL 34743 | Rating: 4.9 (789 reviews) | Website: http://orlandoshortterm.com/",
-      "created_at": "2026-12-18 17:22:06"
-    },
-    {
-      "id": 4642,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: SunnySide Properties | Property management company | Phone: (407) 606-6828 | Address: 3061 Rockefeller Wy, Kissimmee, FL 34747 | Rating: 4.8 (136 reviews) | Website: https://www.sunnyside-properties.com/",
-      "created_at": "2026-12-18 17:21:58"
-    },
-    {
-      "id": 4641,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 13 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-18 17:21:49"
-    },
-    {
-      "id": 4640,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Vacation Rental Property Managers in Orlando, FL, USA' (target 30 new leads)",
-      "created_at": "2026-12-18 17:21:21"
-    },
-    {
-      "id": 4639,
+      "id": 4738,
       "level": "INFO",
       "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #44: 'Vacation Rental Property Managers' in 'Orlando, FL, USA' (Batch Goal: 12 leads).",
-      "created_at": "2026-12-18 17:21:21"
+      "message": "Skipped 'Italian Family Pizza' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 23:25:03"
     },
     {
-      "id": 4638,
+      "id": 4737,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 30 new real businesses.",
+      "created_at": "2026-12-18 23:25:02"
+    },
+    {
+      "id": 4736,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #30: Pizzeria Beddia | Pizza restaurant | Phone: N/A | Address: 1313 N Lee St, Philadelphia, PA 19125 | Rating: 4.6 (1945 reviews) | Website: http://www.pizzeriabeddia.com/",
+      "created_at": "2026-12-18 23:25:02"
+    },
+    {
+      "id": 4735,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #29: Gran Caffe L'Aquila | Italian restaurant | Phone: (215) 568-5600 | Address: 1716 Chestnut St, Philadelphia, PA 19103 | Rating: 4.6 (3515 reviews) | Website: https://grancaffelaquila.com/",
+      "created_at": "2026-12-18 23:24:55"
+    },
+    {
+      "id": 4734,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #28: Radicchio Cafe | Italian restaurant | Phone: (215) 627-6850 | Address: 402 Wood St, Philadelphia, PA 19106 | Rating: 4.6 (626 reviews) | Website: https://www.radicchiocafe.com/",
+      "created_at": "2026-12-18 23:24:47"
+    },
+    {
+      "id": 4733,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #27: Burrata | Italian restaurant | Phone: (215) 465-2200 | Address: 1247 S 13th St, Philadelphia, PA 19147 | Rating: 4.7 (499 reviews) | Website: http://www.burrataphilly.com/",
+      "created_at": "2026-12-18 23:24:38"
+    },
+    {
+      "id": 4732,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #26: Saloon Restaurant | Italian restaurant | Phone: (215) 627-1811 | Address: 750 S 7th St, Philadelphia, PA 19147 | Rating: 4.7 (901 reviews) | Website: https://www.saloonrestaurant.net/",
+      "created_at": "2026-12-18 23:24:31"
+    },
+    {
+      "id": 4731,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #25: Villa di Roma | Italian restaurant | Phone: (215) 592-1295 | Address: 936 S 9th St, Philadelphia, PA 19147 | Rating: 4.6 (1280 reviews) | Website: http://www.villadiroma.com/",
+      "created_at": "2026-12-18 23:24:25"
+    },
+    {
+      "id": 4730,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: ANGELINO'S RESTAURANT | Italian restaurant | Phone: (215) 787-9945 | Address: 849 N 25th St, Philadelphia, PA 19130 | Rating: 4.6 (559 reviews) | Website: https://angelinosfairmount.com/",
+      "created_at": "2026-12-18 23:24:14"
+    },
+    {
+      "id": 4729,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: La Famiglia Ristorante | Italian restaurant | Phone: (215) 922-2803 | Address: 8 S Front St, Philadelphia, PA 19106 | Rating: 4.6 (456 reviews) | Website: https://lafamiglia.com/",
+      "created_at": "2026-12-18 23:24:04"
+    },
+    {
+      "id": 4728,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Bistro Romano | Italian restaurant | Phone: (215) 925-8880 | Address: 120 Lombard St, Philadelphia, PA 19147 | Rating: 4.6 (1124 reviews) | Website: http://www.bistroromano.com/",
+      "created_at": "2026-12-18 23:23:57"
+    },
+    {
+      "id": 4727,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: Giuseppe & Sons | Italian restaurant | Phone: (215) 399-9199 | Address: 1523 Sansom St, Philadelphia, PA 19102 | Rating: 4.4 (1460 reviews) | Website: https://giuseppesons.com/",
+      "created_at": "2026-12-18 23:23:47"
+    },
+    {
+      "id": 4726,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: Paulie Gee’s Slice Shop | Pizza restaurant | Phone: (215) 933-0777 | Address: 412 S 13th St, Philadelphia, PA 19147 | Rating: 4.6 (766 reviews) | Website: http://pauliegee.com/soul-city/",
+      "created_at": "2026-12-18 23:23:40"
+    },
+    {
+      "id": 4725,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Ralph's Italian Restaurant | Italian restaurant | Phone: (215) 627-6011 | Address: 760 S 9th St, Philadelphia, PA 19147 | Rating: 4.4 (1957 reviews) | Website: http://www.ralphsrestaurant.com/",
+      "created_at": "2026-12-18 23:23:31"
+    },
+    {
+      "id": 4724,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: Osteria | Italian restaurant | Phone: (215) 763-0920 | Address: 640 N Broad St, Philadelphia, PA 19130 | Rating: 4.5 (1553 reviews) | Website: https://www.osteriaphilly.com/",
+      "created_at": "2026-12-18 23:23:23"
+    },
+    {
+      "id": 4723,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Emilia | Italian restaurant | Phone: (267) 541-2360 | Address: 2406 Frankford Ave, Philadelphia, PA 19125 | Rating: 4.5 (175 reviews) | Website: https://www.emiliaphilly.com/",
+      "created_at": "2026-12-18 23:23:16"
+    },
+    {
+      "id": 4722,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: L'Angolo Ristorante | Italian restaurant | Phone: (215) 389-4252 | Address: 1415 W Porter St, Philadelphia, PA 19145 | Rating: 4.7 (779 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-18 23:23:08"
+    },
+    {
+      "id": 4721,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'L'Angolo Ristorante' -> Google Maps listing screenshot saved: screenshots/l_angolo_ristorante_f885c4_maps.png",
+      "created_at": "2026-12-18 23:23:08"
+    },
+    {
+      "id": 4720,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Angelina's | Italian restaurant | Phone: (215) 660-9008 | Address: 743 S 8th St, Philadelphia, PA 19147 | Rating: 4.8 (171 reviews) | Website: https://angelinasphiladelphia.com/",
+      "created_at": "2026-12-18 23:23:02"
+    },
+    {
+      "id": 4719,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Giorgio On Pine | Italian restaurant | Phone: (215) 545-6265 | Address: 1328 Pine St, Philadelphia, PA 19107 | Rating: 4.6 (1659 reviews) | Website: https://www.giorgio-on-pine.com/",
+      "created_at": "2026-12-18 23:22:52"
+    },
+    {
+      "id": 4718,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Little Nonna's | Italian restaurant | Phone: (215) 546-2100 | Address: 1234 Locust St, Philadelphia, PA 19107 | Rating: 4.5 (1881 reviews) | Website: http://littlenonnas.com/",
+      "created_at": "2026-12-18 23:22:44"
+    },
+    {
+      "id": 4717,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Vetri Cucina | Italian restaurant | Phone: (215) 732-3478 | Address: 1312 Spruce St, Philadelphia, PA 19107 | Rating: 4.8 (881 reviews) | Website: http://www.vetricucina.com/",
+      "created_at": "2026-12-18 23:22:39"
+    },
+    {
+      "id": 4716,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Pizzeria Stella | Restaurant | Phone: (215) 320-8000 | Address: 420 S 2nd St, Philadelphia, PA 19147 | Rating: 4.6 (1661 reviews) | Website: https://pizzeriastella.net/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+      "created_at": "2026-12-18 23:22:31"
+    },
+    {
+      "id": 4715,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Fiorella Pasta | Italian restaurant | Phone: (215) 305-9222 | Address: 817 Christian St, Philadelphia, PA 19147 | Rating: 4.7 (999 reviews) | Website: https://fiorellaphilly.com/",
+      "created_at": "2026-12-18 23:22:24"
+    },
+    {
+      "id": 4714,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Puglia Pizza | Pizza restaurant | Phone: (215) 449-0100 | Address: 901 South St, Philadelphia, PA 19147 | Rating: 4.8 (558 reviews) | Website: http://pugliapizza.com/",
+      "created_at": "2026-12-18 23:22:16"
+    },
+    {
+      "id": 4713,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Pietro's Italian | Italian restaurant | Phone: (215) 735-8090 | Address: 1714 Walnut St, Philadelphia, PA 19103 | Rating: 4.4 (1833 reviews) | Website: http://www.pietrospizza.com/",
+      "created_at": "2026-12-18 23:22:09"
+    },
+    {
+      "id": 4712,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: The Victor Café | Italian restaurant | Phone: (215) 468-3040 | Address: 1303 Dickinson St, Philadelphia, PA 19147 | Rating: 4.8 (1990 reviews) | Website: http://victorcafe.com/",
+      "created_at": "2026-12-18 23:22:03"
+    },
+    {
+      "id": 4711,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Olea | Restaurant | Phone: (267) 519-8315 | Address: 232 Arch St, Philadelphia, PA 19106 | Rating: 4.8 (419 reviews) | Website: http://oleaphilly.com/",
+      "created_at": "2026-12-18 23:21:57"
+    },
+    {
+      "id": 4710,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Alice | American restaurant | Phone: (215) 798-6766 | Address: 901 Christian St, Philadelphia, PA 19147 | Rating: 4.7 (248 reviews) | Website: https://www.alicephiladelphia.com/",
+      "created_at": "2026-12-18 23:21:49"
+    },
+    {
+      "id": 4709,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Ristorante Pesto | Italian restaurant | Phone: (215) 336-8380 | Address: 1915 S Broad St, Philadelphia, PA 19148 | Rating: 4.8 (1332 reviews) | Website: http://www.ristorantepesto.com/",
+      "created_at": "2026-12-18 23:21:36"
+    },
+    {
+      "id": 4708,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Osteria Ama Philly | Italian restaurant | Phone: (484) 355-4133 | Address: 1905 Chestnut St, Philadelphia, PA 19103 | Rating: 4.8 (3579 reviews) | Website: http://osteriaama-philly.com/",
+      "created_at": "2026-12-18 23:21:26"
+    },
+    {
+      "id": 4707,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Dante & Luigi's | Italian restaurant | Phone: (215) 922-9501 | Address: 762 S 10th St, Philadelphia, PA 19147 | Rating: 4.7 (1176 reviews) | Website: http://www.danteandluigis.com/",
+      "created_at": "2026-12-18 23:21:21"
+    },
+    {
+      "id": 4706,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Italian Family Pizza | Pizza restaurant | Phone: (215) 801-5198 | Address: 1701 Benjamin Franklin Pkwy, Philadelphia, PA 19103 | Rating: 4.8 (382 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-18 23:21:10"
+    },
+    {
+      "id": 4705,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Italian Family Pizza' -> Google Maps listing screenshot saved: screenshots/italian_family_pizza_e1a0b4_maps.png",
+      "created_at": "2026-12-18 23:21:10"
+    },
+    {
+      "id": 4704,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 94 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-18 23:21:04"
+    },
+    {
+      "id": 4703,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Italian Restaurants & Pizzerias in Philadelphia, PA, USA' (target 30 new leads)",
+      "created_at": "2026-12-18 23:19:53"
+    },
+    {
+      "id": 4702,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #45: 'Italian Restaurants & Pizzerias' in 'Philadelphia, PA, USA' (Batch Goal: 12 leads).",
+      "created_at": "2026-12-18 23:19:53"
+    },
+    {
+      "id": 4701,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@erinoaksdental.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 17:21:21"
+      "message": "Gmail SMTP error for donations@oliverbonacini.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 23:19:53"
     },
     {
-      "id": 4637,
+      "id": 4700,
       "level": "ERROR",
       "module": "EMAIL",
-      "message": "Gmail SMTP error for info@dentalland.ca: Connection unexpectedly closed",
-      "created_at": "2026-12-18 17:21:20"
-    },
-    {
-      "id": 4636,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@restaurantlucie.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 17:21:20"
-    },
-    {
-      "id": 4635,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-18 17:21:20"
-    },
-    {
-      "id": 4634,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-18 17:21:19"
-    },
-    {
-      "id": 4633,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-18 15:53:43"
-    },
-    {
-      "id": 4632,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Bicycle & Outdoor Sports Shops' in 'Bristol, UK'. Dispatched 2 outreach messages. Daily emails: 2/60.",
-      "created_at": "2026-12-18 10:35:23"
-    },
-    {
-      "id": 4631,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-18 10:35:23"
-    },
-    {
-      "id": 4630,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/12] Contacted 'Mountain Warehouse' via WhatsApp/Phone at +44 117 930 4301",
-      "created_at": "2026-12-18 10:35:23"
-    },
-    {
-      "id": 4629,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 117 930 4301 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-18 10:35:23"
-    },
-    {
-      "id": 4628,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Mountain Warehouse' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/mountain-warehouse-548.html",
-      "created_at": "2026-12-18 10:35:23"
-    },
-    {
-      "id": 4627,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Mountain Warehouse' -> Desktop: screenshots/lead_548_mountain_warehouse_desktop.png | Mobile: screenshots/lead_548_mountain_warehouse_mobile.png",
-      "created_at": "2026-12-18 10:35:17"
-    },
-    {
-      "id": 4626,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Mountain Warehouse' (https://www.mountainwarehouse.com/stores/bri/bristol/) & capturing screenshots...",
-      "created_at": "2026-12-18 10:35:04"
-    },
-    {
-      "id": 4625,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for birmingham@certini.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-18 10:34:34"
-    },
-    {
-      "id": 4624,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Certini Bicycle Co' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/certini-bicycle-co-547.html",
-      "created_at": "2026-12-18 10:34:34"
-    },
-    {
-      "id": 4623,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Certini Bicycle Co' -> Desktop: screenshots/lead_547_certini_bicycle_co_desktop.png | Mobile: screenshots/lead_547_certini_bicycle_co_mobile.png",
-      "created_at": "2026-12-18 10:34:30"
-    },
-    {
-      "id": 4622,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Certini Bicycle Co' (https://www.certini.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-18 10:34:22"
-    },
-    {
-      "id": 4621,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for bristolshop@tauntonleisure.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 10:33:59"
-    },
-    {
-      "id": 4620,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Taunton Leisure' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/taunton-leisure-546.html",
-      "created_at": "2026-12-18 10:33:58"
-    },
-    {
-      "id": 4619,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Taunton Leisure' -> Desktop: screenshots/lead_546_taunton_leisure_desktop.png | Mobile: screenshots/lead_546_taunton_leisure_mobile.png",
-      "created_at": "2026-12-18 10:33:55"
-    },
-    {
-      "id": 4618,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Taunton Leisure' (https://www.tauntonleisure.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 10:33:48"
-    },
-    {
-      "id": 4617,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for bristol@ellis-brigham.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 10:33:18"
-    },
-    {
-      "id": 4616,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Ellis Brigham' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/ellis-brigham-545.html",
-      "created_at": "2026-12-18 10:33:18"
-    },
-    {
-      "id": 4615,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Ellis Brigham' -> Desktop: screenshots/lead_545_ellis_brigham_desktop.png | Mobile: screenshots/lead_545_ellis_brigham_mobile.png",
-      "created_at": "2026-12-18 10:33:17"
-    },
-    {
-      "id": 4614,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Ellis Brigham' (https://www.ellis-brigham.com/stores/bristol?utm_source=gbp) & capturing screenshots...",
-      "created_at": "2026-12-18 10:33:12"
-    },
-    {
-      "id": 4613,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 1/12] Contacted 'Snow+Rock Bristol Filton' via WhatsApp/Phone at +44 117 450 9940",
-      "created_at": "2026-12-18 10:32:38"
-    },
-    {
-      "id": 4612,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 117 450 9940 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-18 10:32:38"
-    },
-    {
-      "id": 4611,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Snow+Rock Bristol Filton' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/snow-rock-bristol-filton-544.html",
-      "created_at": "2026-12-18 10:32:38"
-    },
-    {
-      "id": 4610,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Snow+Rock Bristol Filton' -> Desktop: screenshots/lead_544_snow_rock_bristol_filton_desktop.png | Mobile: screenshots/lead_544_snow_rock_bristol_filton_mobile.png",
-      "created_at": "2026-12-18 10:32:37"
-    },
-    {
-      "id": 4609,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Snow+Rock Bristol Filton' (https://www.snowandrock.com/stores/bristol-filton.html?utm_source=ExtNet&utm_medium=BrightLocal) & capturing screenshots...",
-      "created_at": "2026-12-18 10:32:28"
-    },
-    {
-      "id": 4608,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@rollquick.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-18 10:32:06"
-    },
-    {
-      "id": 4607,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Rollquick Bicycles' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/rollquick-bicycles-543.html",
-      "created_at": "2026-12-18 10:32:06"
-    },
-    {
-      "id": 4606,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Rollquick Bicycles' -> Desktop: screenshots/lead_543_rollquick_bicycles_desktop.png | Mobile: screenshots/lead_543_rollquick_bicycles_mobile.png",
-      "created_at": "2026-12-18 10:32:03"
-    },
-    {
-      "id": 4605,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Rollquick Bicycles' (http://www.rollquick.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-18 10:31:54"
-    },
-    {
-      "id": 4604,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for bristolbybike@gmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 10:31:34"
-    },
-    {
-      "id": 4603,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Bike Bristol' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/bike-bristol-542.html",
-      "created_at": "2026-12-18 10:31:34"
-    },
-    {
-      "id": 4602,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Bike Bristol' -> Desktop: screenshots/lead_542_bike_bristol_desktop.png | Mobile: screenshots/lead_542_bike_bristol_mobile.png",
-      "created_at": "2026-12-18 10:31:31"
-    },
-    {
-      "id": 4601,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Bike Bristol' (http://www.bikebristol.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 10:31:21"
-    },
-    {
-      "id": 4600,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@frictioncycles.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-18 10:31:01"
-    },
-    {
-      "id": 4599,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Friction Cycles' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/friction-cycles-541.html",
-      "created_at": "2026-12-18 10:31:00"
-    },
-    {
-      "id": 4598,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Friction Cycles' -> Desktop: screenshots/lead_541_friction_cycles_desktop.png | Mobile: screenshots/lead_541_friction_cycles_mobile.png",
-      "created_at": "2026-12-18 10:30:57"
-    },
-    {
-      "id": 4597,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Friction Cycles' (http://www.frictioncycles.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-18 10:30:48"
-    },
-    {
-      "id": 4596,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for tldcycles@gmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 10:30:21"
+      "message": "Gmail SMTP error for info@antlerkitchenbar.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 23:19:53"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 44,
-    "current_city": "Orlando, FL, USA",
-    "current_category": "Vacation Rental Property Managers",
-    "total_cycles_completed": 44,
-    "last_run_at": "2026-12-18 17:28:16",
+    "rotation_index": 45,
+    "current_city": "Philadelphia, PA, USA",
+    "current_category": "Italian Restaurants & Pizzerias",
+    "total_cycles_completed": 45,
+    "last_run_at": "2026-12-18 23:32:04",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
