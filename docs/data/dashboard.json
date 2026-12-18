@@ -2,13 +2,13 @@
   "stats": {
     "date": "2026-12-18",
     "current_dow": 5,
-    "total_leads": 540,
-    "today_leads": 12,
-    "high_priority": 150,
+    "total_leads": 547,
+    "today_leads": 19,
+    "high_priority": 152,
     "hot_leads": 1,
     "emails_today": 0,
     "daily_email_limit": 60,
-    "whatsapps_today": 2,
+    "whatsapps_today": 4,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 8,
@@ -18,7 +18,7 @@
       "2": 93,
       "3": 87,
       "4": 69,
-      "5": 69,
+      "5": 76,
       "6": 82
     },
     "outreach_dow": {
@@ -27,25 +27,25 @@
       "2": 82,
       "3": 109,
       "4": 102,
-      "5": 102,
+      "5": 112,
       "6": 126
     },
-    "lead_growth": "+0.0%",
-    "outreach_growth": "+0.0%",
+    "lead_growth": "+10.1%",
+    "outreach_growth": "+9.8%",
     "filter_counts": {
-      "all": 540,
-      "high_priority": 150,
+      "all": 547,
+      "high_priority": 152,
       "hot": 1,
       "email_sent": 242,
-      "wa_sent": 128,
-      "high_score": 264
+      "wa_sent": 130,
+      "high_score": 269
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Bristol, UK",
-      "category": "Bicycle & Outdoor Sports Shops",
+      "location": "Orlando, FL, USA",
+      "category": "Vacation Rental Property Managers",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -896,6 +896,318 @@
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 555,
+      "business_name": "DTB Vacation Rentals",
+      "category": "Vacation home rental agency",
+      "location": "Orlando, FL, USA",
+      "phone": "(407) 768-2695",
+      "email": "customerservice@dtbvr.com",
+      "website": "http://dtbvacationrentals.com/",
+      "place_url": "https://www.google.com/maps/place/DTB+Vacation+Rentals/data=!4m7!3m6!1s0x2dc5fb17bc488c73:0xe86f497ee200180e!8m2!3d28.5182255!4d-81.4701846!16s%2Fg%2F11swm73df4!19sChIJc4xIvBf7xS0RDhgA4n5Jb-g",
+      "address": "2101 Park Center Dr Ste, 150, Orlando, FL 32835",
+      "rating": 4.4,
+      "reviews_count": 86,
+      "reviews_snippet": "We were so happy and enjoyed our stay. Everything was welcoming. I’m happy we got an upgrade. The community in Story Lakes was quiet, clean, beautiful and most importantly, convenient to the stores nearby. We will most definitely be returni",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 53,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 53, \"load_time_ms\": 744, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Vacation home rental agency\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"DTB Vacation Rentals | Aluguel de Temporada em Orlando\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/dtb-vacation-rentals-555.html\", \"instagram_url\": \"https://www.instagram.com/dtbvacationrentals/\", \"facebook_url\": \"https://www.facebook.com/dtbvacationrentals\", \"contact_form_url\": \"http://dtbvacationrentals.com/contact\", \"screenshot_url\": \"/screenshots/lead_555_dtb_vacation_rentals_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_555_dtb_vacation_rentals_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_555_dtb_vacation_rentals_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://dtbvacationrentals.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Vacation home rental agency.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Vacation home rental agency\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for DTB Vacation Rentals",
+      "draft_email_body": "Hi DTB Vacation Rentals team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Orlando, FL, USA, so I checked out dtbvacationrentals.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for DTB Vacation Rentals:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/dtb-vacation-rentals-555.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi DTB Vacation Rentals team! Saw your 4.4★ reviews in Orlando, FL, USA and noticed a quick mobile conversion gap on dtbvacationrentals.com. I put together a free modernized website preview for DTB Vacation Rentals — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/dtb-vacation-rentals-555.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 17:24:09",
+      "updated_at": "2026-12-18 17:28:15",
+      "screenshot_desktop": "/screenshots/lead_555_dtb_vacation_rentals_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_555_dtb_vacation_rentals_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/dtbvacationrentals/",
+      "facebook_url": "https://www.facebook.com/dtbvacationrentals",
+      "contact_form_url": "http://dtbvacationrentals.com/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/dtb-vacation-rentals-555.html",
+      "draft_dm_msg": "Hey DTB Vacation Rentals! Saw your 4.4★ reviews in Orlando, FL, USA and whipped up a free modern mobile redesign preview for dtbvacationrentals.com: 👉 https://ebadali007.github.io/lead-hunter/demos/dtb-vacation-rentals-555.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 53,
+          "load_time_ms": 744,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Vacation home rental agency",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "DTB Vacation Rentals | Aluguel de Temporada em Orlando"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/dtb-vacation-rentals-555.html",
+        "instagram_url": "https://www.instagram.com/dtbvacationrentals/",
+        "facebook_url": "https://www.facebook.com/dtbvacationrentals",
+        "contact_form_url": "http://dtbvacationrentals.com/contact",
+        "screenshot_url": "/screenshots/lead_555_dtb_vacation_rentals_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_555_dtb_vacation_rentals_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_555_dtb_vacation_rentals_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://dtbvacationrentals.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Vacation home rental agency.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Vacation home rental agency",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 551,
+      "business_name": "Orlando Short Term Rentals",
+      "category": "Vacation home rental agency",
+      "location": "Orlando, FL, USA",
+      "phone": "(321) 999-7926",
+      "email": "guest@orlandoshortterm.com",
+      "website": "http://orlandoshortterm.com/",
+      "place_url": "https://www.google.com/maps/place/Orlando+Short+Term+Rentals/data=!4m7!3m6!1s0x88dd8975dcc4bad9:0xe15b531b5ccdb1df!8m2!3d28.3238237!4d-81.3383496!16s%2Fg%2F11fnphbdrr!19sChIJ2brE3HWJ3YgR37HNXBtTW-E",
+      "address": "1050 Plaza Dr Ste F, Kissimmee, FL 34743",
+      "rating": 4.9,
+      "reviews_count": 789,
+      "reviews_snippet": "We truly enjoyed our stay at this property. It was beautifully decorated and very clean. The hosts are friendly and communicated well with us every step of the way. Thank you so much for sharing your home with us. We hope to stay again some",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 85,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 85, \"load_time_ms\": 337, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\"], \"page_title\": \"Orlando Short Term Rentals | Grow your property value\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-551.html\", \"instagram_url\": \"https://www.instagram.com/orlandoshorttermrentals/\", \"facebook_url\": \"https://www.facebook.com/OrlandoShortTerm\", \"contact_form_url\": \"https://orlandoshortterm.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_551_orlando_short_term_rentals_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_551_orlando_short_term_rentals_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_551_orlando_short_term_rentals_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://orlandoshortterm.com/) is live, but our technical audit found 1 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning).\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Orlando Short Term Rentals",
+      "draft_email_body": "Hi Orlando Short Term Rentals team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Orlando, FL, USA, so I checked out orlandoshortterm.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Orlando Short Term Rentals:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-551.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Orlando Short Term Rentals team! Saw your 4.9★ reviews in Orlando, FL, USA and noticed a quick mobile conversion gap on orlandoshortterm.com. I put together a free modernized website preview for Orlando Short Term Rentals — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-551.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 17:24:09",
+      "updated_at": "2026-12-18 17:25:34",
+      "screenshot_desktop": "/screenshots/lead_551_orlando_short_term_rentals_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_551_orlando_short_term_rentals_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/orlandoshorttermrentals/",
+      "facebook_url": "https://www.facebook.com/OrlandoShortTerm",
+      "contact_form_url": "https://orlandoshortterm.com/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-551.html",
+      "draft_dm_msg": "Hey Orlando Short Term Rentals! Saw your 4.9★ reviews in Orlando, FL, USA and whipped up a free modern mobile redesign preview for orlandoshortterm.com: 👉 https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-551.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 85,
+          "load_time_ms": 337,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)"
+          ],
+          "page_title": "Orlando Short Term Rentals | Grow your property value"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-551.html",
+        "instagram_url": "https://www.instagram.com/orlandoshorttermrentals/",
+        "facebook_url": "https://www.facebook.com/OrlandoShortTerm",
+        "contact_form_url": "https://orlandoshortterm.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_551_orlando_short_term_rentals_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_551_orlando_short_term_rentals_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_551_orlando_short_term_rentals_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://orlandoshortterm.com/) is live, but our technical audit found 1 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning).",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 550,
+      "business_name": "Magic Vacation Homes | Orlando, Florida",
+      "category": "Vacation home rental agency",
+      "location": "Orlando, FL, USA",
+      "phone": "(407) 795-2932",
+      "email": "contact@magicvhomes.com",
+      "website": "http://www.magicvhomes.com/",
+      "place_url": "https://www.google.com/maps/place/Magic+Vacation+Homes+%7C+Orlando,+Florida/data=!4m7!3m6!1s0x88e77f84882c966b:0xe4baa84ed773b787!8m2!3d28.3904046!4d-81.4679778!16s%2Fg%2F11h79mw4nw!19sChIJa5YsiIR_54gRh7dz106ouuQ",
+      "address": "11951 International Dr Ste 2B4, Orlando, FL 32821",
+      "rating": 4.8,
+      "reviews_count": 482,
+      "reviews_snippet": "Worth the cost. We stayed a week and this was a much better option that any of the “resort” style hotels. We stayed with 3 kids under 10 and the pool and community water park were so worth it as we came in August. The rooms worked great as",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 55,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 55, \"load_time_ms\": 1056, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Vacation home rental agency\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Home - Magic Vacation Homes\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/magic-vacation-homes-orlando-florida-550.html\", \"instagram_url\": \"https://www.instagram.com/magic_vacation_homes/\", \"facebook_url\": \"\", \"contact_form_url\": \"http://magicvhomes.com/contact/\", \"screenshot_url\": \"/screenshots/lead_550_magic_vacation_homes_orlando_florida_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_550_magic_vacation_homes_orlando_florida_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_550_magic_vacation_homes_orlando_florida_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.magicvhomes.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Vacation home rental agency.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Vacation home rental agency\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Magic Vacation Homes | Orlando, Florida",
+      "draft_email_body": "Hi Magic Vacation Homes | Orlando, Florida team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Orlando, FL, USA, so I checked out magicvhomes.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Magic Vacation Homes | Orlando, Florida:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/magic-vacation-homes-orlando-florida-550.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Magic Vacation Homes | Orlando, Florida team! Saw your 4.8★ reviews in Orlando, FL, USA and noticed a quick mobile conversion gap on magicvhomes.com. I put together a free modernized website preview for Magic Vacation Homes | Orlando, Florida — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/magic-vacation-homes-orlando-florida-550.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 17:24:09",
+      "updated_at": "2026-12-18 17:24:52",
+      "screenshot_desktop": "/screenshots/lead_550_magic_vacation_homes_orlando_florida_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_550_magic_vacation_homes_orlando_florida_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/magic_vacation_homes/",
+      "facebook_url": "",
+      "contact_form_url": "http://magicvhomes.com/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/magic-vacation-homes-orlando-florida-550.html",
+      "draft_dm_msg": "Hey Magic Vacation Homes | Orlando, Florida! Saw your 4.8★ reviews in Orlando, FL, USA and whipped up a free modern mobile redesign preview for magicvhomes.com: 👉 https://ebadali007.github.io/lead-hunter/demos/magic-vacation-homes-orlando-florida-550.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 55,
+          "load_time_ms": 1056,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Vacation home rental agency",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Home - Magic Vacation Homes"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/magic-vacation-homes-orlando-florida-550.html",
+        "instagram_url": "https://www.instagram.com/magic_vacation_homes/",
+        "facebook_url": "",
+        "contact_form_url": "http://magicvhomes.com/contact/",
+        "screenshot_url": "/screenshots/lead_550_magic_vacation_homes_orlando_florida_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_550_magic_vacation_homes_orlando_florida_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_550_magic_vacation_homes_orlando_florida_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.magicvhomes.com/) is live, but our technical audit found 3 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No direct commission-free online ordering or instant booking workflow found for Vacation home rental agency.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No direct commission-free online ordering or instant booking workflow found for Vacation home rental agency",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 549,
+      "business_name": "Orlando Short Term Rentals",
+      "category": "Vacation home rental agency",
+      "location": "Orlando, FL, USA",
+      "phone": "(321) 999-7926",
+      "email": "guest@orlandoshortterm.com",
+      "website": "http://orlandoshortterm.com/",
+      "place_url": "https://www.google.com/maps/place/Orlando+Short+Term+Rentals/data=!4m7!3m6!1s0x88dd8975dcc4bad9:0xe15b531b5ccdb1df!8m2!3d28.323824!4d-81.33835!16s%2Fg%2F11fnphbdrr!19sChIJ2brE3HWJ3YgR37HNXBtTW-E",
+      "address": "1050 Plaza Dr Ste F, Kissimmee, FL 34743",
+      "rating": 4.9,
+      "reviews_count": 789,
+      "reviews_snippet": "We truly enjoyed our stay at this property. It was beautifully decorated and very clean. The hosts are friendly and communicated well with us every step of the way. Thank you so much for sharing your home with us. We hope to stay again some",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 85,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 85, \"load_time_ms\": 260, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\"], \"page_title\": \"Orlando Short Term Rentals | Grow your property value\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-549.html\", \"instagram_url\": \"https://www.instagram.com/orlandoshorttermrentals/\", \"facebook_url\": \"https://www.facebook.com/OrlandoShortTerm\", \"contact_form_url\": \"https://orlandoshortterm.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_549_orlando_short_term_rentals_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_549_orlando_short_term_rentals_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_549_orlando_short_term_rentals_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://orlandoshortterm.com/) is live, but our technical audit found 1 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning).\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Orlando Short Term Rentals",
+      "draft_email_body": "Hi Orlando Short Term Rentals team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Orlando, FL, USA, so I checked out orlandoshortterm.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Orlando Short Term Rentals:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-549.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Orlando Short Term Rentals team! Saw your 4.9★ reviews in Orlando, FL, USA and noticed a quick mobile conversion gap on orlandoshortterm.com. I put together a free modernized website preview for Orlando Short Term Rentals — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-549.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 17:24:09",
+      "updated_at": "2026-12-18 17:24:21",
+      "screenshot_desktop": "/screenshots/lead_549_orlando_short_term_rentals_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_549_orlando_short_term_rentals_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/orlandoshorttermrentals/",
+      "facebook_url": "https://www.facebook.com/OrlandoShortTerm",
+      "contact_form_url": "https://orlandoshortterm.com/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-549.html",
+      "draft_dm_msg": "Hey Orlando Short Term Rentals! Saw your 4.9★ reviews in Orlando, FL, USA and whipped up a free modern mobile redesign preview for orlandoshortterm.com: 👉 https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-549.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 85,
+          "load_time_ms": 260,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)"
+          ],
+          "page_title": "Orlando Short Term Rentals | Grow your property value"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-549.html",
+        "instagram_url": "https://www.instagram.com/orlandoshorttermrentals/",
+        "facebook_url": "https://www.facebook.com/OrlandoShortTerm",
+        "contact_form_url": "https://orlandoshortterm.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_549_orlando_short_term_rentals_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_549_orlando_short_term_rentals_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_549_orlando_short_term_rentals_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://orlandoshortterm.com/) is live, but our technical audit found 1 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning).",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -17954,6 +18266,234 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 554,
+      "business_name": "Orlando Vacation Homes 360 - OVH360",
+      "category": "Vacation Rental Property Managers",
+      "location": "Orlando, FL, USA",
+      "phone": "(407) 966-4144",
+      "email": "",
+      "website": "https://vistacayorlando.com/",
+      "place_url": "https://www.google.com/maps/place/Orlando+Vacation+Homes+360+-+OVH360/data=!4m10!3m9!1s0x88e77bcd5d0462b9:0x74c3c1df92459bfa!5m2!4m1!1i2!8m2!3d28.542499!4d-81.368169!16s%2Fg%2F11gwk50xhc!19sChIJuWIEXc1754gR-ptFkt_Bw3Q",
+      "address": "11 N Summerlin Ave Unit 215, Orlando, FL 32801",
+      "rating": 5.0,
+      "reviews_count": 42,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 480, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Vista Cay Resort Orlando - OFFICAL Rentals, Reservations, Vacation Rental\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/orlando-vacation-homes-360-ovh360-554.html\", \"instagram_url\": \"https://www.instagram.com/vistacayorlandoovh360/\", \"facebook_url\": \"https://www.facebook.com/vistacayresortorlando\", \"contact_form_url\": \"https://vistacayorlando.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_554_orlando_vacation_homes_360_ovh360_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_554_orlando_vacation_homes_360_ovh360_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_554_orlando_vacation_homes_360_ovh360_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://vistacayorlando.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Orlando Vacation Homes 360 - OVH360",
+      "draft_email_body": "Hi Orlando Vacation Homes 360 - OVH360 team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Orlando, FL, USA, so I checked out vistacayorlando.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Orlando Vacation Homes 360 - OVH360:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/orlando-vacation-homes-360-ovh360-554.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Orlando Vacation Homes 360 - OVH360 team! Saw your 5.0★ reviews in Orlando, FL, USA and noticed a quick mobile conversion gap on vistacayorlando.com. I put together a free modernized website preview for Orlando Vacation Homes 360 - OVH360 — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/orlando-vacation-homes-360-ovh360-554.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 17:24:09",
+      "updated_at": "2026-12-18 17:27:43",
+      "screenshot_desktop": "/screenshots/lead_554_orlando_vacation_homes_360_ovh360_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_554_orlando_vacation_homes_360_ovh360_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/vistacayorlandoovh360/",
+      "facebook_url": "https://www.facebook.com/vistacayresortorlando",
+      "contact_form_url": "https://vistacayorlando.com/contact-us/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/orlando-vacation-homes-360-ovh360-554.html",
+      "draft_dm_msg": "Hey Orlando Vacation Homes 360 - OVH360! Saw your 5.0★ reviews in Orlando, FL, USA and whipped up a free modern mobile redesign preview for vistacayorlando.com: 👉 https://ebadali007.github.io/lead-hunter/demos/orlando-vacation-homes-360-ovh360-554.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 480,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Vista Cay Resort Orlando - OFFICAL Rentals, Reservations, Vacation Rental"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/orlando-vacation-homes-360-ovh360-554.html",
+        "instagram_url": "https://www.instagram.com/vistacayorlandoovh360/",
+        "facebook_url": "https://www.facebook.com/vistacayresortorlando",
+        "contact_form_url": "https://vistacayorlando.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_554_orlando_vacation_homes_360_ovh360_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_554_orlando_vacation_homes_360_ovh360_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_554_orlando_vacation_homes_360_ovh360_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://vistacayorlando.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 553,
+      "business_name": "Grand Welcome of Greater Orlando Vacation Rental Management",
+      "category": "Property management company",
+      "location": "Orlando, FL, USA",
+      "phone": "(407) 698-5870",
+      "email": "hello@orlandohost.com",
+      "website": "https://www.orlandohost.com/",
+      "place_url": "https://www.google.com/maps/place/Grand+Welcome+of+Greater+Orlando+Vacation+Rental+Management/data=!4m7!3m6!1s0x88e77b72cead7153:0x9fdb74b0c6c27e8a!8m2!3d28.2829303!4d-81.666817!16s%2Fg%2F11rf7s0171!19sChIJU3GtznJ754gRin7CxrB0258",
+      "address": "194 Laurel Ridge Pass, Davenport, FL 33897",
+      "rating": 4.9,
+      "reviews_count": 120,
+      "reviews_snippet": "Perfect Disney getaway! Best villa ever! We absolutely loved our stay here! My family came from Japan for Disney World, and this villa was the perfect place to recharge after long days at the parks. It was so much more relaxing than a …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 203, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Orlando, Davenport & Kissimmee Airbnb Vacation Rental Management\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/grand-welcome-of-greater-orlando-vacation-ren-553.html\", \"instagram_url\": \"https://www.instagram.com/grandwelcomeorangebeach/\", \"facebook_url\": \"https://www.facebook.com/GrandWelcomeOrlando\", \"contact_form_url\": \"https://www.orlandohost.com/contact\", \"screenshot_url\": \"/screenshots/lead_553_grand_welcome_of_greater_orlando_vacation_rental_management_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_553_grand_welcome_of_greater_orlando_vacation_rental_management_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_553_grand_welcome_of_greater_orlando_vacation_rental_management_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.orlandohost.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Grand Welcome of Greater Orlando Vacation Rental Management",
+      "draft_email_body": "Hi Grand Welcome of Greater Orlando Vacation Rental Management team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Orlando, FL, USA, so I checked out orlandohost.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Grand Welcome of Greater Orlando Vacation Rental Management:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/grand-welcome-of-greater-orlando-vacation-ren-553.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Grand Welcome of Greater Orlando Vacation Rental Management team! Saw your 4.9★ reviews in Orlando, FL, USA and noticed a quick mobile conversion gap on orlandohost.com. I put together a free modernized website preview for Grand Welcome of Greater Orlando Vacation Rental Management — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/grand-welcome-of-greater-orlando-vacation-ren-553.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 17:24:09",
+      "updated_at": "2026-12-18 17:26:54",
+      "screenshot_desktop": "/screenshots/lead_553_grand_welcome_of_greater_orlando_vacation_rental_management_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_553_grand_welcome_of_greater_orlando_vacation_rental_management_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/grandwelcomeorangebeach/",
+      "facebook_url": "https://www.facebook.com/GrandWelcomeOrlando",
+      "contact_form_url": "https://www.orlandohost.com/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/grand-welcome-of-greater-orlando-vacation-ren-553.html",
+      "draft_dm_msg": "Hey Grand Welcome of Greater Orlando Vacation Rental Management! Saw your 4.9★ reviews in Orlando, FL, USA and whipped up a free modern mobile redesign preview for orlandohost.com: 👉 https://ebadali007.github.io/lead-hunter/demos/grand-welcome-of-greater-orlando-vacation-ren-553.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 203,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Orlando, Davenport & Kissimmee Airbnb Vacation Rental Management"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/grand-welcome-of-greater-orlando-vacation-ren-553.html",
+        "instagram_url": "https://www.instagram.com/grandwelcomeorangebeach/",
+        "facebook_url": "https://www.facebook.com/GrandWelcomeOrlando",
+        "contact_form_url": "https://www.orlandohost.com/contact",
+        "screenshot_url": "/screenshots/lead_553_grand_welcome_of_greater_orlando_vacation_rental_management_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_553_grand_welcome_of_greater_orlando_vacation_rental_management_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_553_grand_welcome_of_greater_orlando_vacation_rental_management_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.orlandohost.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 552,
+      "business_name": "Vista Cay Resort Orlando Rentals & Reservations by OVH360",
+      "category": "Vacation home rental agency",
+      "location": "Orlando, FL, USA",
+      "phone": "(407) 906-2580",
+      "email": "",
+      "website": "https://vistacayorlando.com/",
+      "place_url": "https://www.google.com/maps/place/Vista+Cay+Resort+Orlando+Rentals+%26+Reservations+by+OVH360/data=!4m7!3m6!1s0x88e77ae33c9e6bbb:0x1e1a656771b3ca9f!8m2!3d28.4304233!4d-81.4511161!16s%2Fg%2F11btv6cgxz!19sChIJu2uePON654gRn8qzcWdlGh4",
+      "address": "5064 Tideview Cir, Orlando, FL 32819",
+      "rating": 4.9,
+      "reviews_count": 110,
+      "reviews_snippet": "Very clean and well appointed.  Gary made the stay seamless.\nEspecially liked the comfortable furniture and size of the condo. Also the Smart TVs in each room. Huge Publix grocery within walking distance. And the pool and walk to it is beau",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 447, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Vista Cay Resort Orlando - OFFICAL Rentals, Reservations, Vacation Rental\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/vista-cay-resort-orlando-rentals-reservations-552.html\", \"instagram_url\": \"https://www.instagram.com/vistacayorlandoovh360/\", \"facebook_url\": \"https://www.facebook.com/vistacayresortorlando\", \"contact_form_url\": \"https://vistacayorlando.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_552_vista_cay_resort_orlando_rentals_reservations_by_ovh360_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_552_vista_cay_resort_orlando_rentals_reservations_by_ovh360_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_552_vista_cay_resort_orlando_rentals_reservations_by_ovh360_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://vistacayorlando.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Vista Cay Resort Orlando Rentals & Reservations by OVH360",
+      "draft_email_body": "Hi Vista Cay Resort Orlando Rentals & Reservations by OVH360 team (quick note for the owner),\n\nLoved seeing your 4.9★ reviews in Orlando, FL, USA, so I checked out vistacayorlando.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Vista Cay Resort Orlando Rentals & Reservations by OVH360:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/vista-cay-resort-orlando-rentals-reservations-552.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Vista Cay Resort Orlando Rentals & Reservations by OVH360 team! Saw your 4.9★ reviews in Orlando, FL, USA and noticed a quick mobile conversion gap on vistacayorlando.com. I put together a free modernized website preview for Vista Cay Resort Orlando Rentals & Reservations by OVH360 — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/vista-cay-resort-orlando-rentals-reservations-552.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-18 17:24:09",
+      "updated_at": "2026-12-18 17:26:28",
+      "screenshot_desktop": "/screenshots/lead_552_vista_cay_resort_orlando_rentals_reservations_by_ovh360_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_552_vista_cay_resort_orlando_rentals_reservations_by_ovh360_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/vistacayorlandoovh360/",
+      "facebook_url": "https://www.facebook.com/vistacayresortorlando",
+      "contact_form_url": "https://vistacayorlando.com/contact-us/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/vista-cay-resort-orlando-rentals-reservations-552.html",
+      "draft_dm_msg": "Hey Vista Cay Resort Orlando Rentals & Reservations by OVH360! Saw your 4.9★ reviews in Orlando, FL, USA and whipped up a free modern mobile redesign preview for vistacayorlando.com: 👉 https://ebadali007.github.io/lead-hunter/demos/vista-cay-resort-orlando-rentals-reservations-552.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 447,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Vista Cay Resort Orlando - OFFICAL Rentals, Reservations, Vacation Rental"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/vista-cay-resort-orlando-rentals-reservations-552.html",
+        "instagram_url": "https://www.instagram.com/vistacayorlandoovh360/",
+        "facebook_url": "https://www.facebook.com/vistacayresortorlando",
+        "contact_form_url": "https://vistacayorlando.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_552_vista_cay_resort_orlando_rentals_reservations_by_ovh360_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_552_vista_cay_resort_orlando_rentals_reservations_by_ovh360_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_552_vista_cay_resort_orlando_rentals_reservations_by_ovh360_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://vistacayorlando.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -39058,6 +39598,447 @@
   ],
   "logs": [
     {
+      "id": 4695,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Vacation Rental Property Managers' in 'Orlando, FL, USA'. Dispatched 2 outreach messages. Daily emails: 2/60.",
+      "created_at": "2026-12-18 17:28:16"
+    },
+    {
+      "id": 4694,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-18 17:28:16"
+    },
+    {
+      "id": 4693,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for customerservice@dtbvr.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 17:28:15"
+    },
+    {
+      "id": 4692,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'DTB Vacation Rentals' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/dtb-vacation-rentals-555.html",
+      "created_at": "2026-12-18 17:28:15"
+    },
+    {
+      "id": 4691,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'DTB Vacation Rentals' -> Desktop: screenshots/lead_555_dtb_vacation_rentals_desktop.png | Mobile: screenshots/lead_555_dtb_vacation_rentals_mobile.png",
+      "created_at": "2026-12-18 17:28:14"
+    },
+    {
+      "id": 4690,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'DTB Vacation Rentals' (http://dtbvacationrentals.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 17:28:07"
+    },
+    {
+      "id": 4689,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 2/7] Contacted 'Orlando Vacation Homes 360 - OVH360' via WhatsApp/Phone at (407) 966-4144",
+      "created_at": "2026-12-18 17:27:43"
+    },
+    {
+      "id": 4688,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (407) 966-4144 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-18 17:27:43"
+    },
+    {
+      "id": 4687,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Orlando Vacation Homes 360 - OVH360' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/orlando-vacation-homes-360-ovh360-554.html",
+      "created_at": "2026-12-18 17:27:43"
+    },
+    {
+      "id": 4686,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Orlando Vacation Homes 360 - OVH360' -> Desktop: screenshots/lead_554_orlando_vacation_homes_360_ovh360_desktop.png | Mobile: screenshots/lead_554_orlando_vacation_homes_360_ovh360_mobile.png",
+      "created_at": "2026-12-18 17:27:36"
+    },
+    {
+      "id": 4685,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Orlando Vacation Homes 360 - OVH360' (https://vistacayorlando.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 17:27:22"
+    },
+    {
+      "id": 4684,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for hello@orlandohost.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 17:26:55"
+    },
+    {
+      "id": 4683,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Grand Welcome of Greater Orlando Vacation Rental Management' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/grand-welcome-of-greater-orlando-vacation-ren-553.html",
+      "created_at": "2026-12-18 17:26:54"
+    },
+    {
+      "id": 4682,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Grand Welcome of Greater Orlando Vacation Rental Management' -> Desktop: screenshots/lead_553_grand_welcome_of_greater_orlando_vacation_rental_management_desktop.png | Mobile: screenshots/lead_553_grand_welcome_of_greater_orlando_vacation_rental_management_mobile.png",
+      "created_at": "2026-12-18 17:26:54"
+    },
+    {
+      "id": 4681,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Grand Welcome of Greater Orlando Vacation Rental Management' (https://www.orlandohost.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 17:26:48"
+    },
+    {
+      "id": 4680,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 1/7] Contacted 'Vista Cay Resort Orlando Rentals & Reservations by OVH360' via WhatsApp/Phone at (407) 906-2580",
+      "created_at": "2026-12-18 17:26:28"
+    },
+    {
+      "id": 4679,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (407) 906-2580 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-18 17:26:28"
+    },
+    {
+      "id": 4678,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Vista Cay Resort Orlando Rentals & Reservations by OVH360' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/vista-cay-resort-orlando-rentals-reservations-552.html",
+      "created_at": "2026-12-18 17:26:28"
+    },
+    {
+      "id": 4677,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Vista Cay Resort Orlando Rentals & Reservations by OVH360' -> Desktop: screenshots/lead_552_vista_cay_resort_orlando_rentals_reservations_by_ovh360_desktop.png | Mobile: screenshots/lead_552_vista_cay_resort_orlando_rentals_reservations_by_ovh360_mobile.png",
+      "created_at": "2026-12-18 17:26:20"
+    },
+    {
+      "id": 4676,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Vista Cay Resort Orlando Rentals & Reservations by OVH360' (https://vistacayorlando.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 17:25:55"
+    },
+    {
+      "id": 4675,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for guest@orlandoshortterm.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 17:25:34"
+    },
+    {
+      "id": 4674,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Orlando Short Term Rentals' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-551.html",
+      "created_at": "2026-12-18 17:25:34"
+    },
+    {
+      "id": 4673,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Orlando Short Term Rentals' -> Desktop: screenshots/lead_551_orlando_short_term_rentals_desktop.png | Mobile: screenshots/lead_551_orlando_short_term_rentals_mobile.png",
+      "created_at": "2026-12-18 17:25:32"
+    },
+    {
+      "id": 4672,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Orlando Short Term Rentals' (http://orlandoshortterm.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 17:25:27"
+    },
+    {
+      "id": 4671,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for contact@magicvhomes.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 17:24:53"
+    },
+    {
+      "id": 4670,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Magic Vacation Homes | Orlando, Florida' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/magic-vacation-homes-orlando-florida-550.html",
+      "created_at": "2026-12-18 17:24:52"
+    },
+    {
+      "id": 4669,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Magic Vacation Homes | Orlando, Florida' -> Desktop: screenshots/lead_550_magic_vacation_homes_orlando_florida_desktop.png | Mobile: screenshots/lead_550_magic_vacation_homes_orlando_florida_mobile.png",
+      "created_at": "2026-12-18 17:24:50"
+    },
+    {
+      "id": 4668,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Magic Vacation Homes | Orlando, Florida' (http://www.magicvhomes.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 17:24:42"
+    },
+    {
+      "id": 4667,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for guest@orlandoshortterm.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 17:24:21"
+    },
+    {
+      "id": 4666,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Orlando Short Term Rentals' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/orlando-short-term-rentals-549.html",
+      "created_at": "2026-12-18 17:24:21"
+    },
+    {
+      "id": 4665,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Orlando Short Term Rentals' -> Desktop: screenshots/lead_549_orlando_short_term_rentals_desktop.png | Mobile: screenshots/lead_549_orlando_short_term_rentals_mobile.png",
+      "created_at": "2026-12-18 17:24:15"
+    },
+    {
+      "id": 4664,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Orlando Short Term Rentals' (http://orlandoshortterm.com/) & capturing screenshots...",
+      "created_at": "2026-12-18 17:24:09"
+    },
+    {
+      "id": 4663,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Vacation Rental Property Managers' in 'Orlando, FL, USA': Saved 7 new unique leads to database.",
+      "created_at": "2026-12-18 17:24:09"
+    },
+    {
+      "id": 4662,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 7 leads with verified real @IG IDs (skipped 6 without IG).",
+      "created_at": "2026-12-18 17:24:09"
+    },
+    {
+      "id": 4661,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Vista Cay Dream Vacation Rentals' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 17:24:09"
+    },
+    {
+      "id": 4660,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Orlando Fun Rentals' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 17:24:08"
+    },
+    {
+      "id": 4659,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Best Orlando Property Management LLC' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 17:23:56"
+    },
+    {
+      "id": 4658,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped '407 Vacation Home Rentals' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 17:23:55"
+    },
+    {
+      "id": 4657,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Booming Vacation Homes' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 17:23:54"
+    },
+    {
+      "id": 4656,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'SunnySide Properties' — no real client Instagram ID found.",
+      "created_at": "2026-12-18 17:23:53"
+    },
+    {
+      "id": 4655,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 13 new real businesses.",
+      "created_at": "2026-12-18 17:23:49"
+    },
+    {
+      "id": 4654,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: DTB Vacation Rentals | Vacation home rental agency | Phone: (407) 768-2695 | Address: 2101 Park Center Dr Ste, 150, Orlando, FL 32835 | Rating: 4.4 (86 reviews) | Website: http://dtbvacationrentals.com/",
+      "created_at": "2026-12-18 17:23:49"
+    },
+    {
+      "id": 4653,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Vista Cay Dream Vacation Rentals | Vacation home rental agency | Phone: (855) 956-7526 | Address: 5012 Shoreway Loop, Orlando, FL 32819 | Rating: 4.7 (101 reviews) | Website: http://www.vistacaydreamvacationrentals.com/",
+      "created_at": "2026-12-18 17:23:42"
+    },
+    {
+      "id": 4652,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Orlando Vacation Homes 360 - OVH360 | Vacation Rental Property Managers | Phone: (407) 966-4144 | Address: 11 N Summerlin Ave Unit 215, Orlando, FL 32801 | Rating: 5.0 (42 reviews) | Website: https://vistacayorlando.com/",
+      "created_at": "2026-12-18 17:23:34"
+    },
+    {
+      "id": 4651,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Grand Welcome of Greater Orlando Vacation Rental Management | Property management company | Phone: (407) 698-5870 | Address: 194 Laurel Ridge Pass, Davenport, FL 33897 | Rating: 4.9 (120 reviews) | Website: https://www.orlandohost.com/",
+      "created_at": "2026-12-18 17:23:23"
+    },
+    {
+      "id": 4650,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Vista Cay Resort Orlando Rentals & Reservations by OVH360 | Vacation home rental agency | Phone: (407) 906-2580 | Address: 5064 Tideview Cir, Orlando, FL 32819 | Rating: 4.9 (110 reviews) | Website: https://vistacayorlando.com/",
+      "created_at": "2026-12-18 17:23:16"
+    },
+    {
+      "id": 4649,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Orlando Short Term Rentals | Vacation home rental agency | Phone: (321) 999-7926 | Address: 1050 Plaza Dr Ste F, Kissimmee, FL 34743 | Rating: 4.9 (789 reviews) | Website: http://orlandoshortterm.com/",
+      "created_at": "2026-12-18 17:23:01"
+    },
+    {
+      "id": 4648,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Orlando Fun Rentals | Vacation home rental agency | Phone: (407) 466-0256 | Address: 7751 Kingspointe Pkwy Ste 120, Orlando, FL 32819 | Rating: 4.6 (85 reviews) | Website: http://www.orlandofunrentals.com/",
+      "created_at": "2026-12-18 17:22:54"
+    },
+    {
+      "id": 4647,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Best Orlando Property Management LLC | Property management company | Phone: (407) 955-4158 | Address: 111 N Orange Ave Suite 800, Orlando, FL 32801 | Rating: 4.8 (250 reviews) | Website: https://www.bestorlandopm.com/",
+      "created_at": "2026-12-18 17:22:35"
+    },
+    {
+      "id": 4646,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: 407 Vacation Home Rentals | Real estate agency | Phone: (407) 544-0474 | Address: 6965 Piazza Grande Ave Ste 307, Orlando, FL 32835 | Rating: 4.4 (74 reviews) | Website: http://www.407vhr.com/",
+      "created_at": "2026-12-18 17:22:29"
+    },
+    {
+      "id": 4645,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Magic Vacation Homes | Orlando, Florida | Vacation home rental agency | Phone: (407) 795-2932 | Address: 11951 International Dr Ste 2B4, Orlando, FL 32821 | Rating: 4.8 (482 reviews) | Website: http://www.magicvhomes.com/",
+      "created_at": "2026-12-18 17:22:21"
+    },
+    {
+      "id": 4644,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Booming Vacation Homes | Vacation home rental agency | Phone: (407) 485-4180 | Address: 8600 Commodity Cir Ste 104, Orlando, FL 32819 | Rating: 4.9 (328 reviews) | Website: http://boomingvacations.com/",
+      "created_at": "2026-12-18 17:22:13"
+    },
+    {
+      "id": 4643,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Orlando Short Term Rentals | Vacation home rental agency | Phone: (321) 999-7926 | Address: 1050 Plaza Dr Ste F, Kissimmee, FL 34743 | Rating: 4.9 (789 reviews) | Website: http://orlandoshortterm.com/",
+      "created_at": "2026-12-18 17:22:06"
+    },
+    {
+      "id": 4642,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: SunnySide Properties | Property management company | Phone: (407) 606-6828 | Address: 3061 Rockefeller Wy, Kissimmee, FL 34747 | Rating: 4.8 (136 reviews) | Website: https://www.sunnyside-properties.com/",
+      "created_at": "2026-12-18 17:21:58"
+    },
+    {
+      "id": 4641,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 13 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-18 17:21:49"
+    },
+    {
+      "id": 4640,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Vacation Rental Property Managers in Orlando, FL, USA' (target 30 new leads)",
+      "created_at": "2026-12-18 17:21:21"
+    },
+    {
+      "id": 4639,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #44: 'Vacation Rental Property Managers' in 'Orlando, FL, USA' (Batch Goal: 12 leads).",
+      "created_at": "2026-12-18 17:21:21"
+    },
+    {
+      "id": 4638,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@erinoaksdental.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 17:21:21"
+    },
+    {
+      "id": 4637,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@dentalland.ca: Connection unexpectedly closed",
+      "created_at": "2026-12-18 17:21:20"
+    },
+    {
+      "id": 4636,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Gmail SMTP error for info@restaurantlucie.com: Connection unexpectedly closed",
+      "created_at": "2026-12-18 17:21:20"
+    },
+    {
+      "id": 4635,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-18 17:21:20"
+    },
+    {
+      "id": 4634,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
+      "created_at": "2026-12-18 17:21:19"
+    },
+    {
+      "id": 4633,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-18 15:53:43"
+    },
+    {
       "id": 4632,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -39315,457 +40296,16 @@
       "module": "EMAIL",
       "message": "Gmail SMTP error for tldcycles@gmail.com: Connection unexpectedly closed",
       "created_at": "2026-12-18 10:30:21"
-    },
-    {
-      "id": 4595,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'TLD Cycles' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/tld-cycles-540.html",
-      "created_at": "2026-12-18 10:30:21"
-    },
-    {
-      "id": 4594,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'TLD Cycles' -> Desktop: screenshots/lead_540_tld_cycles_desktop.png | Mobile: screenshots/lead_540_tld_cycles_mobile.png",
-      "created_at": "2026-12-18 10:30:20"
-    },
-    {
-      "id": 4593,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'TLD Cycles' (http://www.tldcycles.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-18 10:30:13"
-    },
-    {
-      "id": 4592,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@giant-bristol.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-18 10:29:52"
-    },
-    {
-      "id": 4591,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Giant Bristol' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/giant-bristol-539.html",
-      "created_at": "2026-12-18 10:29:52"
-    },
-    {
-      "id": 4590,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Giant Bristol' -> Desktop: screenshots/lead_539_giant_bristol_desktop.png | Mobile: screenshots/lead_539_giant_bristol_mobile.png",
-      "created_at": "2026-12-18 10:29:48"
-    },
-    {
-      "id": 4589,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Giant Bristol' (https://www.giant-bristol.co.uk/gb) & capturing screenshots...",
-      "created_at": "2026-12-18 10:29:39"
-    },
-    {
-      "id": 4588,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for bristol@trekstore.co.uk: Connection unexpectedly closed",
-      "created_at": "2026-12-18 10:29:08"
-    },
-    {
-      "id": 4587,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Trek Bicycle Bristol' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/trek-bicycle-bristol-538.html",
-      "created_at": "2026-12-18 10:29:08"
-    },
-    {
-      "id": 4586,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Trek Bicycle Bristol' -> Desktop: screenshots/lead_538_trek_bicycle_bristol_desktop.png | Mobile: screenshots/lead_538_trek_bicycle_bristol_mobile.png",
-      "created_at": "2026-12-18 10:29:06"
-    },
-    {
-      "id": 4585,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Trek Bicycle Bristol' (https://www.trekstore.co.uk/bristol-store/?y_source=1_MjAzNDQ2NTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) & capturing screenshots...",
-      "created_at": "2026-12-18 10:28:57"
-    },
-    {
-      "id": 4584,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for bristol@alpkit.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 10:28:25"
-    },
-    {
-      "id": 4583,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Alpkit Bristol' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/alpkit-bristol-537.html",
-      "created_at": "2026-12-18 10:28:25"
-    },
-    {
-      "id": 4582,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Alpkit Bristol' -> Desktop: screenshots/lead_537_alpkit_bristol_desktop.png | Mobile: screenshots/lead_537_alpkit_bristol_mobile.png",
-      "created_at": "2026-12-18 10:28:24"
-    },
-    {
-      "id": 4581,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Alpkit Bristol' (https://alpkit.com/pages/bristol) & capturing screenshots...",
-      "created_at": "2026-12-18 10:28:16"
-    },
-    {
-      "id": 4580,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Bicycle & Outdoor Sports Shops' in 'Bristol, UK': Saved 12 new unique leads to database.",
-      "created_at": "2026-12-18 10:28:16"
-    },
-    {
-      "id": 4579,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 7 without IG).",
-      "created_at": "2026-12-18 10:28:16"
-    },
-    {
-      "id": 4578,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Briscycle ltd' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 10:28:16"
-    },
-    {
-      "id": 4577,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'GO Outdoors Cribbs Causeway' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 10:28:15"
-    },
-    {
-      "id": 4576,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Blackboy Hill Cycles' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 10:28:14"
-    },
-    {
-      "id": 4575,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Specialized Concept Store' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 10:28:07"
-    },
-    {
-      "id": 4574,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'BW Cycling' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 10:28:03"
-    },
-    {
-      "id": 4573,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Evans Cycles' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 10:28:01"
-    },
-    {
-      "id": 4572,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'GO Outdoors Bristol' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 10:26:22"
-    },
-    {
-      "id": 4571,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 30 new real businesses.",
-      "created_at": "2026-12-18 10:26:20"
-    },
-    {
-      "id": 4570,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #30: Halfords - Bristol Eastgate | Auto parts store | Phone: N/A | Address: 4 Eastgate Rd, Eastville, Bristol BS5 6XX, United Kingdom | Rating: 4.1 (970 reviews) | Website: https://www.halfords.com/locations/bristol-eastgate-store/#utm_source=directorylisting&utm_medium=organic&utm_campaign=retail",
-      "created_at": "2026-12-18 10:26:20"
-    },
-    {
-      "id": 4569,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #29: The Bristol Bike Project | Used bicycle shop | Phone: +44 117 951 9692 | Address: 198-200 Stapleton Rd, Easton, Bristol BS5 0NY, United Kingdom | Rating: 4.5 (175 reviews) | Website: http://www.thebristolbikeproject.org/",
-      "created_at": "2026-12-18 10:26:10"
-    },
-    {
-      "id": 4568,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #28: Electric Bike Sales Bristol | Bicycle Shop | Phone: +44 117 973 4046 | Address: 35a Lower Redland Rd, Redland, Bristol BS6 6TB, United Kingdom | Rating: 4.9 (307 reviews) | Website: https://www.electricbikesales.co.uk/",
-      "created_at": "2026-12-18 10:25:56"
-    },
-    {
-      "id": 4567,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #27: Bristol Bikesmiths | Bicycle Shop | Phone: +44 1275 219464 | Address: 8 Lovelinch Gardens, Long Ashton, Bristol BS41 9AH, United Kingdom | Rating: 4.9 (84 reviews) | Website: https://bristolbikesmiths.com/",
-      "created_at": "2026-12-18 10:25:49"
-    },
-    {
-      "id": 4566,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #26: Bristol UpCycles | Used bicycle shop | Phone: +44 7786 077486 | Address: Fishponds, Bristol And Bath Railway Path, Bristol BS16 3RX, United Kingdom | Rating: 4.5 (144 reviews) | Website: https://www.gumtree.com/profile/account/03ed40f66ec6e048ea7dcf4049276f86",
-      "created_at": "2026-12-18 10:25:42"
-    },
-    {
-      "id": 4565,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #25: Life Cycle Hub | Bicycle Shop | Phone: +44 7884 990920 | Address: 19 Cambridge Rd, Bishopston, Bristol BS7 8PS, United Kingdom | Rating: 4.9 (211 reviews) | Website: http://www.lifecycle.org.uk/cycle-hubs/bristol-cycle-hub",
-      "created_at": "2026-12-18 10:25:04"
-    },
-    {
-      "id": 4564,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Pedal Progression | Bicycle rental service | Phone: +44 117 427 2321 | Address: Ashton Court Golf and Cycle Hub, Abbots Leigh Road, Bristol BS8 3PX, United Kingdom | Rating: 4.9 (143 reviews) | Website: http://www.pedalprogression.com/",
-      "created_at": "2026-12-18 10:24:59"
-    },
-    {
-      "id": 4563,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Mountain Warehouse | Outdoor clothing and equipment shop | Phone: +44 117 930 0851 | Address: 62 Queens Rd, Bristol BS8 1RE, United Kingdom | Rating: 4.5 (45 reviews) | Website: https://www.mountainwarehouse.com/stores/bqr/bristol-queens-road/",
-      "created_at": "2026-12-18 10:24:30"
-    },
-    {
-      "id": 4562,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: The Bike Man | Bicycle repair shop | Phone: +44 117 329 7189 | Address: 276 Gloucester Rd, Bishopston, Bristol BS7 8PB, United Kingdom | Rating: 4.9 (245 reviews) | Website: http://www.thebikemanbristol.com/",
-      "created_at": "2026-12-18 10:24:18"
-    },
-    {
-      "id": 4561,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Insight Cycles | Bicycle repair shop | Phone: +44 117 329 3470 | Address: 63 Stoke Hill, Bristol BS9 1EP, United Kingdom | Rating: 5.0 (102 reviews) | Website: http://www.insightcycles.com/",
-      "created_at": "2026-12-18 10:24:10"
-    },
-    {
-      "id": 4560,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Argos Racing Cycles the most complete in house bike facility in the UK | Bicycle repair shop | Phone: +44 117 972 4730 | Address: Unit 12, Riverside Business Park, St Anne's, St Anne's Rd, Brislington, Bristol BS4 4ED, United Kingdom | Rating: 4.9 (105 reviews) | Website: http://www.argoscycles.com/",
-      "created_at": "2026-12-18 10:24:00"
-    },
-    {
-      "id": 4559,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Mountain Warehouse | Outdoor clothing and equipment shop | Phone: +44 117 930 4301 | Address: 18 Broadmead, Bristol BS1 3HH, United Kingdom | Rating: 4.1 (176 reviews) | Website: https://www.mountainwarehouse.com/stores/bri/bristol/",
-      "created_at": "2026-12-18 10:23:50"
-    },
-    {
-      "id": 4558,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: Certini Bicycle Co | Bicycle Shop | Phone: +44 117 951 4942 | Address: Eastgate Rd, Eastville, Bristol BS5 6XX, United Kingdom | Rating: 4.6 (36 reviews) | Website: https://www.certini.co.uk/",
-      "created_at": "2026-12-18 10:23:38"
-    },
-    {
-      "id": 4557,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Briscycle ltd | Bicycle Shop | Phone: +44 7716 394633 | Address: 12 Sandy Park Rd, Brislington, Bristol BS4 3PE, United Kingdom | Rating: 5.0 (84 reviews) | Website: http://www.briscycle.co.uk/",
-      "created_at": "2026-12-18 10:23:29"
-    },
-    {
-      "id": 4556,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Taunton Leisure | Outdoor clothing and equipment shop | Phone: +44 117 963 7640 | Address: 38-42 Bedminster Parade, Bedminster, Avon, Bristol BS3 4HS, United Kingdom | Rating: 4.8 (676 reviews) | Website: https://www.tauntonleisure.com/",
-      "created_at": "2026-12-18 10:23:23"
-    },
-    {
-      "id": 4555,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Ellis Brigham | Outdoor sports store | Phone: +44 117 974 1157 | Address: 160 Whiteladies Rd, Clifton, Bristol BS8 2XZ, United Kingdom | Rating: 4.7 (521 reviews) | Website: https://www.ellis-brigham.com/stores/bristol?utm_source=gbp",
-      "created_at": "2026-12-18 10:23:15"
-    },
-    {
-      "id": 4554,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: GO Outdoors Cribbs Causeway | Camping store | Phone: +44 344 387 6768 | Address: Unit 1Cc, Centaurus Retail Park, Cribbs Causeway, Patchway, Bristol BS34 5TS, United Kingdom | Rating: 3.8 (295 reviews) | Website: https://www.gooutdoors.co.uk/stores/cribbs-causeway?utm_campaign=GO01445&utm_source=google+listings&utm_medium=organic",
-      "created_at": "2026-12-18 10:23:07"
-    },
-    {
-      "id": 4553,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Blackboy Hill Cycles | Bicycle Shop | Phone: +44 117 973 1420 | Address: 180 Whiteladies Rd, Clifton, Bristol BS8 2XU, United Kingdom | Rating: 3.8 (128 reviews) | Website: http://black-boy-cycles.co.uk/",
-      "created_at": "2026-12-18 10:22:59"
-    },
-    {
-      "id": 4552,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Snow+Rock Bristol Filton | Ski shop | Phone: +44 117 450 9940 | Address: Units 1-3, SHIELD RETAIL CENTRE, Link Rd, Filton, Bristol BS34 7BR, United Kingdom | Rating: 4.1 (478 reviews) | Website: https://www.snowandrock.com/stores/bristol-filton.html?utm_source=ExtNet&utm_medium=BrightLocal",
-      "created_at": "2026-12-18 10:22:46"
-    },
-    {
-      "id": 4551,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Specialized Concept Store | Bicycle Shop | Phone: +44 117 951 4942 | Address: BS, Eastgate Rd, Eastville, Bristol BS5 6XX, United Kingdom | Rating: 4.2 (165 reviews) | Website: http://www.specializedconceptstore.co.uk/bristol-store#intro",
-      "created_at": "2026-12-18 10:22:37"
-    },
-    {
-      "id": 4550,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: BW Cycling | Bicycle Shop | Phone: +44 117 927 2947 | Address: Unit 1-2, Brunel Lock Development, Smeaton Rd, Bristol BS1 6SE, United Kingdom | Rating: 4.9 (161 reviews) | Website: http://www.bwcycling.co.uk/",
-      "created_at": "2026-12-18 10:22:28"
-    },
-    {
-      "id": 4549,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Rollquick Bicycles | Bicycle Shop | Phone: +44 117 251 0220 | Address: 220 Gloucester Rd, Bishopston, Bristol BS7 8NZ, United Kingdom | Rating: 4.9 (241 reviews) | Website: http://www.rollquick.co.uk/",
-      "created_at": "2026-12-18 10:22:19"
-    },
-    {
-      "id": 4548,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Bike Bristol | Bicycle Shop | Phone: +44 117 985 4357 | Address: 359 Church Rd, Bristol BS5 8AQ, United Kingdom | Rating: 5.0 (104 reviews) | Website: http://www.bikebristol.com/",
-      "created_at": "2026-12-18 10:22:10"
-    },
-    {
-      "id": 4547,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Friction Cycles | Bicycle Shop | Phone: +44 117 966 4800 | Address: 30 Cannon St, Bedminster, Bristol BS3 1BN, United Kingdom | Rating: 4.8 (155 reviews) | Website: http://www.frictioncycles.co.uk/",
-      "created_at": "2026-12-18 10:22:03"
-    },
-    {
-      "id": 4546,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: TLD Cycles | Bicycle Shop | Phone: +44 117 924 9550 | Address: 68 Stokes Croft, St Paul's, Bristol BS1 3QU, United Kingdom | Rating: 5.0 (203 reviews) | Website: http://www.tldcycles.co.uk/",
-      "created_at": "2026-12-18 10:21:54"
-    },
-    {
-      "id": 4545,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Evans Cycles | Bicycle Shop | Phone: +44 343 909 3926 | Address: 45 Union St, Bristol BS1 2DL, United Kingdom | Rating: 4.3 (145 reviews) | Website: https://www.evanscycles.com/bristol-union-ev-store-3926",
-      "created_at": "2026-12-18 10:21:46"
-    },
-    {
-      "id": 4544,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: GO Outdoors Bristol | Camping store | Phone: +44 344 387 6810 | Address: Tramway Rd, Brislington, Bristol BS4 3DS, United Kingdom | Rating: 3.8 (659 reviews) | Website: https://www.gooutdoors.co.uk/stores/bristol?utm_campaign=GO01313&utm_source=google+listings&utm_medium=organic",
-      "created_at": "2026-12-18 10:20:01"
-    },
-    {
-      "id": 4543,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Giant Bristol | Bicycle Shop | Phone: +44 1454 620771 | Address: Unit 10, Willow brook centre, Bradley Stoke, Bristol BS32 8BS, United Kingdom | Rating: 4.6 (210 reviews) | Website: https://www.giant-bristol.co.uk/gb",
-      "created_at": "2026-12-18 10:19:54"
-    },
-    {
-      "id": 4542,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped 'Cycling Position' (blacklisted aggregator domain: www.instagram.com).",
-      "created_at": "2026-12-18 10:19:44"
-    },
-    {
-      "id": 4541,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Trek Bicycle Bristol | Bicycle Shop | Phone: +44 117 457 8624 | Address: Embassy House, Queen's Ave, Bristol BS8 1SB, United Kingdom | Rating: 4.6 (477 reviews) | Website: https://www.trekstore.co.uk/bristol-store/?y_source=1_MjAzNDQ2NTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "created_at": "2026-12-18 10:19:38"
-    },
-    {
-      "id": 4540,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Alpkit Bristol | Outdoor clothing and equipment shop | Phone: +44 117 214 1707 | Address: 163 Whiteladies Rd, Redland, Bristol BS8 2RF, United Kingdom | Rating: 4.8 (116 reviews) | Website: https://alpkit.com/pages/bristol",
-      "created_at": "2026-12-18 10:19:31"
-    },
-    {
-      "id": 4539,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 94 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-18 10:19:23"
-    },
-    {
-      "id": 4538,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Bicycle & Outdoor Sports Shops in Bristol, UK' (target 30 new leads)",
-      "created_at": "2026-12-18 10:18:02"
-    },
-    {
-      "id": 4537,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #43: 'Bicycle & Outdoor Sports Shops' in 'Bristol, UK' (Batch Goal: 12 leads).",
-      "created_at": "2026-12-18 10:18:02"
-    },
-    {
-      "id": 4536,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@alorestaurant.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 10:18:02"
-    },
-    {
-      "id": 4535,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@kosttoronto.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 10:18:02"
-    },
-    {
-      "id": 4534,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@byblosdowntown.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 10:18:02"
-    },
-    {
-      "id": 4533,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-18 10:18:01"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 43,
-    "current_city": "Bristol, UK",
-    "current_category": "Bicycle & Outdoor Sports Shops",
-    "total_cycles_completed": 43,
-    "last_run_at": "2026-12-18 10:35:23",
+    "rotation_index": 44,
+    "current_city": "Orlando, FL, USA",
+    "current_category": "Vacation Rental Property Managers",
+    "total_cycles_completed": 44,
+    "last_run_at": "2026-12-18 17:28:16",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
