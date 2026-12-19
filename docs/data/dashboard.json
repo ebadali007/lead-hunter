@@ -2,13 +2,13 @@
   "stats": {
     "date": "2026-12-19",
     "current_dow": 6,
-    "total_leads": 560,
-    "today_leads": 1,
-    "high_priority": 156,
+    "total_leads": 569,
+    "today_leads": 10,
+    "high_priority": 164,
     "hot_leads": 1,
-    "emails_today": 7,
+    "emails_today": 21,
     "daily_email_limit": 60,
-    "whatsapps_today": 0,
+    "whatsapps_today": 1,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 8,
@@ -19,7 +19,7 @@
       "3": 87,
       "4": 69,
       "5": 88,
-      "6": 83
+      "6": 92
     },
     "outreach_dow": {
       "0": 114,
@@ -28,24 +28,24 @@
       "3": 109,
       "4": 102,
       "5": 127,
-      "6": 133
+      "6": 148
     },
-    "lead_growth": "-5.7%",
-    "outreach_growth": "+4.7%",
+    "lead_growth": "+4.5%",
+    "outreach_growth": "+16.5%",
     "filter_counts": {
-      "all": 560,
-      "high_priority": 156,
+      "all": 569,
+      "high_priority": 164,
       "hot": 1,
-      "email_sent": 244,
-      "wa_sent": 132,
-      "high_score": 278
+      "email_sent": 252,
+      "wa_sent": 133,
+      "high_score": 285
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Mississauga, ON, Canada",
-      "category": "Dentists & Family Clinics",
+      "location": "San Antonio, TX, USA",
+      "category": "Mexican Restaurants & Grills",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -903,6 +903,400 @@
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 577,
+      "business_name": "El Catrin Restaurant & Bar",
+      "category": "Mexican restaurant",
+      "location": "San Antonio, TX, USA",
+      "phone": "(210) 500-1347",
+      "email": "info@elcatrin.com",
+      "website": "http://elcatrinsa.com/",
+      "place_url": "https://www.google.com/maps/place/El+Catrin+Restaurant+%26+Bar/data=!4m7!3m6!1s0x865cf5be498a5c77:0x38d55f4b71a3c5af!8m2!3d29.4907662!4d-98.4585661!16s%2Fg%2F11s9rgfrk3!19sChIJd1yKSb71XIYRr8WjcUtf1Tg",
+      "address": "21 Brees Blvd, San Antonio, TX 78209",
+      "rating": 4.5,
+      "reviews_count": 257,
+      "reviews_snippet": "Great atmosphere and fantastic service! The food was good I loved the flavor. I ordered the enchiladas poblanas, the salsa poblana did not taste the way I am typically used to but it certainly still tasty! My only thought was that the food",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 468, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Alamo Heights | El Catrin\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/el-catrin-restaurant-bar-577.html\", \"instagram_url\": \"https://www.instagram.com/elcatrinsa/\", \"facebook_url\": \"https://www.facebook.com/ElCatrinRestaurantBar\", \"contact_form_url\": \"https://www.elcatrinsa.com/contact\", \"screenshot_url\": \"/screenshots/lead_577_el_catrin_restaurant_bar_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_577_el_catrin_restaurant_bar_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_577_el_catrin_restaurant_bar_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"El Catrin’s site lacks HTTPS, instant chat, and local SEO, letting potential customers slip away and eroding trust. These gaps hurt online visibility and conversion rates.\", \"issues_found\": [\"Missing HTTPS/SSL certificate\", \"No instant WhatsApp or 24/7 AI Live Chat widget\", \"Weak Local SEO setup (missing meta description or search‑optimized heading tags)\"], \"recommended_solutions\": [\"Add an SSL certificate to secure the site\", \"Integrate a WhatsApp/Live Chat widget for instant lead capture\", \"Implement local SEO meta tags and structured data\"], \"estimated_revenue_impact\": \"Securing the site and adding live chat can boost online orders by up to 15% and improve local search visibility, driving more walk‑in traffic.\"}",
+      "draft_email_subject": "built a quick website preview for El Catrin Restaurant & Bar",
+      "draft_email_body": "Hey there! I built a quick preview for El Catrin: https://ebadali007.github.io/lead-hunter/demos/el-catrin-restaurant-bar-577.html.\nI saw your 4.5★ reviews but your site is still not secure (HTTP).\nClick the demo to see how a secure, chat‑enabled site could boost orders.\nPay only if you love it—no strings attached.\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi! I made a free mobile demo for El Catrin: https://ebadali007.github.io/lead-hunter/demos/el-catrin-restaurant-bar-577.html. It shows how adding SSL and a chat widget can keep customers from leaving. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-19 16:33:39",
+      "updated_at": "2026-12-19 16:39:00",
+      "screenshot_desktop": "/screenshots/lead_577_el_catrin_restaurant_bar_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_577_el_catrin_restaurant_bar_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/elcatrinsa/",
+      "facebook_url": "https://www.facebook.com/ElCatrinRestaurantBar",
+      "contact_form_url": "https://www.elcatrinsa.com/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/el-catrin-restaurant-bar-577.html",
+      "draft_dm_msg": "Hey! Check out this quick demo I built for El Catrin: https://ebadali007.github.io/lead-hunter/demos/el-catrin-restaurant-bar-577.html. It highlights how a secure site with instant chat can drive more orders—no cost unless you love it.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 468,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Alamo Heights | El Catrin"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/el-catrin-restaurant-bar-577.html",
+        "instagram_url": "https://www.instagram.com/elcatrinsa/",
+        "facebook_url": "https://www.facebook.com/ElCatrinRestaurantBar",
+        "contact_form_url": "https://www.elcatrinsa.com/contact",
+        "screenshot_url": "/screenshots/lead_577_el_catrin_restaurant_bar_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_577_el_catrin_restaurant_bar_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_577_el_catrin_restaurant_bar_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "El Catrin’s site lacks HTTPS, instant chat, and local SEO, letting potential customers slip away and eroding trust. These gaps hurt online visibility and conversion rates.",
+        "issues_found": [
+          "Missing HTTPS/SSL certificate",
+          "No instant WhatsApp or 24/7 AI Live Chat widget",
+          "Weak Local SEO setup (missing meta description or search‑optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Add an SSL certificate to secure the site",
+          "Integrate a WhatsApp/Live Chat widget for instant lead capture",
+          "Implement local SEO meta tags and structured data"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding live chat can boost online orders by up to 15% and improve local search visibility, driving more walk‑in traffic."
+      }
+    },
+    {
+      "id": 576,
+      "business_name": "Tito's Mexican Restaurant",
+      "category": "Mexican restaurant",
+      "location": "San Antonio, TX, USA",
+      "phone": "(210) 212-8226",
+      "email": "info@titosrestaurant.com",
+      "website": "http://titosrestaurant.com/",
+      "place_url": "https://www.google.com/maps/place/Tito%27s+Mexican+Restaurant/data=!4m7!3m6!1s0x865c58af5ba544ed:0x1693c83ab2ebf3fe!8m2!3d29.4141238!4d-98.4909362!16s%2Fg%2F1w9y1j53!19sChIJ7USlW69YXIYR_vPrsjrIkxY",
+      "address": "955 S Alamo St, San Antonio, TX 78205",
+      "rating": 4.3,
+      "reviews_count": 2952,
+      "reviews_snippet": "What a great find when exploring area around downtown. The vibe was definitely local with friendly staff and patrons. Our server, Michael S. set the bar high and delivered. Fresh chips and salsa hit the table with water. Drinks were on poin",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 420, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Tito's Mexican Restaurant | Southtown San Antonio\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/tito-s-mexican-restaurant-576.html\", \"instagram_url\": \"https://www.instagram.com/titosrestaurant/\", \"facebook_url\": \"https://www.facebook.com/profile.php\", \"contact_form_url\": \"https://www.titosrestaurant.com/contact\", \"screenshot_url\": \"/screenshots/lead_576_tito_s_mexican_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_576_tito_s_mexican_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_576_tito_s_mexican_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Tito's Mexican Restaurant has a functional site but it’s not secure and lacks instant chat, causing trust issues and missed lead capture opportunities.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add an HTTPS/SSL certificate to secure the site\", \"Integrate a WhatsApp or AI Live Chat widget for instant lead capture\", \"Optimize site speed and mobile experience for higher conversion\"], \"estimated_revenue_impact\": \"Securing the site and adding instant chat can boost online orders by up to 15% and increase bookings by 10%.\"}",
+      "draft_email_subject": "built a quick website preview for Tito's Mexican Restaurant",
+      "draft_email_body": "Hey Tito's team,\nI built a quick website preview just for you: https://ebadali007.github.io/lead-hunter/demos/tito-s-mexican-restaurant-576.html.\nI noticed your site shows 'Not Secure' and lacks instant chat, which can turn visitors into orders.\nCheck the demo and let me know if you love it—no cost unless you want to upgrade.\nBest,\nZai",
+      "draft_whatsapp_msg": "Hi Tito's! I made a free mobile demo for your restaurant: https://ebadali007.github.io/lead-hunter/demos/tito-s-mexican-restaurant-576.html. It shows how adding HTTPS and a chat widget can boost orders. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-19 16:33:39",
+      "updated_at": "2026-12-19 16:38:34",
+      "screenshot_desktop": "/screenshots/lead_576_tito_s_mexican_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_576_tito_s_mexican_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/titosrestaurant/",
+      "facebook_url": "https://www.facebook.com/profile.php",
+      "contact_form_url": "https://www.titosrestaurant.com/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/tito-s-mexican-restaurant-576.html",
+      "draft_dm_msg": "Hey Tito's, check out this free demo I built: https://ebadali007.github.io/lead-hunter/demos/tito-s-mexican-restaurant-576.html. It highlights how a secure site and live chat can grow your orders.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 420,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Tito's Mexican Restaurant | Southtown San Antonio"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/tito-s-mexican-restaurant-576.html",
+        "instagram_url": "https://www.instagram.com/titosrestaurant/",
+        "facebook_url": "https://www.facebook.com/profile.php",
+        "contact_form_url": "https://www.titosrestaurant.com/contact",
+        "screenshot_url": "/screenshots/lead_576_tito_s_mexican_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_576_tito_s_mexican_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_576_tito_s_mexican_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Tito's Mexican Restaurant has a functional site but it’s not secure and lacks instant chat, causing trust issues and missed lead capture opportunities.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add an HTTPS/SSL certificate to secure the site",
+          "Integrate a WhatsApp or AI Live Chat widget for instant lead capture",
+          "Optimize site speed and mobile experience for higher conversion"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding instant chat can boost online orders by up to 15% and increase bookings by 10%."
+      }
+    },
+    {
+      "id": 575,
+      "business_name": "Los Azulejos Restaurant",
+      "category": "Mexican restaurant",
+      "location": "San Antonio, TX, USA",
+      "phone": "(210) 281-4500",
+      "email": "losazulejosrestaurant@outlook.com",
+      "website": "http://www.losazulejosrestaurant.com/",
+      "place_url": "https://www.google.com/maps/place/Los+Azulejos+Restaurant/data=!4m7!3m6!1s0x865c612337df875f:0xaaf7903da3703a24!8m2!3d29.5373902!4d-98.5256089!16s%2Fg%2F11fqp1m48f!19sChIJX4ffNyNhXIYRJDpwoz2Q96o",
+      "address": "2267 NW Military Hwy #101, San Antonio, TX 78213",
+      "rating": 4.8,
+      "reviews_count": 5294,
+      "reviews_snippet": "We love this place! The food is always delicious, and the drinks are sooo good. Definitely order the 32 oz Aguas Locas, they are absolutely mouthwatering! We got blueberry, strawberry, pineapple, and prickly pear, and you can choose your …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 304, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Los Azulejos Restaurant | San Antonio | Margaritas\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/los-azulejos-restaurant-575.html\", \"instagram_url\": \"https://www.instagram.com/losazulejosrestaurante/\", \"facebook_url\": \"https://www.facebook.com/losazulejosrestaurante\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_575_los_azulejos_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_575_los_azulejos_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_575_los_azulejos_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Los Azulejos Restaurant has a stellar 4.8★ rating but its website is not secure (HTTP) and lacks instant messaging, risking visitor trust and missed orders. The site is mobile‑friendly and has online ordering, yet the missing HTTPS and chat widget create a critical conversion gap.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add an HTTPS/SSL certificate to secure the site and eliminate browser warnings\", \"Integrate a WhatsApp or AI Live Chat widget for instant lead capture and support\", \"Optimize site speed and mobile UX to reduce bounce and improve conversion\"], \"estimated_revenue_impact\": \"Securing the site and adding instant chat can boost trust, lower bounce rates, and increase online orders by up to 15%.\"}",
+      "draft_email_subject": "built a quick website preview for Los Azulejos Restaurant",
+      "draft_email_body": "Hi there! I built a quick preview just for Los Azulejos Restaurant – check it out: https://ebadali007.github.io/lead-hunter/demos/los-azulejos-restaurant-575.html.\nYour 4.8★ rating deserves a secure, chat‑ready site, but right now it's not HTTPS and missing instant messaging.\nNo pressure – pay only if you love it.\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hey! I made a free mobile demo for Los Azulejos Restaurant: https://ebadali007.github.io/lead-hunter/demos/los-azulejos-restaurant-575.html. It shows how a secure site and instant chat can boost orders. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-19 16:33:39",
+      "updated_at": "2026-12-19 16:37:50",
+      "screenshot_desktop": "/screenshots/lead_575_los_azulejos_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_575_los_azulejos_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/losazulejosrestaurante/",
+      "facebook_url": "https://www.facebook.com/losazulejosrestaurante",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/los-azulejos-restaurant-575.html",
+      "draft_dm_msg": "Hi! Check out this quick demo I built for Los Azulejos Restaurant: https://ebadali007.github.io/lead-hunter/demos/los-azulejos-restaurant-575.html. It highlights the missing HTTPS and chat widget that can drive more orders.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 304,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Los Azulejos Restaurant | San Antonio | Margaritas"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/los-azulejos-restaurant-575.html",
+        "instagram_url": "https://www.instagram.com/losazulejosrestaurante/",
+        "facebook_url": "https://www.facebook.com/losazulejosrestaurante",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_575_los_azulejos_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_575_los_azulejos_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_575_los_azulejos_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Los Azulejos Restaurant has a stellar 4.8★ rating but its website is not secure (HTTP) and lacks instant messaging, risking visitor trust and missed orders. The site is mobile‑friendly and has online ordering, yet the missing HTTPS and chat widget create a critical conversion gap.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add an HTTPS/SSL certificate to secure the site and eliminate browser warnings",
+          "Integrate a WhatsApp or AI Live Chat widget for instant lead capture and support",
+          "Optimize site speed and mobile UX to reduce bounce and improve conversion"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding instant chat can boost trust, lower bounce rates, and increase online orders by up to 15%."
+      }
+    },
+    {
+      "id": 574,
+      "business_name": "Casa Catrina",
+      "category": "Mexican restaurant",
+      "location": "San Antonio, TX, USA",
+      "phone": "(210) 469-4059",
+      "email": "manager@casacatrinasa.com",
+      "website": "http://casacatrinasa.com/",
+      "place_url": "https://www.google.com/maps/place/Casa+Catrina/data=!4m7!3m6!1s0x865c59f1b20b519f:0x9042b9766c1ac118!8m2!3d29.4218415!4d-98.4881919!16s%2Fg%2F11w3rfvj1p!19sChIJn1ELsvFZXIYRGMEabHa5QpA",
+      "address": "515 Villita St, San Antonio, TX 78205",
+      "rating": 4.6,
+      "reviews_count": 3568,
+      "reviews_snippet": "Loved the experience here!\nI was walking the river walk and between here and Texas Drink i decided to pick Here and dang  was it the perfect choice! …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 480, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Authentic Mexican Restaurant in San Antonio | Casa Catrina\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/casa-catrina-574.html\", \"instagram_url\": \"https://www.instagram.com/casacatrina.sa/\", \"facebook_url\": \"https://www.facebook.com/137248066146401\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_574_casa_catrina_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_574_casa_catrina_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_574_casa_catrina_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Casa Catrina’s site is missing SSL and a live chat, which can erode trust and turn potential orders into lost traffic. These gaps leave a 4.6★ reputation vulnerable to security warnings and missed conversions.\", \"issues_found\": [\"Missing HTTPS/SSL certificate (Not Secure)\", \"No instant WhatsApp or 24/7 AI Live Chat widget\"], \"recommended_solutions\": [\"Implement an SSL certificate to secure the site\", \"Add a WhatsApp or AI live chat widget to capture leads instantly\", \"Leverage the existing mobile-friendly design to optimize for on‑the‑go diners\"], \"estimated_revenue_impact\": \"Securing the site and adding instant chat can boost online orders by up to 15% by increasing trust and reducing friction.\"}",
+      "draft_email_subject": "built a quick website preview for Casa Catrina",
+      "draft_email_body": "Hey Casa Catrina team,\nI built a quick preview just for you: https://ebadali007.github.io/lead-hunter/demos/casa-catrina-574.html.\nI noticed your site isn’t secure (HTTP) and lacks a chat widget, which can turn visitors into orders.\nCheck the demo and pay only if you love it—no strings attached.\nBest,\nZai Ebad",
+      "draft_whatsapp_msg": "Hey Casa Catrina! I made a free mobile demo just for you: https://ebadali007.github.io/lead-hunter/demos/casa-catrina-574.html. It shows how adding SSL and a chat widget can boost trust and orders—pay only if you love it.",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-19 16:33:39",
+      "updated_at": "2026-12-19 16:37:07",
+      "screenshot_desktop": "/screenshots/lead_574_casa_catrina_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_574_casa_catrina_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/casacatrina.sa/",
+      "facebook_url": "https://www.facebook.com/137248066146401",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/casa-catrina-574.html",
+      "draft_dm_msg": "Hi Casa Catrina, check out this quick demo: https://ebadali007.github.io/lead-hunter/demos/casa-catrina-574.html. It highlights adding SSL and chat to lift orders—no cost unless you love it.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 480,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Authentic Mexican Restaurant in San Antonio | Casa Catrina"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/casa-catrina-574.html",
+        "instagram_url": "https://www.instagram.com/casacatrina.sa/",
+        "facebook_url": "https://www.facebook.com/137248066146401",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_574_casa_catrina_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_574_casa_catrina_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_574_casa_catrina_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Casa Catrina’s site is missing SSL and a live chat, which can erode trust and turn potential orders into lost traffic. These gaps leave a 4.6★ reputation vulnerable to security warnings and missed conversions.",
+        "issues_found": [
+          "Missing HTTPS/SSL certificate (Not Secure)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget"
+        ],
+        "recommended_solutions": [
+          "Implement an SSL certificate to secure the site",
+          "Add a WhatsApp or AI live chat widget to capture leads instantly",
+          "Leverage the existing mobile-friendly design to optimize for on‑the‑go diners"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding instant chat can boost online orders by up to 15% by increasing trust and reducing friction."
+      }
+    },
+    {
+      "id": 569,
+      "business_name": "Maria Bonita Restaurant",
+      "category": "Mexican restaurant",
+      "location": "San Antonio, TX, USA",
+      "phone": "(210) 332-5504",
+      "email": "catering@mariabonitatx.com",
+      "website": "http://www.mariabonitatx.com/",
+      "place_url": "https://www.google.com/maps/place/Maria+Bonita+Restaurant/data=!4m7!3m6!1s0x865c5fba59f0f621:0x8c4034106485b885!8m2!3d29.4954495!4d-98.5564162!16s%2Fg%2F11q3v22b5s!19sChIJIfbwWbpfXIYRhbiFZBA0QIw",
+      "address": "350 Northaven Dr, San Antonio, TX 78229",
+      "rating": 4.6,
+      "reviews_count": 3868,
+      "reviews_snippet": "Excellent service from our server, Lucia. Phenomenal food. They started us off with biscuits for brunch on the house. We ordered a bottle for Mimosas with a selection of different juices, including mole chilaquiles, and the Chef’s huevos …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 488, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"MariaBonitaTX.com |\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/maria-bonita-restaurant-569.html\", \"instagram_url\": \"https://www.instagram.com/mariabonitarestaurantbar/\", \"facebook_url\": \"https://www.facebook.com/SAMariaBonita\", \"contact_form_url\": \"https://mariabonitatx.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_569_maria_bonita_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_569_maria_bonita_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_569_maria_bonita_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Maria Bonita’s site is functional but not secure and lacks key conversion tools, leaving potential customers wary and unconverted. The missing SSL, chat widget, and local SEO meta tags mean you’re missing trust signals and search visibility.\", \"issues_found\": [\"Missing HTTPS/SSL certificate (Not Secure warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors\", \"Weak Local SEO setup (missing meta description and optimized heading tags)\"], \"recommended_solutions\": [\"Add an SSL certificate to secure the site and remove the 'Not Secure' warning\", \"Integrate a WhatsApp or live chat widget for instant lead capture\", \"Implement local SEO meta tags and heading structure to boost search rankings\"], \"estimated_revenue_impact\": \"Securing the site and adding live chat will build trust and capture more orders, potentially increasing online reservations and take‑out sales by 10‑15%.\"}",
+      "draft_email_subject": "built a quick website preview for Maria Bonita Restaurant",
+      "draft_email_body": "Hi Maria Bonita team,\n\nI saw your 4.6★ reviews and love the vibe. Your site is great but not secure and missing a chat widget, which can turn browsers into diners. I built a quick mobile demo just for you: https://ebadali007.github.io/lead-hunter/demos/maria-bonita-restaurant-569.html. Pay only if you love it – no strings attached.\n\nBest,\nZai",
+      "draft_whatsapp_msg": "Hey Maria Bonita! I made a free mobile demo of your site that shows how adding SSL and a chat widget can boost trust and orders: https://ebadali007.github.io/lead-hunter/demos/maria-bonita-restaurant-569.html. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-19 16:33:39",
+      "updated_at": "2026-12-19 16:33:48",
+      "screenshot_desktop": "/screenshots/lead_569_maria_bonita_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_569_maria_bonita_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/mariabonitarestaurantbar/",
+      "facebook_url": "https://www.facebook.com/SAMariaBonita",
+      "contact_form_url": "https://mariabonitatx.com/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/maria-bonita-restaurant-569.html",
+      "draft_dm_msg": "Hi Maria Bonita, I built a quick demo that shows how a secure site and live chat can turn browsers into diners: https://ebadali007.github.io/lead-hunter/demos/maria-bonita-restaurant-569.html. Let me know if you’d like to chat!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 488,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "MariaBonitaTX.com |"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/maria-bonita-restaurant-569.html",
+        "instagram_url": "https://www.instagram.com/mariabonitarestaurantbar/",
+        "facebook_url": "https://www.facebook.com/SAMariaBonita",
+        "contact_form_url": "https://mariabonitatx.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_569_maria_bonita_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_569_maria_bonita_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_569_maria_bonita_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Maria Bonita’s site is functional but not secure and lacks key conversion tools, leaving potential customers wary and unconverted. The missing SSL, chat widget, and local SEO meta tags mean you’re missing trust signals and search visibility.",
+        "issues_found": [
+          "Missing HTTPS/SSL certificate (Not Secure warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors",
+          "Weak Local SEO setup (missing meta description and optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Add an SSL certificate to secure the site and remove the 'Not Secure' warning",
+          "Integrate a WhatsApp or live chat widget for instant lead capture",
+          "Implement local SEO meta tags and heading structure to boost search rankings"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding live chat will build trust and capture more orders, potentially increasing online reservations and take‑out sales by 10‑15%."
       }
     },
     {
@@ -10498,7 +10892,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:18:04",
-      "updated_at": "2026-12-10 19:13:45",
+      "updated_at": "2026-12-19 16:29:20",
       "screenshot_desktop": "/screenshots/lead_28_dalton_salon_desktop.png",
       "screenshot_mobile": "/screenshots/lead_28_dalton_salon_mobile.png",
       "maps_screenshot": "",
@@ -10572,7 +10966,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:17:39",
-      "updated_at": "2026-12-10 19:13:44",
+      "updated_at": "2026-12-19 16:29:20",
       "screenshot_desktop": "/screenshots/lead_25_melissa_timperley_hair_salon_desktop.png",
       "screenshot_mobile": "/screenshots/lead_25_melissa_timperley_hair_salon_mobile.png",
       "maps_screenshot": "",
@@ -18984,6 +19378,312 @@
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 573,
+      "business_name": "La Patrona Restaurant Patio Bar",
+      "category": "Mexican restaurant",
+      "location": "San Antonio, TX, USA",
+      "phone": "(210) 267-9020",
+      "email": "lapatronaonbroadway@gmail.com",
+      "website": "https://www.lapatronarestaurantpatiobar.com/",
+      "place_url": "https://www.google.com/maps/place/La+Patrona+Restaurant+Patio+Bar/data=!4m7!3m6!1s0x865cf5570135875b:0x9d7d53a4992ca5d3!8m2!3d29.5112624!4d-98.4659205!16s%2Fg%2F11w43r4w8t!19sChIJW4c1AVf1XIYR06UsmaRTfZ0",
+      "address": "8142 Broadway, San Antonio, TX 78209",
+      "rating": 4.4,
+      "reviews_count": 561,
+      "reviews_snippet": "1st time here and were a tad reticent after reading some of the reviews about poor service, or the menudo being poorly served -the reason we wanted to go in the first place-. We were pleasantly surprised with not only delicious food but …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 215, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"La Patrona Restaurant Patio Bar\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/la-patrona-restaurant-patio-bar-573.html\", \"instagram_url\": \"https://www.instagram.com/patronasatx/\", \"facebook_url\": \"https://www.facebook.com/p/La-Patrona-Restaurant-Patio-Bar-61558458746538\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_573_la_patrona_restaurant_patio_bar_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_573_la_patrona_restaurant_patio_bar_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_573_la_patrona_restaurant_patio_bar_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"La Patrona’s site is fast and mobile‑friendly, but it lacks instant chat and local SEO, limiting lead capture. With 4.4★ reviews, a quick upgrade can turn visitors into reservations.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads\", \"Weak Local SEO setup (Missing meta description or search‑optimized heading tags)\"], \"recommended_solutions\": [\"Add a WhatsApp/AI Live Chat widget for instant lead capture\", \"Implement local SEO with meta descriptions and optimized heading tags\", \"Optimize the online ordering flow for higher conversions\"], \"estimated_revenue_impact\": \"Adding instant chat and local SEO can lift reservations by ~15% and online orders by ~10%.\"}",
+      "draft_email_subject": "built a quick website preview for La Patrona Restaurant Patio Bar",
+      "draft_email_body": "Hey there! I built a quick mobile‑friendly preview just for La Patrona.\nWith 4.4★ reviews, you have a great base, but adding instant chat and local SEO can boost bookings.\nCheck out the demo: https://ebadali007.github.io/lead-hunter/demos/la-patrona-restaurant-patio-bar-573.html\nNo cost unless you love it—let me know what you think.\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi! I made a free mobile demo for La Patrona. Check it out: https://ebadali007.github.io/lead-hunter/demos/la-patrona-restaurant-patio-bar-573.html. Let me know if you like it!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-19 16:33:39",
+      "updated_at": "2026-12-19 16:36:34",
+      "screenshot_desktop": "/screenshots/lead_573_la_patrona_restaurant_patio_bar_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_573_la_patrona_restaurant_patio_bar_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/patronasatx/",
+      "facebook_url": "https://www.facebook.com/p/La-Patrona-Restaurant-Patio-Bar-61558458746538",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/la-patrona-restaurant-patio-bar-573.html",
+      "draft_dm_msg": "I built a quick demo for La Patrona that shows how adding chat and local SEO can boost orders. Take a look: https://ebadali007.github.io/lead-hunter/demos/la-patrona-restaurant-patio-bar-573.html",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 215,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "La Patrona Restaurant Patio Bar"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/la-patrona-restaurant-patio-bar-573.html",
+        "instagram_url": "https://www.instagram.com/patronasatx/",
+        "facebook_url": "https://www.facebook.com/p/La-Patrona-Restaurant-Patio-Bar-61558458746538",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_573_la_patrona_restaurant_patio_bar_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_573_la_patrona_restaurant_patio_bar_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_573_la_patrona_restaurant_patio_bar_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "La Patrona’s site is fast and mobile‑friendly, but it lacks instant chat and local SEO, limiting lead capture. With 4.4★ reviews, a quick upgrade can turn visitors into reservations.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search‑optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Add a WhatsApp/AI Live Chat widget for instant lead capture",
+          "Implement local SEO with meta descriptions and optimized heading tags",
+          "Optimize the online ordering flow for higher conversions"
+        ],
+        "estimated_revenue_impact": "Adding instant chat and local SEO can lift reservations by ~15% and online orders by ~10%."
+      }
+    },
+    {
+      "id": 572,
+      "business_name": "Palenque Grill La Cantera",
+      "category": "Mexican restaurant",
+      "location": "San Antonio, TX, USA",
+      "phone": "(210) 592-9534",
+      "email": "",
+      "website": "https://palenquegrill.com/",
+      "place_url": "https://www.google.com/maps/place/Palenque+Grill+La+Cantera/data=!4m7!3m6!1s0x865c66867ac0c4ad:0xe37cc885c39d3521!8m2!3d29.5924438!4d-98.6113041!16s%2Fg%2F11bxjh3lhx!19sChIJrcTAeoZmXIYRITWdw4XIfOM",
+      "address": "15900 La Cantera Pkwy Suite #25100, San Antonio, TX 78256",
+      "rating": 4.5,
+      "reviews_count": 4106,
+      "reviews_snippet": "Our first and last time coming. We decided to try this place bc it smelled so good outside! We were sat quickly but our waiter took forever to attend to us. We were given chips and salsa it was sooo good! About 15 mins later a waiter comes",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 563, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Authentic Mexican Restaurant in Texas | Palenque Grill\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/palenque-grill-la-cantera-572.html\", \"instagram_url\": \"https://www.instagram.com/palenque.grill/\", \"facebook_url\": \"https://www.facebook.com/PalenqueGrill\", \"contact_form_url\": \"https://palenquegrill.com/contacto/\", \"screenshot_url\": \"/screenshots/lead_572_palenque_grill_la_cantera_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_572_palenque_grill_la_cantera_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_572_palenque_grill_la_cantera_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Palenque Grill has a solid website but lacks instant lead capture tools. Adding a WhatsApp or AI chat widget can turn visitors into reservations and orders.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add an instant WhatsApp or AI live chat widget to capture leads 24/7\", \"Implement a quick lead‑capture form linked to the chat for immediate follow‑up\", \"Optimize the chat flow to upsell specials and drive online orders\"], \"estimated_revenue_impact\": \"Adding a live chat can boost reservations by up to 15% and convert casual browsers into paying customers, increasing overall online orders.\"}",
+      "draft_email_subject": "built a quick website preview for Palenque Grill La Cantera",
+      "draft_email_body": "Hey Palenque Grill team,\n\nI built a quick preview just for you: https://ebadali007.github.io/lead-hunter/demos/palenque-grill-la-cantera-572.html. Your 4.5★ Google reviews are great, but a live chat widget could turn visitors into reservations. No cost unless you love it – no strings attached.\n\nBest,\nZai",
+      "draft_whatsapp_msg": "Hi Palenque Grill! I made a free mobile demo for you: https://ebadali007.github.io/lead-hunter/demos/palenque-grill-la-cantera-572.html. It shows how a quick chat widget can turn browsers into diners. Let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-19 16:33:39",
+      "updated_at": "2026-12-19 16:35:58",
+      "screenshot_desktop": "/screenshots/lead_572_palenque_grill_la_cantera_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_572_palenque_grill_la_cantera_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/palenque.grill/",
+      "facebook_url": "https://www.facebook.com/PalenqueGrill",
+      "contact_form_url": "https://palenquegrill.com/contacto/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/palenque-grill-la-cantera-572.html",
+      "draft_dm_msg": "Hey Palenque Grill, I built a free demo: https://ebadali007.github.io/lead-hunter/demos/palenque-grill-la-cantera-572.html. It shows how adding a live chat can boost reservations – no cost unless you love it.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 563,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Authentic Mexican Restaurant in Texas | Palenque Grill"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/palenque-grill-la-cantera-572.html",
+        "instagram_url": "https://www.instagram.com/palenque.grill/",
+        "facebook_url": "https://www.facebook.com/PalenqueGrill",
+        "contact_form_url": "https://palenquegrill.com/contacto/",
+        "screenshot_url": "/screenshots/lead_572_palenque_grill_la_cantera_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_572_palenque_grill_la_cantera_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_572_palenque_grill_la_cantera_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Palenque Grill has a solid website but lacks instant lead capture tools. Adding a WhatsApp or AI chat widget can turn visitors into reservations and orders.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add an instant WhatsApp or AI live chat widget to capture leads 24/7",
+          "Implement a quick lead‑capture form linked to the chat for immediate follow‑up",
+          "Optimize the chat flow to upsell specials and drive online orders"
+        ],
+        "estimated_revenue_impact": "Adding a live chat can boost reservations by up to 15% and convert casual browsers into paying customers, increasing overall online orders."
+      }
+    },
+    {
+      "id": 571,
+      "business_name": "Iron Cactus Mexican Restaurant and Margarita Bar",
+      "category": "Mexican restaurant",
+      "location": "San Antonio, TX, USA",
+      "phone": "(210) 224-9835",
+      "email": "ics@ironcactus.com",
+      "website": "https://ironcactus.com/",
+      "place_url": "https://www.google.com/maps/place/Iron+Cactus+Mexican+Restaurant+and+Margarita+Bar/data=!4m7!3m6!1s0x865c58ab10256021:0xe4ccdb2ad45c0b6!8m2!3d29.4250659!4d-98.490837!16s%2Fg%2F1tf7y400!19sChIJIWAlEKtYXIYRtsBFrbLNTA4",
+      "address": "200 River Walk Suite 100, San Antonio, TX 78205",
+      "rating": 4.2,
+      "reviews_count": 8248,
+      "reviews_snippet": "We enjoyed this restaurant so much that we ate here twice this week! We had an amazing table overlooking the River Walk, with gorgeous views, especially as the sun set and the lights came on. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 437, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Iron Cactus Mexican Grill & Margarita Bar — Austin & San Antonio\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/iron-cactus-mexican-restaurant-and-margarita--571.html\", \"instagram_url\": \"https://www.instagram.com/iron_cactus/\", \"facebook_url\": \"https://www.facebook.com/ironcactusaustin\", \"contact_form_url\": \"https://ironcactus.com/book-an-event/\", \"screenshot_url\": \"/screenshots/lead_571_iron_cactus_mexican_restaurant_and_margarita_bar_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_571_iron_cactus_mexican_restaurant_and_margarita_bar_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_571_iron_cactus_mexican_restaurant_and_margarita_bar_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Your site loads fast and offers online ordering, but visitors can’t instantly chat or order via WhatsApp, missing a key conversion channel. Adding a 24/7 live chat widget would capture spontaneous orders and boost engagement.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads\"], \"recommended_solutions\": [\"Add a WhatsApp or AI Live Chat widget for instant ordering\", \"Integrate 24/7 chat support to capture spontaneous inquiries\", \"Enable quick contact options to convert site traffic into reservations\"], \"estimated_revenue_impact\": \"Adding live chat can increase online orders by up to 15% and improve booking conversions.\"}",
+      "draft_email_subject": "built a quick website preview for Iron Cactus Mexican Restaurant and Margarita Bar",
+      "draft_email_body": "Hey Iron Cactus team,\nI built a quick website preview just for you: https://ebadali007.github.io/lead-hunter/demos/iron-cactus-mexican-restaurant-and-margarita--571.html.\nYour 4.2★ Google reviews are great, but you’re missing instant WhatsApp/AI chat to capture spontaneous orders.\nCheck it out—no cost unless you love it.\nLet me know what you think!",
+      "draft_whatsapp_msg": "Hey Iron Cactus! I made a quick demo site just for you: https://ebadali007.github.io/lead-hunter/demos/iron-cactus-mexican-restaurant-and-margarita--571.html. It shows how adding a WhatsApp chat can turn visitors into orders—no cost unless you love it.",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-19 16:33:39",
+      "updated_at": "2026-12-19 16:35:02",
+      "screenshot_desktop": "/screenshots/lead_571_iron_cactus_mexican_restaurant_and_margarita_bar_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_571_iron_cactus_mexican_restaurant_and_margarita_bar_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/iron_cactus/",
+      "facebook_url": "https://www.facebook.com/ironcactusaustin",
+      "contact_form_url": "https://ironcactus.com/book-an-event/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/iron-cactus-mexican-restaurant-and-margarita--571.html",
+      "draft_dm_msg": "Hi Iron Cactus, check out this quick demo I built: https://ebadali007.github.io/lead-hunter/demos/iron-cactus-mexican-restaurant-and-margarita--571.html. It shows how a live chat widget could boost your online orders—no strings attached.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 437,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Iron Cactus Mexican Grill & Margarita Bar — Austin & San Antonio"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/iron-cactus-mexican-restaurant-and-margarita--571.html",
+        "instagram_url": "https://www.instagram.com/iron_cactus/",
+        "facebook_url": "https://www.facebook.com/ironcactusaustin",
+        "contact_form_url": "https://ironcactus.com/book-an-event/",
+        "screenshot_url": "/screenshots/lead_571_iron_cactus_mexican_restaurant_and_margarita_bar_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_571_iron_cactus_mexican_restaurant_and_margarita_bar_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_571_iron_cactus_mexican_restaurant_and_margarita_bar_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Your site loads fast and offers online ordering, but visitors can’t instantly chat or order via WhatsApp, missing a key conversion channel. Adding a 24/7 live chat widget would capture spontaneous orders and boost engagement.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add a WhatsApp or AI Live Chat widget for instant ordering",
+          "Integrate 24/7 chat support to capture spontaneous inquiries",
+          "Enable quick contact options to convert site traffic into reservations"
+        ],
+        "estimated_revenue_impact": "Adding live chat can increase online orders by up to 15% and improve booking conversions."
+      }
+    },
+    {
+      "id": 570,
+      "business_name": "La Fonda On Main",
+      "category": "Mexican restaurant",
+      "location": "San Antonio, TX, USA",
+      "phone": "(210) 733-0621",
+      "email": "info@lafondaonmain.com",
+      "website": "https://www.lafondaonmain.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing",
+      "place_url": "https://www.google.com/maps/place/La+Fonda+On+Main/data=!4m7!3m6!1s0x865c5f6615d201f9:0xcebdc53df7bbf9b2!8m2!3d29.4525282!4d-98.4941689!16s%2Fg%2F1tf6mmpt!19sChIJ-QHSFWZfXIYRsvm79z3Fvc4",
+      "address": "2415 N Main Ave, San Antonio, TX 78212",
+      "rating": 4.5,
+      "reviews_count": 4514,
+      "reviews_snippet": "Tell me why this is my fav patio style restaurant in San Antonio. The service is always great and the food is phenomenal. You have to try their margaritas. They're so good.  They have an appetizer of guac,  queso and salsa. I think it's …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 198, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"La Fonda on Main | Best Mexican Restaurant in San Antonio\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/la-fonda-on-main-570.html\", \"instagram_url\": \"https://www.instagram.com/lafondaonmain/\", \"facebook_url\": \"http://facebook.com/lafondaonmain\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_570_la_fonda_on_main_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_570_la_fonda_on_main_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_570_la_fonda_on_main_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"La Fonda On Main has a solid website but lacks instant messaging to capture walk‑in traffic. Adding a live chat or WhatsApp widget can turn casual visitors into reservations and orders.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add a WhatsApp or AI Live Chat widget for instant lead capture\", \"Optimize mobile experience for quick ordering\", \"Integrate a booking widget to streamline reservations\"], \"estimated_revenue_impact\": \"Adding instant chat can boost online orders by up to 15% and increase reservations by 10%.\"}",
+      "draft_email_subject": "built a quick website preview for La Fonda On Main",
+      "draft_email_body": "Hey there! I built a quick preview of a new website for La Fonda On Main that showcases your 4.5★ reviews and a live chat widget.\nCheck it out here: https://ebadali007.github.io/lead-hunter/demos/la-fonda-on-main-570.html.\nNo strings attached—pay only if you love it. Let me know what you think!\nBest, Zai Ebad Independent Web & App Developer WhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi! I made a free mobile demo for La Fonda On Main that highlights your great reviews and adds instant chat. Take a look: https://ebadali007.github.io/lead-hunter/demos/la-fonda-on-main-570.html. Let me know if you like it!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-19 16:33:39",
+      "updated_at": "2026-12-19 16:34:27",
+      "screenshot_desktop": "/screenshots/lead_570_la_fonda_on_main_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_570_la_fonda_on_main_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/lafondaonmain/",
+      "facebook_url": "http://facebook.com/lafondaonmain",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/la-fonda-on-main-570.html",
+      "draft_dm_msg": "Hey, I built a free mobile demo for La Fonda On Main that showcases your 4.5★ reviews and a live chat widget. Check it out: https://ebadali007.github.io/lead-hunter/demos/la-fonda-on-main-570.html",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 198,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "La Fonda on Main | Best Mexican Restaurant in San Antonio"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/la-fonda-on-main-570.html",
+        "instagram_url": "https://www.instagram.com/lafondaonmain/",
+        "facebook_url": "http://facebook.com/lafondaonmain",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_570_la_fonda_on_main_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_570_la_fonda_on_main_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_570_la_fonda_on_main_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "La Fonda On Main has a solid website but lacks instant messaging to capture walk‑in traffic. Adding a live chat or WhatsApp widget can turn casual visitors into reservations and orders.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add a WhatsApp or AI Live Chat widget for instant lead capture",
+          "Optimize mobile experience for quick ordering",
+          "Integrate a booking widget to streamline reservations"
+        ],
+        "estimated_revenue_impact": "Adding instant chat can boost online orders by up to 15% and increase reservations by 10%."
       }
     },
     {
@@ -31505,7 +32205,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:18:11",
-      "updated_at": "2026-12-10 19:13:46",
+      "updated_at": "2026-12-19 16:29:21",
       "screenshot_desktop": "/screenshots/lead_29_nicky_oliver_hairdressing_desktop.png",
       "screenshot_mobile": "/screenshots/lead_29_nicky_oliver_hairdressing_mobile.png",
       "maps_screenshot": "",
@@ -40614,6 +41314,622 @@
   ],
   "logs": [
     {
+      "id": 4916,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Mexican Restaurants & Grills' in 'San Antonio, TX, USA'. Dispatched 9 outreach messages. Daily emails: 19/60.",
+      "created_at": "2026-12-19 16:39:05"
+    },
+    {
+      "id": 4915,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'El Catrin Restaurant & Bar' at info@elcatrin.com",
+      "created_at": "2026-12-19 16:39:00"
+    },
+    {
+      "id": 4914,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@elcatrin.com",
+      "created_at": "2026-12-19 16:39:00"
+    },
+    {
+      "id": 4913,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'El Catrin Restaurant & Bar' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/el-catrin-restaurant-bar-577.html",
+      "created_at": "2026-12-19 16:38:59"
+    },
+    {
+      "id": 4912,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'El Catrin Restaurant & Bar' -> Desktop: screenshots/lead_577_el_catrin_restaurant_bar_desktop.png | Mobile: screenshots/lead_577_el_catrin_restaurant_bar_mobile.png",
+      "created_at": "2026-12-19 16:38:55"
+    },
+    {
+      "id": 4911,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'El Catrin Restaurant & Bar' (http://elcatrinsa.com/) & capturing screenshots...",
+      "created_at": "2026-12-19 16:38:49"
+    },
+    {
+      "id": 4910,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Tito's Mexican Restaurant' at info@titosrestaurant.com",
+      "created_at": "2026-12-19 16:38:34"
+    },
+    {
+      "id": 4909,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@titosrestaurant.com",
+      "created_at": "2026-12-19 16:38:34"
+    },
+    {
+      "id": 4908,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Tito's Mexican Restaurant' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/tito-s-mexican-restaurant-576.html",
+      "created_at": "2026-12-19 16:38:33"
+    },
+    {
+      "id": 4907,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Tito's Mexican Restaurant' -> Desktop: screenshots/lead_576_tito_s_mexican_restaurant_desktop.png | Mobile: screenshots/lead_576_tito_s_mexican_restaurant_mobile.png",
+      "created_at": "2026-12-19 16:38:30"
+    },
+    {
+      "id": 4906,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Tito's Mexican Restaurant' (http://titosrestaurant.com/) & capturing screenshots...",
+      "created_at": "2026-12-19 16:38:23"
+    },
+    {
+      "id": 4905,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Los Azulejos Restaurant' at losazulejosrestaurant@outlook.com",
+      "created_at": "2026-12-19 16:37:50"
+    },
+    {
+      "id": 4904,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to losazulejosrestaurant@outlook.com",
+      "created_at": "2026-12-19 16:37:50"
+    },
+    {
+      "id": 4903,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Los Azulejos Restaurant' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/los-azulejos-restaurant-575.html",
+      "created_at": "2026-12-19 16:37:49"
+    },
+    {
+      "id": 4902,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Los Azulejos Restaurant' -> Desktop: screenshots/lead_575_los_azulejos_restaurant_desktop.png | Mobile: screenshots/lead_575_los_azulejos_restaurant_mobile.png",
+      "created_at": "2026-12-19 16:37:47"
+    },
+    {
+      "id": 4901,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Los Azulejos Restaurant' (http://www.losazulejosrestaurant.com/) & capturing screenshots...",
+      "created_at": "2026-12-19 16:37:41"
+    },
+    {
+      "id": 4900,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Casa Catrina' at manager@casacatrinasa.com",
+      "created_at": "2026-12-19 16:37:07"
+    },
+    {
+      "id": 4899,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to manager@casacatrinasa.com",
+      "created_at": "2026-12-19 16:37:07"
+    },
+    {
+      "id": 4898,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Casa Catrina' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/casa-catrina-574.html",
+      "created_at": "2026-12-19 16:37:06"
+    },
+    {
+      "id": 4897,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Casa Catrina' -> Desktop: screenshots/lead_574_casa_catrina_desktop.png | Mobile: screenshots/lead_574_casa_catrina_mobile.png",
+      "created_at": "2026-12-19 16:37:03"
+    },
+    {
+      "id": 4896,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Casa Catrina' (http://casacatrinasa.com/) & capturing screenshots...",
+      "created_at": "2026-12-19 16:36:56"
+    },
+    {
+      "id": 4895,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'La Patrona Restaurant Patio Bar' at lapatronaonbroadway@gmail.com",
+      "created_at": "2026-12-19 16:36:34"
+    },
+    {
+      "id": 4894,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to lapatronaonbroadway@gmail.com",
+      "created_at": "2026-12-19 16:36:34"
+    },
+    {
+      "id": 4893,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'La Patrona Restaurant Patio Bar' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/la-patrona-restaurant-patio-bar-573.html",
+      "created_at": "2026-12-19 16:36:33"
+    },
+    {
+      "id": 4892,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'La Patrona Restaurant Patio Bar' -> Desktop: screenshots/lead_573_la_patrona_restaurant_patio_bar_desktop.png | Mobile: screenshots/lead_573_la_patrona_restaurant_patio_bar_mobile.png",
+      "created_at": "2026-12-19 16:36:30"
+    },
+    {
+      "id": 4891,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'La Patrona Restaurant Patio Bar' (https://www.lapatronarestaurantpatiobar.com/) & capturing screenshots...",
+      "created_at": "2026-12-19 16:36:24"
+    },
+    {
+      "id": 4890,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 4/9] Contacted 'Palenque Grill La Cantera' via WhatsApp/Phone at (210) 592-9534",
+      "created_at": "2026-12-19 16:35:58"
+    },
+    {
+      "id": 4889,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (210) 592-9534 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-19 16:35:58"
+    },
+    {
+      "id": 4888,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Palenque Grill La Cantera' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/palenque-grill-la-cantera-572.html",
+      "created_at": "2026-12-19 16:35:58"
+    },
+    {
+      "id": 4887,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Palenque Grill La Cantera' -> Desktop: screenshots/lead_572_palenque_grill_la_cantera_desktop.png | Mobile: screenshots/lead_572_palenque_grill_la_cantera_mobile.png",
+      "created_at": "2026-12-19 16:35:50"
+    },
+    {
+      "id": 4886,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Palenque Grill La Cantera' (https://palenquegrill.com/) & capturing screenshots...",
+      "created_at": "2026-12-19 16:35:34"
+    },
+    {
+      "id": 4885,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Iron Cactus Mexican Restaurant and Margarita Bar' at ics@ironcactus.com",
+      "created_at": "2026-12-19 16:35:02"
+    },
+    {
+      "id": 4884,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to ics@ironcactus.com",
+      "created_at": "2026-12-19 16:35:02"
+    },
+    {
+      "id": 4883,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Iron Cactus Mexican Restaurant and Margarita Bar' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/iron-cactus-mexican-restaurant-and-margarita--571.html",
+      "created_at": "2026-12-19 16:35:02"
+    },
+    {
+      "id": 4882,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Iron Cactus Mexican Restaurant and Margarita Bar' -> Desktop: screenshots/lead_571_iron_cactus_mexican_restaurant_and_margarita_bar_desktop.png | Mobile: screenshots/lead_571_iron_cactus_mexican_restaurant_and_margarita_bar_mobile.png",
+      "created_at": "2026-12-19 16:34:59"
+    },
+    {
+      "id": 4881,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Iron Cactus Mexican Restaurant and Margarita Bar' (https://ironcactus.com/) & capturing screenshots...",
+      "created_at": "2026-12-19 16:34:53"
+    },
+    {
+      "id": 4880,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'La Fonda On Main' at info@lafondaonmain.com",
+      "created_at": "2026-12-19 16:34:27"
+    },
+    {
+      "id": 4879,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@lafondaonmain.com",
+      "created_at": "2026-12-19 16:34:27"
+    },
+    {
+      "id": 4878,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'La Fonda On Main' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/la-fonda-on-main-570.html",
+      "created_at": "2026-12-19 16:34:26"
+    },
+    {
+      "id": 4877,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'La Fonda On Main' -> Desktop: screenshots/lead_570_la_fonda_on_main_desktop.png | Mobile: screenshots/lead_570_la_fonda_on_main_mobile.png",
+      "created_at": "2026-12-19 16:34:23"
+    },
+    {
+      "id": 4876,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'La Fonda On Main' (https://www.lafondaonmain.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing) & capturing screenshots...",
+      "created_at": "2026-12-19 16:34:17"
+    },
+    {
+      "id": 4875,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Maria Bonita Restaurant' at catering@mariabonitatx.com",
+      "created_at": "2026-12-19 16:33:48"
+    },
+    {
+      "id": 4874,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to catering@mariabonitatx.com",
+      "created_at": "2026-12-19 16:33:48"
+    },
+    {
+      "id": 4873,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Maria Bonita Restaurant' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/maria-bonita-restaurant-569.html",
+      "created_at": "2026-12-19 16:33:47"
+    },
+    {
+      "id": 4872,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Maria Bonita Restaurant' -> Desktop: screenshots/lead_569_maria_bonita_restaurant_desktop.png | Mobile: screenshots/lead_569_maria_bonita_restaurant_mobile.png",
+      "created_at": "2026-12-19 16:33:45"
+    },
+    {
+      "id": 4871,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Maria Bonita Restaurant' (http://www.mariabonitatx.com/) & capturing screenshots...",
+      "created_at": "2026-12-19 16:33:39"
+    },
+    {
+      "id": 4870,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Mexican Restaurants & Grills' in 'San Antonio, TX, USA': Saved 9 new unique leads to database.",
+      "created_at": "2026-12-19 16:33:39"
+    },
+    {
+      "id": 4869,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 3 without IG).",
+      "created_at": "2026-12-19 16:33:39"
+    },
+    {
+      "id": 4868,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Sanchos Cantina & Cocina' — no real client Instagram ID found.",
+      "created_at": "2026-12-19 16:33:39"
+    },
+    {
+      "id": 4867,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Bryan's Mexican Grill and Bar' — no real client Instagram ID found.",
+      "created_at": "2026-12-19 16:33:39"
+    },
+    {
+      "id": 4866,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'La Fogata Mexican Cuisine (Vance Jackson)' — no real client Instagram ID found.",
+      "created_at": "2026-12-19 16:33:36"
+    },
+    {
+      "id": 4865,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 24 new real businesses.",
+      "created_at": "2026-12-19 16:33:35"
+    },
+    {
+      "id": 4864,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: El Guacamole Mexican Grill | Mexican restaurant | Phone: (210) 988-6614 | Address: 25020 Blanco Rd #200, San Antonio, TX 78260 | Rating: 4.5 (632 reviews) | Website: https://elguacamolemexicangrilltx.com/",
+      "created_at": "2026-12-19 16:33:35"
+    },
+    {
+      "id": 4863,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Mariachi Bar | Restaurant | Phone: (210) 225-1262 | Address: 218 Produce Row, San Antonio, TX 78207 | Rating: 4.4 (763 reviews) | Website: http://www.mariachibar.com/",
+      "created_at": "2026-12-19 16:33:28"
+    },
+    {
+      "id": 4862,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Guajillo’s The Shortcut to Mexico | Mexican restaurant | Phone: (210) 344-4119 | Address: 1001 Northwest Loop 410, San Antonio, TX 78213 | Rating: 4.2 (2867 reviews) | Website: http://guajillos.com/",
+      "created_at": "2026-12-19 16:33:20"
+    },
+    {
+      "id": 4861,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: TLAHCO MEXICAN KITCHEN | Mexican restaurant | Phone: (210) 239-9457 | Address: 6702 San Pedro Ave, San Antonio, TX 78216 | Rating: 4.4 (2911 reviews) | Website: http://www.tlahcokitchen.com/",
+      "created_at": "2026-12-19 16:33:12"
+    },
+    {
+      "id": 4860,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: La Margarita Mexican Restaurant & Oyster Bar | Mexican restaurant | Phone: (210) 898-1745 | Address: 120 Produce Row, San Antonio, TX 78207 | Rating: 4.3 (4856 reviews) | Website: http://www.lamargarita.com/",
+      "created_at": "2026-12-19 16:33:05"
+    },
+    {
+      "id": 4859,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Sin Yolanda San Antonio | Mexican restaurant | Phone: (210) 272-0133 | Address: 415 E Commerce St, San Antonio, TX 78205 | Rating: 4.4 (342 reviews) | Website: https://sin-yolanda.com/san-antonio?utm_source=google&utm_medium=organic&utm_campaign=sy_google_profiles",
+      "created_at": "2026-12-19 16:32:58"
+    },
+    {
+      "id": 4858,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: La Cabana de Jalisco | Mexican restaurant | Phone: (210) 732-2020 | Address: 727 W Hildebrand Ave, San Antonio, TX 78212 | Rating: 4.6 (594 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-19 16:32:51"
+    },
+    {
+      "id": 4857,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'La Cabana de Jalisco' -> Google Maps listing screenshot saved: screenshots/la_cabana_de_jalisco_0b9c4d_maps.png",
+      "created_at": "2026-12-19 16:32:51"
+    },
+    {
+      "id": 4856,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Mi Tierra Cafe y Panaderia | Mexican restaurant | Phone: (210) 225-1262 | Address: 218 Produce Row, San Antonio, TX 78207 | Rating: 4.4 (25898 reviews) | Website: https://mitierracafe.com/",
+      "created_at": "2026-12-19 16:32:44"
+    },
+    {
+      "id": 4855,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Guadalajara Grill | Mexican restaurant | Phone: (210) 222-1992 | Address: 301 S Alamo St, San Antonio, TX 78205 | Rating: 3.6 (1459 reviews) | Website: http://www.guadalajaragrill.us/",
+      "created_at": "2026-12-19 16:32:37"
+    },
+    {
+      "id": 4854,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Rosario's ComidaMex & Bar | Mexican restaurant | Phone: (210) 223-1806 | Address: 722 S St Mary's St, San Antonio, TX 78205 | Rating: 4.3 (8335 reviews) | Website: https://rosariossa.com/",
+      "created_at": "2026-12-19 16:32:23"
+    },
+    {
+      "id": 4853,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Grand Tequila Mexican Restaurant & Cantina | Mexican restaurant | Phone: (210) 352-5270 | Address: 8723 TX-151, San Antonio, TX 78245 | Rating: 4.0 (4086 reviews) | Website: https://grandtequilarestaurant.com/?utm_source=google",
+      "created_at": "2026-12-19 16:32:09"
+    },
+    {
+      "id": 4852,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Sabor Cocinabar | Mexican restaurant | Phone: (210) 314-7760 | Address: 4331 McCullough Ave, Olmos Park, TX 78212 | Rating: 4.6 (1676 reviews) | Website: https://saborcocinabar.com/",
+      "created_at": "2026-12-19 16:32:02"
+    },
+    {
+      "id": 4851,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: El Catrin Restaurant & Bar | Mexican restaurant | Phone: (210) 500-1347 | Address: 21 Brees Blvd, San Antonio, TX 78209 | Rating: 4.5 (257 reviews) | Website: http://elcatrinsa.com/",
+      "created_at": "2026-12-19 16:31:46"
+    },
+    {
+      "id": 4850,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Sanchos Cantina & Cocina | Restaurant | Phone: (210) 320-1840 | Address: 628 Jackson St, San Antonio, TX 78212 | Rating: 4.3 (2359 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-19 16:31:38"
+    },
+    {
+      "id": 4849,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Sanchos Cantina & Cocina' -> Google Maps listing screenshot saved: screenshots/sanchos_cantina_cocina_91a4bb_maps.png",
+      "created_at": "2026-12-19 16:31:38"
+    },
+    {
+      "id": 4848,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Tito's Mexican Restaurant | Mexican restaurant | Phone: (210) 212-8226 | Address: 955 S Alamo St, San Antonio, TX 78205 | Rating: 4.3 (2952 reviews) | Website: http://titosrestaurant.com/",
+      "created_at": "2026-12-19 16:31:32"
+    },
+    {
+      "id": 4847,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Bryan's Mexican Grill and Bar | Restaurant | Phone: (210) 257-0312 | Address: 6560 Babcock Rd, San Antonio, TX 78249 | Rating: 4.2 (144 reviews) | Website: https://www.tiktok.com/@bryansmexicangrillandbar",
+      "created_at": "2026-12-19 16:31:24"
+    },
+    {
+      "id": 4846,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Los Azulejos Restaurant | Mexican restaurant | Phone: (210) 281-4500 | Address: 2267 NW Military Hwy #101, San Antonio, TX 78213 | Rating: 4.8 (5294 reviews) | Website: http://www.losazulejosrestaurant.com/",
+      "created_at": "2026-12-19 16:31:16"
+    },
+    {
+      "id": 4845,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Casa Catrina | Mexican restaurant | Phone: (210) 469-4059 | Address: 515 Villita St, San Antonio, TX 78205 | Rating: 4.6 (3568 reviews) | Website: http://casacatrinasa.com/",
+      "created_at": "2026-12-19 16:31:10"
+    },
+    {
+      "id": 4844,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: La Patrona Restaurant Patio Bar | Mexican restaurant | Phone: (210) 267-9020 | Address: 8142 Broadway, San Antonio, TX 78209 | Rating: 4.4 (561 reviews) | Website: https://www.lapatronarestaurantpatiobar.com/",
+      "created_at": "2026-12-19 16:31:04"
+    },
+    {
+      "id": 4843,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Palenque Grill La Cantera | Mexican restaurant | Phone: (210) 592-9534 | Address: 15900 La Cantera Pkwy Suite #25100, San Antonio, TX 78256 | Rating: 4.5 (4106 reviews) | Website: https://palenquegrill.com/",
+      "created_at": "2026-12-19 16:30:55"
+    },
+    {
+      "id": 4842,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Iron Cactus Mexican Restaurant and Margarita Bar | Mexican restaurant | Phone: (210) 224-9835 | Address: 200 River Walk Suite 100, San Antonio, TX 78205 | Rating: 4.2 (8248 reviews) | Website: https://ironcactus.com/",
+      "created_at": "2026-12-19 16:30:42"
+    },
+    {
+      "id": 4841,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: La Fogata Mexican Cuisine (Vance Jackson) | Mexican restaurant | Phone: (210) 340-1337 | Address: 2427 Vance Jackson Rd, San Antonio, TX 78213 | Rating: 4.2 (4884 reviews) | Website: https://www.lafogata.com/",
+      "created_at": "2026-12-19 16:30:34"
+    },
+    {
+      "id": 4840,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: La Fonda On Main | Mexican restaurant | Phone: (210) 733-0621 | Address: 2415 N Main Ave, San Antonio, TX 78212 | Rating: 4.5 (4514 reviews) | Website: https://www.lafondaonmain.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing",
+      "created_at": "2026-12-19 16:30:27"
+    },
+    {
+      "id": 4839,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Maria Bonita Restaurant | Mexican restaurant | Phone: (210) 332-5504 | Address: 350 Northaven Dr, San Antonio, TX 78229 | Rating: 4.6 (3868 reviews) | Website: http://www.mariabonitatx.com/",
+      "created_at": "2026-12-19 16:30:19"
+    },
+    {
+      "id": 4838,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 43 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-19 16:30:09"
+    },
+    {
+      "id": 4837,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Mexican Restaurants & Grills in San Antonio, TX, USA' (target 24 new leads)",
+      "created_at": "2026-12-19 16:29:21"
+    },
+    {
+      "id": 4836,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #47: 'Mexican Restaurants & Grills' in 'San Antonio, TX, USA' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-19 16:29:21"
+    },
+    {
+      "id": 4835,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Nicky Oliver Hairdressing' at info@nickyoliver.com",
+      "created_at": "2026-12-19 16:29:21"
+    },
+    {
+      "id": 4834,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@nickyoliver.com",
+      "created_at": "2026-12-19 16:29:21"
+    },
+    {
+      "id": 4833,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Dalton Salon' at hello@daltonstreetsalon.com",
+      "created_at": "2026-12-19 16:29:20"
+    },
+    {
+      "id": 4832,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@daltonstreetsalon.com",
+      "created_at": "2026-12-19 16:29:20"
+    },
+    {
+      "id": 4831,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Melissa Timperley Hair Salon' at appointments@melissa-salons.com",
+      "created_at": "2026-12-19 16:29:20"
+    },
+    {
+      "id": 4830,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to appointments@melissa-salons.com",
+      "created_at": "2026-12-19 16:29:20"
+    },
+    {
+      "id": 4829,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 7/60 emails sent.",
+      "created_at": "2026-12-19 16:29:11"
+    },
+    {
       "id": 4828,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -40696,632 +42012,16 @@
       "module": "SCRAPER",
       "message": "REAL BUSINESS #5: Family Dental Care | Dentist | Phone: +1 289-813-3441 | Address: 790 Burnhamthorpe Rd W #7, Mississauga, ON L5C 4G3, Canada | Rating: 4.9 (265 reviews) | Website: https://www.familydentalcare.ca/",
       "created_at": "2026-12-19 11:19:45"
-    },
-    {
-      "id": 4816,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Family Care Dental | Dental clinic | Phone: +1 905-890-0101 | Address: 1 Glenn Hawthorne Blvd #1, Mississauga, ON L5R 0C2, Canada | Rating: 4.9 (440 reviews) | Website: http://www.familycaredental.ca/",
-      "created_at": "2026-12-19 11:19:38"
-    },
-    {
-      "id": 4815,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Heartland Health - Dental & Medical Clinic Mississauga | Dentist | Phone: (888) 269-2820 | Address: 775 Britannia Rd W #12, Mississauga, ON L5V 2Y1, Canada | Rating: 4.5 (491 reviews) | Website: https://www.heartland-health.ca/?utm_source=GMB_Listing&utm_medium=Organic&utm_campaign=Website_URL",
-      "created_at": "2026-12-19 11:19:32"
-    },
-    {
-      "id": 4814,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Mississauga Family Dentistry | Dentist | Phone: +1 905-896-8116 | Address: 1528 Dundas St W Unit 3, Mississauga, ON L5C 1E4, Canada | Rating: 4.9 (237 reviews) | Website: https://mississaugafamilydentistry.com/",
-      "created_at": "2026-12-19 11:19:23"
-    },
-    {
-      "id": 4813,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Happy Tooth Dental | Dental clinic | Phone: +1 905-803-4444 | Address: 3043 Hurontario St, Mississauga, ON L5A 4E4, Canada | Rating: 5.0 (8 reviews) | Website: http://www.happytoothdental.ca/",
-      "created_at": "2026-12-19 11:19:12"
-    },
-    {
-      "id": 4812,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 26 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-19 11:19:02"
-    },
-    {
-      "id": 4811,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Dentists & Family Clinics in Mississauga, ON, Canada' (target 8 new leads)",
-      "created_at": "2026-12-19 11:18:30"
-    },
-    {
-      "id": 4810,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #46: 'Dentists & Family Clinics' in 'Mississauga, ON, Canada' (Batch Goal: 1 leads).",
-      "created_at": "2026-12-19 11:18:30"
-    },
-    {
-      "id": 4809,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'EBONI & IVORY' at info@eihairextensions.co.uk",
-      "created_at": "2026-12-19 11:18:30"
-    },
-    {
-      "id": 4808,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@eihairextensions.co.uk",
-      "created_at": "2026-12-19 11:18:30"
-    },
-    {
-      "id": 4807,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'News Cafe' at hello@newscafesouthbeach.com",
-      "created_at": "2026-12-19 11:18:29"
-    },
-    {
-      "id": 4806,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@newscafesouthbeach.com",
-      "created_at": "2026-12-19 11:18:29"
-    },
-    {
-      "id": 4805,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'JOEY King St' at accessibility@joeyrestaurants.com",
-      "created_at": "2026-12-19 11:18:28"
-    },
-    {
-      "id": 4804,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to accessibility@joeyrestaurants.com",
-      "created_at": "2026-12-19 11:18:28"
-    },
-    {
-      "id": 4803,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-19 11:18:25"
-    },
-    {
-      "id": 4802,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-19 09:50:44"
-    },
-    {
-      "id": 4801,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-19 03:42:48"
-    },
-    {
-      "id": 4800,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-18 23:48:54"
-    },
-    {
-      "id": 4799,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Italian Restaurants & Pizzerias' in 'Philadelphia, PA, USA'. Dispatched 3 outreach messages. Daily emails: 3/60.",
-      "created_at": "2026-12-18 23:32:04"
-    },
-    {
-      "id": 4798,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
-      "created_at": "2026-12-18 23:32:04"
-    },
-    {
-      "id": 4797,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for admin@ralphsrestaurant.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 23:32:04"
-    },
-    {
-      "id": 4796,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Ralph's Italian Restaurant' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/ralph-s-italian-restaurant-567.html",
-      "created_at": "2026-12-18 23:32:04"
-    },
-    {
-      "id": 4795,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Ralph's Italian Restaurant' -> Desktop: screenshots/lead_567_ralph_s_italian_restaurant_desktop.png | Mobile: screenshots/lead_567_ralph_s_italian_restaurant_mobile.png",
-      "created_at": "2026-12-18 23:32:00"
-    },
-    {
-      "id": 4794,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Ralph's Italian Restaurant' (http://www.ralphsrestaurant.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 23:31:54"
-    },
-    {
-      "id": 4793,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for osteriacontact@amicihospitality.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 23:31:28"
-    },
-    {
-      "id": 4792,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Osteria' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/osteria-566.html",
-      "created_at": "2026-12-18 23:31:27"
-    },
-    {
-      "id": 4791,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Osteria' -> Desktop: screenshots/lead_566_osteria_desktop.png | Mobile: screenshots/lead_566_osteria_mobile.png",
-      "created_at": "2026-12-18 23:31:27"
-    },
-    {
-      "id": 4790,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Osteria' (https://www.osteriaphilly.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 23:31:20"
-    },
-    {
-      "id": 4789,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 3/12] Contacted 'Emilia' via WhatsApp/Phone at (267) 541-2360",
-      "created_at": "2026-12-18 23:30:59"
-    },
-    {
-      "id": 4788,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (267) 541-2360 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-18 23:30:59"
-    },
-    {
-      "id": 4787,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Emilia' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/emilia-565.html",
-      "created_at": "2026-12-18 23:30:59"
-    },
-    {
-      "id": 4786,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Emilia' -> Desktop: screenshots/lead_565_emilia_desktop.png | Mobile: screenshots/lead_565_emilia_mobile.png",
-      "created_at": "2026-12-18 23:30:59"
-    },
-    {
-      "id": 4785,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Emilia' (https://www.emiliaphilly.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 23:30:52"
-    },
-    {
-      "id": 4784,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for littlenonnas@yahoo.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 23:30:30"
-    },
-    {
-      "id": 4783,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Little Nonna's' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/little-nonna-s-564.html",
-      "created_at": "2026-12-18 23:30:29"
-    },
-    {
-      "id": 4782,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Little Nonna's' -> Desktop: screenshots/lead_564_little_nonna_s_desktop.png | Mobile: screenshots/lead_564_little_nonna_s_mobile.png",
-      "created_at": "2026-12-18 23:30:29"
-    },
-    {
-      "id": 4781,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Little Nonna's' (http://littlenonnas.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 23:30:23"
-    },
-    {
-      "id": 4780,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for events@vetricucina.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 23:29:48"
-    },
-    {
-      "id": 4779,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Vetri Cucina' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/vetri-cucina-563.html",
-      "created_at": "2026-12-18 23:29:48"
-    },
-    {
-      "id": 4778,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Vetri Cucina' -> Desktop: screenshots/lead_563_vetri_cucina_desktop.png | Mobile: screenshots/lead_563_vetri_cucina_mobile.png",
-      "created_at": "2026-12-18 23:29:46"
-    },
-    {
-      "id": 4777,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Vetri Cucina' (http://www.vetricucina.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 23:29:39"
-    },
-    {
-      "id": 4776,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for pizzeriastella.events@starr-restaurants.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 23:29:15"
-    },
-    {
-      "id": 4775,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Pizzeria Stella' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/pizzeria-stella-562.html",
-      "created_at": "2026-12-18 23:29:15"
-    },
-    {
-      "id": 4774,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Pizzeria Stella' -> Desktop: screenshots/lead_562_pizzeria_stella_desktop.png | Mobile: screenshots/lead_562_pizzeria_stella_mobile.png",
-      "created_at": "2026-12-18 23:29:14"
-    },
-    {
-      "id": 4773,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Pizzeria Stella' (https://pizzeriastella.net/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs) & capturing screenshots...",
-      "created_at": "2026-12-18 23:29:08"
-    },
-    {
-      "id": 4772,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@pugliapizza.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 23:28:34"
-    },
-    {
-      "id": 4771,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Puglia Pizza' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/puglia-pizza-561.html",
-      "created_at": "2026-12-18 23:28:33"
-    },
-    {
-      "id": 4770,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Puglia Pizza' -> Desktop: screenshots/lead_561_puglia_pizza_desktop.png | Mobile: screenshots/lead_561_puglia_pizza_mobile.png",
-      "created_at": "2026-12-18 23:28:32"
-    },
-    {
-      "id": 4769,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Puglia Pizza' (http://pugliapizza.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 23:28:26"
-    },
-    {
-      "id": 4768,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/12] Contacted 'Pietro's Italian' via WhatsApp/Phone at (215) 735-8090",
-      "created_at": "2026-12-18 23:27:52"
-    },
-    {
-      "id": 4767,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (215) 735-8090 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-18 23:27:52"
-    },
-    {
-      "id": 4766,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Pietro's Italian' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/pietro-s-italian-560.html",
-      "created_at": "2026-12-18 23:27:52"
-    },
-    {
-      "id": 4765,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Pietro's Italian' -> Desktop: screenshots/lead_560_pietro_s_italian_desktop.png | Mobile: screenshots/lead_560_pietro_s_italian_mobile.png",
-      "created_at": "2026-12-18 23:27:51"
-    },
-    {
-      "id": 4764,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Pietro's Italian' (http://www.pietrospizza.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 23:27:45"
-    },
-    {
-      "id": 4763,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for victorcafe@victorcafe.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 23:27:17"
-    },
-    {
-      "id": 4762,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Victor Café' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-victor-caf-559.html",
-      "created_at": "2026-12-18 23:27:17"
-    },
-    {
-      "id": 4761,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Victor Café' -> Desktop: screenshots/lead_559_the_victor_caf_desktop.png | Mobile: screenshots/lead_559_the_victor_caf_mobile.png",
-      "created_at": "2026-12-18 23:27:15"
-    },
-    {
-      "id": 4760,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Victor Café' (http://victorcafe.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 23:27:09"
-    },
-    {
-      "id": 4759,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for luis.oleaphilly@gmail.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 23:26:42"
-    },
-    {
-      "id": 4758,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Olea' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/olea-558.html",
-      "created_at": "2026-12-18 23:26:42"
-    },
-    {
-      "id": 4757,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Olea' -> Desktop: screenshots/lead_558_olea_desktop.png | Mobile: screenshots/lead_558_olea_mobile.png",
-      "created_at": "2026-12-18 23:26:41"
-    },
-    {
-      "id": 4756,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Olea' (http://oleaphilly.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 23:26:35"
-    },
-    {
-      "id": 4755,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@alicephiladelphia.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 23:26:07"
-    },
-    {
-      "id": 4754,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Alice' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/alice-557.html",
-      "created_at": "2026-12-18 23:26:07"
-    },
-    {
-      "id": 4753,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Alice' -> Desktop: screenshots/lead_557_alice_desktop.png | Mobile: screenshots/lead_557_alice_mobile.png",
-      "created_at": "2026-12-18 23:26:06"
-    },
-    {
-      "id": 4752,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Alice' (https://www.alicephiladelphia.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 23:26:00"
-    },
-    {
-      "id": 4751,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/12] Email dispatched directly to 'Osteria Ama Philly' at info@osteriaamaphilly.com",
-      "created_at": "2026-12-18 23:25:32"
-    },
-    {
-      "id": 4750,
-      "level": "INFO",
-      "module": "EMAIL",
-      "message": "[SAFE SIMULATED] info@osteriaamaphilly.com (Bounce Guard: Demo/Unverified domain simulated to protect Gmail reputation)",
-      "created_at": "2026-12-18 23:25:32"
-    },
-    {
-      "id": 4749,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Osteria Ama Philly' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/osteria-ama-philly-556.html",
-      "created_at": "2026-12-18 23:25:32"
-    },
-    {
-      "id": 4748,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Osteria Ama Philly' -> Desktop: screenshots/lead_556_osteria_ama_philly_desktop.png | Mobile: screenshots/lead_556_osteria_ama_philly_mobile.png",
-      "created_at": "2026-12-18 23:25:31"
-    },
-    {
-      "id": 4747,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Osteria Ama Philly' (http://osteriaama-philly.com/) & capturing screenshots...",
-      "created_at": "2026-12-18 23:25:24"
-    },
-    {
-      "id": 4746,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Italian Restaurants & Pizzerias' in 'Philadelphia, PA, USA': Saved 12 new unique leads to database.",
-      "created_at": "2026-12-18 23:25:24"
-    },
-    {
-      "id": 4745,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 12 leads with verified real @IG IDs (skipped 7 without IG).",
-      "created_at": "2026-12-18 23:25:24"
-    },
-    {
-      "id": 4744,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'L'Angolo Ristorante' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 23:25:24"
-    },
-    {
-      "id": 4743,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Angelina's' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 23:25:24"
-    },
-    {
-      "id": 4742,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Giorgio On Pine' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 23:25:12"
-    },
-    {
-      "id": 4741,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Fiorella Pasta' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 23:25:10"
-    },
-    {
-      "id": 4740,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Ristorante Pesto' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 23:25:08"
-    },
-    {
-      "id": 4739,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Dante & Luigi's' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 23:25:06"
-    },
-    {
-      "id": 4738,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Italian Family Pizza' — no real client Instagram ID found.",
-      "created_at": "2026-12-18 23:25:03"
-    },
-    {
-      "id": 4737,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 30 new real businesses.",
-      "created_at": "2026-12-18 23:25:02"
-    },
-    {
-      "id": 4736,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #30: Pizzeria Beddia | Pizza restaurant | Phone: N/A | Address: 1313 N Lee St, Philadelphia, PA 19125 | Rating: 4.6 (1945 reviews) | Website: http://www.pizzeriabeddia.com/",
-      "created_at": "2026-12-18 23:25:02"
-    },
-    {
-      "id": 4735,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #29: Gran Caffe L'Aquila | Italian restaurant | Phone: (215) 568-5600 | Address: 1716 Chestnut St, Philadelphia, PA 19103 | Rating: 4.6 (3515 reviews) | Website: https://grancaffelaquila.com/",
-      "created_at": "2026-12-18 23:24:55"
-    },
-    {
-      "id": 4734,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #28: Radicchio Cafe | Italian restaurant | Phone: (215) 627-6850 | Address: 402 Wood St, Philadelphia, PA 19106 | Rating: 4.6 (626 reviews) | Website: https://www.radicchiocafe.com/",
-      "created_at": "2026-12-18 23:24:47"
-    },
-    {
-      "id": 4733,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #27: Burrata | Italian restaurant | Phone: (215) 465-2200 | Address: 1247 S 13th St, Philadelphia, PA 19147 | Rating: 4.7 (499 reviews) | Website: http://www.burrataphilly.com/",
-      "created_at": "2026-12-18 23:24:38"
-    },
-    {
-      "id": 4732,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #26: Saloon Restaurant | Italian restaurant | Phone: (215) 627-1811 | Address: 750 S 7th St, Philadelphia, PA 19147 | Rating: 4.7 (901 reviews) | Website: https://www.saloonrestaurant.net/",
-      "created_at": "2026-12-18 23:24:31"
-    },
-    {
-      "id": 4731,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #25: Villa di Roma | Italian restaurant | Phone: (215) 592-1295 | Address: 936 S 9th St, Philadelphia, PA 19147 | Rating: 4.6 (1280 reviews) | Website: http://www.villadiroma.com/",
-      "created_at": "2026-12-18 23:24:25"
-    },
-    {
-      "id": 4730,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: ANGELINO'S RESTAURANT | Italian restaurant | Phone: (215) 787-9945 | Address: 849 N 25th St, Philadelphia, PA 19130 | Rating: 4.6 (559 reviews) | Website: https://angelinosfairmount.com/",
-      "created_at": "2026-12-18 23:24:14"
-    },
-    {
-      "id": 4729,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: La Famiglia Ristorante | Italian restaurant | Phone: (215) 922-2803 | Address: 8 S Front St, Philadelphia, PA 19106 | Rating: 4.6 (456 reviews) | Website: https://lafamiglia.com/",
-      "created_at": "2026-12-18 23:24:04"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 46,
-    "current_city": "Mississauga, ON, Canada",
-    "current_category": "Dentists & Family Clinics",
-    "total_cycles_completed": 46,
-    "last_run_at": "2026-12-19 11:21:04",
+    "rotation_index": 47,
+    "current_city": "San Antonio, TX, USA",
+    "current_category": "Mexican Restaurants & Grills",
+    "total_cycles_completed": 47,
+    "last_run_at": "2026-12-19 16:39:05",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
