@@ -15,6 +15,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: lead-hunter-db-push
+  cancel-in-progress: false
+
 jobs:
   autonomous_hunt_and_pitch:
     runs-on: ubuntu-latest

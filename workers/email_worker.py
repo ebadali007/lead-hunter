@@ -6,6 +6,8 @@ from pathlib import Path
 import re
 import smtplib
 import socket
+import ssl
+import time
 from datetime import datetime, timedelta
 from email.header import decode_header
 from email.mime.image import MIMEImage
@@ -18,6 +20,81 @@ from config import settings
 from database import db
 
 BASE_DIR = Path(__file__).resolve().parent.parent
+
+
+def _create_ipv4_connection(host: str, port: int, timeout: float, source_address=None) -> socket.socket:
+    """Resolve IPv4 addresses first to avoid broken/un-PTR'd IPv6 drops on cloud runners."""
+    if timeout is not None and not timeout:
+        raise ValueError("Non-blocking socket (timeout=0) is not supported")
+    last_err: Optional[Exception] = None
+    try:
+        infos = socket.getaddrinfo(host, port, socket.AF_INET, socket.SOCK_STREAM)
+        for af, socktype, proto, _, sa in infos:
+            sock = None
+            try:
+                sock = socket.socket(af, socktype, proto)
+                if timeout is not None:
+                    sock.settimeout(timeout)
+                if source_address:
+                    sock.bind(source_address)
+                sock.connect(sa)
+                return sock
+            except OSError as err:
+                last_err = err
+                if sock is not None:
+                    sock.close()
+    except OSError as err:
+        last_err = err
+    if last_err is not None:
+        return socket.create_connection((host, port), timeout, source_address)
+    return socket.create_connection((host, port), timeout, source_address)
+
+
+class _IPv4SMTP(smtplib.SMTP):
+    def _get_socket(self, host, port, timeout):
+        return _create_ipv4_connection(host, port, timeout, self.source_address)
+
+
+class _IPv4SMTP_SSL(smtplib.SMTP_SSL):
+    def _get_socket(self, host, port, timeout):
+        sock = _create_ipv4_connection(host, port, timeout, self.source_address)
+        return self.context.wrap_socket(sock, server_hostname=self._host)
+
+
+def _send_gmail_smtp(to_addrs: List[str], raw_message: str, timeout: int = 35) -> Tuple[bool, str]:
+    """Send MIME message via IPv4 SMTP_SSL (465) with STARTTLS (587) fallback."""
+    username = (settings.GMAIL_ADDRESS or "").strip()
+    app_password = (settings.GMAIL_APP_PASSWORD or "").replace(" ", "").strip()
+    ctx = ssl.create_default_context()
+    transports = [
+        ("ssl_465", lambda: _IPv4SMTP_SSL(settings.SMTP_HOST, 465, timeout=timeout, context=ctx)),
+        ("starttls_587", lambda: _IPv4SMTP(settings.SMTP_HOST, settings.SMTP_PORT, timeout=timeout)),
+    ]
+    last_err = "SMTP dispatch failed"
+    for idx, (mode, factory) in enumerate(transports):
+        if idx > 0:
+            time.sleep(1.5)
+        stage = "connect"
+        try:
+            with factory() as server:
+                if mode == "starttls_587":
+                    stage = "ehlo_pre_tls"
+                    server.ehlo()
+                    stage = "starttls"
+                    server.starttls(context=ctx)
+                    stage = "ehlo_post_tls"
+                    server.ehlo()
+                else:
+                    stage = "ehlo"
+                    server.ehlo()
+                stage = "login"
+                server.login(username, app_password)
+                stage = "sendmail"
+                server.sendmail(username, to_addrs, raw_message)
+            return True, "SENT"
+        except Exception as exc:
+            last_err = f"{mode}@{stage}: {type(exc).__name__}: {exc}"
+    return False, last_err
 
 
 class GmailWorker:
@@ -390,17 +467,8 @@ class GmailWorker:
             msg_root.attach(part_text)
             msg_root.attach(part_html)
 
-        try:
-            app_password_clean = settings.GMAIL_APP_PASSWORD.replace(" ", "")
-            with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT, timeout=30) as server:
-                server.ehlo()
-                server.starttls()
-                server.ehlo()
-                server.login(settings.GMAIL_ADDRESS, app_password_clean)
-                server.sendmail(settings.GMAIL_ADDRESS, [to_email], msg_root.as_string())
-            return True, "SENT"
-        except Exception as exc:
-            return False, str(exc)
+        ok, info = _send_gmail_smtp([to_email], msg_root.as_string(), timeout=30)
+        return ok, info
 
     async def send_email(
         self,
@@ -891,17 +959,8 @@ class GmailWorker:
             except Exception:
                 pass
 
-        try:
-            app_password_clean = settings.GMAIL_APP_PASSWORD.replace(" ", "")
-            with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT, timeout=35) as server:
-                server.ehlo()
-                server.starttls()
-                server.ehlo()
-                server.login(settings.GMAIL_ADDRESS, app_password_clean)
-                server.sendmail(settings.GMAIL_ADDRESS, [owner_email], msg_root.as_string())
-            return True, f"SENT_{attached_count}_ATTACHMENTS"
-        except Exception as exc:
-            return False, str(exc)
+        ok, info = _send_gmail_smtp([owner_email], msg_root.as_string(), timeout=35)
+        return ok, (f"SENT_{attached_count}_ATTACHMENTS" if ok else info)
 
     async def send_lead_audit_report_to_owner(self, lead: Dict[str, Any]) -> Dict[str, Any]:
         """Async dispatch of lead audit dossier + screenshots to agency owner's personal inbox."""

@@ -96,13 +96,14 @@ class AIEngine:
         # Complex Audit -> llama-3.3-70b-versatile
         # Fast Sales Reply / Filtering -> llama-3.1-8b-instant (with 70b fallback)
         primary_groq = (
-            settings.GROQ_MODEL or "llama-3.3-70b-versatile"
+            settings.GROQ_MODEL or "openai/gpt-oss-20b"
             if use_complex_model
-            else "llama-3.1-8b-instant"
+            else "openai/gpt-oss-20b"
         )
-        groq_candidates = [primary_groq]
-        if "llama-3.3-70b-versatile" not in groq_candidates:
-            groq_candidates.append("llama-3.3-70b-versatile")
+        groq_candidates = []
+        for candidate in [primary_groq, "openai/gpt-oss-20b", "openai/gpt-oss-120b", "llama-3.3-70b-versatile"]:
+            if candidate and candidate not in groq_candidates:
+                groq_candidates.append(candidate)
 
         headers = {
             "Authorization": f"Bearer {settings.GROQ_API_KEY}",
