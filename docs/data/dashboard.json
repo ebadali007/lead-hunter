@@ -1,14 +1,14 @@
 {
   "stats": {
-    "date": "2026-12-18",
-    "current_dow": 5,
-    "total_leads": 559,
-    "today_leads": 31,
+    "date": "2026-12-19",
+    "current_dow": 6,
+    "total_leads": 560,
+    "today_leads": 1,
     "high_priority": 156,
     "hot_leads": 1,
-    "emails_today": 1,
+    "emails_today": 7,
     "daily_email_limit": 60,
-    "whatsapps_today": 6,
+    "whatsapps_today": 0,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 8,
@@ -19,7 +19,7 @@
       "3": 87,
       "4": 69,
       "5": 88,
-      "6": 82
+      "6": 83
     },
     "outreach_dow": {
       "0": 114,
@@ -28,24 +28,24 @@
       "3": 109,
       "4": 102,
       "5": 127,
-      "6": 126
+      "6": 133
     },
-    "lead_growth": "+27.5%",
-    "outreach_growth": "+24.5%",
+    "lead_growth": "-5.7%",
+    "outreach_growth": "+4.7%",
     "filter_counts": {
-      "all": 559,
+      "all": 560,
       "high_priority": 156,
       "hot": 1,
-      "email_sent": 243,
+      "email_sent": 244,
       "wa_sent": 132,
-      "high_score": 277
+      "high_score": 278
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Philadelphia, PA, USA",
-      "category": "Italian Restaurants & Pizzerias",
+      "location": "Mississauga, ON, Canada",
+      "category": "Dentists & Family Clinics",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -895,6 +895,84 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 568,
+      "business_name": "Happy Tooth Dental",
+      "category": "Dental clinic",
+      "location": "Mississauga, ON, Canada",
+      "phone": "+1 905-803-4444",
+      "email": "info@happytoothdental.ca",
+      "website": "http://www.happytoothdental.ca/",
+      "place_url": "https://www.google.com/maps/place/Happy+Tooth+Dental/data=!4m7!3m6!1s0x882b47003bb7658b:0xc9de28b41516cf77!8m2!3d43.581402!4d-79.617435!16s%2Fg%2F11zddthr0j!19sChIJi2W3OwBHK4gRd88WFbQo3sk",
+      "address": "3043 Hurontario St, Mississauga, ON L5A 4E4, Canada",
+      "rating": 5.0,
+      "reviews_count": 8,
+      "reviews_snippet": "Brought my 3 year old daughter here for the first time for a cavity and I have to say, hands down the best service and dentist I have dealt with. Dr. Duaa was very patient and friendly which made the whole experience for my 3 year old easy",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 538, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Happy Tooth Dental | Dental Clinic in Mississauga\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/happy-tooth-dental-568.html\", \"instagram_url\": \"https://www.instagram.com/happytoothdentalca/\", \"facebook_url\": \"https://www.facebook.com/happytoothdental\", \"contact_form_url\": \"https://happytoothdental.ca/wp-content/uploads/2025/08/contact.jpg\", \"screenshot_url\": \"/screenshots/lead_568_happy_tooth_dental_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_568_happy_tooth_dental_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_568_happy_tooth_dental_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.happytoothdental.ca/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Happy Tooth Dental",
+      "draft_email_body": "Hi Happy Tooth Dental team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Mississauga, ON, Canada, so I checked out happytoothdental.ca on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Happy Tooth Dental:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/happy-tooth-dental-568.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Happy Tooth Dental team! Saw your 5.0★ reviews in Mississauga, ON, Canada and noticed a quick mobile conversion gap on happytoothdental.ca. I put together a free modernized website preview for Happy Tooth Dental — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/happy-tooth-dental-568.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-19 11:20:51",
+      "updated_at": "2026-12-19 11:21:03",
+      "screenshot_desktop": "/screenshots/lead_568_happy_tooth_dental_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_568_happy_tooth_dental_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/happytoothdentalca/",
+      "facebook_url": "https://www.facebook.com/happytoothdental",
+      "contact_form_url": "https://happytoothdental.ca/wp-content/uploads/2025/08/contact.jpg",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/happy-tooth-dental-568.html",
+      "draft_dm_msg": "Hey Happy Tooth Dental! Saw your 5.0★ reviews in Mississauga, ON, Canada and whipped up a free modern mobile redesign preview for happytoothdental.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/happy-tooth-dental-568.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 538,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Happy Tooth Dental | Dental Clinic in Mississauga"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/happy-tooth-dental-568.html",
+        "instagram_url": "https://www.instagram.com/happytoothdentalca/",
+        "facebook_url": "https://www.facebook.com/happytoothdental",
+        "contact_form_url": "https://happytoothdental.ca/wp-content/uploads/2025/08/contact.jpg",
+        "screenshot_url": "/screenshots/lead_568_happy_tooth_dental_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_568_happy_tooth_dental_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_568_happy_tooth_dental_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.happytoothdental.ca/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -10568,7 +10646,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:17:24",
-      "updated_at": "2026-12-09 04:40:29",
+      "updated_at": "2026-12-19 11:18:30",
       "screenshot_desktop": "/screenshots/lead_23_eboni_ivory_desktop.png",
       "screenshot_mobile": "/screenshots/lead_23_eboni_ivory_mobile.png",
       "maps_screenshot": "",
@@ -31497,7 +31575,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 12:37:59",
-      "updated_at": "2026-12-09 04:40:28",
+      "updated_at": "2026-12-19 11:18:29",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -31564,7 +31642,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:43:20",
-      "updated_at": "2026-12-09 04:40:27",
+      "updated_at": "2026-12-19 11:18:28",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -40536,6 +40614,209 @@
   ],
   "logs": [
     {
+      "id": 4828,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Dentists & Family Clinics' in 'Mississauga, ON, Canada'. Dispatched 1 outreach messages. Daily emails: 4/60.",
+      "created_at": "2026-12-19 11:21:04"
+    },
+    {
+      "id": 4827,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/1] Email dispatched directly to 'Happy Tooth Dental' at info@happytoothdental.ca",
+      "created_at": "2026-12-19 11:21:03"
+    },
+    {
+      "id": 4826,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@happytoothdental.ca",
+      "created_at": "2026-12-19 11:21:03"
+    },
+    {
+      "id": 4825,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Happy Tooth Dental' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/happy-tooth-dental-568.html",
+      "created_at": "2026-12-19 11:21:02"
+    },
+    {
+      "id": 4824,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Happy Tooth Dental' -> Desktop: screenshots/lead_568_happy_tooth_dental_desktop.png | Mobile: screenshots/lead_568_happy_tooth_dental_mobile.png",
+      "created_at": "2026-12-19 11:20:58"
+    },
+    {
+      "id": 4823,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Happy Tooth Dental' (http://www.happytoothdental.ca/) & capturing screenshots...",
+      "created_at": "2026-12-19 11:20:51"
+    },
+    {
+      "id": 4822,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Dentists & Family Clinics' in 'Mississauga, ON, Canada': Saved 1 new unique leads to database.",
+      "created_at": "2026-12-19 11:20:51"
+    },
+    {
+      "id": 4821,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 8 new real businesses.",
+      "created_at": "2026-12-19 11:20:51"
+    },
+    {
+      "id": 4820,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Derry Family Dental | Dental clinic | Phone: +1 289-804-8339 | Address: 268 Derry Rd W Unit 108, Mississauga, ON L5W 0H6, Canada | Rating: 4.9 (102 reviews) | Website: http://www.derryfamilydental.ca/",
+      "created_at": "2026-12-19 11:20:51"
+    },
+    {
+      "id": 4819,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: City Centre Dentistry | Dental clinic | Phone: +1 905-277-8808 | Address: 1 City Centre Dr, Mississauga, ON L5B 1M2, Canada | Rating: 5.0 (2545 reviews) | Website: https://1citycentredentistry.com/",
+      "created_at": "2026-12-19 11:20:24"
+    },
+    {
+      "id": 4818,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Family Dental Centre | Dentist | Phone: +1 905-890-7144 | Address: 510 Driftcurrent Dr, Mississauga, ON L4Z 4B4, Canada | Rating: 4.9 (29 reviews) | Website: http://drmayajoseph.ca/",
+      "created_at": "2026-12-19 11:20:17"
+    },
+    {
+      "id": 4817,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Family Dental Care | Dentist | Phone: +1 289-813-3441 | Address: 790 Burnhamthorpe Rd W #7, Mississauga, ON L5C 4G3, Canada | Rating: 4.9 (265 reviews) | Website: https://www.familydentalcare.ca/",
+      "created_at": "2026-12-19 11:19:45"
+    },
+    {
+      "id": 4816,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Family Care Dental | Dental clinic | Phone: +1 905-890-0101 | Address: 1 Glenn Hawthorne Blvd #1, Mississauga, ON L5R 0C2, Canada | Rating: 4.9 (440 reviews) | Website: http://www.familycaredental.ca/",
+      "created_at": "2026-12-19 11:19:38"
+    },
+    {
+      "id": 4815,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Heartland Health - Dental & Medical Clinic Mississauga | Dentist | Phone: (888) 269-2820 | Address: 775 Britannia Rd W #12, Mississauga, ON L5V 2Y1, Canada | Rating: 4.5 (491 reviews) | Website: https://www.heartland-health.ca/?utm_source=GMB_Listing&utm_medium=Organic&utm_campaign=Website_URL",
+      "created_at": "2026-12-19 11:19:32"
+    },
+    {
+      "id": 4814,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Mississauga Family Dentistry | Dentist | Phone: +1 905-896-8116 | Address: 1528 Dundas St W Unit 3, Mississauga, ON L5C 1E4, Canada | Rating: 4.9 (237 reviews) | Website: https://mississaugafamilydentistry.com/",
+      "created_at": "2026-12-19 11:19:23"
+    },
+    {
+      "id": 4813,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Happy Tooth Dental | Dental clinic | Phone: +1 905-803-4444 | Address: 3043 Hurontario St, Mississauga, ON L5A 4E4, Canada | Rating: 5.0 (8 reviews) | Website: http://www.happytoothdental.ca/",
+      "created_at": "2026-12-19 11:19:12"
+    },
+    {
+      "id": 4812,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 26 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-19 11:19:02"
+    },
+    {
+      "id": 4811,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Dentists & Family Clinics in Mississauga, ON, Canada' (target 8 new leads)",
+      "created_at": "2026-12-19 11:18:30"
+    },
+    {
+      "id": 4810,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #46: 'Dentists & Family Clinics' in 'Mississauga, ON, Canada' (Batch Goal: 1 leads).",
+      "created_at": "2026-12-19 11:18:30"
+    },
+    {
+      "id": 4809,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'EBONI & IVORY' at info@eihairextensions.co.uk",
+      "created_at": "2026-12-19 11:18:30"
+    },
+    {
+      "id": 4808,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@eihairextensions.co.uk",
+      "created_at": "2026-12-19 11:18:30"
+    },
+    {
+      "id": 4807,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'News Cafe' at hello@newscafesouthbeach.com",
+      "created_at": "2026-12-19 11:18:29"
+    },
+    {
+      "id": 4806,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@newscafesouthbeach.com",
+      "created_at": "2026-12-19 11:18:29"
+    },
+    {
+      "id": 4805,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'JOEY King St' at accessibility@joeyrestaurants.com",
+      "created_at": "2026-12-19 11:18:28"
+    },
+    {
+      "id": 4804,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to accessibility@joeyrestaurants.com",
+      "created_at": "2026-12-19 11:18:28"
+    },
+    {
+      "id": 4803,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
+      "created_at": "2026-12-19 11:18:25"
+    },
+    {
+      "id": 4802,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-19 09:50:44"
+    },
+    {
+      "id": 4801,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-19 03:42:48"
+    },
+    {
+      "id": 4800,
+      "level": "WARN",
+      "module": "EMAIL",
+      "message": "Gmail IMAP check warning: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'",
+      "created_at": "2026-12-18 23:48:54"
+    },
+    {
       "id": 4799,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -41031,219 +41312,16 @@
       "module": "SCRAPER",
       "message": "REAL BUSINESS #23: La Famiglia Ristorante | Italian restaurant | Phone: (215) 922-2803 | Address: 8 S Front St, Philadelphia, PA 19106 | Rating: 4.6 (456 reviews) | Website: https://lafamiglia.com/",
       "created_at": "2026-12-18 23:24:04"
-    },
-    {
-      "id": 4728,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Bistro Romano | Italian restaurant | Phone: (215) 925-8880 | Address: 120 Lombard St, Philadelphia, PA 19147 | Rating: 4.6 (1124 reviews) | Website: http://www.bistroromano.com/",
-      "created_at": "2026-12-18 23:23:57"
-    },
-    {
-      "id": 4727,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Giuseppe & Sons | Italian restaurant | Phone: (215) 399-9199 | Address: 1523 Sansom St, Philadelphia, PA 19102 | Rating: 4.4 (1460 reviews) | Website: https://giuseppesons.com/",
-      "created_at": "2026-12-18 23:23:47"
-    },
-    {
-      "id": 4726,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Paulie Gee’s Slice Shop | Pizza restaurant | Phone: (215) 933-0777 | Address: 412 S 13th St, Philadelphia, PA 19147 | Rating: 4.6 (766 reviews) | Website: http://pauliegee.com/soul-city/",
-      "created_at": "2026-12-18 23:23:40"
-    },
-    {
-      "id": 4725,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Ralph's Italian Restaurant | Italian restaurant | Phone: (215) 627-6011 | Address: 760 S 9th St, Philadelphia, PA 19147 | Rating: 4.4 (1957 reviews) | Website: http://www.ralphsrestaurant.com/",
-      "created_at": "2026-12-18 23:23:31"
-    },
-    {
-      "id": 4724,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: Osteria | Italian restaurant | Phone: (215) 763-0920 | Address: 640 N Broad St, Philadelphia, PA 19130 | Rating: 4.5 (1553 reviews) | Website: https://www.osteriaphilly.com/",
-      "created_at": "2026-12-18 23:23:23"
-    },
-    {
-      "id": 4723,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Emilia | Italian restaurant | Phone: (267) 541-2360 | Address: 2406 Frankford Ave, Philadelphia, PA 19125 | Rating: 4.5 (175 reviews) | Website: https://www.emiliaphilly.com/",
-      "created_at": "2026-12-18 23:23:16"
-    },
-    {
-      "id": 4722,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: L'Angolo Ristorante | Italian restaurant | Phone: (215) 389-4252 | Address: 1415 W Porter St, Philadelphia, PA 19145 | Rating: 4.7 (779 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-18 23:23:08"
-    },
-    {
-      "id": 4721,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'L'Angolo Ristorante' -> Google Maps listing screenshot saved: screenshots/l_angolo_ristorante_f885c4_maps.png",
-      "created_at": "2026-12-18 23:23:08"
-    },
-    {
-      "id": 4720,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Angelina's | Italian restaurant | Phone: (215) 660-9008 | Address: 743 S 8th St, Philadelphia, PA 19147 | Rating: 4.8 (171 reviews) | Website: https://angelinasphiladelphia.com/",
-      "created_at": "2026-12-18 23:23:02"
-    },
-    {
-      "id": 4719,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Giorgio On Pine | Italian restaurant | Phone: (215) 545-6265 | Address: 1328 Pine St, Philadelphia, PA 19107 | Rating: 4.6 (1659 reviews) | Website: https://www.giorgio-on-pine.com/",
-      "created_at": "2026-12-18 23:22:52"
-    },
-    {
-      "id": 4718,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Little Nonna's | Italian restaurant | Phone: (215) 546-2100 | Address: 1234 Locust St, Philadelphia, PA 19107 | Rating: 4.5 (1881 reviews) | Website: http://littlenonnas.com/",
-      "created_at": "2026-12-18 23:22:44"
-    },
-    {
-      "id": 4717,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Vetri Cucina | Italian restaurant | Phone: (215) 732-3478 | Address: 1312 Spruce St, Philadelphia, PA 19107 | Rating: 4.8 (881 reviews) | Website: http://www.vetricucina.com/",
-      "created_at": "2026-12-18 23:22:39"
-    },
-    {
-      "id": 4716,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Pizzeria Stella | Restaurant | Phone: (215) 320-8000 | Address: 420 S 2nd St, Philadelphia, PA 19147 | Rating: 4.6 (1661 reviews) | Website: https://pizzeriastella.net/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
-      "created_at": "2026-12-18 23:22:31"
-    },
-    {
-      "id": 4715,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Fiorella Pasta | Italian restaurant | Phone: (215) 305-9222 | Address: 817 Christian St, Philadelphia, PA 19147 | Rating: 4.7 (999 reviews) | Website: https://fiorellaphilly.com/",
-      "created_at": "2026-12-18 23:22:24"
-    },
-    {
-      "id": 4714,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Puglia Pizza | Pizza restaurant | Phone: (215) 449-0100 | Address: 901 South St, Philadelphia, PA 19147 | Rating: 4.8 (558 reviews) | Website: http://pugliapizza.com/",
-      "created_at": "2026-12-18 23:22:16"
-    },
-    {
-      "id": 4713,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Pietro's Italian | Italian restaurant | Phone: (215) 735-8090 | Address: 1714 Walnut St, Philadelphia, PA 19103 | Rating: 4.4 (1833 reviews) | Website: http://www.pietrospizza.com/",
-      "created_at": "2026-12-18 23:22:09"
-    },
-    {
-      "id": 4712,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: The Victor Café | Italian restaurant | Phone: (215) 468-3040 | Address: 1303 Dickinson St, Philadelphia, PA 19147 | Rating: 4.8 (1990 reviews) | Website: http://victorcafe.com/",
-      "created_at": "2026-12-18 23:22:03"
-    },
-    {
-      "id": 4711,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Olea | Restaurant | Phone: (267) 519-8315 | Address: 232 Arch St, Philadelphia, PA 19106 | Rating: 4.8 (419 reviews) | Website: http://oleaphilly.com/",
-      "created_at": "2026-12-18 23:21:57"
-    },
-    {
-      "id": 4710,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Alice | American restaurant | Phone: (215) 798-6766 | Address: 901 Christian St, Philadelphia, PA 19147 | Rating: 4.7 (248 reviews) | Website: https://www.alicephiladelphia.com/",
-      "created_at": "2026-12-18 23:21:49"
-    },
-    {
-      "id": 4709,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Ristorante Pesto | Italian restaurant | Phone: (215) 336-8380 | Address: 1915 S Broad St, Philadelphia, PA 19148 | Rating: 4.8 (1332 reviews) | Website: http://www.ristorantepesto.com/",
-      "created_at": "2026-12-18 23:21:36"
-    },
-    {
-      "id": 4708,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Osteria Ama Philly | Italian restaurant | Phone: (484) 355-4133 | Address: 1905 Chestnut St, Philadelphia, PA 19103 | Rating: 4.8 (3579 reviews) | Website: http://osteriaama-philly.com/",
-      "created_at": "2026-12-18 23:21:26"
-    },
-    {
-      "id": 4707,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Dante & Luigi's | Italian restaurant | Phone: (215) 922-9501 | Address: 762 S 10th St, Philadelphia, PA 19147 | Rating: 4.7 (1176 reviews) | Website: http://www.danteandluigis.com/",
-      "created_at": "2026-12-18 23:21:21"
-    },
-    {
-      "id": 4706,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Italian Family Pizza | Pizza restaurant | Phone: (215) 801-5198 | Address: 1701 Benjamin Franklin Pkwy, Philadelphia, PA 19103 | Rating: 4.8 (382 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-18 23:21:10"
-    },
-    {
-      "id": 4705,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Italian Family Pizza' -> Google Maps listing screenshot saved: screenshots/italian_family_pizza_e1a0b4_maps.png",
-      "created_at": "2026-12-18 23:21:10"
-    },
-    {
-      "id": 4704,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 94 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-18 23:21:04"
-    },
-    {
-      "id": 4703,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Italian Restaurants & Pizzerias in Philadelphia, PA, USA' (target 30 new leads)",
-      "created_at": "2026-12-18 23:19:53"
-    },
-    {
-      "id": 4702,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #45: 'Italian Restaurants & Pizzerias' in 'Philadelphia, PA, USA' (Batch Goal: 12 leads).",
-      "created_at": "2026-12-18 23:19:53"
-    },
-    {
-      "id": 4701,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for donations@oliverbonacini.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 23:19:53"
-    },
-    {
-      "id": 4700,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Gmail SMTP error for info@antlerkitchenbar.com: Connection unexpectedly closed",
-      "created_at": "2026-12-18 23:19:53"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 45,
-    "current_city": "Philadelphia, PA, USA",
-    "current_category": "Italian Restaurants & Pizzerias",
-    "total_cycles_completed": 45,
-    "last_run_at": "2026-12-18 23:32:04",
+    "rotation_index": 46,
+    "current_city": "Mississauga, ON, Canada",
+    "current_category": "Dentists & Family Clinics",
+    "total_cycles_completed": 46,
+    "last_run_at": "2026-12-19 11:21:04",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
