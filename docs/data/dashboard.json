@@ -2,18 +2,18 @@
   "stats": {
     "date": "2026-12-20",
     "current_dow": 0,
-    "total_leads": 580,
-    "today_leads": 9,
-    "high_priority": 175,
+    "total_leads": 584,
+    "today_leads": 13,
+    "high_priority": 178,
     "hot_leads": 1,
-    "emails_today": 13,
+    "emails_today": 22,
     "daily_email_limit": 60,
-    "whatsapps_today": 2,
+    "whatsapps_today": 3,
     "daily_whatsapp_limit": 45,
     "replies_today": 1,
     "total_replies": 10,
     "leads_dow": {
-      "0": 84,
+      "0": 88,
       "1": 65,
       "2": 93,
       "3": 87,
@@ -22,7 +22,7 @@
       "6": 94
     },
     "outreach_dow": {
-      "0": 129,
+      "0": 139,
       "1": 78,
       "2": 82,
       "3": 109,
@@ -30,22 +30,22 @@
       "5": 127,
       "6": 156
     },
-    "lead_growth": "-10.6%",
-    "outreach_growth": "-17.3%",
+    "lead_growth": "-6.4%",
+    "outreach_growth": "-10.9%",
     "filter_counts": {
-      "all": 580,
-      "high_priority": 175,
+      "all": 584,
+      "high_priority": 178,
       "hot": 1,
-      "email_sent": 258,
-      "wa_sent": 135,
-      "high_score": 294
+      "email_sent": 261,
+      "wa_sent": 136,
+      "high_score": 297
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Salt Lake City, UT, USA",
-      "category": "Ski & Outdoor Gear Stores",
+      "location": "Belfast, Northern Ireland, UK",
+      "category": "Seafood & Grill Restaurants",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -280,6 +280,82 @@
           "Website is broken, offline, or failing to load ()",
           "Visitors clicking from Google Maps hit an error page",
           "Missing working online ordering or appointment booking system"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 592,
+      "business_name": "Stix and Stones City Centre",
+      "category": "Steak house",
+      "location": "Belfast, Northern Ireland, UK",
+      "phone": "+44 28 9031 9418",
+      "email": "info@stixandstonesbelfast.co.uk",
+      "website": "https://www.stixandstonesbelfast.co.uk/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile",
+      "place_url": "https://www.google.com/maps/place/Stix+and+Stones+City+Centre/data=!4m7!3m6!1s0x48610857f022744d:0x3c7500fcf1d92c36!8m2!3d54.596792!4d-5.9330992!16s%2Fg%2F1q6jz5kjs!19sChIJTXQi8FcIYUgRNizZ8fwAdTw",
+      "address": "44-46 Upper Queen St, Belfast BT1 6FD, United Kingdom",
+      "rating": 4.4,
+      "reviews_count": 2573,
+      "reviews_snippet": "If I’m spending around £40 on a steak at a steakhouse, I expect it to be cooked for me. I decided to give this place a try because both the menu and website advertise “Let Bertha Cook For You”, referring to their charcoal oven. So I ordered",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 436, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Steak & Seafood Restaurant | Stix & Stones | Belfast\"}, \"buying_signal\": \"💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)\", \"buying_signal_score\": 90, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/stix-and-stones-city-centre-592.html\", \"instagram_url\": \"https://www.instagram.com/stixandstonesbelfastrestaurant/\", \"facebook_url\": \"https://www.facebook.com/stixandstonesbelfast\", \"contact_form_url\": \"https://www.stixandstonesbelfast.co.uk/contact\", \"screenshot_url\": \"/screenshots/lead_592_stix_and_stones_city_centre_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_592_stix_and_stones_city_centre_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_592_stix_and_stones_city_centre_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.stixandstonesbelfast.co.uk/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Stix and Stones City Centre",
+      "draft_email_body": "Hi Stix and Stones City Centre team (quick note for the owner),\n\nLoved seeing your 4.4★ reviews in Belfast, Northern Ireland, UK, so I checked out stixandstonesbelfast.co.uk on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Stix and Stones City Centre:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/stix-and-stones-city-centre-592.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Stix and Stones City Centre team! Saw your 4.4★ reviews in Belfast, Northern Ireland, UK and noticed a quick mobile conversion gap on stixandstonesbelfast.co.uk. I put together a free modernized website preview for Stix and Stones City Centre — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/stix-and-stones-city-centre-592.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-20 16:48:09",
+      "updated_at": "2026-12-20 16:49:44",
+      "screenshot_desktop": "/screenshots/lead_592_stix_and_stones_city_centre_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_592_stix_and_stones_city_centre_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/stixandstonesbelfastrestaurant/",
+      "facebook_url": "https://www.facebook.com/stixandstonesbelfast",
+      "contact_form_url": "https://www.stixandstonesbelfast.co.uk/contact",
+      "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+      "buying_signal_score": 90,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/stix-and-stones-city-centre-592.html",
+      "draft_dm_msg": "Hey Stix and Stones City Centre! Saw your 4.4★ reviews in Belfast, Northern Ireland, UK and whipped up a free modern mobile redesign preview for stixandstonesbelfast.co.uk: 👉 https://ebadali007.github.io/lead-hunter/demos/stix-and-stones-city-centre-592.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 436,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Steak & Seafood Restaurant | Stix & Stones | Belfast"
+        },
+        "buying_signal": "💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT)",
+        "buying_signal_score": 90,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/stix-and-stones-city-centre-592.html",
+        "instagram_url": "https://www.instagram.com/stixandstonesbelfastrestaurant/",
+        "facebook_url": "https://www.facebook.com/stixandstonesbelfast",
+        "contact_form_url": "https://www.stixandstonesbelfast.co.uk/contact",
+        "screenshot_url": "/screenshots/lead_592_stix_and_stones_city_centre_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_592_stix_and_stones_city_centre_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_592_stix_and_stones_city_centre_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.stixandstonesbelfast.co.uk/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
@@ -903,6 +979,164 @@
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 591,
+      "business_name": "Stock Kitchen & Bar",
+      "category": "Irish restaurant",
+      "location": "Belfast, Northern Ireland, UK",
+      "phone": "+44 28 9024 0014",
+      "email": "",
+      "website": "http://www.stockbelfast.com/",
+      "place_url": "https://www.google.com/maps/place/Stock+Kitchen+%26+Bar/data=!4m7!3m6!1s0x4861097005d36d17:0xe81f927f2328d437!8m2!3d54.5959364!4d-5.9215472!16s%2Fg%2F11hz064jq6!19sChIJF23TBXAJYUgRN9QoI3-SH-g",
+      "address": "1st, Oxford St, Belfast BT1 4FG, United Kingdom",
+      "rating": 4.6,
+      "reviews_count": 448,
+      "reviews_snippet": "A pint of Guinness and an oyster was only £9.50, so the price was really good. The oysters did not seem very fresh to us, but the staff were lovely, friendly and helpful. My friend and I were very happy with the bar staff and their service.",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 259, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"STOCK KITCHEN & BAR \\n – STOCK KITCHEN & BAR\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/stock-kitchen-bar-591.html\", \"instagram_url\": \"https://www.instagram.com/stock_kitchen_bar/\", \"facebook_url\": \"\", \"contact_form_url\": \"http://www.stockbelfast.com/pages/contact\", \"screenshot_url\": \"/screenshots/lead_591_stock_kitchen_bar_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_591_stock_kitchen_bar_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_591_stock_kitchen_bar_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Stock Kitchen & Bar’s site is not secure and lacks key conversion tools, hurting trust and lead capture. With 4.6★ reviews, visitors expect a modern, secure experience that turns clicks into bookings.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Add an HTTPS/SSL certificate for secure browsing and trust\", \"Integrate an instant WhatsApp or live chat widget to capture leads instantly\", \"Implement local SEO meta tags and structured data to improve search visibility\"], \"estimated_revenue_impact\": \"Secure site and instant chat can boost conversion by 15‑20%, turning more visitors into reservations and online orders.\"}",
+      "draft_email_subject": "built a quick website preview for Stock Kitchen & Bar",
+      "draft_email_body": "Hi, I built a quick preview for Stock Kitchen & Bar that shows how a secure, mobile‑friendly site can turn your 4.6★ reviews into more bookings. Check it out: https://ebadali007.github.io/lead-hunter/demos/stock-kitchen-bar-591.html. No cost unless you love it. Let me know what you think.",
+      "draft_whatsapp_msg": "Hey! I made a free mobile demo for Stock Kitchen & Bar that highlights the missing HTTPS and chat widget. Take a look: https://ebadali007.github.io/lead-hunter/demos/stock-kitchen-bar-591.html. Let me know if you want to upgrade.",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-20 16:48:09",
+      "updated_at": "2026-12-20 16:49:13",
+      "screenshot_desktop": "/screenshots/lead_591_stock_kitchen_bar_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_591_stock_kitchen_bar_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/stock_kitchen_bar/",
+      "facebook_url": "",
+      "contact_form_url": "http://www.stockbelfast.com/pages/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/stock-kitchen-bar-591.html",
+      "draft_dm_msg": "I built a quick demo for Stock Kitchen & Bar that shows how a secure site can boost bookings. Check it: https://ebadali007.github.io/lead-hunter/demos/stock-kitchen-bar-591.html.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 259,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "STOCK KITCHEN & BAR \n – STOCK KITCHEN & BAR"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/stock-kitchen-bar-591.html",
+        "instagram_url": "https://www.instagram.com/stock_kitchen_bar/",
+        "facebook_url": "",
+        "contact_form_url": "http://www.stockbelfast.com/pages/contact",
+        "screenshot_url": "/screenshots/lead_591_stock_kitchen_bar_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_591_stock_kitchen_bar_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_591_stock_kitchen_bar_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Stock Kitchen & Bar’s site is not secure and lacks key conversion tools, hurting trust and lead capture. With 4.6★ reviews, visitors expect a modern, secure experience that turns clicks into bookings.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Add an HTTPS/SSL certificate for secure browsing and trust",
+          "Integrate an instant WhatsApp or live chat widget to capture leads instantly",
+          "Implement local SEO meta tags and structured data to improve search visibility"
+        ],
+        "estimated_revenue_impact": "Secure site and instant chat can boost conversion by 15‑20%, turning more visitors into reservations and online orders."
+      }
+    },
+    {
+      "id": 589,
+      "business_name": "Millar’s Grill & Seafood",
+      "category": "Seafood restaurant",
+      "location": "Belfast, Northern Ireland, UK",
+      "phone": "+44 28 9049 0873",
+      "email": "info@millarsgrillandseafood.co.uk",
+      "website": "http://www.millarsgrillandseafood.com/",
+      "place_url": "https://www.google.com/maps/place/Millar%E2%80%99s+Grill+%26+Seafood/data=!4m7!3m6!1s0x4861098b77f5a555:0xe566d812c00d907d!8m2!3d54.5982325!4d-5.9211391!16s%2Fg%2F11vkrplh4b!19sChIJVaX1d4sJYUgRfZANwBLYZuU",
+      "address": "1D, Belfast BT1 3LG, United Kingdom",
+      "rating": 4.5,
+      "reviews_count": 302,
+      "reviews_snippet": "Went for my brothers graduation yesterday and everything was incredible! We were almost an hour early for our booking and the staff were very accommodating, setting a table for us immediately and having us sat within minutes. Less than 5 …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 402, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Your Site Title | Discover and Dine Today\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/millar-s-grill-seafood-589.html\", \"instagram_url\": \"https://www.instagram.com/millarsgrillandseafood/\", \"facebook_url\": \"https://www.facebook.com/profile.php\", \"contact_form_url\": \"http://www.millarsgrillandseafood.com/privatebookings\", \"screenshot_url\": \"/screenshots/lead_589_millar_s_grill_seafood_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_589_millar_s_grill_seafood_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_589_millar_s_grill_seafood_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Millar’s Grill & Seafood has a functional site but it’s not secure and lacks instant chat, which can deter potential customers and hurt trust. These gaps leave money on the table and risk losing bookings to competitors.\", \"issues_found\": [\"Missing HTTPS/SSL security certificate (Not Secure warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors\"], \"recommended_solutions\": [\"Add an SSL certificate to secure the site and eliminate the Not Secure warning\", \"Integrate an instant WhatsApp or live chat widget to capture leads 24/7\", \"Optimize load time to stay below 300 ms for a smoother user experience\"], \"estimated_revenue_impact\": \"Securing the site and adding instant chat can boost trust, reduce bounce, and increase online orders/bookings by up to 15%.\"}",
+      "draft_email_subject": "built a quick website preview for Millar’s Grill & Seafood",
+      "draft_email_body": "Hey there!\nI built a quick preview just for Millar’s Grill & Seafood.\nCheck out the live demo: https://ebadali007.github.io/lead-hunter/demos/millar-s-grill-seafood-589.html.\nIt shows how a secure HTTPS site with instant chat can boost trust and bookings.\nNo cost unless you love it – no strings attached. Let me know what you think!",
+      "draft_whatsapp_msg": "Hi! I’ve put together a free mobile demo for Millar’s Grill & Seafood: https://ebadali007.github.io/lead-hunter/demos/millar-s-grill-seafood-589.html.\nIt highlights a secure site and instant chat that can help convert more diners.\nLet me know if you’d like to discuss!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-20 16:48:09",
+      "updated_at": "2026-12-20 16:48:19",
+      "screenshot_desktop": "/screenshots/lead_589_millar_s_grill_seafood_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_589_millar_s_grill_seafood_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/millarsgrillandseafood/",
+      "facebook_url": "https://www.facebook.com/profile.php",
+      "contact_form_url": "http://www.millarsgrillandseafood.com/privatebookings",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/millar-s-grill-seafood-589.html",
+      "draft_dm_msg": "Hey! Check out this quick demo for Millar’s Grill & Seafood: https://ebadali007.github.io/lead-hunter/demos/millar-s-grill-seafood-589.html – it shows how a secure, chat-enabled site can boost bookings.\nLet me know if you’re interested!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 402,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Your Site Title | Discover and Dine Today"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/millar-s-grill-seafood-589.html",
+        "instagram_url": "https://www.instagram.com/millarsgrillandseafood/",
+        "facebook_url": "https://www.facebook.com/profile.php",
+        "contact_form_url": "http://www.millarsgrillandseafood.com/privatebookings",
+        "screenshot_url": "/screenshots/lead_589_millar_s_grill_seafood_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_589_millar_s_grill_seafood_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_589_millar_s_grill_seafood_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Millar’s Grill & Seafood has a functional site but it’s not secure and lacks instant chat, which can deter potential customers and hurt trust. These gaps leave money on the table and risk losing bookings to competitors.",
+        "issues_found": [
+          "Missing HTTPS/SSL security certificate (Not Secure warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors"
+        ],
+        "recommended_solutions": [
+          "Add an SSL certificate to secure the site and eliminate the Not Secure warning",
+          "Integrate an instant WhatsApp or live chat widget to capture leads 24/7",
+          "Optimize load time to stay below 300 ms for a smoother user experience"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding instant chat can boost trust, reduce bounce, and increase online orders/bookings by up to 15%."
       }
     },
     {
@@ -19775,6 +20009,82 @@
       }
     },
     {
+      "id": 590,
+      "business_name": "Fish City Belfast",
+      "category": "Fish and seafood restaurant",
+      "location": "Belfast, Northern Ireland, UK",
+      "phone": "+44 28 9023 1000",
+      "email": "events@fish-city.com",
+      "website": "https://www.fish-city.com/",
+      "place_url": "https://www.google.com/maps/place/Fish+City+Belfast/data=!4m7!3m6!1s0x48610855cb6e4b63:0xdc5dae70e977d639!8m2!3d54.5990565!4d-5.9259262!16s%2Fg%2F11cp7n0smf!19sChIJY0tuy1UIYUgROdZ36XCuXdw",
+      "address": "33 Ann St, Belfast BT1 4EB, United Kingdom",
+      "rating": 4.2,
+      "reviews_count": 2377,
+      "reviews_snippet": "Just want to share my experience with this Fish City restaurant. Was in this restaurant few times before Covid but only managed to go and try their food again last week. Just have to say, staff are friendly and accommodating as usual and …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 252, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Fish City | Belfast Seafood Restaurant | Fish City\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/fish-city-belfast-590.html\", \"instagram_url\": \"https://www.instagram.com/fishcitybelfast/\", \"facebook_url\": \"https://www.facebook.com/fishcitybelfast\", \"contact_form_url\": \"https://www.fish-city.com/contact\", \"screenshot_url\": \"/screenshots/lead_590_fish_city_belfast_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_590_fish_city_belfast_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_590_fish_city_belfast_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Fish City Belfast has a solid website but lacks an instant chat to capture walk‑in and online leads. Adding a 24/7 chat widget would turn casual visitors into confirmed orders.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add an instant WhatsApp/AI chat widget to capture leads in real time\", \"Integrate a 24/7 AI chatbot for immediate customer support and booking assistance\", \"Deploy the custom live demo site to showcase features and upsell opportunities\"], \"estimated_revenue_impact\": \"Adding instant chat can boost online orders by up to 15% by converting more visitors into bookings.\"}",
+      "draft_email_subject": "built a quick website preview for Fish City Belfast",
+      "draft_email_body": "Hey there! I saw Fish City Belfast has 4.2★ reviews and an upgrade opportunity. I built a quick live demo just for you: https://ebadali007.github.io/lead-hunter/demos/fish-city-belfast-590.html. No cost unless you love it. Let me know what you think!",
+      "draft_whatsapp_msg": "Hi! I made a quick demo for Fish City Belfast: https://ebadali007.github.io/lead-hunter/demos/fish-city-belfast-590.html. No strings attached—just let me know if you like it!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-20 16:48:09",
+      "updated_at": "2026-12-20 16:48:45",
+      "screenshot_desktop": "/screenshots/lead_590_fish_city_belfast_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_590_fish_city_belfast_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/fishcitybelfast/",
+      "facebook_url": "https://www.facebook.com/fishcitybelfast",
+      "contact_form_url": "https://www.fish-city.com/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/fish-city-belfast-590.html",
+      "draft_dm_msg": "Hey! Check out this free mobile demo I built for Fish City Belfast: https://ebadali007.github.io/lead-hunter/demos/fish-city-belfast-590.html. Let me know if you want to upgrade!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 252,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Fish City | Belfast Seafood Restaurant | Fish City"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/fish-city-belfast-590.html",
+        "instagram_url": "https://www.instagram.com/fishcitybelfast/",
+        "facebook_url": "https://www.facebook.com/fishcitybelfast",
+        "contact_form_url": "https://www.fish-city.com/contact",
+        "screenshot_url": "/screenshots/lead_590_fish_city_belfast_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_590_fish_city_belfast_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_590_fish_city_belfast_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Fish City Belfast has a solid website but lacks an instant chat to capture walk‑in and online leads. Adding a 24/7 chat widget would turn casual visitors into confirmed orders.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add an instant WhatsApp/AI chat widget to capture leads in real time",
+          "Integrate a 24/7 AI chatbot for immediate customer support and booking assistance",
+          "Deploy the custom live demo site to showcase features and upsell opportunities"
+        ],
+        "estimated_revenue_impact": "Adding instant chat can boost online orders by up to 15% by converting more visitors into bookings."
+      }
+    },
+    {
       "id": 586,
       "business_name": "Outdoor Adventures Rental Shop, University of Utah",
       "category": "Outdoor clothing and equipment shop",
@@ -33263,7 +33573,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:43:09",
-      "updated_at": "2026-12-08 20:00:29",
+      "updated_at": "2026-12-20 16:46:42",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -33330,7 +33640,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:57",
-      "updated_at": "2026-12-08 20:00:28",
+      "updated_at": "2026-12-20 16:46:41",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -42052,7 +42362,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:33",
-      "updated_at": "2026-12-08 20:00:27",
+      "updated_at": "2026-12-20 16:46:40",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -42165,6 +42475,321 @@
     }
   ],
   "logs": [
+    {
+      "id": 5121,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Seafood & Grill Restaurants' in 'Belfast, Northern Ireland, UK'. Dispatched 4 outreach messages. Daily emails: 20/60.",
+      "created_at": "2026-12-20 16:49:51"
+    },
+    {
+      "id": 5120,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/4] Email dispatched directly to 'Stix and Stones City Centre' at info@stixandstonesbelfast.co.uk",
+      "created_at": "2026-12-20 16:49:44"
+    },
+    {
+      "id": 5119,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@stixandstonesbelfast.co.uk",
+      "created_at": "2026-12-20 16:49:44"
+    },
+    {
+      "id": 5118,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Stix and Stones City Centre' -> 💬 REVIEW PAIN SIGNAL (BOOKING/CONTACT) | Demo: https://ebadali007.github.io/lead-hunter/demos/stix-and-stones-city-centre-592.html",
+      "created_at": "2026-12-20 16:49:43"
+    },
+    {
+      "id": 5117,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Stix and Stones City Centre' -> Desktop: screenshots/lead_592_stix_and_stones_city_centre_desktop.png | Mobile: screenshots/lead_592_stix_and_stones_city_centre_mobile.png",
+      "created_at": "2026-12-20 16:49:40"
+    },
+    {
+      "id": 5116,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Stix and Stones City Centre' (https://www.stixandstonesbelfast.co.uk/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile) & capturing screenshots...",
+      "created_at": "2026-12-20 16:49:34"
+    },
+    {
+      "id": 5115,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 3/4] Contacted 'Stock Kitchen & Bar' via WhatsApp/Phone at +44 28 9024 0014",
+      "created_at": "2026-12-20 16:49:13"
+    },
+    {
+      "id": 5114,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 28 9024 0014 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-20 16:49:13"
+    },
+    {
+      "id": 5113,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Stock Kitchen & Bar' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/stock-kitchen-bar-591.html",
+      "created_at": "2026-12-20 16:49:13"
+    },
+    {
+      "id": 5112,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Stock Kitchen & Bar' -> Desktop: screenshots/lead_591_stock_kitchen_bar_desktop.png | Mobile: screenshots/lead_591_stock_kitchen_bar_mobile.png",
+      "created_at": "2026-12-20 16:49:09"
+    },
+    {
+      "id": 5111,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Stock Kitchen & Bar' (http://www.stockbelfast.com/) & capturing screenshots...",
+      "created_at": "2026-12-20 16:49:00"
+    },
+    {
+      "id": 5110,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/4] Email dispatched directly to 'Fish City Belfast' at events@fish-city.com",
+      "created_at": "2026-12-20 16:48:45"
+    },
+    {
+      "id": 5109,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to events@fish-city.com",
+      "created_at": "2026-12-20 16:48:45"
+    },
+    {
+      "id": 5108,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Fish City Belfast' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/fish-city-belfast-590.html",
+      "created_at": "2026-12-20 16:48:45"
+    },
+    {
+      "id": 5107,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Fish City Belfast' -> Desktop: screenshots/lead_590_fish_city_belfast_desktop.png | Mobile: screenshots/lead_590_fish_city_belfast_mobile.png",
+      "created_at": "2026-12-20 16:48:43"
+    },
+    {
+      "id": 5106,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Fish City Belfast' (https://www.fish-city.com/) & capturing screenshots...",
+      "created_at": "2026-12-20 16:48:36"
+    },
+    {
+      "id": 5105,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/4] Email dispatched directly to 'Millar’s Grill & Seafood' at info@millarsgrillandseafood.co.uk",
+      "created_at": "2026-12-20 16:48:19"
+    },
+    {
+      "id": 5104,
+      "level": "INFO",
+      "module": "EMAIL",
+      "message": "[SAFE SIMULATED] info@millarsgrillandseafood.co.uk (Bounce Guard: Demo/Unverified domain simulated to protect Gmail reputation)",
+      "created_at": "2026-12-20 16:48:19"
+    },
+    {
+      "id": 5103,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Millar’s Grill & Seafood' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/millar-s-grill-seafood-589.html",
+      "created_at": "2026-12-20 16:48:19"
+    },
+    {
+      "id": 5102,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Millar’s Grill & Seafood' -> Desktop: screenshots/lead_589_millar_s_grill_seafood_desktop.png | Mobile: screenshots/lead_589_millar_s_grill_seafood_mobile.png",
+      "created_at": "2026-12-20 16:48:15"
+    },
+    {
+      "id": 5101,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Millar’s Grill & Seafood' (http://www.millarsgrillandseafood.com/) & capturing screenshots...",
+      "created_at": "2026-12-20 16:48:09"
+    },
+    {
+      "id": 5100,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Seafood & Grill Restaurants' in 'Belfast, Northern Ireland, UK': Saved 4 new unique leads to database.",
+      "created_at": "2026-12-20 16:48:09"
+    },
+    {
+      "id": 5099,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 4 leads with verified real @IG IDs (skipped 3 without IG).",
+      "created_at": "2026-12-20 16:48:09"
+    },
+    {
+      "id": 5098,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Chowder Up Seafood' — no real client Instagram ID found.",
+      "created_at": "2026-12-20 16:48:09"
+    },
+    {
+      "id": 5097,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Shed Grill & Seafood' — no real client Instagram ID found.",
+      "created_at": "2026-12-20 16:48:09"
+    },
+    {
+      "id": 5096,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Mourne Seafood Bar' — no real client Instagram ID found.",
+      "created_at": "2026-12-20 16:48:02"
+    },
+    {
+      "id": 5095,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 7 new real businesses.",
+      "created_at": "2026-12-20 16:48:00"
+    },
+    {
+      "id": 5094,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Chowder Up Seafood | Seafood restaurant | Phone: N/A | Address: East Bridge St, Belfast BT1 3NQ, United Kingdom | Rating: 4.2 (25 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-20 16:48:00"
+    },
+    {
+      "id": 5093,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Chowder Up Seafood' -> Google Maps listing screenshot saved: screenshots/chowder_up_seafood_024139_maps.png",
+      "created_at": "2026-12-20 16:48:00"
+    },
+    {
+      "id": 5092,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Stix and Stones City Centre | Steak house | Phone: +44 28 9031 9418 | Address: 44-46 Upper Queen St, Belfast BT1 6FD, United Kingdom | Rating: 4.4 (2573 reviews) | Website: https://www.stixandstonesbelfast.co.uk/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile",
+      "created_at": "2026-12-20 16:47:53"
+    },
+    {
+      "id": 5091,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Stock Kitchen & Bar | Irish restaurant | Phone: +44 28 9024 0014 | Address: 1st, Oxford St, Belfast BT1 4FG, United Kingdom | Rating: 4.6 (448 reviews) | Website: http://www.stockbelfast.com/",
+      "created_at": "2026-12-20 16:47:46"
+    },
+    {
+      "id": 5090,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Fish City Belfast | Fish and seafood restaurant | Phone: +44 28 9023 1000 | Address: 33 Ann St, Belfast BT1 4EB, United Kingdom | Rating: 4.2 (2377 reviews) | Website: https://www.fish-city.com/",
+      "created_at": "2026-12-20 16:47:38"
+    },
+    {
+      "id": 5089,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Shed Grill & Seafood | Steak house | Phone: +44 28 9013 6051 | Address: 17 Brunswick St, Belfast BT2 7GE, United Kingdom | Rating: 4.3 (139 reviews) | Website: http://www.shedbelfast.com/",
+      "created_at": "2026-12-20 16:47:32"
+    },
+    {
+      "id": 5088,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Mourne Seafood Bar | Seafood restaurant | Phone: +44 28 9024 8544 | Address: 34-36 Bank St, Belfast BT1 1HL, United Kingdom | Rating: 4.5 (2040 reviews) | Website: https://www.mourneseafood.com/",
+      "created_at": "2026-12-20 16:47:20"
+    },
+    {
+      "id": 5087,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Millar’s Grill & Seafood | Seafood restaurant | Phone: +44 28 9049 0873 | Address: 1D, Belfast BT1 3LG, United Kingdom | Rating: 4.5 (302 reviews) | Website: http://www.millarsgrillandseafood.com/",
+      "created_at": "2026-12-20 16:47:12"
+    },
+    {
+      "id": 5086,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 7 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-20 16:47:05"
+    },
+    {
+      "id": 5085,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Seafood & Grill Restaurants in Belfast, Northern Ireland, UK' (target 24 new leads)",
+      "created_at": "2026-12-20 16:46:42"
+    },
+    {
+      "id": 5084,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #50: 'Seafood & Grill Restaurants' in 'Belfast, Northern Ireland, UK' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-20 16:46:42"
+    },
+    {
+      "id": 5083,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Alo' at info@alorestaurant.com",
+      "created_at": "2026-12-20 16:46:42"
+    },
+    {
+      "id": 5082,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@alorestaurant.com",
+      "created_at": "2026-12-20 16:46:42"
+    },
+    {
+      "id": 5081,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'KŌST' at info@kosttoronto.com",
+      "created_at": "2026-12-20 16:46:41"
+    },
+    {
+      "id": 5080,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@kosttoronto.com",
+      "created_at": "2026-12-20 16:46:41"
+    },
+    {
+      "id": 5079,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Byblos Downtown' at info@byblosdowntown.com",
+      "created_at": "2026-12-20 16:46:40"
+    },
+    {
+      "id": 5078,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@byblosdowntown.com",
+      "created_at": "2026-12-20 16:46:40"
+    },
+    {
+      "id": 5077,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 13/60 emails sent.",
+      "created_at": "2026-12-20 16:46:31"
+    },
     {
       "id": 5076,
       "level": "SUCCESS",
@@ -42549,331 +43174,16 @@
       "module": "SCRAPER",
       "message": "REAL BUSINESS #24: The Sport Loft | Outdoor sports store | Phone: (801) 272-3701 | Address: 4678 Highland Dr, Millcreek, UT 84117 | Rating: 4.7 (156 reviews) | Website: http://thesportloft.com/",
       "created_at": "2026-12-20 10:00:04"
-    },
-    {
-      "id": 5021,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Christy Sports SLC Olympus Hills | Ski rental service | Phone: (801) 272-5550 | Address: 3939 Wasatch Blvd Ste 16, Salt Lake City, UT 84124 | Rating: 4.8 (318 reviews) | Website: https://www.christysports.com/store-locations/olympus-hills.html?utm_source=google&utm_medium=organic&utm_campaign=gbp_website&utm_content=1773",
-      "created_at": "2026-12-20 09:59:58"
-    },
-    {
-      "id": 5020,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Milosport | Snowboard shop | Phone: (801) 487-8600 | Address: 3119 E 3300 S, Salt Lake City, UT 84109 | Rating: 4.8 (512 reviews) | Website: http://www.milosport.com/",
-      "created_at": "2026-12-20 09:59:48"
-    },
-    {
-      "id": 5019,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Ski 'N See Millcreek | Ski shop | Phone: (801) 312-9525 | Address: 3131 E 3300 S, Salt Lake City, UT 84109 | Rating: 4.7 (168 reviews) | Website: https://www.skinsee.com/",
-      "created_at": "2026-12-20 09:59:40"
-    },
-    {
-      "id": 5018,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: IME/International Mountain Equipment | Outdoor sports store | Phone: (801) 484-8073 | Address: 3265 E 3300 S, Millcreek, UT 84109 | Rating: 4.9 (340 reviews) | Website: https://imeut.com/",
-      "created_at": "2026-12-20 09:59:35"
-    },
-    {
-      "id": 5017,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Utah Ski & Golf | Ski shop | Phone: (801) 355-9088 | Address: 134 W 600 S, Salt Lake City, UT 84101 | Rating: 4.3 (187 reviews) | Website: http://www.utahskigolf.com/",
-      "created_at": "2026-12-20 09:59:29"
-    },
-    {
-      "id": 5016,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: Wasatch Touring - Ski, Bicycle, Paddle Shop | Bicycle Shop | Phone: (801) 359-9361 | Address: 702 E 100 S, Salt Lake City, UT 84102 | Rating: 4.7 (333 reviews) | Website: https://www.wasatchtouring.com/",
-      "created_at": "2026-12-20 09:59:24"
-    },
-    {
-      "id": 5015,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Big Powder Ski Shop | Ski shop | Phone: (801) 893-1199 | Address: 2237 S State St, Salt Lake City, UT 84115 | Rating: 4.6 (91 reviews) | Website: http://bigpowderskishop.com/",
-      "created_at": "2026-12-20 09:59:17"
-    },
-    {
-      "id": 5014,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Gear Rush Online Consignment | Consignment shop | Phone: (385) 202-7196 | Address: 53 W Truman Ave, South Salt Lake, UT 84115 | Rating: 4.5 (26 reviews) | Website: http://gearrush.com/",
-      "created_at": "2026-12-20 09:59:10"
-    },
-    {
-      "id": 5013,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Ski 'N See Salt Lake City | Ski shop | Phone: (801) 333-7767 | Address: 102 W 500 S, Salt Lake City, UT 84101 | Rating: 4.5 (217 reviews) | Website: https://www.skinsee.com/",
-      "created_at": "2026-12-20 09:59:05"
-    },
-    {
-      "id": 5012,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Ski Trucks | Ski shop | Phone: (801) 595-0919 | Address: 1260 W North Temple St, Salt Lake City, UT 84116 | Rating: 4.7 (453 reviews) | Website: http://www.skitrucks.com/",
-      "created_at": "2026-12-20 09:59:00"
-    },
-    {
-      "id": 5011,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Equipt Expedition Outfitters | Outdoor sports store | Phone: (866) 703-1026 | Address: 1005 Bending River Rd W A, Salt Lake City, UT 84104 | Rating: 4.9 (106 reviews) | Website: http://www.equipt1.com/",
-      "created_at": "2026-12-20 09:58:55"
-    },
-    {
-      "id": 5010,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Outdoor Adventures Rental Shop, University of Utah | Outdoor clothing and equipment shop | Phone: (801) 581-8516 | Address: 1836 Student Life Way, Salt Lake City, UT 84112 | Rating: 3.9 (100 reviews) | Website: https://campusrec.utah.edu/outdoor-adventures/rental/index.php",
-      "created_at": "2026-12-20 09:58:49"
-    },
-    {
-      "id": 5009,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Lone Pine Gear Exchange | Ski shop | Phone: (801) 406-1078 | Address: 2835 E 3300 S, Millcreek, UT 84109 | Rating: 4.8 (487 reviews) | Website: https://lonepinegearx.com/",
-      "created_at": "2026-12-20 09:58:43"
-    },
-    {
-      "id": 5008,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Backcountry West Valley City | Retail Store | Outdoor sports store | Phone: (801) 736-6665 | Address: 2607 S 3200 W Ste A, West Valley City, UT 84119 | Rating: 4.3 (946 reviews) | Website: https://www.backcountry.com/sc/retail-store-west-valley",
-      "created_at": "2026-12-20 09:58:34"
-    },
-    {
-      "id": 5007,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Cotopaxi Salt Lake | Outdoor clothing and equipment shop | Phone: (385) 528-0855 | Address: 74 S Main St, Salt Lake City, UT 84101 | Rating: 4.6 (221 reviews) | Website: http://www.cotopaxi.com/",
-      "created_at": "2026-12-20 09:58:29"
-    },
-    {
-      "id": 5006,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: The Gear Room: Ski Shop | Climbing Gear | Used Gear | Ski shop | Phone: (801) 839-2217 | Address: 3422 Fort Union Blvd, Cottonwood Heights, UT 84121 | Rating: 4.9 (1311 reviews) | Website: https://www.thegearroom.com/",
-      "created_at": "2026-12-20 09:58:22"
-    },
-    {
-      "id": 5005,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Canyon Sports | Ski rental service | Phone: (801) 322-4220 | Address: 517 S 200 W, Salt Lake City, UT 84101 | Rating: 4.8 (406 reviews) | Website: https://www.canyonsports.com/",
-      "created_at": "2026-12-20 09:58:13"
-    },
-    {
-      "id": 5004,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: REI | Camping store | Phone: (801) 486-2100 | Address: 3285 E 3300 S, Salt Lake City, UT 84109 | Rating: 4.3 (1180 reviews) | Website: https://www.rei.com/stores/salt-lake-city?y_source=1_MTQ1MzQzOS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
-      "created_at": "2026-12-20 09:58:05"
-    },
-    {
-      "id": 5003,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Backcountry Outlet - Millcreek | Ski shop | Phone: (385) 799-5458 | Address: 2927 E 3300 S, Salt Lake City, UT 84109 | Rating: 4.6 (722 reviews) | Website: https://www.backcountry.com/campaign/backcountry-outlet?srsltid=AfmBOooooG9YMhWsZl0UjPT003V8DcEUNcc6b1b9ArwTwjuZh_kcxtiG",
-      "created_at": "2026-12-20 09:56:22"
-    },
-    {
-      "id": 5002,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: evo Salt Lake | Ski shop | Phone: (385) 379-3172 | Address: 660 S 400 W Ste 300, Salt Lake City, UT 84101 | Rating: 4.7 (581 reviews) | Website: https://www.evo.com/pages/locations-salt-lake-city?utm_source=GMBlisting&utm_medium=organic",
-      "created_at": "2026-12-20 09:56:16"
-    },
-    {
-      "id": 5001,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Sports Den | Sporting goods store | Phone: (801) 582-5611 | Address: 1350 S Foothill Dr, Salt Lake City, UT 84108 | Rating: 4.9 (1482 reviews) | Website: http://sportsden.com/",
-      "created_at": "2026-12-20 09:56:08"
-    },
-    {
-      "id": 5000,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Patagonia Outlet | Outdoor clothing and equipment shop | Phone: (801) 466-2226 | Address: 2292 Highland Dr, Salt Lake City, UT 84106 | Rating: 4.3 (761 reviews) | Website: https://www.patagonia.com/stores/ut/salt-lake-city/2292-south-highland-drive/store_saltlakecity.html",
-      "created_at": "2026-12-20 09:56:00"
-    },
-    {
-      "id": 4999,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Wonderland Gear Exchange | Outdoor clothing and equipment shop | Phone: (801) 346-9110 | Address: 660 S 400 W #100, Salt Lake City, UT 84101 | Rating: 4.8 (41 reviews) | Website: https://wonderlandgearexchange.com/saltlakecity",
-      "created_at": "2026-12-20 09:55:53"
-    },
-    {
-      "id": 4998,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 55 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-20 09:55:46"
-    },
-    {
-      "id": 4997,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Ski & Outdoor Gear Stores in Salt Lake City, UT, USA' (target 24 new leads)",
-      "created_at": "2026-12-20 09:54:49"
-    },
-    {
-      "id": 4996,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #49: 'Ski & Outdoor Gear Stores' in 'Salt Lake City, UT, USA' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-20 09:54:49"
-    },
-    {
-      "id": 4995,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #1] Dispatched conversion sequence email to 'Yorkview Family Dental Clinic' at info@yorkviewdentaltoronto.com",
-      "created_at": "2026-12-20 09:54:49"
-    },
-    {
-      "id": 4994,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@yorkviewdentaltoronto.com",
-      "created_at": "2026-12-20 09:54:49"
-    },
-    {
-      "id": 4993,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #1] Dispatched conversion sequence email to 'West Village Dental Clinic' at info@westvillagedental.ca",
-      "created_at": "2026-12-20 09:54:48"
-    },
-    {
-      "id": 4992,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@westvillagedental.ca",
-      "created_at": "2026-12-20 09:54:48"
-    },
-    {
-      "id": 4991,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #1] Dispatched conversion sequence email to 'City Dental on Bay' at bay@citydentaltoronto.com",
-      "created_at": "2026-12-20 09:54:48"
-    },
-    {
-      "id": 4990,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to bay@citydentaltoronto.com",
-      "created_at": "2026-12-20 09:54:48"
-    },
-    {
-      "id": 4989,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-20 09:54:45"
-    },
-    {
-      "id": 4988,
-      "level": "INFO",
-      "module": "SALES_AGENT",
-      "message": "📩 New EMAIL reply from 'WSW - Winning Strategies Washington' | Detected Intent: AUTO_REPLY",
-      "created_at": "2026-12-20 01:17:04"
-    },
-    {
-      "id": 4987,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Lobbying & Consulting Firms' in 'Washington, DC, USA'. Dispatched 2 outreach messages. Daily emails: 26/60.",
-      "created_at": "2026-12-19 22:55:20"
-    },
-    {
-      "id": 4986,
-      "level": "INFO",
-      "module": "SALES_AGENT",
-      "message": "📩 New EMAIL reply from 'RASA' | Detected Intent: AUTO_REPLY",
-      "created_at": "2026-12-19 22:55:20"
-    },
-    {
-      "id": 4985,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 2/2] Email dispatched directly to 'WSW - Winning Strategies Washington' at info@wswdc.com",
-      "created_at": "2026-12-19 22:55:13"
-    },
-    {
-      "id": 4984,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@wswdc.com",
-      "created_at": "2026-12-19 22:55:13"
-    },
-    {
-      "id": 4983,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'WSW - Winning Strategies Washington' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/wsw-winning-strategies-washington-579.html",
-      "created_at": "2026-12-19 22:55:12"
-    },
-    {
-      "id": 4982,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'WSW - Winning Strategies Washington' -> Desktop: screenshots/lead_579_wsw_winning_strategies_washington_desktop.png | Mobile: screenshots/lead_579_wsw_winning_strategies_washington_mobile.png",
-      "created_at": "2026-12-19 22:55:08"
-    },
-    {
-      "id": 4981,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'WSW - Winning Strategies Washington' (https://wswdc.com/) & capturing screenshots...",
-      "created_at": "2026-12-19 22:55:00"
-    },
-    {
-      "id": 4980,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/2] Email dispatched directly to 'The Madison Group. LLC' at mlorenzetti@madisongr.com",
-      "created_at": "2026-12-19 22:54:40"
-    },
-    {
-      "id": 4979,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to mlorenzetti@madisongr.com",
-      "created_at": "2026-12-19 22:54:40"
-    },
-    {
-      "id": 4978,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Madison Group. LLC' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-madison-group-llc-578.html",
-      "created_at": "2026-12-19 22:54:39"
-    },
-    {
-      "id": 4977,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Madison Group. LLC' -> Desktop: screenshots/lead_578_the_madison_group_llc_desktop.png | Mobile: screenshots/lead_578_the_madison_group_llc_mobile.png",
-      "created_at": "2026-12-19 22:54:38"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 49,
-    "current_city": "Salt Lake City, UT, USA",
-    "current_category": "Ski & Outdoor Gear Stores",
-    "total_cycles_completed": 49,
-    "last_run_at": "2026-12-20 10:06:46",
+    "rotation_index": 50,
+    "current_city": "Belfast, Northern Ireland, UK",
+    "current_category": "Seafood & Grill Restaurants",
+    "total_cycles_completed": 50,
+    "last_run_at": "2026-12-20 16:49:51",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
