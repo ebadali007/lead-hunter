@@ -2,19 +2,19 @@
   "stats": {
     "date": "2026-12-21",
     "current_dow": 1,
-    "total_leads": 598,
-    "today_leads": 9,
-    "high_priority": 191,
+    "total_leads": 607,
+    "today_leads": 18,
+    "high_priority": 197,
     "hot_leads": 1,
-    "emails_today": 12,
+    "emails_today": 25,
     "daily_email_limit": 60,
-    "whatsapps_today": 3,
+    "whatsapps_today": 5,
     "daily_whatsapp_limit": 45,
     "replies_today": 2,
     "total_replies": 13,
     "leads_dow": {
       "0": 93,
-      "1": 74,
+      "1": 83,
       "2": 93,
       "3": 87,
       "4": 69,
@@ -23,29 +23,29 @@
     },
     "outreach_dow": {
       "0": 150,
-      "1": 93,
+      "1": 108,
       "2": 82,
       "3": 109,
       "4": 102,
       "5": 127,
       "6": 156
     },
-    "lead_growth": "-20.4%",
-    "outreach_growth": "-38.0%",
+    "lead_growth": "-10.8%",
+    "outreach_growth": "-28.0%",
     "filter_counts": {
-      "all": 598,
-      "high_priority": 191,
+      "all": 607,
+      "high_priority": 197,
       "hot": 1,
-      "email_sent": 268,
-      "wa_sent": 140,
-      "high_score": 306
+      "email_sent": 275,
+      "wa_sent": 142,
+      "high_score": 311
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Quebec City, QC, Canada",
-      "category": "French Bistros & Bakeries",
+      "location": "Raleigh, NC, USA",
+      "category": "Dental Implants & Oral Surgery",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -971,6 +971,162 @@
         "summary": "Website (https://www.privatemedicalclinic.com/clinic-locations/private-clinic-london?utm_source=google&utm_medium=gmb&utm_campaign=private_clinic_london&utm_content=website_button) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for General practitioner, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for General practitioner",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 611,
+      "business_name": "Nu Image Surgical & Dental Implant Center - Brier Creek",
+      "category": "Oral surgeon",
+      "location": "Raleigh, NC, USA",
+      "phone": "(984) 689-1882",
+      "email": "patientconcierge@ncimplant.com",
+      "website": "http://www.ncimplant.com/",
+      "place_url": "https://www.google.com/maps/place/Nu+Image+Surgical+%26+Dental+Implant+Center+-+Brier+Creek/data=!4m7!3m6!1s0x89acfa70f5d315ad:0x616263f4c9da16ba!8m2!3d35.917755!4d-78.780062!16s%2Fg%2F1s04h9c1x!19sChIJrRXT9XD6rIkRuhbayfRjYmE",
+      "address": "7920 ACC Blvd Ste 130, Raleigh, NC 27617",
+      "rating": 4.7,
+      "reviews_count": 307,
+      "reviews_snippet": "I can’t say enough great things about my experience with NuImage! From the moment I walked in, everyone from the front office staff to the surgical assistants and the surgeon was absolutely outstanding. The entire team was professional, …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 588, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Home - Nu Image Surgical & Dental Implant Center\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-brier-611.html\", \"instagram_url\": \"https://www.instagram.com/nuimagesurgical/\", \"facebook_url\": \"https://www.facebook.com/NuImageSurgical\", \"contact_form_url\": \"http://www.ncimplant.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_611_nu_image_surgical_dental_implant_center_brier_creek_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_611_nu_image_surgical_dental_implant_center_brier_creek_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_611_nu_image_surgical_dental_implant_center_brier_creek_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Nu Image Surgical & Dental Implant Center has a solid online presence but their site is not secure (HTTP) and lacks instant chat, which can deter trust and lead conversion. With a 4.7★ rating, they need a secure, engaging experience to convert visitors into appointments.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add HTTPS/SSL certificate for secure browsing\", \"Integrate instant WhatsApp or live chat widget for instant lead capture\", \"Optimize load time and mobile experience to improve conversion\"], \"estimated_revenue_impact\": \"By securing the site and adding instant chat, you’ll boost patient trust and capture more booking inquiries, potentially increasing appointments by 15–20%.\"}",
+      "draft_email_subject": "built a quick website preview for Nu Image Surgical & Dental Implant Center - Brier Creek",
+      "draft_email_body": "Hi there! I built a quick preview for Nu Image Surgical & Dental Implant Center – Brier Creek.\nWith a 4.7★ rating, your site could benefit from a secure HTTPS and instant chat.\nCheck out the live demo: https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-brier-611.html.\nNo strings attached – pay only if you love it.",
+      "draft_whatsapp_msg": "Hey! I’ve created a quick mobile demo for Nu Image Surgical & Dental Implant Center – Brier Creek. Take a look: https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-brier-611.html. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-21 20:49:37",
+      "updated_at": "2026-12-21 20:52:47",
+      "screenshot_desktop": "/screenshots/lead_611_nu_image_surgical_dental_implant_center_brier_creek_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_611_nu_image_surgical_dental_implant_center_brier_creek_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/nuimagesurgical/",
+      "facebook_url": "https://www.facebook.com/NuImageSurgical",
+      "contact_form_url": "http://www.ncimplant.com/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-brier-611.html",
+      "draft_dm_msg": "I built a free mobile demo for Nu Image Surgical & Dental Implant Center – Brier Creek. Check it out: https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-brier-611.html.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 588,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Home - Nu Image Surgical & Dental Implant Center"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-brier-611.html",
+        "instagram_url": "https://www.instagram.com/nuimagesurgical/",
+        "facebook_url": "https://www.facebook.com/NuImageSurgical",
+        "contact_form_url": "http://www.ncimplant.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_611_nu_image_surgical_dental_implant_center_brier_creek_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_611_nu_image_surgical_dental_implant_center_brier_creek_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_611_nu_image_surgical_dental_implant_center_brier_creek_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Nu Image Surgical & Dental Implant Center has a solid online presence but their site is not secure (HTTP) and lacks instant chat, which can deter trust and lead conversion. With a 4.7★ rating, they need a secure, engaging experience to convert visitors into appointments.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add HTTPS/SSL certificate for secure browsing",
+          "Integrate instant WhatsApp or live chat widget for instant lead capture",
+          "Optimize load time and mobile experience to improve conversion"
+        ],
+        "estimated_revenue_impact": "By securing the site and adding instant chat, you’ll boost patient trust and capture more booking inquiries, potentially increasing appointments by 15–20%."
+      }
+    },
+    {
+      "id": 609,
+      "business_name": "Nu Image Surgical & Dental Implant Center - North Raleigh",
+      "category": "Oral surgeon",
+      "location": "Raleigh, NC, USA",
+      "phone": "(984) 276-4965",
+      "email": "patientconcierge@ncimplant.com",
+      "website": "http://www.ncimplant.com/",
+      "place_url": "https://www.google.com/maps/place/Nu+Image+Surgical+%26+Dental+Implant+Center+-+North+Raleigh/data=!4m7!3m6!1s0x89ac57879e4eca07:0xcfca22277e8658eb!8m2!3d35.8957261!4d-78.6201016!16s%2Fg%2F1tjyvgms!19sChIJB8pOnodXrIkR61iGficiys8",
+      "address": "8305 Falls of Neuse Rd #105, Raleigh, NC 27615",
+      "rating": 4.8,
+      "reviews_count": 863,
+      "reviews_snippet": "I had my wisdom teeth removed over the summer by Dr. Luchetti at Nu Image, and I could not have asked for a better experience! From my initial consultation to the day of my procedure, Dr. Luchetti was incredibly kind, professional, and …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 585, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Home - Nu Image Surgical & Dental Implant Center\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-north-609.html\", \"instagram_url\": \"https://www.instagram.com/nuimagesurgical/\", \"facebook_url\": \"https://www.facebook.com/NuImageSurgical\", \"contact_form_url\": \"http://www.ncimplant.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_609_nu_image_surgical_dental_implant_center_north_raleigh_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_609_nu_image_surgical_dental_implant_center_north_raleigh_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_609_nu_image_surgical_dental_implant_center_north_raleigh_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.ncimplant.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Nu Image Surgical & Dental Implant Center - North Raleigh",
+      "draft_email_body": "Hi Nu Image Surgical & Dental Implant Center - North Raleigh team (quick note for the owner),\n\nLoved seeing your 4.8★ reviews in Raleigh, NC, USA, so I checked out ncimplant.com on my phone and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Nu Image Surgical & Dental Implant Center - North Raleigh:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-north-609.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Nu Image Surgical & Dental Implant Center - North Raleigh team! Saw your 4.8★ reviews in Raleigh, NC, USA and noticed a quick mobile conversion gap on ncimplant.com. I put together a free modernized website preview for Nu Image Surgical & Dental Implant Center - North Raleigh — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-north-609.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-21 20:49:37",
+      "updated_at": "2026-12-21 20:51:12",
+      "screenshot_desktop": "/screenshots/lead_609_nu_image_surgical_dental_implant_center_north_raleigh_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_609_nu_image_surgical_dental_implant_center_north_raleigh_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/nuimagesurgical/",
+      "facebook_url": "https://www.facebook.com/NuImageSurgical",
+      "contact_form_url": "http://www.ncimplant.com/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-north-609.html",
+      "draft_dm_msg": "Hey Nu Image Surgical & Dental Implant Center - North Raleigh! Saw your 4.8★ reviews in Raleigh, NC, USA and whipped up a free modern mobile redesign preview for ncimplant.com: 👉 https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-north-609.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 585,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Home - Nu Image Surgical & Dental Implant Center"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-north-609.html",
+        "instagram_url": "https://www.instagram.com/nuimagesurgical/",
+        "facebook_url": "https://www.facebook.com/NuImageSurgical",
+        "contact_form_url": "http://www.ncimplant.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_609_nu_image_surgical_dental_implant_center_north_raleigh_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_609_nu_image_surgical_dental_implant_center_north_raleigh_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_609_nu_image_surgical_dental_implant_center_north_raleigh_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.ncimplant.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -12063,7 +12219,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 15:17:24",
-      "updated_at": "2026-12-19 11:18:30",
+      "updated_at": "2026-12-21 20:45:33",
       "screenshot_desktop": "/screenshots/lead_23_eboni_ivory_desktop.png",
       "screenshot_mobile": "/screenshots/lead_23_eboni_ivory_mobile.png",
       "maps_screenshot": "",
@@ -14639,6 +14795,397 @@
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 615,
+      "business_name": "Carolinas Center for Oral & Facial Surgery",
+      "category": "Oral and maxillofacial surgeon",
+      "location": "Raleigh, NC, USA",
+      "phone": "(919) 926-0177",
+      "email": "",
+      "website": "https://mycenters.com/locations/oral-surgery-raleigh-nc/?utm_source=Google&utm_medium=GBP&utm_campaign=CCOFS-Raleigh",
+      "place_url": "https://www.google.com/maps/place/Carolinas+Center+for+Oral+%26+Facial+Surgery/data=!4m7!3m6!1s0x89acf5e66beecec5:0x39d84a3a5ef3b824!8m2!3d35.798591!4d-78.729781!16s%2Fg%2F11vyqtxq5c!19sChIJxc7ua-b1rIkRJLjzXjpK2Dk",
+      "address": "1401 Sunday Dr #109, Raleigh, NC 27607",
+      "rating": 4.9,
+      "reviews_count": 280,
+      "reviews_snippet": "Absolutely a five-star experience from start to finish! Our daughter had her wisdom teeth removed, and the entire staff was wonderful. Everyone was so attentive, compassionate and thorough in explaining everything to us. Her surgeon was …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 449, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Oral and maxillofacial surgeon\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Oral Surgeons - Raleigh, NC | Oral Surgery & Dental Implant Experts\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/carolinas-center-for-oral-facial-surgery-615.html\", \"instagram_url\": \"https://www.instagram.com/carolinasoralsurgery/\", \"facebook_url\": \"https://www.facebook.com/CCOFS\", \"contact_form_url\": \"https://mycenters.com/schedule-appointment/\", \"screenshot_url\": \"/screenshots/lead_615_carolinas_center_for_oral_facial_surgery_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_615_carolinas_center_for_oral_facial_surgery_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_615_carolinas_center_for_oral_facial_surgery_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Carolinas Center enjoys a 4.9‑star reputation but lacks a direct online booking system, causing potential patients to lose interest. Their website also misses instant chat and WhatsApp integration, limiting lead capture.\", \"issues_found\": [\"No direct commission‑free online ordering or instant booking workflow found for Oral and maxillofacial surgeon\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Implement a commission‑free, instant booking and ordering workflow\", \"Add a 24/7 WhatsApp and AI live chat widget to capture leads instantly\", \"Optimize site speed and mobile experience to improve conversion rates\"], \"estimated_revenue_impact\": \"Adding a booking workflow can lift conversion by 20%, translating to thousands of extra appointments annually.\"}",
+      "draft_email_subject": "built a quick website preview for Carolinas Center for Oral & Facial Surgery",
+      "draft_email_body": "Hi there! I built a quick preview just for Carolinas Center – see it here: https://ebadali007.github.io/lead-hunter/demos/carolinas-center-for-oral-facial-surgery-615.html.\nYour 4.9★ reviews are stellar, but I noticed you’re missing a direct booking flow.\nThis demo shows how a simple, commission‑free booking widget can capture appointments instantly.\nNo cost unless you love it – no strings attached.\nLet me know what you think!",
+      "draft_whatsapp_msg": "Hey! I made a free mobile demo for your clinic: https://ebadali007.github.io/lead-hunter/demos/carolinas-center-for-oral-facial-surgery-615.html. It shows how a quick booking button can turn visitors into appointments. Let me know if you’d like to try it!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-21 20:49:37",
+      "updated_at": "2026-12-21 20:56:26",
+      "screenshot_desktop": "/screenshots/lead_615_carolinas_center_for_oral_facial_surgery_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_615_carolinas_center_for_oral_facial_surgery_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/carolinasoralsurgery/",
+      "facebook_url": "https://www.facebook.com/CCOFS",
+      "contact_form_url": "https://mycenters.com/schedule-appointment/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/carolinas-center-for-oral-facial-surgery-615.html",
+      "draft_dm_msg": "Hi! Check out this free demo I built for Carolinas Center: https://ebadali007.github.io/lead-hunter/demos/carolinas-center-for-oral-facial-surgery-615.html. It’s a quick way to add instant booking and boost appointments.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 449,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Oral and maxillofacial surgeon",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Oral Surgeons - Raleigh, NC | Oral Surgery & Dental Implant Experts"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/carolinas-center-for-oral-facial-surgery-615.html",
+        "instagram_url": "https://www.instagram.com/carolinasoralsurgery/",
+        "facebook_url": "https://www.facebook.com/CCOFS",
+        "contact_form_url": "https://mycenters.com/schedule-appointment/",
+        "screenshot_url": "/screenshots/lead_615_carolinas_center_for_oral_facial_surgery_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_615_carolinas_center_for_oral_facial_surgery_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_615_carolinas_center_for_oral_facial_surgery_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Carolinas Center enjoys a 4.9‑star reputation but lacks a direct online booking system, causing potential patients to lose interest. Their website also misses instant chat and WhatsApp integration, limiting lead capture.",
+        "issues_found": [
+          "No direct commission‑free online ordering or instant booking workflow found for Oral and maxillofacial surgeon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Implement a commission‑free, instant booking and ordering workflow",
+          "Add a 24/7 WhatsApp and AI live chat widget to capture leads instantly",
+          "Optimize site speed and mobile experience to improve conversion rates"
+        ],
+        "estimated_revenue_impact": "Adding a booking workflow can lift conversion by 20%, translating to thousands of extra appointments annually."
+      }
+    },
+    {
+      "id": 613,
+      "business_name": "Raleigh Oral Surgery and Dental Implants - Clayton",
+      "category": "Oral surgeon",
+      "location": "Raleigh, NC, USA",
+      "phone": "(919) 585-7646",
+      "email": "nral@raleighoralsurgery.com",
+      "website": "https://www.raleighoralsurgery.com/oral-surgery-clayton-nc/?utm_source=gmb-clayton&utm_medium=oral-surgery-clayton-north-carolina&utm_campaign=office-clayton",
+      "place_url": "https://www.google.com/maps/place/Raleigh+Oral+Surgery+and+Dental+Implants+-+Clayton/data=!4m7!3m6!1s0x89ac661fd216bdeb:0x8d4d30c0603a6674!8m2!3d35.6301!4d-78.5067093!16s%2Fg%2F1vxvjqs6!19sChIJ670W0h9mrIkRdGY6YMAwTY0",
+      "address": "220 Springbrook Ave #110, Clayton, NC 27520",
+      "rating": 4.9,
+      "reviews_count": 174,
+      "reviews_snippet": "The staff worked me in for an extraction of a broken tooth and a consultation about other dental issues.  Everything went great!!  Tori, the dental assistant, is so personable and made the visit very easy.  I had a consultation also with …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 271, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Oral surgeon\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Oral Surgery in Clayton, NC | Raleigh Oral Surgery\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-clay-613.html\", \"instagram_url\": \"https://www.instagram.com/raleighoralsurgery/\", \"facebook_url\": \"https://www.facebook.com/RaleighOS\", \"contact_form_url\": \"https://www.raleighoralsurgery.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_613_raleigh_oral_surgery_and_dental_implants_clayton_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_613_raleigh_oral_surgery_and_dental_implants_clayton_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_613_raleigh_oral_surgery_and_dental_implants_clayton_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Raleigh Oral Surgery has a solid website but lacks a direct online booking system, which means potential patients can’t book appointments instantly. This missing workflow is likely causing lost conversions and slower patient acquisition.\", \"issues_found\": [\"No direct commission-free online ordering or instant booking workflow found for Oral surgeon\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Implement a commission-free instant booking system\", \"Add a WhatsApp or 24/7 AI Live Chat widget\", \"Optimize SEO meta for local search\"], \"estimated_revenue_impact\": \"Adding instant booking can boost conversions by up to 30%, turning casual visitors into booked appointments.\"}",
+      "draft_email_subject": "built a quick website preview for Raleigh Oral Surgery and Dental Implants - Clayton",
+      "draft_email_body": "Hi there, I built a quick demo site for Raleigh Oral Surgery and Dental Implants - Clayton: https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-clay-613.html. Your 4.9★ reviews are impressive, but I noticed you don't have a direct online booking. The demo shows how a simple booking flow can capture more patients. Pay only if you love it—no strings attached. Best, Zai Ebad",
+      "draft_whatsapp_msg": "Hey! I created a free mobile demo for your clinic: https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-clay-613.html. It shows how adding instant booking could turn your 4.9★ reviews into more appointments. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-21 20:49:37",
+      "updated_at": "2026-12-21 20:54:01",
+      "screenshot_desktop": "/screenshots/lead_613_raleigh_oral_surgery_and_dental_implants_clayton_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_613_raleigh_oral_surgery_and_dental_implants_clayton_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/raleighoralsurgery/",
+      "facebook_url": "https://www.facebook.com/RaleighOS",
+      "contact_form_url": "https://www.raleighoralsurgery.com/contact-us/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-clay-613.html",
+      "draft_dm_msg": "I built a quick demo for Raleigh Oral Surgery: https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-clay-613.html. It shows how instant booking could boost your conversions—no cost unless you love it.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 271,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Oral surgeon",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Oral Surgery in Clayton, NC | Raleigh Oral Surgery"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-clay-613.html",
+        "instagram_url": "https://www.instagram.com/raleighoralsurgery/",
+        "facebook_url": "https://www.facebook.com/RaleighOS",
+        "contact_form_url": "https://www.raleighoralsurgery.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_613_raleigh_oral_surgery_and_dental_implants_clayton_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_613_raleigh_oral_surgery_and_dental_implants_clayton_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_613_raleigh_oral_surgery_and_dental_implants_clayton_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Raleigh Oral Surgery has a solid website but lacks a direct online booking system, which means potential patients can’t book appointments instantly. This missing workflow is likely causing lost conversions and slower patient acquisition.",
+        "issues_found": [
+          "No direct commission-free online ordering or instant booking workflow found for Oral surgeon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Implement a commission-free instant booking system",
+          "Add a WhatsApp or 24/7 AI Live Chat widget",
+          "Optimize SEO meta for local search"
+        ],
+        "estimated_revenue_impact": "Adding instant booking can boost conversions by up to 30%, turning casual visitors into booked appointments."
+      }
+    },
+    {
+      "id": 612,
+      "business_name": "North Carolina Oral Surgery + Orthodontics - Raleigh",
+      "category": "Orthodontist",
+      "location": "Raleigh, NC, USA",
+      "phone": "(919) 277-0788",
+      "email": "hamlet@ncoso.com",
+      "website": "https://ncoso.com/locations-and-amenities/raleigh",
+      "place_url": "https://www.google.com/maps/place/North+Carolina+Oral+Surgery+%2B+Orthodontics+-+Raleigh/data=!4m7!3m6!1s0x89ac58e266190e59:0xe6a7ffc28bcea8ba!8m2!3d35.8367156!4d-78.6128445!16s%2Fg%2F1tgnsjf3!19sChIJWQ4ZZuJYrIkRuqjOi8L_p-Y",
+      "address": "4106 Wake Forest Rd Ste 201, Raleigh, NC 27609",
+      "rating": 4.9,
+      "reviews_count": 1059,
+      "reviews_snippet": "I have been a patient with Lane and Associates for several years and I have never recommended any other place to go. I have always had a great experience. I decided to get braces a few years ago and finally went through with the process. I",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 80,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 80, \"load_time_ms\": 245, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Orthodontist\"], \"page_title\": \"Raleigh NC Oral Surgeon and Raleigh NC Orthodontist | NCOSO\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/north-carolina-oral-surgery-orthodontics-rale-612.html\", \"instagram_url\": \"https://www.instagram.com/ncoralsurgeryandorthodontics/\", \"facebook_url\": \"https://facebook.com/NCOralSurgeryandOrthodontics\", \"contact_form_url\": \"https://ncoso.com/request-appointment/\", \"screenshot_url\": \"/screenshots/lead_612_north_carolina_oral_surgery_orthodontics_raleigh_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_612_north_carolina_oral_surgery_orthodontics_raleigh_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_612_north_carolina_oral_surgery_orthodontics_raleigh_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"North Carolina Oral Surgery + Orthodontics has a solid website but lacks a direct, commission‑free online booking system, leaving potential appointments on the table.\", \"issues_found\": [\"No direct commission‑free online booking or ordering workflow\", \"Missing instant booking integration for mobile users\", \"Potential loss of conversion due to absent booking feature\"], \"recommended_solutions\": [\"Implement a commission‑free online booking engine\", \"Add a mobile‑friendly instant booking widget\", \"Optimize the booking flow for speed and ease of use\"], \"estimated_revenue_impact\": \"Adding instant booking can capture more patient appointments, potentially boosting bookings by up to 30% and increasing revenue.\"}",
+      "draft_email_subject": "built a quick website preview for North Carolina Oral Surgery + Orthodontics - Raleigh",
+      "draft_email_body": "Hi there, I built a quick preview for your practice that adds a commission‑free booking flow.\nWith 4.9★ reviews, you’re missing a direct online booking that could capture more patients.\nCheck it out here: https://ebadali007.github.io/lead-hunter/demos/north-carolina-oral-surgery-orthodontics-rale-612.html – pay only if you love it.\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hey! I made a free mobile demo for your practice that adds instant booking. Check it: https://ebadali007.github.io/lead-hunter/demos/north-carolina-oral-surgery-orthodontics-rale-612.html – no cost unless you love it. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-21 20:49:37",
+      "updated_at": "2026-12-21 20:53:19",
+      "screenshot_desktop": "/screenshots/lead_612_north_carolina_oral_surgery_orthodontics_raleigh_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_612_north_carolina_oral_surgery_orthodontics_raleigh_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/ncoralsurgeryandorthodontics/",
+      "facebook_url": "https://facebook.com/NCOralSurgeryandOrthodontics",
+      "contact_form_url": "https://ncoso.com/request-appointment/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/north-carolina-oral-surgery-orthodontics-rale-612.html",
+      "draft_dm_msg": "I built a quick demo for your orthodontic practice that adds online booking. Check it: https://ebadali007.github.io/lead-hunter/demos/north-carolina-oral-surgery-orthodontics-rale-612.html – no strings attached.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 80,
+          "load_time_ms": 245,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Orthodontist"
+          ],
+          "page_title": "Raleigh NC Oral Surgeon and Raleigh NC Orthodontist | NCOSO"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/north-carolina-oral-surgery-orthodontics-rale-612.html",
+        "instagram_url": "https://www.instagram.com/ncoralsurgeryandorthodontics/",
+        "facebook_url": "https://facebook.com/NCOralSurgeryandOrthodontics",
+        "contact_form_url": "https://ncoso.com/request-appointment/",
+        "screenshot_url": "/screenshots/lead_612_north_carolina_oral_surgery_orthodontics_raleigh_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_612_north_carolina_oral_surgery_orthodontics_raleigh_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_612_north_carolina_oral_surgery_orthodontics_raleigh_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "North Carolina Oral Surgery + Orthodontics has a solid website but lacks a direct, commission‑free online booking system, leaving potential appointments on the table.",
+        "issues_found": [
+          "No direct commission‑free online booking or ordering workflow",
+          "Missing instant booking integration for mobile users",
+          "Potential loss of conversion due to absent booking feature"
+        ],
+        "recommended_solutions": [
+          "Implement a commission‑free online booking engine",
+          "Add a mobile‑friendly instant booking widget",
+          "Optimize the booking flow for speed and ease of use"
+        ],
+        "estimated_revenue_impact": "Adding instant booking can capture more patient appointments, potentially boosting bookings by up to 30% and increasing revenue."
+      }
+    },
+    {
+      "id": 608,
+      "business_name": "Raleigh Oral Surgery and Dental Implants - North Raleigh",
+      "category": "Oral surgeon",
+      "location": "Raleigh, NC, USA",
+      "phone": "(919) 876-4746",
+      "email": "nral@raleighoralsurgery.com",
+      "website": "https://www.raleighoralsurgery.com/oral-surgery-raleigh-nc/?utm_source=gmb-raleigh&utm_medium=oral-surgery-raleigh-north-carolina&utm_campaign=office-raleigh",
+      "place_url": "https://www.google.com/maps/place/Raleigh+Oral+Surgery+and+Dental+Implants+-+North+Raleigh/data=!4m7!3m6!1s0x89acf78aa8e4515d:0x1546c2c4300d11a7!8m2!3d35.8999016!4d-78.6800488!16s%2Fg%2F1tdl2ff0!19sChIJXVHkqIr3rIkRpxENMMTCRhU",
+      "address": "8301 Bandford Way #121, Raleigh, NC 27615",
+      "rating": 4.9,
+      "reviews_count": 155,
+      "reviews_snippet": "The North Raleigh office is absolutely wonderful. Every member of the staff is genuinely kind, compassionate, and welcoming. Dr. Stewart is exceptional. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 83, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Oral surgeon\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Oral Surgery in Raleigh, NC | Raleigh Oral Surgery\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-nort-608.html\", \"instagram_url\": \"https://www.instagram.com/raleighoralsurgery/\", \"facebook_url\": \"https://www.facebook.com/RaleighOS\", \"contact_form_url\": \"https://www.raleighoralsurgery.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_608_raleigh_oral_surgery_and_dental_implants_north_raleigh_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_608_raleigh_oral_surgery_and_dental_implants_north_raleigh_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_608_raleigh_oral_surgery_and_dental_implants_north_raleigh_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Your practice has a strong online presence with 4.9★ reviews, yet it lacks a direct booking system, making it hard for patients to schedule appointments instantly. This missing feature is a key conversion bottleneck that can cost you valuable appointments.\", \"issues_found\": [\"No direct commission‑free online booking/ordering workflow for oral surgeons\", \"No instant WhatsApp or 24/7 AI live chat widget to convert visitors into leads\"], \"recommended_solutions\": [\"Implement a seamless, instant booking and ordering workflow tailored for oral surgery\", \"Add a WhatsApp/24/7 live chat widget to capture leads and answer questions in real time\", \"Optimize the conversion funnel with clear CTAs and mobile‑friendly design\"], \"estimated_revenue_impact\": \"Adding a direct booking flow can lift appointment bookings by up to 30%, boosting revenue per patient and improving patient satisfaction.\"}",
+      "draft_email_subject": "built a quick website preview for Raleigh Oral Surgery and Dental Implants - North Raleigh",
+      "draft_email_body": "Hi Dr. Stewart,\n\nI built a quick, mobile‑friendly demo for your practice: https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-nort-608.html. It shows how a direct booking system can turn your 4.9★ reviews into instant appointments.\n\nPay only if you love it—no strings attached.\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hey Dr. Stewart! I just created a free mobile demo for your practice: https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-nort-608.html. It shows how adding a direct booking flow can turn your 4.9★ reviews into instant appointments. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-21 20:49:37",
+      "updated_at": "2026-12-21 20:50:17",
+      "screenshot_desktop": "/screenshots/lead_608_raleigh_oral_surgery_and_dental_implants_north_raleigh_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_608_raleigh_oral_surgery_and_dental_implants_north_raleigh_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/raleighoralsurgery/",
+      "facebook_url": "https://www.facebook.com/RaleighOS",
+      "contact_form_url": "https://www.raleighoralsurgery.com/contact-us/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-nort-608.html",
+      "draft_dm_msg": "Hi Dr. Stewart, I built a free mobile demo for your practice: https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-nort-608.html. It shows how a direct booking system can turn your 4.9★ reviews into instant appointments. Let me know if you’d like to discuss further!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 83,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Oral surgeon",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Oral Surgery in Raleigh, NC | Raleigh Oral Surgery"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-nort-608.html",
+        "instagram_url": "https://www.instagram.com/raleighoralsurgery/",
+        "facebook_url": "https://www.facebook.com/RaleighOS",
+        "contact_form_url": "https://www.raleighoralsurgery.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_608_raleigh_oral_surgery_and_dental_implants_north_raleigh_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_608_raleigh_oral_surgery_and_dental_implants_north_raleigh_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_608_raleigh_oral_surgery_and_dental_implants_north_raleigh_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Your practice has a strong online presence with 4.9★ reviews, yet it lacks a direct booking system, making it hard for patients to schedule appointments instantly. This missing feature is a key conversion bottleneck that can cost you valuable appointments.",
+        "issues_found": [
+          "No direct commission‑free online booking/ordering workflow for oral surgeons",
+          "No instant WhatsApp or 24/7 AI live chat widget to convert visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Implement a seamless, instant booking and ordering workflow tailored for oral surgery",
+          "Add a WhatsApp/24/7 live chat widget to capture leads and answer questions in real time",
+          "Optimize the conversion funnel with clear CTAs and mobile‑friendly design"
+        ],
+        "estimated_revenue_impact": "Adding a direct booking flow can lift appointment bookings by up to 30%, boosting revenue per patient and improving patient satisfaction."
+      }
+    },
+    {
+      "id": 607,
+      "business_name": "Raleigh Oral Surgery & Dental Implants",
+      "category": "Oral surgeon",
+      "location": "Raleigh, NC, USA",
+      "phone": "(919) 298-2820",
+      "email": "nral@raleighoralsurgery.com",
+      "website": "https://www.raleighoralsurgery.com/oral-surgery-raleigh-nc/?utm_source=gmb-raleigh-north-raleigh&utm_medium=oral-surgery-raleigh-north-carolina&utm_campaign=office-raleigh-north-raleigh",
+      "place_url": "https://www.google.com/maps/place/Raleigh+Oral+Surgery+%26+Dental+Implants/data=!4m7!3m6!1s0x89ac58eaf5ab8631:0xdd8d1fc52fbf05e6!8m2!3d35.8323874!4d-78.6316942!16s%2Fg%2F11f48ncbv_!19sChIJMYar9epYrIkR5gW_L8Ufjd0",
+      "address": "3809 Computer Dr Suite 101, Raleigh, NC 27609",
+      "rating": 4.9,
+      "reviews_count": 390,
+      "reviews_snippet": "Raleigh Oral Surgery & Dental Implants was absolutely fantastic!\nWe saw Dr. Hoverstad to have my son’s wisdom teeth removed, and from the initial consultation through the final follow-up, the entire experience was excellent. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 229, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Oral surgeon\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Oral Surgery in Raleigh, NC | Raleigh Oral Surgery\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-dental-implants-607.html\", \"instagram_url\": \"https://www.instagram.com/raleighoralsurgery/\", \"facebook_url\": \"https://www.facebook.com/RaleighOS\", \"contact_form_url\": \"https://www.raleighoralsurgery.com/contact-us/\", \"screenshot_url\": \"/screenshots/lead_607_raleigh_oral_surgery_dental_implants_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_607_raleigh_oral_surgery_dental_implants_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_607_raleigh_oral_surgery_dental_implants_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Your site is solid but lacks a direct booking system and instant chat, so you’re missing a key conversion channel. With 4.9★ reviews, patients expect a seamless online experience.\", \"issues_found\": [\"No direct commission‑free online booking or instant scheduling workflow\", \"No instant WhatsApp or 24/7 AI live chat widget to capture leads\", \"Technical score 68 indicates room for UX and speed improvements\"], \"recommended_solutions\": [\"Add an instant booking workflow that lets patients schedule appointments in seconds\", \"Integrate a WhatsApp/AI live chat widget for 24/7 lead capture\", \"Optimize site speed and mobile UX to match your stellar reviews\"], \"estimated_revenue_impact\": \"Implementing booking and chat can boost appointment conversions by up to 30%, turning more clicks into revenue.\"}",
+      "draft_email_subject": "built a quick website preview for raleigh oral surgery & dental implants",
+      "draft_email_body": "Hey there! I built a live demo just for you: https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-dental-implants-607.html. It shows how a direct booking flow can turn your 4.9★ reviews into instant appointments. No cost unless you love it—pay only if you’re happy. Let me know what you think!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi! I’ve created a quick demo for Raleigh Oral Surgery: https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-dental-implants-607.html. It shows how adding a booking button can turn your great reviews into more appointments. Let me know if you like it!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-21 20:49:37",
+      "updated_at": "2026-12-21 20:49:45",
+      "screenshot_desktop": "/screenshots/lead_607_raleigh_oral_surgery_dental_implants_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_607_raleigh_oral_surgery_dental_implants_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/raleighoralsurgery/",
+      "facebook_url": "https://www.facebook.com/RaleighOS",
+      "contact_form_url": "https://www.raleighoralsurgery.com/contact-us/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-dental-implants-607.html",
+      "draft_dm_msg": "Hey! Check out this free demo I built for you: https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-dental-implants-607.html. It adds instant booking to your site—no cost unless you love it.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 229,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Oral surgeon",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Oral Surgery in Raleigh, NC | Raleigh Oral Surgery"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-dental-implants-607.html",
+        "instagram_url": "https://www.instagram.com/raleighoralsurgery/",
+        "facebook_url": "https://www.facebook.com/RaleighOS",
+        "contact_form_url": "https://www.raleighoralsurgery.com/contact-us/",
+        "screenshot_url": "/screenshots/lead_607_raleigh_oral_surgery_dental_implants_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_607_raleigh_oral_surgery_dental_implants_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_607_raleigh_oral_surgery_dental_implants_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Your site is solid but lacks a direct booking system and instant chat, so you’re missing a key conversion channel. With 4.9★ reviews, patients expect a seamless online experience.",
+        "issues_found": [
+          "No direct commission‑free online booking or instant scheduling workflow",
+          "No instant WhatsApp or 24/7 AI live chat widget to capture leads",
+          "Technical score 68 indicates room for UX and speed improvements"
+        ],
+        "recommended_solutions": [
+          "Add an instant booking workflow that lets patients schedule appointments in seconds",
+          "Integrate a WhatsApp/AI live chat widget for 24/7 lead capture",
+          "Optimize site speed and mobile UX to match your stellar reviews"
+        ],
+        "estimated_revenue_impact": "Implementing booking and chat can boost appointment conversions by up to 30%, turning more clicks into revenue."
       }
     },
     {
@@ -20631,6 +21178,158 @@
         "summary": "Website (https://goodheartstudio.co.uk/) is live, but our technical audit found 2 conversion bottlenecks including No direct commission-free online ordering or instant booking workflow found for Beauty salon, No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
         "issues_found": [
           "No direct commission-free online ordering or instant booking workflow found for Beauty salon",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 614,
+      "business_name": "North Carolina Implants and Periodontics",
+      "category": "Dental implants periodontist",
+      "location": "Raleigh, NC, USA",
+      "phone": "(919) 510-8888",
+      "email": "",
+      "website": "https://northcarolinaperio.com/",
+      "place_url": "https://www.google.com/maps/place/North+Carolina+Implants+and+Periodontics/data=!4m7!3m6!1s0x89acf681a8bfd589:0x85d05e8b10c95fec!8m2!3d35.8217393!4d-78.698698!16s%2Fg%2F11hbvwy0y_!19sChIJidW_qIH2rIkR7F_JEIte0IU",
+      "address": "3820 Ed Dr, Raleigh, NC 27612",
+      "rating": 5.0,
+      "reviews_count": 199,
+      "reviews_snippet": "I’m a regular patient at NC Implants and Periodontics. The staff is very professional and welcoming. April is my dental hygienist and she is wonderful!!! She is a big reason why I continue to get services here along with Dr Morelli. If …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 327, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Raleigh NC Periodontist | Dental Implants & Gum Disease Treatment | Dr. Morelli\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/north-carolina-implants-and-periodontics-614.html\", \"instagram_url\": \"https://www.instagram.com/nc_implants_perio/\", \"facebook_url\": \"https://www.facebook.com/northcarolinaperio\", \"contact_form_url\": \"https://northcarolinaperio.com/contact/\", \"screenshot_url\": \"/screenshots/lead_614_north_carolina_implants_and_periodontics_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_614_north_carolina_implants_and_periodontics_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_614_north_carolina_implants_and_periodontics_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://northcarolinaperio.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for North Carolina Implants and Periodontics",
+      "draft_email_body": "Hi North Carolina Implants and Periodontics team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Raleigh, NC, USA, so I checked out northcarolinaperio.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for North Carolina Implants and Periodontics:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/north-carolina-implants-and-periodontics-614.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi North Carolina Implants and Periodontics team! Saw your 5.0★ reviews in Raleigh, NC, USA and noticed a quick mobile conversion gap on northcarolinaperio.com. I put together a free modernized website preview for North Carolina Implants and Periodontics — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/north-carolina-implants-and-periodontics-614.html No strings attached, let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-21 20:49:37",
+      "updated_at": "2026-12-21 20:54:37",
+      "screenshot_desktop": "/screenshots/lead_614_north_carolina_implants_and_periodontics_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_614_north_carolina_implants_and_periodontics_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/nc_implants_perio/",
+      "facebook_url": "https://www.facebook.com/northcarolinaperio",
+      "contact_form_url": "https://northcarolinaperio.com/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/north-carolina-implants-and-periodontics-614.html",
+      "draft_dm_msg": "Hey North Carolina Implants and Periodontics! Saw your 5.0★ reviews in Raleigh, NC, USA and whipped up a free modern mobile redesign preview for northcarolinaperio.com: 👉 https://ebadali007.github.io/lead-hunter/demos/north-carolina-implants-and-periodontics-614.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 327,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Raleigh NC Periodontist | Dental Implants & Gum Disease Treatment | Dr. Morelli"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/north-carolina-implants-and-periodontics-614.html",
+        "instagram_url": "https://www.instagram.com/nc_implants_perio/",
+        "facebook_url": "https://www.facebook.com/northcarolinaperio",
+        "contact_form_url": "https://northcarolinaperio.com/contact/",
+        "screenshot_url": "/screenshots/lead_614_north_carolina_implants_and_periodontics_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_614_north_carolina_implants_and_periodontics_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_614_north_carolina_implants_and_periodontics_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://northcarolinaperio.com/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Modernize UI/UX with a <1.5s mobile-first responsive layout",
+          "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 610,
+      "business_name": "Vista Oral Surgery & Implants - North Raleigh",
+      "category": "Oral surgeon",
+      "location": "Raleigh, NC, USA",
+      "phone": "(984) 257-0707",
+      "email": "nros@vistadp.com",
+      "website": "https://www.thevistadentalgroup.com/locations/north-raleigh/?utm_source=google&utm_medium=organic&utm_campaign=gbp-north-raleigh-oral-surgery",
+      "place_url": "https://www.google.com/maps/place/Vista+Oral+Surgery+%26+Implants+-+North+Raleigh/data=!4m7!3m6!1s0x89acf780b4cca20f:0xd8b06e2e4c70c8a!8m2!3d35.9000891!4d-78.7258143!16s%2Fg%2F11y7b2h_lg!19sChIJD6LMtID3rIkRigzH5OIGiw0",
+      "address": "9305 Leesville Rd Ste 102, Raleigh, NC 27613",
+      "rating": 5.0,
+      "reviews_count": 158,
+      "reviews_snippet": "Today I had my treatment completed and it was amazing! Dr. A was able to remove both of my teeth with ease and precision! Dr. A, Lauren, and Ashely made me feel so comfortable! Bedside manner was excellent! They spoke to me throughout the …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 96, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Oral Surgeons in North Raleigh | Dental Implants & Sedation\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/vista-oral-surgery-implants-north-raleigh-610.html\", \"instagram_url\": \"https://www.instagram.com/vistadentalgroup/\", \"facebook_url\": \"https://www.facebook.com/vistaoralsurgery\", \"contact_form_url\": \"https://www.thevistadentalgroup.com/book-an-appointment/\", \"screenshot_url\": \"/screenshots/lead_610_vista_oral_surgery_implants_north_raleigh_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_610_vista_oral_surgery_implants_north_raleigh_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_610_vista_oral_surgery_implants_north_raleigh_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.thevistadentalgroup.com/locations/north-raleigh/?utm_source=google&utm_medium=organic&utm_campaign=gbp-north-raleigh-oral-surgery) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Modernize UI/UX with a <1.5s mobile-first responsive layout\", \"Add integrated direct online booking / ordering system with automated alerts\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "made a quick mobile redesign preview for Vista Oral Surgery & Implants - North Raleigh",
+      "draft_email_body": "Hi Vista Oral Surgery & Implants - North Raleigh team (quick note for the owner),\n\nLoved seeing your 5.0★ reviews in Raleigh, NC, USA, so I checked out thevistadentalgroup.com on my phone and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nInstead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for Vista Oral Surgery & Implants - North Raleigh:\nHere is the live interactive demo I built for you: https://ebadali007.github.io/lead-hunter/demos/vista-oral-surgery-implants-north-raleigh-610.html\n\nIf you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Vista Oral Surgery & Implants - North Raleigh team! Saw your 5.0★ reviews in Raleigh, NC, USA and noticed a quick mobile conversion gap on thevistadentalgroup.com. I put together a free modernized website preview for Vista Oral Surgery & Implants - North Raleigh — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/vista-oral-surgery-implants-north-raleigh-610.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-21 20:49:37",
+      "updated_at": "2026-12-21 20:51:48",
+      "screenshot_desktop": "/screenshots/lead_610_vista_oral_surgery_implants_north_raleigh_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_610_vista_oral_surgery_implants_north_raleigh_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/vistadentalgroup/",
+      "facebook_url": "https://www.facebook.com/vistaoralsurgery",
+      "contact_form_url": "https://www.thevistadentalgroup.com/book-an-appointment/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/vista-oral-surgery-implants-north-raleigh-610.html",
+      "draft_dm_msg": "Hey Vista Oral Surgery & Implants - North Raleigh! Saw your 5.0★ reviews in Raleigh, NC, USA and whipped up a free modern mobile redesign preview for thevistadentalgroup.com: 👉 https://ebadali007.github.io/lead-hunter/demos/vista-oral-surgery-implants-north-raleigh-610.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 96,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Oral Surgeons in North Raleigh | Dental Implants & Sedation"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/vista-oral-surgery-implants-north-raleigh-610.html",
+        "instagram_url": "https://www.instagram.com/vistadentalgroup/",
+        "facebook_url": "https://www.facebook.com/vistaoralsurgery",
+        "contact_form_url": "https://www.thevistadentalgroup.com/book-an-appointment/",
+        "screenshot_url": "/screenshots/lead_610_vista_oral_surgery_implants_north_raleigh_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_610_vista_oral_surgery_implants_north_raleigh_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_610_vista_oral_surgery_implants_north_raleigh_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.thevistadentalgroup.com/locations/north-raleigh/?utm_source=google&utm_medium=organic&utm_campaign=gbp-north-raleigh-oral-surgery) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
           "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
         ],
         "recommended_solutions": [
@@ -34532,7 +35231,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 12:37:59",
-      "updated_at": "2026-12-19 11:18:29",
+      "updated_at": "2026-12-21 20:45:32",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -34599,7 +35298,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:43:20",
-      "updated_at": "2026-12-19 11:18:28",
+      "updated_at": "2026-12-21 20:45:31",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -43571,6 +44270,573 @@
   ],
   "logs": [
     {
+      "id": 5370,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Dental Implants & Oral Surgery' in 'Raleigh, NC, USA'. Dispatched 9 outreach messages. Daily emails: 24/60.",
+      "created_at": "2026-12-21 20:56:30"
+    },
+    {
+      "id": 5369,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 9/9] Contacted 'Carolinas Center for Oral & Facial Surgery' via WhatsApp/Phone at (919) 926-0177",
+      "created_at": "2026-12-21 20:56:26"
+    },
+    {
+      "id": 5368,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (919) 926-0177 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-21 20:56:26"
+    },
+    {
+      "id": 5367,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Carolinas Center for Oral & Facial Surgery' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/carolinas-center-for-oral-facial-surgery-615.html",
+      "created_at": "2026-12-21 20:56:26"
+    },
+    {
+      "id": 5366,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Carolinas Center for Oral & Facial Surgery' -> Desktop: screenshots/lead_615_carolinas_center_for_oral_facial_surgery_desktop.png | Mobile: screenshots/lead_615_carolinas_center_for_oral_facial_surgery_mobile.png",
+      "created_at": "2026-12-21 20:55:41"
+    },
+    {
+      "id": 5365,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Carolinas Center for Oral & Facial Surgery' (https://mycenters.com/locations/oral-surgery-raleigh-nc/?utm_source=Google&utm_medium=GBP&utm_campaign=CCOFS-Raleigh) & capturing screenshots...",
+      "created_at": "2026-12-21 20:54:54"
+    },
+    {
+      "id": 5364,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 8/9] Contacted 'North Carolina Implants and Periodontics' via WhatsApp/Phone at (919) 510-8888",
+      "created_at": "2026-12-21 20:54:37"
+    },
+    {
+      "id": 5363,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for (919) 510-8888 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-21 20:54:37"
+    },
+    {
+      "id": 5362,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'North Carolina Implants and Periodontics' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/north-carolina-implants-and-periodontics-614.html",
+      "created_at": "2026-12-21 20:54:37"
+    },
+    {
+      "id": 5361,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'North Carolina Implants and Periodontics' -> Desktop: screenshots/lead_614_north_carolina_implants_and_periodontics_desktop.png | Mobile: screenshots/lead_614_north_carolina_implants_and_periodontics_mobile.png",
+      "created_at": "2026-12-21 20:54:33"
+    },
+    {
+      "id": 5360,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'North Carolina Implants and Periodontics' (https://northcarolinaperio.com/) & capturing screenshots...",
+      "created_at": "2026-12-21 20:54:25"
+    },
+    {
+      "id": 5359,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Raleigh Oral Surgery and Dental Implants - Clayton' at nral@raleighoralsurgery.com",
+      "created_at": "2026-12-21 20:54:01"
+    },
+    {
+      "id": 5358,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to nral@raleighoralsurgery.com",
+      "created_at": "2026-12-21 20:54:01"
+    },
+    {
+      "id": 5357,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Raleigh Oral Surgery and Dental Implants - Clayton' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-clay-613.html",
+      "created_at": "2026-12-21 20:54:00"
+    },
+    {
+      "id": 5356,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Raleigh Oral Surgery and Dental Implants - Clayton' -> Desktop: screenshots/lead_613_raleigh_oral_surgery_and_dental_implants_clayton_desktop.png | Mobile: screenshots/lead_613_raleigh_oral_surgery_and_dental_implants_clayton_mobile.png",
+      "created_at": "2026-12-21 20:53:58"
+    },
+    {
+      "id": 5355,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Raleigh Oral Surgery and Dental Implants - Clayton' (https://www.raleighoralsurgery.com/oral-surgery-clayton-nc/?utm_source=gmb-clayton&utm_medium=oral-surgery-clayton-north-carolina&utm_campaign=office-clayton) & capturing screenshots...",
+      "created_at": "2026-12-21 20:53:52"
+    },
+    {
+      "id": 5354,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'North Carolina Oral Surgery + Orthodontics - Raleigh' at hamlet@ncoso.com",
+      "created_at": "2026-12-21 20:53:19"
+    },
+    {
+      "id": 5353,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hamlet@ncoso.com",
+      "created_at": "2026-12-21 20:53:19"
+    },
+    {
+      "id": 5352,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'North Carolina Oral Surgery + Orthodontics - Raleigh' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/north-carolina-oral-surgery-orthodontics-rale-612.html",
+      "created_at": "2026-12-21 20:53:18"
+    },
+    {
+      "id": 5351,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'North Carolina Oral Surgery + Orthodontics - Raleigh' -> Desktop: screenshots/lead_612_north_carolina_oral_surgery_orthodontics_raleigh_desktop.png | Mobile: screenshots/lead_612_north_carolina_oral_surgery_orthodontics_raleigh_mobile.png",
+      "created_at": "2026-12-21 20:53:16"
+    },
+    {
+      "id": 5350,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'North Carolina Oral Surgery + Orthodontics - Raleigh' (https://ncoso.com/locations-and-amenities/raleigh) & capturing screenshots...",
+      "created_at": "2026-12-21 20:53:09"
+    },
+    {
+      "id": 5349,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Nu Image Surgical & Dental Implant Center - Brier Creek' at patientconcierge@ncimplant.com",
+      "created_at": "2026-12-21 20:52:47"
+    },
+    {
+      "id": 5348,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to patientconcierge@ncimplant.com",
+      "created_at": "2026-12-21 20:52:47"
+    },
+    {
+      "id": 5347,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Nu Image Surgical & Dental Implant Center - Brier Creek' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-brier-611.html",
+      "created_at": "2026-12-21 20:52:46"
+    },
+    {
+      "id": 5346,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Nu Image Surgical & Dental Implant Center - Brier Creek' -> Desktop: screenshots/lead_611_nu_image_surgical_dental_implant_center_brier_creek_desktop.png | Mobile: screenshots/lead_611_nu_image_surgical_dental_implant_center_brier_creek_mobile.png",
+      "created_at": "2026-12-21 20:52:29"
+    },
+    {
+      "id": 5345,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Nu Image Surgical & Dental Implant Center - Brier Creek' (http://www.ncimplant.com/) & capturing screenshots...",
+      "created_at": "2026-12-21 20:52:22"
+    },
+    {
+      "id": 5344,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Vista Oral Surgery & Implants - North Raleigh' at nros@vistadp.com",
+      "created_at": "2026-12-21 20:51:48"
+    },
+    {
+      "id": 5343,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to nros@vistadp.com",
+      "created_at": "2026-12-21 20:51:48"
+    },
+    {
+      "id": 5342,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Vista Oral Surgery & Implants - North Raleigh' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/vista-oral-surgery-implants-north-raleigh-610.html",
+      "created_at": "2026-12-21 20:51:47"
+    },
+    {
+      "id": 5341,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Vista Oral Surgery & Implants - North Raleigh' -> Desktop: screenshots/lead_610_vista_oral_surgery_implants_north_raleigh_desktop.png | Mobile: screenshots/lead_610_vista_oral_surgery_implants_north_raleigh_mobile.png",
+      "created_at": "2026-12-21 20:51:44"
+    },
+    {
+      "id": 5340,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Vista Oral Surgery & Implants - North Raleigh' (https://www.thevistadentalgroup.com/locations/north-raleigh/?utm_source=google&utm_medium=organic&utm_campaign=gbp-north-raleigh-oral-surgery) & capturing screenshots...",
+      "created_at": "2026-12-21 20:51:38"
+    },
+    {
+      "id": 5339,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Nu Image Surgical & Dental Implant Center - North Raleigh' at patientconcierge@ncimplant.com",
+      "created_at": "2026-12-21 20:51:12"
+    },
+    {
+      "id": 5338,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to patientconcierge@ncimplant.com",
+      "created_at": "2026-12-21 20:51:12"
+    },
+    {
+      "id": 5337,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Nu Image Surgical & Dental Implant Center - North Raleigh' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/nu-image-surgical-dental-implant-center-north-609.html",
+      "created_at": "2026-12-21 20:51:11"
+    },
+    {
+      "id": 5336,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Nu Image Surgical & Dental Implant Center - North Raleigh' -> Desktop: screenshots/lead_609_nu_image_surgical_dental_implant_center_north_raleigh_desktop.png | Mobile: screenshots/lead_609_nu_image_surgical_dental_implant_center_north_raleigh_mobile.png",
+      "created_at": "2026-12-21 20:50:52"
+    },
+    {
+      "id": 5335,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Nu Image Surgical & Dental Implant Center - North Raleigh' (http://www.ncimplant.com/) & capturing screenshots...",
+      "created_at": "2026-12-21 20:50:44"
+    },
+    {
+      "id": 5334,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Raleigh Oral Surgery and Dental Implants - North Raleigh' at nral@raleighoralsurgery.com",
+      "created_at": "2026-12-21 20:50:17"
+    },
+    {
+      "id": 5333,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to nral@raleighoralsurgery.com",
+      "created_at": "2026-12-21 20:50:17"
+    },
+    {
+      "id": 5332,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Raleigh Oral Surgery and Dental Implants - North Raleigh' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-and-dental-implants-nort-608.html",
+      "created_at": "2026-12-21 20:50:17"
+    },
+    {
+      "id": 5331,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Raleigh Oral Surgery and Dental Implants - North Raleigh' -> Desktop: screenshots/lead_608_raleigh_oral_surgery_and_dental_implants_north_raleigh_desktop.png | Mobile: screenshots/lead_608_raleigh_oral_surgery_and_dental_implants_north_raleigh_mobile.png",
+      "created_at": "2026-12-21 20:50:15"
+    },
+    {
+      "id": 5330,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Raleigh Oral Surgery and Dental Implants - North Raleigh' (https://www.raleighoralsurgery.com/oral-surgery-raleigh-nc/?utm_source=gmb-raleigh&utm_medium=oral-surgery-raleigh-north-carolina&utm_campaign=office-raleigh) & capturing screenshots...",
+      "created_at": "2026-12-21 20:50:09"
+    },
+    {
+      "id": 5329,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Raleigh Oral Surgery & Dental Implants' at nral@raleighoralsurgery.com",
+      "created_at": "2026-12-21 20:49:45"
+    },
+    {
+      "id": 5328,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to nral@raleighoralsurgery.com",
+      "created_at": "2026-12-21 20:49:45"
+    },
+    {
+      "id": 5327,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Raleigh Oral Surgery & Dental Implants' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/raleigh-oral-surgery-dental-implants-607.html",
+      "created_at": "2026-12-21 20:49:44"
+    },
+    {
+      "id": 5326,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Raleigh Oral Surgery & Dental Implants' -> Desktop: screenshots/lead_607_raleigh_oral_surgery_dental_implants_desktop.png | Mobile: screenshots/lead_607_raleigh_oral_surgery_dental_implants_mobile.png",
+      "created_at": "2026-12-21 20:49:43"
+    },
+    {
+      "id": 5325,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Raleigh Oral Surgery & Dental Implants' (https://www.raleighoralsurgery.com/oral-surgery-raleigh-nc/?utm_source=gmb-raleigh-north-raleigh&utm_medium=oral-surgery-raleigh-north-carolina&utm_campaign=office-raleigh-north-raleigh) & capturing screenshots...",
+      "created_at": "2026-12-21 20:49:37"
+    },
+    {
+      "id": 5324,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Dental Implants & Oral Surgery' in 'Raleigh, NC, USA': Saved 9 new unique leads to database.",
+      "created_at": "2026-12-21 20:49:37"
+    },
+    {
+      "id": 5323,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 2 without IG).",
+      "created_at": "2026-12-21 20:49:37"
+    },
+    {
+      "id": 5322,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Elevate Oral Surgery Group' — no real client Instagram ID found.",
+      "created_at": "2026-12-21 20:49:37"
+    },
+    {
+      "id": 5321,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Oral & Maxillofacial Surgery of North Raleigh' — no real client Instagram ID found.",
+      "created_at": "2026-12-21 20:49:36"
+    },
+    {
+      "id": 5320,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 20 new real businesses.",
+      "created_at": "2026-12-21 20:49:35"
+    },
+    {
+      "id": 5319,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: Brier Creek Implants & Periodontics | Periodontist | Phone: (919) 670-5516 | Address: 7901 ACC Blvd Ste 100, Raleigh, NC 27617 | Rating: 4.8 (151 reviews) | Website: https://www.briercreekimplantsandperio.com/?utm_campaign=gmb",
+      "created_at": "2026-12-21 20:49:35"
+    },
+    {
+      "id": 5318,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Envision Dental Implant Center | Prosthodontist | Phone: (919) 747-4808 | Address: 1401 Sunday Dr, Raleigh, NC 27607 | Rating: 5.0 (37 reviews) | Website: https://envisiondentalimplants.com/locations/raleigh?utm_source=Google&utm_medium=GBP&utm_campaign=Envision-Raleigh",
+      "created_at": "2026-12-21 20:49:29"
+    },
+    {
+      "id": 5317,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: Raleigh Implant and Family Dentistry | Dental clinic | Phone: (919) 782-0548 | Address: 3340 Six Forks Rd, Raleigh, NC 27609 | Rating: 4.9 (337 reviews) | Website: https://www.raleighimplantandfamilydentistry.com/",
+      "created_at": "2026-12-21 20:49:20"
+    },
+    {
+      "id": 5316,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: South Wake Oral Surgery and Dental Implants | Oral surgeon | Phone: (919) 567-3293 | Address: 540 New Waverly Pl Ste 100, Cary, NC 27518 | Rating: 4.8 (101 reviews) | Website: https://www.southwakeoralsurgery.com/",
+      "created_at": "2026-12-21 20:49:13"
+    },
+    {
+      "id": 5315,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: ClearChoice Dental Implant Center - Raleigh | Dental implants provider | Phone: (984) 254-5808 | Address: 4509 Creedmoor Rd Ste 400, Raleigh, NC 27612 | Rating: 4.6 (250 reviews) | Website: https://www.clearchoice.com/locations/nc/raleigh/4509-creedmoor-rd/?trans_id=ralyextlisting&utm_source=yext&utm_medium=listing&utm_term=raleigh&utm_campaign=yextlisting",
+      "created_at": "2026-12-21 20:49:01"
+    },
+    {
+      "id": 5314,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: North Raleigh Periodontics and Implant Center | Periodontist | Phone: (919) 518-8222 | Address: 7805 Fiesta Way, Raleigh, NC 27615 | Rating: 5.0 (590 reviews) | Website: https://www.northraleighperio.com/",
+      "created_at": "2026-12-21 20:48:56"
+    },
+    {
+      "id": 5313,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Raleigh Periodontics and Implant Dentistry | Periodontist | Phone: (919) 846-2480 | Address: 7501 Falls of Neuse Rd #100, Raleigh, NC 27615 | Rating: 5.0 (251 reviews) | Website: http://www.raleighperio.com/",
+      "created_at": "2026-12-21 20:48:39"
+    },
+    {
+      "id": 5312,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Nu Image Surgical & Dental Implant Center - Wake Forest | Periodontist | Phone: (984) 983-4365 | Address: 1725 S Main St #101, Wake Forest, NC 27587 | Rating: 4.9 (493 reviews) | Website: http://www.ncimplant.com/",
+      "created_at": "2026-12-21 20:48:33"
+    },
+    {
+      "id": 5311,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Capital Oral & Facial Surgery @ Midtown Raleigh | Oral surgeon | Phone: (919) 322-4500 | Address: 5904 Six Forks Rd Ste 101, Raleigh, NC 27609 | Rating: 4.9 (1111 reviews) | Website: https://www.capitalofs.com/",
+      "created_at": "2026-12-21 20:48:10"
+    },
+    {
+      "id": 5310,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Carolinas Center for Oral & Facial Surgery | Oral and maxillofacial surgeon | Phone: (919) 926-0177 | Address: 1401 Sunday Dr #109, Raleigh, NC 27607 | Rating: 4.9 (280 reviews) | Website: https://mycenters.com/locations/oral-surgery-raleigh-nc/?utm_source=Google&utm_medium=GBP&utm_campaign=CCOFS-Raleigh",
+      "created_at": "2026-12-21 20:48:00"
+    },
+    {
+      "id": 5309,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: North Carolina Implants and Periodontics | Dental implants periodontist | Phone: (919) 510-8888 | Address: 3820 Ed Dr, Raleigh, NC 27612 | Rating: 5.0 (199 reviews) | Website: https://northcarolinaperio.com/",
+      "created_at": "2026-12-21 20:47:52"
+    },
+    {
+      "id": 5308,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Raleigh Oral Surgery and Dental Implants - Clayton | Oral surgeon | Phone: (919) 585-7646 | Address: 220 Springbrook Ave #110, Clayton, NC 27520 | Rating: 4.9 (174 reviews) | Website: https://www.raleighoralsurgery.com/oral-surgery-clayton-nc/?utm_source=gmb-clayton&utm_medium=oral-surgery-clayton-north-carolina&utm_campaign=office-clayton",
+      "created_at": "2026-12-21 20:47:45"
+    },
+    {
+      "id": 5307,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Elevate Oral Surgery Group | Oral surgeon | Phone: (919) 488-2194 | Address: 2810 Wakefield Pines Dr #100, Raleigh, NC 27614 | Rating: 4.9 (171 reviews) | Website: http://www.elevateoralsurgerygroup.com/",
+      "created_at": "2026-12-21 20:47:39"
+    },
+    {
+      "id": 5306,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Oral & Maxillofacial Surgery of North Raleigh | Surgical center | Phone: (919) 848-9871 | Address: 6817 Falls of Neuse Rd Ste 101, Raleigh, NC 27615 | Rating: 4.9 (331 reviews) | Website: https://www.drkozacko.com/",
+      "created_at": "2026-12-21 20:47:32"
+    },
+    {
+      "id": 5305,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: North Carolina Oral Surgery + Orthodontics - Raleigh | Orthodontist | Phone: (919) 277-0788 | Address: 4106 Wake Forest Rd Ste 201, Raleigh, NC 27609 | Rating: 4.9 (1059 reviews) | Website: https://ncoso.com/locations-and-amenities/raleigh",
+      "created_at": "2026-12-21 20:47:23"
+    },
+    {
+      "id": 5304,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Nu Image Surgical & Dental Implant Center - Brier Creek | Oral surgeon | Phone: (984) 689-1882 | Address: 7920 ACC Blvd Ste 130, Raleigh, NC 27617 | Rating: 4.7 (307 reviews) | Website: http://www.ncimplant.com/",
+      "created_at": "2026-12-21 20:47:16"
+    },
+    {
+      "id": 5303,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Vista Oral Surgery & Implants - North Raleigh | Oral surgeon | Phone: (984) 257-0707 | Address: 9305 Leesville Rd Ste 102, Raleigh, NC 27613 | Rating: 5.0 (158 reviews) | Website: https://www.thevistadentalgroup.com/locations/north-raleigh/?utm_source=google&utm_medium=organic&utm_campaign=gbp-north-raleigh-oral-surgery",
+      "created_at": "2026-12-21 20:46:51"
+    },
+    {
+      "id": 5302,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Nu Image Surgical & Dental Implant Center - North Raleigh | Oral surgeon | Phone: (984) 276-4965 | Address: 8305 Falls of Neuse Rd #105, Raleigh, NC 27615 | Rating: 4.8 (863 reviews) | Website: http://www.ncimplant.com/",
+      "created_at": "2026-12-21 20:46:45"
+    },
+    {
+      "id": 5301,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Raleigh Oral Surgery and Dental Implants - North Raleigh | Oral surgeon | Phone: (919) 876-4746 | Address: 8301 Bandford Way #121, Raleigh, NC 27615 | Rating: 4.9 (155 reviews) | Website: https://www.raleighoralsurgery.com/oral-surgery-raleigh-nc/?utm_source=gmb-raleigh&utm_medium=oral-surgery-raleigh-north-carolina&utm_campaign=office-raleigh",
+      "created_at": "2026-12-21 20:46:22"
+    },
+    {
+      "id": 5300,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Raleigh Oral Surgery & Dental Implants | Oral surgeon | Phone: (919) 298-2820 | Address: 3809 Computer Dr Suite 101, Raleigh, NC 27609 | Rating: 4.9 (390 reviews) | Website: https://www.raleighoralsurgery.com/oral-surgery-raleigh-nc/?utm_source=gmb-raleigh-north-raleigh&utm_medium=oral-surgery-raleigh-north-carolina&utm_campaign=office-raleigh-north-raleigh",
+      "created_at": "2026-12-21 20:46:16"
+    },
+    {
+      "id": 5299,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 20 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-21 20:46:09"
+    },
+    {
+      "id": 5298,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Dental Implants & Oral Surgery in Raleigh, NC, USA' (target 24 new leads)",
+      "created_at": "2026-12-21 20:45:33"
+    },
+    {
+      "id": 5297,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #53: 'Dental Implants & Oral Surgery' in 'Raleigh, NC, USA' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-21 20:45:33"
+    },
+    {
+      "id": 5296,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'EBONI & IVORY' at info@eihairextensions.co.uk",
+      "created_at": "2026-12-21 20:45:33"
+    },
+    {
+      "id": 5295,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@eihairextensions.co.uk",
+      "created_at": "2026-12-21 20:45:33"
+    },
+    {
+      "id": 5294,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'News Cafe' at hello@newscafesouthbeach.com",
+      "created_at": "2026-12-21 20:45:32"
+    },
+    {
+      "id": 5293,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@newscafesouthbeach.com",
+      "created_at": "2026-12-21 20:45:32"
+    },
+    {
+      "id": 5292,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'JOEY King St' at accessibility@joeyrestaurants.com",
+      "created_at": "2026-12-21 20:45:31"
+    },
+    {
+      "id": 5291,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to accessibility@joeyrestaurants.com",
+      "created_at": "2026-12-21 20:45:31"
+    },
+    {
+      "id": 5290,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 12/60 emails sent.",
+      "created_at": "2026-12-21 20:45:27"
+    },
+    {
       "id": 5289,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -43702,583 +44968,16 @@
       "module": "AUDITOR",
       "message": "Audit + Live Demo complete for 'La Mère Michèle Boulangerie' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/la-m-re-mich-le-boulangerie-603.html",
       "created_at": "2026-12-21 11:42:42"
-    },
-    {
-      "id": 5270,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'La Mère Michèle Boulangerie' -> Desktop: screenshots/lead_603_la_m_re_mich_le_boulangerie_desktop.png | Mobile: screenshots/lead_603_la_m_re_mich_le_boulangerie_mobile.png",
-      "created_at": "2026-12-21 11:42:32"
-    },
-    {
-      "id": 5269,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'La Mère Michèle Boulangerie' (https://boulangerielameremichele.com/) & capturing screenshots...",
-      "created_at": "2026-12-21 11:42:23"
-    },
-    {
-      "id": 5268,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Café La Maison Smith Notre-Dame' at info@smithcafe.com",
-      "created_at": "2026-12-21 11:41:57"
-    },
-    {
-      "id": 5267,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@smithcafe.com",
-      "created_at": "2026-12-21 11:41:57"
-    },
-    {
-      "id": 5266,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Café La Maison Smith Notre-Dame' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/caf-la-maison-smith-notre-dame-602.html",
-      "created_at": "2026-12-21 11:41:56"
-    },
-    {
-      "id": 5265,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Café La Maison Smith Notre-Dame' -> Desktop: screenshots/lead_602_caf_la_maison_smith_notre_dame_desktop.png | Mobile: screenshots/lead_602_caf_la_maison_smith_notre_dame_mobile.png",
-      "created_at": "2026-12-21 11:41:51"
-    },
-    {
-      "id": 5264,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Café La Maison Smith Notre-Dame' (http://www.smithcafe.com/) & capturing screenshots...",
-      "created_at": "2026-12-21 11:41:43"
-    },
-    {
-      "id": 5263,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Le Clocher Penché' at groupe@clocherpenche.ca",
-      "created_at": "2026-12-21 11:41:19"
-    },
-    {
-      "id": 5262,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to groupe@clocherpenche.ca",
-      "created_at": "2026-12-21 11:41:19"
-    },
-    {
-      "id": 5261,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Le Clocher Penché' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/le-clocher-pench-601.html",
-      "created_at": "2026-12-21 11:41:18"
-    },
-    {
-      "id": 5260,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Le Clocher Penché' -> Desktop: screenshots/lead_601_le_clocher_pench_desktop.png | Mobile: screenshots/lead_601_le_clocher_pench_mobile.png",
-      "created_at": "2026-12-21 11:41:15"
-    },
-    {
-      "id": 5259,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Le Clocher Penché' (https://clocherpenche.ca/) & capturing screenshots...",
-      "created_at": "2026-12-21 11:41:08"
-    },
-    {
-      "id": 5258,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Chez Boulay-bistro boréal' at vincent@chezboulay.com",
-      "created_at": "2026-12-21 11:40:42"
-    },
-    {
-      "id": 5257,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to vincent@chezboulay.com",
-      "created_at": "2026-12-21 11:40:42"
-    },
-    {
-      "id": 5256,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Chez Boulay-bistro boréal' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/chez-boulay-bistro-bor-al-600.html",
-      "created_at": "2026-12-21 11:40:41"
-    },
-    {
-      "id": 5255,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Chez Boulay-bistro boréal' -> Desktop: screenshots/lead_600_chez_boulay_bistro_bor_al_desktop.png | Mobile: screenshots/lead_600_chez_boulay_bistro_bor_al_mobile.png",
-      "created_at": "2026-12-21 11:40:39"
-    },
-    {
-      "id": 5254,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Chez Boulay-bistro boréal' (http://chezboulay.com/) & capturing screenshots...",
-      "created_at": "2026-12-21 11:40:34"
-    },
-    {
-      "id": 5253,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/9] Contacted 'Bistro St-Malo' via WhatsApp/Phone at +1 418-692-2004",
-      "created_at": "2026-12-21 11:40:03"
-    },
-    {
-      "id": 5252,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 418-692-2004 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-21 11:40:03"
-    },
-    {
-      "id": 5251,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Bistro St-Malo' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/bistro-st-malo-599.html",
-      "created_at": "2026-12-21 11:40:03"
-    },
-    {
-      "id": 5250,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Bistro St-Malo' -> Desktop: screenshots/lead_599_bistro_st_malo_desktop.png | Mobile: screenshots/lead_599_bistro_st_malo_mobile.png",
-      "created_at": "2026-12-21 11:39:44"
-    },
-    {
-      "id": 5249,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Bistro St-Malo' (https://www.bistrostmalo.com/) & capturing screenshots...",
-      "created_at": "2026-12-21 11:39:15"
-    },
-    {
-      "id": 5248,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Paillard' at admin@paillard.ca",
-      "created_at": "2026-12-21 11:38:53"
-    },
-    {
-      "id": 5247,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to admin@paillard.ca",
-      "created_at": "2026-12-21 11:38:53"
-    },
-    {
-      "id": 5246,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Paillard' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/paillard-598.html",
-      "created_at": "2026-12-21 11:38:52"
-    },
-    {
-      "id": 5245,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Paillard' -> Desktop: screenshots/lead_598_paillard_desktop.png | Mobile: screenshots/lead_598_paillard_mobile.png",
-      "created_at": "2026-12-21 11:38:48"
-    },
-    {
-      "id": 5244,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Paillard' (http://www.paillard.ca/) & capturing screenshots...",
-      "created_at": "2026-12-21 11:38:39"
-    },
-    {
-      "id": 5243,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'French Bistros & Bakeries' in 'Quebec City, QC, Canada': Saved 9 new unique leads to database.",
-      "created_at": "2026-12-21 11:38:39"
-    },
-    {
-      "id": 5242,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 2 without IG).",
-      "created_at": "2026-12-21 11:38:39"
-    },
-    {
-      "id": 5241,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Bistro La Cohue' — no real client Instagram ID found.",
-      "created_at": "2026-12-21 11:38:39"
-    },
-    {
-      "id": 5240,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped '1640 Bistro' — no real client Instagram ID found.",
-      "created_at": "2026-12-21 11:38:38"
-    },
-    {
-      "id": 5239,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 24 new real businesses.",
-      "created_at": "2026-12-21 11:37:00"
-    },
-    {
-      "id": 5238,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Boulangerie du Lac | Bakery | Phone: +1 418-316-2837 | Address: 1025 Bd du Lac, Lac-Beauport, QC G3B 0X1, Canada | Rating: 4.7 (1036 reviews) | Website: http://boulangeriedulac.ca/",
-      "created_at": "2026-12-21 11:37:00"
-    },
-    {
-      "id": 5237,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: LE CONTINENTAL - Cuisine Française - Fruits de Mer / Homard / Steak - Flambé | French restaurant | Phone: +1 418-694-9995 | Address: 26 Rue Saint-Louis, Québec, QC G1R 3Y9, Canada | Rating: 4.6 (2517 reviews) | Website: http://www.restaurantlecontinental.com/",
-      "created_at": "2026-12-21 11:36:54"
-    },
-    {
-      "id": 5236,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped 'Café-Terrasse La Nouvelle-France' (blacklisted aggregator domain: facebook.com).",
-      "created_at": "2026-12-21 11:36:28"
-    },
-    {
-      "id": 5235,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: La Molette | Pan-Latin restaurant | Phone: +1 418-524-1767 | Address: 249 Rue Saint-Jean, Québec, QC G1R 1N8, Canada | Rating: 4.7 (522 reviews) | Website: https://www.lamolette.net/?utm_medium=referral&utm_source=gmb&utm_campaign=lnk-gmb",
-      "created_at": "2026-12-21 11:36:23"
-    },
-    {
-      "id": 5234,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Chez Hansel et Gretel | Pastry shop | Phone: +1 418-353-2831 | Address: 242 Rue Saint-Jean, Québec, QC G1R 1P1, Canada | Rating: 4.7 (216 reviews) | Website: http://www.chezhanseletgretel.com/",
-      "created_at": "2026-12-21 11:36:14"
-    },
-    {
-      "id": 5233,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Café La Maison Smith St-Jean | Coffee shop | Phone: +1 581-741-3484 | Address: 1141 Rue Saint-Jean, Québec, QC G1R 1S3, Canada | Rating: 4.4 (1355 reviews) | Website: http://smithcafe.com/",
-      "created_at": "2026-12-21 11:36:07"
-    },
-    {
-      "id": 5232,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Maison du Canelé Inc (La) | Bakery | Phone: +1 418-661-4285 | Address: 1000 Bd des Chutes, Québec, QC G1E 2E5, Canada | Rating: 4.7 (176 reviews) | Website: http://maisonducanele.com/",
-      "created_at": "2026-12-21 11:36:00"
-    },
-    {
-      "id": 5231,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: Au Palet D'Or | Pastry shop | Phone: +1 418-692-2488 | Address: 1325 Rte de l'Église, Québec, QC G1W 3P3, Canada | Rating: 4.4 (589 reviews) | Website: https://www.aupaletdor.com/",
-      "created_at": "2026-12-21 11:35:29"
-    },
-    {
-      "id": 5230,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: La Boule-Miche, boulangerie-pâtisserie | Pastry shop | Phone: +1 418-688-7538 | Address: 1483 Ch Ste-Foy, Québec, QC G1S 2N7, Canada | Rating: 4.6 (347 reviews) | Website: http://www.laboulemiche.com/",
-      "created_at": "2026-12-21 11:35:22"
-    },
-    {
-      "id": 5229,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Le Billig | Creperie | Phone: +1 418-524-8341 | Address: 481 Rue Saint-Jean, Québec, QC G1R 1P5, Canada | Rating: 4.6 (2754 reviews) | Website: https://le-billig.base44.app/",
-      "created_at": "2026-12-21 11:35:12"
-    },
-    {
-      "id": 5228,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Le Lapin Sauté | Restaurant | Phone: +1 418-692-5325 | Address: 52 Rue du Petit Champlain, Québec, QC G1K 4H4, Canada | Rating: 4.6 (4586 reviews) | Website: http://www.lapinsaute.com/",
-      "created_at": "2026-12-21 11:35:04"
-    },
-    {
-      "id": 5227,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Pâtisserie Chouquette | Patisserie | Phone: +1 418-614-3500 | Address: 778 Rue Saint-Jean, Québec, QC G1R 1P9, Canada | Rating: 4.9 (665 reviews) | Website: http://patisseriechouquette.myshopify.com/",
-      "created_at": "2026-12-21 11:34:57"
-    },
-    {
-      "id": 5226,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Le Casse-Crêpe Breton | French restaurant | Phone: +1 418-692-0438 | Address: 1136 Rue Saint-Jean, Québec, QC G1R 1S4, Canada | Rating: 4.1 (3754 reviews) | Website: http://cassecrepebreton.ca/",
-      "created_at": "2026-12-21 11:34:50"
-    },
-    {
-      "id": 5225,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Restaurant La Buche | Québécois restaurant | Phone: +1 418-694-7272 | Address: 49 Rue Saint-Louis, Québec, QC G1R 3Z2, Canada | Rating: 4.5 (10967 reviews) | Website: https://www.restolabuche.com/?utm_source=google&utm_medium=organic+&utm_campaign=gbp",
-      "created_at": "2026-12-21 11:34:42"
-    },
-    {
-      "id": 5224,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Chez Rioux & Pettigrew | Restaurant | Phone: +1 418-694-4448 | Address: 160 Rue Saint-Paul, Québec, QC G1K 3W1, Canada | Rating: 4.7 (3095 reviews) | Website: http://www.chezriouxetpettigrew.com/",
-      "created_at": "2026-12-21 11:34:34"
-    },
-    {
-      "id": 5223,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Bistro La Cohue | Bistro | Phone: +1 418-659-1322 | Address: 3440 Chem. des Quatre-Bourgeois, Québec, QC G1W 2L3, Canada | Rating: 4.7 (1318 reviews) | Website: https://bistrolacohue.com/",
-      "created_at": "2026-12-21 11:34:04"
-    },
-    {
-      "id": 5222,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Chez Boulay - comptoir boréal | Boutique | Phone: +1 418-380-8237 | Address: 42 Côte du Palais, Québec, QC G1R 4H8, Canada | Rating: 4.7 (254 reviews) | Website: https://chezboulay.com/epicerie-quebecoise/",
-      "created_at": "2026-12-21 11:33:57"
-    },
-    {
-      "id": 5221,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Boîte à pain | Bakery | Phone: +1 418-647-3666 | Address: 432 Rue du Parvis, Québec, QC G1K 6A8, Canada | Rating: 4.5 (887 reviews) | Website: http://boiteapain.com/",
-      "created_at": "2026-12-21 11:33:52"
-    },
-    {
-      "id": 5220,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: 1640 Bistro | Bistro | Phone: +1 418-694-9063 | Address: 16 Rue Sainte-Anne, Québec, QC G1R 3X2, Canada | Rating: 4.4 (2596 reviews) | Website: http://www.bistro1640.com/",
-      "created_at": "2026-12-21 11:33:41"
-    },
-    {
-      "id": 5219,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: La Mère Michèle Boulangerie | Pastry shop | Phone: +1 418-651-7645 | Address: 2500 Chem. des Quatre-Bourgeois, Québec, QC G1V 4P9, Canada | Rating: 4.4 (107 reviews) | Website: https://boulangerielameremichele.com/",
-      "created_at": "2026-12-21 11:33:31"
-    },
-    {
-      "id": 5218,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Café La Maison Smith Notre-Dame | Coffee shop | Phone: +1 581-742-6777 | Address: 23 Rue Notre-Dame, Québec, QC G1K 4E9, Canada | Rating: 4.3 (1562 reviews) | Website: http://www.smithcafe.com/",
-      "created_at": "2026-12-21 11:33:14"
-    },
-    {
-      "id": 5217,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Le Clocher Penché | Bistro | Phone: +1 418-640-0597 | Address: 203 Rue Saint-Joseph E, Québec, QC G1K 3B1, Canada | Rating: 4.8 (2207 reviews) | Website: https://clocherpenche.ca/",
-      "created_at": "2026-12-21 11:33:05"
-    },
-    {
-      "id": 5216,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Chez Boulay-bistro boréal | Restaurant | Phone: +1 418-380-8166 | Address: 1110 Rue Saint-Jean, Québec, QC G1R 1S4, Canada | Rating: 4.7 (5133 reviews) | Website: http://chezboulay.com/",
-      "created_at": "2026-12-21 11:32:58"
-    },
-    {
-      "id": 5215,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Bistro St-Malo | Bistro | Phone: +1 418-692-2004 | Address: 75 Rue Saint-Paul, Québec, QC G1K 3V8, Canada | Rating: 4.7 (1532 reviews) | Website: https://www.bistrostmalo.com/",
-      "created_at": "2026-12-21 11:32:52"
-    },
-    {
-      "id": 5214,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Paillard | Pastry shop | Phone: +1 418-692-1221 | Address: 1097 Rue Saint-Jean, Québec, QC G1R 1S3, Canada | Rating: 4.2 (6045 reviews) | Website: http://www.paillard.ca/",
-      "created_at": "2026-12-21 11:31:09"
-    },
-    {
-      "id": 5213,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped 'Baguette & Chocolat' (blacklisted aggregator domain: www.facebook.com).",
-      "created_at": "2026-12-21 11:31:02"
-    },
-    {
-      "id": 5212,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 74 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-21 11:30:55"
-    },
-    {
-      "id": 5211,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'French Bistros & Bakeries in Quebec City, QC, Canada' (target 24 new leads)",
-      "created_at": "2026-12-21 11:29:47"
-    },
-    {
-      "id": 5210,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #52: 'French Bistros & Bakeries' in 'Quebec City, QC, Canada' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-21 11:29:47"
-    },
-    {
-      "id": 5209,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Canoe' at donations@oliverbonacini.com",
-      "created_at": "2026-12-21 11:29:47"
-    },
-    {
-      "id": 5208,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to donations@oliverbonacini.com",
-      "created_at": "2026-12-21 11:29:47"
-    },
-    {
-      "id": 5207,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Antler Kitchen & Bar' at info@antlerkitchenbar.com",
-      "created_at": "2026-12-21 11:29:46"
-    },
-    {
-      "id": 5206,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@antlerkitchenbar.com",
-      "created_at": "2026-12-21 11:29:46"
-    },
-    {
-      "id": 5205,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Lal Chand Cafe' at redmoonbakeryfdk@gmail.com",
-      "created_at": "2026-12-21 11:29:45"
-    },
-    {
-      "id": 5204,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to redmoonbakeryfdk@gmail.com",
-      "created_at": "2026-12-21 11:29:45"
-    },
-    {
-      "id": 5203,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-21 11:29:37"
-    },
-    {
-      "id": 5202,
-      "level": "INFO",
-      "module": "SALES_AGENT",
-      "message": "📩 New EMAIL reply from 'City Beach - Surfers Paradise' | Detected Intent: AUTO_REPLY",
-      "created_at": "2026-12-21 00:35:37"
-    },
-    {
-      "id": 5201,
-      "level": "INFO",
-      "module": "SALES_AGENT",
-      "message": "📩 New EMAIL reply from 'Rip Curl Harbour Town Outlet' | Detected Intent: AUTO_REPLY",
-      "created_at": "2026-12-21 00:35:36"
-    },
-    {
-      "id": 5200,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Surf & Beachwear Boutiques' in 'Gold Coast, QLD, Australia'. Dispatched 5 outreach messages. Daily emails: 30/60.",
-      "created_at": "2026-12-20 23:10:58"
-    },
-    {
-      "id": 5199,
-      "level": "INFO",
-      "module": "SALES_AGENT",
-      "message": "📩 New EMAIL reply from 'City Beach - Surfers Paradise' | Detected Intent: AUTO_REPLY",
-      "created_at": "2026-12-20 23:10:58"
-    },
-    {
-      "id": 5198,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/5] Email dispatched directly to 'City Beach - Harbour Town' at customerservice@citybeach.com.au",
-      "created_at": "2026-12-20 23:10:54"
-    },
-    {
-      "id": 5197,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to customerservice@citybeach.com.au",
-      "created_at": "2026-12-20 23:10:54"
-    },
-    {
-      "id": 5196,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'City Beach - Harbour Town' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/city-beach-harbour-town-597.html",
-      "created_at": "2026-12-20 23:10:53"
-    },
-    {
-      "id": 5195,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'City Beach - Harbour Town' -> Desktop: screenshots/lead_597_city_beach_harbour_town_desktop.png | Mobile: screenshots/lead_597_city_beach_harbour_town_mobile.png",
-      "created_at": "2026-12-20 23:10:43"
-    },
-    {
-      "id": 5194,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'City Beach - Harbour Town' (https://www.citybeach.com/au/?utm_source=google&utm_medium=organic&utm_campaign=Location_Harbour_Town) & capturing screenshots...",
-      "created_at": "2026-12-20 23:10:33"
-    },
-    {
-      "id": 5193,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/5] Email dispatched directly to 'City Beach - Surfers Paradise' at customerservice@citybeach.com.au",
-      "created_at": "2026-12-20 23:10:07"
-    },
-    {
-      "id": 5192,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to customerservice@citybeach.com.au",
-      "created_at": "2026-12-20 23:10:07"
-    },
-    {
-      "id": 5191,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'City Beach - Surfers Paradise' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/city-beach-surfers-paradise-596.html",
-      "created_at": "2026-12-20 23:10:06"
-    },
-    {
-      "id": 5190,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'City Beach - Surfers Paradise' -> Desktop: screenshots/lead_596_city_beach_surfers_paradise_desktop.png | Mobile: screenshots/lead_596_city_beach_surfers_paradise_mobile.png",
-      "created_at": "2026-12-20 23:09:57"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 52,
-    "current_city": "Quebec City, QC, Canada",
-    "current_category": "French Bistros & Bakeries",
-    "total_cycles_completed": 52,
-    "last_run_at": "2026-12-21 11:45:38",
+    "rotation_index": 53,
+    "current_city": "Raleigh, NC, USA",
+    "current_category": "Dental Implants & Oral Surgery",
+    "total_cycles_completed": 53,
+    "last_run_at": "2026-12-21 20:56:30",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
