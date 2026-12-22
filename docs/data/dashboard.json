@@ -2,20 +2,20 @@
   "stats": {
     "date": "2026-12-22",
     "current_dow": 2,
-    "total_leads": 614,
-    "today_leads": 7,
-    "high_priority": 203,
+    "total_leads": 623,
+    "today_leads": 16,
+    "high_priority": 212,
     "hot_leads": 1,
-    "emails_today": 13,
+    "emails_today": 27,
     "daily_email_limit": 60,
-    "whatsapps_today": 0,
+    "whatsapps_today": 1,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 13,
     "leads_dow": {
       "0": 93,
       "1": 83,
-      "2": 100,
+      "2": 109,
       "3": 87,
       "4": 69,
       "5": 88,
@@ -24,28 +24,28 @@
     "outreach_dow": {
       "0": 150,
       "1": 108,
-      "2": 95,
+      "2": 110,
       "3": 109,
       "4": 102,
       "5": 127,
       "6": 156
     },
-    "lead_growth": "+20.5%",
-    "outreach_growth": "-12.0%",
+    "lead_growth": "+31.3%",
+    "outreach_growth": "+1.9%",
     "filter_counts": {
-      "all": 614,
-      "high_priority": 203,
+      "all": 623,
+      "high_priority": 212,
       "hot": 1,
-      "email_sent": 282,
-      "wa_sent": 142,
-      "high_score": 316
+      "email_sent": 290,
+      "wa_sent": 143,
+      "high_score": 324
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Cardiff, Wales, UK",
-      "category": "Traditional Pubs & Inns",
+      "location": "Victoria, BC, Canada",
+      "category": "Tea Rooms & Garden Cafes",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -979,6 +979,246 @@
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 629,
+      "business_name": "Demitasse Cafe & Garden Centre",
+      "category": "Cafe",
+      "location": "Victoria, BC, Canada",
+      "phone": "+1 250-598-6668",
+      "email": "info@demitasse.ca",
+      "website": "http://www.demitasse.ca/",
+      "place_url": "https://www.google.com/maps/place/Demitasse+Cafe+%26+Garden+Centre/data=!4m7!3m6!1s0x548f744521a605f7:0x4ed256ecbb3ba4f7!8m2!3d48.4204129!4d-123.3173635!16s%2Fg%2F1tr7j26l!19sChIJ9wWmIUV0j1QR96Q7u-xW0k4",
+      "address": "2164 McNeill Ave, Victoria, BC V8S 4N7, Canada",
+      "rating": 4.4,
+      "reviews_count": 281,
+      "reviews_snippet": "Second time here, and we love the food! This time, we tried the butter chicken and fish fillet with coconut miso sauce. Both were absolutely delicious! They seem to rotate their menu regularly, which is a nice touch. The restaurant is …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 43,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 43, \"load_time_ms\": 795, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No direct commission-free online ordering or instant booking workflow found for Cafe\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Home - Demitasse\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/demitasse-cafe-garden-centre-629.html\", \"instagram_url\": \"https://www.instagram.com/demitassevictoria/\", \"facebook_url\": \"http://www.facebook.com/pages/Demitasse-Victoria/204281616367144\", \"contact_form_url\": \"https://www.demitasse.ca/contact/\", \"screenshot_url\": \"/screenshots/lead_629_demitasse_cafe_garden_centre_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_629_demitasse_cafe_garden_centre_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_629_demitasse_cafe_garden_centre_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Demitasse Cafe & Garden Centre’s site lacks HTTPS, online ordering, chat, and local SEO, making it difficult to convert visitors into customers. With a 4.4★ rating, they’re missing a secure, conversion‑focused web experience.\", \"issues_found\": [\"Missing HTTPS/SSL certificate\", \"No online ordering or booking workflow\", \"No WhatsApp or live chat widget\", \"Weak local SEO (no meta description, heading tags)\"], \"recommended_solutions\": [\"Add HTTPS/SSL certificate\", \"Implement instant online ordering/booking\", \"Add WhatsApp/AI chat widget\", \"Optimize local SEO with meta tags and headings\"], \"estimated_revenue_impact\": \"Secure, ordering, and chat features can boost online orders by up to 30% and improve local search visibility, driving more foot traffic.\"}",
+      "draft_email_subject": "built a quick website preview for demitasse cafe & garden centre",
+      "draft_email_body": "Hey there! I just built a quick preview for Demitasse Cafe & Garden Centre that shows how a secure, mobile‑friendly site could turn browsers into diners.\nCheck it out: https://ebadali007.github.io/lead-hunter/demos/demitasse-cafe-garden-centre-629.html.\nYour 4.4★ Google reviews deserve a site that’s not \"Not Secure.\" No strings attached—pay only if you love it.\nLet me know what you think!",
+      "draft_whatsapp_msg": "Hey! I made a free mobile demo for your cafe: https://ebadali007.github.io/lead-hunter/demos/demitasse-cafe-garden-centre-629.html. It shows how adding HTTPS and online ordering can boost sales. Let me know if you like it!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-22 18:48:29",
+      "updated_at": "2026-12-22 18:52:19",
+      "screenshot_desktop": "/screenshots/lead_629_demitasse_cafe_garden_centre_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_629_demitasse_cafe_garden_centre_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/demitassevictoria/",
+      "facebook_url": "http://www.facebook.com/pages/Demitasse-Victoria/204281616367144",
+      "contact_form_url": "https://www.demitasse.ca/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/demitasse-cafe-garden-centre-629.html",
+      "draft_dm_msg": "I built a quick demo for Demitasse Cafe & Garden Centre: https://ebadali007.github.io/lead-hunter/demos/demitasse-cafe-garden-centre-629.html. It highlights how a secure site with ordering can grow your business—no cost unless you love it.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 43,
+          "load_time_ms": 795,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No direct commission-free online ordering or instant booking workflow found for Cafe",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Home - Demitasse"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/demitasse-cafe-garden-centre-629.html",
+        "instagram_url": "https://www.instagram.com/demitassevictoria/",
+        "facebook_url": "http://www.facebook.com/pages/Demitasse-Victoria/204281616367144",
+        "contact_form_url": "https://www.demitasse.ca/contact/",
+        "screenshot_url": "/screenshots/lead_629_demitasse_cafe_garden_centre_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_629_demitasse_cafe_garden_centre_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_629_demitasse_cafe_garden_centre_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Demitasse Cafe & Garden Centre’s site lacks HTTPS, online ordering, chat, and local SEO, making it difficult to convert visitors into customers. With a 4.4★ rating, they’re missing a secure, conversion‑focused web experience.",
+        "issues_found": [
+          "Missing HTTPS/SSL certificate",
+          "No online ordering or booking workflow",
+          "No WhatsApp or live chat widget",
+          "Weak local SEO (no meta description, heading tags)"
+        ],
+        "recommended_solutions": [
+          "Add HTTPS/SSL certificate",
+          "Implement instant online ordering/booking",
+          "Add WhatsApp/AI chat widget",
+          "Optimize local SEO with meta tags and headings"
+        ],
+        "estimated_revenue_impact": "Secure, ordering, and chat features can boost online orders by up to 30% and improve local search visibility, driving more foot traffic."
+      }
+    },
+    {
+      "id": 625,
+      "business_name": "The Teahouse at Abkhazi Garden",
+      "category": "Tea house",
+      "location": "Victoria, BC, Canada",
+      "phone": "+1 778-265-6466",
+      "email": "info@abkhaziteahouse.com",
+      "website": "http://www.abkhaziteahouse.com/",
+      "place_url": "https://www.google.com/maps/place/The+Teahouse+at+Abkhazi+Garden/data=!4m7!3m6!1s0x548f7459c391b373:0x1de1cc1e6713a3e3!8m2!3d48.4161051!4d-123.3264196!16s%2Fg%2F11b6hwdnfq!19sChIJc7ORw1l0j1QR46MTZx7M4R0",
+      "address": "1964 Fairfield Rd, Victoria, BC V8S 1H2, Canada",
+      "rating": 4.5,
+      "reviews_count": 299,
+      "reviews_snippet": "Wonderful afternoon tea experience at their tea house inside the gardens. Made reservation online and chose the high tea experience, definitely worth the splurge. Quality of food and tea was excellent. Sat inside near window but there was a",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 205, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"The Teahouse at Abkhazi Garden | afternoon tea | Victoria, BC Canada\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-teahouse-at-abkhazi-garden-625.html\", \"instagram_url\": \"https://www.instagram.com/abkhaziteahouse/\", \"facebook_url\": \"https://www.facebook.com/TheTeahouseAtAbkhaziGarden\", \"contact_form_url\": \"https://www.abkhaziteahouse.com/wedding-booking-info\", \"screenshot_url\": \"/screenshots/lead_625_the_teahouse_at_abkhazi_garden_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_625_the_teahouse_at_abkhazi_garden_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_625_the_teahouse_at_abkhazi_garden_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Your tea house has a solid online presence but visitors see a \\\"Not Secure\\\" warning, which can deter bookings. Adding HTTPS and instant chat will protect trust and boost conversions.\", \"issues_found\": [\"Missing HTTPS/SSL certificate (Not Secure)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads\"], \"recommended_solutions\": [\"Implement HTTPS/SSL to secure the site\", \"Add an instant WhatsApp or AI Live Chat widget\", \"Optimize mobile conversion flow\"], \"estimated_revenue_impact\": \"Securing the site and adding instant chat can increase bookings by up to 15% by reducing friction and building trust.\"}",
+      "draft_email_subject": "built a quick website preview for The Teahouse at Abkhazi Garden",
+      "draft_email_body": "Hi there!\nI just built a quick preview for your tea house: https://ebadali007.github.io/lead-hunter/demos/the-teahouse-at-abkhazi-garden-625.html.\nYour 4.5★ reviews deserve a secure, chat‑ready site.\nNo cost unless you love it – just let me know.\nBest,\nZai",
+      "draft_whatsapp_msg": "Hey! I made a free mobile demo for The Teahouse at Abkhazi Garden: https://ebadali007.github.io/lead-hunter/demos/the-teahouse-at-abkhazi-garden-625.html. Check it out – no strings, just a quick look. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-22 18:48:29",
+      "updated_at": "2026-12-22 18:49:39",
+      "screenshot_desktop": "/screenshots/lead_625_the_teahouse_at_abkhazi_garden_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_625_the_teahouse_at_abkhazi_garden_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/abkhaziteahouse/",
+      "facebook_url": "https://www.facebook.com/TheTeahouseAtAbkhaziGarden",
+      "contact_form_url": "https://www.abkhaziteahouse.com/wedding-booking-info",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-teahouse-at-abkhazi-garden-625.html",
+      "draft_dm_msg": "I built a quick demo for your tea house: https://ebadali007.github.io/lead-hunter/demos/the-teahouse-at-abkhazi-garden-625.html. No cost unless you love it – let me know!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 205,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "The Teahouse at Abkhazi Garden | afternoon tea | Victoria, BC Canada"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-teahouse-at-abkhazi-garden-625.html",
+        "instagram_url": "https://www.instagram.com/abkhaziteahouse/",
+        "facebook_url": "https://www.facebook.com/TheTeahouseAtAbkhaziGarden",
+        "contact_form_url": "https://www.abkhaziteahouse.com/wedding-booking-info",
+        "screenshot_url": "/screenshots/lead_625_the_teahouse_at_abkhazi_garden_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_625_the_teahouse_at_abkhazi_garden_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_625_the_teahouse_at_abkhazi_garden_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Your tea house has a solid online presence but visitors see a \"Not Secure\" warning, which can deter bookings. Adding HTTPS and instant chat will protect trust and boost conversions.",
+        "issues_found": [
+          "Missing HTTPS/SSL certificate (Not Secure)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Implement HTTPS/SSL to secure the site",
+          "Add an instant WhatsApp or AI Live Chat widget",
+          "Optimize mobile conversion flow"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding instant chat can increase bookings by up to 15% by reducing friction and building trust."
+      }
+    },
+    {
+      "id": 624,
+      "business_name": "White Heather Tea Room",
+      "category": "Tea house",
+      "location": "Victoria, BC, Canada",
+      "phone": "+1 250-595-8020",
+      "email": "whiteheathertearoom@shaw.ca",
+      "website": "http://www.whiteheather-tearoom.com/",
+      "place_url": "https://www.google.com/maps/place/White+Heather+Tea+Room/data=!4m7!3m6!1s0x548f74681b0c3c95:0xcf4d65633f970a00!8m2!3d48.4262004!4d-123.326176!16s%2Fg%2F1td6ry9t!19sChIJlTwMG2h0j1QRAAqXP2NlTc8",
+      "address": "1885 Oak Bay Ave, Victoria, BC V8S 4E3, Canada",
+      "rating": 4.8,
+      "reviews_count": 612,
+      "reviews_snippet": "Great service and a cute, cozy atmosphere in this little shop. One of the highlights was the tea selection, which was excellent! They had so many lovely blends, including Mad Hatter and Angel’s Dream, making it a real treat for tea lovers.",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 219, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"White Heather Tea Room | Afternoon Tea | 1885 Oak Bay Avenue, Victoria, BC, Canada\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/white-heather-tea-room-624.html\", \"instagram_url\": \"https://www.instagram.com/whiteheathertearoom/\", \"facebook_url\": \"https://www.facebook.com/whiteheathertearoom\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_624_white_heather_tea_room_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_624_white_heather_tea_room_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_624_white_heather_tea_room_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"White Heather Tea Room has a solid online presence but its site is not secure and lacks instant chat, which can deter customers and hurt trust. With 4.8★ reviews, a secure, chat‑enabled site could convert more visitors into tea orders.\", \"issues_found\": [\"Missing HTTPS/SSL certificate (Not Secure warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget\", \"Potential loss of trust and conversion due to lack of security\"], \"recommended_solutions\": [\"Add an SSL certificate to enable HTTPS\", \"Integrate an instant WhatsApp or live chat widget\", \"Maintain current mobile friendliness and speed\"], \"estimated_revenue_impact\": \"Securing the site and adding live chat can boost trust, reduce cart abandonment, and increase online tea sales by up to 15%.\"}",
+      "draft_email_subject": "built a quick website preview for White Heather Tea Room",
+      "draft_email_body": "Hi there,\n\nI saw your 4.8★ Google reviews and noticed your site isn’t secure—no SSL. I built a quick preview just for you: https://ebadali007.github.io/lead-hunter/demos/white-heather-tea-room-624.html. No strings, pay only if you love it.\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hey! I built a quick preview for White Heather Tea Room. Check it out: https://ebadali007.github.io/lead-hunter/demos/white-heather-tea-room-624.html. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-22 18:48:29",
+      "updated_at": "2026-12-22 18:49:07",
+      "screenshot_desktop": "/screenshots/lead_624_white_heather_tea_room_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_624_white_heather_tea_room_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/whiteheathertearoom/",
+      "facebook_url": "https://www.facebook.com/whiteheathertearoom",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/white-heather-tea-room-624.html",
+      "draft_dm_msg": "I made a free mobile demo for White Heather Tea Room. Take a look: https://ebadali007.github.io/lead-hunter/demos/white-heather-tea-room-624.html",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 219,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "White Heather Tea Room | Afternoon Tea | 1885 Oak Bay Avenue, Victoria, BC, Canada"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/white-heather-tea-room-624.html",
+        "instagram_url": "https://www.instagram.com/whiteheathertearoom/",
+        "facebook_url": "https://www.facebook.com/whiteheathertearoom",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_624_white_heather_tea_room_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_624_white_heather_tea_room_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_624_white_heather_tea_room_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "White Heather Tea Room has a solid online presence but its site is not secure and lacks instant chat, which can deter customers and hurt trust. With 4.8★ reviews, a secure, chat‑enabled site could convert more visitors into tea orders.",
+        "issues_found": [
+          "Missing HTTPS/SSL certificate (Not Secure warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget",
+          "Potential loss of trust and conversion due to lack of security"
+        ],
+        "recommended_solutions": [
+          "Add an SSL certificate to enable HTTPS",
+          "Integrate an instant WhatsApp or live chat widget",
+          "Maintain current mobile friendliness and speed"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding live chat can boost trust, reduce cart abandonment, and increase online tea sales by up to 15%."
       }
     },
     {
@@ -21426,6 +21666,468 @@
       }
     },
     {
+      "id": 631,
+      "business_name": "Pendray Inn",
+      "category": "Tea Rooms & Garden Cafes",
+      "location": "Victoria, BC, Canada",
+      "phone": "+1 250-388-3892",
+      "email": "info@pendrayinnandteahouse.com",
+      "website": "https://www.pendrayinnandteahouse.com/",
+      "place_url": "https://www.google.com/maps/place/Pendray+Inn/data=!4m10!3m9!1s0x548f750218d3b09d:0xb933bf28380fa37f!5m2!4m1!1i2!8m2!3d48.4217781!4d-123.375213!16s%2Fg%2F1tknk3zd!19sChIJnbDTGAJ1j1QRf6MPOCi_M7k",
+      "address": "309 Belleville St., Victoria, BC V8V 1X2, Canada",
+      "rating": 4.4,
+      "reviews_count": 831,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 318, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Historic Inn & Tea House in Victoria, BC | Pendray Inn & Tea House\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/pendray-inn-631.html\", \"instagram_url\": \"https://www.instagram.com/pendrayinnandteahouse/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://bookings.travelclick.com/12769?_ga=2.42500576.492084092.1705286445-93581833.1702980350&domain=www.pendrayinnandteahouse.com&RatePlanId=6656349#/guestsandrooms\", \"screenshot_url\": \"/screenshots/lead_631_pendray_inn_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_631_pendray_inn_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_631_pendray_inn_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Pendray Inn’s site loads fast and is mobile-friendly, but it lacks an instant messaging or live chat widget, meaning visitors can’t quickly connect for orders or inquiries. This gap limits real‑time lead capture and reduces potential bookings.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add an instant WhatsApp or live chat widget for instant visitor connection\", \"Integrate an AI chatbot to handle inquiries 24/7\", \"Enhance booking flow with real‑time confirmation and reminders\"], \"estimated_revenue_impact\": \"Adding instant chat and AI support can boost online orders and bookings by capturing leads in real time, potentially increasing revenue by up to 15%.\"}",
+      "draft_email_subject": "built a quick website preview for Pendray Inn",
+      "draft_email_body": "Hi there,\nI just built a quick preview of a new website for Pendray Inn that showcases a live chat widget and a smoother booking flow.\nYour 4.4★ Google reviews in Victoria are impressive, and this upgrade could help turn more visitors into bookings.\nCheck it out: https://ebadali007.github.io/lead-hunter/demos/pendray-inn-631.html – no cost unless you love it.\nLet me know what you think.",
+      "draft_whatsapp_msg": "Hey! I’ve put together a quick demo for Pendray Inn that adds instant chat and booking enhancements. Take a look: https://ebadali007.github.io/lead-hunter/demos/pendray-inn-631.html – no strings attached, just a quick peek.",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-22 18:48:29",
+      "updated_at": "2026-12-22 18:53:32",
+      "screenshot_desktop": "/screenshots/lead_631_pendray_inn_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_631_pendray_inn_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/pendrayinnandteahouse/",
+      "facebook_url": "",
+      "contact_form_url": "https://bookings.travelclick.com/12769?_ga=2.42500576.492084092.1705286445-93581833.1702980350&domain=www.pendrayinnandteahouse.com&RatePlanId=6656349#/guestsandrooms",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pendray-inn-631.html",
+      "draft_dm_msg": "Hi! I built a free mobile demo for Pendray Inn that adds instant chat and booking flow improvements. Check it out: https://ebadali007.github.io/lead-hunter/demos/pendray-inn-631.html.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 318,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Historic Inn & Tea House in Victoria, BC | Pendray Inn & Tea House"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pendray-inn-631.html",
+        "instagram_url": "https://www.instagram.com/pendrayinnandteahouse/",
+        "facebook_url": "",
+        "contact_form_url": "https://bookings.travelclick.com/12769?_ga=2.42500576.492084092.1705286445-93581833.1702980350&domain=www.pendrayinnandteahouse.com&RatePlanId=6656349#/guestsandrooms",
+        "screenshot_url": "/screenshots/lead_631_pendray_inn_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_631_pendray_inn_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_631_pendray_inn_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Pendray Inn’s site loads fast and is mobile-friendly, but it lacks an instant messaging or live chat widget, meaning visitors can’t quickly connect for orders or inquiries. This gap limits real‑time lead capture and reduces potential bookings.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add an instant WhatsApp or live chat widget for instant visitor connection",
+          "Integrate an AI chatbot to handle inquiries 24/7",
+          "Enhance booking flow with real‑time confirmation and reminders"
+        ],
+        "estimated_revenue_impact": "Adding instant chat and AI support can boost online orders and bookings by capturing leads in real time, potentially increasing revenue by up to 15%."
+      }
+    },
+    {
+      "id": 630,
+      "business_name": "The Dining Room at Butchart Gardens",
+      "category": "Fine dining restaurant",
+      "location": "Victoria, BC, Canada",
+      "phone": "+1 250-652-8222",
+      "email": "",
+      "website": "https://www.butchartgardens.com/restaurant/the-dining-room/",
+      "place_url": "https://www.google.com/maps/place/The+Dining+Room+at+Butchart+Gardens/data=!4m7!3m6!1s0x548f6c18fde721ff:0xf94bed486f2f558e!8m2!3d48.5652419!4d-123.468572!16s%2Fg%2F1tgnrb_8!19sChIJ_yHn_Rhsj1QRjlUvb0jtS_k",
+      "address": "800 Benvenuto Ave, Brentwood Bay, BC V8M 1A6, Canada",
+      "rating": 4.7,
+      "reviews_count": 998,
+      "reviews_snippet": "We went for high tea at the Butchart Gardens and were wholly impressed. The building is a cozy, gorgeous heritage home, with the best seats being on the outdoor patio if you get good weather. The service was extraordinary, Marissa was …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 170, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"The Dining Room - The Butchart Gardens\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-dining-room-at-butchart-gardens-630.html\", \"instagram_url\": \"https://www.instagram.com/thebutchartgardens/\", \"facebook_url\": \"http://www.facebook.com/butchartgardens\", \"contact_form_url\": \"https://butchartgardens.com/get-in-touch/\", \"screenshot_url\": \"/screenshots/lead_630_the_dining_room_at_butchart_gardens_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_630_the_dining_room_at_butchart_gardens_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_630_the_dining_room_at_butchart_gardens_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"The Dining Room’s site is fast and mobile-friendly, but it lacks instant messaging to capture walk‑in reservations. Adding a WhatsApp or AI chat widget could turn casual browsers into booked diners.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add a WhatsApp or AI live chat widget\", \"Integrate a 24/7 chatbot for instant booking assistance\", \"Enable an instant booking widget on mobile\"], \"estimated_revenue_impact\": \"Adding instant chat can boost reservations by up to 15% and increase online orders.\"}",
+      "draft_email_subject": "built a quick website preview for The Dining Room at Butchart Gardens",
+      "draft_email_body": "Hey there! I built a quick website preview just for The Dining Room at Butchart Gardens.\nIt shows a live demo with instant WhatsApp chat to capture reservations.\nCheck it out: https://ebadali007.github.io/lead-hunter/demos/the-dining-room-at-butchart-gardens-630.html.\nPay only if you love it—no strings attached.\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi! I’ve built a quick demo site for The Dining Room at Butchart Gardens that shows how instant WhatsApp chat can boost bookings. Take a look: https://ebadali007.github.io/lead-hunter/demos/the-dining-room-at-butchart-gardens-630.html. Let me know what you think!",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-22 18:48:29",
+      "updated_at": "2026-12-22 18:52:50",
+      "screenshot_desktop": "/screenshots/lead_630_the_dining_room_at_butchart_gardens_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_630_the_dining_room_at_butchart_gardens_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/thebutchartgardens/",
+      "facebook_url": "http://www.facebook.com/butchartgardens",
+      "contact_form_url": "https://butchartgardens.com/get-in-touch/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-dining-room-at-butchart-gardens-630.html",
+      "draft_dm_msg": "Hey! I’ve created a live demo for The Dining Room at Butchart Gardens that adds instant WhatsApp chat to capture reservations. Check it: https://ebadali007.github.io/lead-hunter/demos/the-dining-room-at-butchart-gardens-630.html",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 170,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "The Dining Room - The Butchart Gardens"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-dining-room-at-butchart-gardens-630.html",
+        "instagram_url": "https://www.instagram.com/thebutchartgardens/",
+        "facebook_url": "http://www.facebook.com/butchartgardens",
+        "contact_form_url": "https://butchartgardens.com/get-in-touch/",
+        "screenshot_url": "/screenshots/lead_630_the_dining_room_at_butchart_gardens_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_630_the_dining_room_at_butchart_gardens_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_630_the_dining_room_at_butchart_gardens_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "The Dining Room’s site is fast and mobile-friendly, but it lacks instant messaging to capture walk‑in reservations. Adding a WhatsApp or AI chat widget could turn casual browsers into booked diners.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add a WhatsApp or AI live chat widget",
+          "Integrate a 24/7 chatbot for instant booking assistance",
+          "Enable an instant booking widget on mobile"
+        ],
+        "estimated_revenue_impact": "Adding instant chat can boost reservations by up to 15% and increase online orders."
+      }
+    },
+    {
+      "id": 628,
+      "business_name": "Tea at The Empress",
+      "category": "Tea house",
+      "location": "Victoria, BC, Canada",
+      "phone": "+1 250-389-2727",
+      "email": "theempress@fairmont.com",
+      "website": "https://www.teaattheempress.com/",
+      "place_url": "https://www.google.com/maps/place/Tea+at+The+Empress/data=!4m7!3m6!1s0x548f7490e9622097:0xf6b16d9de40f3813!8m2!3d48.4215528!4d-123.3678674!16s%2Fg%2F11c0rbc8qh!19sChIJlyBi6ZB0j1QREzgP5J1tsfY",
+      "address": "721 Government St, Victoria, BC V8W 3M6, Canada",
+      "rating": 4.4,
+      "reviews_count": 1044,
+      "reviews_snippet": "Staying at the Empress...had the high tea.. highly recommend a reservation. The one tea I chose was fruity and floral and I was even provided a sample to take home. They were fantastic at accommodating my request to change out a sandwich …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 71, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Lobby Lounge at Fairmont Empress\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/tea-at-the-empress-628.html\", \"instagram_url\": \"https://www.instagram.com/teaattheempress/\", \"facebook_url\": \"https://www.facebook.com/fairmontempress\", \"contact_form_url\": \"https://www.teaattheempress.com/contact/\", \"screenshot_url\": \"/screenshots/lead_628_tea_at_the_empress_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_628_tea_at_the_empress_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_628_tea_at_the_empress_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Tea at The Empress has a fast, mobile-friendly site but no instant messaging to capture visitor interest. Adding a WhatsApp or AI chat widget would turn casual browsers into bookings.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Limited real‑time engagement for high‑rating visitors\", \"Missing 24/7 lead capture channel\"], \"recommended_solutions\": [\"Add a WhatsApp or AI Live Chat widget to capture instant inquiries\", \"Integrate booking reminders and order confirmations via chat\", \"Implement a chatbot for quick answers to high‑rating customer questions\"], \"estimated_revenue_impact\": \"Adding live chat can boost conversion by up to 15%, turning more 4.4★ reviews into bookings.\"}",
+      "draft_email_subject": "built a quick website preview for Tea at The Empress",
+      "draft_email_body": "Hi Tea at The Empress team,\nI built a quick preview just for you: https://ebadali007.github.io/lead-hunter/demos/tea-at-the-empress-628.html\nWith 4.4★ reviews, you’re already great—adding a WhatsApp/AI chat widget could turn visitors into bookings.\nNo cost unless you love it, no strings attached.\nBest,\nZai",
+      "draft_whatsapp_msg": "Hey Tea at The Empress! I’ve built a quick mobile demo just for you: https://ebadali007.github.io/lead-hunter/demos/tea-at-the-empress-628.html. It shows how a WhatsApp/AI chat widget can turn your 4.4★ reviews into bookings—no cost unless you love it.",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-22 18:48:29",
+      "updated_at": "2026-12-22 18:51:48",
+      "screenshot_desktop": "/screenshots/lead_628_tea_at_the_empress_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_628_tea_at_the_empress_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/teaattheempress/",
+      "facebook_url": "https://www.facebook.com/fairmontempress",
+      "contact_form_url": "https://www.teaattheempress.com/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/tea-at-the-empress-628.html",
+      "draft_dm_msg": "Hi Tea at The Empress, check out this quick demo: https://ebadali007.github.io/lead-hunter/demos/tea-at-the-empress-628.html. It shows how adding a chat widget can convert your high‑rating visitors into bookings—no cost unless you love it.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 71,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Lobby Lounge at Fairmont Empress"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/tea-at-the-empress-628.html",
+        "instagram_url": "https://www.instagram.com/teaattheempress/",
+        "facebook_url": "https://www.facebook.com/fairmontempress",
+        "contact_form_url": "https://www.teaattheempress.com/contact/",
+        "screenshot_url": "/screenshots/lead_628_tea_at_the_empress_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_628_tea_at_the_empress_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_628_tea_at_the_empress_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Tea at The Empress has a fast, mobile-friendly site but no instant messaging to capture visitor interest. Adding a WhatsApp or AI chat widget would turn casual browsers into bookings.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Limited real‑time engagement for high‑rating visitors",
+          "Missing 24/7 lead capture channel"
+        ],
+        "recommended_solutions": [
+          "Add a WhatsApp or AI Live Chat widget to capture instant inquiries",
+          "Integrate booking reminders and order confirmations via chat",
+          "Implement a chatbot for quick answers to high‑rating customer questions"
+        ],
+        "estimated_revenue_impact": "Adding live chat can boost conversion by up to 15%, turning more 4.4★ reviews into bookings."
+      }
+    },
+    {
+      "id": 627,
+      "business_name": "Murchie's Fine Tea & Coffee - Victoria",
+      "category": "Tea store",
+      "location": "Victoria, BC, Canada",
+      "phone": "+1 250-381-5451",
+      "email": "info@murchies.com",
+      "website": "https://www.murchies.com/",
+      "place_url": "https://www.google.com/maps/place/Murchie%27s+Fine+Tea+%26+Coffee+-+Victoria/data=!4m7!3m6!1s0x548f749ac22f5a6f:0x6a1dcb6c50ecfe4!8m2!3d48.4252751!4d-123.3679548!16s%2Fg%2F1vs1rkyy!19sChIJb1ovwpp0j1QR5M8OxbbcoQY",
+      "address": "1110 Government St, Victoria, BC V8W 1Y2, Canada",
+      "rating": 4.4,
+      "reviews_count": 2603,
+      "reviews_snippet": "We stopped by Murchie’s after visiting the Bastion Square Winter Market, and it turned out to be a lovely experience! …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 697, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Murchie's Tea & Coffee | Canadian Company Since 1894 | Buy Tea Online Murchie's Tea & Coffee\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/murchie-s-fine-tea-coffee-victoria-627.html\", \"instagram_url\": \"https://www.instagram.com/murchiestea/\", \"facebook_url\": \"https://www.facebook.com/MurchiesTeaCoffee\", \"contact_form_url\": \"https://www.murchies.com/wholesale-inquiries/\", \"screenshot_url\": \"/screenshots/lead_627_murchie_s_fine_tea_coffee_victoria_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_627_murchie_s_fine_tea_coffee_victoria_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_627_murchie_s_fine_tea_coffee_victoria_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Murchie's Fine Tea & Coffee has a solid online presence but lacks instant messaging to capture leads. Adding a WhatsApp or AI chat widget would convert visitors into customers.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add a WhatsApp or AI live chat widget for instant lead capture\", \"Integrate chat to increase conversions\", \"Implement chat widget\"], \"estimated_revenue_impact\": \"Adding instant chat can boost online orders by up to 20% by capturing spontaneous buyers.\"}",
+      "draft_email_subject": "built a quick website preview for Murchie's Fine Tea & Coffee - Victoria",
+      "draft_email_body": "Hey there! I built a quick preview just for Murchie's Fine Tea & Coffee – check it out: https://ebadali007.github.io/lead-hunter/demos/murchie-s-fine-tea-coffee-victoria-627.html\nYour 4.4★ Google reviews are impressive, but I spotted a gap: no instant chat to turn visitors into orders.\nThis demo shows how adding a WhatsApp/AI chat widget can boost conversions – no cost unless you love it.\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi! I just built a free mobile demo for Murchie's Fine Tea & Coffee – see it here: https://ebadali007.github.io/lead-hunter/demos/murchie-s-fine-tea-coffee-victoria-627.html. It shows how a WhatsApp chat widget can turn browsers into buyers. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-22 18:48:29",
+      "updated_at": "2026-12-22 18:51:11",
+      "screenshot_desktop": "/screenshots/lead_627_murchie_s_fine_tea_coffee_victoria_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_627_murchie_s_fine_tea_coffee_victoria_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/murchiestea/",
+      "facebook_url": "https://www.facebook.com/MurchiesTeaCoffee",
+      "contact_form_url": "https://www.murchies.com/wholesale-inquiries/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/murchie-s-fine-tea-coffee-victoria-627.html",
+      "draft_dm_msg": "Hey! Check out this quick demo I made for Murchie's Fine Tea & Coffee: https://ebadali007.github.io/lead-hunter/demos/murchie-s-fine-tea-coffee-victoria-627.html. It highlights a simple upgrade that could boost your online orders.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 697,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Murchie's Tea & Coffee | Canadian Company Since 1894 | Buy Tea Online Murchie's Tea & Coffee"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/murchie-s-fine-tea-coffee-victoria-627.html",
+        "instagram_url": "https://www.instagram.com/murchiestea/",
+        "facebook_url": "https://www.facebook.com/MurchiesTeaCoffee",
+        "contact_form_url": "https://www.murchies.com/wholesale-inquiries/",
+        "screenshot_url": "/screenshots/lead_627_murchie_s_fine_tea_coffee_victoria_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_627_murchie_s_fine_tea_coffee_victoria_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_627_murchie_s_fine_tea_coffee_victoria_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Murchie's Fine Tea & Coffee has a solid online presence but lacks instant messaging to capture leads. Adding a WhatsApp or AI chat widget would convert visitors into customers.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add a WhatsApp or AI live chat widget for instant lead capture",
+          "Integrate chat to increase conversions",
+          "Implement chat widget"
+        ],
+        "estimated_revenue_impact": "Adding instant chat can boost online orders by up to 20% by capturing spontaneous buyers."
+      }
+    },
+    {
+      "id": 626,
+      "business_name": "Pendray Tea House",
+      "category": "British restaurant",
+      "location": "Victoria, BC, Canada",
+      "phone": "+1 250-388-3892",
+      "email": "sales@huntingdonhotelandsuites.com",
+      "website": "https://www.pendrayteahouse.com/",
+      "place_url": "https://www.google.com/maps/place/Pendray+Tea+House/data=!4m7!3m6!1s0x548f757beccf7aed:0x3d3ef02b8669e836!8m2!3d48.4217781!4d-123.375213!16s%2Fg%2F11xclcjj5m!19sChIJ7XrP7Ht1j1QRNuhphivwPj0",
+      "address": "309 Belleville St. suite a, Victoria, BC V8V 1X2, Canada",
+      "rating": 4.5,
+      "reviews_count": 154,
+      "reviews_snippet": "Had a wonderful experience. We each ordered one of the two options, the Traditional, and the West Coast. The savories, scones, desserts were all very tasty. Large selection of different teas to pick from.",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 390, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Pendray Tea House - Victorian-style Cuisine, Downtown Victoria BC\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/pendray-tea-house-626.html\", \"instagram_url\": \"https://www.instagram.com/pendrayinnandteahouse/\", \"facebook_url\": \"https://www.facebook.com/ThePendray\", \"contact_form_url\": \"https://www.pendrayteahouse.com/contact/\", \"screenshot_url\": \"/screenshots/lead_626_pendray_tea_house_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_626_pendray_tea_house_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_626_pendray_tea_house_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Pendray Tea House has a fast, mobile‑friendly site with online ordering, but it lacks instant chat or WhatsApp to capture walk‑in traffic. This missing touchpoint limits real‑time lead capture and upsell opportunities.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Limited real‑time lead capture\", \"Missed upsell opportunities during ordering\"], \"recommended_solutions\": [\"Add instant WhatsApp or AI Live Chat widget for 24/7 lead capture\", \"Integrate upsell prompts within the chat flow\", \"Set up automated chat triggers for abandoned carts\"], \"estimated_revenue_impact\": \"Adding live chat can boost conversion by up to 15% and increase average order value through upselling, translating to higher monthly revenue.\"}",
+      "draft_email_subject": "built a quick website preview for Pendray Tea House",
+      "draft_email_body": "Hi there, I just built a quick preview for Pendray Tea House that shows how a live chat widget could turn visitors into orders.\nYour 4.5★ reviews in Victoria are great, but adding instant WhatsApp or AI chat can capture more leads.\nCheck the demo here: https://ebadali007.github.io/lead-hunter/demos/pendray-tea-house-626.html.\nPay only if you love it—no strings attached.",
+      "draft_whatsapp_msg": "Hey! I made a free mobile demo for Pendray Tea House that shows how instant chat can boost orders. Take a look: https://ebadali007.github.io/lead-hunter/demos/pendray-tea-house-626.html. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-22 18:48:29",
+      "updated_at": "2026-12-22 18:50:24",
+      "screenshot_desktop": "/screenshots/lead_626_pendray_tea_house_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_626_pendray_tea_house_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/pendrayinnandteahouse/",
+      "facebook_url": "https://www.facebook.com/ThePendray",
+      "contact_form_url": "https://www.pendrayteahouse.com/contact/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pendray-tea-house-626.html",
+      "draft_dm_msg": "I built a quick demo for Pendray Tea House showing how live chat can turn visitors into orders. Check it out: https://ebadali007.github.io/lead-hunter/demos/pendray-tea-house-626.html.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 390,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Pendray Tea House - Victorian-style Cuisine, Downtown Victoria BC"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pendray-tea-house-626.html",
+        "instagram_url": "https://www.instagram.com/pendrayinnandteahouse/",
+        "facebook_url": "https://www.facebook.com/ThePendray",
+        "contact_form_url": "https://www.pendrayteahouse.com/contact/",
+        "screenshot_url": "/screenshots/lead_626_pendray_tea_house_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_626_pendray_tea_house_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_626_pendray_tea_house_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Pendray Tea House has a fast, mobile‑friendly site with online ordering, but it lacks instant chat or WhatsApp to capture walk‑in traffic. This missing touchpoint limits real‑time lead capture and upsell opportunities.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Limited real‑time lead capture",
+          "Missed upsell opportunities during ordering"
+        ],
+        "recommended_solutions": [
+          "Add instant WhatsApp or AI Live Chat widget for 24/7 lead capture",
+          "Integrate upsell prompts within the chat flow",
+          "Set up automated chat triggers for abandoned carts"
+        ],
+        "estimated_revenue_impact": "Adding live chat can boost conversion by up to 15% and increase average order value through upselling, translating to higher monthly revenue."
+      }
+    },
+    {
+      "id": 623,
+      "business_name": "Piggy & Paisley",
+      "category": "Coffee shop",
+      "location": "Victoria, BC, Canada",
+      "phone": "+1 250-386-4700",
+      "email": "contact@piggyandpaisley.ca",
+      "website": "https://www.piggyandpaisley.ca/",
+      "place_url": "https://www.google.com/maps/place/Piggy+%26+Paisley/data=!4m7!3m6!1s0x548f753e82cb4bdf:0xa22d567f48a09bc3!8m2!3d48.4226212!4d-123.3637417!16s%2Fg%2F11sv_2rmkf!19sChIJ30vLgj51j1QRw5ugSH9WLaI",
+      "address": "777 Courtney St, Victoria, BC V8W 1C3, Canada",
+      "rating": 4.7,
+      "reviews_count": 265,
+      "reviews_snippet": "We so happened to be one of the first to enjoy afternoon tea in their new location and it was memorable! The space was comfortable and felt like it had some historic presence in Victoria. We went with three three tiers which ended up being",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 145, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Piggy and Paisley\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/piggy-paisley-623.html\", \"instagram_url\": \"https://www.instagram.com/piggyandpaisleyvictoria/\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_623_piggy_paisley_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_623_piggy_paisley_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_623_piggy_paisley_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Piggy & Paisley’s site is fast and mobile‑friendly but misses instant messaging and local SEO, limiting lead capture and search visibility. Adding a WhatsApp/AI chat widget and optimized meta tags can turn those great reviews into more bookings.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search‑optimized heading tags)\"], \"recommended_solutions\": [\"Add an instant WhatsApp or AI Live Chat widget\", \"Implement local SEO meta tags and heading optimization\", \"Integrate Google My Business for better local search visibility\"], \"estimated_revenue_impact\": \"These upgrades can increase online orders by up to 15% and boost local search traffic, translating to higher revenue.\"}",
+      "draft_email_subject": "built a quick website preview for Piggy & Paisley",
+      "draft_email_body": "Hey there! I just built a quick preview for Piggy & Paisley that showcases how a live chat and stronger local SEO could turn those 4.7★ reviews into more orders.\nCheck it out: https://ebadali007.github.io/lead-hunter/demos/piggy-paisley-623.html – no cost unless you love it.\nLet me know what you think!",
+      "draft_whatsapp_msg": "Hi! I made a free mobile demo for Piggy & Paisley that shows how adding a WhatsApp widget and local SEO could boost your bookings. Take a look: https://ebadali007.github.io/lead-hunter/demos/piggy-paisley-623.html – no strings attached.",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-22 18:48:29",
+      "updated_at": "2026-12-22 18:48:38",
+      "screenshot_desktop": "/screenshots/lead_623_piggy_paisley_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_623_piggy_paisley_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/piggyandpaisleyvictoria/",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/piggy-paisley-623.html",
+      "draft_dm_msg": "Hey! I built a quick demo for Piggy & Paisley that highlights a chat widget and local SEO upgrade. Check it: https://ebadali007.github.io/lead-hunter/demos/piggy-paisley-623.html.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 145,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Piggy and Paisley"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/piggy-paisley-623.html",
+        "instagram_url": "https://www.instagram.com/piggyandpaisleyvictoria/",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_623_piggy_paisley_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_623_piggy_paisley_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_623_piggy_paisley_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Piggy & Paisley’s site is fast and mobile‑friendly but misses instant messaging and local SEO, limiting lead capture and search visibility. Adding a WhatsApp/AI chat widget and optimized meta tags can turn those great reviews into more bookings.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search‑optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Add an instant WhatsApp or AI Live Chat widget",
+          "Implement local SEO meta tags and heading optimization",
+          "Integrate Google My Business for better local search visibility"
+        ],
+        "estimated_revenue_impact": "These upgrades can increase online orders by up to 15% and boost local search traffic, translating to higher revenue."
+      }
+    },
+    {
       "id": 622,
       "business_name": "The Owain Glyndwr",
       "category": "Pub",
@@ -35909,7 +36611,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:43:09",
-      "updated_at": "2026-12-20 16:46:42",
+      "updated_at": "2026-12-22 18:43:17",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -35976,7 +36678,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:57",
-      "updated_at": "2026-12-20 16:46:41",
+      "updated_at": "2026-12-22 18:43:16",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -44698,7 +45400,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 11:42:33",
-      "updated_at": "2026-12-20 16:46:40",
+      "updated_at": "2026-12-22 18:43:15",
       "screenshot_desktop": "",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -44812,6 +45514,650 @@
   ],
   "logs": [
     {
+      "id": 5554,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Tea Rooms & Garden Cafes' in 'Victoria, BC, Canada'. Dispatched 9 outreach messages. Daily emails: 25/60.",
+      "created_at": "2026-12-22 18:53:36"
+    },
+    {
+      "id": 5553,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Pendray Inn' at info@pendrayinnandteahouse.com",
+      "created_at": "2026-12-22 18:53:32"
+    },
+    {
+      "id": 5552,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@pendrayinnandteahouse.com",
+      "created_at": "2026-12-22 18:53:32"
+    },
+    {
+      "id": 5551,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Pendray Inn' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/pendray-inn-631.html",
+      "created_at": "2026-12-22 18:53:31"
+    },
+    {
+      "id": 5550,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Pendray Inn' -> Desktop: screenshots/lead_631_pendray_inn_desktop.png | Mobile: screenshots/lead_631_pendray_inn_mobile.png",
+      "created_at": "2026-12-22 18:53:25"
+    },
+    {
+      "id": 5549,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Pendray Inn' (https://www.pendrayinnandteahouse.com/) & capturing screenshots...",
+      "created_at": "2026-12-22 18:53:18"
+    },
+    {
+      "id": 5548,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 8/9] Contacted 'The Dining Room at Butchart Gardens' via WhatsApp/Phone at +1 250-652-8222",
+      "created_at": "2026-12-22 18:52:50"
+    },
+    {
+      "id": 5547,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 250-652-8222 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-22 18:52:50"
+    },
+    {
+      "id": 5546,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'The Dining Room at Butchart Gardens' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/the-dining-room-at-butchart-gardens-630.html",
+      "created_at": "2026-12-22 18:52:50"
+    },
+    {
+      "id": 5545,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'The Dining Room at Butchart Gardens' -> Desktop: screenshots/lead_630_the_dining_room_at_butchart_gardens_desktop.png | Mobile: screenshots/lead_630_the_dining_room_at_butchart_gardens_mobile.png",
+      "created_at": "2026-12-22 18:52:47"
+    },
+    {
+      "id": 5544,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'The Dining Room at Butchart Gardens' (https://www.butchartgardens.com/restaurant/the-dining-room/) & capturing screenshots...",
+      "created_at": "2026-12-22 18:52:41"
+    },
+    {
+      "id": 5543,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Demitasse Cafe & Garden Centre' at info@demitasse.ca",
+      "created_at": "2026-12-22 18:52:19"
+    },
+    {
+      "id": 5542,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@demitasse.ca",
+      "created_at": "2026-12-22 18:52:19"
+    },
+    {
+      "id": 5541,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Demitasse Cafe & Garden Centre' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/demitasse-cafe-garden-centre-629.html",
+      "created_at": "2026-12-22 18:52:18"
+    },
+    {
+      "id": 5540,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Demitasse Cafe & Garden Centre' -> Desktop: screenshots/lead_629_demitasse_cafe_garden_centre_desktop.png | Mobile: screenshots/lead_629_demitasse_cafe_garden_centre_mobile.png",
+      "created_at": "2026-12-22 18:52:12"
+    },
+    {
+      "id": 5539,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Demitasse Cafe & Garden Centre' (http://www.demitasse.ca/) & capturing screenshots...",
+      "created_at": "2026-12-22 18:52:05"
+    },
+    {
+      "id": 5538,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Tea at The Empress' at theempress@fairmont.com",
+      "created_at": "2026-12-22 18:51:48"
+    },
+    {
+      "id": 5537,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to theempress@fairmont.com",
+      "created_at": "2026-12-22 18:51:48"
+    },
+    {
+      "id": 5536,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Tea at The Empress' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/tea-at-the-empress-628.html",
+      "created_at": "2026-12-22 18:51:48"
+    },
+    {
+      "id": 5535,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Tea at The Empress' -> Desktop: screenshots/lead_628_tea_at_the_empress_desktop.png | Mobile: screenshots/lead_628_tea_at_the_empress_mobile.png",
+      "created_at": "2026-12-22 18:51:45"
+    },
+    {
+      "id": 5534,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Tea at The Empress' (https://www.teaattheempress.com/) & capturing screenshots...",
+      "created_at": "2026-12-22 18:51:40"
+    },
+    {
+      "id": 5533,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Murchie's Fine Tea & Coffee - Victoria' at info@murchies.com",
+      "created_at": "2026-12-22 18:51:11"
+    },
+    {
+      "id": 5532,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@murchies.com",
+      "created_at": "2026-12-22 18:51:11"
+    },
+    {
+      "id": 5531,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Murchie's Fine Tea & Coffee - Victoria' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/murchie-s-fine-tea-coffee-victoria-627.html",
+      "created_at": "2026-12-22 18:51:10"
+    },
+    {
+      "id": 5530,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Murchie's Fine Tea & Coffee - Victoria' -> Desktop: screenshots/lead_627_murchie_s_fine_tea_coffee_victoria_desktop.png | Mobile: screenshots/lead_627_murchie_s_fine_tea_coffee_victoria_mobile.png",
+      "created_at": "2026-12-22 18:51:04"
+    },
+    {
+      "id": 5529,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Murchie's Fine Tea & Coffee - Victoria' (https://www.murchies.com/) & capturing screenshots...",
+      "created_at": "2026-12-22 18:50:51"
+    },
+    {
+      "id": 5528,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Pendray Tea House' at sales@huntingdonhotelandsuites.com",
+      "created_at": "2026-12-22 18:50:24"
+    },
+    {
+      "id": 5527,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to sales@huntingdonhotelandsuites.com",
+      "created_at": "2026-12-22 18:50:24"
+    },
+    {
+      "id": 5526,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Pendray Tea House' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/pendray-tea-house-626.html",
+      "created_at": "2026-12-22 18:50:23"
+    },
+    {
+      "id": 5525,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Pendray Tea House' -> Desktop: screenshots/lead_626_pendray_tea_house_desktop.png | Mobile: screenshots/lead_626_pendray_tea_house_mobile.png",
+      "created_at": "2026-12-22 18:50:18"
+    },
+    {
+      "id": 5524,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Pendray Tea House' (https://www.pendrayteahouse.com/) & capturing screenshots...",
+      "created_at": "2026-12-22 18:50:11"
+    },
+    {
+      "id": 5523,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'The Teahouse at Abkhazi Garden' at info@abkhaziteahouse.com",
+      "created_at": "2026-12-22 18:49:39"
+    },
+    {
+      "id": 5522,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@abkhaziteahouse.com",
+      "created_at": "2026-12-22 18:49:39"
+    },
+    {
+      "id": 5521,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'The Teahouse at Abkhazi Garden' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-teahouse-at-abkhazi-garden-625.html",
+      "created_at": "2026-12-22 18:49:38"
+    },
+    {
+      "id": 5520,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'The Teahouse at Abkhazi Garden' -> Desktop: screenshots/lead_625_the_teahouse_at_abkhazi_garden_desktop.png | Mobile: screenshots/lead_625_the_teahouse_at_abkhazi_garden_mobile.png",
+      "created_at": "2026-12-22 18:49:36"
+    },
+    {
+      "id": 5519,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'The Teahouse at Abkhazi Garden' (http://www.abkhaziteahouse.com/) & capturing screenshots...",
+      "created_at": "2026-12-22 18:49:30"
+    },
+    {
+      "id": 5518,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'White Heather Tea Room' at whiteheathertearoom@shaw.ca",
+      "created_at": "2026-12-22 18:49:07"
+    },
+    {
+      "id": 5517,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to whiteheathertearoom@shaw.ca",
+      "created_at": "2026-12-22 18:49:07"
+    },
+    {
+      "id": 5516,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'White Heather Tea Room' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/white-heather-tea-room-624.html",
+      "created_at": "2026-12-22 18:49:06"
+    },
+    {
+      "id": 5515,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'White Heather Tea Room' -> Desktop: screenshots/lead_624_white_heather_tea_room_desktop.png | Mobile: screenshots/lead_624_white_heather_tea_room_mobile.png",
+      "created_at": "2026-12-22 18:49:04"
+    },
+    {
+      "id": 5514,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'White Heather Tea Room' (http://www.whiteheather-tearoom.com/) & capturing screenshots...",
+      "created_at": "2026-12-22 18:48:55"
+    },
+    {
+      "id": 5513,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Piggy & Paisley' at contact@piggyandpaisley.ca",
+      "created_at": "2026-12-22 18:48:38"
+    },
+    {
+      "id": 5512,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to contact@piggyandpaisley.ca",
+      "created_at": "2026-12-22 18:48:38"
+    },
+    {
+      "id": 5511,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Piggy & Paisley' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/piggy-paisley-623.html",
+      "created_at": "2026-12-22 18:48:37"
+    },
+    {
+      "id": 5510,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Piggy & Paisley' -> Desktop: screenshots/lead_623_piggy_paisley_desktop.png | Mobile: screenshots/lead_623_piggy_paisley_mobile.png",
+      "created_at": "2026-12-22 18:48:35"
+    },
+    {
+      "id": 5509,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Piggy & Paisley' (https://www.piggyandpaisley.ca/) & capturing screenshots...",
+      "created_at": "2026-12-22 18:48:29"
+    },
+    {
+      "id": 5508,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Tea Rooms & Garden Cafes' in 'Victoria, BC, Canada': Saved 9 new unique leads to database.",
+      "created_at": "2026-12-22 18:48:29"
+    },
+    {
+      "id": 5507,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 6 without IG).",
+      "created_at": "2026-12-22 18:48:29"
+    },
+    {
+      "id": 5506,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'The Windsor Cafe' — no real client Instagram ID found.",
+      "created_at": "2026-12-22 18:48:29"
+    },
+    {
+      "id": 5505,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Just Matcha Tea Shop' — no real client Instagram ID found.",
+      "created_at": "2026-12-22 18:48:15"
+    },
+    {
+      "id": 5504,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Farmhouse Victoria' — no real client Instagram ID found.",
+      "created_at": "2026-12-22 18:48:12"
+    },
+    {
+      "id": 5503,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'The Oaks | Restaurant and Tearoom' — no real client Instagram ID found.",
+      "created_at": "2026-12-22 18:48:07"
+    },
+    {
+      "id": 5502,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Heslaa Tea Room' — no real client Instagram ID found.",
+      "created_at": "2026-12-22 18:48:06"
+    },
+    {
+      "id": 5501,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Kyoto Garden Japanese Tea House' — no real client Instagram ID found.",
+      "created_at": "2026-12-22 18:47:56"
+    },
+    {
+      "id": 5500,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 24 new real businesses.",
+      "created_at": "2026-12-22 18:47:56"
+    },
+    {
+      "id": 5499,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Silk Road Tea | Tea store | Phone: +1 250-382-0006 | Address: 1624 Government St, Victoria, BC V8W 1Z3, Canada | Rating: 4.7 (310 reviews) | Website: http://www.silkroadteastore.com/",
+      "created_at": "2026-12-22 18:47:56"
+    },
+    {
+      "id": 5498,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Spiral Cafe | Coffee shop | Phone: +1 250-386-9303 | Address: 418 Craigflower Rd, Victoria, BC V9A 2V8, Canada | Rating: 4.5 (452 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-22 18:47:48"
+    },
+    {
+      "id": 5497,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Spiral Cafe' -> Google Maps listing screenshot saved: screenshots/spiral_cafe_9ff798_maps.png",
+      "created_at": "2026-12-22 18:47:48"
+    },
+    {
+      "id": 5496,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Shine Cafe | Breakfast restaurant | Phone: +1 250-595-2133 | Address: 1548 Fort St, Victoria, BC V8R 6R1, Canada | Rating: 4.6 (909 reviews) | Website: http://www.shinecafe.ca/",
+      "created_at": "2026-12-22 18:47:42"
+    },
+    {
+      "id": 5495,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: Fika Coffee Artistry | Coffee roastery | Phone: +1 250-580-3941 | Address: 1329 Cook St, Victoria, BC V8V 4A3, Canada | Rating: 5.0 (122 reviews) | Website: http://www.climatewave.coffee/",
+      "created_at": "2026-12-22 18:47:30"
+    },
+    {
+      "id": 5494,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: Roundhouse Café | Cafe | Phone: +1 778-406-0060 | Address: 935 Cloverdale Ave #109, Victoria, BC V8X 2T4, Canada | Rating: 4.5 (440 reviews) | Website: https://www.roundhousecafe.ca/",
+      "created_at": "2026-12-22 18:47:23"
+    },
+    {
+      "id": 5493,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: The Nest Cafe | Cafe | Phone: +1 250-590-3006 | Address: 2311 Watkiss Way #102, Victoria, BC V8B 6J6, Canada | Rating: 4.5 (688 reviews) | Website: https://thenestcafevictoria.netlify.app/",
+      "created_at": "2026-12-22 18:47:16"
+    },
+    {
+      "id": 5492,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: Hide + Seek Coffee - Vic West | Coffee shop | Phone: N/A | Address: 820 Catherine St, Victoria, BC V9A 3V1, Canada | Rating: 4.7 (92 reviews) | Website: https://hideandseekcoffee.ca/",
+      "created_at": "2026-12-22 18:47:09"
+    },
+    {
+      "id": 5491,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: The Hidden Gem Treat Shop & Cafe | Cafe | Phone: +1 778-432-4436 | Address: 337 Cook St B, Victoria, BC V8V 3X6, Canada | Rating: 4.6 (241 reviews) | Website: http://thehiddengem.ca/",
+      "created_at": "2026-12-22 18:47:00"
+    },
+    {
+      "id": 5490,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Café Dépôt | Coffee shop | Phone: +1 250-940-2200 | Address: 1483 Douglas St #101, Victoria, BC V8W 3K4, Canada | Rating: 4.8 (592 reviews) | Website: https://cafedepot.com/?utm_source=G&utm_medium=LPM&utm_campaign=MTY",
+      "created_at": "2026-12-22 18:46:53"
+    },
+    {
+      "id": 5489,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Pendray Inn | Tea Rooms & Garden Cafes | Phone: +1 250-388-3892 | Address: 309 Belleville St., Victoria, BC V8V 1X2, Canada | Rating: 4.4 (831 reviews) | Website: https://www.pendrayinnandteahouse.com/",
+      "created_at": "2026-12-22 18:46:42"
+    },
+    {
+      "id": 5488,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: The Dining Room at Butchart Gardens | Fine dining restaurant | Phone: +1 250-652-8222 | Address: 800 Benvenuto Ave, Brentwood Bay, BC V8M 1A6, Canada | Rating: 4.7 (998 reviews) | Website: https://www.butchartgardens.com/restaurant/the-dining-room/",
+      "created_at": "2026-12-22 18:46:31"
+    },
+    {
+      "id": 5487,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: The Windsor Cafe | Restaurant | Phone: +1 778-440-2540 | Address: 2540 Windsor Rd, Victoria, BC V8S 5H3, Canada | Rating: 4.5 (222 reviews) | Website: http://www.windsorcafevictoria.ca/",
+      "created_at": "2026-12-22 18:46:10"
+    },
+    {
+      "id": 5486,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Demitasse Cafe & Garden Centre | Cafe | Phone: +1 250-598-6668 | Address: 2164 McNeill Ave, Victoria, BC V8S 4N7, Canada | Rating: 4.4 (281 reviews) | Website: http://www.demitasse.ca/",
+      "created_at": "2026-12-22 18:45:50"
+    },
+    {
+      "id": 5485,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped 'LITTLE LATTE CAFE' (blacklisted aggregator domain: www.instagram.com).",
+      "created_at": "2026-12-22 18:45:39"
+    },
+    {
+      "id": 5484,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Just Matcha Tea Shop | Tea store | Phone: +1 250-813-2456 | Address: 544 Pandora Ave, Victoria, BC V8W 1N6, Canada | Rating: 4.6 (353 reviews) | Website: http://www.justmatchateashop.com/",
+      "created_at": "2026-12-22 18:45:33"
+    },
+    {
+      "id": 5483,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Farmhouse Victoria | Coffee shop | Phone: +1 250-555-5555 | Address: 10 Bastion Square, Victoria, BC V8W 1H9, Canada | Rating: 4.8 (576 reviews) | Website: https://farmhouse-victoria.foodjoyy.com/menu",
+      "created_at": "2026-12-22 18:45:24"
+    },
+    {
+      "id": 5482,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Tea at The Empress | Tea house | Phone: +1 250-389-2727 | Address: 721 Government St, Victoria, BC V8W 3M6, Canada | Rating: 4.4 (1044 reviews) | Website: https://www.teaattheempress.com/",
+      "created_at": "2026-12-22 18:45:13"
+    },
+    {
+      "id": 5481,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: The Oaks | Restaurant and Tearoom | Canadian restaurant | Phone: +1 250-590-3155 | Address: 2250 Oak Bay Ave, Victoria, BC V8R 1E2, Canada | Rating: 4.2 (706 reviews) | Website: http://www.oaksrestaurant.ca/",
+      "created_at": "2026-12-22 18:45:07"
+    },
+    {
+      "id": 5480,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Murchie's Fine Tea & Coffee - Victoria | Tea store | Phone: +1 250-381-5451 | Address: 1110 Government St, Victoria, BC V8W 1Y2, Canada | Rating: 4.4 (2603 reviews) | Website: https://www.murchies.com/",
+      "created_at": "2026-12-22 18:44:59"
+    },
+    {
+      "id": 5479,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Heslaa Tea Room | Tea house | Phone: +1 250-893-5792 | Address: 636 Johnson St, Victoria, BC V8W 1M6, Canada | Rating: 5.0 (47 reviews) | Website: https://heslaatea.com/shop/",
+      "created_at": "2026-12-22 18:44:50"
+    },
+    {
+      "id": 5478,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Pendray Tea House | British restaurant | Phone: +1 250-388-3892 | Address: 309 Belleville St. suite a, Victoria, BC V8V 1X2, Canada | Rating: 4.5 (154 reviews) | Website: https://www.pendrayteahouse.com/",
+      "created_at": "2026-12-22 18:44:37"
+    },
+    {
+      "id": 5477,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: The Teahouse at Abkhazi Garden | Tea house | Phone: +1 778-265-6466 | Address: 1964 Fairfield Rd, Victoria, BC V8S 1H2, Canada | Rating: 4.5 (299 reviews) | Website: http://www.abkhaziteahouse.com/",
+      "created_at": "2026-12-22 18:44:28"
+    },
+    {
+      "id": 5476,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: White Heather Tea Room | Tea house | Phone: +1 250-595-8020 | Address: 1885 Oak Bay Ave, Victoria, BC V8S 4E3, Canada | Rating: 4.8 (612 reviews) | Website: http://www.whiteheather-tearoom.com/",
+      "created_at": "2026-12-22 18:44:22"
+    },
+    {
+      "id": 5475,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Piggy & Paisley | Coffee shop | Phone: +1 250-386-4700 | Address: 777 Courtney St, Victoria, BC V8W 1C3, Canada | Rating: 4.7 (265 reviews) | Website: https://www.piggyandpaisley.ca/",
+      "created_at": "2026-12-22 18:44:13"
+    },
+    {
+      "id": 5474,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Kyoto Garden Japanese Tea House | Tea house | Phone: +1 236-966-6333 | Address: 1200 Broad St, Victoria, BC V8W 2A3, Canada | Rating: 4.6 (158 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-22 18:44:06"
+    },
+    {
+      "id": 5473,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Kyoto Garden Japanese Tea House' -> Google Maps listing screenshot saved: screenshots/kyoto_garden_japanese_tea_house_41eced_maps.png",
+      "created_at": "2026-12-22 18:44:06"
+    },
+    {
+      "id": 5472,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 38 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-22 18:43:59"
+    },
+    {
+      "id": 5471,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Tea Rooms & Garden Cafes in Victoria, BC, Canada' (target 24 new leads)",
+      "created_at": "2026-12-22 18:43:17"
+    },
+    {
+      "id": 5470,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #55: 'Tea Rooms & Garden Cafes' in 'Victoria, BC, Canada' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-22 18:43:17"
+    },
+    {
+      "id": 5469,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Alo' at info@alorestaurant.com",
+      "created_at": "2026-12-22 18:43:17"
+    },
+    {
+      "id": 5468,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@alorestaurant.com",
+      "created_at": "2026-12-22 18:43:17"
+    },
+    {
+      "id": 5467,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'KŌST' at info@kosttoronto.com",
+      "created_at": "2026-12-22 18:43:16"
+    },
+    {
+      "id": 5466,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@kosttoronto.com",
+      "created_at": "2026-12-22 18:43:16"
+    },
+    {
+      "id": 5465,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Byblos Downtown' at info@byblosdowntown.com",
+      "created_at": "2026-12-22 18:43:15"
+    },
+    {
+      "id": 5464,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@byblosdowntown.com",
+      "created_at": "2026-12-22 18:43:15"
+    },
+    {
+      "id": 5463,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 13/60 emails sent.",
+      "created_at": "2026-12-22 18:43:09"
+    },
+    {
       "id": 5462,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -44866,660 +46212,16 @@
       "module": "EMAIL",
       "message": "High-deliverability personal outreach email sent via Gmail SMTP to 5205@greeneking.co.uk",
       "created_at": "2026-12-22 11:07:01"
-    },
-    {
-      "id": 5454,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Cedar Tree Farm - Farmhouse Inns' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/cedar-tree-farm-farmhouse-inns-621.html",
-      "created_at": "2026-12-22 11:07:00"
-    },
-    {
-      "id": 5453,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Cedar Tree Farm - Farmhouse Inns' -> Desktop: screenshots/lead_621_cedar_tree_farm_farmhouse_inns_desktop.png | Mobile: screenshots/lead_621_cedar_tree_farm_farmhouse_inns_mobile.png",
-      "created_at": "2026-12-22 11:06:56"
-    },
-    {
-      "id": 5452,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Cedar Tree Farm - Farmhouse Inns' (https://www.farmhouseinns.co.uk/pubs/south-glamorgan/cedar-tree-farm?utm_source=g_places&utm_medium=locations&utm_campaign=FHI_pubpage) & capturing screenshots...",
-      "created_at": "2026-12-22 11:06:50"
-    },
-    {
-      "id": 5451,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/7] Email dispatched directly to 'The Cricketers' at info@thecricketerscardiff.co.uk",
-      "created_at": "2026-12-22 11:06:23"
-    },
-    {
-      "id": 5450,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@thecricketerscardiff.co.uk",
-      "created_at": "2026-12-22 11:06:23"
-    },
-    {
-      "id": 5449,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Cricketers' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/the-cricketers-620.html",
-      "created_at": "2026-12-22 11:06:22"
-    },
-    {
-      "id": 5448,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Cricketers' -> Desktop: screenshots/lead_620_the_cricketers_desktop.png | Mobile: screenshots/lead_620_the_cricketers_mobile.png",
-      "created_at": "2026-12-22 11:06:16"
-    },
-    {
-      "id": 5447,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Cricketers' (https://thecricketerscardiff.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-22 11:06:06"
-    },
-    {
-      "id": 5446,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/7] Email dispatched directly to 'The Black Griffin Inn' at 7799@greeneking.co.uk",
-      "created_at": "2026-12-22 11:05:45"
-    },
-    {
-      "id": 5445,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to 7799@greeneking.co.uk",
-      "created_at": "2026-12-22 11:05:45"
-    },
-    {
-      "id": 5444,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Black Griffin Inn' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/the-black-griffin-inn-619.html",
-      "created_at": "2026-12-22 11:05:44"
-    },
-    {
-      "id": 5443,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Black Griffin Inn' -> Desktop: screenshots/lead_619_the_black_griffin_inn_desktop.png | Mobile: screenshots/lead_619_the_black_griffin_inn_mobile.png",
-      "created_at": "2026-12-22 11:05:40"
-    },
-    {
-      "id": 5442,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Black Griffin Inn' (https://www.greeneking.co.uk/pubs/south-glamorgan/black-griffin-inn?utm_source=g_places&utm_medium=locations&utm_campaign=CS_pubpage) & capturing screenshots...",
-      "created_at": "2026-12-22 11:05:34"
-    },
-    {
-      "id": 5441,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 3/7] Email dispatched directly to 'Maltsters Arms Hotel' at maltstersarmshotel.llandaff@marstons.co.uk",
-      "created_at": "2026-12-22 11:05:17"
-    },
-    {
-      "id": 5440,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to maltstersarmshotel.llandaff@marstons.co.uk",
-      "created_at": "2026-12-22 11:05:17"
-    },
-    {
-      "id": 5439,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Maltsters Arms Hotel' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/maltsters-arms-hotel-618.html",
-      "created_at": "2026-12-22 11:05:16"
-    },
-    {
-      "id": 5438,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Maltsters Arms Hotel' -> Desktop: screenshots/lead_618_maltsters_arms_hotel_desktop.png | Mobile: screenshots/lead_618_maltsters_arms_hotel_mobile.png",
-      "created_at": "2026-12-22 11:05:13"
-    },
-    {
-      "id": 5437,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Maltsters Arms Hotel' (https://www.maltstersarmspub.co.uk/?utm_source=gbp&utm_medium=Yext&y_source=1_MjgwNDU0ODctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D) & capturing screenshots...",
-      "created_at": "2026-12-22 11:05:06"
-    },
-    {
-      "id": 5436,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 2/7] Email dispatched directly to 'Blue Bell' at info@bluebellcardiff.co.uk",
-      "created_at": "2026-12-22 11:04:31"
-    },
-    {
-      "id": 5435,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@bluebellcardiff.co.uk",
-      "created_at": "2026-12-22 11:04:31"
-    },
-    {
-      "id": 5434,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Blue Bell' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/blue-bell-617.html",
-      "created_at": "2026-12-22 11:04:30"
-    },
-    {
-      "id": 5433,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Blue Bell' -> Desktop: screenshots/lead_617_blue_bell_desktop.png | Mobile: screenshots/lead_617_blue_bell_mobile.png",
-      "created_at": "2026-12-22 11:04:25"
-    },
-    {
-      "id": 5432,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Blue Bell' (http://www.bluebellcardiff.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-22 11:04:17"
-    },
-    {
-      "id": 5431,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/7] Email dispatched directly to 'The Unicorn Inn' at info@unicorninncardiff.co.uk",
-      "created_at": "2026-12-22 11:03:51"
-    },
-    {
-      "id": 5430,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@unicorninncardiff.co.uk",
-      "created_at": "2026-12-22 11:03:51"
-    },
-    {
-      "id": 5429,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Unicorn Inn' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/the-unicorn-inn-616.html",
-      "created_at": "2026-12-22 11:03:50"
-    },
-    {
-      "id": 5428,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Unicorn Inn' -> Desktop: screenshots/lead_616_the_unicorn_inn_desktop.png | Mobile: screenshots/lead_616_the_unicorn_inn_mobile.png",
-      "created_at": "2026-12-22 11:03:45"
-    },
-    {
-      "id": 5427,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Unicorn Inn' (http://www.unicorninncardiff.co.uk/) & capturing screenshots...",
-      "created_at": "2026-12-22 11:03:39"
-    },
-    {
-      "id": 5426,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Traditional Pubs & Inns' in 'Cardiff, Wales, UK': Saved 7 new unique leads to database.",
-      "created_at": "2026-12-22 11:03:39"
-    },
-    {
-      "id": 5425,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 7 leads with verified real @IG IDs (skipped 17 without IG).",
-      "created_at": "2026-12-22 11:03:39"
-    },
-    {
-      "id": 5424,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'The Deri Inn' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:38"
-    },
-    {
-      "id": 5423,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Cornerhouse Cardiff' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:38"
-    },
-    {
-      "id": 5422,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Cambrian Tap' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:38"
-    },
-    {
-      "id": 5421,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'The Packet' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:37"
-    },
-    {
-      "id": 5420,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'City Arms' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:37"
-    },
-    {
-      "id": 5419,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'The Cottage' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:36"
-    },
-    {
-      "id": 5418,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'The Beverley' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:36"
-    },
-    {
-      "id": 5417,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Ty Nant Inn' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:35"
-    },
-    {
-      "id": 5416,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Black Lion Hotel' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:34"
-    },
-    {
-      "id": 5415,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Pen & Wig' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:32"
-    },
-    {
-      "id": 5414,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Birchgrove Inn' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:29"
-    },
-    {
-      "id": 5413,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'The Traders Tavern' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:27"
-    },
-    {
-      "id": 5412,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'The Plymouth Arms' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:27"
-    },
-    {
-      "id": 5411,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Old Arcade' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:27"
-    },
-    {
-      "id": 5410,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Pontcanna Inn' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:25"
-    },
-    {
-      "id": 5409,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Duke Of Wellington' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:22"
-    },
-    {
-      "id": 5408,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Old Cottage Lisvane' — no real client Instagram ID found.",
-      "created_at": "2026-12-22 11:03:21"
-    },
-    {
-      "id": 5407,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 24 new real businesses.",
-      "created_at": "2026-12-22 11:03:20"
-    },
-    {
-      "id": 5406,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: The Deri Inn | Pub | Phone: +44 29 2062 6237 | Address: Heol-Y-Deri, Rhiwbina CF14 6UH, United Kingdom | Rating: 4.0 (1533 reviews) | Website: https://www.emberinns.co.uk/nationalsearch/wales/the-deri-inn-rhiwbina?utm_source=google&utm_medium=organic&utm_campaign=gmb-homepage",
-      "created_at": "2026-12-22 11:03:20"
-    },
-    {
-      "id": 5405,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: The Owain Glyndwr | Pub | Phone: +44 29 2022 1980 | Address: 10 St John St, Cardiff CF10 1GL, United Kingdom | Rating: 4.1 (3414 reviews) | Website: https://www.greatlocalpubs.co.uk/pubs/owain-glyndwr-cardiff?utm_source=gmb&utm_medium=organic&utm_campaign=homepage",
-      "created_at": "2026-12-22 11:03:13"
-    },
-    {
-      "id": 5404,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Cornerhouse Cardiff | Gastropub | Phone: +44 29 2022 8628 | Address: 25 Caroline St, Cardiff CF10 1FF, United Kingdom | Rating: 4.3 (2292 reviews) | Website: https://www.cornerhousecardiff.co.uk/?utm_source=google&utm_medium=organic&utm_campaign=gmb-homepage",
-      "created_at": "2026-12-22 11:03:05"
-    },
-    {
-      "id": 5403,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Cambrian Tap | Bar | Phone: +44 29 2064 4952 | Address: 51 St Mary St, Cardiff CF10 1AD, United Kingdom | Rating: 4.4 (1037 reviews) | Website: https://www.cambriantapcardiff.co.uk/?y_source=1_MjgwNDU0NDMtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "created_at": "2026-12-22 11:02:59"
-    },
-    {
-      "id": 5402,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: The Packet | Pub | Phone: +44 29 2132 3577 | Address: 95 Bute St, Cardiff CF10 5AB, United Kingdom | Rating: 4.6 (643 reviews) | Website: http://www.packetcardiff.co.uk/",
-      "created_at": "2026-12-22 11:02:49"
-    },
-    {
-      "id": 5401,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: City Arms | Pub | Phone: +44 29 2064 1913 | Address: Quay St., Cardiff CF10 1EA, United Kingdom | Rating: 4.4 (1422 reviews) | Website: https://www.cityarmscardiff.co.uk/?y_source=1_MjgwNDU0NDUtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "created_at": "2026-12-22 11:02:40"
-    },
-    {
-      "id": 5400,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: The Cottage | Pub | Phone: +44 29 2039 7089 | Address: 25 St Mary St, Cardiff CF10 1AA, United Kingdom | Rating: 4.2 (621 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-22 11:02:32"
-    },
-    {
-      "id": 5399,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'The Cottage' -> Google Maps listing screenshot saved: screenshots/the_cottage_b869b3_maps.png",
-      "created_at": "2026-12-22 11:02:32"
-    },
-    {
-      "id": 5398,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Cedar Tree Farm - Farmhouse Inns | Pub | Phone: +44 29 2034 1823 | Address: Ferry Rd, Cardiff CF11 0JR, United Kingdom | Rating: 4.3 (6456 reviews) | Website: https://www.farmhouseinns.co.uk/pubs/south-glamorgan/cedar-tree-farm?utm_source=g_places&utm_medium=locations&utm_campaign=FHI_pubpage",
-      "created_at": "2026-12-22 11:02:26"
-    },
-    {
-      "id": 5397,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: The Cricketers | Pub | Phone: +44 29 2297 3460 | Address: 66 Cathedral Rd, Pontcanna, Cardiff CF11 9LL, United Kingdom | Rating: 4.4 (963 reviews) | Website: https://thecricketerscardiff.co.uk/",
-      "created_at": "2026-12-22 11:02:20"
-    },
-    {
-      "id": 5396,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: The Beverley | Pub | Phone: +44 29 2034 3443 | Address: 75-77 Cathedral Rd, Pontcanna, Cardiff CF11 9PG, United Kingdom | Rating: 4.6 (535 reviews) | Website: http://www.thebeverleyhotelcardiff.co.uk/",
-      "created_at": "2026-12-22 11:02:09"
-    },
-    {
-      "id": 5395,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Ty Nant Inn | Pub | Phone: +44 29 2084 3009 | Address: Ty-Nant Rd, Morganstown, Cardiff CF15 8LB, United Kingdom | Rating: 4.3 (3028 reviews) | Website: https://www.tynantinnpubcardiff.co.uk/?utm_source=gbp&utm_medium=Yext&y_source=1_MjgwNDU0NDEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "created_at": "2026-12-22 11:02:03"
-    },
-    {
-      "id": 5394,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Black Lion Hotel | Pub | Phone: +44 29 2056 7312 | Address: 49 Cardiff Rd, Cardiff CF5 2DQ, United Kingdom | Rating: 4.4 (596 reviews) | Website: https://www.blacklionpubllandaff.co.uk/?utm_source=gbp&utm_medium=Yext&y_source=1_MjgwNDU0MzctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "created_at": "2026-12-22 11:01:53"
-    },
-    {
-      "id": 5393,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: The Black Griffin Inn | Pub | Phone: +44 29 2074 7399 | Address: Church Rd, Cardiff CF14 0SJ, United Kingdom | Rating: 4.3 (734 reviews) | Website: https://www.greeneking.co.uk/pubs/south-glamorgan/black-griffin-inn?utm_source=g_places&utm_medium=locations&utm_campaign=CS_pubpage",
-      "created_at": "2026-12-22 11:01:44"
-    },
-    {
-      "id": 5392,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Pen & Wig | Pub | Phone: +44 29 2037 1217 | Address: 1 Park Grove, Cardiff CF10 3BJ, United Kingdom | Rating: 4.4 (1821 reviews) | Website: https://www.heritagepubs.co.uk/pubs/pen-and-wig-cardiff?utm_source=gmb&utm_medium=organic&utm_campaign=homepage",
-      "created_at": "2026-12-22 11:01:37"
-    },
-    {
-      "id": 5391,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Birchgrove Inn | Pub | Phone: +44 29 2031 1319 | Address: 1, 3 Birchgrove Rd, Birchgrove, Cardiff CF14 1RR, United Kingdom | Rating: 4.5 (960 reviews) | Website: https://www.birchgroveinncardiff.co.uk/?utm_source=gbp&utm_medium=Yext&y_source=1_MjgwNDU0MzYtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "created_at": "2026-12-22 11:01:27"
-    },
-    {
-      "id": 5390,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: The Traders Tavern | Pub | Phone: N/A | Address: 6-8 David St, Cardiff CF10 2EH, United Kingdom | Rating: 4.5 (575 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-22 11:01:19"
-    },
-    {
-      "id": 5389,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'The Traders Tavern' -> Google Maps listing screenshot saved: screenshots/the_traders_tavern_1f3c15_maps.png",
-      "created_at": "2026-12-22 11:01:19"
-    },
-    {
-      "id": 5388,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Maltsters Arms Hotel | Pub | Phone: +44 29 2033 3096 | Address: Cardiff Rd, Cardiff CF5 2DS, United Kingdom | Rating: 4.3 (1467 reviews) | Website: https://www.maltstersarmspub.co.uk/?utm_source=gbp&utm_medium=Yext&y_source=1_MjgwNDU0ODctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "created_at": "2026-12-22 11:01:14"
-    },
-    {
-      "id": 5387,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: The Plymouth Arms | Pub | Phone: +44 29 2056 9173 | Address: Cardiff CF5 6DU, United Kingdom | Rating: 4.3 (2060 reviews) | Website: https://www.vintageinn.co.uk/restaurants/wales/theplymoutharmssaintfagans?utm_source=google&utm_medium=organic&utm_campaign=gmb-homepage",
-      "created_at": "2026-12-22 11:01:06"
-    },
-    {
-      "id": 5386,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Old Arcade | Pub | Phone: +44 29 2021 7999 | Address: Church St, Cardiff CF10 1BG, United Kingdom | Rating: 4.6 (1695 reviews) | Website: https://www.oldarcadecardiff.co.uk/?utm_source=gbp&utm_medium=Yext&y_source=1_MjgwNDU0OTEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "created_at": "2026-12-22 11:01:00"
-    },
-    {
-      "id": 5385,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Pontcanna Inn | Traditional Pubs & Inns | Phone: +44 29 2023 2917 | Address: 36 Cathedral Rd, Pontcanna, Cardiff CF11 9LL, United Kingdom | Rating: 4.6 (260 reviews) | Website: https://www.pontcannainn.com/",
-      "created_at": "2026-12-22 11:00:51"
-    },
-    {
-      "id": 5384,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Duke Of Wellington | Pub | Phone: +44 29 2033 7190 | Address: The Hayes, Cardiff CF10 1AJ, United Kingdom | Rating: 4.3 (1419 reviews) | Website: https://www.dukeofwellingtoncardiff.co.uk/?utm_source=gbp&utm_medium=Yext&y_source=1_MjgwNDU0NjQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-      "created_at": "2026-12-22 11:00:40"
-    },
-    {
-      "id": 5383,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Blue Bell | Pub | Phone: +44 29 2151 0043 | Address: 33 High St, Cardiff CF10 1PU, United Kingdom | Rating: 4.4 (1009 reviews) | Website: http://www.bluebellcardiff.co.uk/",
-      "created_at": "2026-12-22 11:00:32"
-    },
-    {
-      "id": 5382,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: The Unicorn Inn | Pub | Phone: +44 29 2002 6946 | Address: Church Rd, Cardiff CF3 6YA, United Kingdom | Rating: 4.6 (556 reviews) | Website: http://www.unicorninncardiff.co.uk/",
-      "created_at": "2026-12-22 11:00:22"
-    },
-    {
-      "id": 5381,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Old Cottage Lisvane | Gastropub | Phone: +44 29 2076 5961 | Address: Cherry Orchard Rd, Cardiff CF14 0UE, United Kingdom | Rating: 4.5 (2249 reviews) | Website: https://www.oldcottagecardiff.co.uk/?utm_source=google&utm_medium=organic&utm_campaign=gmb-homepage",
-      "created_at": "2026-12-22 11:00:13"
-    },
-    {
-      "id": 5380,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 52 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-22 11:00:06"
-    },
-    {
-      "id": 5379,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Traditional Pubs & Inns in Cardiff, Wales, UK' (target 24 new leads)",
-      "created_at": "2026-12-22 10:59:11"
-    },
-    {
-      "id": 5378,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #54: 'Traditional Pubs & Inns' in 'Cardiff, Wales, UK' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-22 10:59:11"
-    },
-    {
-      "id": 5377,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Nicky Oliver Hairdressing' at info@nickyoliver.com",
-      "created_at": "2026-12-22 10:59:11"
-    },
-    {
-      "id": 5376,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@nickyoliver.com",
-      "created_at": "2026-12-22 10:59:11"
-    },
-    {
-      "id": 5375,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Dalton Salon' at hello@daltonstreetsalon.com",
-      "created_at": "2026-12-22 10:59:10"
-    },
-    {
-      "id": 5374,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@daltonstreetsalon.com",
-      "created_at": "2026-12-22 10:59:10"
-    },
-    {
-      "id": 5373,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Melissa Timperley Hair Salon' at appointments@melissa-salons.com",
-      "created_at": "2026-12-22 10:59:09"
-    },
-    {
-      "id": 5372,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to appointments@melissa-salons.com",
-      "created_at": "2026-12-22 10:59:09"
-    },
-    {
-      "id": 5371,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-22 10:59:03"
-    },
-    {
-      "id": 5370,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Dental Implants & Oral Surgery' in 'Raleigh, NC, USA'. Dispatched 9 outreach messages. Daily emails: 24/60.",
-      "created_at": "2026-12-21 20:56:30"
-    },
-    {
-      "id": 5369,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 9/9] Contacted 'Carolinas Center for Oral & Facial Surgery' via WhatsApp/Phone at (919) 926-0177",
-      "created_at": "2026-12-21 20:56:26"
-    },
-    {
-      "id": 5368,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (919) 926-0177 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-21 20:56:26"
-    },
-    {
-      "id": 5367,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Carolinas Center for Oral & Facial Surgery' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/carolinas-center-for-oral-facial-surgery-615.html",
-      "created_at": "2026-12-21 20:56:26"
-    },
-    {
-      "id": 5366,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Carolinas Center for Oral & Facial Surgery' -> Desktop: screenshots/lead_615_carolinas_center_for_oral_facial_surgery_desktop.png | Mobile: screenshots/lead_615_carolinas_center_for_oral_facial_surgery_mobile.png",
-      "created_at": "2026-12-21 20:55:41"
-    },
-    {
-      "id": 5365,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Carolinas Center for Oral & Facial Surgery' (https://mycenters.com/locations/oral-surgery-raleigh-nc/?utm_source=Google&utm_medium=GBP&utm_campaign=CCOFS-Raleigh) & capturing screenshots...",
-      "created_at": "2026-12-21 20:54:54"
-    },
-    {
-      "id": 5364,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 8/9] Contacted 'North Carolina Implants and Periodontics' via WhatsApp/Phone at (919) 510-8888",
-      "created_at": "2026-12-21 20:54:37"
-    },
-    {
-      "id": 5363,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (919) 510-8888 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-21 20:54:37"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 54,
-    "current_city": "Cardiff, Wales, UK",
-    "current_category": "Traditional Pubs & Inns",
-    "total_cycles_completed": 54,
-    "last_run_at": "2026-12-22 11:07:39",
+    "rotation_index": 55,
+    "current_city": "Victoria, BC, Canada",
+    "current_category": "Tea Rooms & Garden Cafes",
+    "total_cycles_completed": 55,
+    "last_run_at": "2026-12-22 18:53:36",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
