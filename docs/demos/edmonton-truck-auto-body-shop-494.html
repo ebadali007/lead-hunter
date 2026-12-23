@@ -3,337 +3,880 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Edmonton Truck &amp; Auto Body Shop — Automotive Servicing &amp; Diagnostics in Edmonton</title>
+  <title>Edmonton Truck &amp; Auto Body Shop — Precision Carbon Performance Lab | Edmonton</title>
+  <meta name="description" content="Interactive product showcase and digital booking experience crafted for Edmonton Truck &amp; Auto Body Shop in Edmonton." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23090807'/%3E%3Ccircle cx='18' cy='18' r='8' fill='none' stroke='%23ffffff' stroke-width='2'/%3E%3Ccircle cx='18' cy='18' r='3' fill='%23d4a359'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    * { transition-timing-function: cubic-bezier(0.645, 0.045, 0.355, 1); }
-    body { font-family: 'Roboto', sans-serif; color: #222222; background: #ffffff; }
-    .font-rajdhani { font-family: 'Rajdhani', sans-serif; }
-    /* Carserv Signature Button Flip with 2px Crimson Lip */
-    .car-btn {
-      background: #ee0f39; color: #ffffff; border-radius: 8px; height: 50px; padding: 0 28px;
-      font-family: 'Rajdhani', sans-serif; font-size: 18px; font-weight: 600;
-      border: 1px solid #ee0f39; border-bottom: 2px solid #ee0f39;
-      display: inline-flex; align-items: center; gap: 8px; transition: all 0.5s cubic-bezier(0.645, 0.045, 0.355, 1);
+    :root {
+      --bg: #050505;
+      --surface: #101114;
+      --text: #F3F4F6;
+      --muted: #9CA3AF;
+      --accent: #EF4444;
     }
-    .car-btn:hover { background: #0046e2; border-color: #0046e2; border-bottom: 2px solid #ee0f39; color: #ffffff; }
-    /* Service Card Hover: Floating Shadow + 4px Crimson Bottom Border + Link Shift */
-    .car-card { transition: all 0.5s cubic-bezier(0.645, 0.045, 0.355, 1); }
-    .car-card:hover { background: #ffffff; border-bottom-color: #ee0f39; box-shadow: 0 18px 40px rgba(0,70,226,0.12); transform: translateY(-4px); }
-    .car-card:hover .car-link { color: #ee0f39; }
-    #car-nav-shell { transition: all 0.35s ease; }
-    #car-nav-shell.is-stuck { max-width: 100%; padding-left: 0; padding-right: 0; }
-    #car-nav-shell.is-stuck #car-nav-bar { border-radius: 0; }
-    .reveal { opacity: 0; transform: translateY(28px); transition: all 0.75s cubic-bezier(0.645, 0.045, 0.355, 1); }
-    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    html, body {
+      background-color: #050505;
+      color: #F3F4F6;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: clip;
+    }
+    .font-display { font-family: 'Space Grotesk', serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .story-panel {
+      transition: opacity 0.22s ease-out, transform 0.28s ease-out;
+      will-change: opacity, transform;
+    }
+    @keyframes spinSlow {
+      to { transform: rotate(360deg); }
+    }
+    .loader-ring {
+      animation: spinSlow 0.9s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .story-panel { transition: none !important; }
+    }
   </style>
 </head>
-<body class="antialiased">
+<body class="antialiased selection:opacity-90">
 
-  <!-- TOP INFO STRIP -->
-  <div class="bg-[#e8f3fe] text-xs text-[#333333]">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
-      <div class="flex flex-wrap items-center gap-3">
-        <span>8525 18 St, Edmonton, AB T6P 1K4, Canada</span>
-        <span class="text-[#0046e2] font-bold">||</span>
-        <span>Call us: <a href="tel:17802652500" class="font-bold text-[#ee0f39] hover:underline">+1 780-265-2500</a></span>
-      </div>
-      <div class="flex items-center gap-2 font-medium">
-        <span class="inline-flex items-center gap-0.5 text-[#ffba00]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span> <span>5.0★ (113+ Verified Drivers)</span>
-      </div>
+  <!-- LOADING GATE OVERLAY -->
+  <div id="scrolly-loader" class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-4 transition-opacity duration-500"
+       style="background:#050505;">
+    <div class="w-12 h-12 rounded-full border-2 border-t-transparent loader-ring"
+         style="border-color:rgba(255, 255, 255, 0.12);border-top-color:#EF4444;"></div>
+    <div class="font-mono text-xs tracking-widest uppercase" style="color:#9CA3AF;">
+      Preparing Edmonton Truck &amp; Auto Body Shop Studio &middot; <span id="loader-pct">0%</span>
     </div>
   </div>
 
-  <!-- FLOATING ROUNDED COBALT NAVBAR -> FULL-WIDTH STICKY SNAP -->
-  <div id="car-nav-shell" class="sticky top-0 z-40 max-w-7xl mx-auto px-4 sm:px-8 bg-transparent">
-    <header id="car-nav-bar" class="bg-[#0046e2] text-white rounded-[10px] px-5 sm:px-8 h-[70px] flex items-center justify-between shadow-lg shadow-[#0046e2]/20 transition-all">
-      <a href="#" class="font-rajdhani text-xl sm:text-2xl font-bold"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M10 23l2.5-6.5A3 3 0 0 1 15.3 14.5h9.4a3 3 0 0 1 2.8 2L30 23v4h-2.5v-2h-15v2H10v-4z" fill="#0046e2"/><circle cx="14.5" cy="22" r="1.8" fill="#ee0f39"/><circle cx="25.5" cy="22" r="1.8" fill="#ee0f39"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Edmonton Truck &amp; Auto Body Shop</span></span></a>
+  <!-- MINIMAL STICKY HEADER -->
+  <header class="fixed top-0 inset-x-0 z-40 backdrop-blur-md border-b"
+          style="background:rgba(9, 8, 7, 0.72);border-color:rgba(255, 255, 255, 0.12);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="inline-flex items-center gap-2.5 min-w-0 flex-1">
+        <svg class="w-8 h-8 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x="1" y="1" width="34" height="34" rx="9" stroke="#EF4444" stroke-width="1.5"/><circle cx="18" cy="18" r="7.5" stroke="#F3F4F6" stroke-width="1.5"/><circle cx="18" cy="18" r="2.5" fill="#EF4444"/></svg>
+        <div class="min-w-0">
+          <div class="font-display font-bold text-sm sm:text-lg truncate leading-tight" style="color:#F3F4F6;">Edmonton Truck &amp; Auto Body Shop</div>
+          <div class="font-mono text-[10px] uppercase tracking-widest truncate" style="color:#9CA3AF;">Edmonton &middot; Auto body shop</div>
+        </div>
+      </a>
 
-      <nav class="hidden lg:flex items-center gap-7 font-rajdhani text-[18px] font-semibold">
-        <a href="#" class="border-b-2 border-white pb-0.5">Home</a>
-        <a href="#about" class="hover:text-[#cde9ff] transition">About</a>
-        <a href="#services" class="hover:text-[#cde9ff] transition">Services</a>
-        <a href="#process" class="hover:text-[#cde9ff] transition">Process</a>
-        <a href="#reviews" class="hover:text-[#cde9ff] transition">Reviews</a>
+      <nav class="hidden xl:flex items-center gap-7 text-xs font-medium tracking-wide uppercase shrink-0" style="color:#9CA3AF;">
+        <a href="#scrolly-stage" class="hover:opacity-100 opacity-85 transition">Showcase</a>
+        <a href="#architecture" class="hover:opacity-100 opacity-85 transition">Craft</a>
+        <a href="#services" class="hover:opacity-100 opacity-85 transition">Services</a>
+        <a href="#reviews" class="hover:opacity-100 opacity-85 transition">Reviews</a>
       </nav>
 
-      <button onclick="openBookingModal('Car Service Appointment')" class="px-5 py-2.5 rounded-lg bg-[#ee0f39] hover:bg-white hover:text-[#0046e2] text-white font-rajdhani font-bold text-base transition">
-        Book Now
-      </button>
-    </header>
-  </div>
-
-  <!-- AIRY SPLIT ICE-BLUE HERO -->
-  <section class="bg-gradient-to-b from-[#d6e6f5] via-[#e8f3fe] to-white pt-10 pb-20 -mt-[35px]">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-      <div class="lg:col-span-6">
-        <div class="inline-flex items-center gap-2 text-xs font-rajdhani font-bold uppercase tracking-[0.2em] text-[#222222] mb-4">
-          <span class="text-[#ee0f39] text-base font-extrabold">|</span>
-          <span>A GARAGE FOR ALL MAKES &amp; MODELS</span>
-        </div>
-
-        <h1 class="font-rajdhani text-5xl sm:text-6xl lg:text-[74px] font-bold text-[#0046e2] leading-[1.02]">
-          Need to Service or Repair Your Car?
-        </h1>
-
-        <p class="mt-5 text-base text-[#333333] leading-relaxed max-w-lg">
-          Edmonton Truck &amp; Auto Body Shop keeps Edmonton drivers safely on the road with accurate diagnostics, upfront quotes, and certified mechanical care.
-        </p>
-
-        <div class="mt-8 flex flex-wrap items-center gap-4">
-          <button onclick="openBookingModal('Diagnostic & Service')" class="car-btn">
-            <span>Book Service</span> <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </button>
-          <a href="tel:17802652500" class="inline-flex items-center gap-2 font-rajdhani font-bold text-lg text-[#0046e2] hover:text-[#ee0f39] px-4 py-2 transition">
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +1 780-265-2500
-          </a>
-        </div>
-      </div>
-
-      <div class="lg:col-span-6">
-        <img src="../assets/themes/auto_hero.jpg" alt="Edmonton Truck &amp; Auto Body Shop Service Bay" class="w-full rounded-2xl shadow-xl border-4 border-white object-cover aspect-[16/10]" />
-      </div>
-    </div>
-  </section>
-
-  <!-- STAGGERED 3x2 ICE-BLUE SERVICES GRID -->
-  <section id="services" class="max-w-7xl mx-auto px-5 sm:px-8 py-20 reveal">
-    <div class="text-center max-w-2xl mx-auto mb-14">
-      <div class="inline-flex items-center gap-2 text-xs font-rajdhani font-bold uppercase tracking-[0.2em] text-[#333333] mb-2">
-        <span class="text-[#ee0f39] font-extrabold">|</span> WHAT WE DO
-      </div>
-      <h2 class="font-rajdhani text-4xl sm:text-5xl font-bold text-[#0046e2]">Our Services That We Provide</h2>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-7 pb-8">
-      
-        <article onclick="openBookingModal('Brake &amp; Clutch Service')" class="car-card  cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
-          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
-          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Brake &amp; Clutch Service</h3>
-          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">OEM discs, pads, hydraulic fluid flush, and full safety calibration for confident stopping power.</p>
-          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
-            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </span>
-        </article>
-        
-        <article onclick="openBookingModal('Engine Diagnostics')" class="car-card md:translate-y-6 cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
-          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
-          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Engine Diagnostics</h3>
-          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Dealer-grade OBD-II fault scanning, timing belts, cooling systems, and full engine repair.</p>
-          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
-            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </span>
-        </article>
-        
-        <article onclick="openBookingModal('Oil &amp; Full Servicing')" class="car-card  cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
-          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
-          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Oil &amp; Full Servicing</h3>
-          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Manufacturer-spec synthetic oil, filter replacements, and 40-point preventative servicing.</p>
-          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
-            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </span>
-        </article>
-        
-        <article onclick="openBookingModal('Tyres &amp; Wheel Alignment')" class="car-card  cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
-          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
-          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Tyres &amp; Wheel Alignment</h3>
-          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Precision laser alignment, balancing, puncture repair, and major-brand tyre fitting.</p>
-          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
-            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </span>
-        </article>
-        
-        <article onclick="openBookingModal('Battery &amp; Auto Electrical')" class="car-card md:translate-y-6 cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
-          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
-          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">Battery &amp; Auto Electrical</h3>
-          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Alternator testing, starter motors, ECU diagnostics, and instant battery replacement.</p>
-          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
-            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </span>
-        </article>
-        
-        <article onclick="openBookingModal('MOT &amp; Pre-Inspection')" class="car-card  cursor-pointer bg-[#e8f3fe] rounded-[10px] p-7 border-b-4 border-transparent relative overflow-hidden">
-          <div class="w-10 h-1 bg-[#ee0f39] mb-4"></div>
-          <h3 class="font-rajdhani text-2xl font-bold text-[#222222] mb-2.5">MOT &amp; Pre-Inspection</h3>
-          <p class="text-sm text-[#4a5568] leading-relaxed mb-5">Comprehensive roadworthiness checks, emissions testing, and same-day repair sign-off.</p>
-          <span class="car-link inline-flex items-center gap-1.5 font-rajdhani font-bold text-base text-[#0046e2]">
-            Book Service <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </span>
-        </article>
-        
-    </div>
-  </section>
-
-  <!-- ROUNDED 50/50 EMERGENCY 24/7 SPLIT BANNER -->
-  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-8 py-12 reveal">
-    <div class="rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-2 shadow-xl">
-      <div class="bg-[#0046e2] text-white p-9 sm:p-14 flex flex-col justify-center">
-        <div class="inline-flex items-center gap-2 text-xs font-rajdhani font-bold uppercase tracking-[0.2em] text-[#cde9ff] mb-3">
-          <span class="text-[#ee0f39] font-extrabold">|</span> FAST TURNAROUND &amp; SUPPORT
-        </div>
-        <h2 class="font-rajdhani text-3xl sm:text-4xl font-bold leading-tight">Urgent Breakdown or Warning Light?</h2>
-        <a href="tel:17802652500" class="mt-4 font-rajdhani text-3xl sm:text-5xl font-bold text-white hover:text-[#ffba00] transition">
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="tel:17802652500" class="hidden lg:inline-flex whitespace-nowrap text-xs font-mono px-3 py-2 rounded-lg border transition hover:opacity-80"
+           style="border-color:rgba(255, 255, 255, 0.12);color:#F3F4F6;">
           +1 780-265-2500
         </a>
-        <p class="mt-3 text-sm text-white/80 max-w-md">Same-day diagnostic bays open across Edmonton with transparent pricing before we start.</p>
-        <div class="mt-7">
-          <button onclick="openBookingModal('Urgent Diagnostic Quote')" class="car-btn">Get A Free Quote</button>
+        <button onclick="openBookingModal('Book Service Bay / Estimate')"
+                class="whitespace-nowrap shrink-0 px-3.5 sm:px-4 py-2 rounded-lg text-xs font-semibold tracking-wide transition hover:opacity-90"
+                style="background:#EF4444;color:#FFFFFF;">
+          Book Service Bay / Estimate
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- PROMPT 1: 400VH STICKY HTML5 CANVAS EXPLODED-VIEW SCROLLYTELLING STAGE -->
+  <!-- ===================================================================== -->
+  <section id="scrolly-stage" class="relative" style="height:400vh;background:#050505;">
+    <div id="top" class="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center" style="background:#050505;">
+      <canvas id="product-canvas" class="block w-full h-full" style="background:#050505;"></canvas>
+
+      <!-- 0% SCROLL: UPPER-CENTER EDITORIAL HERO OVERLAY (CLEAR OF PRODUCT) -->
+      <div id="overlay-0" class="story-panel pointer-events-none absolute inset-x-0 top-[4.5rem] sm:top-20 px-4 sm:px-6 text-center max-w-2xl mx-auto">
+        <div class="rounded-3xl px-5 py-4 sm:px-7 sm:py-5 backdrop-blur-md"
+             style="background:rgba(20, 17, 15, 0.76);border:1px solid rgba(255, 255, 255, 0.12);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+          <div class="inline-flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-mono uppercase tracking-widest mb-2.5"
+               style="background:rgba(255,255,255,0.06);border:1px solid rgba(255, 255, 255, 0.12);color:#EF4444;">
+            <span>★ 5.0 (113+ Reviews)</span>
+            <span class="hidden sm:inline">&bull;</span>
+            <span>Master Diagnostics &amp; Performance Care</span>
+          </div>
+          <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-[1.06] mb-2.5"
+              style="color:#F3F4F6;">
+            Precision Engineering. Zero Guesswork.
+          </h1>
+          <p class="text-xs sm:text-sm max-w-xl mx-auto mb-3.5 leading-relaxed" style="color:#9CA3AF;">
+            Scroll to disassemble Edmonton Truck &amp; Auto Body Shop&rsquo;s Carbon-Ceramic Rotor &amp; 6-Piston Assembly &mdash; and see how every layer works together.
+          </p>
+          <div class="inline-flex items-center gap-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest px-3.5 py-1.5 rounded-full"
+               style="background:rgba(255,255,255,0.06);border:1px solid rgba(255, 255, 255, 0.12);color:#F3F4F6;">
+            <span>Scroll to Explode</span>
+            <span style="color:#EF4444;">&darr;</span>
+          </div>
         </div>
       </div>
-      <div class="min-h-[300px]">
-        <img src="../assets/themes/auto_bay.jpg" alt="Mechanic inspecting vehicle at Edmonton Truck &amp; Auto Body Shop" class="w-full h-full object-cover" />
+
+      <!-- 30% SCROLL: LEFT-ALIGNED DISASSEMBLY STORY #1 -->
+      <div id="overlay-30" class="story-panel pointer-events-none opacity-0 absolute inset-x-4 bottom-28 sm:bottom-24 lg:inset-x-auto lg:left-6 lg:bottom-auto lg:top-1/2 lg:-translate-y-1/2 lg:max-w-xs p-5 sm:p-6 rounded-2xl backdrop-blur-md"
+           style="background:rgba(20, 17, 15, 0.76);border:1px solid rgba(255, 255, 255, 0.12);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+        <div class="font-mono text-[11px] uppercase tracking-widest mb-1.5" style="color:#EF4444;">01 / Precision Separation</div>
+        <h2 class="font-display text-xl sm:text-2xl font-bold tracking-tight mb-2" style="color:#F3F4F6;">
+          Every Component Inspected
+        </h2>
+        <p class="text-xs sm:text-sm leading-relaxed" style="color:#9CA3AF;">
+          Show car owners the transparency, diagnostic depth, and OEM-grade standards that separate your shop from chain garages.
+        </p>
+      </div>
+
+      <!-- 60% SCROLL: RIGHT-ALIGNED FULL EXPLODED VIEW STORY #2 -->
+      <div id="overlay-60" class="story-panel pointer-events-none opacity-0 absolute inset-x-4 bottom-28 sm:bottom-24 lg:inset-x-auto lg:right-6 lg:bottom-auto lg:top-1/2 lg:-translate-y-1/2 lg:max-w-xs p-5 sm:p-6 rounded-2xl backdrop-blur-md"
+           style="background:rgba(20, 17, 15, 0.76);border:1px solid rgba(255, 255, 255, 0.12);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+        <div class="font-mono text-[11px] uppercase tracking-widest mb-1.5" style="color:#EF4444;">02 / Internal Architecture</div>
+        <h2 class="font-display text-xl sm:text-2xl font-bold tracking-tight mb-2" style="color:#F3F4F6;">
+          Instant Estimates. Full Bay Calendar.
+        </h2>
+        <p class="text-xs sm:text-sm leading-relaxed" style="color:#9CA3AF;">
+          Turn stranded drivers and enthusiasts searching on mobile into booked service bays with 1-tap diagnostics &amp; VIN/model quote intake.
+        </p>
+      </div>
+
+      <!-- 90% SCROLL: CENTERED REASSEMBLED CTA -->
+      <div id="overlay-90" class="story-panel opacity-0 absolute inset-x-4 sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 bottom-28 sm:bottom-20 text-center max-w-xl w-auto sm:w-full">
+        <div class="p-5 sm:p-7 rounded-2xl backdrop-blur-md"
+             style="background:rgba(20, 17, 15, 0.76);border:1px solid rgba(255, 255, 255, 0.12);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+          <div class="font-mono text-[11px] uppercase tracking-widest mb-1.5" style="color:#EF4444;">03 / Seamless Experience</div>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight mb-4" style="color:#F3F4F6;">
+            Schedule Service at Edmonton Truck &amp; Auto Body Shop.
+          </h2>
+          <div class="flex flex-wrap items-center justify-center gap-3">
+            <button onclick="openBookingModal('Book Service Bay / Estimate')"
+                    class="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl text-xs sm:text-sm font-semibold transition hover:opacity-90"
+                    style="background:#EF4444;color:#FFFFFF;">
+              Book Service Bay / Estimate
+            </button>
+            <a href="#services" class="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl text-xs sm:text-sm font-medium border transition hover:opacity-80"
+               style="border-color:rgba(255, 255, 255, 0.12);color:#F3F4F6;">
+              View Diagnostic Capabilities
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- REDUCED MOTION / MANUAL FRAME SCRUBBAR -->
+      <div class="absolute bottom-16 sm:bottom-4 left-1/2 -translate-x-1/2 sm:left-6 sm:translate-x-0 z-20 flex items-center gap-3 px-3.5 py-1.5 rounded-full backdrop-blur-md text-[11px] font-mono whitespace-nowrap"
+           style="background:rgba(20, 17, 15, 0.76);border:1px solid rgba(255, 255, 255, 0.12);color:#9CA3AF;">
+        <span id="frame-readout" class="whitespace-nowrap">FRAME 01 / 72</span>
+        <input id="manual-scrub" type="range" min="0" max="71" value="0" aria-label="Scrub product disassembly frame"
+               class="w-24 sm:w-28 accent-current cursor-pointer" style="color:#EF4444;" />
       </div>
     </div>
   </section>
 
-  <!-- 4-STEP WORKING PROCESS -->
-  <section id="process" class="max-w-7xl mx-auto px-5 sm:px-8 py-20 reveal">
-    <div class="text-center max-w-xl mx-auto mb-12">
-      <div class="inline-flex items-center gap-2 text-xs font-rajdhani font-bold uppercase tracking-[0.2em] text-[#333333] mb-2">
-        <span class="text-[#ee0f39] font-extrabold">|</span> WORKING PROCESS
+  <!-- ===================================================================== -->
+  <!-- SECTION 2: COMPONENT BREAKDOWN & CRAFT ARCHITECTURE                   -->
+  <!-- ===================================================================== -->
+  <section id="architecture" class="py-24 px-5 sm:px-8 border-t" style="border-color:rgba(255, 255, 255, 0.12);">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-2xl mb-14">
+        <div class="font-mono text-xs uppercase tracking-widest mb-3" style="color:#EF4444;">
+          Precision Carbon Performance Lab
+        </div>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-4" style="color:#F3F4F6;">
+          Inside Edmonton Truck &amp; Auto Body Shop&rsquo;s Experience
+        </h2>
+        <p class="text-base leading-relaxed" style="color:#9CA3AF;">
+          Every detail of how Edmonton Truck &amp; Auto Body Shop serves Edmonton&mdash;deconstructed into clear layers built for conversion and lasting trust.
+        </p>
       </div>
-      <h2 class="font-rajdhani text-4xl font-bold text-[#0046e2]">How We Work</h2>
-    </div>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-      
-        <div class="p-6 rounded-[10px] bg-white border border-[#cde9ff] text-center hover:shadow-lg transition-all duration-500">
-          <div class="font-rajdhani text-5xl font-bold text-[#0046e2]/20 leading-none mb-3">01</div>
-          <h3 class="font-rajdhani text-xl font-bold text-[#222222] mb-1.5">Book Appointment</h3>
-          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">Pick a convenient slot online or call our workshop desk directly.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#101114;border:1px solid rgba(255, 255, 255, 0.12);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#EF4444;box-shadow:0 0 14px #EF4444;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#EF4444;">AUT-01</div>
+            <div class="font-semibold text-base mb-1" style="color:#F3F4F6;">Monoblock 6-Piston Caliper</div>
+            <div class="text-xs leading-relaxed" style="color:#9CA3AF;">Forged aerospace aluminum housing with ventilated titanium pistons</div>
+          </div>
         </div>
         
-        <div class="p-6 rounded-[10px] bg-white border border-[#cde9ff] text-center hover:shadow-lg transition-all duration-500">
-          <div class="font-rajdhani text-5xl font-bold text-[#0046e2]/20 leading-none mb-3">02</div>
-          <h3 class="font-rajdhani text-xl font-bold text-[#222222] mb-1.5">Bring Your Vehicle</h3>
-          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">Drop off your car for a transparent, upfront diagnostic inspection.</p>
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#101114;border:1px solid rgba(255, 255, 255, 0.12);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#CBD5E1;box-shadow:0 0 14px #CBD5E1;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#EF4444;">AUT-02</div>
+            <div class="font-semibold text-base mb-1" style="color:#F3F4F6;">Cross-Drilled Ceramic Rotor</div>
+            <div class="text-xs leading-relaxed" style="color:#9CA3AF;">High-thermal-capacity carbon disc engineered for zero fade</div>
+          </div>
         </div>
         
-        <div class="p-6 rounded-[10px] bg-white border border-[#cde9ff] text-center hover:shadow-lg transition-all duration-500">
-          <div class="font-rajdhani text-5xl font-bold text-[#0046e2]/20 leading-none mb-3">03</div>
-          <h3 class="font-rajdhani text-xl font-bold text-[#222222] mb-1.5">Expert Repair</h3>
-          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">Certified technicians complete repairs using OEM-grade parts.</p>
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#101114;border:1px solid rgba(255, 255, 255, 0.12);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#94A3B8;box-shadow:0 0 14px #94A3B8;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#EF4444;">AUT-03</div>
+            <div class="font-semibold text-base mb-1" style="color:#F3F4F6;">CNC Billet Center Hat</div>
+            <div class="text-xs leading-relaxed" style="color:#9CA3AF;">Floating bobbins allowing radial thermal expansion under load</div>
+          </div>
         </div>
         
-        <div class="p-6 rounded-[10px] bg-white border border-[#cde9ff] text-center hover:shadow-lg transition-all duration-500">
-          <div class="font-rajdhani text-5xl font-bold text-[#0046e2]/20 leading-none mb-3">04</div>
-          <h3 class="font-rajdhani text-xl font-bold text-[#222222] mb-1.5">Ready to Drive</h3>
-          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">Final road-safety check and spotless handover — back on the road.</p>
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#101114;border:1px solid rgba(255, 255, 255, 0.12);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#334155;box-shadow:0 0 14px #334155;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#EF4444;">AUT-04</div>
+            <div class="font-semibold text-base mb-1" style="color:#F3F4F6;">OBD-II Bay Diagnostics</div>
+            <div class="text-xs leading-relaxed" style="color:#9CA3AF;">Live bay scheduling, transparent estimates &amp; instant tow dispatch</div>
+          </div>
         </div>
         
+      </div>
     </div>
   </section>
 
-  <!-- TESTIMONIAL -->
-  <section id="reviews" class="bg-[#e8f3fe] py-20 reveal">
-    <div class="max-w-4xl mx-auto px-5 text-center">
-      <div class="mb-4"><span class="inline-flex items-center gap-0.5 text-[#ffba00]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-      <blockquote class="font-rajdhani text-2xl sm:text-3xl font-bold text-[#222222] leading-snug">“These guys are amazing at what they do. Took my 2020 quicksand tacoma in for a deep scratch repair and the paintwork is absolutely phenomenal and they gave me an amazing price to top it off! They even applied a new set of decals free of …”</blockquote>
-      <div class="mt-4 text-xs uppercase tracking-widest text-[#0046e2] font-bold">
-        Verified Edmonton Driver · 5.0★ (113+ Reviews)
+  <!-- ===================================================================== -->
+  <!-- SECTION 3: CONVERSION BENTO GRID & CAPABILITIES                       -->
+  <!-- ===================================================================== -->
+  <section id="services" class="py-24 px-5 sm:px-8 border-t" style="border-color:rgba(255, 255, 255, 0.12);background:#181A20;">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <div class="font-mono text-xs uppercase tracking-widest mb-3" style="color:#EF4444;">
+            Built Around Your Customers
+          </div>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-tight" style="color:#F3F4F6;">
+            Designed to Turn Visits Into Revenue
+          </h2>
+        </div>
+        <button onclick="openBookingModal('Book Service Bay / Estimate')"
+                class="self-start md:self-auto px-6 py-3 rounded-xl text-sm font-semibold transition hover:opacity-90"
+                style="background:#EF4444;color:#FFFFFF;">
+          Book Service Bay / Estimate
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <article onclick="openBookingModal('60-Second Service Quote Intake')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#101114;border:1px solid rgba(255, 255, 255, 0.12);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#181A20;color:#EF4444;">01</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#EF4444;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Space Grotesk',serif;color:#F3F4F6;">60-Second Service Quote Intake</h3>
+          <p class="text-sm leading-relaxed" style="color:#9CA3AF;">Capture vehicle year, make, model &amp; symptom directly from any smartphone.</p>
+        </article>
+        
+        <article onclick="openBookingModal('Emergency Roadside &amp; Tow Button')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#101114;border:1px solid rgba(255, 255, 255, 0.12);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#181A20;color:#EF4444;">02</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#EF4444;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Space Grotesk',serif;color:#F3F4F6;">Emergency Roadside &amp; Tow Button</h3>
+          <p class="text-sm leading-relaxed" style="color:#9CA3AF;">1-tap urgent dispatch so drivers in trouble call you first—not a national chain.</p>
+        </article>
+        
+        <article onclick="openBookingModal('Transparent Inspection Proof')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#101114;border:1px solid rgba(255, 255, 255, 0.12);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#181A20;color:#EF4444;">03</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#EF4444;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Space Grotesk',serif;color:#F3F4F6;">Transparent Inspection Proof</h3>
+          <p class="text-sm leading-relaxed" style="color:#9CA3AF;">Highlight OEM parts, warranties, and verified local reviews to earn instant trust.</p>
+        </article>
+        
+        <article onclick="openBookingModal('Automated Maintenance Reminders')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#101114;border:1px solid rgba(255, 255, 255, 0.12);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#181A20;color:#EF4444;">04</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#EF4444;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Space Grotesk',serif;color:#F3F4F6;">Automated Maintenance Reminders</h3>
+          <p class="text-sm leading-relaxed" style="color:#9CA3AF;">Bring clients back automatically for seasonal brakes, fluids, and tire rotations.</p>
+        </article>
+        
       </div>
     </div>
   </section>
 
-  <!-- COBALT FOOTER + DEEP BLUE COPYRIGHT BAR -->
-  <footer class="bg-[#0046e2] text-white">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-14 grid grid-cols-1 md:grid-cols-3 gap-8">
-      <div>
-        <div class="font-rajdhani text-2xl font-bold mb-3"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M10 23l2.5-6.5A3 3 0 0 1 15.3 14.5h9.4a3 3 0 0 1 2.8 2L30 23v4h-2.5v-2h-15v2H10v-4z" fill="#0046e2"/><circle cx="14.5" cy="22" r="1.8" fill="#ee0f39"/><circle cx="25.5" cy="22" r="1.8" fill="#ee0f39"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Edmonton Truck &amp; Auto Body Shop</span></span></div>
-        <p class="text-sm text-white/80 leading-relaxed">Dependable diagnostics, servicing, and repairs for all makes &amp; models in Edmonton.</p>
-      </div>
-      <div class="text-sm space-y-2 text-white/85">
-        <div class="font-rajdhani text-lg font-bold text-white mb-2">Workshop Contact</div>
-        <p>8525 18 St, Edmonton, AB T6P 1K4, Canada</p>
-        <p><a href="tel:17802652500" class="font-bold hover:text-[#ffba00]">+1 780-265-2500</a></p>
-      </div>
-      <div class="text-sm space-y-1.5 text-white/85">
-        <div class="font-rajdhani text-lg font-bold text-white mb-2">Opening Hours</div>
-        <p>Mon – Fri: 8:00 AM – 6:00 PM</p>
-        <p>Saturday: 8:30 AM – 4:00 PM</p>
+  <!-- ===================================================================== -->
+  <!-- SECTION 4: VERIFIED GOOGLE REPUTATION & DIRECT CONTACT                -->
+  <!-- ===================================================================== -->
+  <section id="reviews" class="py-24 px-5 sm:px-8 border-t" style="border-color:rgba(255, 255, 255, 0.12);">
+    <div class="max-w-5xl mx-auto rounded-3xl p-8 sm:p-12"
+         style="background:#101114;border:1px solid rgba(255, 255, 255, 0.12);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7">
+          <div class="font-mono text-xs uppercase tracking-widest mb-3" style="color:#EF4444;">
+            Verified Local Reputation &middot; 5.0 ★ (113+ Google Reviews)
+          </div>
+          <blockquote class="font-display text-2xl sm:text-3xl italic leading-snug mb-6" style="color:#F3F4F6;">
+            &ldquo;These guys are amazing at what they do. Took my 2020 quicksand tacoma in for a deep scratch repair and the paintwork is absolutely phenomenal and they gave me an amazing price to top it off! They even applied a new set of decals free of …&rdquo;
+          </blockquote>
+          <div class="text-sm space-y-1.5" style="color:#9CA3AF;">
+            <div><strong style="color:#F3F4F6;">Location:</strong> 8525 18 St, Edmonton, AB T6P 1K4, Canada</div>
+            <div><strong style="color:#F3F4F6;">Direct Line:</strong> <a href="tel:17802652500" class="underline">+1 780-265-2500</a></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 rounded-2xl p-6" style="background:#181A20;border:1px solid rgba(255, 255, 255, 0.12);">
+          <div class="font-mono text-[11px] uppercase tracking-widest mb-2" style="color:#EF4444;">Instant Request</div>
+          <h3 class="font-display text-2xl font-bold mb-4" style="color:#F3F4F6;">Connect with Edmonton Truck &amp; Auto Body Shop</h3>
+          <form onsubmit="submitPreviewForm(event)" class="space-y-3">
+            <input id="inline-name" name="full_name" type="text" required aria-label="Your Full Name" placeholder="Your Full Name"
+                   class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+                   style="background:#101114;border-color:rgba(255, 255, 255, 0.12);color:#F3F4F6;" />
+            <input id="inline-contact" name="contact" type="tel" required aria-label="Phone or Email" placeholder="Phone or Email"
+                   class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+                   style="background:#101114;border-color:rgba(255, 255, 255, 0.12);color:#F3F4F6;" />
+            <button type="submit" class="w-full py-3 rounded-lg text-sm font-semibold transition hover:opacity-90"
+                    style="background:#EF4444;color:#FFFFFF;">
+              Book Service Bay / Estimate
+            </button>
+          </form>
+        </div>
       </div>
     </div>
-    <div class="bg-[#0039bd] py-4 text-center text-xs text-white/80">
-      © 2026 Edmonton Truck &amp; Auto Body Shop. All Rights Reserved.
+  </section>
+
+  <footer class="py-10 px-5 sm:px-8 border-t text-xs" style="border-color:rgba(255, 255, 255, 0.12);color:#9CA3AF;">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>&copy; 2026 Edmonton Truck &amp; Auto Body Shop &middot; Edmonton &middot; Auto body shop</div>
+      <div class="font-mono">Custom Interactive Concept by Zai Ebad</div>
     </div>
   </footer>
 
-  <script>
-    window.addEventListener('scroll', () => {
-      const s = document.getElementById('car-nav-shell');
-      if (s) s.classList.toggle('is-stuck', window.scrollY > 45);
-    });
-  </script>
-  
-  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+  <!-- INTERACTIVE BOOKING MODAL -->
   <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
-    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
-    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
-      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
-      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#ee0f39;">Edmonton Truck &amp; Auto Body Shop</div>
-      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Book Your Service Bay</h3>
-      <p class="text-xs text-slate-500 mb-6">Share your vehicle model and preferred day — Edmonton Truck &amp; Auto Body Shop will confirm promptly.</p>
-      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
-        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#ee0f39;color:#ffffff;">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-black/65 backdrop-blur-sm"></div>
+    <div class="relative rounded-2xl max-w-md w-full p-7 shadow-2xl"
+         style="background:#101114;border:1px solid rgba(255, 255, 255, 0.12);color:#F3F4F6;">
+      <button onclick="closeBookingModal()" aria-label="Close"
+              class="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm"
+              style="background:#181A20;color:#F3F4F6;">&times;</button>
+      <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#EF4444;">Edmonton Truck &amp; Auto Body Shop</div>
+      <h3 class="font-display text-2xl font-bold mb-1">Request Confirmation</h3>
+      <p class="text-xs mb-5" style="color:#9CA3AF;">Interactive preview — live bookings go straight to Edmonton Truck &amp; Auto Body Shop&rsquo;s inbox &amp; phone.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3">
+        <input id="modal-service-input" name="service" type="text" aria-label="Service" placeholder="Service"
+               class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+               style="background:#181A20;border-color:rgba(255, 255, 255, 0.12);color:#F3F4F6;" />
+        <input id="modal-name-input" name="full_name" type="text" required aria-label="Full Name" placeholder="Full Name"
+               class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+               style="background:#181A20;border-color:rgba(255, 255, 255, 0.12);color:#F3F4F6;" />
+        <input id="modal-phone-input" name="phone" type="tel" required aria-label="Phone Number" placeholder="Phone Number"
+               class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+               style="background:#181A20;border-color:rgba(255, 255, 255, 0.12);color:#F3F4F6;" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-semibold transition hover:opacity-90"
+                style="background:#EF4444;color:#FFFFFF;">
           Confirm Request
         </button>
       </form>
     </div>
   </div>
 
-  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
-  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
-    <div class="leading-snug min-w-0">
-      <div class="font-semibold text-white truncate">Preview for Edmonton Truck &amp; Auto Body Shop</div>
-      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
+  <!-- STUDIO PREVIEW BAR -->
+  <div id="studio-preview-badge" class="fixed bottom-3 inset-x-3 sm:inset-x-auto sm:bottom-4 sm:right-4 z-40 px-4 py-2.5 rounded-xl shadow-2xl border flex items-center justify-between sm:justify-start gap-3 text-xs backdrop-blur-md"
+       style="background:rgba(20, 17, 15, 0.76);border-color:rgba(255, 255, 255, 0.12);color:#F3F4F6;">
+    <div class="min-w-0 leading-snug">
+      <div class="font-semibold whitespace-nowrap">Interactive Demo &middot; Zai Ebad</div>
+      <div class="text-[11px] whitespace-nowrap" style="color:#9CA3AF;">Ready to launch in 48h</div>
     </div>
-    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20Edmonton%20Truck%20%26%20Auto%20Body%20Shop%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
-      Launch Site
-    </a>
-    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
+    <div class="flex items-center gap-2 shrink-0">
+      <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20interactive%20scrollytelling%20preview%20you%20created%20for%20Edmonton%20Truck%20%26%20Auto%20Body%20Shop%20and%20would%20love%20to%20launch%20it." target="_blank" class="px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap transition hover:opacity-90"
+         style="background:#EF4444;color:#FFFFFF;">
+        Launch Site
+      </a>
+      <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="px-1 text-base leading-none opacity-70 hover:opacity-100">&times;</button>
+    </div>
   </div>
 
   <script>
+    (function () {
+      const TOTAL_FRAMES = 72;
+      const CONFIG = {
+        archetype: "auto",
+        bg: "#050505",
+        surface: "#101114",
+        accent: "#EF4444",
+        rim: "#F97316",
+        text: "#F3F4F6",
+        muted: "#9CA3AF",
+        isDark: true,
+        layers: [{"code": "AUT-01", "name": "Monoblock 6-Piston Caliper", "spec": "Forged aerospace aluminum housing with ventilated titanium pistons", "color": "#EF4444"}, {"code": "AUT-02", "name": "Cross-Drilled Ceramic Rotor", "spec": "High-thermal-capacity carbon disc engineered for zero fade", "color": "#CBD5E1"}, {"code": "AUT-03", "name": "CNC Billet Center Hat", "spec": "Floating bobbins allowing radial thermal expansion under load", "color": "#94A3B8"}, {"code": "AUT-04", "name": "OBD-II Bay Diagnostics", "spec": "Live bay scheduling, transparent estimates & instant tow dispatch", "color": "#334155"}],
+        startImgUrl: "../assets/scrollytelling/auto_start.webp",
+        explodedImgUrl: ""
+      };
+
+      const stage = document.getElementById("scrolly-stage");
+      const canvas = document.getElementById("product-canvas");
+      const ctx = canvas.getContext("2d");
+      const loader = document.getElementById("scrolly-loader");
+      const loaderPct = document.getElementById("loader-pct");
+      const readout = document.getElementById("frame-readout");
+      const manualScrub = document.getElementById("manual-scrub");
+
+      const ov0 = document.getElementById("overlay-0");
+      const ov30 = document.getElementById("overlay-30");
+      const ov60 = document.getElementById("overlay-60");
+      const ov90 = document.getElementById("overlay-90");
+
+      const frames = new Array(TOTAL_FRAMES);
+      let loadedImages = { start: null, exploded: null };
+      let isReady = false;
+      let targetProgress = 0;
+      let currentProgress = 0;
+      let cssW = window.innerWidth;
+      let cssH = window.innerHeight;
+      let manualMode = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      function loadImage(url) {
+        return new Promise((resolve) => {
+          if (!url) return resolve(null);
+          const img = new Image();
+          img.onload = () => {
+            if (img.decode) {
+              img.decode().then(() => resolve(img)).catch(() => resolve(img));
+            } else {
+              resolve(img);
+            }
+          };
+          img.onerror = () => resolve(null);
+          img.src = url;
+        });
+      }
+
+      function drawContainImage(c, img, w, h, scaleExtra, yOffset) {
+        if (!img || !img.naturalWidth) return;
+        const padX = w * 0.06;
+        const padY = h * 0.06;
+        const availW = Math.max(120, w - padX * 2);
+        const availH = Math.max(160, h - padY * 2);
+        const ratio = Math.min(availW / img.naturalWidth, availH / img.naturalHeight) * scaleExtra;
+        const dw = img.naturalWidth * ratio;
+        const dh = img.naturalHeight * ratio;
+        const cx = w / 2;
+        const cy = h / 2 + yOffset;
+        const dx = cx - dw / 2;
+        const dy = cy - dh / 2;
+
+        // Elliptical unit-circle mask scaled strictly inside dw/2 and dh/2
+        // guarantees alpha reaches exact 0.0 BEFORE touching any image edge.
+        const tmp = document.createElement("canvas");
+        tmp.width = w;
+        tmp.height = h;
+        const tc = tmp.getContext("2d");
+        tc.drawImage(img, dx, dy, dw, dh);
+        tc.globalCompositeOperation = "destination-in";
+        tc.save();
+        tc.translate(cx, cy);
+        tc.scale(Math.max(dw * 0.47, 60), Math.max(dh * 0.44, 60));
+        const mask = tc.createRadialGradient(0, 0, 0.56, 0, 0, 1.0);
+        mask.addColorStop(0, "rgba(0,0,0,1)");
+        mask.addColorStop(0.74, "rgba(0,0,0,0.88)");
+        mask.addColorStop(1, "rgba(0,0,0,0)");
+        tc.fillStyle = mask;
+        tc.fillRect(-1.5, -1.5, 3, 3);
+        tc.restore();
+
+        c.drawImage(tmp, 0, 0);
+      }
+
+      function drawAutoExplodedAssembly(c, cx, cy, baseR, explode, frameRatio) {
+        const spread = explode * Math.min(baseR * 0.92, 130);
+        // 1. Cross-drilled Carbon-Ceramic Rotor Disc (left-center)
+        const rotorX = cx - spread * 0.25;
+        c.save();
+        c.translate(rotorX, cy);
+        c.scale(0.82, 1.0);
+        const discGrad = c.createRadialGradient(0, 0, baseR * 0.35, 0, 0, baseR);
+        discGrad.addColorStop(0, "#1E222A");
+        discGrad.addColorStop(0.75, "#333944");
+        discGrad.addColorStop(1, "#12151A");
+        c.beginPath();
+        c.arc(0, 0, baseR, 0, Math.PI * 2);
+        c.fillStyle = discGrad;
+        c.fill();
+        c.lineWidth = 2;
+        c.strokeStyle = "#64748B";
+        c.stroke();
+
+        // Cross-drilled vents
+        c.fillStyle = "#050505";
+        for (let a = 0; a < 16; a++) {
+          const ang = (a / 16) * Math.PI * 2 + frameRatio * 0.4;
+          for (let rStep = 0.54; rStep <= 0.86; rStep += 0.16) {
+            c.beginPath();
+            c.arc(Math.cos(ang) * baseR * rStep, Math.sin(ang) * baseR * rStep, 2.5, 0, Math.PI * 2);
+            c.fill();
+          }
+        }
+        c.restore();
+
+        // 2. Forged CNC Billet Hat (separated forward-left)
+        const hatX = cx - spread * 0.95;
+        c.save();
+        c.translate(hatX, cy);
+        c.scale(0.78, 1.0);
+        const hatGrad = c.createLinearGradient(-baseR * 0.4, -baseR * 0.4, baseR * 0.4, baseR * 0.4);
+        hatGrad.addColorStop(0, "#94A3B8");
+        hatGrad.addColorStop(1, "#334155");
+        c.beginPath();
+        c.arc(0, 0, baseR * 0.42, 0, Math.PI * 2);
+        c.fillStyle = hatGrad;
+        c.fill();
+        c.lineWidth = 1.6;
+        c.strokeStyle = "#E2E8F0";
+        c.stroke();
+        c.beginPath();
+        c.arc(0, 0, baseR * 0.16, 0, Math.PI * 2);
+        c.fillStyle = CONFIG.bg;
+        c.fill();
+        c.restore();
+
+        // 3. Anodized Crimson 6-Piston Monoblock Caliper Arc (separated right)
+        const calX = cx + spread * 0.85;
+        c.save();
+        c.translate(calX, cy);
+        c.beginPath();
+        c.arc(0, 0, baseR * 0.92, -0.72, 0.72);
+        c.arc(0, 0, baseR * 0.58, 0.72, -0.72, true);
+        c.closePath();
+        const calGrad = c.createLinearGradient(baseR * 0.4, -baseR * 0.7, baseR * 0.95, baseR * 0.7);
+        calGrad.addColorStop(0, "#EF4444");
+        calGrad.addColorStop(0.5, "#B91C1C");
+        calGrad.addColorStop(1, "#7F1D1D");
+        c.fillStyle = calGrad;
+        c.fill();
+        c.lineWidth = 1.6;
+        c.strokeStyle = "#FCA5A5";
+        c.stroke();
+        c.restore();
+      }
+
+      function drawCoffeeExplodedAssembly(c, cx, cy, baseW, explode) {
+        const spread = explode * Math.min(baseW * 0.28, 72);
+        const layers = [
+          { y: -1.45, w: 0.76, h: 0.22, fillTop: "#F59E0B", fillBot: "#B45309", rim: "#FDE68A" }, // Crema crown
+          { y: -0.5, w: 0.68, h: 0.18, fillTop: "#78350F", fillBot: "#451A03", rim: "#D97706" },  // Ristretto core
+          { y: 0.48, w: 0.84, h: 0.24, fillTop: "#D6D3D1", fillBot: "#78716C", rim: "#A8A29E" },  // Steel filter basket
+          { y: 1.45, w: 0.94, h: 0.28, fillTop: "#B84A27", fillBot: "#5C2412", rim: "#D97706" },  // Walnut & brass base
+        ];
+        layers.forEach((ly) => {
+          const py = cy + ly.y * (20 + spread);
+          const rw = baseW * ly.w;
+          const rh = rw * ly.h;
+          c.save();
+          c.shadowColor = "rgba(35, 23, 16, 0.18)";
+          c.shadowBlur = 22;
+          c.shadowOffsetY = 10;
+          const grad = c.createLinearGradient(cx - rw / 2, py, cx + rw / 2, py);
+          grad.addColorStop(0, ly.fillTop);
+          grad.addColorStop(1, ly.fillBot);
+          c.beginPath();
+          c.ellipse(cx, py, rw / 2, rh / 2, 0, 0, Math.PI * 2);
+          c.fillStyle = grad;
+          c.fill();
+          c.shadowColor = "transparent";
+          c.lineWidth = 1.6;
+          c.strokeStyle = ly.rim;
+          c.stroke();
+          c.restore();
+        });
+      }
+
+      function drawProceduralAssembly(c, w, h, explodeAmount, frameRatio, yOffset) {
+        const cx = w / 2;
+        const cy = h / 2 + yOffset;
+        const baseW = Math.min(w * 0.42, 340);
+
+        const glow = c.createRadialGradient(cx, cy, 12, cx, cy, baseW * 1.15);
+        glow.addColorStop(0, CONFIG.accent + "28");
+        glow.addColorStop(0.6, CONFIG.accent + "0C");
+        glow.addColorStop(1, "rgba(0,0,0,0)");
+        c.fillStyle = glow;
+        c.fillRect(0, 0, w, h);
+
+        if (CONFIG.archetype === "auto") {
+          drawAutoExplodedAssembly(c, cx, cy, Math.min(w, h) * 0.20, explodeAmount, frameRatio);
+          return;
+        }
+        if (CONFIG.archetype === "coffee_bakery") {
+          drawCoffeeExplodedAssembly(c, cx, cy, baseW, explodeAmount);
+          return;
+        }
+
+        // Shaded 3D extruded architectural / precision discs for remaining archetypes
+        const layers = CONFIG.layers;
+        const count = layers.length;
+        const baseH = baseW * 0.30;
+        for (let i = count - 1; i >= 0; i--) {
+          const lyr = layers[i];
+          const normIdx = i - (count - 1) / 2;
+          const maxSpread = Math.min(h * 0.10, 68);
+          const py = cy + normIdx * (14 + explodeAmount * maxSpread);
+          const layerScale = 1 - i * 0.04;
+          const rw = baseW * layerScale;
+          const rh = baseH * layerScale;
+
+          c.save();
+          c.shadowColor = CONFIG.isDark ? "rgba(0,0,0,0.65)" : "rgba(15,23,42,0.14)";
+          c.shadowBlur = 24;
+          c.shadowOffsetY = 12;
+          const grad = c.createLinearGradient(cx - rw / 2, py - rh / 2, cx + rw / 2, py + rh / 2);
+          grad.addColorStop(0, CONFIG.isDark ? "#23262F" : "#FFFFFF");
+          grad.addColorStop(1, CONFIG.isDark ? "#101218" : "#DFDBD0");
+          c.beginPath();
+          c.ellipse(cx, py, rw / 2, rh / 2, 0, 0, Math.PI * 2);
+          c.fillStyle = grad;
+          c.fill();
+          c.shadowColor = "transparent";
+          c.lineWidth = 1.6;
+          c.strokeStyle = lyr.color;
+          c.stroke();
+          c.restore();
+        }
+      }
+
+      function drawOppositeCallouts(c, w, h, t, explode) {
+        // Draw precision callouts ONLY on wide desktop (>=1200px) and strictly on the
+        // opposite side of the active story card so zero overlap occurs.
+        if (w < 1200 || explode < 0.32) return;
+        const showRight = t < 0.45; // #overlay-30 is on the left
+        const side = showRight ? 1 : -1;
+        const alpha = Math.min(1, (explode - 0.32) / 0.25);
+
+        CONFIG.layers.forEach((lyr, origIdx) => {
+          const matchesSide = showRight ? (origIdx % 2 === 0) : (origIdx % 2 === 1);
+          if (!matchesSide) return;
+          const yPos = h * (0.24 + origIdx * 0.17);
+          const xStart = w / 2 + side * Math.min(155, w * 0.11);
+          const xEnd = w / 2 + side * Math.min(265, w * 0.19);
+          c.save();
+          c.globalAlpha = alpha * 0.9;
+          c.strokeStyle = lyr.color;
+          c.lineWidth = 1.4;
+          c.beginPath();
+          c.moveTo(xStart, yPos);
+          c.lineTo(xEnd, yPos);
+          c.stroke();
+
+          c.fillStyle = lyr.color;
+          c.beginPath();
+          c.arc(xStart, yPos, 3, 0, Math.PI * 2);
+          c.fill();
+
+          c.fillStyle = CONFIG.text;
+          c.font = "600 12px 'JetBrains Mono', monospace";
+          c.textAlign = side > 0 ? "left" : "right";
+          c.fillText(lyr.code + " · " + lyr.name, xEnd + side * 10, yPos + 4);
+          c.restore();
+        });
+      }
+
+      function preRenderFrame(index, frameW, frameH) {
+        const off = document.createElement("canvas");
+        off.width = frameW;
+        off.height = frameH;
+        const oc = off.getContext("2d");
+
+        oc.fillStyle = CONFIG.bg;
+        oc.fillRect(0, 0, frameW, frameH);
+
+        const t = index / (TOTAL_FRAMES - 1);
+        let explode = 0;
+        if (t <= 0.60) {
+          explode = Math.sin((t / 0.60) * (Math.PI / 2));
+        } else {
+          explode = Math.cos(((t - 0.60) / 0.40) * (Math.PI / 2));
+        }
+        explode = Math.max(0, Math.min(1, explode));
+
+        // At 0% scroll, nudge product downward so upper-center #overlay-0 sits in clean air
+        const heroDrop = Math.max(0, 1 - t / 0.22) * Math.min(frameH * 0.22, 175);
+
+        if (loadedImages.start && loadedImages.exploded) {
+          // Crisp transition window (0.24..0.42) eliminates muddy mid-scroll ghosting
+          const blend = Math.max(0, Math.min(1, (explode - 0.24) / 0.18));
+          if (blend < 0.99) {
+            oc.save();
+            oc.globalAlpha = 1 - blend;
+            drawContainImage(oc, loadedImages.start, frameW, frameH, 0.80 + explode * 0.08, heroDrop);
+            oc.restore();
+          }
+          if (blend > 0.01) {
+            oc.save();
+            oc.globalAlpha = blend;
+            drawContainImage(oc, loadedImages.exploded, frameW, frameH, 0.88 + explode * 0.07, 0);
+            oc.restore();
+          }
+          drawOppositeCallouts(oc, frameW, frameH, t, explode);
+        } else if (loadedImages.start) {
+          const blend = Math.max(0, Math.min(1, (explode - 0.24) / 0.20));
+          if (blend < 0.99) {
+            oc.save();
+            oc.globalAlpha = 1 - blend;
+            drawContainImage(oc, loadedImages.start, frameW, frameH, 0.80 + explode * 0.08, heroDrop);
+            oc.restore();
+          }
+          if (blend > 0.01) {
+            oc.save();
+            oc.globalAlpha = blend;
+            drawProceduralAssembly(oc, frameW, frameH, explode, t, 0);
+            oc.restore();
+          }
+          drawOppositeCallouts(oc, frameW, frameH, t, explode);
+        } else {
+          drawProceduralAssembly(oc, frameW, frameH, explode, t, heroDrop);
+          drawOppositeCallouts(oc, frameW, frameH, t, explode);
+        }
+
+        return off;
+      }
+
+      function paintFrameIndex(idx) {
+        const frame = frames[idx];
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.fillStyle = CONFIG.bg;
+        ctx.fillRect(0, 0, cssW, cssH);
+        if (frame) {
+          ctx.drawImage(frame, 0, 0, cssW, cssH);
+        }
+      }
+
+      function resizeAndRebuildFrames() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        cssW = Math.max(320, canvas.clientWidth || window.innerWidth);
+        cssH = Math.max(480, canvas.clientHeight || window.innerHeight);
+        canvas.width = Math.round(cssW * dpr);
+        canvas.height = Math.round(cssH * dpr);
+
+        for (let i = 0; i < TOTAL_FRAMES; i++) {
+          frames[i] = preRenderFrame(i, cssW, cssH);
+        }
+        const idx = Math.max(0, Math.min(TOTAL_FRAMES - 1, Math.round(currentProgress * (TOTAL_FRAMES - 1))));
+        paintFrameIndex(idx);
+      }
+
+      function updateStoryOverlays(p) {
+        const fadeBand = (val, start, peakStart, peakEnd, end) => {
+          if (val < start || val > end) return 0;
+          if (val >= peakStart && val <= peakEnd) return 1;
+          if (val < peakStart) return (val - start) / (peakStart - start);
+          return (end - val) / (end - peakEnd);
+        };
+
+        // Strictly separated bands so #overlay-30 & #overlay-60 never overlap
+        const a0 = fadeBand(p, -0.05, 0.0, 0.13, 0.21);
+        const a30 = fadeBand(p, 0.22, 0.27, 0.37, 0.43);
+        const a60 = fadeBand(p, 0.48, 0.54, 0.67, 0.74);
+        const a90 = fadeBand(p, 0.78, 0.85, 1.0, 1.05);
+
+        ov0.style.opacity = a0.toFixed(3);
+        ov0.style.transform = `translateY(${(1 - a0) * 14}px)`;
+
+        ov30.style.opacity = a30.toFixed(3);
+        ov60.style.opacity = a60.toFixed(3);
+
+        ov90.style.opacity = a90.toFixed(3);
+        ov90.style.pointerEvents = a90 > 0.35 ? "auto" : "none";
+      }
+
+      function renderLoop() {
+        if (!isReady) return;
+        currentProgress += (targetProgress - currentProgress) * 0.18;
+        const idx = Math.max(0, Math.min(TOTAL_FRAMES - 1, Math.round(currentProgress * (TOTAL_FRAMES - 1))));
+        paintFrameIndex(idx);
+        readout.textContent = "FRAME " + String(idx + 1).padStart(2, "0") + " / " + TOTAL_FRAMES;
+        manualScrub.value = idx;
+        updateStoryOverlays(currentProgress);
+        requestAnimationFrame(renderLoop);
+      }
+
+      function onScrollUpdate() {
+        if (manualMode) return;
+        const rect = stage.getBoundingClientRect();
+        const scrollable = stage.offsetHeight - window.innerHeight;
+        if (scrollable <= 0) return;
+        const scrolled = -rect.top;
+        targetProgress = Math.max(0, Math.min(1, scrolled / scrollable));
+      }
+
+      manualScrub.addEventListener("input", (e) => {
+        manualMode = true;
+        targetProgress = Number(e.target.value) / (TOTAL_FRAMES - 1);
+      });
+
+      window.addEventListener("scroll", () => {
+        manualMode = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        onScrollUpdate();
+      }, { passive: true });
+
+      let resizeTimer = null;
+      window.addEventListener("resize", () => {
+        if (!isReady) return;
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(resizeAndRebuildFrames, 100);
+      });
+
+      async function boot() {
+        loaderPct.textContent = "25%";
+        const [sImg, eImg] = await Promise.all([
+          loadImage(CONFIG.startImgUrl),
+          loadImage(CONFIG.explodedImgUrl),
+        ]);
+        loadedImages.start = sImg;
+        loadedImages.exploded = eImg;
+        loaderPct.textContent = "75%";
+
+        onScrollUpdate();
+        currentProgress = targetProgress;
+        resizeAndRebuildFrames();
+        updateStoryOverlays(currentProgress);
+        loaderPct.textContent = "100%";
+        isReady = true;
+
+        loader.style.opacity = "0";
+        setTimeout(() => loader.remove(), 420);
+        requestAnimationFrame(renderLoop);
+      }
+
+      boot();
+    })();
+
     function openBookingModal(serviceName) {
-      const m = document.getElementById('booking-modal');
-      const inp = document.getElementById('modal-service-input');
+      const m = document.getElementById("booking-modal");
+      const inp = document.getElementById("modal-service-input");
       if (inp && serviceName) inp.value = serviceName;
-      m.classList.remove('hidden');
-      m.classList.add('flex');
-      document.body.style.overflow = 'hidden';
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+      document.body.style.overflow = "hidden";
     }
     function closeBookingModal() {
-      const m = document.getElementById('booking-modal');
-      m.classList.add('hidden');
-      m.classList.remove('flex');
-      document.body.style.overflow = '';
+      const m = document.getElementById("booking-modal");
+      if (!m || m.classList.contains("hidden")) return;
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+      document.body.style.overflow = "";
     }
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeBookingModal();
+    });
     function submitPreviewForm(e) {
       e.preventDefault();
       closeBookingModal();
-      const t = document.createElement('div');
-      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
-      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on Edmonton Truck & Auto Body Shop\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      const t = document.createElement("div");
+      t.className = "fixed top-20 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15";
+      t.innerHTML = "<div class='font-bold mb-1'>Interactive Preview Confirmed</div><div class='text-slate-300'>When live on Edmonton Truck & Auto Body Shop&rsquo;s domain, every inquiry lands directly in your inbox &amp; phone.</div>";
       document.body.appendChild(t);
-      setTimeout(() => t.remove(), 5500);
+      setTimeout(() => t.remove(), 5000);
     }
-    // Smooth Scroll-Reveal Observer
-    const revObs = new IntersectionObserver((entries) => {
-      entries.forEach((en) => {
-        if (en.isIntersecting) {
-          en.target.classList.add('is-visible');
-          revObs.unobserve(en.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
   </script>
-
 </body>
 </html>

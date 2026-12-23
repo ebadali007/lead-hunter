@@ -3,318 +3,880 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Bakehouse Chicago — Craft Dining &amp; Kitchen in Chicago</title>
+  <title>The Bakehouse Chicago — Warm Artisan Patisserie &amp; Roastery | Chicago</title>
+  <meta name="description" content="Interactive product showcase and digital booking experience crafted for The Bakehouse Chicago in Chicago." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23090807'/%3E%3Ccircle cx='18' cy='18' r='8' fill='none' stroke='%23ffffff' stroke-width='2'/%3E%3Ccircle cx='18' cy='18' r='3' fill='%23d4a359'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body { font-family: 'Bricolage Grotesque', sans-serif; color: #333333; background: #F4F1EA; }
-    .font-chakra { font-family: 'Chakra Petch', sans-serif; letter-spacing: -0.01em; }
-    /* TasteBud Signature Split-Pill CTA (.thm-btn) */
-    .tb-split-btn { display: inline-flex; align-items: center; gap: 6px; }
-    .tb-pill {
-      background: #BF9457; color: #ffffff; border-radius: 9999px; padding: 13px 26px;
-      font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
-      transition: all 500ms ease;
+    :root {
+      --bg: #F6EFE6;
+      --surface: #FFFFFF;
+      --text: #231710;
+      --muted: #6B5B50;
+      --accent: #B84A27;
     }
-    .tb-orb {
-      width: 46px; height: 46px; border-radius: 9999px; background: #BF9457; color: #ffffff;
-      display: inline-flex; align-items: center; justify-content: center; transition: all 500ms ease;
+    html, body {
+      background-color: #F6EFE6;
+      color: #231710;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      overflow-x: clip;
     }
-    .tb-split-btn:hover .tb-pill, .tb-split-btn:hover .tb-orb { background: #000000; color: #ffffff; }
-    .tb-split-btn-dark:hover .tb-pill, .tb-split-btn-dark:hover .tb-orb { background: #ffffff; color: #000000; }
-    .tb-split-btn:hover .tb-orb { transform: rotate(45deg); }
-    .reveal { opacity: 0; transform: translateY(26px); transition: all 0.7s ease; }
-    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    .font-display { font-family: 'Fraunces', serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .story-panel {
+      transition: opacity 0.22s ease-out, transform 0.28s ease-out;
+      will-change: opacity, transform;
+    }
+    @keyframes spinSlow {
+      to { transform: rotate(360deg); }
+    }
+    .loader-ring {
+      animation: spinSlow 0.9s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .story-panel { transition: none !important; }
+    }
   </style>
 </head>
-<body class="antialiased">
+<body class="antialiased selection:opacity-90">
 
-  <!-- GOLD UTILITY TOPBAR -->
-  <div class="bg-[#BF9457] text-white text-xs">
-    <div class="max-w-7xl mx-auto px-5 py-2 flex flex-wrap items-center justify-between gap-2">
-      <div class="flex flex-wrap items-center gap-5">
-        <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 2009 W Roscoe St, Chicago, IL 60618</span>
-        <span class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> (773) 800-6296</span>
-      </div>
-      <span class="font-medium">Freshly Crafted Every Day in Chicago</span>
+  <!-- LOADING GATE OVERLAY -->
+  <div id="scrolly-loader" class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-4 transition-opacity duration-500"
+       style="background:#F6EFE6;">
+    <div class="w-12 h-12 rounded-full border-2 border-t-transparent loader-ring"
+         style="border-color:rgba(35, 23, 16, 0.14);border-top-color:#B84A27;"></div>
+    <div class="font-mono text-xs tracking-widest uppercase" style="color:#6B5B50;">
+      Preparing The Bakehouse Chicago Studio &middot; <span id="loader-pct">0%</span>
     </div>
   </div>
 
-  <!-- STICKY DIAGONAL BLACK / WHITE SPLIT HEADER -->
-  <header class="sticky top-0 z-40 bg-white shadow-sm">
-    <div class="flex items-center justify-between pr-4 sm:pr-10 h-20">
-      <a href="#" class="bg-black h-full pl-5 sm:pl-10 pr-10 sm:pr-14 flex items-center text-base sm:text-lg font-chakra" style="clip-path: polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%);">
-        <span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="#BF9457" stroke-width="1.5" fill="#000000"/><path d="M11 23h18M13 23a7 7 0 0 1 14 0M20 14v2M17 12h6" stroke="#BF9457" stroke-width="1.8" stroke-linecap="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">The Bakehouse Chicago</span></span>
+  <!-- MINIMAL STICKY HEADER -->
+  <header class="fixed top-0 inset-x-0 z-40 backdrop-blur-md border-b"
+          style="background:rgba(247, 245, 240, 0.78);border-color:rgba(35, 23, 16, 0.14);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="inline-flex items-center gap-2.5 min-w-0 flex-1">
+        <svg class="w-8 h-8 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x="1" y="1" width="34" height="34" rx="9" stroke="#B84A27" stroke-width="1.5"/><circle cx="18" cy="18" r="7.5" stroke="#231710" stroke-width="1.5"/><circle cx="18" cy="18" r="2.5" fill="#B84A27"/></svg>
+        <div class="min-w-0">
+          <div class="font-display font-bold text-sm sm:text-lg truncate leading-tight" style="color:#231710;">The Bakehouse Chicago</div>
+          <div class="font-mono text-[10px] uppercase tracking-widest truncate" style="color:#6B5B50;">Chicago &middot; Espresso bar</div>
+        </div>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-8 font-chakra text-sm font-bold uppercase tracking-wider text-black">
-        <a href="#" class="text-[#BF9457] border-b-2 border-[#BF9457] pb-0.5">Home</a>
-        <a href="#about" class="hover:text-[#BF9457] transition">Story</a>
-        <a href="#menu" class="hover:text-[#BF9457] transition">Menu</a>
-        <a href="#reviews" class="hover:text-[#BF9457] transition">Reviews</a>
+      <nav class="hidden xl:flex items-center gap-7 text-xs font-medium tracking-wide uppercase shrink-0" style="color:#6B5B50;">
+        <a href="#scrolly-stage" class="hover:opacity-100 opacity-85 transition">Showcase</a>
+        <a href="#architecture" class="hover:opacity-100 opacity-85 transition">Craft</a>
+        <a href="#services" class="hover:opacity-100 opacity-85 transition">Services</a>
+        <a href="#reviews" class="hover:opacity-100 opacity-85 transition">Reviews</a>
       </nav>
 
-      <button onclick="openBookingModal('Table Reservation')" class="tb-split-btn">
-        <span class="tb-pill">Reserve Table</span>
-        <span class="tb-orb hidden sm:inline-flex"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
-      </button>
-    </div>
-  </header>
-
-  <!-- DARK CULINARY HERO -->
-  <section class="relative bg-black text-white min-h-[620px] flex items-center overflow-hidden">
-    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=85" alt="The Bakehouse Chicago Signature Plate" class="absolute inset-0 w-full h-full object-cover opacity-50" />
-    <div class="absolute inset-0 bg-gradient-to-r from-black via-black/75 to-black/25"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-10 py-24 w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-      <div class="lg:col-span-7">
-        <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-[#BF9457]/40 font-chakra text-xs font-bold uppercase tracking-[0.2em] text-[#BF9457] mb-5">
-          Chicago CULINARY FAVORITE
-        </span>
-
-        <h1 class="font-chakra text-4xl sm:text-6xl lg:text-[66px] font-bold leading-[1.08] uppercase">
-          Fresh Ingredients <span class="text-[#BF9457]">Perfectly Crafted</span> For You.
-        </h1>
-
-        <p class="mt-5 text-base text-[#cfcbc4] max-w-lg leading-relaxed">
-          Experience bold flavours, scratch-made plates, and effortless direct ordering &amp; table reservations at The Bakehouse Chicago.
-        </p>
-
-        <div class="mt-9 flex flex-wrap items-center gap-6">
-          <button onclick="openBookingModal('Direct Order / Reservation')" class="tb-split-btn tb-split-btn-dark">
-            <span class="tb-pill">Order Direct</span>
-            <span class="tb-orb"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
-          </button>
-          <div class="pl-6 border-l border-white/20">
-            <div class="font-chakra text-2xl font-bold text-[#BF9457]">4.6★</div>
-            <div class="text-xs text-white/75">362+ Positive Reviews</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="lg:col-span-5 hidden lg:flex justify-end">
-        <div class="relative w-[360px] h-[360px] rounded-full overflow-hidden border-4 border-[#BF9457]/60 shadow-2xl">
-          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=85" alt="Chef Special" class="w-full h-full object-cover" />
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- OVERLAPPING 3-COLUMN WHITE VALUE STRIP -->
-  <section class="relative z-20 max-w-6xl mx-auto px-5 -mt-12">
-    <div class="bg-white rounded-[12px] shadow-xl grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#F4F1EA]">
-      <div class="p-7 flex items-start gap-4">
-        <span class="w-12 h-12 rounded-full bg-[#F4F1EA] text-[#BF9457] flex items-center justify-center shrink-0"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
-        <div><h3 class="font-chakra text-lg font-bold text-black">Instant Direct Service</h3><p class="text-xs text-[#666] mt-1">Order pickup or book tables directly with zero delivery app markups.</p></div>
-      </div>
-      <div class="p-7 flex items-start gap-4">
-        <span class="w-12 h-12 rounded-full bg-[#F4F1EA] text-[#BF9457] flex items-center justify-center shrink-0"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
-        <div><h3 class="font-chakra text-lg font-bold text-black">Locally Sourced Quality</h3><p class="text-xs text-[#666] mt-1">Seasonal produce and fresh scratch recipes prepared daily in our kitchen.</p></div>
-      </div>
-      <div class="p-7 flex items-start gap-4">
-        <span class="w-12 h-12 rounded-full bg-[#F4F1EA] text-[#BF9457] flex items-center justify-center shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
-        <div><h3 class="font-chakra text-lg font-bold text-black">Warm Hospitality</h3><p class="text-xs text-[#666] mt-1">Loved by 362+ guests across Chicago for memorable visits.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT OUR COOKING -->
-  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-10 py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
-    <div class="lg:col-span-5 relative">
-      <div class="border-l-4 border-[#BF9457] pl-4">
-        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=85" alt="Kitchen at The Bakehouse Chicago" class="w-full rounded-[10px] shadow-xl aspect-[4/3.6] object-cover" />
-      </div>
-      <div class="absolute -bottom-5 right-5 bg-black text-white px-5 py-4 rounded-[10px] border-2 border-[#BF9457] shadow-xl text-center">
-        <div class="font-chakra text-2xl font-bold text-[#BF9457]">4.6★</div>
-        <div class="text-[11px] uppercase tracking-wider">Top Rated</div>
-      </div>
-    </div>
-    <div class="lg:col-span-7">
-      <div class="font-chakra text-xs font-bold uppercase tracking-[0.2em] text-[#BF9457] mb-2">ABOUT OUR KITCHEN</div>
-      <h2 class="font-chakra text-3xl sm:text-5xl font-bold text-black uppercase leading-tight">
-        Flavor &amp; Service in <span class="text-[#BF9457]">Perfect Harmony</span>
-      </h2>
-      <p class="mt-5 text-base text-[#555555] leading-relaxed">
-        Every plate leaving The Bakehouse Chicago reflects honest ingredients, vibrant flavours, and genuine pride in welcoming Chicago neighbours and visitors alike.
-      </p>
-      <div class="mt-8">
-        <button onclick="openBookingModal('Table Reservation')" class="tb-split-btn">
-          <span class="tb-pill">Book Your Table</span>
-          <span class="tb-orb"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="tel:7738006296" class="hidden lg:inline-flex whitespace-nowrap text-xs font-mono px-3 py-2 rounded-lg border transition hover:opacity-80"
+           style="border-color:rgba(35, 23, 16, 0.14);color:#231710;">
+          (773) 800-6296
+        </a>
+        <button onclick="openBookingModal('Pre-Order Pickup Now')"
+                class="whitespace-nowrap shrink-0 px-3.5 sm:px-4 py-2 rounded-lg text-xs font-semibold tracking-wide transition hover:opacity-90"
+                style="background:#B84A27;color:#FFFFFF;">
+          Pre-Order Pickup Now
         </button>
       </div>
     </div>
-  </section>
+  </header>
 
-  <!-- 2-COLUMN SIGNATURE MENU DIVIDED BY VERTICAL GOLD HAIRLINE -->
-  <section id="menu" class="max-w-7xl mx-auto px-5 sm:px-10 pb-24 reveal">
-    <div class="text-center max-w-2xl mx-auto mb-14">
-      <div class="font-chakra text-xs font-bold uppercase tracking-[0.2em] text-[#BF9457] mb-2">OUR MENU</div>
-      <h2 class="font-chakra text-3xl sm:text-5xl font-bold text-black uppercase">Select Your Favorite Flavor</h2>
-    </div>
-    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 relative">
-      
-        <div onclick="openBookingModal('Order / Reserve: Char-Grilled Signature Ribeye')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
-          <div>
-            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Char-Grilled Signature Ribeye</h3>
-            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Prime dry-aged cut seared with rosemary butter &amp; blistered shallots.</p>
-          </div>
-          <div class="text-right shrink-0">
-            <div class="font-chakra text-2xl font-bold text-black">$36</div>
-            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
-          </div>
-        </div>
-        
-        <div onclick="openBookingModal('Order / Reserve: Truffle Wild Mushroom Flatbread')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
-          <div>
-            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Truffle Wild Mushroom Flatbread</h3>
-            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Wood-fired crust topped with thyme, aged parmesan &amp; garlic oil.</p>
-          </div>
-          <div class="text-right shrink-0">
-            <div class="font-chakra text-2xl font-bold text-black">$19</div>
-            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
-          </div>
-        </div>
-        
-        <div onclick="openBookingModal('Order / Reserve: Pan-Seared Herb Sea Bass')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
-          <div>
-            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Pan-Seared Herb Sea Bass</h3>
-            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Crisp skin fillet served over saffron puree &amp; charred greens.</p>
-          </div>
-          <div class="text-right shrink-0">
-            <div class="font-chakra text-2xl font-bold text-black">$32</div>
-            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
-          </div>
-        </div>
-        
-        <div onclick="openBookingModal('Order / Reserve: Slow-Braised House Short Rib')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
-          <div>
-            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Slow-Braised House Short Rib</h3>
-            <p class="mt-1 text-sm text-[#666666] leading-relaxed">12-hour red reduction glaze with creamy whipped potatoes.</p>
-          </div>
-          <div class="text-right shrink-0">
-            <div class="font-chakra text-2xl font-bold text-black">$34</div>
-            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
-          </div>
-        </div>
-        
-        <div onclick="openBookingModal('Order / Reserve: Artisan Burrata &amp; Heirloom Salad')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
-          <div>
-            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Artisan Burrata &amp; Heirloom Salad</h3>
-            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Creamy burrata, balsamic pearls, toasted pine nuts &amp; sourdough.</p>
-          </div>
-          <div class="text-right shrink-0">
-            <div class="font-chakra text-2xl font-bold text-black">$17</div>
-            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
-          </div>
-        </div>
-        
-        <div onclick="openBookingModal('Order / Reserve: Warm Dark Chocolate Fondant')" class="group cursor-pointer bg-white rounded-[10px] p-6 border border-black/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-500 flex items-center justify-between gap-4">
-          <div>
-            <div class="mb-1.5"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-            <h3 class="font-chakra text-xl font-bold text-[#BF9457] group-hover:text-black transition-colors">Warm Dark Chocolate Fondant</h3>
-            <p class="mt-1 text-sm text-[#666666] leading-relaxed">Molten center cake paired with vanilla bean gelato.</p>
-          </div>
-          <div class="text-right shrink-0">
-            <div class="font-chakra text-2xl font-bold text-black">$12</div>
-            <span class="text-[11px] uppercase tracking-wider text-[#BF9457] font-semibold">Order →</span>
-          </div>
-        </div>
-        
-    </div>
-  </section>
+  <!-- ===================================================================== -->
+  <!-- PROMPT 1: 400VH STICKY HTML5 CANVAS EXPLODED-VIEW SCROLLYTELLING STAGE -->
+  <!-- ===================================================================== -->
+  <section id="scrolly-stage" class="relative" style="height:400vh;background:#F6EFE6;">
+    <div id="top" class="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center" style="background:#F6EFE6;">
+      <canvas id="product-canvas" class="block w-full h-full" style="background:#F6EFE6;"></canvas>
 
-  <!-- GUEST REVIEW & DARK FOOTER -->
-  <section id="reviews" class="bg-black text-white py-20 reveal">
-    <div class="max-w-4xl mx-auto px-5 text-center">
-      <div class="mb-4"><span class="inline-flex items-center gap-0.5 text-[#BF9457]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-      <blockquote class="font-chakra text-2xl sm:text-3xl font-semibold leading-snug">“Best cafe in roscoe village! The vibe is always right with great music, lighting, and plenty of outlets. The food is delicious, the team is welcoming and the service is excellent. Did I mention the food is delicious? Riquisimo! 😋They are …”</blockquote>
-      <div class="mt-5 text-xs uppercase tracking-[0.2em] text-[#BF9457]">Verified Diner · The Bakehouse Chicago (Chicago)</div>
+      <!-- 0% SCROLL: UPPER-CENTER EDITORIAL HERO OVERLAY (CLEAR OF PRODUCT) -->
+      <div id="overlay-0" class="story-panel pointer-events-none absolute inset-x-0 top-[4.5rem] sm:top-20 px-4 sm:px-6 text-center max-w-2xl mx-auto">
+        <div class="rounded-3xl px-5 py-4 sm:px-7 sm:py-5 backdrop-blur-md"
+             style="background:rgba(255, 255, 255, 0.84);border:1px solid rgba(35, 23, 16, 0.14);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+          <div class="inline-flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-mono uppercase tracking-widest mb-2.5"
+               style="background:rgba(19,27,46,0.05);border:1px solid rgba(35, 23, 16, 0.14);color:#B84A27;">
+            <span>★ 4.6 (362+ Reviews)</span>
+            <span class="hidden sm:inline">&bull;</span>
+            <span>Small-Batch Craft &amp; Morning Pre-Orders</span>
+          </div>
+          <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-[1.06] mb-2.5"
+              style="color:#231710;">
+            Crafted Fresh. Ordered in Seconds.
+          </h1>
+          <p class="text-xs sm:text-sm max-w-xl mx-auto mb-3.5 leading-relaxed" style="color:#6B5B50;">
+            Scroll to disassemble The Bakehouse Chicago&rsquo;s Precision Espresso &amp; Morning Bake Architecture &mdash; and see how every layer works together.
+          </p>
+          <div class="inline-flex items-center gap-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest px-3.5 py-1.5 rounded-full"
+               style="background:rgba(19,27,46,0.05);border:1px solid rgba(35, 23, 16, 0.14);color:#231710;">
+            <span>Scroll to Explode</span>
+            <span style="color:#B84A27;">&darr;</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 30% SCROLL: LEFT-ALIGNED DISASSEMBLY STORY #1 -->
+      <div id="overlay-30" class="story-panel pointer-events-none opacity-0 absolute inset-x-4 bottom-28 sm:bottom-24 lg:inset-x-auto lg:left-6 lg:bottom-auto lg:top-1/2 lg:-translate-y-1/2 lg:max-w-xs p-5 sm:p-6 rounded-2xl backdrop-blur-md"
+           style="background:rgba(255, 255, 255, 0.84);border:1px solid rgba(35, 23, 16, 0.14);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+        <div class="font-mono text-[11px] uppercase tracking-widest mb-1.5" style="color:#B84A27;">01 / Precision Separation</div>
+        <h2 class="font-display text-xl sm:text-2xl font-bold tracking-tight mb-2" style="color:#231710;">
+          Precision in Every Layer
+        </h2>
+        <p class="text-xs sm:text-sm leading-relaxed" style="color:#6B5B50;">
+          Just like laminated pastry and 9-bar espresso extraction, a great neighborhood cafe deserves a digital storefront that feels warm, tactile, and effortless.
+        </p>
+      </div>
+
+      <!-- 60% SCROLL: RIGHT-ALIGNED FULL EXPLODED VIEW STORY #2 -->
+      <div id="overlay-60" class="story-panel pointer-events-none opacity-0 absolute inset-x-4 bottom-28 sm:bottom-24 lg:inset-x-auto lg:right-6 lg:bottom-auto lg:top-1/2 lg:-translate-y-1/2 lg:max-w-xs p-5 sm:p-6 rounded-2xl backdrop-blur-md"
+           style="background:rgba(255, 255, 255, 0.84);border:1px solid rgba(35, 23, 16, 0.14);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+        <div class="font-mono text-[11px] uppercase tracking-widest mb-1.5" style="color:#B84A27;">02 / Internal Architecture</div>
+        <h2 class="font-display text-xl sm:text-2xl font-bold tracking-tight mb-2" style="color:#231710;">
+          Morning Rush, Automated.
+        </h2>
+        <p class="text-xs sm:text-sm leading-relaxed" style="color:#6B5B50;">
+          Let commuters pre-order espresso flights and pastry boxes in two taps—zero app commissions, instant pickup slots, and automated loyalty stamps.
+        </p>
+      </div>
+
+      <!-- 90% SCROLL: CENTERED REASSEMBLED CTA -->
+      <div id="overlay-90" class="story-panel opacity-0 absolute inset-x-4 sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 bottom-28 sm:bottom-20 text-center max-w-xl w-auto sm:w-full">
+        <div class="p-5 sm:p-7 rounded-2xl backdrop-blur-md"
+             style="background:rgba(255, 255, 255, 0.84);border:1px solid rgba(35, 23, 16, 0.14);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+          <div class="font-mono text-[11px] uppercase tracking-widest mb-1.5" style="color:#B84A27;">03 / Seamless Experience</div>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight mb-4" style="color:#231710;">
+            Taste The Bakehouse Chicago Without the Wait.
+          </h2>
+          <div class="flex flex-wrap items-center justify-center gap-3">
+            <button onclick="openBookingModal('Pre-Order Pickup Now')"
+                    class="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl text-xs sm:text-sm font-semibold transition hover:opacity-90"
+                    style="background:#B84A27;color:#FFFFFF;">
+              Pre-Order Pickup Now
+            </button>
+            <a href="#services" class="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl text-xs sm:text-sm font-medium border transition hover:opacity-80"
+               style="border-color:rgba(35, 23, 16, 0.14);color:#231710;">
+              View Daily Bake List
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- REDUCED MOTION / MANUAL FRAME SCRUBBAR -->
+      <div class="absolute bottom-16 sm:bottom-4 left-1/2 -translate-x-1/2 sm:left-6 sm:translate-x-0 z-20 flex items-center gap-3 px-3.5 py-1.5 rounded-full backdrop-blur-md text-[11px] font-mono whitespace-nowrap"
+           style="background:rgba(255, 255, 255, 0.84);border:1px solid rgba(35, 23, 16, 0.14);color:#6B5B50;">
+        <span id="frame-readout" class="whitespace-nowrap">FRAME 01 / 72</span>
+        <input id="manual-scrub" type="range" min="0" max="71" value="0" aria-label="Scrub product disassembly frame"
+               class="w-24 sm:w-28 accent-current cursor-pointer" style="color:#B84A27;" />
+      </div>
     </div>
   </section>
 
-  <footer class="bg-[#0B0B0B] text-white/70 py-10 border-t border-white/10">
-    <div class="max-w-7xl mx-auto px-5 sm:px-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-      <div class="text-base font-chakra"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="#BF9457" stroke-width="1.5" fill="#000000"/><path d="M11 23h18M13 23a7 7 0 0 1 14 0M20 14v2M17 12h6" stroke="#BF9457" stroke-width="1.8" stroke-linecap="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">The Bakehouse Chicago</span></span></div>
-      <div class="text-xs">2009 W Roscoe St, Chicago, IL 60618 · (773) 800-6296</div>
-      <div class="text-xs">© 2026 The Bakehouse Chicago. All Rights Reserved.</div>
+  <!-- ===================================================================== -->
+  <!-- SECTION 2: COMPONENT BREAKDOWN & CRAFT ARCHITECTURE                   -->
+  <!-- ===================================================================== -->
+  <section id="architecture" class="py-24 px-5 sm:px-8 border-t" style="border-color:rgba(35, 23, 16, 0.14);">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-2xl mb-14">
+        <div class="font-mono text-xs uppercase tracking-widest mb-3" style="color:#B84A27;">
+          Warm Artisan Patisserie &amp; Roastery
+        </div>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-4" style="color:#231710;">
+          Inside The Bakehouse Chicago&rsquo;s Experience
+        </h2>
+        <p class="text-base leading-relaxed" style="color:#6B5B50;">
+          Every detail of how The Bakehouse Chicago serves Chicago&mdash;deconstructed into clear layers built for conversion and lasting trust.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#FFFFFF;border:1px solid rgba(35, 23, 16, 0.14);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#D97706;box-shadow:0 0 14px #D97706;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#B84A27;">EXT-01</div>
+            <div class="font-semibold text-base mb-1" style="color:#231710;">Microfoam &amp; Crema Crown</div>
+            <div class="text-xs leading-relaxed" style="color:#6B5B50;">9-bar velvet extraction calibrated to 93°C thermal stability</div>
+          </div>
+        </div>
+        
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#FFFFFF;border:1px solid rgba(35, 23, 16, 0.14);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#92400E;box-shadow:0 0 14px #92400E;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#B84A27;">EXT-02</div>
+            <div class="font-semibold text-base mb-1" style="color:#231710;">Single-Origin Roast Core</div>
+            <div class="text-xs leading-relaxed" style="color:#6B5B50;">Small-batch washed Ethiopian &amp; Colombian heirloom beans</div>
+          </div>
+        </div>
+        
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#FFFFFF;border:1px solid rgba(35, 23, 16, 0.14);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#B84A27;box-shadow:0 0 14px #B84A27;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#B84A27;">EXT-03</div>
+            <div class="font-semibold text-base mb-1" style="color:#231710;">Laminated Butter Layers</div>
+            <div class="text-xs leading-relaxed" style="color:#6B5B50;">72-hour cold-fermented sourdough &amp; cultured French butter</div>
+          </div>
+        </div>
+        
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#FFFFFF;border:1px solid rgba(35, 23, 16, 0.14);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#3F2A1D;box-shadow:0 0 14px #3F2A1D;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#B84A27;">EXT-04</div>
+            <div class="font-semibold text-base mb-1" style="color:#231710;">Express Mobile Pickup</div>
+            <div class="text-xs leading-relaxed" style="color:#6B5B50;">Skip-the-line morning pre-order &amp; digital pastry box checkout</div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 3: CONVERSION BENTO GRID & CAPABILITIES                       -->
+  <!-- ===================================================================== -->
+  <section id="services" class="py-24 px-5 sm:px-8 border-t" style="border-color:rgba(35, 23, 16, 0.14);background:#EDE3D5;">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <div class="font-mono text-xs uppercase tracking-widest mb-3" style="color:#B84A27;">
+            Built Around Your Customers
+          </div>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-tight" style="color:#231710;">
+            Designed to Turn Visits Into Revenue
+          </h2>
+        </div>
+        <button onclick="openBookingModal('Pre-Order Pickup Now')"
+                class="self-start md:self-auto px-6 py-3 rounded-xl text-sm font-semibold transition hover:opacity-90"
+                style="background:#B84A27;color:#FFFFFF;">
+          Pre-Order Pickup Now
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <article onclick="openBookingModal('Express Morning Pre-Order')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#FFFFFF;border:1px solid rgba(35, 23, 16, 0.14);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#EDE3D5;color:#B84A27;">01</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#B84A27;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Fraunces',serif;color:#231710;">Express Morning Pre-Order</h3>
+          <p class="text-sm leading-relaxed" style="color:#6B5B50;">Let busy commuters order coffee &amp; pastries before they leave home—zero line friction.</p>
+        </article>
+        
+        <article onclick="openBookingModal('Custom Cake &amp; Catering Requests')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#FFFFFF;border:1px solid rgba(35, 23, 16, 0.14);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#EDE3D5;color:#B84A27;">02</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#B84A27;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Fraunces',serif;color:#231710;">Custom Cake &amp; Catering Requests</h3>
+          <p class="text-sm leading-relaxed" style="color:#6B5B50;">Structured celebration &amp; office pastry box forms that capture high-ticket orders 24/7.</p>
+        </article>
+        
+        <article onclick="openBookingModal('Digital Roast &amp; Menu Showcase')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#FFFFFF;border:1px solid rgba(35, 23, 16, 0.14);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#EDE3D5;color:#B84A27;">03</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#B84A27;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Fraunces',serif;color:#231710;">Digital Roast &amp; Menu Showcase</h3>
+          <p class="text-sm leading-relaxed" style="color:#6B5B50;">Rich mobile menu highlighting allergens, seasonal drinks, and single-origin drops.</p>
+        </article>
+        
+        <article onclick="openBookingModal('Neighborhood Loyalty Engine')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#FFFFFF;border:1px solid rgba(35, 23, 16, 0.14);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#EDE3D5;color:#B84A27;">04</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#B84A27;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Fraunces',serif;color:#231710;">Neighborhood Loyalty Engine</h3>
+          <p class="text-sm leading-relaxed" style="color:#6B5B50;">Turn daily coffee runs into recurring subscribers with automated perk notifications.</p>
+        </article>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 4: VERIFIED GOOGLE REPUTATION & DIRECT CONTACT                -->
+  <!-- ===================================================================== -->
+  <section id="reviews" class="py-24 px-5 sm:px-8 border-t" style="border-color:rgba(35, 23, 16, 0.14);">
+    <div class="max-w-5xl mx-auto rounded-3xl p-8 sm:p-12"
+         style="background:#FFFFFF;border:1px solid rgba(35, 23, 16, 0.14);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7">
+          <div class="font-mono text-xs uppercase tracking-widest mb-3" style="color:#B84A27;">
+            Verified Local Reputation &middot; 4.6 ★ (362+ Google Reviews)
+          </div>
+          <blockquote class="font-display text-2xl sm:text-3xl italic leading-snug mb-6" style="color:#231710;">
+            &ldquo;Best cafe in roscoe village! The vibe is always right with great music, lighting, and plenty of outlets. The food is delicious, the team is welcoming and the service is excellent. Did I mention the food is delicious? Riquisimo! 😋They are …&rdquo;
+          </blockquote>
+          <div class="text-sm space-y-1.5" style="color:#6B5B50;">
+            <div><strong style="color:#231710;">Location:</strong> 2009 W Roscoe St, Chicago, IL 60618</div>
+            <div><strong style="color:#231710;">Direct Line:</strong> <a href="tel:7738006296" class="underline">(773) 800-6296</a></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 rounded-2xl p-6" style="background:#EDE3D5;border:1px solid rgba(35, 23, 16, 0.14);">
+          <div class="font-mono text-[11px] uppercase tracking-widest mb-2" style="color:#B84A27;">Instant Request</div>
+          <h3 class="font-display text-2xl font-bold mb-4" style="color:#231710;">Connect with The Bakehouse Chicago</h3>
+          <form onsubmit="submitPreviewForm(event)" class="space-y-3">
+            <input id="inline-name" name="full_name" type="text" required aria-label="Your Full Name" placeholder="Your Full Name"
+                   class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+                   style="background:#FFFFFF;border-color:rgba(35, 23, 16, 0.14);color:#231710;" />
+            <input id="inline-contact" name="contact" type="tel" required aria-label="Phone or Email" placeholder="Phone or Email"
+                   class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+                   style="background:#FFFFFF;border-color:rgba(35, 23, 16, 0.14);color:#231710;" />
+            <button type="submit" class="w-full py-3 rounded-lg text-sm font-semibold transition hover:opacity-90"
+                    style="background:#B84A27;color:#FFFFFF;">
+              Pre-Order Pickup Now
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 px-5 sm:px-8 border-t text-xs" style="border-color:rgba(35, 23, 16, 0.14);color:#6B5B50;">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>&copy; 2026 The Bakehouse Chicago &middot; Chicago &middot; Espresso bar</div>
+      <div class="font-mono">Custom Interactive Concept by Zai Ebad</div>
     </div>
   </footer>
-  
-  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+
+  <!-- INTERACTIVE BOOKING MODAL -->
   <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
-    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
-    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
-      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
-      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#BF9457;">The Bakehouse Chicago</div>
-      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Reserve a Table or Order Direct</h3>
-      <p class="text-xs text-slate-500 mb-6">Direct reservations &amp; pickup orders go straight to The Bakehouse Chicago.</p>
-      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
-        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#BF9457;color:#ffffff;">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-black/65 backdrop-blur-sm"></div>
+    <div class="relative rounded-2xl max-w-md w-full p-7 shadow-2xl"
+         style="background:#FFFFFF;border:1px solid rgba(35, 23, 16, 0.14);color:#231710;">
+      <button onclick="closeBookingModal()" aria-label="Close"
+              class="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm"
+              style="background:#EDE3D5;color:#231710;">&times;</button>
+      <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#B84A27;">The Bakehouse Chicago</div>
+      <h3 class="font-display text-2xl font-bold mb-1">Request Confirmation</h3>
+      <p class="text-xs mb-5" style="color:#6B5B50;">Interactive preview — live bookings go straight to The Bakehouse Chicago&rsquo;s inbox &amp; phone.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3">
+        <input id="modal-service-input" name="service" type="text" aria-label="Service" placeholder="Service"
+               class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+               style="background:#EDE3D5;border-color:rgba(35, 23, 16, 0.14);color:#231710;" />
+        <input id="modal-name-input" name="full_name" type="text" required aria-label="Full Name" placeholder="Full Name"
+               class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+               style="background:#EDE3D5;border-color:rgba(35, 23, 16, 0.14);color:#231710;" />
+        <input id="modal-phone-input" name="phone" type="tel" required aria-label="Phone Number" placeholder="Phone Number"
+               class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+               style="background:#EDE3D5;border-color:rgba(35, 23, 16, 0.14);color:#231710;" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-semibold transition hover:opacity-90"
+                style="background:#B84A27;color:#FFFFFF;">
           Confirm Request
         </button>
       </form>
     </div>
   </div>
 
-  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
-  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
-    <div class="leading-snug min-w-0">
-      <div class="font-semibold text-white truncate">Preview for The Bakehouse Chicago</div>
-      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
+  <!-- STUDIO PREVIEW BAR -->
+  <div id="studio-preview-badge" class="fixed bottom-3 inset-x-3 sm:inset-x-auto sm:bottom-4 sm:right-4 z-40 px-4 py-2.5 rounded-xl shadow-2xl border flex items-center justify-between sm:justify-start gap-3 text-xs backdrop-blur-md"
+       style="background:rgba(255, 255, 255, 0.84);border-color:rgba(35, 23, 16, 0.14);color:#231710;">
+    <div class="min-w-0 leading-snug">
+      <div class="font-semibold whitespace-nowrap">Interactive Demo &middot; Zai Ebad</div>
+      <div class="text-[11px] whitespace-nowrap" style="color:#6B5B50;">Ready to launch in 48h</div>
     </div>
-    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20The%20Bakehouse%20Chicago%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
-      Launch Site
-    </a>
-    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
+    <div class="flex items-center gap-2 shrink-0">
+      <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20interactive%20scrollytelling%20preview%20you%20created%20for%20The%20Bakehouse%20Chicago%20and%20would%20love%20to%20launch%20it." target="_blank" class="px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap transition hover:opacity-90"
+         style="background:#B84A27;color:#FFFFFF;">
+        Launch Site
+      </a>
+      <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="px-1 text-base leading-none opacity-70 hover:opacity-100">&times;</button>
+    </div>
   </div>
 
   <script>
+    (function () {
+      const TOTAL_FRAMES = 72;
+      const CONFIG = {
+        archetype: "coffee_bakery",
+        bg: "#F6EFE6",
+        surface: "#FFFFFF",
+        accent: "#B84A27",
+        rim: "#D97706",
+        text: "#231710",
+        muted: "#6B5B50",
+        isDark: false,
+        layers: [{"code": "EXT-01", "name": "Microfoam & Crema Crown", "spec": "9-bar velvet extraction calibrated to 93\u00b0C thermal stability", "color": "#D97706"}, {"code": "EXT-02", "name": "Single-Origin Roast Core", "spec": "Small-batch washed Ethiopian & Colombian heirloom beans", "color": "#92400E"}, {"code": "EXT-03", "name": "Laminated Butter Layers", "spec": "72-hour cold-fermented sourdough & cultured French butter", "color": "#B84A27"}, {"code": "EXT-04", "name": "Express Mobile Pickup", "spec": "Skip-the-line morning pre-order & digital pastry box checkout", "color": "#3F2A1D"}],
+        startImgUrl: "",
+        explodedImgUrl: ""
+      };
+
+      const stage = document.getElementById("scrolly-stage");
+      const canvas = document.getElementById("product-canvas");
+      const ctx = canvas.getContext("2d");
+      const loader = document.getElementById("scrolly-loader");
+      const loaderPct = document.getElementById("loader-pct");
+      const readout = document.getElementById("frame-readout");
+      const manualScrub = document.getElementById("manual-scrub");
+
+      const ov0 = document.getElementById("overlay-0");
+      const ov30 = document.getElementById("overlay-30");
+      const ov60 = document.getElementById("overlay-60");
+      const ov90 = document.getElementById("overlay-90");
+
+      const frames = new Array(TOTAL_FRAMES);
+      let loadedImages = { start: null, exploded: null };
+      let isReady = false;
+      let targetProgress = 0;
+      let currentProgress = 0;
+      let cssW = window.innerWidth;
+      let cssH = window.innerHeight;
+      let manualMode = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      function loadImage(url) {
+        return new Promise((resolve) => {
+          if (!url) return resolve(null);
+          const img = new Image();
+          img.onload = () => {
+            if (img.decode) {
+              img.decode().then(() => resolve(img)).catch(() => resolve(img));
+            } else {
+              resolve(img);
+            }
+          };
+          img.onerror = () => resolve(null);
+          img.src = url;
+        });
+      }
+
+      function drawContainImage(c, img, w, h, scaleExtra, yOffset) {
+        if (!img || !img.naturalWidth) return;
+        const padX = w * 0.06;
+        const padY = h * 0.06;
+        const availW = Math.max(120, w - padX * 2);
+        const availH = Math.max(160, h - padY * 2);
+        const ratio = Math.min(availW / img.naturalWidth, availH / img.naturalHeight) * scaleExtra;
+        const dw = img.naturalWidth * ratio;
+        const dh = img.naturalHeight * ratio;
+        const cx = w / 2;
+        const cy = h / 2 + yOffset;
+        const dx = cx - dw / 2;
+        const dy = cy - dh / 2;
+
+        // Elliptical unit-circle mask scaled strictly inside dw/2 and dh/2
+        // guarantees alpha reaches exact 0.0 BEFORE touching any image edge.
+        const tmp = document.createElement("canvas");
+        tmp.width = w;
+        tmp.height = h;
+        const tc = tmp.getContext("2d");
+        tc.drawImage(img, dx, dy, dw, dh);
+        tc.globalCompositeOperation = "destination-in";
+        tc.save();
+        tc.translate(cx, cy);
+        tc.scale(Math.max(dw * 0.47, 60), Math.max(dh * 0.44, 60));
+        const mask = tc.createRadialGradient(0, 0, 0.56, 0, 0, 1.0);
+        mask.addColorStop(0, "rgba(0,0,0,1)");
+        mask.addColorStop(0.74, "rgba(0,0,0,0.88)");
+        mask.addColorStop(1, "rgba(0,0,0,0)");
+        tc.fillStyle = mask;
+        tc.fillRect(-1.5, -1.5, 3, 3);
+        tc.restore();
+
+        c.drawImage(tmp, 0, 0);
+      }
+
+      function drawAutoExplodedAssembly(c, cx, cy, baseR, explode, frameRatio) {
+        const spread = explode * Math.min(baseR * 0.92, 130);
+        // 1. Cross-drilled Carbon-Ceramic Rotor Disc (left-center)
+        const rotorX = cx - spread * 0.25;
+        c.save();
+        c.translate(rotorX, cy);
+        c.scale(0.82, 1.0);
+        const discGrad = c.createRadialGradient(0, 0, baseR * 0.35, 0, 0, baseR);
+        discGrad.addColorStop(0, "#1E222A");
+        discGrad.addColorStop(0.75, "#333944");
+        discGrad.addColorStop(1, "#12151A");
+        c.beginPath();
+        c.arc(0, 0, baseR, 0, Math.PI * 2);
+        c.fillStyle = discGrad;
+        c.fill();
+        c.lineWidth = 2;
+        c.strokeStyle = "#64748B";
+        c.stroke();
+
+        // Cross-drilled vents
+        c.fillStyle = "#050505";
+        for (let a = 0; a < 16; a++) {
+          const ang = (a / 16) * Math.PI * 2 + frameRatio * 0.4;
+          for (let rStep = 0.54; rStep <= 0.86; rStep += 0.16) {
+            c.beginPath();
+            c.arc(Math.cos(ang) * baseR * rStep, Math.sin(ang) * baseR * rStep, 2.5, 0, Math.PI * 2);
+            c.fill();
+          }
+        }
+        c.restore();
+
+        // 2. Forged CNC Billet Hat (separated forward-left)
+        const hatX = cx - spread * 0.95;
+        c.save();
+        c.translate(hatX, cy);
+        c.scale(0.78, 1.0);
+        const hatGrad = c.createLinearGradient(-baseR * 0.4, -baseR * 0.4, baseR * 0.4, baseR * 0.4);
+        hatGrad.addColorStop(0, "#94A3B8");
+        hatGrad.addColorStop(1, "#334155");
+        c.beginPath();
+        c.arc(0, 0, baseR * 0.42, 0, Math.PI * 2);
+        c.fillStyle = hatGrad;
+        c.fill();
+        c.lineWidth = 1.6;
+        c.strokeStyle = "#E2E8F0";
+        c.stroke();
+        c.beginPath();
+        c.arc(0, 0, baseR * 0.16, 0, Math.PI * 2);
+        c.fillStyle = CONFIG.bg;
+        c.fill();
+        c.restore();
+
+        // 3. Anodized Crimson 6-Piston Monoblock Caliper Arc (separated right)
+        const calX = cx + spread * 0.85;
+        c.save();
+        c.translate(calX, cy);
+        c.beginPath();
+        c.arc(0, 0, baseR * 0.92, -0.72, 0.72);
+        c.arc(0, 0, baseR * 0.58, 0.72, -0.72, true);
+        c.closePath();
+        const calGrad = c.createLinearGradient(baseR * 0.4, -baseR * 0.7, baseR * 0.95, baseR * 0.7);
+        calGrad.addColorStop(0, "#EF4444");
+        calGrad.addColorStop(0.5, "#B91C1C");
+        calGrad.addColorStop(1, "#7F1D1D");
+        c.fillStyle = calGrad;
+        c.fill();
+        c.lineWidth = 1.6;
+        c.strokeStyle = "#FCA5A5";
+        c.stroke();
+        c.restore();
+      }
+
+      function drawCoffeeExplodedAssembly(c, cx, cy, baseW, explode) {
+        const spread = explode * Math.min(baseW * 0.28, 72);
+        const layers = [
+          { y: -1.45, w: 0.76, h: 0.22, fillTop: "#F59E0B", fillBot: "#B45309", rim: "#FDE68A" }, // Crema crown
+          { y: -0.5, w: 0.68, h: 0.18, fillTop: "#78350F", fillBot: "#451A03", rim: "#D97706" },  // Ristretto core
+          { y: 0.48, w: 0.84, h: 0.24, fillTop: "#D6D3D1", fillBot: "#78716C", rim: "#A8A29E" },  // Steel filter basket
+          { y: 1.45, w: 0.94, h: 0.28, fillTop: "#B84A27", fillBot: "#5C2412", rim: "#D97706" },  // Walnut & brass base
+        ];
+        layers.forEach((ly) => {
+          const py = cy + ly.y * (20 + spread);
+          const rw = baseW * ly.w;
+          const rh = rw * ly.h;
+          c.save();
+          c.shadowColor = "rgba(35, 23, 16, 0.18)";
+          c.shadowBlur = 22;
+          c.shadowOffsetY = 10;
+          const grad = c.createLinearGradient(cx - rw / 2, py, cx + rw / 2, py);
+          grad.addColorStop(0, ly.fillTop);
+          grad.addColorStop(1, ly.fillBot);
+          c.beginPath();
+          c.ellipse(cx, py, rw / 2, rh / 2, 0, 0, Math.PI * 2);
+          c.fillStyle = grad;
+          c.fill();
+          c.shadowColor = "transparent";
+          c.lineWidth = 1.6;
+          c.strokeStyle = ly.rim;
+          c.stroke();
+          c.restore();
+        });
+      }
+
+      function drawProceduralAssembly(c, w, h, explodeAmount, frameRatio, yOffset) {
+        const cx = w / 2;
+        const cy = h / 2 + yOffset;
+        const baseW = Math.min(w * 0.42, 340);
+
+        const glow = c.createRadialGradient(cx, cy, 12, cx, cy, baseW * 1.15);
+        glow.addColorStop(0, CONFIG.accent + "28");
+        glow.addColorStop(0.6, CONFIG.accent + "0C");
+        glow.addColorStop(1, "rgba(0,0,0,0)");
+        c.fillStyle = glow;
+        c.fillRect(0, 0, w, h);
+
+        if (CONFIG.archetype === "auto") {
+          drawAutoExplodedAssembly(c, cx, cy, Math.min(w, h) * 0.20, explodeAmount, frameRatio);
+          return;
+        }
+        if (CONFIG.archetype === "coffee_bakery") {
+          drawCoffeeExplodedAssembly(c, cx, cy, baseW, explodeAmount);
+          return;
+        }
+
+        // Shaded 3D extruded architectural / precision discs for remaining archetypes
+        const layers = CONFIG.layers;
+        const count = layers.length;
+        const baseH = baseW * 0.30;
+        for (let i = count - 1; i >= 0; i--) {
+          const lyr = layers[i];
+          const normIdx = i - (count - 1) / 2;
+          const maxSpread = Math.min(h * 0.10, 68);
+          const py = cy + normIdx * (14 + explodeAmount * maxSpread);
+          const layerScale = 1 - i * 0.04;
+          const rw = baseW * layerScale;
+          const rh = baseH * layerScale;
+
+          c.save();
+          c.shadowColor = CONFIG.isDark ? "rgba(0,0,0,0.65)" : "rgba(15,23,42,0.14)";
+          c.shadowBlur = 24;
+          c.shadowOffsetY = 12;
+          const grad = c.createLinearGradient(cx - rw / 2, py - rh / 2, cx + rw / 2, py + rh / 2);
+          grad.addColorStop(0, CONFIG.isDark ? "#23262F" : "#FFFFFF");
+          grad.addColorStop(1, CONFIG.isDark ? "#101218" : "#DFDBD0");
+          c.beginPath();
+          c.ellipse(cx, py, rw / 2, rh / 2, 0, 0, Math.PI * 2);
+          c.fillStyle = grad;
+          c.fill();
+          c.shadowColor = "transparent";
+          c.lineWidth = 1.6;
+          c.strokeStyle = lyr.color;
+          c.stroke();
+          c.restore();
+        }
+      }
+
+      function drawOppositeCallouts(c, w, h, t, explode) {
+        // Draw precision callouts ONLY on wide desktop (>=1200px) and strictly on the
+        // opposite side of the active story card so zero overlap occurs.
+        if (w < 1200 || explode < 0.32) return;
+        const showRight = t < 0.45; // #overlay-30 is on the left
+        const side = showRight ? 1 : -1;
+        const alpha = Math.min(1, (explode - 0.32) / 0.25);
+
+        CONFIG.layers.forEach((lyr, origIdx) => {
+          const matchesSide = showRight ? (origIdx % 2 === 0) : (origIdx % 2 === 1);
+          if (!matchesSide) return;
+          const yPos = h * (0.24 + origIdx * 0.17);
+          const xStart = w / 2 + side * Math.min(155, w * 0.11);
+          const xEnd = w / 2 + side * Math.min(265, w * 0.19);
+          c.save();
+          c.globalAlpha = alpha * 0.9;
+          c.strokeStyle = lyr.color;
+          c.lineWidth = 1.4;
+          c.beginPath();
+          c.moveTo(xStart, yPos);
+          c.lineTo(xEnd, yPos);
+          c.stroke();
+
+          c.fillStyle = lyr.color;
+          c.beginPath();
+          c.arc(xStart, yPos, 3, 0, Math.PI * 2);
+          c.fill();
+
+          c.fillStyle = CONFIG.text;
+          c.font = "600 12px 'JetBrains Mono', monospace";
+          c.textAlign = side > 0 ? "left" : "right";
+          c.fillText(lyr.code + " · " + lyr.name, xEnd + side * 10, yPos + 4);
+          c.restore();
+        });
+      }
+
+      function preRenderFrame(index, frameW, frameH) {
+        const off = document.createElement("canvas");
+        off.width = frameW;
+        off.height = frameH;
+        const oc = off.getContext("2d");
+
+        oc.fillStyle = CONFIG.bg;
+        oc.fillRect(0, 0, frameW, frameH);
+
+        const t = index / (TOTAL_FRAMES - 1);
+        let explode = 0;
+        if (t <= 0.60) {
+          explode = Math.sin((t / 0.60) * (Math.PI / 2));
+        } else {
+          explode = Math.cos(((t - 0.60) / 0.40) * (Math.PI / 2));
+        }
+        explode = Math.max(0, Math.min(1, explode));
+
+        // At 0% scroll, nudge product downward so upper-center #overlay-0 sits in clean air
+        const heroDrop = Math.max(0, 1 - t / 0.22) * Math.min(frameH * 0.22, 175);
+
+        if (loadedImages.start && loadedImages.exploded) {
+          // Crisp transition window (0.24..0.42) eliminates muddy mid-scroll ghosting
+          const blend = Math.max(0, Math.min(1, (explode - 0.24) / 0.18));
+          if (blend < 0.99) {
+            oc.save();
+            oc.globalAlpha = 1 - blend;
+            drawContainImage(oc, loadedImages.start, frameW, frameH, 0.80 + explode * 0.08, heroDrop);
+            oc.restore();
+          }
+          if (blend > 0.01) {
+            oc.save();
+            oc.globalAlpha = blend;
+            drawContainImage(oc, loadedImages.exploded, frameW, frameH, 0.88 + explode * 0.07, 0);
+            oc.restore();
+          }
+          drawOppositeCallouts(oc, frameW, frameH, t, explode);
+        } else if (loadedImages.start) {
+          const blend = Math.max(0, Math.min(1, (explode - 0.24) / 0.20));
+          if (blend < 0.99) {
+            oc.save();
+            oc.globalAlpha = 1 - blend;
+            drawContainImage(oc, loadedImages.start, frameW, frameH, 0.80 + explode * 0.08, heroDrop);
+            oc.restore();
+          }
+          if (blend > 0.01) {
+            oc.save();
+            oc.globalAlpha = blend;
+            drawProceduralAssembly(oc, frameW, frameH, explode, t, 0);
+            oc.restore();
+          }
+          drawOppositeCallouts(oc, frameW, frameH, t, explode);
+        } else {
+          drawProceduralAssembly(oc, frameW, frameH, explode, t, heroDrop);
+          drawOppositeCallouts(oc, frameW, frameH, t, explode);
+        }
+
+        return off;
+      }
+
+      function paintFrameIndex(idx) {
+        const frame = frames[idx];
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.fillStyle = CONFIG.bg;
+        ctx.fillRect(0, 0, cssW, cssH);
+        if (frame) {
+          ctx.drawImage(frame, 0, 0, cssW, cssH);
+        }
+      }
+
+      function resizeAndRebuildFrames() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        cssW = Math.max(320, canvas.clientWidth || window.innerWidth);
+        cssH = Math.max(480, canvas.clientHeight || window.innerHeight);
+        canvas.width = Math.round(cssW * dpr);
+        canvas.height = Math.round(cssH * dpr);
+
+        for (let i = 0; i < TOTAL_FRAMES; i++) {
+          frames[i] = preRenderFrame(i, cssW, cssH);
+        }
+        const idx = Math.max(0, Math.min(TOTAL_FRAMES - 1, Math.round(currentProgress * (TOTAL_FRAMES - 1))));
+        paintFrameIndex(idx);
+      }
+
+      function updateStoryOverlays(p) {
+        const fadeBand = (val, start, peakStart, peakEnd, end) => {
+          if (val < start || val > end) return 0;
+          if (val >= peakStart && val <= peakEnd) return 1;
+          if (val < peakStart) return (val - start) / (peakStart - start);
+          return (end - val) / (end - peakEnd);
+        };
+
+        // Strictly separated bands so #overlay-30 & #overlay-60 never overlap
+        const a0 = fadeBand(p, -0.05, 0.0, 0.13, 0.21);
+        const a30 = fadeBand(p, 0.22, 0.27, 0.37, 0.43);
+        const a60 = fadeBand(p, 0.48, 0.54, 0.67, 0.74);
+        const a90 = fadeBand(p, 0.78, 0.85, 1.0, 1.05);
+
+        ov0.style.opacity = a0.toFixed(3);
+        ov0.style.transform = `translateY(${(1 - a0) * 14}px)`;
+
+        ov30.style.opacity = a30.toFixed(3);
+        ov60.style.opacity = a60.toFixed(3);
+
+        ov90.style.opacity = a90.toFixed(3);
+        ov90.style.pointerEvents = a90 > 0.35 ? "auto" : "none";
+      }
+
+      function renderLoop() {
+        if (!isReady) return;
+        currentProgress += (targetProgress - currentProgress) * 0.18;
+        const idx = Math.max(0, Math.min(TOTAL_FRAMES - 1, Math.round(currentProgress * (TOTAL_FRAMES - 1))));
+        paintFrameIndex(idx);
+        readout.textContent = "FRAME " + String(idx + 1).padStart(2, "0") + " / " + TOTAL_FRAMES;
+        manualScrub.value = idx;
+        updateStoryOverlays(currentProgress);
+        requestAnimationFrame(renderLoop);
+      }
+
+      function onScrollUpdate() {
+        if (manualMode) return;
+        const rect = stage.getBoundingClientRect();
+        const scrollable = stage.offsetHeight - window.innerHeight;
+        if (scrollable <= 0) return;
+        const scrolled = -rect.top;
+        targetProgress = Math.max(0, Math.min(1, scrolled / scrollable));
+      }
+
+      manualScrub.addEventListener("input", (e) => {
+        manualMode = true;
+        targetProgress = Number(e.target.value) / (TOTAL_FRAMES - 1);
+      });
+
+      window.addEventListener("scroll", () => {
+        manualMode = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        onScrollUpdate();
+      }, { passive: true });
+
+      let resizeTimer = null;
+      window.addEventListener("resize", () => {
+        if (!isReady) return;
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(resizeAndRebuildFrames, 100);
+      });
+
+      async function boot() {
+        loaderPct.textContent = "25%";
+        const [sImg, eImg] = await Promise.all([
+          loadImage(CONFIG.startImgUrl),
+          loadImage(CONFIG.explodedImgUrl),
+        ]);
+        loadedImages.start = sImg;
+        loadedImages.exploded = eImg;
+        loaderPct.textContent = "75%";
+
+        onScrollUpdate();
+        currentProgress = targetProgress;
+        resizeAndRebuildFrames();
+        updateStoryOverlays(currentProgress);
+        loaderPct.textContent = "100%";
+        isReady = true;
+
+        loader.style.opacity = "0";
+        setTimeout(() => loader.remove(), 420);
+        requestAnimationFrame(renderLoop);
+      }
+
+      boot();
+    })();
+
     function openBookingModal(serviceName) {
-      const m = document.getElementById('booking-modal');
-      const inp = document.getElementById('modal-service-input');
+      const m = document.getElementById("booking-modal");
+      const inp = document.getElementById("modal-service-input");
       if (inp && serviceName) inp.value = serviceName;
-      m.classList.remove('hidden');
-      m.classList.add('flex');
-      document.body.style.overflow = 'hidden';
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+      document.body.style.overflow = "hidden";
     }
     function closeBookingModal() {
-      const m = document.getElementById('booking-modal');
-      m.classList.add('hidden');
-      m.classList.remove('flex');
-      document.body.style.overflow = '';
+      const m = document.getElementById("booking-modal");
+      if (!m || m.classList.contains("hidden")) return;
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+      document.body.style.overflow = "";
     }
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeBookingModal();
+    });
     function submitPreviewForm(e) {
       e.preventDefault();
       closeBookingModal();
-      const t = document.createElement('div');
-      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
-      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on The Bakehouse Chicago\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      const t = document.createElement("div");
+      t.className = "fixed top-20 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15";
+      t.innerHTML = "<div class='font-bold mb-1'>Interactive Preview Confirmed</div><div class='text-slate-300'>When live on The Bakehouse Chicago&rsquo;s domain, every inquiry lands directly in your inbox &amp; phone.</div>";
       document.body.appendChild(t);
-      setTimeout(() => t.remove(), 5500);
+      setTimeout(() => t.remove(), 5000);
     }
-    // Smooth Scroll-Reveal Observer
-    const revObs = new IntersectionObserver((entries) => {
-      entries.forEach((en) => {
-        if (en.isIntersecting) {
-          en.target.classList.add('is-visible');
-          revObs.unobserve(en.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
   </script>
-
 </body>
 </html>

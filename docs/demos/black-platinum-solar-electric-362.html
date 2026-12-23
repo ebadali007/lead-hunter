@@ -3,256 +3,229 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Black Platinum Solar &amp; Electric — Licensed Roofing Specialists in Phoenix</title>
+  <title>Black Platinum Solar &amp; Electric — Architectural Storm-Shield Engineering | Phoenix</title>
+  <meta name="description" content="Interactive product showcase and digital booking experience crafted for Black Platinum Solar &amp; Electric in Phoenix." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23090807'/%3E%3Ccircle cx='18' cy='18' r='8' fill='none' stroke='%23ffffff' stroke-width='2'/%3E%3Ccircle cx='18' cy='18' r='3' fill='%23d4a359'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body { font-family: 'Sora', sans-serif; color: #616a7e; background: #ffffff; }
-    .font-oswald { font-family: 'Oswald', sans-serif; }
-    .nav-link { color: #1e2e4f; transition: all 0.5s ease-in-out; }
-    .nav-link:hover { color: #f19e1f; }
-    .roof-btn-amber {
-      background: #f19e1f; color: #1e2e4f; border-radius: 32px; height: 56px;
-      transition: all 0.5s ease-in-out;
+    :root {
+      --bg: #0A101B;
+      --surface: #121A2B;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --accent: #F59E0B;
     }
-    .roof-btn-amber:hover { background: #1e2e4f; color: #ffffff; }
-    .roof-btn-amber:hover .btn-circle { background: #f19e1f; color: #1e2e4f; transform: rotate(45deg); }
-    .roof-btn-white {
-      background: #ffffff; color: #1e2e4f; border-radius: 32px; height: 56px;
-      transition: all 0.5s ease-in-out;
+    html, body {
+      background-color: #0A101B;
+      color: #F8FAFC;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: clip;
     }
-    .roof-btn-white:hover { background: #f19e1f; color: #ffffff; }
-    .btn-circle { transition: all 0.5s ease-in-out; }
-    .roof-card { transition: flex-grow 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s ease; flex: 1 1 0%; }
-    @media (min-width: 1024px) {
-      .roof-accordion:hover .roof-card { flex-grow: 0.85; }
-      .roof-accordion .roof-card:hover { flex-grow: 1.85; }
+    .font-display { font-family: 'Space Grotesk', serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .story-panel {
+      transition: opacity 0.22s ease-out, transform 0.28s ease-out;
+      will-change: opacity, transform;
     }
-    .roof-pop-btn { transform: translate(-50%, -50%) scale(0); opacity: 0; transition: transform 0.5s ease, opacity 0.5s ease; }
-    .roof-card:hover .roof-pop-btn { transform: translate(-50%, -50%) scale(1); opacity: 1; }
-    .navy-pattern {
-      background-color: #1e2e4f;
-      background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px);
-      background-size: 24px 24px;
+    @keyframes spinSlow {
+      to { transform: rotate(360deg); }
     }
-    .reveal { opacity: 0; transform: translateY(28px); transition: all 0.7s ease; }
-    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    .loader-ring {
+      animation: spinSlow 0.9s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .story-panel { transition: none !important; }
+    }
   </style>
 </head>
-<body class="antialiased">
+<body class="antialiased selection:opacity-90">
 
-  <!-- FRAMED HEADER SHELL -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md">
-    <div class="max-w-[1440px] mx-auto px-4 sm:px-10 py-4 flex items-center justify-between gap-4">
-      <a href="#" class="text-lg"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#1e2e4f"/><path d="M8 22L20 11l12 11" stroke="#f19e1f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 21v9h14v-9" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#1e2e4f;">Black Platinum Solar &amp; Electric</span></span></a>
+  <!-- LOADING GATE OVERLAY -->
+  <div id="scrolly-loader" class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-4 transition-opacity duration-500"
+       style="background:#0A101B;">
+    <div class="w-12 h-12 rounded-full border-2 border-t-transparent loader-ring"
+         style="border-color:rgba(245, 158, 11, 0.22);border-top-color:#F59E0B;"></div>
+    <div class="font-mono text-xs tracking-widest uppercase" style="color:#94A3B8;">
+      Preparing Black Platinum Solar &amp; Electric Studio &middot; <span id="loader-pct">0%</span>
+    </div>
+  </div>
 
-      <!-- Centered Sky-Blue Pill Navigation -->
-      <nav class="hidden lg:flex items-center gap-1 bg-[#f4f8ff] p-1.5 rounded-full border border-[#e6ebf6]">
-        <a href="#" class="px-5 py-2 rounded-full bg-[#1e2e4f] text-white text-sm font-medium">Home</a>
-        <a href="#about" class="nav-link px-5 py-2 text-sm font-medium">About</a>
-        <a href="#services" class="nav-link px-5 py-2 text-sm font-medium">Services</a>
-        <a href="#reviews" class="nav-link px-5 py-2 text-sm font-medium">Reviews</a>
-        <a href="#faq" class="nav-link px-5 py-2 text-sm font-medium">FAQs</a>
+  <!-- MINIMAL STICKY HEADER -->
+  <header class="fixed top-0 inset-x-0 z-40 backdrop-blur-md border-b"
+          style="background:rgba(9, 8, 7, 0.72);border-color:rgba(245, 158, 11, 0.22);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="inline-flex items-center gap-2.5 min-w-0 flex-1">
+        <svg class="w-8 h-8 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x="1" y="1" width="34" height="34" rx="9" stroke="#F59E0B" stroke-width="1.5"/><circle cx="18" cy="18" r="7.5" stroke="#F8FAFC" stroke-width="1.5"/><circle cx="18" cy="18" r="2.5" fill="#F59E0B"/></svg>
+        <div class="min-w-0">
+          <div class="font-display font-bold text-sm sm:text-lg truncate leading-tight" style="color:#F8FAFC;">Black Platinum Solar &amp; Electric</div>
+          <div class="font-mono text-[10px] uppercase tracking-widest truncate" style="color:#94A3B8;">Phoenix &middot; Solar energy company</div>
+        </div>
+      </a>
+
+      <nav class="hidden xl:flex items-center gap-7 text-xs font-medium tracking-wide uppercase shrink-0" style="color:#94A3B8;">
+        <a href="#scrolly-stage" class="hover:opacity-100 opacity-85 transition">Showcase</a>
+        <a href="#architecture" class="hover:opacity-100 opacity-85 transition">Craft</a>
+        <a href="#services" class="hover:opacity-100 opacity-85 transition">Services</a>
+        <a href="#reviews" class="hover:opacity-100 opacity-85 transition">Reviews</a>
       </nav>
 
-      <button onclick="openBookingModal('Free Roof Inspection')" class="roof-btn-amber inline-flex items-center gap-3 pl-6 pr-2 font-semibold text-sm shadow-sm">
-        <span>Get Free Quote</span>
-        <span class="btn-circle w-10 h-10 rounded-full bg-[#1e2e4f] text-white flex items-center justify-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
-      </button>
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="tel:6232945447" class="hidden lg:inline-flex whitespace-nowrap text-xs font-mono px-3 py-2 rounded-lg border transition hover:opacity-80"
+           style="border-color:rgba(245, 158, 11, 0.22);color:#F8FAFC;">
+          (623) 294-5447
+        </a>
+        <button onclick="openBookingModal('Request Free Roof Inspection')"
+                class="whitespace-nowrap shrink-0 px-3.5 sm:px-4 py-2 rounded-lg text-xs font-semibold tracking-wide transition hover:opacity-90"
+                style="background:#F59E0B;color:#0A101B;">
+          Request Free Roof Inspection
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- ROUNDED FULL-BLEED PHOTO HERO -->
-  <section class="max-w-[1440px] mx-auto px-4 sm:px-10 pb-12">
-    <div class="relative rounded-[32px] overflow-hidden min-h-[620px] lg:min-h-[680px] flex items-end">
-      <img src="../assets/themes/roofing_hero.jpg" alt="Black Platinum Solar &amp; Electric" class="absolute inset-0 w-full h-full object-cover" />
-      <div class="absolute inset-0 bg-gradient-to-tr from-[#1e2e4f]/95 via-[#1e2e4f]/55 to-transparent"></div>
+  <!-- ===================================================================== -->
+  <!-- PROMPT 1: 400VH STICKY HTML5 CANVAS EXPLODED-VIEW SCROLLYTELLING STAGE -->
+  <!-- ===================================================================== -->
+  <section id="scrolly-stage" class="relative" style="height:400vh;background:#0A101B;">
+    <div id="top" class="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center" style="background:#0A101B;">
+      <canvas id="product-canvas" class="block w-full h-full" style="background:#0A101B;"></canvas>
 
-      <!-- 3 Floating Crisp White Trust Cards -->
-      <div class="hidden md:flex flex-col gap-3 absolute top-8 right-8 z-10">
-        <div class="bg-white/95 backdrop-blur-md px-4 py-3 rounded-2xl shadow-xl flex items-center gap-3 text-[#1e2e4f]">
-          <span class="w-9 h-9 rounded-xl bg-[#fff4e3] text-[#f19e1f] flex items-center justify-center"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <div><div class="text-xs font-bold">Fully Insured</div><div class="text-[11px] text-[#616a7e]">Licensed Local Crew</div></div>
-        </div>
-        <div class="bg-white/95 backdrop-blur-md px-4 py-3 rounded-2xl shadow-xl flex items-center gap-3 text-[#1e2e4f]">
-          <span class="w-9 h-9 rounded-xl bg-[#f4f8ff] text-[#1e2e4f] flex items-center justify-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
-          <div><div class="text-xs font-bold">Same-Week Service</div><div class="text-[11px] text-[#616a7e]">Fast Storm Response</div></div>
-        </div>
-        <div class="bg-white/95 backdrop-blur-md px-4 py-3 rounded-2xl shadow-xl flex items-center gap-3 text-[#1e2e4f]">
-          <span class="w-9 h-9 rounded-xl bg-[#ecfdf5] text-[#3bad20] flex items-center justify-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-          <div><div class="text-xs font-bold">Clean Jobsite Promise</div><div class="text-[11px] text-[#616a7e]">Magnet Nail Sweep</div></div>
-        </div>
-      </div>
-
-      <!-- Left Copy Stack -->
-      <div class="relative z-10 p-7 sm:p-14 max-w-3xl text-white">
-        <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 mb-6">
-          <span class="font-bold text-sm text-white">5.0/5</span>
-          <span class="inline-flex items-center gap-0.5 text-[#f19e1f]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
-          <span class="text-xs text-[#cfd8e8]">119+ Verified Reviews in Phoenix</span>
-        </div>
-
-        <h1 class="text-4xl sm:text-6xl lg:text-[74px] font-extrabold leading-[1.03] tracking-tight text-white">
-          Built to Weather Every Storm.
-        </h1>
-
-        <p class="mt-5 text-base sm:text-lg text-[#cfd8e8] max-w-xl leading-relaxed">
-          Black Platinum Solar &amp; Electric delivers precision roof replacements, leak repairs, and honest inspections for Phoenix homeowners and businesses.
-        </p>
-
-        <div class="mt-8 flex flex-wrap items-center gap-4">
-          <button onclick="openBookingModal('Roof Estimate')" class="roof-btn-amber inline-flex items-center gap-3 pl-7 pr-2 font-semibold text-sm shadow-lg">
-            <span>Get a Free Quote</span>
-            <span class="btn-circle w-10 h-10 rounded-full bg-[#1e2e4f] text-white flex items-center justify-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
-          </button>
-          <a href="tel:6232945447" class="roof-btn-white inline-flex items-center gap-3 pl-7 pr-6 font-semibold text-sm shadow-lg">
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span>(623) 294-5447</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SPLIT ABOUT + 4 KPI COUNTERS -->
-  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-10 py-20 reveal">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      <div class="lg:col-span-5 relative">
-        <img src="../assets/themes/roofing_about.jpg" alt="Lead Roofer at Black Platinum Solar &amp; Electric" class="w-full rounded-[30px] object-cover aspect-[4/4.3] shadow-xl" />
-        <div class="absolute -bottom-5 left-5 right-5 bg-[#1e2e4f] text-white p-5 rounded-2xl border-l-4 border-[#f19e1f] shadow-xl">
-          <div class="text-xs uppercase tracking-wider text-[#f19e1f] font-bold">Direct Craftsmanship</div>
-          <div class="text-sm font-medium mt-1">“We inspect every shingle ourselves and stand behind every nail we drive.”</div>
+      <!-- 0% SCROLL: UPPER-CENTER EDITORIAL HERO OVERLAY (CLEAR OF PRODUCT) -->
+      <div id="overlay-0" class="story-panel pointer-events-none absolute inset-x-0 top-[4.5rem] sm:top-20 px-4 sm:px-6 text-center max-w-2xl mx-auto">
+        <div class="rounded-3xl px-5 py-4 sm:px-7 sm:py-5 backdrop-blur-md"
+             style="background:rgba(20, 17, 15, 0.76);border:1px solid rgba(245, 158, 11, 0.22);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+          <div class="inline-flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-mono uppercase tracking-widest mb-2.5"
+               style="background:rgba(255,255,255,0.06);border:1px solid rgba(245, 158, 11, 0.22);color:#F59E0B;">
+            <span>★ 5.0 (119+ Reviews)</span>
+            <span class="hidden sm:inline">&bull;</span>
+            <span>Licensed Structural Protection</span>
+          </div>
+          <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-[1.06] mb-2.5"
+              style="color:#F8FAFC;">
+            Built Against Every Storm. Layer by Layer.
+          </h1>
+          <p class="text-xs sm:text-sm max-w-xl mx-auto mb-3.5 leading-relaxed" style="color:#94A3B8;">
+            Scroll to disassemble Black Platinum Solar &amp; Electric&rsquo;s Multi-Layer Architectural Roof Envelope &mdash; and see how every layer works together.
+          </p>
+          <div class="inline-flex items-center gap-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest px-3.5 py-1.5 rounded-full"
+               style="background:rgba(255,255,255,0.06);border:1px solid rgba(245, 158, 11, 0.22);color:#F8FAFC;">
+            <span>Scroll to Explode</span>
+            <span style="color:#F59E0B;">&darr;</span>
+          </div>
         </div>
       </div>
 
-      <div class="lg:col-span-7 pt-6 lg:pt-0">
-        <div class="text-xs font-bold uppercase tracking-[0.2em] text-[#f19e1f] mb-3">ABOUT Black Platinum Solar &amp; Electric</div>
-        <h2 class="text-3xl sm:text-5xl font-bold text-[#1e2e4f] leading-tight">
-          Trusted Local Roofers Serving Phoenix Homes
+      <!-- 30% SCROLL: LEFT-ALIGNED DISASSEMBLY STORY #1 -->
+      <div id="overlay-30" class="story-panel pointer-events-none opacity-0 absolute inset-x-4 bottom-28 sm:bottom-24 lg:inset-x-auto lg:left-6 lg:bottom-auto lg:top-1/2 lg:-translate-y-1/2 lg:max-w-xs p-5 sm:p-6 rounded-2xl backdrop-blur-md"
+           style="background:rgba(20, 17, 15, 0.76);border:1px solid rgba(245, 158, 11, 0.22);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+        <div class="font-mono text-[11px] uppercase tracking-widest mb-1.5" style="color:#F59E0B;">01 / Precision Separation</div>
+        <h2 class="font-display text-xl sm:text-2xl font-bold tracking-tight mb-2" style="color:#F8FAFC;">
+          See Beyond the Surface
         </h2>
-        <p class="mt-5 text-base leading-relaxed text-[#616a7e]">
-          Whether you are dealing with an urgent roof leak, aging shingles, or planning a complete architectural upgrade, Black Platinum Solar &amp; Electric combines durable materials, clear pricing, and spotless jobsite cleanup.
+        <p class="text-xs sm:text-sm leading-relaxed" style="color:#94A3B8;">
+          Homeowners rarely see the underlayment, flashing, and ventilation that prevent leaks. Visualize your full 4-layer protection system.
         </p>
+      </div>
 
-        <div class="mt-9 grid grid-cols-2 sm:grid-cols-4 gap-5 pt-8 border-t border-[#e6ebf6]">
-          <div>
-            <div class="font-oswald text-4xl font-bold text-[#1e2e4f]">500<span class="text-[#f19e1f]">+</span></div>
-            <div class="text-xs font-medium text-[#616a7e] mt-1">Roofs Completed</div>
-          </div>
-          <div>
-            <div class="font-oswald text-4xl font-bold text-[#1e2e4f]">5.0<span class="text-[#f19e1f]">★</span></div>
-            <div class="text-xs font-medium text-[#616a7e] mt-1">Google Rating</div>
-          </div>
-          <div>
-            <div class="font-oswald text-4xl font-bold text-[#1e2e4f]">100<span class="text-[#f19e1f]">%</span></div>
-            <div class="text-xs font-medium text-[#616a7e] mt-1">Insured &amp; Licensed</div>
-          </div>
-          <div>
-            <div class="font-oswald text-4xl font-bold text-[#1e2e4f]">18<span class="text-[#f19e1f]">+</span></div>
-            <div class="text-xs font-medium text-[#616a7e] mt-1">Years Experience</div>
+      <!-- 60% SCROLL: RIGHT-ALIGNED FULL EXPLODED VIEW STORY #2 -->
+      <div id="overlay-60" class="story-panel pointer-events-none opacity-0 absolute inset-x-4 bottom-28 sm:bottom-24 lg:inset-x-auto lg:right-6 lg:bottom-auto lg:top-1/2 lg:-translate-y-1/2 lg:max-w-xs p-5 sm:p-6 rounded-2xl backdrop-blur-md"
+           style="background:rgba(20, 17, 15, 0.76);border:1px solid rgba(245, 158, 11, 0.22);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+        <div class="font-mono text-[11px] uppercase tracking-widest mb-1.5" style="color:#F59E0B;">02 / Internal Architecture</div>
+        <h2 class="font-display text-xl sm:text-2xl font-bold tracking-tight mb-2" style="color:#F8FAFC;">
+          Capture Urgent Storm Leads First
+        </h2>
+        <p class="text-xs sm:text-sm leading-relaxed" style="color:#94A3B8;">
+          When storms hit, homeowners request quotes from the fastest, most credible mobile site—never waiting on slow forms.
+        </p>
+      </div>
+
+      <!-- 90% SCROLL: CENTERED REASSEMBLED CTA -->
+      <div id="overlay-90" class="story-panel opacity-0 absolute inset-x-4 sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 bottom-28 sm:bottom-20 text-center max-w-xl w-auto sm:w-full">
+        <div class="p-5 sm:p-7 rounded-2xl backdrop-blur-md"
+             style="background:rgba(20, 17, 15, 0.76);border:1px solid rgba(245, 158, 11, 0.22);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+          <div class="font-mono text-[11px] uppercase tracking-widest mb-1.5" style="color:#F59E0B;">03 / Seamless Experience</div>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight mb-4" style="color:#F8FAFC;">
+            Inspect Your Property with Black Platinum Solar &amp; Electric.
+          </h2>
+          <div class="flex flex-wrap items-center justify-center gap-3">
+            <button onclick="openBookingModal('Request Free Roof Inspection')"
+                    class="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl text-xs sm:text-sm font-semibold transition hover:opacity-90"
+                    style="background:#F59E0B;color:#0A101B;">
+              Request Free Roof Inspection
+            </button>
+            <a href="#services" class="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl text-xs sm:text-sm font-medium border transition hover:opacity-80"
+               style="border-color:rgba(245, 158, 11, 0.22);color:#F8FAFC;">
+              See 4-Layer System
+            </a>
           </div>
         </div>
+      </div>
+
+      <!-- REDUCED MOTION / MANUAL FRAME SCRUBBAR -->
+      <div class="absolute bottom-16 sm:bottom-4 left-1/2 -translate-x-1/2 sm:left-6 sm:translate-x-0 z-20 flex items-center gap-3 px-3.5 py-1.5 rounded-full backdrop-blur-md text-[11px] font-mono whitespace-nowrap"
+           style="background:rgba(20, 17, 15, 0.76);border:1px solid rgba(245, 158, 11, 0.22);color:#94A3B8;">
+        <span id="frame-readout" class="whitespace-nowrap">FRAME 01 / 72</span>
+        <input id="manual-scrub" type="range" min="0" max="71" value="0" aria-label="Scrub product disassembly frame"
+               class="w-24 sm:w-28 accent-current cursor-pointer" style="color:#F59E0B;" />
       </div>
     </div>
   </section>
 
-  <!-- DARK NAVY INTERACTIVE FLEX-EXPANDING SERVICES ACCORDION -->
-  <section id="services" class="navy-pattern py-24 text-white reveal">
-    <div class="max-w-7xl mx-auto px-5 sm:px-10">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-14">
-        <div class="lg:col-span-6">
-          <div class="text-xs font-bold uppercase tracking-[0.2em] text-[#f19e1f] mb-3">OUR SERVICES</div>
-          <h2 class="text-3xl sm:text-5xl font-bold leading-tight">Built Strong. Installed Right.</h2>
+  <!-- ===================================================================== -->
+  <!-- SECTION 2: COMPONENT BREAKDOWN & CRAFT ARCHITECTURE                   -->
+  <!-- ===================================================================== -->
+  <section id="architecture" class="py-24 px-5 sm:px-8 border-t" style="border-color:rgba(245, 158, 11, 0.22);">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-2xl mb-14">
+        <div class="font-mono text-xs uppercase tracking-widest mb-3" style="color:#F59E0B;">
+          Architectural Storm-Shield Engineering
         </div>
-        <div class="lg:col-span-6 border-l-2 border-[#f19e1f] pl-6 text-[#b7c1d5] text-sm sm:text-base leading-relaxed">
-          Hover any service below to explore our specialized residential &amp; commercial roofing systems across Phoenix.
-        </div>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-4" style="color:#F8FAFC;">
+          Inside Black Platinum Solar &amp; Electric&rsquo;s Experience
+        </h2>
+        <p class="text-base leading-relaxed" style="color:#94A3B8;">
+          Every detail of how Black Platinum Solar &amp; Electric serves Phoenix&mdash;deconstructed into clear layers built for conversion and lasting trust.
+        </p>
       </div>
 
-      <div class="roof-accordion flex flex-col lg:flex-row gap-5">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
         
-        <div class="roof-card group relative rounded-[30px] overflow-hidden cursor-pointer flex-1 min-h-[420px] lg:h-[520px]"
-             onclick="openBookingModal('Roof Replacement')">
-          <img src="../assets/themes/roofing_hero.jpg" alt="Roof Replacement" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-gradient-to-t from-[#1e2e4f]/95 via-[#1e2e4f]/35 to-transparent"></div>
-          <div class="absolute top-6 right-6 w-12 h-12 rounded-full bg-[#f19e1f] text-[#1e2e4f] flex items-center justify-center font-bold transition-all duration-500 group-hover:bg-[#1e2e4f] group-hover:text-white shadow-lg">
-            01
-          </div>
-          <!-- Center Hover Pop CTA -->
-          <div class="roof-pop-btn absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10">
-            <span class="pill-btn-amber inline-flex items-center gap-3 pl-6 pr-2 py-2 rounded-full bg-[#f19e1f] text-[#1e2e4f] font-semibold text-sm shadow-xl whitespace-nowrap">
-              <span>Request Estimate</span>
-              <span class="w-9 h-9 rounded-full bg-[#1e2e4f] text-white flex items-center justify-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
-            </span>
-          </div>
-          <!-- Frosted Bottom Caption -->
-          <div class="absolute inset-x-4 bottom-4 p-5 rounded-2xl bg-[#1e2e4f]/75 backdrop-blur-md border border-white/15 text-white transition-all duration-500">
-            <h3 class="text-xl font-bold mb-1">Roof Replacement</h3>
-            <p class="text-xs sm:text-sm text-[#cfd8e8] leading-relaxed">Complete architectural shingle &amp; standing-seam metal roof replacements built for decades of storm protection.</p>
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#121A2B;border:1px solid rgba(245, 158, 11, 0.22);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#F59E0B;box-shadow:0 0 14px #F59E0B;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#F59E0B;">RFG-01</div>
+            <div class="font-semibold text-base mb-1" style="color:#F8FAFC;">Class-4 Impact Shingle / Seam</div>
+            <div class="text-xs leading-relaxed" style="color:#94A3B8;">130 mph wind-rated architectural armor with UV-reflective granules</div>
           </div>
         </div>
         
-        <div class="roof-card group relative rounded-[30px] overflow-hidden cursor-pointer flex-1 min-h-[420px] lg:h-[520px]"
-             onclick="openBookingModal('Leak &amp; Storm Repair')">
-          <img src="../assets/themes/roofing_about.jpg" alt="Leak &amp; Storm Repair" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-gradient-to-t from-[#1e2e4f]/95 via-[#1e2e4f]/35 to-transparent"></div>
-          <div class="absolute top-6 right-6 w-12 h-12 rounded-full bg-[#f19e1f] text-[#1e2e4f] flex items-center justify-center font-bold transition-all duration-500 group-hover:bg-[#1e2e4f] group-hover:text-white shadow-lg">
-            02
-          </div>
-          <!-- Center Hover Pop CTA -->
-          <div class="roof-pop-btn absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10">
-            <span class="pill-btn-amber inline-flex items-center gap-3 pl-6 pr-2 py-2 rounded-full bg-[#f19e1f] text-[#1e2e4f] font-semibold text-sm shadow-xl whitespace-nowrap">
-              <span>Request Estimate</span>
-              <span class="w-9 h-9 rounded-full bg-[#1e2e4f] text-white flex items-center justify-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
-            </span>
-          </div>
-          <!-- Frosted Bottom Caption -->
-          <div class="absolute inset-x-4 bottom-4 p-5 rounded-2xl bg-[#1e2e4f]/75 backdrop-blur-md border border-white/15 text-white transition-all duration-500">
-            <h3 class="text-xl font-bold mb-1">Leak &amp; Storm Repair</h3>
-            <p class="text-xs sm:text-sm text-[#cfd8e8] leading-relaxed">Rapid emergency leak tracing, flashing repair, and wind-damage restoration across Phoenix.</p>
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#121A2B;border:1px solid rgba(245, 158, 11, 0.22);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#38BDF8;box-shadow:0 0 14px #38BDF8;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#F59E0B;">RFG-02</div>
+            <div class="font-semibold text-base mb-1" style="color:#F8FAFC;">Synthetic Ice &amp; Water Shield</div>
+            <div class="text-xs leading-relaxed" style="color:#94A3B8;">Self-sealing waterproof membrane protecting valleys &amp; eaves</div>
           </div>
         </div>
         
-        <div class="roof-card group relative rounded-[30px] overflow-hidden cursor-pointer flex-1 min-h-[420px] lg:h-[520px]"
-             onclick="openBookingModal('Commercial Flat Roofing')">
-          <img src="../assets/themes/roofing_hero.jpg" alt="Commercial Flat Roofing" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-gradient-to-t from-[#1e2e4f]/95 via-[#1e2e4f]/35 to-transparent"></div>
-          <div class="absolute top-6 right-6 w-12 h-12 rounded-full bg-[#f19e1f] text-[#1e2e4f] flex items-center justify-center font-bold transition-all duration-500 group-hover:bg-[#1e2e4f] group-hover:text-white shadow-lg">
-            03
-          </div>
-          <!-- Center Hover Pop CTA -->
-          <div class="roof-pop-btn absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10">
-            <span class="pill-btn-amber inline-flex items-center gap-3 pl-6 pr-2 py-2 rounded-full bg-[#f19e1f] text-[#1e2e4f] font-semibold text-sm shadow-xl whitespace-nowrap">
-              <span>Request Estimate</span>
-              <span class="w-9 h-9 rounded-full bg-[#1e2e4f] text-white flex items-center justify-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
-            </span>
-          </div>
-          <!-- Frosted Bottom Caption -->
-          <div class="absolute inset-x-4 bottom-4 p-5 rounded-2xl bg-[#1e2e4f]/75 backdrop-blur-md border border-white/15 text-white transition-all duration-500">
-            <h3 class="text-xl font-bold mb-1">Commercial Flat Roofing</h3>
-            <p class="text-xs sm:text-sm text-[#cfd8e8] leading-relaxed">TPO, EPDM, and high-durability commercial flat-roof coatings backed by full manufacturer warranties.</p>
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#121A2B;border:1px solid rgba(245, 158, 11, 0.22);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#94A3B8;box-shadow:0 0 14px #94A3B8;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#F59E0B;">RFG-03</div>
+            <div class="font-semibold text-base mb-1" style="color:#F8FAFC;">Structural OSB &amp; Baffle Deck</div>
+            <div class="text-xs leading-relaxed" style="color:#94A3B8;">Precision-fastened sheathing engineered for continuous ridge airflow</div>
           </div>
         </div>
         
-        <div class="roof-card group relative rounded-[30px] overflow-hidden cursor-pointer flex-1 min-h-[420px] lg:h-[520px]"
-             onclick="openBookingModal('Gutter &amp; Inspection Care')">
-          <img src="../assets/themes/roofing_about.jpg" alt="Gutter &amp; Inspection Care" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-gradient-to-t from-[#1e2e4f]/95 via-[#1e2e4f]/35 to-transparent"></div>
-          <div class="absolute top-6 right-6 w-12 h-12 rounded-full bg-[#f19e1f] text-[#1e2e4f] flex items-center justify-center font-bold transition-all duration-500 group-hover:bg-[#1e2e4f] group-hover:text-white shadow-lg">
-            04
-          </div>
-          <!-- Center Hover Pop CTA -->
-          <div class="roof-pop-btn absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10">
-            <span class="pill-btn-amber inline-flex items-center gap-3 pl-6 pr-2 py-2 rounded-full bg-[#f19e1f] text-[#1e2e4f] font-semibold text-sm shadow-xl whitespace-nowrap">
-              <span>Request Estimate</span>
-              <span class="w-9 h-9 rounded-full bg-[#1e2e4f] text-white flex items-center justify-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
-            </span>
-          </div>
-          <!-- Frosted Bottom Caption -->
-          <div class="absolute inset-x-4 bottom-4 p-5 rounded-2xl bg-[#1e2e4f]/75 backdrop-blur-md border border-white/15 text-white transition-all duration-500">
-            <h3 class="text-xl font-bold mb-1">Gutter &amp; Inspection Care</h3>
-            <p class="text-xs sm:text-sm text-[#cfd8e8] leading-relaxed">Seamless gutter installation, soffit ventilation upgrades, and 25-point seasonal roof inspections.</p>
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#121A2B;border:1px solid rgba(245, 158, 11, 0.22);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#334155;box-shadow:0 0 14px #334155;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#F59E0B;">RFG-04</div>
+            <div class="font-semibold text-base mb-1" style="color:#F8FAFC;">24-Hour Drone Inspection Flow</div>
+            <div class="text-xs leading-relaxed" style="color:#94A3B8;">Instant storm-damage estimate capture &amp; insurance documentation</div>
           </div>
         </div>
         
@@ -260,157 +233,650 @@
     </div>
   </section>
 
-  <!-- TRANSPARENT QUOTE BANNER -->
-  <section class="max-w-7xl mx-auto px-5 sm:px-10 py-20 reveal">
-    <div class="rounded-[32px] bg-[#fff4e3] border border-[#f19e1f]/30 p-8 sm:p-14 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
-      <div class="max-w-2xl">
-        <div class="text-xs font-bold uppercase tracking-[0.2em] text-[#e09017] mb-2">QUOTE REQUEST</div>
-        <h2 class="text-3xl sm:text-4xl font-bold text-[#1e2e4f]">Honest Inspections &amp; Transparent Estimates</h2>
-        <p class="mt-3 text-sm sm:text-base text-[#616a7e]">Get a detailed photo inspection report and upfront written quote with zero pressure — starting from transparent per-square rates.</p>
-      </div>
-      <button onclick="openBookingModal('Free Inspection & Quote')" class="roof-btn-amber inline-flex items-center gap-3 pl-7 pr-2 font-semibold text-sm shrink-0 shadow-md">
-        <span>Schedule Inspection</span>
-        <span class="btn-circle w-10 h-10 rounded-full bg-[#1e2e4f] text-white flex items-center justify-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
-      </button>
-    </div>
-  </section>
-
-  <!-- TESTIMONIAL & FAQ -->
-  <section id="reviews" class="max-w-7xl mx-auto px-5 sm:px-10 pb-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start reveal">
-    <div class="lg:col-span-5 bg-[#1e2e4f] text-white rounded-[30px] p-8 sm:p-10">
-      <div class="text-xs font-bold uppercase tracking-[0.2em] text-[#f19e1f] mb-4">CLIENT REVIEW</div>
-      <div class="mb-5"><span class="inline-flex items-center gap-0.5 text-[#f19e1f]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
-      <blockquote class="text-xl sm:text-2xl font-semibold leading-snug">“Black Platinum Solar installed Tesla battery backup to my 5 year old solar system and I can not say enough positive comments about working with them. From my initial consultation with John Black Sr, to working through the actual purchase …”</blockquote>
-      <div class="mt-6 pt-5 border-t border-white/15 text-xs text-[#b7c1d5]">
-        Verified Phoenix Homeowner · 5.0★ Average (119+ Reviews)
-      </div>
-    </div>
-
-    <div id="faq" class="lg:col-span-7 space-y-4">
-      <div class="text-xs font-bold uppercase tracking-[0.2em] text-[#f19e1f]">COMMON QUESTIONS</div>
-      <h2 class="text-3xl font-bold text-[#1e2e4f] mb-4">Frequently Asked Questions</h2>
-      
-        <details class="group bg-[#f4f8ff] border border-[#e6ebf6] rounded-2xl p-5 open:bg-white open:shadow-md transition-all">
-          <summary class="flex items-center justify-between cursor-pointer font-semibold text-[#1e2e4f] text-base list-none">
-            <span>How quickly can you inspect my roof?</span>
-            <span class="w-8 h-8 rounded-full bg-[#1e2e4f] text-white flex items-center justify-center text-sm shrink-0 group-open:bg-[#f19e1f] group-open:rotate-45 transition-all">+</span>
-          </summary>
-          <p class="mt-3 text-sm text-[#616a7e] leading-relaxed">Our Phoenix inspection team typically schedules same-week visits and emergency storm checks within 24 hours.</p>
-        </details>
-        
-        <details class="group bg-[#f4f8ff] border border-[#e6ebf6] rounded-2xl p-5 open:bg-white open:shadow-md transition-all">
-          <summary class="flex items-center justify-between cursor-pointer font-semibold text-[#1e2e4f] text-base list-none">
-            <span>Are your roof replacements insured &amp; warrantied?</span>
-            <span class="w-8 h-8 rounded-full bg-[#1e2e4f] text-white flex items-center justify-center text-sm shrink-0 group-open:bg-[#f19e1f] group-open:rotate-45 transition-all">+</span>
-          </summary>
-          <p class="mt-3 text-sm text-[#616a7e] leading-relaxed">Yes — every project is fully insured and covered by both our workmanship guarantee and manufacturer material warranties.</p>
-        </details>
-        
-        <details class="group bg-[#f4f8ff] border border-[#e6ebf6] rounded-2xl p-5 open:bg-white open:shadow-md transition-all">
-          <summary class="flex items-center justify-between cursor-pointer font-semibold text-[#1e2e4f] text-base list-none">
-            <span>Do you provide written estimates upfront?</span>
-            <span class="w-8 h-8 rounded-full bg-[#1e2e4f] text-white flex items-center justify-center text-sm shrink-0 group-open:bg-[#f19e1f] group-open:rotate-45 transition-all">+</span>
-          </summary>
-          <p class="mt-3 text-sm text-[#616a7e] leading-relaxed">Always. You receive a clear, itemized quote with photos of your roof before any work begins — zero hidden charges.</p>
-        </details>
-        
-    </div>
-  </section>
-
-  <!-- DARK NAVY FOOTER -->
-  <footer class="navy-pattern text-white pt-16 pb-10">
-    <div class="max-w-7xl mx-auto px-5 sm:px-10">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-12 border-b border-white/15">
+  <!-- ===================================================================== -->
+  <!-- SECTION 3: CONVERSION BENTO GRID & CAPABILITIES                       -->
+  <!-- ===================================================================== -->
+  <section id="services" class="py-24 px-5 sm:px-8 border-t" style="border-color:rgba(245, 158, 11, 0.22);background:#19243A;">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
         <div>
-          <div class="text-lg mb-4"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#293a5b"/><path d="M8 22L20 11l12 11" stroke="#f19e1f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 21v9h14v-9" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Black Platinum Solar &amp; Electric</span></span></div>
-          <p class="text-sm text-[#b7c1d5] leading-relaxed">Reliable residential &amp; commercial roofing specialists protecting properties across Phoenix.</p>
-        </div>
-        <div class="space-y-2.5 text-sm text-[#b7c1d5]">
-          <div class="font-bold text-white mb-2">Contact Us</div>
-          <p class="flex items-start gap-2.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span>10651 N Cave Creek Rd C, Phoenix, AZ 85020</span></p>
-          <p class="flex items-center gap-2.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:6232945447" class="hover:text-[#f19e1f] transition">(623) 294-5447</a></p>
-          <p class="flex items-center gap-2.5"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> <span>info@blackplatinumsolar.com</span></p>
-        </div>
-        <div class="flex flex-col md:items-end justify-between">
-          <div class="flex flex-wrap gap-3 text-sm text-[#b7c1d5]">
-            <a href="#" class="hover:text-[#f19e1f]">Home</a> /
-            <a href="#about" class="hover:text-[#f19e1f]">About</a> /
-            <a href="#services" class="hover:text-[#f19e1f]">Services</a> /
-            <a href="#faq" class="hover:text-[#f19e1f]">FAQs</a>
+          <div class="font-mono text-xs uppercase tracking-widest mb-3" style="color:#F59E0B;">
+            Built Around Your Customers
           </div>
-          <div class="text-xs text-[#8f9cb5] mt-6">© 2026 Black Platinum Solar &amp; Electric. All rights reserved.</div>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-tight" style="color:#F8FAFC;">
+            Designed to Turn Visits Into Revenue
+          </h2>
+        </div>
+        <button onclick="openBookingModal('Request Free Roof Inspection')"
+                class="self-start md:self-auto px-6 py-3 rounded-xl text-sm font-semibold transition hover:opacity-90"
+                style="background:#F59E0B;color:#0A101B;">
+          Request Free Roof Inspection
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <article onclick="openBookingModal('Instant Storm Inspection Funnel')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#121A2B;border:1px solid rgba(245, 158, 11, 0.22);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#19243A;color:#F59E0B;">01</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#F59E0B;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Space Grotesk',serif;color:#F8FAFC;">Instant Storm Inspection Funnel</h3>
+          <p class="text-sm leading-relaxed" style="color:#94A3B8;">Capture roof age, address &amp; leak urgency in under 30 seconds on mobile.</p>
+        </article>
+        
+        <article onclick="openBookingModal('Warranty &amp; Licensing Proof')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#121A2B;border:1px solid rgba(245, 158, 11, 0.22);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#19243A;color:#F59E0B;">02</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#F59E0B;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Space Grotesk',serif;color:#F8FAFC;">Warranty &amp; Licensing Proof</h3>
+          <p class="text-sm leading-relaxed" style="color:#94A3B8;">Put manufacturer certifications, insurance, and local ratings front and center.</p>
+        </article>
+        
+        <article onclick="openBookingModal('Emergency Tarp &amp; Leak Dispatch')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#121A2B;border:1px solid rgba(245, 158, 11, 0.22);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#19243A;color:#F59E0B;">03</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#F59E0B;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Space Grotesk',serif;color:#F8FAFC;">Emergency Tarp &amp; Leak Dispatch</h3>
+          <p class="text-sm leading-relaxed" style="color:#94A3B8;">Priority click-to-call &amp; WhatsApp routing for urgent homeowner water leaks.</p>
+        </article>
+        
+        <article onclick="openBookingModal('High-Ticket Replacement Showcase')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#121A2B;border:1px solid rgba(245, 158, 11, 0.22);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#19243A;color:#F59E0B;">04</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#F59E0B;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Space Grotesk',serif;color:#F8FAFC;">High-Ticket Replacement Showcase</h3>
+          <p class="text-sm leading-relaxed" style="color:#94A3B8;">Visual before/after galleries that build trust for $15k+ full roof replacements.</p>
+        </article>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 4: VERIFIED GOOGLE REPUTATION & DIRECT CONTACT                -->
+  <!-- ===================================================================== -->
+  <section id="reviews" class="py-24 px-5 sm:px-8 border-t" style="border-color:rgba(245, 158, 11, 0.22);">
+    <div class="max-w-5xl mx-auto rounded-3xl p-8 sm:p-12"
+         style="background:#121A2B;border:1px solid rgba(245, 158, 11, 0.22);box-shadow:0 20px 50px rgba(0,0,0,0.45);">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7">
+          <div class="font-mono text-xs uppercase tracking-widest mb-3" style="color:#F59E0B;">
+            Verified Local Reputation &middot; 5.0 ★ (119+ Google Reviews)
+          </div>
+          <blockquote class="font-display text-2xl sm:text-3xl italic leading-snug mb-6" style="color:#F8FAFC;">
+            &ldquo;Black Platinum Solar installed Tesla battery backup to my 5 year old solar system and I can not say enough positive comments about working with them. From my initial consultation with John Black Sr, to working through the actual purchase …&rdquo;
+          </blockquote>
+          <div class="text-sm space-y-1.5" style="color:#94A3B8;">
+            <div><strong style="color:#F8FAFC;">Location:</strong> 10651 N Cave Creek Rd C, Phoenix, AZ 85020</div>
+            <div><strong style="color:#F8FAFC;">Direct Line:</strong> <a href="tel:6232945447" class="underline">(623) 294-5447</a></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 rounded-2xl p-6" style="background:#19243A;border:1px solid rgba(245, 158, 11, 0.22);">
+          <div class="font-mono text-[11px] uppercase tracking-widest mb-2" style="color:#F59E0B;">Instant Request</div>
+          <h3 class="font-display text-2xl font-bold mb-4" style="color:#F8FAFC;">Connect with Black Platinum Solar &amp; Electric</h3>
+          <form onsubmit="submitPreviewForm(event)" class="space-y-3">
+            <input id="inline-name" name="full_name" type="text" required aria-label="Your Full Name" placeholder="Your Full Name"
+                   class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+                   style="background:#121A2B;border-color:rgba(245, 158, 11, 0.22);color:#F8FAFC;" />
+            <input id="inline-contact" name="contact" type="tel" required aria-label="Phone or Email" placeholder="Phone or Email"
+                   class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+                   style="background:#121A2B;border-color:rgba(245, 158, 11, 0.22);color:#F8FAFC;" />
+            <button type="submit" class="w-full py-3 rounded-lg text-sm font-semibold transition hover:opacity-90"
+                    style="background:#F59E0B;color:#0A101B;">
+              Request Free Roof Inspection
+            </button>
+          </form>
         </div>
       </div>
+    </div>
+  </section>
+
+  <footer class="py-10 px-5 sm:px-8 border-t text-xs" style="border-color:rgba(245, 158, 11, 0.22);color:#94A3B8;">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>&copy; 2026 Black Platinum Solar &amp; Electric &middot; Phoenix &middot; Solar energy company</div>
+      <div class="font-mono">Custom Interactive Concept by Zai Ebad</div>
     </div>
   </footer>
-  
-  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+
+  <!-- INTERACTIVE BOOKING MODAL -->
   <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
-    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
-    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
-      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
-      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#f19e1f;">Black Platinum Solar &amp; Electric</div>
-      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Request Your Free Roof Quote</h3>
-      <p class="text-xs text-slate-500 mb-6">Our Phoenix crew will confirm your inspection slot shortly.</p>
-      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
-        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#f19e1f;color:#1e2e4f;">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-black/65 backdrop-blur-sm"></div>
+    <div class="relative rounded-2xl max-w-md w-full p-7 shadow-2xl"
+         style="background:#121A2B;border:1px solid rgba(245, 158, 11, 0.22);color:#F8FAFC;">
+      <button onclick="closeBookingModal()" aria-label="Close"
+              class="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm"
+              style="background:#19243A;color:#F8FAFC;">&times;</button>
+      <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#F59E0B;">Black Platinum Solar &amp; Electric</div>
+      <h3 class="font-display text-2xl font-bold mb-1">Request Confirmation</h3>
+      <p class="text-xs mb-5" style="color:#94A3B8;">Interactive preview — live bookings go straight to Black Platinum Solar &amp; Electric&rsquo;s inbox &amp; phone.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3">
+        <input id="modal-service-input" name="service" type="text" aria-label="Service" placeholder="Service"
+               class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+               style="background:#19243A;border-color:rgba(245, 158, 11, 0.22);color:#F8FAFC;" />
+        <input id="modal-name-input" name="full_name" type="text" required aria-label="Full Name" placeholder="Full Name"
+               class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+               style="background:#19243A;border-color:rgba(245, 158, 11, 0.22);color:#F8FAFC;" />
+        <input id="modal-phone-input" name="phone" type="tel" required aria-label="Phone Number" placeholder="Phone Number"
+               class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+               style="background:#19243A;border-color:rgba(245, 158, 11, 0.22);color:#F8FAFC;" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-semibold transition hover:opacity-90"
+                style="background:#F59E0B;color:#0A101B;">
           Confirm Request
         </button>
       </form>
     </div>
   </div>
 
-  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
-  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
-    <div class="leading-snug min-w-0">
-      <div class="font-semibold text-white truncate">Preview for Black Platinum Solar &amp; Electric</div>
-      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
+  <!-- STUDIO PREVIEW BAR -->
+  <div id="studio-preview-badge" class="fixed bottom-3 inset-x-3 sm:inset-x-auto sm:bottom-4 sm:right-4 z-40 px-4 py-2.5 rounded-xl shadow-2xl border flex items-center justify-between sm:justify-start gap-3 text-xs backdrop-blur-md"
+       style="background:rgba(20, 17, 15, 0.76);border-color:rgba(245, 158, 11, 0.22);color:#F8FAFC;">
+    <div class="min-w-0 leading-snug">
+      <div class="font-semibold whitespace-nowrap">Interactive Demo &middot; Zai Ebad</div>
+      <div class="text-[11px] whitespace-nowrap" style="color:#94A3B8;">Ready to launch in 48h</div>
     </div>
-    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20Black%20Platinum%20Solar%20%26%20Electric%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
-      Launch Site
-    </a>
-    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
+    <div class="flex items-center gap-2 shrink-0">
+      <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20interactive%20scrollytelling%20preview%20you%20created%20for%20Black%20Platinum%20Solar%20%26%20Electric%20and%20would%20love%20to%20launch%20it." target="_blank" class="px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap transition hover:opacity-90"
+         style="background:#F59E0B;color:#0A101B;">
+        Launch Site
+      </a>
+      <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="px-1 text-base leading-none opacity-70 hover:opacity-100">&times;</button>
+    </div>
   </div>
 
   <script>
+    (function () {
+      const TOTAL_FRAMES = 72;
+      const CONFIG = {
+        archetype: "roofing",
+        bg: "#0A101B",
+        surface: "#121A2B",
+        accent: "#F59E0B",
+        rim: "#FBBF24",
+        text: "#F8FAFC",
+        muted: "#94A3B8",
+        isDark: true,
+        layers: [{"code": "RFG-01", "name": "Class-4 Impact Shingle / Seam", "spec": "130 mph wind-rated architectural armor with UV-reflective granules", "color": "#F59E0B"}, {"code": "RFG-02", "name": "Synthetic Ice & Water Shield", "spec": "Self-sealing waterproof membrane protecting valleys & eaves", "color": "#38BDF8"}, {"code": "RFG-03", "name": "Structural OSB & Baffle Deck", "spec": "Precision-fastened sheathing engineered for continuous ridge airflow", "color": "#94A3B8"}, {"code": "RFG-04", "name": "24-Hour Drone Inspection Flow", "spec": "Instant storm-damage estimate capture & insurance documentation", "color": "#334155"}],
+        startImgUrl: "",
+        explodedImgUrl: ""
+      };
+
+      const stage = document.getElementById("scrolly-stage");
+      const canvas = document.getElementById("product-canvas");
+      const ctx = canvas.getContext("2d");
+      const loader = document.getElementById("scrolly-loader");
+      const loaderPct = document.getElementById("loader-pct");
+      const readout = document.getElementById("frame-readout");
+      const manualScrub = document.getElementById("manual-scrub");
+
+      const ov0 = document.getElementById("overlay-0");
+      const ov30 = document.getElementById("overlay-30");
+      const ov60 = document.getElementById("overlay-60");
+      const ov90 = document.getElementById("overlay-90");
+
+      const frames = new Array(TOTAL_FRAMES);
+      let loadedImages = { start: null, exploded: null };
+      let isReady = false;
+      let targetProgress = 0;
+      let currentProgress = 0;
+      let cssW = window.innerWidth;
+      let cssH = window.innerHeight;
+      let manualMode = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      function loadImage(url) {
+        return new Promise((resolve) => {
+          if (!url) return resolve(null);
+          const img = new Image();
+          img.onload = () => {
+            if (img.decode) {
+              img.decode().then(() => resolve(img)).catch(() => resolve(img));
+            } else {
+              resolve(img);
+            }
+          };
+          img.onerror = () => resolve(null);
+          img.src = url;
+        });
+      }
+
+      function drawContainImage(c, img, w, h, scaleExtra, yOffset) {
+        if (!img || !img.naturalWidth) return;
+        const padX = w * 0.06;
+        const padY = h * 0.06;
+        const availW = Math.max(120, w - padX * 2);
+        const availH = Math.max(160, h - padY * 2);
+        const ratio = Math.min(availW / img.naturalWidth, availH / img.naturalHeight) * scaleExtra;
+        const dw = img.naturalWidth * ratio;
+        const dh = img.naturalHeight * ratio;
+        const cx = w / 2;
+        const cy = h / 2 + yOffset;
+        const dx = cx - dw / 2;
+        const dy = cy - dh / 2;
+
+        // Elliptical unit-circle mask scaled strictly inside dw/2 and dh/2
+        // guarantees alpha reaches exact 0.0 BEFORE touching any image edge.
+        const tmp = document.createElement("canvas");
+        tmp.width = w;
+        tmp.height = h;
+        const tc = tmp.getContext("2d");
+        tc.drawImage(img, dx, dy, dw, dh);
+        tc.globalCompositeOperation = "destination-in";
+        tc.save();
+        tc.translate(cx, cy);
+        tc.scale(Math.max(dw * 0.47, 60), Math.max(dh * 0.44, 60));
+        const mask = tc.createRadialGradient(0, 0, 0.56, 0, 0, 1.0);
+        mask.addColorStop(0, "rgba(0,0,0,1)");
+        mask.addColorStop(0.74, "rgba(0,0,0,0.88)");
+        mask.addColorStop(1, "rgba(0,0,0,0)");
+        tc.fillStyle = mask;
+        tc.fillRect(-1.5, -1.5, 3, 3);
+        tc.restore();
+
+        c.drawImage(tmp, 0, 0);
+      }
+
+      function drawAutoExplodedAssembly(c, cx, cy, baseR, explode, frameRatio) {
+        const spread = explode * Math.min(baseR * 0.92, 130);
+        // 1. Cross-drilled Carbon-Ceramic Rotor Disc (left-center)
+        const rotorX = cx - spread * 0.25;
+        c.save();
+        c.translate(rotorX, cy);
+        c.scale(0.82, 1.0);
+        const discGrad = c.createRadialGradient(0, 0, baseR * 0.35, 0, 0, baseR);
+        discGrad.addColorStop(0, "#1E222A");
+        discGrad.addColorStop(0.75, "#333944");
+        discGrad.addColorStop(1, "#12151A");
+        c.beginPath();
+        c.arc(0, 0, baseR, 0, Math.PI * 2);
+        c.fillStyle = discGrad;
+        c.fill();
+        c.lineWidth = 2;
+        c.strokeStyle = "#64748B";
+        c.stroke();
+
+        // Cross-drilled vents
+        c.fillStyle = "#050505";
+        for (let a = 0; a < 16; a++) {
+          const ang = (a / 16) * Math.PI * 2 + frameRatio * 0.4;
+          for (let rStep = 0.54; rStep <= 0.86; rStep += 0.16) {
+            c.beginPath();
+            c.arc(Math.cos(ang) * baseR * rStep, Math.sin(ang) * baseR * rStep, 2.5, 0, Math.PI * 2);
+            c.fill();
+          }
+        }
+        c.restore();
+
+        // 2. Forged CNC Billet Hat (separated forward-left)
+        const hatX = cx - spread * 0.95;
+        c.save();
+        c.translate(hatX, cy);
+        c.scale(0.78, 1.0);
+        const hatGrad = c.createLinearGradient(-baseR * 0.4, -baseR * 0.4, baseR * 0.4, baseR * 0.4);
+        hatGrad.addColorStop(0, "#94A3B8");
+        hatGrad.addColorStop(1, "#334155");
+        c.beginPath();
+        c.arc(0, 0, baseR * 0.42, 0, Math.PI * 2);
+        c.fillStyle = hatGrad;
+        c.fill();
+        c.lineWidth = 1.6;
+        c.strokeStyle = "#E2E8F0";
+        c.stroke();
+        c.beginPath();
+        c.arc(0, 0, baseR * 0.16, 0, Math.PI * 2);
+        c.fillStyle = CONFIG.bg;
+        c.fill();
+        c.restore();
+
+        // 3. Anodized Crimson 6-Piston Monoblock Caliper Arc (separated right)
+        const calX = cx + spread * 0.85;
+        c.save();
+        c.translate(calX, cy);
+        c.beginPath();
+        c.arc(0, 0, baseR * 0.92, -0.72, 0.72);
+        c.arc(0, 0, baseR * 0.58, 0.72, -0.72, true);
+        c.closePath();
+        const calGrad = c.createLinearGradient(baseR * 0.4, -baseR * 0.7, baseR * 0.95, baseR * 0.7);
+        calGrad.addColorStop(0, "#EF4444");
+        calGrad.addColorStop(0.5, "#B91C1C");
+        calGrad.addColorStop(1, "#7F1D1D");
+        c.fillStyle = calGrad;
+        c.fill();
+        c.lineWidth = 1.6;
+        c.strokeStyle = "#FCA5A5";
+        c.stroke();
+        c.restore();
+      }
+
+      function drawCoffeeExplodedAssembly(c, cx, cy, baseW, explode) {
+        const spread = explode * Math.min(baseW * 0.28, 72);
+        const layers = [
+          { y: -1.45, w: 0.76, h: 0.22, fillTop: "#F59E0B", fillBot: "#B45309", rim: "#FDE68A" }, // Crema crown
+          { y: -0.5, w: 0.68, h: 0.18, fillTop: "#78350F", fillBot: "#451A03", rim: "#D97706" },  // Ristretto core
+          { y: 0.48, w: 0.84, h: 0.24, fillTop: "#D6D3D1", fillBot: "#78716C", rim: "#A8A29E" },  // Steel filter basket
+          { y: 1.45, w: 0.94, h: 0.28, fillTop: "#B84A27", fillBot: "#5C2412", rim: "#D97706" },  // Walnut & brass base
+        ];
+        layers.forEach((ly) => {
+          const py = cy + ly.y * (20 + spread);
+          const rw = baseW * ly.w;
+          const rh = rw * ly.h;
+          c.save();
+          c.shadowColor = "rgba(35, 23, 16, 0.18)";
+          c.shadowBlur = 22;
+          c.shadowOffsetY = 10;
+          const grad = c.createLinearGradient(cx - rw / 2, py, cx + rw / 2, py);
+          grad.addColorStop(0, ly.fillTop);
+          grad.addColorStop(1, ly.fillBot);
+          c.beginPath();
+          c.ellipse(cx, py, rw / 2, rh / 2, 0, 0, Math.PI * 2);
+          c.fillStyle = grad;
+          c.fill();
+          c.shadowColor = "transparent";
+          c.lineWidth = 1.6;
+          c.strokeStyle = ly.rim;
+          c.stroke();
+          c.restore();
+        });
+      }
+
+      function drawProceduralAssembly(c, w, h, explodeAmount, frameRatio, yOffset) {
+        const cx = w / 2;
+        const cy = h / 2 + yOffset;
+        const baseW = Math.min(w * 0.42, 340);
+
+        const glow = c.createRadialGradient(cx, cy, 12, cx, cy, baseW * 1.15);
+        glow.addColorStop(0, CONFIG.accent + "28");
+        glow.addColorStop(0.6, CONFIG.accent + "0C");
+        glow.addColorStop(1, "rgba(0,0,0,0)");
+        c.fillStyle = glow;
+        c.fillRect(0, 0, w, h);
+
+        if (CONFIG.archetype === "auto") {
+          drawAutoExplodedAssembly(c, cx, cy, Math.min(w, h) * 0.20, explodeAmount, frameRatio);
+          return;
+        }
+        if (CONFIG.archetype === "coffee_bakery") {
+          drawCoffeeExplodedAssembly(c, cx, cy, baseW, explodeAmount);
+          return;
+        }
+
+        // Shaded 3D extruded architectural / precision discs for remaining archetypes
+        const layers = CONFIG.layers;
+        const count = layers.length;
+        const baseH = baseW * 0.30;
+        for (let i = count - 1; i >= 0; i--) {
+          const lyr = layers[i];
+          const normIdx = i - (count - 1) / 2;
+          const maxSpread = Math.min(h * 0.10, 68);
+          const py = cy + normIdx * (14 + explodeAmount * maxSpread);
+          const layerScale = 1 - i * 0.04;
+          const rw = baseW * layerScale;
+          const rh = baseH * layerScale;
+
+          c.save();
+          c.shadowColor = CONFIG.isDark ? "rgba(0,0,0,0.65)" : "rgba(15,23,42,0.14)";
+          c.shadowBlur = 24;
+          c.shadowOffsetY = 12;
+          const grad = c.createLinearGradient(cx - rw / 2, py - rh / 2, cx + rw / 2, py + rh / 2);
+          grad.addColorStop(0, CONFIG.isDark ? "#23262F" : "#FFFFFF");
+          grad.addColorStop(1, CONFIG.isDark ? "#101218" : "#DFDBD0");
+          c.beginPath();
+          c.ellipse(cx, py, rw / 2, rh / 2, 0, 0, Math.PI * 2);
+          c.fillStyle = grad;
+          c.fill();
+          c.shadowColor = "transparent";
+          c.lineWidth = 1.6;
+          c.strokeStyle = lyr.color;
+          c.stroke();
+          c.restore();
+        }
+      }
+
+      function drawOppositeCallouts(c, w, h, t, explode) {
+        // Draw precision callouts ONLY on wide desktop (>=1200px) and strictly on the
+        // opposite side of the active story card so zero overlap occurs.
+        if (w < 1200 || explode < 0.32) return;
+        const showRight = t < 0.45; // #overlay-30 is on the left
+        const side = showRight ? 1 : -1;
+        const alpha = Math.min(1, (explode - 0.32) / 0.25);
+
+        CONFIG.layers.forEach((lyr, origIdx) => {
+          const matchesSide = showRight ? (origIdx % 2 === 0) : (origIdx % 2 === 1);
+          if (!matchesSide) return;
+          const yPos = h * (0.24 + origIdx * 0.17);
+          const xStart = w / 2 + side * Math.min(155, w * 0.11);
+          const xEnd = w / 2 + side * Math.min(265, w * 0.19);
+          c.save();
+          c.globalAlpha = alpha * 0.9;
+          c.strokeStyle = lyr.color;
+          c.lineWidth = 1.4;
+          c.beginPath();
+          c.moveTo(xStart, yPos);
+          c.lineTo(xEnd, yPos);
+          c.stroke();
+
+          c.fillStyle = lyr.color;
+          c.beginPath();
+          c.arc(xStart, yPos, 3, 0, Math.PI * 2);
+          c.fill();
+
+          c.fillStyle = CONFIG.text;
+          c.font = "600 12px 'JetBrains Mono', monospace";
+          c.textAlign = side > 0 ? "left" : "right";
+          c.fillText(lyr.code + " · " + lyr.name, xEnd + side * 10, yPos + 4);
+          c.restore();
+        });
+      }
+
+      function preRenderFrame(index, frameW, frameH) {
+        const off = document.createElement("canvas");
+        off.width = frameW;
+        off.height = frameH;
+        const oc = off.getContext("2d");
+
+        oc.fillStyle = CONFIG.bg;
+        oc.fillRect(0, 0, frameW, frameH);
+
+        const t = index / (TOTAL_FRAMES - 1);
+        let explode = 0;
+        if (t <= 0.60) {
+          explode = Math.sin((t / 0.60) * (Math.PI / 2));
+        } else {
+          explode = Math.cos(((t - 0.60) / 0.40) * (Math.PI / 2));
+        }
+        explode = Math.max(0, Math.min(1, explode));
+
+        // At 0% scroll, nudge product downward so upper-center #overlay-0 sits in clean air
+        const heroDrop = Math.max(0, 1 - t / 0.22) * Math.min(frameH * 0.22, 175);
+
+        if (loadedImages.start && loadedImages.exploded) {
+          // Crisp transition window (0.24..0.42) eliminates muddy mid-scroll ghosting
+          const blend = Math.max(0, Math.min(1, (explode - 0.24) / 0.18));
+          if (blend < 0.99) {
+            oc.save();
+            oc.globalAlpha = 1 - blend;
+            drawContainImage(oc, loadedImages.start, frameW, frameH, 0.80 + explode * 0.08, heroDrop);
+            oc.restore();
+          }
+          if (blend > 0.01) {
+            oc.save();
+            oc.globalAlpha = blend;
+            drawContainImage(oc, loadedImages.exploded, frameW, frameH, 0.88 + explode * 0.07, 0);
+            oc.restore();
+          }
+          drawOppositeCallouts(oc, frameW, frameH, t, explode);
+        } else if (loadedImages.start) {
+          const blend = Math.max(0, Math.min(1, (explode - 0.24) / 0.20));
+          if (blend < 0.99) {
+            oc.save();
+            oc.globalAlpha = 1 - blend;
+            drawContainImage(oc, loadedImages.start, frameW, frameH, 0.80 + explode * 0.08, heroDrop);
+            oc.restore();
+          }
+          if (blend > 0.01) {
+            oc.save();
+            oc.globalAlpha = blend;
+            drawProceduralAssembly(oc, frameW, frameH, explode, t, 0);
+            oc.restore();
+          }
+          drawOppositeCallouts(oc, frameW, frameH, t, explode);
+        } else {
+          drawProceduralAssembly(oc, frameW, frameH, explode, t, heroDrop);
+          drawOppositeCallouts(oc, frameW, frameH, t, explode);
+        }
+
+        return off;
+      }
+
+      function paintFrameIndex(idx) {
+        const frame = frames[idx];
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.fillStyle = CONFIG.bg;
+        ctx.fillRect(0, 0, cssW, cssH);
+        if (frame) {
+          ctx.drawImage(frame, 0, 0, cssW, cssH);
+        }
+      }
+
+      function resizeAndRebuildFrames() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        cssW = Math.max(320, canvas.clientWidth || window.innerWidth);
+        cssH = Math.max(480, canvas.clientHeight || window.innerHeight);
+        canvas.width = Math.round(cssW * dpr);
+        canvas.height = Math.round(cssH * dpr);
+
+        for (let i = 0; i < TOTAL_FRAMES; i++) {
+          frames[i] = preRenderFrame(i, cssW, cssH);
+        }
+        const idx = Math.max(0, Math.min(TOTAL_FRAMES - 1, Math.round(currentProgress * (TOTAL_FRAMES - 1))));
+        paintFrameIndex(idx);
+      }
+
+      function updateStoryOverlays(p) {
+        const fadeBand = (val, start, peakStart, peakEnd, end) => {
+          if (val < start || val > end) return 0;
+          if (val >= peakStart && val <= peakEnd) return 1;
+          if (val < peakStart) return (val - start) / (peakStart - start);
+          return (end - val) / (end - peakEnd);
+        };
+
+        // Strictly separated bands so #overlay-30 & #overlay-60 never overlap
+        const a0 = fadeBand(p, -0.05, 0.0, 0.13, 0.21);
+        const a30 = fadeBand(p, 0.22, 0.27, 0.37, 0.43);
+        const a60 = fadeBand(p, 0.48, 0.54, 0.67, 0.74);
+        const a90 = fadeBand(p, 0.78, 0.85, 1.0, 1.05);
+
+        ov0.style.opacity = a0.toFixed(3);
+        ov0.style.transform = `translateY(${(1 - a0) * 14}px)`;
+
+        ov30.style.opacity = a30.toFixed(3);
+        ov60.style.opacity = a60.toFixed(3);
+
+        ov90.style.opacity = a90.toFixed(3);
+        ov90.style.pointerEvents = a90 > 0.35 ? "auto" : "none";
+      }
+
+      function renderLoop() {
+        if (!isReady) return;
+        currentProgress += (targetProgress - currentProgress) * 0.18;
+        const idx = Math.max(0, Math.min(TOTAL_FRAMES - 1, Math.round(currentProgress * (TOTAL_FRAMES - 1))));
+        paintFrameIndex(idx);
+        readout.textContent = "FRAME " + String(idx + 1).padStart(2, "0") + " / " + TOTAL_FRAMES;
+        manualScrub.value = idx;
+        updateStoryOverlays(currentProgress);
+        requestAnimationFrame(renderLoop);
+      }
+
+      function onScrollUpdate() {
+        if (manualMode) return;
+        const rect = stage.getBoundingClientRect();
+        const scrollable = stage.offsetHeight - window.innerHeight;
+        if (scrollable <= 0) return;
+        const scrolled = -rect.top;
+        targetProgress = Math.max(0, Math.min(1, scrolled / scrollable));
+      }
+
+      manualScrub.addEventListener("input", (e) => {
+        manualMode = true;
+        targetProgress = Number(e.target.value) / (TOTAL_FRAMES - 1);
+      });
+
+      window.addEventListener("scroll", () => {
+        manualMode = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        onScrollUpdate();
+      }, { passive: true });
+
+      let resizeTimer = null;
+      window.addEventListener("resize", () => {
+        if (!isReady) return;
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(resizeAndRebuildFrames, 100);
+      });
+
+      async function boot() {
+        loaderPct.textContent = "25%";
+        const [sImg, eImg] = await Promise.all([
+          loadImage(CONFIG.startImgUrl),
+          loadImage(CONFIG.explodedImgUrl),
+        ]);
+        loadedImages.start = sImg;
+        loadedImages.exploded = eImg;
+        loaderPct.textContent = "75%";
+
+        onScrollUpdate();
+        currentProgress = targetProgress;
+        resizeAndRebuildFrames();
+        updateStoryOverlays(currentProgress);
+        loaderPct.textContent = "100%";
+        isReady = true;
+
+        loader.style.opacity = "0";
+        setTimeout(() => loader.remove(), 420);
+        requestAnimationFrame(renderLoop);
+      }
+
+      boot();
+    })();
+
     function openBookingModal(serviceName) {
-      const m = document.getElementById('booking-modal');
-      const inp = document.getElementById('modal-service-input');
+      const m = document.getElementById("booking-modal");
+      const inp = document.getElementById("modal-service-input");
       if (inp && serviceName) inp.value = serviceName;
-      m.classList.remove('hidden');
-      m.classList.add('flex');
-      document.body.style.overflow = 'hidden';
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+      document.body.style.overflow = "hidden";
     }
     function closeBookingModal() {
-      const m = document.getElementById('booking-modal');
-      m.classList.add('hidden');
-      m.classList.remove('flex');
-      document.body.style.overflow = '';
+      const m = document.getElementById("booking-modal");
+      if (!m || m.classList.contains("hidden")) return;
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+      document.body.style.overflow = "";
     }
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeBookingModal();
+    });
     function submitPreviewForm(e) {
       e.preventDefault();
       closeBookingModal();
-      const t = document.createElement('div');
-      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
-      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on Black Platinum Solar & Electric\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      const t = document.createElement("div");
+      t.className = "fixed top-20 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15";
+      t.innerHTML = "<div class='font-bold mb-1'>Interactive Preview Confirmed</div><div class='text-slate-300'>When live on Black Platinum Solar & Electric&rsquo;s domain, every inquiry lands directly in your inbox &amp; phone.</div>";
       document.body.appendChild(t);
-      setTimeout(() => t.remove(), 5500);
+      setTimeout(() => t.remove(), 5000);
     }
-    // Smooth Scroll-Reveal Observer
-    const revObs = new IntersectionObserver((entries) => {
-      entries.forEach((en) => {
-        if (en.isIntersecting) {
-          en.target.classList.add('is-visible');
-          revObs.unobserve(en.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
   </script>
-
 </body>
 </html>

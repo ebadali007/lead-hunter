@@ -3,371 +3,880 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yorkview Family Dental Clinic — Modern Dental Care in Toronto</title>
+  <title>Yorkview Family Dental Clinic — Serene Porcelain Clinical Studio | Toronto</title>
+  <meta name="description" content="Interactive product showcase and digital booking experience crafted for Yorkview Family Dental Clinic in Toronto." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23090807'/%3E%3Ccircle cx='18' cy='18' r='8' fill='none' stroke='%23ffffff' stroke-width='2'/%3E%3Ccircle cx='18' cy='18' r='3' fill='%23d4a359'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body { font-family: 'Poppins', sans-serif; color: #4A4A68; background: #ffffff; }
-    .dent-hero-bg {
-      background: radial-gradient(circle at 20% 20%, #FFF4F8 0%, #FFE4EE 100%);
-      background-image:
-        linear-gradient(to right, rgba(48,38,109,0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(48,38,109,0.04) 1px, transparent 1px),
-        radial-gradient(circle at 20% 20%, #FFF4F8 0%, #FFE4EE 100%);
-      background-size: 36px 36px, 36px 36px, 100% 100%;
+    :root {
+      --bg: #F3F2ED;
+      --surface: #FFFFFF;
+      --text: #131B2E;
+      --muted: #525B70;
+      --accent: #0D9488;
     }
-    .dent-hex-bg {
-      background-color: #30266D;
-      background-image: radial-gradient(rgba(249,102,157,0.16) 1px, transparent 1px);
-      background-size: 22px 22px;
+    html, body {
+      background-color: #F3F2ED;
+      color: #131B2E;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      overflow-x: clip;
     }
-    /* ClinicMaster 500ms Notched Service Card Flip */
-    .dent-card { transition: all 0.5s ease; }
-    .dent-card:hover { background: #30266D; transform: translateY(-6px); box-shadow: 0 22px 44px rgba(48,38,109,0.22); }
-    .dent-card:hover .dent-notch { background: rgba(255,255,255,0.08); }
-    .dent-card:hover .dent-icon-box { background: #F9669D; color: #ffffff; }
-    .dent-card:hover .dent-title { color: #ffffff; }
-    .dent-card:hover .dent-desc { color: rgba(255,255,255,0.8); }
-    .dent-card:hover .dent-link { color: #F9E31A; }
-    .dent-btn-pink {
-      background: #F9669D; color: #ffffff; border-radius: 15px; transition: all 0.5s ease;
+    .font-display { font-family: 'Cormorant Garamond', serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .story-panel {
+      transition: opacity 0.22s ease-out, transform 0.28s ease-out;
+      will-change: opacity, transform;
     }
-    .dent-btn-pink:hover { background: #D84E82; transform: translateY(-2px); box-shadow: 0 12px 26px rgba(249,102,157,0.35); }
-    .dent-btn-indigo {
-      background: #30266D; color: #ffffff; border-radius: 15px; transition: all 0.5s ease;
+    @keyframes spinSlow {
+      to { transform: rotate(360deg); }
     }
-    .dent-btn-indigo:hover { background: #101542; }
-    .reveal { opacity: 0; transform: translateY(26px); transition: all 0.7s ease; }
-    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    .loader-ring {
+      animation: spinSlow 0.9s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .story-panel { transition: none !important; }
+    }
   </style>
 </head>
-<body class="antialiased">
+<body class="antialiased selection:opacity-90">
 
-  <!-- CRISP WHITE UTILITY TOPBAR -->
-  <div class="bg-white border-b border-[#FFF1F6] text-xs text-[#4A4A68]">
-    <div class="max-w-7xl mx-auto px-5 py-2.5 flex flex-wrap items-center justify-between gap-3">
-      <div class="flex flex-wrap items-center gap-5">
-        <a href="tel:14374764622" class="inline-flex items-center gap-1.5 font-medium hover:text-[#F9669D] transition">
-          <span class="text-[#F9669D]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span> +1 437-476-4622
-        </a>
-        <span class="inline-flex items-center gap-1.5">
-          <span class="text-[#F9669D]"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> 1107 Bay St., Toronto, ON M5S 2B3, Canada
-        </span>
-      </div>
-      <div class="inline-flex items-center gap-2 font-medium text-[#30266D]">
-        <span class="inline-flex items-center gap-0.5 text-[#FFC107]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span> <span>(4.8) 164+ Google Reviews</span>
-      </div>
+  <!-- LOADING GATE OVERLAY -->
+  <div id="scrolly-loader" class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-4 transition-opacity duration-500"
+       style="background:#F3F2ED;">
+    <div class="w-12 h-12 rounded-full border-2 border-t-transparent loader-ring"
+         style="border-color:rgba(19, 27, 46, 0.12);border-top-color:#0D9488;"></div>
+    <div class="font-mono text-xs tracking-widest uppercase" style="color:#525B70;">
+      Preparing Yorkview Family Dental Clinic Studio &middot; <span id="loader-pct">0%</span>
     </div>
   </div>
 
-  <!-- STICKY FLOATING ROUNDED #30266D PILL NAV -->
-  <div class="sticky top-2 z-40 max-w-7xl mx-auto px-4 sm:px-6 mt-2">
-    <header class="bg-[#30266D] text-white rounded-[18px] px-5 sm:px-7 h-[74px] flex items-center justify-between shadow-xl shadow-[#30266D]/20">
-      <a href="#" class="text-base sm:text-lg"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="11" fill="#F9669D"/><path d="M14 13c0-2.5 2-4 4-3.5 1.3.3 2 .8 2 .8s.7-.5 2-.8c2-.5 4 1 4 3.5 0 4-1.5 7-2 11-.3 2.5-1.5 3.5-2.5 3.5-.8 0-1.2-1.5-1.5-3.5-.3 2-.7 3.5-1.5 3.5-1 0-2.2-1-2.5-3.5-.5-4-2-7-2-11z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="29" cy="11" r="3" fill="#F9E31A"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Yorkview Family Dental Clinic</span></span></a>
+  <!-- MINIMAL STICKY HEADER -->
+  <header class="fixed top-0 inset-x-0 z-40 backdrop-blur-md border-b"
+          style="background:rgba(247, 245, 240, 0.78);border-color:rgba(19, 27, 46, 0.12);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="inline-flex items-center gap-2.5 min-w-0 flex-1">
+        <svg class="w-8 h-8 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x="1" y="1" width="34" height="34" rx="9" stroke="#0D9488" stroke-width="1.5"/><circle cx="18" cy="18" r="7.5" stroke="#131B2E" stroke-width="1.5"/><circle cx="18" cy="18" r="2.5" fill="#0D9488"/></svg>
+        <div class="min-w-0">
+          <div class="font-display font-bold text-sm sm:text-lg truncate leading-tight" style="color:#131B2E;">Yorkview Family Dental Clinic</div>
+          <div class="font-mono text-[10px] uppercase tracking-widest truncate" style="color:#525B70;">Toronto &middot; Dental clinic</div>
+        </div>
+      </a>
 
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium">
-        <a href="#" class="text-[#F9669D]">Home</a>
-        <a href="#about" class="hover:text-[#F9669D] transition-colors duration-300">About</a>
-        <a href="#services" class="hover:text-[#F9669D] transition-colors duration-300">Services</a>
-        <a href="#smile-compare" class="hover:text-[#F9669D] transition-colors duration-300">Results</a>
-        <a href="#pricing" class="hover:text-[#F9669D] transition-colors duration-300">Plans</a>
+      <nav class="hidden xl:flex items-center gap-7 text-xs font-medium tracking-wide uppercase shrink-0" style="color:#525B70;">
+        <a href="#scrolly-stage" class="hover:opacity-100 opacity-85 transition">Showcase</a>
+        <a href="#architecture" class="hover:opacity-100 opacity-85 transition">Craft</a>
+        <a href="#services" class="hover:opacity-100 opacity-85 transition">Services</a>
+        <a href="#reviews" class="hover:opacity-100 opacity-85 transition">Reviews</a>
       </nav>
 
-      <button onclick="openBookingModal('Dental Appointment')" class="dent-btn-pink px-6 py-3 text-sm font-semibold">
-        Appointment
-      </button>
-    </header>
-  </div>
-
-  <!-- BLUSH GRID ASYMMETRIC SPLIT HERO + FLOATING DOCTOR SELECTOR -->
-  <section class="dent-hero-bg relative pt-10 pb-24 -mt-10 overflow-hidden">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-      <div class="lg:col-span-6">
-        <h1 class="text-4xl sm:text-6xl lg:text-[66px] font-bold text-[#30266D] leading-[1.12] tracking-tight">
-          Get Beautiful Straight
-          <span class="relative inline-block">
-            Smile
-            <svg class="absolute -bottom-2 left-0 w-full" height="12" viewBox="0 0 180 12" fill="none"><path d="M4 9C55 2 125 2 176 9" stroke="#F9669D" stroke-width="4" stroke-linecap="round"/></svg>
-          </span>
-          Quickly.
-        </h1>
-
-        <p class="mt-6 pl-4 border-l-4 border-[#30266D] text-base text-[#4A4A68] max-w-lg leading-relaxed">
-          At Yorkview Family Dental Clinic in Toronto, gentle digital dentistry meets calm, transparent care for the whole family.
-        </p>
-
-        <!-- White Pill Doctor Card + Detached Pink Arrow Button -->
-        <div class="mt-7 flex flex-wrap items-center gap-3">
-          <div class="bg-white rounded-full px-5 py-3 shadow-md border border-[#F9669D]/15 inline-flex items-center gap-3">
-            <span class="w-9 h-9 rounded-full bg-[#FFF1F6] text-[#F9669D] font-bold text-xs flex items-center justify-center">MD</span>
-            <div class="text-xs leading-tight">
-              <div class="font-bold text-[#30266D]">New Patients Welcome</div>
-              <div class="text-[#6C6B80]">Same-week checkups &amp; emergency slots</div>
-            </div>
-          </div>
-          <button onclick="openBookingModal('New Patient Checkup')" class="w-12 h-12 rounded-full bg-[#F9669D] hover:bg-[#30266D] text-white flex items-center justify-center shadow-lg transition-all duration-500">
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-          </button>
-        </div>
-
-        <div class="mt-6 flex items-center gap-3 text-sm font-medium text-[#30266D]">
-          <span class="inline-flex items-center gap-0.5 text-[#FFC107]"><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
-          <span>(4.8) <strong>164+</strong> verified ratings on Google</span>
-        </div>
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="tel:14374764622" class="hidden lg:inline-flex whitespace-nowrap text-xs font-mono px-3 py-2 rounded-lg border transition hover:opacity-80"
+           style="border-color:rgba(19, 27, 46, 0.12);color:#131B2E;">
+          +1 437-476-4622
+        </a>
+        <button onclick="openBookingModal('Book Appointment Online')"
+                class="whitespace-nowrap shrink-0 px-3.5 sm:px-4 py-2 rounded-lg text-xs font-semibold tracking-wide transition hover:opacity-90"
+                style="background:#0D9488;color:#FFFFFF;">
+          Book Appointment Online
+        </button>
       </div>
+    </div>
+  </header>
 
-      <!-- Right Hero Visual + Floating White Available Care Selector Card -->
-      <div class="lg:col-span-6 relative">
-        <div class="relative rounded-[28px] overflow-hidden shadow-2xl border-4 border-white aspect-[4/3.6]">
-          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1000&q=85" alt="Yorkview Family Dental Clinic Dental Care" class="w-full h-full object-cover" />
-        </div>
+  <!-- ===================================================================== -->
+  <!-- PROMPT 1: 400VH STICKY HTML5 CANVAS EXPLODED-VIEW SCROLLYTELLING STAGE -->
+  <!-- ===================================================================== -->
+  <section id="scrolly-stage" class="relative" style="height:400vh;background:#F3F2ED;">
+    <div id="top" class="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center" style="background:#F3F2ED;">
+      <canvas id="product-canvas" class="block w-full h-full" style="background:#F3F2ED;"></canvas>
 
-        <!-- Floating Available Visit Selector Widget -->
-        <div class="sm:absolute sm:-bottom-6 sm:-left-6 mt-5 sm:mt-0 bg-white rounded-[20px] p-5 shadow-2xl border border-[#F9669D]/15 max-w-xs w-full">
-          <div class="text-xs font-bold uppercase tracking-wider text-[#F9669D] mb-3">Quick Booking · Toronto</div>
-          <div class="space-y-2 text-xs font-medium text-[#30266D] mb-4">
-            <label class="flex items-center justify-between p-2.5 rounded-xl bg-[#FFF1F6] cursor-pointer">
-              <span class="inline-flex items-center gap-2"><input type="radio" name="dent_v" checked class="accent-[#F9669D]" /> New Patient Exam</span>
-              <span class="text-[#F9669D] font-bold">Open</span>
-            </label>
-            <label class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 cursor-pointer">
-              <span class="inline-flex items-center gap-2"><input type="radio" name="dent_v" class="accent-[#F9669D]" /> Cosmetic Whitening</span>
-              <span class="text-[#30266D] font-bold">Today</span>
-            </label>
+      <!-- 0% SCROLL: UPPER-CENTER EDITORIAL HERO OVERLAY (CLEAR OF PRODUCT) -->
+      <div id="overlay-0" class="story-panel pointer-events-none absolute inset-x-0 top-[4.5rem] sm:top-20 px-4 sm:px-6 text-center max-w-2xl mx-auto">
+        <div class="rounded-3xl px-5 py-4 sm:px-7 sm:py-5 backdrop-blur-md"
+             style="background:rgba(255, 255, 255, 0.84);border:1px solid rgba(19, 27, 46, 0.12);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+          <div class="inline-flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-mono uppercase tracking-widest mb-2.5"
+               style="background:rgba(19,27,46,0.05);border:1px solid rgba(19, 27, 46, 0.12);color:#0D9488;">
+            <span>★ 4.8 (164+ Reviews)</span>
+            <span class="hidden sm:inline">&bull;</span>
+            <span>Gentle Digital Dentistry &amp; Patient Serenity</span>
           </div>
-          <button onclick="openBookingModal('Selected Dental Visit')" class="dent-btn-indigo w-full py-3 text-xs font-semibold">
-            Book Appointment
-          </button>
+          <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-[1.06] mb-2.5"
+              style="color:#131B2E;">
+            Precision Smiles. Zero Clinic Anxiety.
+          </h1>
+          <p class="text-xs sm:text-sm max-w-xl mx-auto mb-3.5 leading-relaxed" style="color:#525B70;">
+            Scroll to disassemble Yorkview Family Dental Clinic&rsquo;s 3D Digital Smile &amp; Zirconia Implant System &mdash; and see how every layer works together.
+          </p>
+          <div class="inline-flex items-center gap-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest px-3.5 py-1.5 rounded-full"
+               style="background:rgba(19,27,46,0.05);border:1px solid rgba(19, 27, 46, 0.12);color:#131B2E;">
+            <span>Scroll to Explode</span>
+            <span style="color:#0D9488;">&darr;</span>
+          </div>
         </div>
       </div>
-    </div>
-    <!-- Signature Sweeping Pink Wave Divider -->
-    <svg class="absolute bottom-0 left-0 w-full text-white" viewBox="0 0 1440 56" fill="none" preserveAspectRatio="none" style="height:46px;">
-      <path d="M0,20 C420,64 1020,-12 1440,34 L1440,56 L0,56 Z" fill="currentColor"/>
-      <path d="M0,20 C420,64 1020,-12 1440,34" stroke="#F9669D" stroke-width="3" fill="none"/>
-    </svg>
-  </section>
 
-  <!-- ABOUT + 3 STAT COUNTERS -->
-  <section id="about" class="max-w-7xl mx-auto px-5 sm:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
-    <div class="lg:col-span-5">
-      <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1000&q=85" alt="Modern suite at Yorkview Family Dental Clinic" class="w-full rounded-[24px] shadow-xl aspect-[4/3.5] object-cover" />
-    </div>
-    <div class="lg:col-span-7">
-      <div class="text-xs font-bold uppercase tracking-[0.18em] text-[#F9669D] mb-2">ABOUT Yorkview Family Dental Clinic</div>
-      <h2 class="text-3xl sm:text-5xl font-bold text-[#30266D] leading-tight">We Care About Your Dental Health</h2>
-      <p class="mt-4 text-sm sm:text-base leading-relaxed">
-        From routine cleanings to complete smile transformations, our team in Toronto combines painless modern equipment with clear, unhurried communication.
-      </p>
-      <div class="mt-7 grid grid-cols-3 gap-5 pt-6 border-t border-[#FFF1F6]">
-        <div><div class="text-3xl sm:text-4xl font-bold text-[#30266D]">164<span class="text-[#F9669D]">+</span></div><div class="text-xs text-[#6C6B80]">Happy Smiles</div></div>
-        <div><div class="text-3xl sm:text-4xl font-bold text-[#30266D]">4.8<span class="text-[#F9669D]">★</span></div><div class="text-xs text-[#6C6B80]">Google Score</div></div>
-        <div><div class="text-3xl sm:text-4xl font-bold text-[#30266D]">100<span class="text-[#F9669D]">%</span></div><div class="text-xs text-[#6C6B80]">Digital Scans</div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4 NOTCHED HOVER-FLIP SERVICE CARDS -->
-  <section id="services" class="bg-[#FFF1F6] py-24 reveal">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8">
-      <div class="text-center max-w-2xl mx-auto mb-14">
-        <div class="text-xs font-bold uppercase tracking-[0.18em] text-[#F9669D] mb-2">OUR SERVICES</div>
-        <h2 class="text-3xl sm:text-5xl font-bold text-[#30266D]">The Best Quality Service You Can Get</h2>
-      </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        
-        <article onclick="openBookingModal('Cosmetic Whitening')" class="dent-card group cursor-pointer relative bg-white rounded-[20px] p-7 border border-[#F9669D]/15 shadow-sm overflow-hidden">
-          <div class="dent-notch absolute top-0 right-0 w-16 h-16 rounded-bl-[22px] bg-[#FFF1F6] flex items-center justify-center transition-all duration-500">
-            <span class="dent-icon-box w-11 h-11 rounded-[12px] bg-white text-[#30266D] shadow-sm flex items-center justify-center font-bold text-sm transition-all duration-500">
-              01
-            </span>
-          </div>
-          <div class="pr-14 pt-2">
-            <h3 class="dent-title text-xl font-semibold text-[#30266D] mb-3 transition-colors duration-500">Cosmetic Whitening</h3>
-            <p class="dent-desc text-sm text-[#4A4A68] leading-relaxed mb-6 transition-colors duration-500">In-office LED enamel brightening lifting years of stains safely in a single comfortable visit.</p>
-            <span class="dent-link inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#F9669D] transition-colors duration-500">
-              Book Consultation <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-            </span>
-          </div>
-        </article>
-        
-        <article onclick="openBookingModal('Clear Aligners')" class="dent-card group cursor-pointer relative bg-white rounded-[20px] p-7 border border-[#F9669D]/15 shadow-sm overflow-hidden">
-          <div class="dent-notch absolute top-0 right-0 w-16 h-16 rounded-bl-[22px] bg-[#FFF1F6] flex items-center justify-center transition-all duration-500">
-            <span class="dent-icon-box w-11 h-11 rounded-[12px] bg-white text-[#30266D] shadow-sm flex items-center justify-center font-bold text-sm transition-all duration-500">
-              02
-            </span>
-          </div>
-          <div class="pr-14 pt-2">
-            <h3 class="dent-title text-xl font-semibold text-[#30266D] mb-3 transition-colors duration-500">Clear Aligners</h3>
-            <p class="dent-desc text-sm text-[#4A4A68] leading-relaxed mb-6 transition-colors duration-500">Virtually invisible orthodontic trays mapped with 3D digital scans — zero metal brackets.</p>
-            <span class="dent-link inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#F9669D] transition-colors duration-500">
-              Book Consultation <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-            </span>
-          </div>
-        </article>
-        
-        <article onclick="openBookingModal('Dental Implants')" class="dent-card group cursor-pointer relative bg-white rounded-[20px] p-7 border border-[#F9669D]/15 shadow-sm overflow-hidden">
-          <div class="dent-notch absolute top-0 right-0 w-16 h-16 rounded-bl-[22px] bg-[#FFF1F6] flex items-center justify-center transition-all duration-500">
-            <span class="dent-icon-box w-11 h-11 rounded-[12px] bg-white text-[#30266D] shadow-sm flex items-center justify-center font-bold text-sm transition-all duration-500">
-              03
-            </span>
-          </div>
-          <div class="pr-14 pt-2">
-            <h3 class="dent-title text-xl font-semibold text-[#30266D] mb-3 transition-colors duration-500">Dental Implants</h3>
-            <p class="dent-desc text-sm text-[#4A4A68] leading-relaxed mb-6 transition-colors duration-500">Biocompatible titanium restorations engineered to look, feel, and function like natural teeth.</p>
-            <span class="dent-link inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#F9669D] transition-colors duration-500">
-              Book Consultation <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-            </span>
-          </div>
-        </article>
-        
-        <article onclick="openBookingModal('Preventive Hygiene')" class="dent-card group cursor-pointer relative bg-white rounded-[20px] p-7 border border-[#F9669D]/15 shadow-sm overflow-hidden">
-          <div class="dent-notch absolute top-0 right-0 w-16 h-16 rounded-bl-[22px] bg-[#FFF1F6] flex items-center justify-center transition-all duration-500">
-            <span class="dent-icon-box w-11 h-11 rounded-[12px] bg-white text-[#30266D] shadow-sm flex items-center justify-center font-bold text-sm transition-all duration-500">
-              04
-            </span>
-          </div>
-          <div class="pr-14 pt-2">
-            <h3 class="dent-title text-xl font-semibold text-[#30266D] mb-3 transition-colors duration-500">Preventive Hygiene</h3>
-            <p class="dent-desc text-sm text-[#4A4A68] leading-relaxed mb-6 transition-colors duration-500">Gentle ultrasonic cleanings, digital low-radiation X-rays, and personalized gum wellness plans.</p>
-            <span class="dent-link inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#F9669D] transition-colors duration-500">
-              Book Consultation <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-            </span>
-          </div>
-        </article>
-        
-      </div>
-    </div>
-  </section>
-
-  <!-- INTERACTIVE BEFORE / AFTER SMILE DRAG SLIDER -->
-  <section id="smile-compare" class="max-w-5xl mx-auto px-5 sm:px-8 py-24 reveal">
-    <div class="text-center max-w-xl mx-auto mb-10">
-      <div class="text-xs font-bold uppercase tracking-[0.18em] text-[#F9669D] mb-2">REAL TRANSFORMATIONS</div>
-      <h2 class="text-3xl sm:text-4xl font-bold text-[#30266D]">Drag to Compare Care Results</h2>
-    </div>
-    <div class="relative rounded-[24px] overflow-hidden shadow-2xl border-4 border-[#FFF1F6] aspect-[16/9] select-none">
-      <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1100&q=85" alt="After Treatment" class="absolute inset-0 w-full h-full object-cover" />
-      <div id="ba-overlay" class="absolute inset-0 overflow-hidden" style="width:50%;">
-        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1100&q=85" alt="Before Treatment" class="w-full h-full object-cover max-w-none" style="width:100vw;max-width:960px;filter:sepia(0.18) brightness(0.95);" />
-      </div>
-      <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#30266D]/85 text-white text-xs font-semibold">Before</span>
-      <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#F9669D] text-white text-xs font-semibold">After Care</span>
-      <input type="range" min="10" max="90" value="50" aria-label="Before and after slider"
-             oninput="document.getElementById('ba-overlay').style.width = this.value + '%'"
-             class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-20" />
-    </div>
-  </section>
-
-  <!-- DARK #30266D INLINE APPOINTMENT BANNER WITH #F9E31A HIGHLIGHT -->
-  <section id="pricing" class="dent-hex-bg text-white py-20 reveal">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-      <div class="lg:col-span-6">
-        <div class="text-xs font-bold uppercase tracking-[0.2em] text-[#F9669D] mb-3">BOOK ONLINE 24/7</div>
-        <h2 class="text-3xl sm:text-5xl font-bold leading-tight">
-          Make An <span class="text-[#F9E31A]">Appointment</span> Today
+      <!-- 30% SCROLL: LEFT-ALIGNED DISASSEMBLY STORY #1 -->
+      <div id="overlay-30" class="story-panel pointer-events-none opacity-0 absolute inset-x-4 bottom-28 sm:bottom-24 lg:inset-x-auto lg:left-6 lg:bottom-auto lg:top-1/2 lg:-translate-y-1/2 lg:max-w-xs p-5 sm:p-6 rounded-2xl backdrop-blur-md"
+           style="background:rgba(255, 255, 255, 0.84);border:1px solid rgba(19, 27, 46, 0.12);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+        <div class="font-mono text-[11px] uppercase tracking-widest mb-1.5" style="color:#0D9488;">01 / Precision Separation</div>
+        <h2 class="font-display text-xl sm:text-2xl font-bold tracking-tight mb-2" style="color:#131B2E;">
+          Engineered Down to the Micron
         </h2>
-        <p class="mt-4 text-sm text-white/75 leading-relaxed">
-          “Defo would recommend Yorkview Dental if you’re looking for a dentist! Dr. Morshedi did an amazing job with my fillings and is great to chat with. All the staff I met were super friendly — they even taught me a lot of teeth-cleaning tips and” — Verified Toronto Patient (4.8★)
+        <p class="text-xs sm:text-sm leading-relaxed" style="color:#525B70;">
+          Modern patients expect clarity before they sit in the chair. Reveal your 3D diagnostics, gentle technology, and transparent care plans cleanly.
         </p>
       </div>
-      <div class="lg:col-span-6 bg-white/10 backdrop-blur-md p-7 rounded-[20px] border border-white/15">
-        <form onsubmit="submitPreviewForm(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <input type="text" required placeholder="Patient Name" class="px-4 py-3 rounded-[12px] bg-white text-[#30266D] text-sm" />
-          <input type="tel" required placeholder="Phone Number" class="px-4 py-3 rounded-[12px] bg-white text-[#30266D] text-sm" />
-          <select class="px-4 py-3 rounded-[12px] bg-white text-[#30266D] text-sm">
-            <option>Routine Checkup &amp; Cleaning</option>
-            <option>Teeth Whitening</option>
-            <option>Clear Aligners / Orthodontics</option>
-            <option>Urgent Dental Pain</option>
-          </select>
-          <input type="date" class="px-4 py-3 rounded-[12px] bg-white text-[#30266D] text-sm" />
-          <button type="submit" class="dent-btn-pink sm:col-span-2 py-3.5 text-sm font-semibold">Confirm Appointment</button>
-        </form>
+
+      <!-- 60% SCROLL: RIGHT-ALIGNED FULL EXPLODED VIEW STORY #2 -->
+      <div id="overlay-60" class="story-panel pointer-events-none opacity-0 absolute inset-x-4 bottom-28 sm:bottom-24 lg:inset-x-auto lg:right-6 lg:bottom-auto lg:top-1/2 lg:-translate-y-1/2 lg:max-w-xs p-5 sm:p-6 rounded-2xl backdrop-blur-md"
+           style="background:rgba(255, 255, 255, 0.84);border:1px solid rgba(19, 27, 46, 0.12);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+        <div class="font-mono text-[11px] uppercase tracking-widest mb-1.5" style="color:#0D9488;">02 / Internal Architecture</div>
+        <h2 class="font-display text-xl sm:text-2xl font-bold tracking-tight mb-2" style="color:#131B2E;">
+          Every Layer Built for Comfort
+        </h2>
+        <p class="text-xs sm:text-sm leading-relaxed" style="color:#525B70;">
+          Capture high-value implant, aligner, and cosmetic inquiries after clinic hours with 24/7 mobile self-scheduling and automated SMS reminders.
+        </p>
+      </div>
+
+      <!-- 90% SCROLL: CENTERED REASSEMBLED CTA -->
+      <div id="overlay-90" class="story-panel opacity-0 absolute inset-x-4 sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 bottom-28 sm:bottom-20 text-center max-w-xl w-auto sm:w-full">
+        <div class="p-5 sm:p-7 rounded-2xl backdrop-blur-md"
+             style="background:rgba(255, 255, 255, 0.84);border:1px solid rgba(19, 27, 46, 0.12);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+          <div class="font-mono text-[11px] uppercase tracking-widest mb-1.5" style="color:#0D9488;">03 / Seamless Experience</div>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight mb-4" style="color:#131B2E;">
+            Book Your Visit at Yorkview Family Dental Clinic.
+          </h2>
+          <div class="flex flex-wrap items-center justify-center gap-3">
+            <button onclick="openBookingModal('Book Appointment Online')"
+                    class="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl text-xs sm:text-sm font-semibold transition hover:opacity-90"
+                    style="background:#0D9488;color:#FFFFFF;">
+              Book Appointment Online
+            </button>
+            <a href="#services" class="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl text-xs sm:text-sm font-medium border transition hover:opacity-80"
+               style="border-color:rgba(19, 27, 46, 0.12);color:#131B2E;">
+              Explore Treatments
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- REDUCED MOTION / MANUAL FRAME SCRUBBAR -->
+      <div class="absolute bottom-16 sm:bottom-4 left-1/2 -translate-x-1/2 sm:left-6 sm:translate-x-0 z-20 flex items-center gap-3 px-3.5 py-1.5 rounded-full backdrop-blur-md text-[11px] font-mono whitespace-nowrap"
+           style="background:rgba(255, 255, 255, 0.84);border:1px solid rgba(19, 27, 46, 0.12);color:#525B70;">
+        <span id="frame-readout" class="whitespace-nowrap">FRAME 01 / 72</span>
+        <input id="manual-scrub" type="range" min="0" max="71" value="0" aria-label="Scrub product disassembly frame"
+               class="w-24 sm:w-28 accent-current cursor-pointer" style="color:#0D9488;" />
       </div>
     </div>
   </section>
 
-  <!-- DARK INDIGO FOOTER -->
-  <footer class="bg-[#231B54] text-white/75 py-12">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-      <div>
-        <div class="mb-2"><span class="inline-flex items-center gap-2.5 min-w-0"><svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="11" fill="#F9669D"/><path d="M14 13c0-2.5 2-4 4-3.5 1.3.3 2 .8 2 .8s.7-.5 2-.8c2-.5 4 1 4 3.5 0 4-1.5 7-2 11-.3 2.5-1.5 3.5-2.5 3.5-.8 0-1.2-1.5-1.5-3.5-.3 2-.7 3.5-1.5 3.5-1 0-2.2-1-2.5-3.5-.5-4-2-7-2-11z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="29" cy="11" r="3" fill="#F9E31A"/></svg><span class="font-bold tracking-tight truncate leading-none" style="color:#ffffff;">Yorkview Family Dental Clinic</span></span></div>
-        <div class="text-xs">1107 Bay St., Toronto, ON M5S 2B3, Canada · +1 437-476-4622</div>
+  <!-- ===================================================================== -->
+  <!-- SECTION 2: COMPONENT BREAKDOWN & CRAFT ARCHITECTURE                   -->
+  <!-- ===================================================================== -->
+  <section id="architecture" class="py-24 px-5 sm:px-8 border-t" style="border-color:rgba(19, 27, 46, 0.12);">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-2xl mb-14">
+        <div class="font-mono text-xs uppercase tracking-widest mb-3" style="color:#0D9488;">
+          Serene Porcelain Clinical Studio
+        </div>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-4" style="color:#131B2E;">
+          Inside Yorkview Family Dental Clinic&rsquo;s Experience
+        </h2>
+        <p class="text-base leading-relaxed" style="color:#525B70;">
+          Every detail of how Yorkview Family Dental Clinic serves Toronto&mdash;deconstructed into clear layers built for conversion and lasting trust.
+        </p>
       </div>
-      <div class="text-xs">© 2026 Yorkview Family Dental Clinic. Gentle Modern Dentistry.</div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#FFFFFF;border:1px solid rgba(19, 27, 46, 0.12);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#0EA5E9;box-shadow:0 0 14px #0EA5E9;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#0D9488;">DNT-01</div>
+            <div class="font-semibold text-base mb-1" style="color:#131B2E;">Translucent Zirconia Enamel</div>
+            <div class="text-xs leading-relaxed" style="color:#525B70;">Hand-layered monolithic ceramic matched to natural light refraction</div>
+          </div>
+        </div>
+        
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#FFFFFF;border:1px solid rgba(19, 27, 46, 0.12);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#0D9488;box-shadow:0 0 14px #0D9488;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#0D9488;">DNT-02</div>
+            <div class="font-semibold text-base mb-1" style="color:#131B2E;">3D CBCT Digital Fit Core</div>
+            <div class="text-xs leading-relaxed" style="color:#525B70;">Sub-20 micron intraoral scan eliminating messy putty impressions</div>
+          </div>
+        </div>
+        
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#FFFFFF;border:1px solid rgba(19, 27, 46, 0.12);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#64748B;box-shadow:0 0 14px #64748B;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#0D9488;">DNT-03</div>
+            <div class="font-semibold text-base mb-1" style="color:#131B2E;">Custom Titanium Abutment</div>
+            <div class="text-xs leading-relaxed" style="color:#525B70;">Precision-milled collar engineered for zero gum irritation</div>
+          </div>
+        </div>
+        
+        <div class="rounded-xl p-5 flex items-start gap-4" style="background:#FFFFFF;border:1px solid rgba(19, 27, 46, 0.12);">
+          <div class="w-3 h-3 rounded-full mt-1.5 shrink-0" style="background:#1E293B;box-shadow:0 0 14px #1E293B;"></div>
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#0D9488;">DNT-04</div>
+            <div class="font-semibold text-base mb-1" style="color:#131B2E;">Biocompatible Root Fixture</div>
+            <div class="text-xs leading-relaxed" style="color:#525B70;">Guided placement architecture with 24/7 online patient scheduling</div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 3: CONVERSION BENTO GRID & CAPABILITIES                       -->
+  <!-- ===================================================================== -->
+  <section id="services" class="py-24 px-5 sm:px-8 border-t" style="border-color:rgba(19, 27, 46, 0.12);background:#EAE7DF;">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <div class="font-mono text-xs uppercase tracking-widest mb-3" style="color:#0D9488;">
+            Built Around Your Customers
+          </div>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-tight" style="color:#131B2E;">
+            Designed to Turn Visits Into Revenue
+          </h2>
+        </div>
+        <button onclick="openBookingModal('Book Appointment Online')"
+                class="self-start md:self-auto px-6 py-3 rounded-xl text-sm font-semibold transition hover:opacity-90"
+                style="background:#0D9488;color:#FFFFFF;">
+          Book Appointment Online
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <article onclick="openBookingModal('24/7 Self-Serve Patient Booking')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#FFFFFF;border:1px solid rgba(19, 27, 46, 0.12);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#EAE7DF;color:#0D9488;">01</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#0D9488;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Cormorant Garamond',serif;color:#131B2E;">24/7 Self-Serve Patient Booking</h3>
+          <p class="text-sm leading-relaxed" style="color:#525B70;">Patients searching at night lock in checkups or emergency slots without waiting for front desk.</p>
+        </article>
+        
+        <article onclick="openBookingModal('Cosmetic &amp; Aligner Lead Funnels')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#FFFFFF;border:1px solid rgba(19, 27, 46, 0.12);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#EAE7DF;color:#0D9488;">02</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#0D9488;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Cormorant Garamond',serif;color:#131B2E;">Cosmetic &amp; Aligner Lead Funnels</h3>
+          <p class="text-sm leading-relaxed" style="color:#525B70;">Dedicated visual explainers for whitening, veneers, and clear aligners that convert consultations.</p>
+        </article>
+        
+        <article onclick="openBookingModal('SSL &amp; HIPAA-Ready Trust Polish')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#FFFFFF;border:1px solid rgba(19, 27, 46, 0.12);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#EAE7DF;color:#0D9488;">03</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#0D9488;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Cormorant Garamond',serif;color:#131B2E;">SSL &amp; HIPAA-Ready Trust Polish</h3>
+          <p class="text-sm leading-relaxed" style="color:#525B70;">Eliminate browser &#x27;Not Secure&#x27; warnings and win immediate confidence from new families.</p>
+        </article>
+        
+        <article onclick="openBookingModal('Automated No-Show Reduction')" class="group cursor-pointer rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                 style="background:#FFFFFF;border:1px solid rgba(19, 27, 46, 0.12);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs tracking-widest uppercase px-2.5 py-1 rounded-md"
+                  style="background:#EAE7DF;color:#0D9488;">04</span>
+            <span class="text-xs font-medium opacity-60 group-hover:opacity-100 transition" style="color:#0D9488;">Explore &rarr;</span>
+          </div>
+          <h3 class="text-xl font-semibold tracking-tight mb-2.5" style="font-family:'Cormorant Garamond',serif;color:#131B2E;">Automated No-Show Reduction</h3>
+          <p class="text-sm leading-relaxed" style="color:#525B70;">Instant calendar confirmations and reminders that keep every hygiene &amp; doctor chair filled.</p>
+        </article>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 4: VERIFIED GOOGLE REPUTATION & DIRECT CONTACT                -->
+  <!-- ===================================================================== -->
+  <section id="reviews" class="py-24 px-5 sm:px-8 border-t" style="border-color:rgba(19, 27, 46, 0.12);">
+    <div class="max-w-5xl mx-auto rounded-3xl p-8 sm:p-12"
+         style="background:#FFFFFF;border:1px solid rgba(19, 27, 46, 0.12);box-shadow:0 20px 50px rgba(19,27,46,0.08);">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7">
+          <div class="font-mono text-xs uppercase tracking-widest mb-3" style="color:#0D9488;">
+            Verified Local Reputation &middot; 4.8 ★ (164+ Google Reviews)
+          </div>
+          <blockquote class="font-display text-2xl sm:text-3xl italic leading-snug mb-6" style="color:#131B2E;">
+            &ldquo;Defo would recommend Yorkview Dental if you’re looking for a dentist! Dr. Morshedi did an amazing job with my fillings and is great to chat with. All the staff I met were super friendly — they even taught me a lot of teeth-cleaning tips…&rdquo;
+          </blockquote>
+          <div class="text-sm space-y-1.5" style="color:#525B70;">
+            <div><strong style="color:#131B2E;">Location:</strong> 1107 Bay St., Toronto, ON M5S 2B3, Canada</div>
+            <div><strong style="color:#131B2E;">Direct Line:</strong> <a href="tel:14374764622" class="underline">+1 437-476-4622</a></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 rounded-2xl p-6" style="background:#EAE7DF;border:1px solid rgba(19, 27, 46, 0.12);">
+          <div class="font-mono text-[11px] uppercase tracking-widest mb-2" style="color:#0D9488;">Instant Request</div>
+          <h3 class="font-display text-2xl font-bold mb-4" style="color:#131B2E;">Connect with Yorkview Family Dental Clinic</h3>
+          <form onsubmit="submitPreviewForm(event)" class="space-y-3">
+            <input id="inline-name" name="full_name" type="text" required aria-label="Your Full Name" placeholder="Your Full Name"
+                   class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+                   style="background:#FFFFFF;border-color:rgba(19, 27, 46, 0.12);color:#131B2E;" />
+            <input id="inline-contact" name="contact" type="tel" required aria-label="Phone or Email" placeholder="Phone or Email"
+                   class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+                   style="background:#FFFFFF;border-color:rgba(19, 27, 46, 0.12);color:#131B2E;" />
+            <button type="submit" class="w-full py-3 rounded-lg text-sm font-semibold transition hover:opacity-90"
+                    style="background:#0D9488;color:#FFFFFF;">
+              Book Appointment Online
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 px-5 sm:px-8 border-t text-xs" style="border-color:rgba(19, 27, 46, 0.12);color:#525B70;">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>&copy; 2026 Yorkview Family Dental Clinic &middot; Toronto &middot; Dental clinic</div>
+      <div class="font-mono">Custom Interactive Concept by Zai Ebad</div>
     </div>
   </footer>
-  
-  <!-- INTERACTIVE BOOKING / QUOTE MODAL -->
+
+  <!-- INTERACTIVE BOOKING MODAL -->
   <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
-    <div onclick="closeBookingModal()" class="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"></div>
-    <div class="relative bg-white text-slate-900 rounded-2xl max-w-md w-full p-7 sm:p-8 shadow-2xl border border-slate-200">
-      <button onclick="closeBookingModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">×</button>
-      <div class="text-[11px] font-bold uppercase tracking-widest mb-1" style="color:#F9669D;">Yorkview Family Dental Clinic</div>
-      <h3 class="text-2xl font-bold tracking-tight mb-1 text-slate-900">Book Your Dental Visit</h3>
-      <p class="text-xs text-slate-500 mb-6">Our Toronto clinic coordinator will confirm your time shortly.</p>
-      <form onsubmit="submitPreviewForm(event)" class="space-y-3.5">
-        <input id="modal-service-input" type="text" placeholder="Service or Request" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <input type="tel" required placeholder="Phone Number" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <input type="date" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2" />
-        <button type="submit" class="w-full py-3 rounded-lg text-sm font-bold shadow-md transition hover:opacity-90" style="background:#F9669D;color:#ffffff;">
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-black/65 backdrop-blur-sm"></div>
+    <div class="relative rounded-2xl max-w-md w-full p-7 shadow-2xl"
+         style="background:#FFFFFF;border:1px solid rgba(19, 27, 46, 0.12);color:#131B2E;">
+      <button onclick="closeBookingModal()" aria-label="Close"
+              class="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm"
+              style="background:#EAE7DF;color:#131B2E;">&times;</button>
+      <div class="font-mono text-[11px] uppercase tracking-widest mb-1" style="color:#0D9488;">Yorkview Family Dental Clinic</div>
+      <h3 class="font-display text-2xl font-bold mb-1">Request Confirmation</h3>
+      <p class="text-xs mb-5" style="color:#525B70;">Interactive preview — live bookings go straight to Yorkview Family Dental Clinic&rsquo;s inbox &amp; phone.</p>
+      <form onsubmit="submitPreviewForm(event)" class="space-y-3">
+        <input id="modal-service-input" name="service" type="text" aria-label="Service" placeholder="Service"
+               class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+               style="background:#EAE7DF;border-color:rgba(19, 27, 46, 0.12);color:#131B2E;" />
+        <input id="modal-name-input" name="full_name" type="text" required aria-label="Full Name" placeholder="Full Name"
+               class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+               style="background:#EAE7DF;border-color:rgba(19, 27, 46, 0.12);color:#131B2E;" />
+        <input id="modal-phone-input" name="phone" type="tel" required aria-label="Phone Number" placeholder="Phone Number"
+               class="w-full px-3.5 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2"
+               style="background:#EAE7DF;border-color:rgba(19, 27, 46, 0.12);color:#131B2E;" />
+        <button type="submit" class="w-full py-3 rounded-lg text-sm font-semibold transition hover:opacity-90"
+                style="background:#0D9488;color:#FFFFFF;">
           Confirm Request
         </button>
       </form>
     </div>
   </div>
 
-  <!-- SUBTLE DISMISSIBLE STUDIO PREVIEW BADGE -->
-  <div id="studio-preview-badge" class="fixed bottom-4 right-4 z-40 max-w-sm bg-slate-950/95 backdrop-blur-md text-white px-4 py-3 rounded-xl shadow-2xl border border-white/15 flex items-center gap-3 text-xs">
-    <div class="leading-snug min-w-0">
-      <div class="font-semibold text-white truncate">Preview for Yorkview Family Dental Clinic</div>
-      <div class="text-slate-400 text-[11px]">Crafted by Zai Ebad · Ready for your domain</div>
+  <!-- STUDIO PREVIEW BAR -->
+  <div id="studio-preview-badge" class="fixed bottom-3 inset-x-3 sm:inset-x-auto sm:bottom-4 sm:right-4 z-40 px-4 py-2.5 rounded-xl shadow-2xl border flex items-center justify-between sm:justify-start gap-3 text-xs backdrop-blur-md"
+       style="background:rgba(255, 255, 255, 0.84);border-color:rgba(19, 27, 46, 0.12);color:#131B2E;">
+    <div class="min-w-0 leading-snug">
+      <div class="font-semibold whitespace-nowrap">Interactive Demo &middot; Zai Ebad</div>
+      <div class="text-[11px] whitespace-nowrap" style="color:#525B70;">Ready to launch in 48h</div>
     </div>
-    <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20custom%20website%20preview%20you%20designed%20for%20Yorkview%20Family%20Dental%20Clinic%20and%20would%20love%20to%20discuss%20launching%20it%20on%20our%20domain." target="_blank" class="shrink-0 px-3 py-1.5 rounded-lg bg-white text-slate-950 font-bold hover:bg-slate-200 transition">
-      Launch Site
-    </a>
-    <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="text-slate-400 hover:text-white text-base leading-none px-1">×</button>
+    <div class="flex items-center gap-2 shrink-0">
+      <a href="https://wa.me/923293246454?text=Hi%20Zai%21%20I%20just%20viewed%20the%20interactive%20scrollytelling%20preview%20you%20created%20for%20Yorkview%20Family%20Dental%20Clinic%20and%20would%20love%20to%20launch%20it." target="_blank" class="px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap transition hover:opacity-90"
+         style="background:#0D9488;color:#FFFFFF;">
+        Launch Site
+      </a>
+      <button onclick="document.getElementById('studio-preview-badge').remove()" aria-label="Dismiss" class="px-1 text-base leading-none opacity-70 hover:opacity-100">&times;</button>
+    </div>
   </div>
 
   <script>
+    (function () {
+      const TOTAL_FRAMES = 72;
+      const CONFIG = {
+        archetype: "dental",
+        bg: "#F3F2ED",
+        surface: "#FFFFFF",
+        accent: "#0D9488",
+        rim: "#0EA5E9",
+        text: "#131B2E",
+        muted: "#525B70",
+        isDark: false,
+        layers: [{"code": "DNT-01", "name": "Translucent Zirconia Enamel", "spec": "Hand-layered monolithic ceramic matched to natural light refraction", "color": "#0EA5E9"}, {"code": "DNT-02", "name": "3D CBCT Digital Fit Core", "spec": "Sub-20 micron intraoral scan eliminating messy putty impressions", "color": "#0D9488"}, {"code": "DNT-03", "name": "Custom Titanium Abutment", "spec": "Precision-milled collar engineered for zero gum irritation", "color": "#64748B"}, {"code": "DNT-04", "name": "Biocompatible Root Fixture", "spec": "Guided placement architecture with 24/7 online patient scheduling", "color": "#1E293B"}],
+        startImgUrl: "../assets/scrollytelling/dental_start.webp",
+        explodedImgUrl: "../assets/scrollytelling/dental_exploded.webp"
+      };
+
+      const stage = document.getElementById("scrolly-stage");
+      const canvas = document.getElementById("product-canvas");
+      const ctx = canvas.getContext("2d");
+      const loader = document.getElementById("scrolly-loader");
+      const loaderPct = document.getElementById("loader-pct");
+      const readout = document.getElementById("frame-readout");
+      const manualScrub = document.getElementById("manual-scrub");
+
+      const ov0 = document.getElementById("overlay-0");
+      const ov30 = document.getElementById("overlay-30");
+      const ov60 = document.getElementById("overlay-60");
+      const ov90 = document.getElementById("overlay-90");
+
+      const frames = new Array(TOTAL_FRAMES);
+      let loadedImages = { start: null, exploded: null };
+      let isReady = false;
+      let targetProgress = 0;
+      let currentProgress = 0;
+      let cssW = window.innerWidth;
+      let cssH = window.innerHeight;
+      let manualMode = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      function loadImage(url) {
+        return new Promise((resolve) => {
+          if (!url) return resolve(null);
+          const img = new Image();
+          img.onload = () => {
+            if (img.decode) {
+              img.decode().then(() => resolve(img)).catch(() => resolve(img));
+            } else {
+              resolve(img);
+            }
+          };
+          img.onerror = () => resolve(null);
+          img.src = url;
+        });
+      }
+
+      function drawContainImage(c, img, w, h, scaleExtra, yOffset) {
+        if (!img || !img.naturalWidth) return;
+        const padX = w * 0.06;
+        const padY = h * 0.06;
+        const availW = Math.max(120, w - padX * 2);
+        const availH = Math.max(160, h - padY * 2);
+        const ratio = Math.min(availW / img.naturalWidth, availH / img.naturalHeight) * scaleExtra;
+        const dw = img.naturalWidth * ratio;
+        const dh = img.naturalHeight * ratio;
+        const cx = w / 2;
+        const cy = h / 2 + yOffset;
+        const dx = cx - dw / 2;
+        const dy = cy - dh / 2;
+
+        // Elliptical unit-circle mask scaled strictly inside dw/2 and dh/2
+        // guarantees alpha reaches exact 0.0 BEFORE touching any image edge.
+        const tmp = document.createElement("canvas");
+        tmp.width = w;
+        tmp.height = h;
+        const tc = tmp.getContext("2d");
+        tc.drawImage(img, dx, dy, dw, dh);
+        tc.globalCompositeOperation = "destination-in";
+        tc.save();
+        tc.translate(cx, cy);
+        tc.scale(Math.max(dw * 0.47, 60), Math.max(dh * 0.44, 60));
+        const mask = tc.createRadialGradient(0, 0, 0.56, 0, 0, 1.0);
+        mask.addColorStop(0, "rgba(0,0,0,1)");
+        mask.addColorStop(0.74, "rgba(0,0,0,0.88)");
+        mask.addColorStop(1, "rgba(0,0,0,0)");
+        tc.fillStyle = mask;
+        tc.fillRect(-1.5, -1.5, 3, 3);
+        tc.restore();
+
+        c.drawImage(tmp, 0, 0);
+      }
+
+      function drawAutoExplodedAssembly(c, cx, cy, baseR, explode, frameRatio) {
+        const spread = explode * Math.min(baseR * 0.92, 130);
+        // 1. Cross-drilled Carbon-Ceramic Rotor Disc (left-center)
+        const rotorX = cx - spread * 0.25;
+        c.save();
+        c.translate(rotorX, cy);
+        c.scale(0.82, 1.0);
+        const discGrad = c.createRadialGradient(0, 0, baseR * 0.35, 0, 0, baseR);
+        discGrad.addColorStop(0, "#1E222A");
+        discGrad.addColorStop(0.75, "#333944");
+        discGrad.addColorStop(1, "#12151A");
+        c.beginPath();
+        c.arc(0, 0, baseR, 0, Math.PI * 2);
+        c.fillStyle = discGrad;
+        c.fill();
+        c.lineWidth = 2;
+        c.strokeStyle = "#64748B";
+        c.stroke();
+
+        // Cross-drilled vents
+        c.fillStyle = "#050505";
+        for (let a = 0; a < 16; a++) {
+          const ang = (a / 16) * Math.PI * 2 + frameRatio * 0.4;
+          for (let rStep = 0.54; rStep <= 0.86; rStep += 0.16) {
+            c.beginPath();
+            c.arc(Math.cos(ang) * baseR * rStep, Math.sin(ang) * baseR * rStep, 2.5, 0, Math.PI * 2);
+            c.fill();
+          }
+        }
+        c.restore();
+
+        // 2. Forged CNC Billet Hat (separated forward-left)
+        const hatX = cx - spread * 0.95;
+        c.save();
+        c.translate(hatX, cy);
+        c.scale(0.78, 1.0);
+        const hatGrad = c.createLinearGradient(-baseR * 0.4, -baseR * 0.4, baseR * 0.4, baseR * 0.4);
+        hatGrad.addColorStop(0, "#94A3B8");
+        hatGrad.addColorStop(1, "#334155");
+        c.beginPath();
+        c.arc(0, 0, baseR * 0.42, 0, Math.PI * 2);
+        c.fillStyle = hatGrad;
+        c.fill();
+        c.lineWidth = 1.6;
+        c.strokeStyle = "#E2E8F0";
+        c.stroke();
+        c.beginPath();
+        c.arc(0, 0, baseR * 0.16, 0, Math.PI * 2);
+        c.fillStyle = CONFIG.bg;
+        c.fill();
+        c.restore();
+
+        // 3. Anodized Crimson 6-Piston Monoblock Caliper Arc (separated right)
+        const calX = cx + spread * 0.85;
+        c.save();
+        c.translate(calX, cy);
+        c.beginPath();
+        c.arc(0, 0, baseR * 0.92, -0.72, 0.72);
+        c.arc(0, 0, baseR * 0.58, 0.72, -0.72, true);
+        c.closePath();
+        const calGrad = c.createLinearGradient(baseR * 0.4, -baseR * 0.7, baseR * 0.95, baseR * 0.7);
+        calGrad.addColorStop(0, "#EF4444");
+        calGrad.addColorStop(0.5, "#B91C1C");
+        calGrad.addColorStop(1, "#7F1D1D");
+        c.fillStyle = calGrad;
+        c.fill();
+        c.lineWidth = 1.6;
+        c.strokeStyle = "#FCA5A5";
+        c.stroke();
+        c.restore();
+      }
+
+      function drawCoffeeExplodedAssembly(c, cx, cy, baseW, explode) {
+        const spread = explode * Math.min(baseW * 0.28, 72);
+        const layers = [
+          { y: -1.45, w: 0.76, h: 0.22, fillTop: "#F59E0B", fillBot: "#B45309", rim: "#FDE68A" }, // Crema crown
+          { y: -0.5, w: 0.68, h: 0.18, fillTop: "#78350F", fillBot: "#451A03", rim: "#D97706" },  // Ristretto core
+          { y: 0.48, w: 0.84, h: 0.24, fillTop: "#D6D3D1", fillBot: "#78716C", rim: "#A8A29E" },  // Steel filter basket
+          { y: 1.45, w: 0.94, h: 0.28, fillTop: "#B84A27", fillBot: "#5C2412", rim: "#D97706" },  // Walnut & brass base
+        ];
+        layers.forEach((ly) => {
+          const py = cy + ly.y * (20 + spread);
+          const rw = baseW * ly.w;
+          const rh = rw * ly.h;
+          c.save();
+          c.shadowColor = "rgba(35, 23, 16, 0.18)";
+          c.shadowBlur = 22;
+          c.shadowOffsetY = 10;
+          const grad = c.createLinearGradient(cx - rw / 2, py, cx + rw / 2, py);
+          grad.addColorStop(0, ly.fillTop);
+          grad.addColorStop(1, ly.fillBot);
+          c.beginPath();
+          c.ellipse(cx, py, rw / 2, rh / 2, 0, 0, Math.PI * 2);
+          c.fillStyle = grad;
+          c.fill();
+          c.shadowColor = "transparent";
+          c.lineWidth = 1.6;
+          c.strokeStyle = ly.rim;
+          c.stroke();
+          c.restore();
+        });
+      }
+
+      function drawProceduralAssembly(c, w, h, explodeAmount, frameRatio, yOffset) {
+        const cx = w / 2;
+        const cy = h / 2 + yOffset;
+        const baseW = Math.min(w * 0.42, 340);
+
+        const glow = c.createRadialGradient(cx, cy, 12, cx, cy, baseW * 1.15);
+        glow.addColorStop(0, CONFIG.accent + "28");
+        glow.addColorStop(0.6, CONFIG.accent + "0C");
+        glow.addColorStop(1, "rgba(0,0,0,0)");
+        c.fillStyle = glow;
+        c.fillRect(0, 0, w, h);
+
+        if (CONFIG.archetype === "auto") {
+          drawAutoExplodedAssembly(c, cx, cy, Math.min(w, h) * 0.20, explodeAmount, frameRatio);
+          return;
+        }
+        if (CONFIG.archetype === "coffee_bakery") {
+          drawCoffeeExplodedAssembly(c, cx, cy, baseW, explodeAmount);
+          return;
+        }
+
+        // Shaded 3D extruded architectural / precision discs for remaining archetypes
+        const layers = CONFIG.layers;
+        const count = layers.length;
+        const baseH = baseW * 0.30;
+        for (let i = count - 1; i >= 0; i--) {
+          const lyr = layers[i];
+          const normIdx = i - (count - 1) / 2;
+          const maxSpread = Math.min(h * 0.10, 68);
+          const py = cy + normIdx * (14 + explodeAmount * maxSpread);
+          const layerScale = 1 - i * 0.04;
+          const rw = baseW * layerScale;
+          const rh = baseH * layerScale;
+
+          c.save();
+          c.shadowColor = CONFIG.isDark ? "rgba(0,0,0,0.65)" : "rgba(15,23,42,0.14)";
+          c.shadowBlur = 24;
+          c.shadowOffsetY = 12;
+          const grad = c.createLinearGradient(cx - rw / 2, py - rh / 2, cx + rw / 2, py + rh / 2);
+          grad.addColorStop(0, CONFIG.isDark ? "#23262F" : "#FFFFFF");
+          grad.addColorStop(1, CONFIG.isDark ? "#101218" : "#DFDBD0");
+          c.beginPath();
+          c.ellipse(cx, py, rw / 2, rh / 2, 0, 0, Math.PI * 2);
+          c.fillStyle = grad;
+          c.fill();
+          c.shadowColor = "transparent";
+          c.lineWidth = 1.6;
+          c.strokeStyle = lyr.color;
+          c.stroke();
+          c.restore();
+        }
+      }
+
+      function drawOppositeCallouts(c, w, h, t, explode) {
+        // Draw precision callouts ONLY on wide desktop (>=1200px) and strictly on the
+        // opposite side of the active story card so zero overlap occurs.
+        if (w < 1200 || explode < 0.32) return;
+        const showRight = t < 0.45; // #overlay-30 is on the left
+        const side = showRight ? 1 : -1;
+        const alpha = Math.min(1, (explode - 0.32) / 0.25);
+
+        CONFIG.layers.forEach((lyr, origIdx) => {
+          const matchesSide = showRight ? (origIdx % 2 === 0) : (origIdx % 2 === 1);
+          if (!matchesSide) return;
+          const yPos = h * (0.24 + origIdx * 0.17);
+          const xStart = w / 2 + side * Math.min(155, w * 0.11);
+          const xEnd = w / 2 + side * Math.min(265, w * 0.19);
+          c.save();
+          c.globalAlpha = alpha * 0.9;
+          c.strokeStyle = lyr.color;
+          c.lineWidth = 1.4;
+          c.beginPath();
+          c.moveTo(xStart, yPos);
+          c.lineTo(xEnd, yPos);
+          c.stroke();
+
+          c.fillStyle = lyr.color;
+          c.beginPath();
+          c.arc(xStart, yPos, 3, 0, Math.PI * 2);
+          c.fill();
+
+          c.fillStyle = CONFIG.text;
+          c.font = "600 12px 'JetBrains Mono', monospace";
+          c.textAlign = side > 0 ? "left" : "right";
+          c.fillText(lyr.code + " · " + lyr.name, xEnd + side * 10, yPos + 4);
+          c.restore();
+        });
+      }
+
+      function preRenderFrame(index, frameW, frameH) {
+        const off = document.createElement("canvas");
+        off.width = frameW;
+        off.height = frameH;
+        const oc = off.getContext("2d");
+
+        oc.fillStyle = CONFIG.bg;
+        oc.fillRect(0, 0, frameW, frameH);
+
+        const t = index / (TOTAL_FRAMES - 1);
+        let explode = 0;
+        if (t <= 0.60) {
+          explode = Math.sin((t / 0.60) * (Math.PI / 2));
+        } else {
+          explode = Math.cos(((t - 0.60) / 0.40) * (Math.PI / 2));
+        }
+        explode = Math.max(0, Math.min(1, explode));
+
+        // At 0% scroll, nudge product downward so upper-center #overlay-0 sits in clean air
+        const heroDrop = Math.max(0, 1 - t / 0.22) * Math.min(frameH * 0.22, 175);
+
+        if (loadedImages.start && loadedImages.exploded) {
+          // Crisp transition window (0.24..0.42) eliminates muddy mid-scroll ghosting
+          const blend = Math.max(0, Math.min(1, (explode - 0.24) / 0.18));
+          if (blend < 0.99) {
+            oc.save();
+            oc.globalAlpha = 1 - blend;
+            drawContainImage(oc, loadedImages.start, frameW, frameH, 0.80 + explode * 0.08, heroDrop);
+            oc.restore();
+          }
+          if (blend > 0.01) {
+            oc.save();
+            oc.globalAlpha = blend;
+            drawContainImage(oc, loadedImages.exploded, frameW, frameH, 0.88 + explode * 0.07, 0);
+            oc.restore();
+          }
+          drawOppositeCallouts(oc, frameW, frameH, t, explode);
+        } else if (loadedImages.start) {
+          const blend = Math.max(0, Math.min(1, (explode - 0.24) / 0.20));
+          if (blend < 0.99) {
+            oc.save();
+            oc.globalAlpha = 1 - blend;
+            drawContainImage(oc, loadedImages.start, frameW, frameH, 0.80 + explode * 0.08, heroDrop);
+            oc.restore();
+          }
+          if (blend > 0.01) {
+            oc.save();
+            oc.globalAlpha = blend;
+            drawProceduralAssembly(oc, frameW, frameH, explode, t, 0);
+            oc.restore();
+          }
+          drawOppositeCallouts(oc, frameW, frameH, t, explode);
+        } else {
+          drawProceduralAssembly(oc, frameW, frameH, explode, t, heroDrop);
+          drawOppositeCallouts(oc, frameW, frameH, t, explode);
+        }
+
+        return off;
+      }
+
+      function paintFrameIndex(idx) {
+        const frame = frames[idx];
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.fillStyle = CONFIG.bg;
+        ctx.fillRect(0, 0, cssW, cssH);
+        if (frame) {
+          ctx.drawImage(frame, 0, 0, cssW, cssH);
+        }
+      }
+
+      function resizeAndRebuildFrames() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        cssW = Math.max(320, canvas.clientWidth || window.innerWidth);
+        cssH = Math.max(480, canvas.clientHeight || window.innerHeight);
+        canvas.width = Math.round(cssW * dpr);
+        canvas.height = Math.round(cssH * dpr);
+
+        for (let i = 0; i < TOTAL_FRAMES; i++) {
+          frames[i] = preRenderFrame(i, cssW, cssH);
+        }
+        const idx = Math.max(0, Math.min(TOTAL_FRAMES - 1, Math.round(currentProgress * (TOTAL_FRAMES - 1))));
+        paintFrameIndex(idx);
+      }
+
+      function updateStoryOverlays(p) {
+        const fadeBand = (val, start, peakStart, peakEnd, end) => {
+          if (val < start || val > end) return 0;
+          if (val >= peakStart && val <= peakEnd) return 1;
+          if (val < peakStart) return (val - start) / (peakStart - start);
+          return (end - val) / (end - peakEnd);
+        };
+
+        // Strictly separated bands so #overlay-30 & #overlay-60 never overlap
+        const a0 = fadeBand(p, -0.05, 0.0, 0.13, 0.21);
+        const a30 = fadeBand(p, 0.22, 0.27, 0.37, 0.43);
+        const a60 = fadeBand(p, 0.48, 0.54, 0.67, 0.74);
+        const a90 = fadeBand(p, 0.78, 0.85, 1.0, 1.05);
+
+        ov0.style.opacity = a0.toFixed(3);
+        ov0.style.transform = `translateY(${(1 - a0) * 14}px)`;
+
+        ov30.style.opacity = a30.toFixed(3);
+        ov60.style.opacity = a60.toFixed(3);
+
+        ov90.style.opacity = a90.toFixed(3);
+        ov90.style.pointerEvents = a90 > 0.35 ? "auto" : "none";
+      }
+
+      function renderLoop() {
+        if (!isReady) return;
+        currentProgress += (targetProgress - currentProgress) * 0.18;
+        const idx = Math.max(0, Math.min(TOTAL_FRAMES - 1, Math.round(currentProgress * (TOTAL_FRAMES - 1))));
+        paintFrameIndex(idx);
+        readout.textContent = "FRAME " + String(idx + 1).padStart(2, "0") + " / " + TOTAL_FRAMES;
+        manualScrub.value = idx;
+        updateStoryOverlays(currentProgress);
+        requestAnimationFrame(renderLoop);
+      }
+
+      function onScrollUpdate() {
+        if (manualMode) return;
+        const rect = stage.getBoundingClientRect();
+        const scrollable = stage.offsetHeight - window.innerHeight;
+        if (scrollable <= 0) return;
+        const scrolled = -rect.top;
+        targetProgress = Math.max(0, Math.min(1, scrolled / scrollable));
+      }
+
+      manualScrub.addEventListener("input", (e) => {
+        manualMode = true;
+        targetProgress = Number(e.target.value) / (TOTAL_FRAMES - 1);
+      });
+
+      window.addEventListener("scroll", () => {
+        manualMode = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        onScrollUpdate();
+      }, { passive: true });
+
+      let resizeTimer = null;
+      window.addEventListener("resize", () => {
+        if (!isReady) return;
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(resizeAndRebuildFrames, 100);
+      });
+
+      async function boot() {
+        loaderPct.textContent = "25%";
+        const [sImg, eImg] = await Promise.all([
+          loadImage(CONFIG.startImgUrl),
+          loadImage(CONFIG.explodedImgUrl),
+        ]);
+        loadedImages.start = sImg;
+        loadedImages.exploded = eImg;
+        loaderPct.textContent = "75%";
+
+        onScrollUpdate();
+        currentProgress = targetProgress;
+        resizeAndRebuildFrames();
+        updateStoryOverlays(currentProgress);
+        loaderPct.textContent = "100%";
+        isReady = true;
+
+        loader.style.opacity = "0";
+        setTimeout(() => loader.remove(), 420);
+        requestAnimationFrame(renderLoop);
+      }
+
+      boot();
+    })();
+
     function openBookingModal(serviceName) {
-      const m = document.getElementById('booking-modal');
-      const inp = document.getElementById('modal-service-input');
+      const m = document.getElementById("booking-modal");
+      const inp = document.getElementById("modal-service-input");
       if (inp && serviceName) inp.value = serviceName;
-      m.classList.remove('hidden');
-      m.classList.add('flex');
-      document.body.style.overflow = 'hidden';
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+      document.body.style.overflow = "hidden";
     }
     function closeBookingModal() {
-      const m = document.getElementById('booking-modal');
-      m.classList.add('hidden');
-      m.classList.remove('flex');
-      document.body.style.overflow = '';
+      const m = document.getElementById("booking-modal");
+      if (!m || m.classList.contains("hidden")) return;
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+      document.body.style.overflow = "";
     }
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeBookingModal();
+    });
     function submitPreviewForm(e) {
       e.preventDefault();
       closeBookingModal();
-      const t = document.createElement('div');
-      t.className = 'fixed top-5 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15';
-      t.innerHTML = '<div class="font-bold mb-1">Interactive Booking Preview</div><div class="text-slate-300">Once live on Yorkview Family Dental Clinic\'s domain, every enquiry lands directly in your email &amp; phone. Click <strong>Launch Site</strong> below to claim it.</div>';
+      const t = document.createElement("div");
+      t.className = "fixed top-20 right-5 z-50 bg-slate-950 text-white px-5 py-4 rounded-xl shadow-2xl max-w-sm text-xs leading-relaxed border border-white/15";
+      t.innerHTML = "<div class='font-bold mb-1'>Interactive Preview Confirmed</div><div class='text-slate-300'>When live on Yorkview Family Dental Clinic&rsquo;s domain, every inquiry lands directly in your inbox &amp; phone.</div>";
       document.body.appendChild(t);
-      setTimeout(() => t.remove(), 5500);
+      setTimeout(() => t.remove(), 5000);
     }
-    // Smooth Scroll-Reveal Observer
-    const revObs = new IntersectionObserver((entries) => {
-      entries.forEach((en) => {
-        if (en.isIntersecting) {
-          en.target.classList.add('is-visible');
-          revObs.unobserve(en.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach((el) => revObs.observe(el));
   </script>
-
 </body>
 </html>
