@@ -3,21 +3,10 @@ from pathlib import Path
 from typing import Any, Dict, Tuple
 
 from config import settings
-from workers.themes_a import (
-    render_dentist,
-    render_law,
-    render_plumber,
-    render_restaurant,
-    render_salon,
+from workers.creative_director import (
+    detect_creative_archetype,
+    render_scrollytelling_demo_html,
 )
-from workers.themes_b import (
-    render_auto,
-    render_gym,
-    render_hotel,
-    render_medspa,
-    render_roofing,
-)
-from workers.themes_common import prepare_lead_context
 
 
 def make_demo_slug(lead_id: int, business_name: str) -> str:
@@ -98,38 +87,28 @@ def detect_niche(category: str, business_name: str) -> str:
     return "law"
 
 
-THEME_RENDERERS = {
-    "dentist": render_dentist,
-    "plumber": render_plumber,
-    "restaurant": render_restaurant,
-    "salon": render_salon,
-    "law": render_law,
-    "roofing": render_roofing,
-    "hotel": render_hotel,
-    "medspa": render_medspa,
-    "gym": render_gym,
-    "auto": render_auto,
-}
-
-
 class DemoWebsiteGenerator:
     """
-    10-Theme Browser-Inspected Studio Website Generator:
-    Renders bespoke, responsive, interactive category websites matching each of the
-    10 inspected reference design systems (exact hex palettes, Google Fonts, hover
-    transitions, keyframe animations, fresh photography, and custom dynamic SVG logos).
-    Uses 0 extra LLM tokens/credits per lead.
+    Autonomous Creative Director & Product-Specific Scrollytelling Generator:
+    Renders bespoke, responsive, interactive category websites tailored to each
+    lead's brand & product—featuring a 400vh sticky HTML5 Canvas exploded-view
+    disassembly/reassembly hero, industry-matched palette & typography, and
+    conversion-focused booking/ordering UX. Uses 0 extra LLM credits per lead.
     """
 
     def get_public_demo_url(self, lead_id: int, business_name: str) -> str:
         slug = make_demo_slug(lead_id, business_name)
         return f"{settings.PUBLIC_PAGES_URL}/demos/{slug}.html"
 
-    def render_demo_html(self, lead: Dict[str, Any], asset_prefix: str = "../assets/themes") -> str:
-        niche = detect_niche(lead.get("category", ""), lead.get("business_name", ""))
-        ctx = prepare_lead_context(lead, asset_prefix=asset_prefix)
-        renderer = THEME_RENDERERS.get(niche, render_law)
-        return renderer(ctx)
+    def render_demo_html(
+        self, lead: Dict[str, Any], asset_prefix: str = "../assets/scrollytelling"
+    ) -> str:
+        return render_scrollytelling_demo_html(
+            lead=lead,
+            asset_prefix=asset_prefix,
+            owner_whatsapp=settings.AGENCY_OWNER_WHATSAPP,
+            owner_email=settings.GMAIL_ADDRESS,
+        )
 
     def generate_demo_for_lead(self, lead: Dict[str, Any]) -> Tuple[str, Path]:
         lead_id = int(lead.get("id") or 0)
@@ -138,7 +117,7 @@ class DemoWebsiteGenerator:
 
         settings.DEMOS_DIR.mkdir(parents=True, exist_ok=True)
         out_path = settings.DEMOS_DIR / f"{slug}.html"
-        html_content = self.render_demo_html(lead, asset_prefix="../assets/themes")
+        html_content = self.render_demo_html(lead, asset_prefix="../assets/scrollytelling")
         out_path.write_text(html_content, encoding="utf-8")
 
         public_url = f"{settings.PUBLIC_PAGES_URL}/demos/{slug}.html"

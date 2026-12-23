@@ -134,12 +134,26 @@ class GmailWorker:
             line_str = line.strip()
             if not line_str:
                 continue
-            # If the line is already a signoff or contains developer signature, format naturally
+            escaped = html_lib.escape(line_str)
+            # Convert https:// URLs into clean clickable links for inbox usability
+            linked = re.sub(
+                r"(https?://[^\s<]+)",
+                r'<a href="\1" style="color:#0f766e;font-weight:600;text-decoration:underline;">\1</a>',
+                escaped,
+            )
             paragraphs.append(
-                f"<p style=\"margin:0 0 14px 0;font-size:15px;line-height:1.65;color:#1e293b;\">{html_lib.escape(line_str)}</p>"
+                f'<p style="margin:0 0 14px 0;font-size:15px;line-height:1.65;color:#1e293b;">{linked}</p>'
             )
 
         body_html = "".join(paragraphs)
+        has_sig = "zai ebad" in body_text.lower()
+        sig_block = "" if has_sig else """
+    <div style="margin-top:24px;padding-top:14px;border-top:1px solid #e2e8f0;font-size:13px;color:#64748b;line-height:1.6;">
+      <strong style="color:#0f172a;font-size:14px;">Zai Ebad</strong><br/>
+      Independent Full-Stack Web & App Developer<br/>
+      WhatsApp / Direct: <a href="https://wa.me/923293246454" style="color:#0d9488;text-decoration:none;font-weight:600;">+92 329 3246454 (03293246454)</a><br/>
+      Email: <a href="mailto:zaiebad56@gmail.com" style="color:#6366f1;text-decoration:none;">zaiebad56@gmail.com</a>
+    </div>"""
 
         return f"""<!DOCTYPE html>
 <html>
@@ -150,12 +164,7 @@ class GmailWorker:
 <body style="margin:0;padding:16px 8px;background-color:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1e293b;-webkit-font-smoothing:antialiased;">
   <div style="max-width:620px;margin:0 auto;line-height:1.65;font-size:15px;color:#1e293b;">
     {body_html}
-    <div style="margin-top:24px;padding-top:14px;border-top:1px solid #e2e8f0;font-size:13px;color:#64748b;line-height:1.6;">
-      <strong style="color:#0f172a;font-size:14px;">Zai Ebad</strong><br/>
-      Independent Full-Stack Web & App Developer<br/>
-      📱 WhatsApp / Direct: <a href="https://wa.me/923293246454" style="color:#0d9488;text-decoration:none;font-weight:600;">+92 329 3246454 (03293246454)</a><br/>
-      📧 Email: <a href="mailto:zaiebad56@gmail.com" style="color:#6366f1;text-decoration:none;">zaiebad56@gmail.com</a>
-    </div>
+    {sig_block}
   </div>
 </body>
 </html>"""

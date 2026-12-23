@@ -295,7 +295,7 @@ async def serve_dynamic_ai_mockup_preview(lead_id: int):
     if not lead:
         raise HTTPException(status_code=404, detail="Lead not found")
 
-    html = demo_generator.render_demo_html(lead, asset_prefix="/assets/themes")
+    html = demo_generator.render_demo_html(lead, asset_prefix="/assets/scrollytelling")
     return HTMLResponse(content=html)
 
 

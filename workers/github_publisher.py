@@ -13,6 +13,7 @@ from workers.demo_generator import demo_generator, detect_niche
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 THEMES_ASSETS_DIR = BASE_DIR / "docs" / "assets" / "themes"
+SCROLLY_ASSETS_DIR = BASE_DIR / "docs" / "assets" / "scrollytelling"
 
 
 def _get_github_token() -> str:
@@ -169,7 +170,9 @@ A modern, responsive, high-converting **{cat}** web application designed and eng
             self._put_file(client, headers, final_repo, ".nojekyll", b"", "chore: disable jekyll for clean static hosting")
 
             for asset_file in referenced_assets:
-                local_path = THEMES_ASSETS_DIR / asset_file
+                local_path = SCROLLY_ASSETS_DIR / asset_file
+                if not local_path.exists():
+                    local_path = THEMES_ASSETS_DIR / asset_file
                 if local_path.exists() and local_path.is_file():
                     self._put_file(
                         client,

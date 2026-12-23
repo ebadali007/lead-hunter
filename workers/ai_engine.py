@@ -6,6 +6,7 @@ import httpx
 
 from config import settings
 from database import db
+from workers.creative_director import build_creative_direction
 
 
 class AIEngine:
@@ -188,11 +189,14 @@ class AIEngine:
         has_website = bool(website)
         demo_url = (lead.get("demo_url") or "").strip()
         buying_signal = (lead.get("buying_signal") or "").strip()
+        cd = build_creative_direction(lead)
+        product_focus = cd["profile"]["product_name"]
+        aesthetic_label = cd["profile"]["aesthetic_label"]
 
         knowledge = settings.get_knowledge_base()
 
         prompt = f"""
-You are an Independent Web & App Developer writing short, high-converting 2026 Value-First outreach messages (NO generic agency fluff!).
+You are an Independent Creative Web & App Developer writing short, high-converting 2026 Value-First outreach messages (NO generic agency fluff!).
 Analyze this scraped business lead and return a strict JSON object.
 
 LEAD DETAILS:
@@ -203,24 +207,24 @@ LEAD DETAILS:
 - Customer Review Snippet: {reviews_snippet or "Strong local customer reputation"}
 - Website URL: {website or "NONE (NO WEBSITE)"}
 - Detected Buying Signal: {buying_signal or "Digital conversion upgrade"}
-- LIVE CUSTOM DEMO WEBSITE BUILT FOR THEM: {demo_url or "Ready to share on request"}
+- Bespoke Creative Direction Built: {aesthetic_label} ({product_focus})
+- LIVE CUSTOM SCROLLYTELLING DEMO WEBSITE BUILT FOR THEM: {demo_url or "Ready to share on request"}
 
 TECHNICAL AUDIT METRICS:
 {json.dumps(technical_audit, indent=2)}
 
 INSTRUCTIONS (2026 VALUE-FIRST SPEC-DEMO STRATEGY):
 1. If the business has NO website, priority MUST be "HIGH_PRIORITY" and audit_score should be 15.
-2. Keep every message ULTRA-SHORT (max 4–5 crisp lines), natural, and 100% human-sounding.
-3. VALUE-FIRST HOOK: Instead of pitching services, show them the LIVE CUSTOM DEMO WEBSITE you ALREADY built specifically for {business_name}: {demo_url}
-   - Mention their real {rating}★ Google reviews in {location} and the specific gap ({buying_signal or "mobile booking/ordering"}).
-   - Include the clickable demo link ({demo_url}) directly with a zero-pressure "Pay only if you love it" / no-strings-attached angle!
-4. HIGH-OPEN SUBJECT LINE (lowercase, conversational):
-   * "built a quick website preview for {business_name}"
-   * "made a free mobile demo for {business_name}"
-5. Also write:
+2. Keep every message crisp (5-7 short readable lines), natural, and 100% human-sounding.
+3. VALUE-FIRST HOOK: Reference their specific craft/product ({product_focus}), their real {rating}★ Google reviews in {location}, and the exact gap found ({buying_signal or "mobile booking/ordering"}).
+4. Highlight the LIVE CUSTOM SCROLLYTELLING PREVIEW you already built specifically for {business_name} ({demo_url})—mentioning the interactive scroll showcase and direct 0%-commission booking/ordering flow with a zero-pressure "Pay only if you love it" angle.
+5. HIGH-OPEN SUBJECT LINE (lowercase, conversational):
+   * "built an interactive preview for {business_name}"
+   * "custom website concept for {business_name} ({location.split(',')[0].strip()})"
+6. Also write:
    - "whatsapp_message": Ultra-short 2-3 sentence friendly WhatsApp message including {demo_url}
    - "dm_message": Punchy 2-sentence Instagram DM / Facebook / Contact Form message including {demo_url}
-6. Sign off email cleanly as:
+7. Sign off email cleanly as:
    Best,
    Zai Ebad
    Independent Web & App Developer
@@ -256,11 +260,19 @@ RETURN ONLY VALID JSON WITH THIS EXACT SCHEMA:
         business_name = lead.get("business_name", "there")
         category = lead.get("category", "Business")
         location = lead.get("location", "your area")
+        city = location.split(",")[0].strip() or "your area"
         rating = lead.get("rating") or 4.6
         reviews_count = lead.get("reviews_count") or 35
         website = (lead.get("website") or "").strip()
         demo_url = (lead.get("demo_url") or "").strip()
-        demo_line = f"Here is the live interactive demo I built for you: {demo_url}" if demo_url else "Mind if I send the live demo link over?"
+        cd = build_creative_direction(lead)
+        product_focus = cd["profile"]["product_name"]
+        aesthetic_label = cd["profile"]["aesthetic_label"]
+        demo_line = (
+            f"Live Interactive Preview: {demo_url}"
+            if demo_url
+            else "Mind if I send the live interactive preview link over?"
+        )
         demo_short = f" 👉 {demo_url}" if demo_url else ""
 
         if not website:
@@ -270,32 +282,32 @@ RETURN ONLY VALID JSON WITH THIS EXACT SCHEMA:
                 "Missing mobile web presence for customers searching on smartphones",
             ]
             solutions = [
-                f"Launch a fast, mobile-first website for {business_name} in 48 hours",
-                "Integrate direct commission-free online ordering / booking + WhatsApp alerts",
+                f"Launch a bespoke {aesthetic_label} website for {business_name} in 48 hours",
+                "Integrate interactive scroll product storytelling + 0% commission booking/ordering",
                 "Optimize Local SEO to capture top Google Maps & organic search traffic",
             ]
             priority = "HIGH_PRIORITY"
             score = 15
-            summary = f"{business_name} has a strong {rating}★ local reputation ({reviews_count} reviews) in {location}, but has no website or direct online booking/ordering system."
-            email_subject = f"built a quick website preview for {business_name}"
+            summary = f"{business_name} has a strong {rating}★ local reputation ({reviews_count} reviews) in {city}, but has no website or direct online booking/ordering system."
+            email_subject = f"built an interactive preview for {business_name} ({city})"
             email_body = (
                 f"Hi {business_name} team (quick note for the owner),\n\n"
-                f"Saw your {rating}★ Google reviews ({reviews_count}+) in {location}, and noticed there isn't a website or online booking link attached to your profile yet.\n\n"
-                f"I spent 10 minutes building a free, modern mobile website preview specifically for {business_name} — no strings attached:\n"
+                f"Saw your {rating}★ Google reviews ({reviews_count}+) in {city} and noticed there isn't an official website or direct booking link attached to your profile yet.\n\n"
+                f"Instead of sending a generic pitch, I designed a custom {aesthetic_label} concept around {business_name}'s {product_focus.lower()}—complete with an interactive scroll-driven showcase and 1-tap direct booking:\n"
                 f"{demo_line}\n\n"
-                f"If you like how it looks, I can customize it and put it live on your domain in 48 hours (pay only if you love it). If not, no worries at all!\n\n"
+                f"Scroll through the top section to see the layers expand and reassemble. If you love how it feels, I can customize every detail and launch it on your domain in 48 hours (pay only if you love it). If not, no worries at all!\n\n"
                 f"Best,\n"
                 f"Zai Ebad\n"
                 f"Independent Web & App Developer\n"
                 f"WhatsApp: +92 329 3246454"
             )
             wa_msg = (
-                f"Hi {business_name} team! Saw your awesome {rating}★ reviews in {location} and noticed you don't have a website linked on Google yet. "
-                f"I put together a free custom mobile website preview just for {business_name} — take a quick look:{demo_short} "
+                f"Hi {business_name} team! Saw your awesome {rating}★ reviews in {city} and noticed you don't have a website linked on Google yet. "
+                f"I put together a custom interactive scrollytelling website preview built around {business_name} — take a quick look:{demo_short} "
                 f"Zero obligation — let me know if you'd like me to launch it for you!"
             )
             dm_msg = (
-                f"Hey {business_name}! Love your {rating}★ reviews in {location}. I noticed you don't have a website linked yet so I built a quick free mobile website preview for you:{demo_short} — let me know what you think!"
+                f"Hey {business_name}! Love your {rating}★ reviews in {city}. I built a custom interactive website preview tailored to your brand:{demo_short} — scroll down to see the product showcase, let me know what you think!"
             )
         else:
             issues = technical_audit.get("detected_issues") or [
@@ -304,8 +316,8 @@ RETURN ONLY VALID JSON WITH THIS EXACT SCHEMA:
                 "Missing instant WhatsApp / AI lead capture widget on landing page",
             ]
             solutions = [
-                "Modernize UI/UX with a <1.5s mobile-first responsive layout",
-                "Add integrated direct online booking / ordering system with automated alerts",
+                f"Upgrade to a bespoke {aesthetic_label} experience with <1.5s mobile load speed",
+                "Add scroll-linked product storytelling + 0% commission online booking/ordering",
                 "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries",
             ]
             score = int(technical_audit.get("technical_score", 52))
@@ -313,25 +325,25 @@ RETURN ONLY VALID JSON WITH THIS EXACT SCHEMA:
             summary = f"Website ({website}) is live, but our technical audit found {len(issues)} conversion bottlenecks including {', '.join(issues[:2])}."
             issue_highlight = issues[0].lower() if issues else "mobile loading speed"
             clean_domain = website.replace("https://", "").replace("http://", "").split("/")[0].replace("www.", "")
-            email_subject = f"made a quick mobile redesign preview for {business_name}"
+            email_subject = f"custom interactive concept for {business_name}"
             email_body = (
                 f"Hi {business_name} team (quick note for the owner),\n\n"
-                f"Loved seeing your {rating}★ reviews in {location}, so I checked out {clean_domain} on my phone and noticed {issue_highlight}.\n\n"
-                f"Instead of sending a long pitch, I spent 10 minutes building a free, faster mobile concept preview for {business_name}:\n"
+                f"Loved seeing your {rating}★ reputation ({reviews_count}+ reviews) in {city}, so I checked {clean_domain} on mobile and noticed {issue_highlight}.\n\n"
+                f"Rather than just listing issues, I crafted a bespoke {aesthetic_label} website concept tailored to {business_name}'s {product_focus.lower()}—featuring an interactive scroll-driven product showcase and 1-tap direct booking:\n"
                 f"{demo_line}\n\n"
-                f"If you like it, I can customize it and launch it in 48 hours (pay only if you love it). If not, zero pressure!\n\n"
+                f"When you scroll the opening showcase, the layers separate and reassemble smoothly—and every CTA goes straight to your inbox with 0% third-party fees. If you'd like to customize and launch it in 48 hours, pay only if you love it. Zero pressure!\n\n"
                 f"Best,\n"
                 f"Zai Ebad\n"
                 f"Independent Web & App Developer\n"
                 f"WhatsApp: +92 329 3246454"
             )
             wa_msg = (
-                f"Hi {business_name} team! Saw your {rating}★ reviews in {location} and noticed a quick mobile conversion gap on {clean_domain}. "
-                f"I put together a free modernized website preview for {business_name} — check it out here:{demo_short} "
+                f"Hi {business_name} team! Saw your {rating}★ reviews in {city} and noticed a quick mobile conversion gap on {clean_domain}. "
+                f"I put together a custom interactive scrollytelling website preview for {business_name} — check it out here:{demo_short} "
                 f"No strings attached, let me know what you think!"
             )
             dm_msg = (
-                f"Hey {business_name}! Saw your {rating}★ reviews in {location} and whipped up a free modern mobile redesign preview for {clean_domain}:{demo_short} — zero pressure, just wanted to share!"
+                f"Hey {business_name}! Saw your {rating}★ reviews in {city} and whipped up an interactive scrollytelling website concept for {clean_domain}:{demo_short} — zero pressure, just wanted to share!"
             )
 
         return {
