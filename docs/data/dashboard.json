@@ -2,21 +2,21 @@
   "stats": {
     "date": "2026-12-23",
     "current_dow": 3,
-    "total_leads": 632,
-    "today_leads": 9,
-    "high_priority": 220,
+    "total_leads": 641,
+    "today_leads": 18,
+    "high_priority": 229,
     "hot_leads": 1,
-    "emails_today": 13,
+    "emails_today": 28,
     "daily_email_limit": 60,
     "whatsapps_today": 2,
     "daily_whatsapp_limit": 45,
-    "replies_today": 0,
-    "total_replies": 13,
+    "replies_today": 1,
+    "total_replies": 14,
     "leads_dow": {
       "0": 93,
       "1": 83,
       "2": 109,
-      "3": 96,
+      "3": 105,
       "4": 69,
       "5": 88,
       "6": 94
@@ -25,27 +25,27 @@
       "0": 150,
       "1": 108,
       "2": 110,
-      "3": 124,
+      "3": 139,
       "4": 102,
       "5": 127,
       "6": 156
     },
-    "lead_growth": "-11.9%",
-    "outreach_growth": "+12.7%",
+    "lead_growth": "-3.7%",
+    "outreach_growth": "+26.4%",
     "filter_counts": {
-      "all": 632,
-      "high_priority": 220,
+      "all": 641,
+      "high_priority": 229,
       "hot": 1,
-      "email_sent": 297,
+      "email_sent": 306,
       "wa_sent": 145,
-      "high_score": 332
+      "high_score": 340
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Miami, FL, USA",
-      "category": "Nightclubs & Cocktail Lounges",
+      "location": "London, UK",
+      "category": "Art Galleries & Custom Framing",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -979,6 +979,320 @@
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 649,
+      "business_name": "AYGUN",
+      "category": "Picture frame shop",
+      "location": "London, UK",
+      "phone": "+44 20 7704 1667",
+      "email": "example@mysite.com",
+      "website": "http://aygun.co.uk/",
+      "place_url": "https://www.google.com/maps/place/AYGUN/data=!4m7!3m6!1s0x48761b5d71e7866f:0x52567fc126df0f48!8m2!3d51.535078!4d-0.1035326!16s%2Fg%2F11f3vln7xs!19sChIJb4bncV0bdkgRSA_fJsF_VlI",
+      "address": "16 Camden Passage, London N1 8ED, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 71,
+      "reviews_snippet": "Picture framing is a craft, an art form and these guys are excellent. They are far from cheap but you pay for what you get. They enhance whatever you want framed, making forever pieces. They are extremely busy so be prepared for a long wait",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 237, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Fine Art Framing London | Bespoke Framers | AYGUN\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/aygun-649.html\", \"instagram_url\": \"https://www.instagram.com/aygun.london/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://www.aygun.co.uk/contact\", \"screenshot_url\": \"/screenshots/lead_649_aygun_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_649_aygun_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_649_aygun_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"AYGUN’s site is fast and mobile‑friendly, but it’s not secure and lacks instant chat, so visitors see a ‘Not Secure’ warning and can’t quickly connect. This gap erodes trust and limits online bookings.\", \"issues_found\": [\"Missing HTTPS/SSL certificate (Not Secure warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors\"], \"recommended_solutions\": [\"Add an HTTPS/SSL certificate to secure the site\", \"Integrate a WhatsApp or live chat widget for instant lead capture\", \"Optimize call‑to‑action placement to boost conversions\"], \"estimated_revenue_impact\": \"Securing the site and adding instant chat will reduce bounce, increase trust, and could lift online bookings by up to 15%.\"}",
+      "draft_email_subject": "built a quick website preview for AYGUN",
+      "draft_email_body": "Hey AYGUN, I just built a quick preview of your site that’s fully secure and mobile‑friendly.\nYour 4.7★ Google reviews deserve a site that feels safe – right now it shows ‘Not Secure’.\nCheck it out here: https://ebadali007.github.io/lead-hunter/demos/aygun-649.html\nNo cost unless you love it – I’ll add HTTPS and a chat widget if you’re happy.\nLet me know what you think!",
+      "draft_whatsapp_msg": "Hi there! I’ve put together a quick, secure demo of your site: https://ebadali007.github.io/lead-hunter/demos/aygun-649.html. Let me know if you’d like to add HTTPS and a chat widget – no cost unless you love it.",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-23 11:14:13",
+      "updated_at": "2026-12-23 11:19:26",
+      "screenshot_desktop": "/screenshots/lead_649_aygun_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_649_aygun_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/aygun.london/",
+      "facebook_url": "",
+      "contact_form_url": "https://www.aygun.co.uk/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/aygun-649.html",
+      "draft_dm_msg": "Hey AYGUN, I’ve built a free, secure preview of your site: https://ebadali007.github.io/lead-hunter/demos/aygun-649.html. Let me know if you’d like to add HTTPS and instant chat – no strings attached.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 237,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Fine Art Framing London | Bespoke Framers | AYGUN"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/aygun-649.html",
+        "instagram_url": "https://www.instagram.com/aygun.london/",
+        "facebook_url": "",
+        "contact_form_url": "https://www.aygun.co.uk/contact",
+        "screenshot_url": "/screenshots/lead_649_aygun_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_649_aygun_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_649_aygun_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "AYGUN’s site is fast and mobile‑friendly, but it’s not secure and lacks instant chat, so visitors see a ‘Not Secure’ warning and can’t quickly connect. This gap erodes trust and limits online bookings.",
+        "issues_found": [
+          "Missing HTTPS/SSL certificate (Not Secure warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors"
+        ],
+        "recommended_solutions": [
+          "Add an HTTPS/SSL certificate to secure the site",
+          "Integrate a WhatsApp or live chat widget for instant lead capture",
+          "Optimize call‑to‑action placement to boost conversions"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding instant chat will reduce bounce, increase trust, and could lift online bookings by up to 15%."
+      }
+    },
+    {
+      "id": 648,
+      "business_name": "Riverside Gallery & Framing",
+      "category": "Art gallery",
+      "location": "London, UK",
+      "phone": "+44 20 8878 0040",
+      "email": "art@riversidegallery.co.uk",
+      "website": "http://www.riversidegallery.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Riverside+Gallery+%26+Framing/data=!4m7!3m6!1s0x48760e58bc99f84f:0xb72e6ac5bc7218c9!8m2!3d51.473385!4d-0.2513602!16s%2Fg%2F1tksmvfm!19sChIJT_iZvFgOdkgRyRhyvMVqLrc",
+      "address": "36 Barnes High St, London SW13 9LP, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 31,
+      "reviews_snippet": "I had a great experience with Riverside Gallery.  Ruta, the owner, is so friendly, accommodating and generous, and Christine, one of the gallery framers, is an excellent choice for advice - she has a great eye and has been framing for …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 691, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Riverside Gallery & Framing - Art Gallery in Barnes, London\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/riverside-gallery-framing-648.html\", \"instagram_url\": \"https://www.instagram.com/riversidegallerybarnes/\", \"facebook_url\": \"https://www.facebook.com/Riversidegallerybarnes\", \"contact_form_url\": \"https://riversidegallery.co.uk/contact-us/\", \"screenshot_url\": \"/screenshots/lead_648_riverside_gallery_framing_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_648_riverside_gallery_framing_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_648_riverside_gallery_framing_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Riverside Gallery & Framing’s site is missing HTTPS, exposing visitors to security warnings, and lacks instant chat to convert traffic. These gaps reduce trust and limit lead capture, especially for a high‑rating art gallery in London.\", \"issues_found\": [\"Missing HTTPS/SSL certificate (site shows 'Not Secure')\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads\"], \"recommended_solutions\": [\"Add an SSL certificate to secure the site\", \"Integrate a WhatsApp or live chat widget for instant lead capture\", \"Maintain mobile friendliness and optimize load time\"], \"estimated_revenue_impact\": \"Securing the site and adding instant chat can boost visitor confidence, increase conversions by up to 20%, and drive more bookings/orders.\"}",
+      "draft_email_subject": "built a quick website preview for Riverside Gallery & Framing",
+      "draft_email_body": "Hi Ruta, I just built a quick preview for Riverside Gallery & Framing.\nIt shows your 4.8★ Google reviews and highlights the missing HTTPS warning.\nCheck it out here: https://ebadali007.github.io/lead-hunter/demos/riverside-gallery-framing-648.html\nPay only if you love it – no strings attached.\nLet me know what you think!",
+      "draft_whatsapp_msg": "Hey Ruta! I’ve put together a quick demo for Riverside Gallery & Framing that shows your 4.8★ reviews and the missing HTTPS issue. Take a look: https://ebadali007.github.io/lead-hunter/demos/riverside-gallery-framing-648.html – no cost unless you love it!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-23 11:14:13",
+      "updated_at": "2026-12-23 11:18:45",
+      "screenshot_desktop": "/screenshots/lead_648_riverside_gallery_framing_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_648_riverside_gallery_framing_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/riversidegallerybarnes/",
+      "facebook_url": "https://www.facebook.com/Riversidegallerybarnes",
+      "contact_form_url": "https://riversidegallery.co.uk/contact-us/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/riverside-gallery-framing-648.html",
+      "draft_dm_msg": "Hi Ruta, I’ve created a free mobile demo for Riverside Gallery & Framing that highlights your 4.8★ reviews and the missing HTTPS. Check it out: https://ebadali007.github.io/lead-hunter/demos/riverside-gallery-framing-648.html",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 691,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Riverside Gallery & Framing - Art Gallery in Barnes, London"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/riverside-gallery-framing-648.html",
+        "instagram_url": "https://www.instagram.com/riversidegallerybarnes/",
+        "facebook_url": "https://www.facebook.com/Riversidegallerybarnes",
+        "contact_form_url": "https://riversidegallery.co.uk/contact-us/",
+        "screenshot_url": "/screenshots/lead_648_riverside_gallery_framing_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_648_riverside_gallery_framing_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_648_riverside_gallery_framing_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Riverside Gallery & Framing’s site is missing HTTPS, exposing visitors to security warnings, and lacks instant chat to convert traffic. These gaps reduce trust and limit lead capture, especially for a high‑rating art gallery in London.",
+        "issues_found": [
+          "Missing HTTPS/SSL certificate (site shows 'Not Secure')",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add an SSL certificate to secure the site",
+          "Integrate a WhatsApp or live chat widget for instant lead capture",
+          "Maintain mobile friendliness and optimize load time"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding instant chat can boost visitor confidence, increase conversions by up to 20%, and drive more bookings/orders."
+      }
+    },
+    {
+      "id": 647,
+      "business_name": "La Galleria",
+      "category": "Picture frame shop",
+      "location": "London, UK",
+      "phone": "+44 20 8874 9838",
+      "email": "info@lagallerialondon.co.uk",
+      "website": "http://www.lagallerialondon.com/",
+      "place_url": "https://www.google.com/maps/place/La+Galleria/data=!4m7!3m6!1s0x48760f59026bcd31:0xc651e3499b53a60f!8m2!3d51.4443429!4d-0.1906347!16s%2Fg%2F1vn_yfns!19sChIJMc1rAlkPdkgRD6ZTm0njUcY",
+      "address": "298 Garratt Ln, London SW18 4EH, United Kingdom",
+      "rating": 4.6,
+      "reviews_count": 55,
+      "reviews_snippet": "A first class job from reliable, professional local framers. I brought in a Victorian frame which had separated when dropped. La Galleria was able to secure and fix the frame immediately. Very grateful as this was one of a pair. Big thank f",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 254, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"La Galleria\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/la-galleria-647.html\", \"instagram_url\": \"https://www.instagram.com/lagallerialondon/\", \"facebook_url\": \"https://www.facebook.com/LaGalleriaLondon\", \"contact_form_url\": \"http://www.lagallerialondon.com/contact\", \"screenshot_url\": \"/screenshots/lead_647_la_galleria_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_647_la_galleria_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_647_la_galleria_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"La Galleria’s site is functional but missing HTTPS, chat, and SEO, leaving potential customers wary and unconverted. The lack of secure, instant communication and local SEO hampers online bookings and trust.\", \"issues_found\": [\"Missing HTTPS/SSL security certificate\", \"No instant WhatsApp or 24/7 AI Live Chat widget\", \"Weak Local SEO setup (missing meta description or search‑optimized heading tags)\"], \"recommended_solutions\": [\"Implement HTTPS/SSL certificate\", \"Add instant WhatsApp or live chat widget\", \"Optimize local SEO with meta tags and structured data\"], \"estimated_revenue_impact\": \"Secure, chat‑enabled, SEO‑optimized site will boost trust, capture more leads, and increase online orders by up to 20%.\"}",
+      "draft_email_subject": "built a quick website preview for La Galleria",
+      "draft_email_body": "Hi there, I built a quick preview for La Galleria: https://ebadali007.github.io/lead-hunter/demos/la-galleria-647.html.\nYour 4.6★ Google reviews deserve a secure, chat‑ready site.\nThe demo shows how adding HTTPS and a WhatsApp widget can turn visitors into bookings.\nNo cost unless you love it—just a quick look.",
+      "draft_whatsapp_msg": "Hey! I made a free mobile demo for La Galleria: https://ebadali007.github.io/lead-hunter/demos/la-galleria-647.html. It shows how adding HTTPS and a chat widget can boost trust and bookings—no strings attached!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-23 11:14:13",
+      "updated_at": "2026-12-23 11:18:01",
+      "screenshot_desktop": "/screenshots/lead_647_la_galleria_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_647_la_galleria_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/lagallerialondon/",
+      "facebook_url": "https://www.facebook.com/LaGalleriaLondon",
+      "contact_form_url": "http://www.lagallerialondon.com/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/la-galleria-647.html",
+      "draft_dm_msg": "Check out this quick demo I built for La Galleria: https://ebadali007.github.io/lead-hunter/demos/la-galleria-647.html. It highlights how a secure, chat‑enabled site can turn browsers into customers—no cost unless you love it!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 254,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "La Galleria"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/la-galleria-647.html",
+        "instagram_url": "https://www.instagram.com/lagallerialondon/",
+        "facebook_url": "https://www.facebook.com/LaGalleriaLondon",
+        "contact_form_url": "http://www.lagallerialondon.com/contact",
+        "screenshot_url": "/screenshots/lead_647_la_galleria_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_647_la_galleria_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_647_la_galleria_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "La Galleria’s site is functional but missing HTTPS, chat, and SEO, leaving potential customers wary and unconverted. The lack of secure, instant communication and local SEO hampers online bookings and trust.",
+        "issues_found": [
+          "Missing HTTPS/SSL security certificate",
+          "No instant WhatsApp or 24/7 AI Live Chat widget",
+          "Weak Local SEO setup (missing meta description or search‑optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Implement HTTPS/SSL certificate",
+          "Add instant WhatsApp or live chat widget",
+          "Optimize local SEO with meta tags and structured data"
+        ],
+        "estimated_revenue_impact": "Secure, chat‑enabled, SEO‑optimized site will boost trust, capture more leads, and increase online orders by up to 20%."
+      }
+    },
+    {
+      "id": 641,
+      "business_name": "Reindeer Antiques",
+      "category": "Antique furniture store",
+      "location": "London, UK",
+      "phone": "+44 20 7937 3754",
+      "email": "info@reindeerantiques.co.uk",
+      "website": "http://www.reindeerantiques.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Reindeer+Antiques/data=!4m7!3m6!1s0x48760ff9ff5936a7:0xe7a5491a325229aa!8m2!3d51.504824!4d-0.19387!16s%2Fg%2F1tgdsm9c!19sChIJpzZZ__kPdkgRqilSMhpJpec",
+      "address": "81 Kensington Church St, London W8 4BG, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 6,
+      "reviews_snippet": "Lovely items and friendly service",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 337, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"London Specialists In Georgian Antique Furniture | Reindeer Antiques\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/reindeer-antiques-641.html\", \"instagram_url\": \"https://www.instagram.com/reindeerantique/\", \"facebook_url\": \"https://www.facebook.com/pages/Reindeer-Antiques/129658000478503\", \"contact_form_url\": \"http://www.reindeerantiques.co.uk/pages/contact\", \"screenshot_url\": \"/screenshots/lead_641_reindeer_antiques_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_641_reindeer_antiques_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_641_reindeer_antiques_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Reindeer Antiques has a solid 4.7★ Google rating and a mobile‑friendly site, but it’s still showing ‘Not Secure’ and lacks instant chat, hurting trust and lead capture.\", \"issues_found\": [\"Missing HTTPS/SSL certificate (site shows ‘Not Secure’)\", \"No instant WhatsApp or 24/7 AI live‑chat widget to convert visitors into leads\"], \"recommended_solutions\": [\"Add an SSL certificate to secure the site and remove the browser warning\", \"Integrate a WhatsApp or AI live‑chat widget for instant customer engagement\", \"Optimize the checkout flow for mobile to boost conversion rates\"], \"estimated_revenue_impact\": \"Securing the site and adding instant chat can reduce bounce, increase trust, and lift online orders by up to 15 %.\"}",
+      "draft_email_subject": "built a quick website preview for Reindeer Antiques",
+      "draft_email_body": "Hi there,\n\nI just built a quick, mobile‑ready demo for Reindeer Antiques that mirrors your 4.7★ reviews and fixes the ‘Not Secure’ warning. Check it out: https://ebadali007.github.io/lead-hunter/demos/reindeer-antiques-641.html\n\nPay only if you love it—no strings attached.\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hey! I’ve put together a free mobile demo for Reindeer Antiques that shows how a secure site and instant chat can boost trust. Take a look: https://ebadali007.github.io/lead-hunter/demos/reindeer-antiques-641.html",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-23 11:14:13",
+      "updated_at": "2026-12-23 11:14:23",
+      "screenshot_desktop": "/screenshots/lead_641_reindeer_antiques_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_641_reindeer_antiques_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/reindeerantique/",
+      "facebook_url": "https://www.facebook.com/pages/Reindeer-Antiques/129658000478503",
+      "contact_form_url": "http://www.reindeerantiques.co.uk/pages/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/reindeer-antiques-641.html",
+      "draft_dm_msg": "Just launched a quick demo for Reindeer Antiques—secure, mobile‑friendly, and ready to convert. Check it out: https://ebadali007.github.io/lead-hunter/demos/reindeer-antiques-641.html",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 337,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "London Specialists In Georgian Antique Furniture | Reindeer Antiques"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/reindeer-antiques-641.html",
+        "instagram_url": "https://www.instagram.com/reindeerantique/",
+        "facebook_url": "https://www.facebook.com/pages/Reindeer-Antiques/129658000478503",
+        "contact_form_url": "http://www.reindeerantiques.co.uk/pages/contact",
+        "screenshot_url": "/screenshots/lead_641_reindeer_antiques_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_641_reindeer_antiques_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_641_reindeer_antiques_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Reindeer Antiques has a solid 4.7★ Google rating and a mobile‑friendly site, but it’s still showing ‘Not Secure’ and lacks instant chat, hurting trust and lead capture.",
+        "issues_found": [
+          "Missing HTTPS/SSL certificate (site shows ‘Not Secure’)",
+          "No instant WhatsApp or 24/7 AI live‑chat widget to convert visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add an SSL certificate to secure the site and remove the browser warning",
+          "Integrate a WhatsApp or AI live‑chat widget for instant customer engagement",
+          "Optimize the checkout flow for mobile to boost conversion rates"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding instant chat can reduce bounce, increase trust, and lift online orders by up to 15 %."
       }
     },
     {
@@ -12269,7 +12583,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-17 12:11:39",
-      "updated_at": "2026-12-20 09:54:48",
+      "updated_at": "2026-12-23 11:09:04",
       "screenshot_desktop": "/screenshots/lead_52_city_dental_on_bay_desktop.png",
       "screenshot_mobile": "/screenshots/lead_52_city_dental_on_bay_mobile.png",
       "maps_screenshot": "",
@@ -12343,7 +12657,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-17 12:11:32",
-      "updated_at": "2026-12-20 23:02:56",
+      "updated_at": "2026-12-23 11:19:31",
       "screenshot_desktop": "/screenshots/lead_51_erin_oaks_children_s_dentistry_desktop.png",
       "screenshot_mobile": "/screenshots/lead_51_erin_oaks_children_s_dentistry_mobile.png",
       "maps_screenshot": "",
@@ -15429,6 +15743,84 @@
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 644,
+      "business_name": "SohoFrames and Print",
+      "category": "Picture frame shop",
+      "location": "London, UK",
+      "phone": "+44 20 7734 0855",
+      "email": "frames@sohoframes.com",
+      "website": "https://www.sohoframes.co.uk/?utm_source=google&utm_medium=click&utm_campaign=gbp",
+      "place_url": "https://www.google.com/maps/place/SohoFrames+and+Print/data=!4m7!3m6!1s0x487604d4e5891207:0xa2c067dd3ad63d50!8m2!3d51.5130481!4d-0.1359902!16s%2Fg%2F119t8893_!19sChIJBxKJ5dQEdkgRUD3WOt1nwKI",
+      "address": "8 Silver Pl, London W1F 0JU, United Kingdom",
+      "rating": 4.9,
+      "reviews_count": 135,
+      "reviews_snippet": "Incredible workmanship and quality. We wanted a very specific tray built for some azulejos that were purchased in Portugal. After some discussion on dimensions and finish, and some great wood recommendations from Chris, SohoFrames delivered",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 80,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 80, \"load_time_ms\": 807, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Picture frame shop\"], \"page_title\": \"Picture Frames, Custom Carved Framers in Soho, Central London\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/sohoframes-and-print-644.html\", \"instagram_url\": \"https://www.instagram.com/sohoframes/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://www.sohoframes.co.uk/contact-us/\", \"screenshot_url\": \"/screenshots/lead_644_sohoframes_and_print_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_644_sohoframes_and_print_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_644_sohoframes_and_print_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"SohoFrames and Print has a polished website but no direct, commission‑free ordering or booking flow, which means potential sales are slipping through the cracks. Their 4.9★ Google reviews show high customer trust, yet the missing checkout process limits conversion.\", \"issues_found\": [\"No direct online ordering or booking workflow\", \"Missing instant checkout for custom frames\", \"Potential lost sales due to lack of mobile‑friendly booking\"], \"recommended_solutions\": [\"Implement a commission‑free, instant booking and checkout system\", \"Integrate a custom order form with real‑time pricing and material recommendations\", \"Add a mobile‑optimized booking widget that syncs with inventory\"], \"estimated_revenue_impact\": \"Adding a seamless booking flow can lift conversion rates by up to 30%, turning positive reviews into immediate sales.\"}",
+      "draft_email_subject": "built a quick website preview for SohoFrames and Print",
+      "draft_email_body": "Hey there! I built a quick demo site for SohoFrames and Print that shows how a direct booking flow could turn your 4.9★ reviews into instant sales. Check it out: https://ebadali007.github.io/lead-hunter/demos/sohoframes-and-print-644.html – pay only if you love it, no strings attached.",
+      "draft_whatsapp_msg": "Hi! I created a free mobile demo for SohoFrames and Print that adds a direct booking flow to your site. Take a look: https://ebadali007.github.io/lead-hunter/demos/sohoframes-and-print-644.html – no cost unless you’re happy with it.",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-23 11:14:13",
+      "updated_at": "2026-12-23 11:16:02",
+      "screenshot_desktop": "/screenshots/lead_644_sohoframes_and_print_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_644_sohoframes_and_print_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/sohoframes/",
+      "facebook_url": "",
+      "contact_form_url": "https://www.sohoframes.co.uk/contact-us/",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/sohoframes-and-print-644.html",
+      "draft_dm_msg": "Just built a free demo for SohoFrames and Print that adds instant booking. Check it: https://ebadali007.github.io/lead-hunter/demos/sohoframes-and-print-644.html",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 80,
+          "load_time_ms": 807,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Picture frame shop"
+          ],
+          "page_title": "Picture Frames, Custom Carved Framers in Soho, Central London"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/sohoframes-and-print-644.html",
+        "instagram_url": "https://www.instagram.com/sohoframes/",
+        "facebook_url": "",
+        "contact_form_url": "https://www.sohoframes.co.uk/contact-us/",
+        "screenshot_url": "/screenshots/lead_644_sohoframes_and_print_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_644_sohoframes_and_print_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_644_sohoframes_and_print_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "SohoFrames and Print has a polished website but no direct, commission‑free ordering or booking flow, which means potential sales are slipping through the cracks. Their 4.9★ Google reviews show high customer trust, yet the missing checkout process limits conversion.",
+        "issues_found": [
+          "No direct online ordering or booking workflow",
+          "Missing instant checkout for custom frames",
+          "Potential lost sales due to lack of mobile‑friendly booking"
+        ],
+        "recommended_solutions": [
+          "Implement a commission‑free, instant booking and checkout system",
+          "Integrate a custom order form with real‑time pricing and material recommendations",
+          "Add a mobile‑optimized booking widget that syncs with inventory"
+        ],
+        "estimated_revenue_impact": "Adding a seamless booking flow can lift conversion rates by up to 30%, turning positive reviews into immediate sales."
       }
     },
     {
@@ -21900,6 +22292,312 @@
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 646,
+      "business_name": "BSMT Gallery",
+      "category": "Picture frame shop",
+      "location": "London, UK",
+      "phone": "+44 7944 857747",
+      "email": "hello@bsmt.co.uk",
+      "website": "https://www.bsmt.co.uk/picture-framing",
+      "place_url": "https://www.google.com/maps/place/BSMT+Gallery/data=!4m7!3m6!1s0x48761c8c16c9d021:0x7cc1c6d3be839a8e!8m2!3d51.5457405!4d-0.0759285!16s%2Fg%2F11bwylybln!19sChIJIdDJFowcdkgRjpqDvtPGwXw",
+      "address": "529 Kingsland Rd, London E8 4AR, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 144,
+      "reviews_snippet": "We’ve known BSMT Gallery for years. We regularly check out their artists and have bought a few prints over time. We’ve also had several artworks and prints framed there, and they’ve always done a great job. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 137, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"page_title\": \"Bespoke Picture Framing East London | Dalston, Hackney | BSMT\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/bsmt-gallery-646.html\", \"instagram_url\": \"https://www.instagram.com/bsmtspace/\", \"facebook_url\": \"https://www.facebook.com/bsmtspace\", \"contact_form_url\": \"https://www.bsmt.co.uk/contact\", \"screenshot_url\": \"/screenshots/lead_646_bsmt_gallery_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_646_bsmt_gallery_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_646_bsmt_gallery_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"BSMT Gallery has a solid website but lacks a mobile loyalty app and AI‑driven retention, limiting repeat customers. With 4.8★ reviews, a dedicated app could convert those positive experiences into more bookings.\", \"issues_found\": [\"Missing iOS/Android loyalty app\", \"No automated AI customer retention\", \"Limited mobile engagement\"], \"recommended_solutions\": [\"Build a native iOS/Android loyalty app with AI retention\", \"Integrate AI chat for personalized offers\", \"Add push notifications for promotions\"], \"estimated_revenue_impact\": \"Adds repeat bookings and boosts average order value by up to 15%.\"}",
+      "draft_email_subject": "built a quick website preview for BSMT Gallery",
+      "draft_email_body": "Hey there! I just built a quick preview for BSMT Gallery that showcases how a mobile loyalty app could boost your repeat customers. With your 4.8★ reviews, a dedicated app could turn those great reviews into more bookings. Check it out here: https://ebadali007.github.io/lead-hunter/demos/bsmt-gallery-646.html. No strings attached – pay only if you love it.\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi! I made a free mobile demo for BSMT Gallery that shows how a loyalty app could turn your 4.8★ reviews into repeat bookings. Take a look: https://ebadali007.github.io/lead-hunter/demos/bsmt-gallery-646.html. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-23 11:14:13",
+      "updated_at": "2026-12-23 11:17:20",
+      "screenshot_desktop": "/screenshots/lead_646_bsmt_gallery_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_646_bsmt_gallery_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/bsmtspace/",
+      "facebook_url": "https://www.facebook.com/bsmtspace",
+      "contact_form_url": "https://www.bsmt.co.uk/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bsmt-gallery-646.html",
+      "draft_dm_msg": "Hey BSMT Gallery, I built a quick mobile demo that turns your great reviews into repeat bookings. Check it out: https://ebadali007.github.io/lead-hunter/demos/bsmt-gallery-646.html.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 137,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+          ],
+          "page_title": "Bespoke Picture Framing East London | Dalston, Hackney | BSMT"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bsmt-gallery-646.html",
+        "instagram_url": "https://www.instagram.com/bsmtspace/",
+        "facebook_url": "https://www.facebook.com/bsmtspace",
+        "contact_form_url": "https://www.bsmt.co.uk/contact",
+        "screenshot_url": "/screenshots/lead_646_bsmt_gallery_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_646_bsmt_gallery_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_646_bsmt_gallery_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "BSMT Gallery has a solid website but lacks a mobile loyalty app and AI‑driven retention, limiting repeat customers. With 4.8★ reviews, a dedicated app could convert those positive experiences into more bookings.",
+        "issues_found": [
+          "Missing iOS/Android loyalty app",
+          "No automated AI customer retention",
+          "Limited mobile engagement"
+        ],
+        "recommended_solutions": [
+          "Build a native iOS/Android loyalty app with AI retention",
+          "Integrate AI chat for personalized offers",
+          "Add push notifications for promotions"
+        ],
+        "estimated_revenue_impact": "Adds repeat bookings and boosts average order value by up to 15%."
+      }
+    },
+    {
+      "id": 645,
+      "business_name": "Bermondsey Gallery",
+      "category": "Picture frame shop",
+      "location": "London, UK",
+      "phone": "+44 20 7231 3141",
+      "email": "info@bermondseygallery.co.uk",
+      "website": "https://bermondseygallery.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Bermondsey+Gallery/data=!4m7!3m6!1s0x487603473c105319:0x784e5de9bee72123!8m2!3d51.5003158!4d-0.0722972!16s%2Fg%2F11bttdd_04!19sChIJGVMQPEcDdkgRIyHnvuldTng",
+      "address": "29 Dockhead, London SE1 2BS, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 107,
+      "reviews_snippet": "I was looking for a framers near my home and found this one just using google maps. The reviews were positive so I popped down there for a look. It’s a small gallery displaying and selling artworks, with a framing set up at the back of the",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 432, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Bermondsey Gallery\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/bermondsey-gallery-645.html\", \"instagram_url\": \"https://www.instagram.com/bermondseygallery/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://bermondseygallery.co.uk/pages/framing#contact\", \"screenshot_url\": \"/screenshots/lead_645_bermondsey_gallery_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_645_bermondsey_gallery_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_645_bermondsey_gallery_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Bermondsey Gallery has a solid website but lacks instant messaging to capture leads. Adding a WhatsApp or AI chat widget could boost conversions and turn visitors into customers.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add a WhatsApp or AI live chat widget for instant lead capture\", \"Implement a 24/7 chat support to increase conversions\", \"Integrate chat with booking system\"], \"estimated_revenue_impact\": \"Adding instant chat can increase online orders by up to 15% by capturing leads instantly.\"}",
+      "draft_email_subject": "built a quick website preview for Bermondsey Gallery",
+      "draft_email_body": "Hi there, I built a quick website preview just for Bermondsey Gallery.\nYour 4.8★ Google reviews show you’re already great—here’s a live demo that adds instant WhatsApp chat to capture leads: https://ebadali007.github.io/lead-hunter/demos/bermondsey-gallery-645.html.\nNo cost unless you love it, no strings attached.\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hey! I’ve made a free mobile demo for Bermondsey Gallery that adds instant WhatsApp chat to turn visitors into customers. Check it out: https://ebadali007.github.io/lead-hunter/demos/bermondsey-gallery-645.html. Let me know if you like it!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-23 11:14:13",
+      "updated_at": "2026-12-23 11:16:45",
+      "screenshot_desktop": "/screenshots/lead_645_bermondsey_gallery_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_645_bermondsey_gallery_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/bermondseygallery/",
+      "facebook_url": "",
+      "contact_form_url": "https://bermondseygallery.co.uk/pages/framing#contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bermondsey-gallery-645.html",
+      "draft_dm_msg": "Hey Bermondsey Gallery! I built a quick demo that adds instant WhatsApp chat to boost conversions: https://ebadali007.github.io/lead-hunter/demos/bermondsey-gallery-645.html. No cost unless you love it!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 432,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Bermondsey Gallery"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bermondsey-gallery-645.html",
+        "instagram_url": "https://www.instagram.com/bermondseygallery/",
+        "facebook_url": "",
+        "contact_form_url": "https://bermondseygallery.co.uk/pages/framing#contact",
+        "screenshot_url": "/screenshots/lead_645_bermondsey_gallery_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_645_bermondsey_gallery_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_645_bermondsey_gallery_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Bermondsey Gallery has a solid website but lacks instant messaging to capture leads. Adding a WhatsApp or AI chat widget could boost conversions and turn visitors into customers.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add a WhatsApp or AI live chat widget for instant lead capture",
+          "Implement a 24/7 chat support to increase conversions",
+          "Integrate chat with booking system"
+        ],
+        "estimated_revenue_impact": "Adding instant chat can increase online orders by up to 15% by capturing leads instantly."
+      }
+    },
+    {
+      "id": 643,
+      "business_name": "The Southbank Art Company",
+      "category": "Picture frame shop",
+      "location": "London, UK",
+      "phone": "+44 20 7928 9722",
+      "email": "hello@southbankart.co.uk",
+      "website": "https://southbankart.co.uk/",
+      "place_url": "https://www.google.com/maps/place/The+Southbank+Art+Company/data=!4m7!3m6!1s0x487604a3103847bf:0x8a136c46bd55fce1!8m2!3d51.4970642!4d-0.1029795!16s%2Fg%2F1tf30wj9!19sChIJv0c4EKMEdkgR4fxVvUZsE4o",
+      "address": "21 London Rd, Elephant and Castle, London SE1 6JX, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 118,
+      "reviews_snippet": "A small but well stocked store! The staff is also very knowledgeable and helpful, especially if you’ve never really used some of the art supplies before. Will definitely be coming back to purchase more supplies.",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 335, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Picture Framing & Art Supplies | Conservation Specialists\\n – The Southbank Art Company\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-southbank-art-company-643.html\", \"instagram_url\": \"https://www.instagram.com/southbankartco/\", \"facebook_url\": \"https://facebook.com/southbankartco\", \"contact_form_url\": \"https://southbankart.co.uk/collections/notebooks\", \"screenshot_url\": \"/screenshots/lead_643_the_southbank_art_company_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_643_the_southbank_art_company_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_643_the_southbank_art_company_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"The Southbank Art Company has a solid website but lacks instant communication tools to capture leads. Adding a WhatsApp or AI live chat widget would turn visitors into customers faster.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add a WhatsApp or AI live chat widget for instant lead capture\", \"Integrate a booking system for framing appointments\", \"Optimize mobile UX for quick ordering\"], \"estimated_revenue_impact\": \"Adding instant chat can boost conversion by up to 15%, translating to higher framing orders and art supply sales.\"}",
+      "draft_email_subject": "built a quick website preview for The Southbank Art Company",
+      "draft_email_body": "Hi,\n\nI built a quick website preview just for The Southbank Art Company. It showcases a live demo that highlights your 4.7★ Google reviews and the upgrade gap you mentioned. Check it out here: https://ebadali007.github.io/lead-hunter/demos/the-southbank-art-company-643.html. No cost unless you love it—no strings attached. Let me know what you think!",
+      "draft_whatsapp_msg": "Hey! I put together a quick demo for The Southbank Art Company that shows how a WhatsApp or live chat widget could boost your conversions. Take a look: https://ebadali007.github.io/lead-hunter/demos/the-southbank-art-company-643.html. Let me know if you’d like to chat!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-23 11:14:13",
+      "updated_at": "2026-12-23 11:15:23",
+      "screenshot_desktop": "/screenshots/lead_643_the_southbank_art_company_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_643_the_southbank_art_company_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/southbankartco/",
+      "facebook_url": "https://facebook.com/southbankartco",
+      "contact_form_url": "https://southbankart.co.uk/collections/notebooks",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-southbank-art-company-643.html",
+      "draft_dm_msg": "I built a free mobile demo for The Southbank Art Company that highlights your 4.7★ reviews and a missing chat widget. Check it out: https://ebadali007.github.io/lead-hunter/demos/the-southbank-art-company-643.html.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 335,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Picture Framing & Art Supplies | Conservation Specialists\n – The Southbank Art Company"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-southbank-art-company-643.html",
+        "instagram_url": "https://www.instagram.com/southbankartco/",
+        "facebook_url": "https://facebook.com/southbankartco",
+        "contact_form_url": "https://southbankart.co.uk/collections/notebooks",
+        "screenshot_url": "/screenshots/lead_643_the_southbank_art_company_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_643_the_southbank_art_company_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_643_the_southbank_art_company_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "The Southbank Art Company has a solid website but lacks instant communication tools to capture leads. Adding a WhatsApp or AI live chat widget would turn visitors into customers faster.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add a WhatsApp or AI live chat widget for instant lead capture",
+          "Integrate a booking system for framing appointments",
+          "Optimize mobile UX for quick ordering"
+        ],
+        "estimated_revenue_impact": "Adding instant chat can boost conversion by up to 15%, translating to higher framing orders and art supply sales."
+      }
+    },
+    {
+      "id": 642,
+      "business_name": "Shapero Rare Books",
+      "category": "Rare book store",
+      "location": "London, UK",
+      "phone": "+44 20 7493 0876",
+      "email": "info@shapero.com",
+      "website": "https://shapero.com/?utm_source=local&utm_medium=organic&utm_campaign=20261127_AlwaysOn_Brand_All&utm_content=website",
+      "place_url": "https://www.google.com/maps/place/Shapero+Rare+Books/data=!4m7!3m6!1s0x4876052a58fa4089:0x20f8f51d9c26bfd5!8m2!3d51.514162!4d-0.146511!16s%2Fg%2F11b7q0hsm6!19sChIJiUD6WCoFdkgR1b8mnB31-CA",
+      "address": "94 New Bond St, London W1S 1SJ, United Kingdom",
+      "rating": 4.4,
+      "reviews_count": 90,
+      "reviews_snippet": "It’s an antic book store on ground floor with a tiny art gallery underground ⭐️ really enjoyed both for its aesthetics …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 296, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Shapero Rare Books. Rare & Antiquarian Books, London\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/shapero-rare-books-642.html\", \"instagram_url\": \"https://www.instagram.com/shaperorarebooks/\", \"facebook_url\": \"https://www.facebook.com/shaperorarebooks\", \"contact_form_url\": \"https://shapero.com/en-us/collections/guidebooks\", \"screenshot_url\": \"/screenshots/lead_642_shapero_rare_books_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_642_shapero_rare_books_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_642_shapero_rare_books_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Shapero Rare Books has a solid website but lacks instant messaging or AI chat to capture visitors. This gap limits quick lead capture and conversion.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add a WhatsApp or AI Live Chat widget for instant lead capture\", \"Integrate 24/7 chat support to engage visitors in real time\", \"Deploy a chatbot to qualify leads and guide them to purchase\"], \"estimated_revenue_impact\": \"Adding instant chat can boost conversion by up to 20%, turning casual browsers into book buyers.\"}",
+      "draft_email_subject": "built a quick website preview for shapero rare books",
+      "draft_email_body": "Hey there! I built a quick preview for Shapero Rare Books.\nYour 4.4★ Google reviews in London deserve a site that turns browsers into buyers.\nCheck out the live demo I made: https://ebadali007.github.io/lead-hunter/demos/shapero-rare-books-642.html\nPay only if you love it—no strings attached.\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi! I’ve created a free mobile demo for Shapero Rare Books: https://ebadali007.github.io/lead-hunter/demos/shapero-rare-books-642.html. Let me know what you think—no cost unless you love it!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-23 11:14:13",
+      "updated_at": "2026-12-23 11:14:52",
+      "screenshot_desktop": "/screenshots/lead_642_shapero_rare_books_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_642_shapero_rare_books_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/shaperorarebooks/",
+      "facebook_url": "https://www.facebook.com/shaperorarebooks",
+      "contact_form_url": "https://shapero.com/en-us/collections/guidebooks",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/shapero-rare-books-642.html",
+      "draft_dm_msg": "Hey! Check out this free demo I built for Shapero Rare Books: https://ebadali007.github.io/lead-hunter/demos/shapero-rare-books-642.html. Let me know if you’d like to upgrade!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 296,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Shapero Rare Books. Rare & Antiquarian Books, London"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/shapero-rare-books-642.html",
+        "instagram_url": "https://www.instagram.com/shaperorarebooks/",
+        "facebook_url": "https://www.facebook.com/shaperorarebooks",
+        "contact_form_url": "https://shapero.com/en-us/collections/guidebooks",
+        "screenshot_url": "/screenshots/lead_642_shapero_rare_books_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_642_shapero_rare_books_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_642_shapero_rare_books_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Shapero Rare Books has a solid website but lacks instant messaging or AI chat to capture visitors. This gap limits quick lead capture and conversion.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add a WhatsApp or AI Live Chat widget for instant lead capture",
+          "Integrate 24/7 chat support to engage visitors in real time",
+          "Deploy a chatbot to qualify leads and guide them to purchase"
+        ],
+        "estimated_revenue_impact": "Adding instant chat can boost conversion by up to 20%, turning casual browsers into book buyers."
       }
     },
     {
@@ -36521,7 +37219,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-17 12:11:26",
-      "updated_at": "2026-12-20 23:02:55",
+      "updated_at": "2026-12-23 11:09:03",
       "screenshot_desktop": "/screenshots/lead_50_dental_land_summerhill_desktop.png",
       "screenshot_mobile": "",
       "maps_screenshot": "",
@@ -46210,6 +46908,615 @@
   ],
   "logs": [
     {
+      "id": 5728,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Art Galleries & Custom Framing' in 'London, UK'. Dispatched 9 outreach messages. Daily emails: 25/60.",
+      "created_at": "2026-12-23 11:19:31"
+    },
+    {
+      "id": 5727,
+      "level": "INFO",
+      "module": "SALES_AGENT",
+      "message": "📩 New EMAIL reply from 'Erin Oaks Children's Dentistry' | Detected Intent: AUTO_REPLY",
+      "created_at": "2026-12-23 11:19:31"
+    },
+    {
+      "id": 5726,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'AYGUN' at example@mysite.com",
+      "created_at": "2026-12-23 11:19:26"
+    },
+    {
+      "id": 5725,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to example@mysite.com",
+      "created_at": "2026-12-23 11:19:26"
+    },
+    {
+      "id": 5724,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'AYGUN' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/aygun-649.html",
+      "created_at": "2026-12-23 11:19:26"
+    },
+    {
+      "id": 5723,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'AYGUN' -> Desktop: screenshots/lead_649_aygun_desktop.png | Mobile: screenshots/lead_649_aygun_mobile.png",
+      "created_at": "2026-12-23 11:19:24"
+    },
+    {
+      "id": 5722,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'AYGUN' (http://aygun.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-23 11:19:18"
+    },
+    {
+      "id": 5721,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Riverside Gallery & Framing' at art@riversidegallery.co.uk",
+      "created_at": "2026-12-23 11:18:45"
+    },
+    {
+      "id": 5720,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to art@riversidegallery.co.uk",
+      "created_at": "2026-12-23 11:18:45"
+    },
+    {
+      "id": 5719,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Riverside Gallery & Framing' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/riverside-gallery-framing-648.html",
+      "created_at": "2026-12-23 11:18:44"
+    },
+    {
+      "id": 5718,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Riverside Gallery & Framing' -> Desktop: screenshots/lead_648_riverside_gallery_framing_desktop.png | Mobile: screenshots/lead_648_riverside_gallery_framing_mobile.png",
+      "created_at": "2026-12-23 11:18:41"
+    },
+    {
+      "id": 5717,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Riverside Gallery & Framing' (http://www.riversidegallery.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-23 11:18:34"
+    },
+    {
+      "id": 5716,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'La Galleria' at info@lagallerialondon.co.uk",
+      "created_at": "2026-12-23 11:18:01"
+    },
+    {
+      "id": 5715,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@lagallerialondon.co.uk",
+      "created_at": "2026-12-23 11:18:01"
+    },
+    {
+      "id": 5714,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'La Galleria' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/la-galleria-647.html",
+      "created_at": "2026-12-23 11:18:00"
+    },
+    {
+      "id": 5713,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'La Galleria' -> Desktop: screenshots/lead_647_la_galleria_desktop.png | Mobile: screenshots/lead_647_la_galleria_mobile.png",
+      "created_at": "2026-12-23 11:17:58"
+    },
+    {
+      "id": 5712,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'La Galleria' (http://www.lagallerialondon.com/) & capturing screenshots...",
+      "created_at": "2026-12-23 11:17:52"
+    },
+    {
+      "id": 5711,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'BSMT Gallery' at hello@bsmt.co.uk",
+      "created_at": "2026-12-23 11:17:20"
+    },
+    {
+      "id": 5710,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@bsmt.co.uk",
+      "created_at": "2026-12-23 11:17:20"
+    },
+    {
+      "id": 5709,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'BSMT Gallery' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/bsmt-gallery-646.html",
+      "created_at": "2026-12-23 11:17:20"
+    },
+    {
+      "id": 5708,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'BSMT Gallery' -> Desktop: screenshots/lead_646_bsmt_gallery_desktop.png | Mobile: screenshots/lead_646_bsmt_gallery_mobile.png",
+      "created_at": "2026-12-23 11:17:17"
+    },
+    {
+      "id": 5707,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'BSMT Gallery' (https://www.bsmt.co.uk/picture-framing) & capturing screenshots...",
+      "created_at": "2026-12-23 11:17:10"
+    },
+    {
+      "id": 5706,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Bermondsey Gallery' at info@bermondseygallery.co.uk",
+      "created_at": "2026-12-23 11:16:45"
+    },
+    {
+      "id": 5705,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@bermondseygallery.co.uk",
+      "created_at": "2026-12-23 11:16:45"
+    },
+    {
+      "id": 5704,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Bermondsey Gallery' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/bermondsey-gallery-645.html",
+      "created_at": "2026-12-23 11:16:45"
+    },
+    {
+      "id": 5703,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Bermondsey Gallery' -> Desktop: screenshots/lead_645_bermondsey_gallery_desktop.png | Mobile: screenshots/lead_645_bermondsey_gallery_mobile.png",
+      "created_at": "2026-12-23 11:16:41"
+    },
+    {
+      "id": 5702,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Bermondsey Gallery' (https://bermondseygallery.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-23 11:16:34"
+    },
+    {
+      "id": 5701,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'SohoFrames and Print' at frames@sohoframes.com",
+      "created_at": "2026-12-23 11:16:02"
+    },
+    {
+      "id": 5700,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to frames@sohoframes.com",
+      "created_at": "2026-12-23 11:16:02"
+    },
+    {
+      "id": 5699,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'SohoFrames and Print' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/sohoframes-and-print-644.html",
+      "created_at": "2026-12-23 11:16:02"
+    },
+    {
+      "id": 5698,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'SohoFrames and Print' -> Desktop: screenshots/lead_644_sohoframes_and_print_desktop.png | Mobile: screenshots/lead_644_sohoframes_and_print_mobile.png",
+      "created_at": "2026-12-23 11:15:59"
+    },
+    {
+      "id": 5697,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'SohoFrames and Print' (https://www.sohoframes.co.uk/?utm_source=google&utm_medium=click&utm_campaign=gbp) & capturing screenshots...",
+      "created_at": "2026-12-23 11:15:50"
+    },
+    {
+      "id": 5696,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'The Southbank Art Company' at hello@southbankart.co.uk",
+      "created_at": "2026-12-23 11:15:23"
+    },
+    {
+      "id": 5695,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@southbankart.co.uk",
+      "created_at": "2026-12-23 11:15:23"
+    },
+    {
+      "id": 5694,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'The Southbank Art Company' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/the-southbank-art-company-643.html",
+      "created_at": "2026-12-23 11:15:23"
+    },
+    {
+      "id": 5693,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'The Southbank Art Company' -> Desktop: screenshots/lead_643_the_southbank_art_company_desktop.png | Mobile: screenshots/lead_643_the_southbank_art_company_mobile.png",
+      "created_at": "2026-12-23 11:15:20"
+    },
+    {
+      "id": 5692,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'The Southbank Art Company' (https://southbankart.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-23 11:15:11"
+    },
+    {
+      "id": 5691,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Shapero Rare Books' at info@shapero.com",
+      "created_at": "2026-12-23 11:14:52"
+    },
+    {
+      "id": 5690,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@shapero.com",
+      "created_at": "2026-12-23 11:14:52"
+    },
+    {
+      "id": 5689,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Shapero Rare Books' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/shapero-rare-books-642.html",
+      "created_at": "2026-12-23 11:14:52"
+    },
+    {
+      "id": 5688,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Shapero Rare Books' -> Desktop: screenshots/lead_642_shapero_rare_books_desktop.png | Mobile: screenshots/lead_642_shapero_rare_books_mobile.png",
+      "created_at": "2026-12-23 11:14:48"
+    },
+    {
+      "id": 5687,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Shapero Rare Books' (https://shapero.com/?utm_source=local&utm_medium=organic&utm_campaign=20261127_AlwaysOn_Brand_All&utm_content=website) & capturing screenshots...",
+      "created_at": "2026-12-23 11:14:40"
+    },
+    {
+      "id": 5686,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Reindeer Antiques' at info@reindeerantiques.co.uk",
+      "created_at": "2026-12-23 11:14:23"
+    },
+    {
+      "id": 5685,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@reindeerantiques.co.uk",
+      "created_at": "2026-12-23 11:14:23"
+    },
+    {
+      "id": 5684,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Reindeer Antiques' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/reindeer-antiques-641.html",
+      "created_at": "2026-12-23 11:14:23"
+    },
+    {
+      "id": 5683,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Reindeer Antiques' -> Desktop: screenshots/lead_641_reindeer_antiques_desktop.png | Mobile: screenshots/lead_641_reindeer_antiques_mobile.png",
+      "created_at": "2026-12-23 11:14:20"
+    },
+    {
+      "id": 5682,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Reindeer Antiques' (http://www.reindeerantiques.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-23 11:14:13"
+    },
+    {
+      "id": 5681,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Art Galleries & Custom Framing' in 'London, UK': Saved 9 new unique leads to database.",
+      "created_at": "2026-12-23 11:14:13"
+    },
+    {
+      "id": 5680,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 1 without IG).",
+      "created_at": "2026-12-23 11:14:13"
+    },
+    {
+      "id": 5679,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Gallery 19' — no real client Instagram ID found.",
+      "created_at": "2026-12-23 11:14:13"
+    },
+    {
+      "id": 5678,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 24 new real businesses.",
+      "created_at": "2026-12-23 11:14:12"
+    },
+    {
+      "id": 5677,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Images in Frames | Picture frame shop | Phone: +44 20 8520 7604 | Address: 51 Wood St, London E17 3JX, United Kingdom | Rating: 4.9 (148 reviews) | Website: http://www.imagesinframes.com/",
+      "created_at": "2026-12-23 11:14:12"
+    },
+    {
+      "id": 5676,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: Shapero Modern | Art gallery | Phone: +44 20 3693 2197 | Address: 94 New Bond St, London W1S 1SJ, United Kingdom | Rating: 4.4 (11 reviews) | Website: https://shaperomodern.com/?utm_source=local&utm_medium=organic&utm_campaign=gmb",
+      "created_at": "2026-12-23 11:14:05"
+    },
+    {
+      "id": 5675,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Frame Emporium | Picture frame shop | Phone: +44 20 7387 6039 | Address: 125, 131 Pancras Rd, London NW1 1UN, United Kingdom | Rating: 4.7 (41 reviews) | Website: http://www.frameemporium.co.uk/",
+      "created_at": "2026-12-23 11:13:58"
+    },
+    {
+      "id": 5674,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: Stokey Framers - (Tues- Sat. 10am to 4) | Picture frame shop | Phone: +44 7967 458494 | Address: Studio 108 (First Floor, D & J Simons, 150 Hackney Rd, London E2 7QS, United Kingdom | Rating: 5.0 (81 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-23 11:13:47"
+    },
+    {
+      "id": 5673,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Stokey Framers - (Tues- Sat. 10am to 4)' -> Google Maps listing screenshot saved: screenshots/stokey_framers_tues_sat_10am_to_4_388eb3_maps.png",
+      "created_at": "2026-12-23 11:13:47"
+    },
+    {
+      "id": 5672,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: The Rowley Gallery | Picture frame shop | Phone: +44 20 7727 6495 | Address: 115 Kensington Church St, London W8 7LN, United Kingdom | Rating: 4.2 (18 reviews) | Website: http://www.rowleygallery.co.uk/",
+      "created_at": "2026-12-23 11:13:41"
+    },
+    {
+      "id": 5671,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Fine Artisan Frame Makers | Picture frame shop | Phone: +44 20 8617 8240 | Address: 5 Pennine Parade, London NW2 1NT, United Kingdom | Rating: 4.8 (13 reviews) | Website: http://www.fineartisan.london/",
+      "created_at": "2026-12-23 11:13:33"
+    },
+    {
+      "id": 5670,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: William Campbell Fine Frames and Framing | Picture frame shop | Phone: +44 20 7723 7730 | Address: first floor, on the, Alfies Antique Market, 13-25 Church St, London NW8 8DT, United Kingdom | Rating: 4.9 (41 reviews) | Website: http://www.williamcampbellframes.com/",
+      "created_at": "2026-12-23 11:13:25"
+    },
+    {
+      "id": 5669,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Gallery Frames | Picture frame shop | Phone: +44 20 7482 3247 | Address: 130 Kentish Town Rd, London NW1 9QB, United Kingdom | Rating: 4.8 (133 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-23 11:12:39"
+    },
+    {
+      "id": 5668,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Gallery Frames' -> Google Maps listing screenshot saved: screenshots/gallery_frames_c68e4d_maps.png",
+      "created_at": "2026-12-23 11:12:39"
+    },
+    {
+      "id": 5667,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Frame Factory | Picture frame shop | Phone: +44 20 7483 2050 | Address: 159 Haverstock Hill, Belsize Park, London NW3 4QT, United Kingdom | Rating: 4.9 (135 reviews) | Website: http://www.framefactoryten.com/",
+      "created_at": "2026-12-23 11:12:34"
+    },
+    {
+      "id": 5666,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Brown & Co Picture Framing (previously Thames Gallery) | Picture frame shop | Phone: +44 20 7635 8840 | Address: 44 E Dulwich Rd, London SE22 9AX, United Kingdom | Rating: 4.8 (46 reviews) | Website: http://www.brownandcoframing.co.uk/",
+      "created_at": "2026-12-23 11:12:27"
+    },
+    {
+      "id": 5665,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Webbs Fine Art Gallery | Art gallery | Phone: +44 20 7223 1733 | Address: 1 Burland Rd, London SW11 6SA, United Kingdom | Rating: 4.7 (45 reviews) | Website: http://www.webbsfineartgallery.co.uk/",
+      "created_at": "2026-12-23 11:12:02"
+    },
+    {
+      "id": 5664,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Monart Framers | Picture frame shop | Phone: +44 20 7736 0424 | Address: 1 Sotheron Place, entrance from, Michael Rd, London SW6 2EJ, United Kingdom | Rating: 4.9 (39 reviews) | Website: http://www.monartframers.com/",
+      "created_at": "2026-12-23 11:11:53"
+    },
+    {
+      "id": 5663,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: SE1 Picture Frames | Picture frame shop | Phone: +44 20 7394 0235 | Address: Alaska Buildings, 61 Grange Rd, London SE1 3BH, United Kingdom | Rating: 4.7 (60 reviews) | Website: https://se1pictureframes.co.uk/",
+      "created_at": "2026-12-23 11:11:46"
+    },
+    {
+      "id": 5662,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Campbell's of London | Picture frame shop | Phone: +44 20 7584 9268 | Address: 35 Thurloe St, South Kensington, London SW7 2LQ, United Kingdom | Rating: 4.9 (12 reviews) | Website: http://www.campbellsoflondon.co.uk/",
+      "created_at": "2026-12-23 11:11:32"
+    },
+    {
+      "id": 5661,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: AYGUN | Picture frame shop | Phone: +44 20 7704 1667 | Address: 16 Camden Passage, London N1 8ED, United Kingdom | Rating: 4.7 (71 reviews) | Website: http://aygun.co.uk/",
+      "created_at": "2026-12-23 11:11:25"
+    },
+    {
+      "id": 5660,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Riverside Gallery & Framing | Art gallery | Phone: +44 20 8878 0040 | Address: 36 Barnes High St, London SW13 9LP, United Kingdom | Rating: 4.8 (31 reviews) | Website: http://www.riversidegallery.co.uk/",
+      "created_at": "2026-12-23 11:11:19"
+    },
+    {
+      "id": 5659,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Gallery 19 | Art gallery | Phone: +44 20 7937 7222 | Address: 19 Kensington Ct Pl, London W8 5BJ, United Kingdom | Rating: 4.8 (20 reviews) | Website: https://www.gallery19.com/",
+      "created_at": "2026-12-23 11:11:12"
+    },
+    {
+      "id": 5658,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: La Galleria | Picture frame shop | Phone: +44 20 8874 9838 | Address: 298 Garratt Ln, London SW18 4EH, United Kingdom | Rating: 4.6 (55 reviews) | Website: http://www.lagallerialondon.com/",
+      "created_at": "2026-12-23 11:11:06"
+    },
+    {
+      "id": 5657,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: BSMT Gallery | Picture frame shop | Phone: +44 7944 857747 | Address: 529 Kingsland Rd, London E8 4AR, United Kingdom | Rating: 4.8 (144 reviews) | Website: https://www.bsmt.co.uk/picture-framing",
+      "created_at": "2026-12-23 11:11:00"
+    },
+    {
+      "id": 5656,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Bermondsey Gallery | Picture frame shop | Phone: +44 20 7231 3141 | Address: 29 Dockhead, London SE1 2BS, United Kingdom | Rating: 4.8 (107 reviews) | Website: https://bermondseygallery.co.uk/",
+      "created_at": "2026-12-23 11:10:54"
+    },
+    {
+      "id": 5655,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: SohoFrames and Print | Picture frame shop | Phone: +44 20 7734 0855 | Address: 8 Silver Pl, London W1F 0JU, United Kingdom | Rating: 4.9 (135 reviews) | Website: https://www.sohoframes.co.uk/?utm_source=google&utm_medium=click&utm_campaign=gbp",
+      "created_at": "2026-12-23 11:10:47"
+    },
+    {
+      "id": 5654,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: The Southbank Art Company | Picture frame shop | Phone: +44 20 7928 9722 | Address: 21 London Rd, Elephant and Castle, London SE1 6JX, United Kingdom | Rating: 4.7 (118 reviews) | Website: https://southbankart.co.uk/",
+      "created_at": "2026-12-23 11:10:37"
+    },
+    {
+      "id": 5653,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Shapero Rare Books | Rare book store | Phone: +44 20 7493 0876 | Address: 94 New Bond St, London W1S 1SJ, United Kingdom | Rating: 4.4 (90 reviews) | Website: https://shapero.com/?utm_source=local&utm_medium=organic&utm_campaign=20261127_AlwaysOn_Brand_All&utm_content=website",
+      "created_at": "2026-12-23 11:10:28"
+    },
+    {
+      "id": 5652,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Reindeer Antiques | Antique furniture store | Phone: +44 20 7937 3754 | Address: 81 Kensington Church St, London W8 4BG, United Kingdom | Rating: 4.7 (6 reviews) | Website: http://www.reindeerantiques.co.uk/",
+      "created_at": "2026-12-23 11:10:19"
+    },
+    {
+      "id": 5651,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 77 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-23 11:10:12"
+    },
+    {
+      "id": 5650,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Art Galleries & Custom Framing in London, UK' (target 24 new leads)",
+      "created_at": "2026-12-23 11:09:04"
+    },
+    {
+      "id": 5649,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #57: 'Art Galleries & Custom Framing' in 'London, UK' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-23 11:09:04"
+    },
+    {
+      "id": 5648,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'City Dental on Bay' at bay@citydentaltoronto.com",
+      "created_at": "2026-12-23 11:09:04"
+    },
+    {
+      "id": 5647,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to bay@citydentaltoronto.com",
+      "created_at": "2026-12-23 11:09:04"
+    },
+    {
+      "id": 5646,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Erin Oaks Children's Dentistry' at info@erinoaksdental.com",
+      "created_at": "2026-12-23 11:09:04"
+    },
+    {
+      "id": 5645,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@erinoaksdental.com",
+      "created_at": "2026-12-23 11:09:04"
+    },
+    {
+      "id": 5644,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Dental Land Summerhill' at info@dentalland.ca",
+      "created_at": "2026-12-23 11:09:03"
+    },
+    {
+      "id": 5643,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@dentalland.ca",
+      "created_at": "2026-12-23 11:09:03"
+    },
+    {
+      "id": 5642,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 13/60 emails sent.",
+      "created_at": "2026-12-23 11:08:59"
+    },
+    {
       "id": 5641,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -46299,625 +47606,16 @@
       "module": "WHATSAPP",
       "message": "[SIMULATED WA] Prepared WhatsApp message for (305) 526-4737 (Connect WhatsApp QR on Dashboard for live sending)",
       "created_at": "2026-12-23 00:17:11"
-    },
-    {
-      "id": 5628,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Red Phone Booth' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/red-phone-booth-638.html",
-      "created_at": "2026-12-23 00:17:11"
-    },
-    {
-      "id": 5627,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Red Phone Booth' -> Desktop: screenshots/lead_638_red_phone_booth_desktop.png | Mobile: screenshots/lead_638_red_phone_booth_mobile.png",
-      "created_at": "2026-12-23 00:17:09"
-    },
-    {
-      "id": 5626,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Red Phone Booth' (https://www.redphonebooth.com/locations/fl/miami?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_location=miami&utm_content=profile) & capturing screenshots...",
-      "created_at": "2026-12-23 00:17:03"
-    },
-    {
-      "id": 5625,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Mango's South Beach' at eventssobe@mangos.com",
-      "created_at": "2026-12-23 00:16:44"
-    },
-    {
-      "id": 5624,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to eventssobe@mangos.com",
-      "created_at": "2026-12-23 00:16:44"
-    },
-    {
-      "id": 5623,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Mango's South Beach' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/mango-s-south-beach-637.html",
-      "created_at": "2026-12-23 00:16:44"
-    },
-    {
-      "id": 5622,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Mango's South Beach' -> Desktop: screenshots/lead_637_mango_s_south_beach_desktop.png | Mobile: screenshots/lead_637_mango_s_south_beach_mobile.png",
-      "created_at": "2026-12-23 00:16:42"
-    },
-    {
-      "id": 5621,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Mango's South Beach' (https://miami.mangos.com/) & capturing screenshots...",
-      "created_at": "2026-12-23 00:16:35"
-    },
-    {
-      "id": 5620,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Bar Kaiju' at derek.barkaiju@gmail.com",
-      "created_at": "2026-12-23 00:16:20"
-    },
-    {
-      "id": 5619,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to derek.barkaiju@gmail.com",
-      "created_at": "2026-12-23 00:16:20"
-    },
-    {
-      "id": 5618,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Bar Kaiju' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/bar-kaiju-636.html",
-      "created_at": "2026-12-23 00:16:19"
-    },
-    {
-      "id": 5617,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Bar Kaiju' -> Desktop: screenshots/lead_636_bar_kaiju_desktop.png | Mobile: screenshots/lead_636_bar_kaiju_mobile.png",
-      "created_at": "2026-12-23 00:16:17"
-    },
-    {
-      "id": 5616,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Bar Kaiju' (https://www.barkaiju.com/) & capturing screenshots...",
-      "created_at": "2026-12-23 00:16:10"
-    },
-    {
-      "id": 5615,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Bijou Social Club' at reservations@bijousocialclub.com",
-      "created_at": "2026-12-23 00:15:47"
-    },
-    {
-      "id": 5614,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to reservations@bijousocialclub.com",
-      "created_at": "2026-12-23 00:15:47"
-    },
-    {
-      "id": 5613,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Bijou Social Club' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/bijou-social-club-635.html",
-      "created_at": "2026-12-23 00:15:46"
-    },
-    {
-      "id": 5612,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Bijou Social Club' -> Desktop: screenshots/lead_635_bijou_social_club_desktop.png | Mobile: screenshots/lead_635_bijou_social_club_mobile.png",
-      "created_at": "2026-12-23 00:15:43"
-    },
-    {
-      "id": 5611,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Discovered website email for 'Bijou Social Club': reservations@bijousocialclub.com",
-      "created_at": "2026-12-23 00:15:41"
-    },
-    {
-      "id": 5610,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Bijou Social Club' (http://www.bijousocialclub.com/) & capturing screenshots...",
-      "created_at": "2026-12-23 00:15:37"
-    },
-    {
-      "id": 5609,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Tipsy Flamingo Cocktail Bar' at tipsy@flamingo.com",
-      "created_at": "2026-12-23 00:15:12"
-    },
-    {
-      "id": 5608,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to tipsy@flamingo.com",
-      "created_at": "2026-12-23 00:15:12"
-    },
-    {
-      "id": 5607,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Tipsy Flamingo Cocktail Bar' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/tipsy-flamingo-cocktail-bar-634.html",
-      "created_at": "2026-12-23 00:15:11"
-    },
-    {
-      "id": 5606,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Tipsy Flamingo Cocktail Bar' -> Desktop: screenshots/lead_634_tipsy_flamingo_cocktail_bar_desktop.png | Mobile: screenshots/lead_634_tipsy_flamingo_cocktail_bar_mobile.png",
-      "created_at": "2026-12-23 00:15:08"
-    },
-    {
-      "id": 5605,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Tipsy Flamingo Cocktail Bar' (http://tipsyflamingomiami.com/) & capturing screenshots...",
-      "created_at": "2026-12-23 00:15:01"
-    },
-    {
-      "id": 5604,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 2/9] Contacted 'Rosa Sky' via WhatsApp/Phone at (786) 628-1515",
-      "created_at": "2026-12-23 00:14:45"
-    },
-    {
-      "id": 5603,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (786) 628-1515 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-23 00:14:45"
-    },
-    {
-      "id": 5602,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Rosa Sky' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/rosa-sky-633.html",
-      "created_at": "2026-12-23 00:14:45"
-    },
-    {
-      "id": 5601,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Rosa Sky' -> Desktop: screenshots/lead_633_rosa_sky_desktop.png | Mobile: screenshots/lead_633_rosa_sky_mobile.png",
-      "created_at": "2026-12-23 00:14:43"
-    },
-    {
-      "id": 5600,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Rosa Sky' (https://rosaskyrooftop.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp) & capturing screenshots...",
-      "created_at": "2026-12-23 00:14:35"
-    },
-    {
-      "id": 5599,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'CASA NEOS' at reservations@casa-neos.com",
-      "created_at": "2026-12-23 00:14:20"
-    },
-    {
-      "id": 5598,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to reservations@casa-neos.com",
-      "created_at": "2026-12-23 00:14:20"
-    },
-    {
-      "id": 5597,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'CASA NEOS' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/casa-neos-632.html",
-      "created_at": "2026-12-23 00:14:18"
-    },
-    {
-      "id": 5596,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'CASA NEOS' -> Desktop: screenshots/lead_632_casa_neos_desktop.png | Mobile: screenshots/lead_632_casa_neos_mobile.png",
-      "created_at": "2026-12-23 00:14:16"
-    },
-    {
-      "id": 5595,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'CASA NEOS' (https://www.casa-neos.com/) & capturing screenshots...",
-      "created_at": "2026-12-23 00:14:09"
-    },
-    {
-      "id": 5594,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Nightclubs & Cocktail Lounges' in 'Miami, FL, USA': Saved 9 new unique leads to database.",
-      "created_at": "2026-12-23 00:14:09"
-    },
-    {
-      "id": 5593,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 3 without IG).",
-      "created_at": "2026-12-23 00:14:09"
-    },
-    {
-      "id": 5592,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Blackbird Ordinary' — no real client Instagram ID found.",
-      "created_at": "2026-12-23 00:14:09"
-    },
-    {
-      "id": 5591,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Amor Miami' — no real client Instagram ID found.",
-      "created_at": "2026-12-23 00:14:07"
-    },
-    {
-      "id": 5590,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Lola bar' — no real client Instagram ID found.",
-      "created_at": "2026-12-23 00:14:06"
-    },
-    {
-      "id": 5589,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 24 new real businesses.",
-      "created_at": "2026-12-23 00:14:01"
-    },
-    {
-      "id": 5588,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: RedBar Brickell | Bar | Phone: (786) 316-0302 | Address: 52 SW 10th St, Miami, FL 33130 | Rating: 4.3 (652 reviews) | Website: https://www.redbarbrickell.com/",
-      "created_at": "2026-12-23 00:14:00"
-    },
-    {
-      "id": 5587,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Savage Labs Wynwood | Restaurant | Phone: (561) 464-7120 | Address: 2451 NW 5th Ave, Miami, FL 33127 | Rating: 4.8 (1279 reviews) | Website: https://savagelabswynwood.com/",
-      "created_at": "2026-12-23 00:13:52"
-    },
-    {
-      "id": 5586,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Sweet Liberty Drinks & Supply Company | Bar | Phone: (305) 763-8217 | Address: 237 20th St Ste b, Miami Beach, FL 33139 | Rating: 4.6 (2807 reviews) | Website: https://www.mysweetliberty.com/",
-      "created_at": "2026-12-23 00:13:43"
-    },
-    {
-      "id": 5585,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Empire Social Lounge (Brickell Location) | Bar | Phone: (786) 622-2220 | Address: 1106 S Miami Ave #202, Miami, FL 33130 | Rating: 4.6 (346 reviews) | Website: https://www.empiresociallounge.com/brickell",
-      "created_at": "2026-12-23 00:13:35"
-    },
-    {
-      "id": 5584,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Swizzle Rum Bar & Drinkery | Cocktail bar | Phone: (347) 977-6428 | Address: 1120 Collins Ave, Miami Beach, FL 33139 | Rating: 4.9 (1838 reviews) | Website: https://www.swizzlerumbardrinkery.com/",
-      "created_at": "2026-12-23 00:13:30"
-    },
-    {
-      "id": 5583,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Kaona, The Hidden Tiki Room | Bar | Phone: (786) 807-8587 | Address: 1600 NE 1st Ave, Miami, FL 33132 | Rating: 4.8 (297 reviews) | Website: https://www.kaonaroom.com/",
-      "created_at": "2026-12-23 00:13:21"
-    },
-    {
-      "id": 5582,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: The Sylvester | Cocktail bar | Phone: (305) 364-5635 | Address: 3456 N Miami Ave, Miami, FL 33127 | Rating: 4.6 (700 reviews) | Website: http://www.thesylvesterbar.com/",
-      "created_at": "2026-12-23 00:13:12"
-    },
-    {
-      "id": 5581,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Séptimo | Cocktail bar | Phone: (305) 358-3535 | Address: 1435 Brickell Ave, Miami, FL 33131 | Rating: 4.8 (24 reviews) | Website: https://www.fourseasons.com/miami/dining/restaurants/septimo/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-mfl-fab-mid-seo-na&utm_content=na-na&utm_term=na",
-      "created_at": "2026-12-23 00:13:05"
-    },
-    {
-      "id": 5580,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: The Dead Flamingo | Bar | Phone: (305) 218-2709 | Address: 1728 SW 8th St, Miami, FL 33135 | Rating: 4.7 (470 reviews) | Website: https://www.thedeadflamingo.com/",
-      "created_at": "2026-12-23 00:12:58"
-    },
-    {
-      "id": 5579,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: GD Lounge & Karaoke | Lounge bar | Phone: (305) 249-1222 | Address: 300 S Biscayne Blvd Ste C-202B, Miami, FL 33131 | Rating: 4.9 (225 reviews) | Website: https://www.gdmiami.com/",
-      "created_at": "2026-12-23 00:12:51"
-    },
-    {
-      "id": 5578,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Panamericano Bar | Bar | Phone: (305) 403-7304 | Address: 900 S Miami Ave #260, Miami, FL 33130 | Rating: 5.0 (2557 reviews) | Website: https://panamericanobar.com/",
-      "created_at": "2026-12-23 00:12:46"
-    },
-    {
-      "id": 5577,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Blue Martini | Lounge bar | Phone: (305) 981-2583 | Address: 900 S Miami Ave #250, Miami, FL 33130 | Rating: 4.1 (1873 reviews) | Website: http://www.bluemartini.com/",
-      "created_at": "2026-12-23 00:12:39"
-    },
-    {
-      "id": 5576,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Sugar Rooftop | Bar | Phone: (786) 805-4655 | Address: 788 Brickell Plaza Apt 40, Miami, FL 33131 | Rating: 4.3 (4377 reviews) | Website: https://www.easthotels.com/en/miami/restaurants-and-bars/sugar/",
-      "created_at": "2026-12-23 00:12:25"
-    },
-    {
-      "id": 5575,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Voodoo Lounge & Rooftop | Night club | Phone: (305) 206-6404 | Address: 928 Ocean Dr, Miami Beach, FL 33139 | Rating: 4.3 (2114 reviews) | Website: http://voodoo.miami/",
-      "created_at": "2026-12-23 00:12:04"
-    },
-    {
-      "id": 5574,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Blackbird Ordinary | Bar | Phone: (305) 671-3307 | Address: 729 SW 1st Ave, Miami, FL 33130 | Rating: 4.2 (2690 reviews) | Website: https://blackbirdordinary.restaurants-us.com/",
-      "created_at": "2026-12-23 00:11:57"
-    },
-    {
-      "id": 5573,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Red Phone Booth | Cocktail bar | Phone: (305) 526-4737 | Address: 1010 Brickell Ave Unit 105, Miami, FL 33131 | Rating: 5.0 (2167 reviews) | Website: https://www.redphonebooth.com/locations/fl/miami?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_location=miami&utm_content=profile",
-      "created_at": "2026-12-23 00:11:49"
-    },
-    {
-      "id": 5572,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Mango's South Beach | Restaurant | Phone: (305) 673-4422 | Address: 900 Ocean Dr, Miami Beach, FL 33139 | Rating: 4.6 (12639 reviews) | Website: https://miami.mangos.com/",
-      "created_at": "2026-12-23 00:11:42"
-    },
-    {
-      "id": 5571,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Bar Kaiju | Cocktail bar | Phone: N/A | Address: 8300 NE 2nd Ave 2nd floor, Miami, FL 33138 | Rating: 4.8 (191 reviews) | Website: https://www.barkaiju.com/",
-      "created_at": "2026-12-23 00:11:36"
-    },
-    {
-      "id": 5570,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Amor Miami | Restaurant | Phone: (877) 447-4090 | Address: 2322 N Miami Ave, Miami, FL 33127 | Rating: 4.9 (3923 reviews) | Website: http://www.amormiamiwynwood.com/",
-      "created_at": "2026-12-23 00:11:28"
-    },
-    {
-      "id": 5569,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Bijou Social Club | Cocktail bar | Phone: (305) 814-0215 | Address: 88 SW 8th St, Miami, FL 33130 | Rating: 4.8 (50 reviews) | Website: http://www.bijousocialclub.com/",
-      "created_at": "2026-12-23 00:11:21"
-    },
-    {
-      "id": 5568,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Lola bar | Bar | Phone: N/A | Address: 401 Biscayne Blvd S118, Miami, FL 33132 | Rating: 4.9 (8822 reviews) | Website: http://lolabar.site/",
-      "created_at": "2026-12-23 00:11:15"
-    },
-    {
-      "id": 5567,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Tipsy Flamingo Cocktail Bar | Cocktail bar | Phone: (305) 646-9967 | Address: 40 NE 1st Ave #101, Miami, FL 33132 | Rating: 4.6 (520 reviews) | Website: http://tipsyflamingomiami.com/",
-      "created_at": "2026-12-23 00:11:03"
-    },
-    {
-      "id": 5566,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Rosa Sky | Cocktail bar | Phone: (786) 628-1515 | Address: 115 SW 8th St 22nd Floor, Miami, FL 33130 | Rating: 4.8 (8002 reviews) | Website: https://rosaskyrooftop.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
-      "created_at": "2026-12-23 00:10:55"
-    },
-    {
-      "id": 5565,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: CASA NEOS | Mediterranean restaurant | Phone: (305) 800-6367 | Address: 40 SW North River Dr, Miami, FL 33128 | Rating: 4.9 (17411 reviews) | Website: https://www.casa-neos.com/",
-      "created_at": "2026-12-23 00:10:42"
-    },
-    {
-      "id": 5564,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 77 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-23 00:10:36"
-    },
-    {
-      "id": 5563,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Nightclubs & Cocktail Lounges in Miami, FL, USA' (target 24 new leads)",
-      "created_at": "2026-12-23 00:09:30"
-    },
-    {
-      "id": 5562,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #56: 'Nightclubs & Cocktail Lounges' in 'Miami, FL, USA' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-23 00:09:30"
-    },
-    {
-      "id": 5561,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Lucie' at info@restaurantlucie.com",
-      "created_at": "2026-12-23 00:09:30"
-    },
-    {
-      "id": 5560,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@restaurantlucie.com",
-      "created_at": "2026-12-23 00:09:30"
-    },
-    {
-      "id": 5559,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'The Carbon Bar' at info@thecarbonbar.ca",
-      "created_at": "2026-12-23 00:09:29"
-    },
-    {
-      "id": 5558,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@thecarbonbar.ca",
-      "created_at": "2026-12-23 00:09:29"
-    },
-    {
-      "id": 5557,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Real Sports Bar & Grill' at info@realsports.ca",
-      "created_at": "2026-12-23 00:09:28"
-    },
-    {
-      "id": 5556,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@realsports.ca",
-      "created_at": "2026-12-23 00:09:28"
-    },
-    {
-      "id": 5555,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 0/60 emails sent.",
-      "created_at": "2026-12-23 00:09:13"
-    },
-    {
-      "id": 5554,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Tea Rooms & Garden Cafes' in 'Victoria, BC, Canada'. Dispatched 9 outreach messages. Daily emails: 25/60.",
-      "created_at": "2026-12-22 18:53:36"
-    },
-    {
-      "id": 5553,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Pendray Inn' at info@pendrayinnandteahouse.com",
-      "created_at": "2026-12-22 18:53:32"
-    },
-    {
-      "id": 5552,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@pendrayinnandteahouse.com",
-      "created_at": "2026-12-22 18:53:32"
-    },
-    {
-      "id": 5551,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Pendray Inn' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/pendray-inn-631.html",
-      "created_at": "2026-12-22 18:53:31"
-    },
-    {
-      "id": 5550,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Pendray Inn' -> Desktop: screenshots/lead_631_pendray_inn_desktop.png | Mobile: screenshots/lead_631_pendray_inn_mobile.png",
-      "created_at": "2026-12-22 18:53:25"
-    },
-    {
-      "id": 5549,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Pendray Inn' (https://www.pendrayinnandteahouse.com/) & capturing screenshots...",
-      "created_at": "2026-12-22 18:53:18"
-    },
-    {
-      "id": 5548,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 8/9] Contacted 'The Dining Room at Butchart Gardens' via WhatsApp/Phone at +1 250-652-8222",
-      "created_at": "2026-12-22 18:52:50"
-    },
-    {
-      "id": 5547,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for +1 250-652-8222 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-22 18:52:50"
-    },
-    {
-      "id": 5546,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Dining Room at Butchart Gardens' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/the-dining-room-at-butchart-gardens-630.html",
-      "created_at": "2026-12-22 18:52:50"
-    },
-    {
-      "id": 5545,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Dining Room at Butchart Gardens' -> Desktop: screenshots/lead_630_the_dining_room_at_butchart_gardens_desktop.png | Mobile: screenshots/lead_630_the_dining_room_at_butchart_gardens_mobile.png",
-      "created_at": "2026-12-22 18:52:47"
-    },
-    {
-      "id": 5544,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Dining Room at Butchart Gardens' (https://www.butchartgardens.com/restaurant/the-dining-room/) & capturing screenshots...",
-      "created_at": "2026-12-22 18:52:41"
-    },
-    {
-      "id": 5543,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Demitasse Cafe & Garden Centre' at info@demitasse.ca",
-      "created_at": "2026-12-22 18:52:19"
-    },
-    {
-      "id": 5542,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@demitasse.ca",
-      "created_at": "2026-12-22 18:52:19"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 56,
-    "current_city": "Miami, FL, USA",
-    "current_category": "Nightclubs & Cocktail Lounges",
-    "total_cycles_completed": 56,
-    "last_run_at": "2026-12-23 00:18:35",
+    "rotation_index": 57,
+    "current_city": "London, UK",
+    "current_category": "Art Galleries & Custom Framing",
+    "total_cycles_completed": 57,
+    "last_run_at": "2026-12-23 11:19:31",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
