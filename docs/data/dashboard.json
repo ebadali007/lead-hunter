@@ -2,11 +2,11 @@
   "stats": {
     "date": "2026-12-24",
     "current_dow": 4,
-    "total_leads": 668,
-    "today_leads": 18,
-    "high_priority": 250,
+    "total_leads": 677,
+    "today_leads": 27,
+    "high_priority": 256,
     "hot_leads": 1,
-    "emails_today": 23,
+    "emails_today": 38,
     "daily_email_limit": 60,
     "whatsapps_today": 1,
     "daily_whatsapp_limit": 45,
@@ -17,7 +17,7 @@
       "1": 83,
       "2": 109,
       "3": 114,
-      "4": 87,
+      "4": 96,
       "5": 88,
       "6": 94
     },
@@ -26,26 +26,26 @@
       "1": 108,
       "2": 110,
       "3": 160,
-      "4": 126,
+      "4": 141,
       "5": 127,
       "6": 156
     },
-    "lead_growth": "-23.7%",
-    "outreach_growth": "-21.2%",
+    "lead_growth": "-15.8%",
+    "outreach_growth": "-11.9%",
     "filter_counts": {
-      "all": 668,
-      "high_priority": 250,
+      "all": 677,
+      "high_priority": 256,
       "hot": 1,
-      "email_sent": 330,
+      "email_sent": 338,
       "wa_sent": 148,
-      "high_score": 358
+      "high_score": 365
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "Sydney, NSW, Australia",
-      "category": "Dental Care & Cosmetic Dentists",
+      "location": "Toronto, ON, Canada",
+      "category": "Restaurants & Cafes",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -1056,6 +1056,402 @@
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
           "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 685,
+      "business_name": "Fahrenheit Coffee",
+      "category": "Cafe",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 647-896-1774",
+      "email": "info@untitled.tld",
+      "website": "http://www.fahrenheitcoffee.com/",
+      "place_url": "https://www.google.com/maps/place/Fahrenheit+Coffee/data=!4m7!3m6!1s0x89d4cb3b7677b2e1:0xdb0db25cf8faab59!8m2!3d43.6524166!4d-79.3729352!16s%2Fg%2F1tq6l1gd!19sChIJ4bJ3djvL1IkRWav6-FyyDds",
+      "address": "120 Lombard St, Toronto, ON M5C 3H5, Canada",
+      "rating": 4.7,
+      "reviews_count": 1149,
+      "reviews_snippet": "This is a very small café (more of a tiny coffee shop) than a place to sit and stay. We ordered a hot chocolate and a latte and both were excellent.\nWe had hoped to enjoy our drinks indoors, but there were only about 6–8 seats, …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 23,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 23, \"load_time_ms\": 186, \"is_https\": false, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No direct commission-free online ordering or instant booking workflow found for Cafe\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"FAHRENHEIT COFFEE\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/fahrenheit-coffee-685.html\", \"instagram_url\": \"https://www.instagram.com/fahrenheitto/\", \"facebook_url\": \"http://www.facebook.com/fahrenheitto\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_685_fahrenheit_coffee_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_685_fahrenheit_coffee_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_685_fahrenheit_coffee_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Fahrenheit Coffee’s site is not secure and not mobile‑friendly, lacking key conversion tools. With 4.7★ reviews, customers expect a seamless online experience.\", \"issues_found\": [\"Missing HTTPS/SSL certificate\", \"Not mobile-friendly\", \"No online ordering or booking workflow\"], \"recommended_solutions\": [\"Add an SSL certificate and enforce HTTPS\", \"Implement responsive design for mobile devices\", \"Integrate instant booking/ordering and a 24/7 chat widget\"], \"estimated_revenue_impact\": \"A secure, mobile‑friendly site with instant booking will convert casual browsers into paying customers, boosting average order value and repeat visits.\"}",
+      "draft_email_subject": "built an interactive preview for Fahrenheit Coffee",
+      "draft_email_body": "Hey there! I just built a quick interactive preview for Fahrenheit Coffee that shows how a secure, mobile‑friendly site can turn browsers into orders.\nCheck it out: https://ebadali007.github.io/lead-hunter/demos/fahrenheit-coffee-685.html.\nLet me know what you think and if you’d like to add a zero‑commission booking flow.\nBest,\nZai",
+      "draft_whatsapp_msg": "Hey! I made a live preview for Fahrenheit Coffee that shows a secure, mobile‑friendly site with instant booking. Take a look: https://ebadali007.github.io/lead-hunter/demos/fahrenheit-coffee-685.html. Let me know if you want to chat about it!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-24 18:21:25",
+      "updated_at": "2026-12-24 18:26:37",
+      "screenshot_desktop": "/screenshots/lead_685_fahrenheit_coffee_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_685_fahrenheit_coffee_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/fahrenheitto/",
+      "facebook_url": "http://www.facebook.com/fahrenheitto",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/fahrenheit-coffee-685.html",
+      "draft_dm_msg": "I built a quick interactive demo for Fahrenheit Coffee that showcases a secure, mobile‑friendly site with instant booking. Check it out: https://ebadali007.github.io/lead-hunter/demos/fahrenheit-coffee-685.html.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 23,
+          "load_time_ms": 186,
+          "is_https": false,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+            "No direct commission-free online ordering or instant booking workflow found for Cafe",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "FAHRENHEIT COFFEE"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/fahrenheit-coffee-685.html",
+        "instagram_url": "https://www.instagram.com/fahrenheitto/",
+        "facebook_url": "http://www.facebook.com/fahrenheitto",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_685_fahrenheit_coffee_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_685_fahrenheit_coffee_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_685_fahrenheit_coffee_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Fahrenheit Coffee’s site is not secure and not mobile‑friendly, lacking key conversion tools. With 4.7★ reviews, customers expect a seamless online experience.",
+        "issues_found": [
+          "Missing HTTPS/SSL certificate",
+          "Not mobile-friendly",
+          "No online ordering or booking workflow"
+        ],
+        "recommended_solutions": [
+          "Add an SSL certificate and enforce HTTPS",
+          "Implement responsive design for mobile devices",
+          "Integrate instant booking/ordering and a 24/7 chat widget"
+        ],
+        "estimated_revenue_impact": "A secure, mobile‑friendly site with instant booking will convert casual browsers into paying customers, boosting average order value and repeat visits."
+      }
+    },
+    {
+      "id": 681,
+      "business_name": "Twilight Cafe & Bar (Midtown)",
+      "category": "Restaurant",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 416-932-8881",
+      "email": "example@mysite.com",
+      "website": "http://www.twilightcafe.ca/",
+      "place_url": "https://www.google.com/maps/place/Twilight+Cafe+%26+Bar+%28Midtown%29/data=!4m7!3m6!1s0x882b330069d8e3cb:0x69d54edc59a5808f!8m2!3d43.7106771!4d-79.3988331!16s%2Fg%2F11wvbmzft0!19sChIJy-PYaQAzK4gRj4ClWdxO1Wk",
+      "address": "2429 Yonge St, Toronto, ON M4P 2E7, Canada",
+      "rating": 4.7,
+      "reviews_count": 557,
+      "reviews_snippet": "Twilight Café in Midtown has a lot of potential and a few highlights that make it worth visiting. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 111, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"HOME | Twilight Cafe\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-midtown-681.html\", \"instagram_url\": \"https://www.instagram.com/twilightboardgamecafe/\", \"facebook_url\": \"https://www.facebook.com/Twilightcafe3300\", \"contact_form_url\": \"https://www.twilightcafe.ca/contact-us\", \"screenshot_url\": \"/screenshots/lead_681_twilight_cafe_bar_midtown_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_681_twilight_cafe_bar_midtown_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_681_twilight_cafe_bar_midtown_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Twilight Cafe & Bar’s site offers online ordering but is not secure and lacks instant chat, which can deter customers. The missing HTTPS and chat widget create trust and conversion barriers.\", \"issues_found\": [\"Missing HTTPS/SSL security certificate (Not Secure warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors\", \"Potential trust loss due to insecure site\"], \"recommended_solutions\": [\"Add HTTPS/SSL certificate to secure the site\", \"Integrate instant WhatsApp or live chat widget for real‑time support\", \"Optimize checkout flow for zero‑commission booking\"], \"estimated_revenue_impact\": \"Securing the site and adding instant chat can boost trust, reduce cart abandonment, and increase online orders by up to 15%.\"}",
+      "draft_email_subject": "built an interactive preview for Twilight Cafe & Bar (Midtown)",
+      "draft_email_body": "Hey there, I just built an interactive preview for Twilight Cafe & Bar (Midtown) that showcases your precision espresso and morning bake architecture.\nYour 4.7★ Google reviews deserve a site that feels as secure and welcoming as your café.\nRight now the site is not HTTPS and lacks instant chat, which can turn visitors away.\nCheck out the live demo: https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-midtown-681.html – it’s a zero‑commission booking flow that only charges if you love it.\nLet me know if you’d like to discuss how to make this a reality.",
+      "draft_whatsapp_msg": "Hi! I created a quick interactive preview for your café: https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-midtown-681.html. It shows a secure, chat‑enabled booking flow – let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-24 18:21:25",
+      "updated_at": "2026-12-24 18:24:04",
+      "screenshot_desktop": "/screenshots/lead_681_twilight_cafe_bar_midtown_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_681_twilight_cafe_bar_midtown_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/twilightboardgamecafe/",
+      "facebook_url": "https://www.facebook.com/Twilightcafe3300",
+      "contact_form_url": "https://www.twilightcafe.ca/contact-us",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-midtown-681.html",
+      "draft_dm_msg": "Just built a live preview for Twilight Café that highlights your espresso and bakery. Check it out: https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-midtown-681.html – let’s talk about making it yours!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 111,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "HOME | Twilight Cafe"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-midtown-681.html",
+        "instagram_url": "https://www.instagram.com/twilightboardgamecafe/",
+        "facebook_url": "https://www.facebook.com/Twilightcafe3300",
+        "contact_form_url": "https://www.twilightcafe.ca/contact-us",
+        "screenshot_url": "/screenshots/lead_681_twilight_cafe_bar_midtown_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_681_twilight_cafe_bar_midtown_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_681_twilight_cafe_bar_midtown_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Twilight Cafe & Bar’s site offers online ordering but is not secure and lacks instant chat, which can deter customers. The missing HTTPS and chat widget create trust and conversion barriers.",
+        "issues_found": [
+          "Missing HTTPS/SSL security certificate (Not Secure warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors",
+          "Potential trust loss due to insecure site"
+        ],
+        "recommended_solutions": [
+          "Add HTTPS/SSL certificate to secure the site",
+          "Integrate instant WhatsApp or live chat widget for real‑time support",
+          "Optimize checkout flow for zero‑commission booking"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding instant chat can boost trust, reduce cart abandonment, and increase online orders by up to 15%."
+      }
+    },
+    {
+      "id": 680,
+      "business_name": "Twilight Cafe & Bar DT (Dundas)",
+      "category": "Cafe",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 416-815-2233",
+      "email": "example@mysite.com",
+      "website": "http://twilightcafe.ca/",
+      "place_url": "https://www.google.com/maps/place/Twilight+Cafe+%26+Bar+DT+%28Dundas%29/data=!4m7!3m6!1s0x89d4cbf8664ed841:0xe8bc7d6fdecc62cb!8m2!3d43.6556385!4d-79.3794872!16s%2Fg%2F11t181sl1p!19sChIJQdhOZvjL1IkRy2LM3m99vOg",
+      "address": "252 Victoria St, Toronto, ON M5B 1V8, Canada",
+      "rating": 4.6,
+      "reviews_count": 1719,
+      "reviews_snippet": "Had dinner here with some friends! My personal experience was… it was okay? I would recommend this place more for playing board games than for the food. They have a pretty decent selection of games, and the overall atmosphere is great, but",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 443, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"HOME | Twilight Cafe\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-dt-dundas-680.html\", \"instagram_url\": \"https://www.instagram.com/twilightboardgamecafe/\", \"facebook_url\": \"https://www.facebook.com/Twilightcafe3300\", \"contact_form_url\": \"https://www.twilightcafe.ca/contact-us\", \"screenshot_url\": \"/screenshots/lead_680_twilight_cafe_bar_dt_dundas_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_680_twilight_cafe_bar_dt_dundas_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_680_twilight_cafe_bar_dt_dundas_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Twilight Cafe & Bar DT has a functional website but lacks HTTPS security and instant lead capture tools, which can erode customer trust and reduce conversions. These gaps leave potential revenue on the table while visitors see a ‘Not Secure’ warning.\", \"issues_found\": [\"Missing HTTPS/SSL certificate (Not Secure)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads\", \"Lack of a zero‑commission booking flow integrated into the site\"], \"recommended_solutions\": [\"Implement HTTPS/SSL to secure the site and restore trust\", \"Add an instant WhatsApp/Live Chat widget for real‑time lead capture\", \"Deploy the interactive scrollytelling demo with a zero‑commission booking flow\"], \"estimated_revenue_impact\": \"Securing the site and adding instant chat will reduce cart abandonment, boost trust, and can increase bookings by up to 15%.\"}",
+      "draft_email_subject": "built an interactive preview for Twilight Cafe & Bar DT (Dundas)",
+      "draft_email_body": "Hey there! I built a quick interactive preview for Twilight Cafe & Bar DT (Dundas) that showcases your precision espresso and morning bake architecture. It’s all on https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-dt-dundas-680.html, with a zero‑commission booking flow that only charges if you love it. Your 4.6★ Google rating is great, but the site’s missing HTTPS and a live chat widget can cost you trust and conversions. Let’s secure it and add instant lead capture—no pressure, just results.",
+      "draft_whatsapp_msg": "Hi! I just created a live preview for Twilight Cafe & Bar DT (Dundas) that highlights your espresso and bake architecture: https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-dt-dundas-680.html. It’s secure, interactive, and ready to boost bookings—no cost unless you love it!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-24 18:21:25",
+      "updated_at": "2026-12-24 18:23:40",
+      "screenshot_desktop": "/screenshots/lead_680_twilight_cafe_bar_dt_dundas_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_680_twilight_cafe_bar_dt_dundas_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/twilightboardgamecafe/",
+      "facebook_url": "https://www.facebook.com/Twilightcafe3300",
+      "contact_form_url": "https://www.twilightcafe.ca/contact-us",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-dt-dundas-680.html",
+      "draft_dm_msg": "Hey Twilight Cafe! Check out this interactive preview I built for you: https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-dt-dundas-680.html. It’s ready to help you secure the site and capture leads—let me know what you think!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 443,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "HOME | Twilight Cafe"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-dt-dundas-680.html",
+        "instagram_url": "https://www.instagram.com/twilightboardgamecafe/",
+        "facebook_url": "https://www.facebook.com/Twilightcafe3300",
+        "contact_form_url": "https://www.twilightcafe.ca/contact-us",
+        "screenshot_url": "/screenshots/lead_680_twilight_cafe_bar_dt_dundas_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_680_twilight_cafe_bar_dt_dundas_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_680_twilight_cafe_bar_dt_dundas_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Twilight Cafe & Bar DT has a functional website but lacks HTTPS security and instant lead capture tools, which can erode customer trust and reduce conversions. These gaps leave potential revenue on the table while visitors see a ‘Not Secure’ warning.",
+        "issues_found": [
+          "Missing HTTPS/SSL certificate (Not Secure)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads",
+          "Lack of a zero‑commission booking flow integrated into the site"
+        ],
+        "recommended_solutions": [
+          "Implement HTTPS/SSL to secure the site and restore trust",
+          "Add an instant WhatsApp/Live Chat widget for real‑time lead capture",
+          "Deploy the interactive scrollytelling demo with a zero‑commission booking flow"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding instant chat will reduce cart abandonment, boost trust, and can increase bookings by up to 15%."
+      }
+    },
+    {
+      "id": 679,
+      "business_name": "Queen Mother Cafe",
+      "category": "Restaurant",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 416-598-4719",
+      "email": "queenmothercafe@gmail.com",
+      "website": "http://www.queenmothercafe.ca/",
+      "place_url": "https://www.google.com/maps/place/Queen+Mother+Cafe/data=!4m7!3m6!1s0x882b34cfd2041d67:0x1289e332c921b47a!8m2!3d43.6504607!4d-79.3891443!16s%2Fg%2F12vsqlcqh!19sChIJZx0E0s80K4gRerQhyTLjiRI",
+      "address": "208 Queen St W, Toronto, ON M5V 1Z2, Canada",
+      "rating": 4.4,
+      "reviews_count": 1969,
+      "reviews_snippet": "What a charming little gem in the heart of downtown Toronto! ☕️❤️ Queen Mother Cafe has that wonderful old-school character that makes you feel like you’ve discovered a piece of Toronto’s history. Love the cozy, eclectic decor, warm …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 439, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Queen Mother Café - 208 Queen St W, Toronto, ON\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/queen-mother-cafe-679.html\", \"instagram_url\": \"https://www.instagram.com/queenmothercafe/\", \"facebook_url\": \"https://www.facebook.com/queenmothercafe\", \"contact_form_url\": \"https://www.queenmothercafe.ca/contact/\", \"screenshot_url\": \"/screenshots/lead_679_queen_mother_cafe_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_679_queen_mother_cafe_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_679_queen_mother_cafe_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Queen Mother Cafe’s 4.4★ reputation is great, but the site is still HTTP and lacks instant chat, creating trust and conversion barriers.\", \"issues_found\": [\"Missing HTTPS/SSL security certificate (Not Secure warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads\"], \"recommended_solutions\": [\"Implement HTTPS/SSL to secure the site and build trust\", \"Add an instant WhatsApp or live chat widget for real‑time engagement\", \"Integrate a zero‑commission booking/ordering flow with the interactive scroll showcase\"], \"estimated_revenue_impact\": \"Securing the site and adding live chat can boost online orders by 10‑15% and reduce cart abandonment, while the interactive scroll showcase drives higher conversion rates.\"}",
+      "draft_email_subject": "built an interactive preview for queen mother cafe",
+      "draft_email_body": "Hey there! I just built an interactive preview for Queen Mother Cafe that showcases your precision espresso and morning bake architecture.\nYour 4.4★ reviews in Toronto deserve a secure, engaging online experience—right now the site is still HTTP and missing instant chat.\nCheck out the live demo: https://ebadali007.github.io/lead-hunter/demos/queen-mother-cafe-679.html – it’s a zero‑commission, pay‑only‑if‑you‑love‑it flow.\nLet me help you lock down SSL, add a WhatsApp widget, and turn visitors into bookings.\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hey! I created a quick interactive preview for Queen Mother Cafe: https://ebadali007.github.io/lead-hunter/demos/queen-mother-cafe-679.html. It shows how a secure site with instant chat can boost orders. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-24 18:21:25",
+      "updated_at": "2026-12-24 18:22:55",
+      "screenshot_desktop": "/screenshots/lead_679_queen_mother_cafe_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_679_queen_mother_cafe_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/queenmothercafe/",
+      "facebook_url": "https://www.facebook.com/queenmothercafe",
+      "contact_form_url": "https://www.queenmothercafe.ca/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/queen-mother-cafe-679.html",
+      "draft_dm_msg": "I built a custom preview for Queen Mother Cafe that highlights your espresso and bake architecture. Check it out: https://ebadali007.github.io/lead-hunter/demos/queen-mother-cafe-679.html – let’s talk about adding SSL and chat.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 439,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Queen Mother Café - 208 Queen St W, Toronto, ON"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/queen-mother-cafe-679.html",
+        "instagram_url": "https://www.instagram.com/queenmothercafe/",
+        "facebook_url": "https://www.facebook.com/queenmothercafe",
+        "contact_form_url": "https://www.queenmothercafe.ca/contact/",
+        "screenshot_url": "/screenshots/lead_679_queen_mother_cafe_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_679_queen_mother_cafe_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_679_queen_mother_cafe_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Queen Mother Cafe’s 4.4★ reputation is great, but the site is still HTTP and lacks instant chat, creating trust and conversion barriers.",
+        "issues_found": [
+          "Missing HTTPS/SSL security certificate (Not Secure warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Implement HTTPS/SSL to secure the site and build trust",
+          "Add an instant WhatsApp or live chat widget for real‑time engagement",
+          "Integrate a zero‑commission booking/ordering flow with the interactive scroll showcase"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding live chat can boost online orders by 10‑15% and reduce cart abandonment, while the interactive scroll showcase drives higher conversion rates."
+      }
+    },
+    {
+      "id": 678,
+      "business_name": "Mooring Eats Shawarma",
+      "category": "Mediterranean restaurant",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 416-253-7171",
+      "email": "infomooringeats@gmail.com",
+      "website": "http://www.mooringeats.com/",
+      "place_url": "https://www.google.com/maps/place/Mooring+Eats+Shawarma/data=!4m7!3m6!1s0x882b37e88a7bb63d:0x95a4ea46713d0042!8m2!3d43.613324!4d-79.489239!16s%2Fg%2F11fkth4vmh!19sChIJPbZ7iug3K4gRQgA9cUbqpJU",
+      "address": "2481 Lake Shore Blvd W, Etobicoke, ON M8V 1C5, Canada",
+      "rating": 4.7,
+      "reviews_count": 1490,
+      "reviews_snippet": "It’s been a long time since I’ve had shawarma this good! The owner was incredibly friendly and welcoming. I ordered the chicken shawarma platter and the portion size was generous. Everything was delicious! The chicken tasted great (no fat …",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 143, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Middle Eastern Restaurant | Mooring Eats | Toronto ON\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/mooring-eats-shawarma-678.html\", \"instagram_url\": \"https://www.instagram.com/mooringeats/\", \"facebook_url\": \"https://www.facebook.com/MooringEats\", \"contact_form_url\": \"https://www.mooringeats.com/contact\", \"screenshot_url\": \"/screenshots/lead_678_mooring_eats_shawarma_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_678_mooring_eats_shawarma_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_678_mooring_eats_shawarma_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (http://www.mooringeats.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Upgrade to a bespoke Editorial Nocturne Gastronomy experience with <1.5s mobile load speed\", \"Add scroll-linked product storytelling + 0% commission online booking/ordering\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "custom interactive concept for Mooring Eats Shawarma",
+      "draft_email_body": "Hi Mooring Eats Shawarma team (quick note for the owner),\n\nLoved seeing your 4.7★ reputation (1490+ reviews) in Toronto, so I checked mooringeats.com on mobile and noticed website is not secure (missing https/ssl security certificate — browsers show 'not secure' warning).\n\nRather than just listing issues, I crafted a bespoke Editorial Nocturne Gastronomy website concept tailored to Mooring Eats Shawarma's signature tasting course & direct table engine—featuring an interactive scroll-driven product showcase and 1-tap direct booking:\nLive Interactive Preview: https://ebadali007.github.io/lead-hunter/demos/mooring-eats-shawarma-678.html\n\nWhen you scroll the opening showcase, the layers separate and reassemble smoothly—and every CTA goes straight to your inbox with 0% third-party fees. If you'd like to customize and launch it in 48 hours, pay only if you love it. Zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Mooring Eats Shawarma team! Saw your 4.7★ reviews in Toronto and noticed a quick mobile conversion gap on mooringeats.com. I put together a custom interactive scrollytelling website preview for Mooring Eats Shawarma — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/mooring-eats-shawarma-678.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-24 18:21:25",
+      "updated_at": "2026-12-24 18:22:21",
+      "screenshot_desktop": "/screenshots/lead_678_mooring_eats_shawarma_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_678_mooring_eats_shawarma_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/mooringeats/",
+      "facebook_url": "https://www.facebook.com/MooringEats",
+      "contact_form_url": "https://www.mooringeats.com/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/mooring-eats-shawarma-678.html",
+      "draft_dm_msg": "Hey Mooring Eats Shawarma! Saw your 4.7★ reviews in Toronto and whipped up an interactive scrollytelling website concept for mooringeats.com: 👉 https://ebadali007.github.io/lead-hunter/demos/mooring-eats-shawarma-678.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 143,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Middle Eastern Restaurant | Mooring Eats | Toronto ON"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/mooring-eats-shawarma-678.html",
+        "instagram_url": "https://www.instagram.com/mooringeats/",
+        "facebook_url": "https://www.facebook.com/MooringEats",
+        "contact_form_url": "https://www.mooringeats.com/contact",
+        "screenshot_url": "/screenshots/lead_678_mooring_eats_shawarma_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_678_mooring_eats_shawarma_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_678_mooring_eats_shawarma_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (http://www.mooringeats.com/) is live, but our technical audit found 2 conversion bottlenecks including Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning), No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Upgrade to a bespoke Editorial Nocturne Gastronomy experience with <1.5s mobile load speed",
+          "Add scroll-linked product storytelling + 0% commission online booking/ordering",
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
@@ -16337,12 +16733,12 @@
       "draft_email_subject": "2 quick conversion ideas for Midtown Dental's website",
       "draft_email_body": "Hi Midtown Dental Team,\n\nI was checking out Midtown Dental in Toronto, ON, Canada (4.8★ on Google!) and took a look at your website (https://www.midtowndental.ca/).\n\nWhile your reputation is fantastic, I noticed a couple of quick things on the site that might be costing you repeat customers—specifically: slow website response time (2891 ms) causing 40%+ mobile visitors to bounce, and the lack of a streamlined one-click mobile booking/ordering flow.\n\nAt Zai Ebad Digital (Web, Software & App Studio), we help dentist brands upgrade their web & mobile app experience to boost direct orders and bookings by 35%+. I'd love to share a free 3-point visual mockup showing how Midtown Dental's site could look with these upgrades.\n\nAre you open to me sending that over, or grabbing a quick 10-minute Google Meet chat this week?\n\nBest regards,\nZai Ebad | Founder & Lead Developer\nZai Ebad Digital (Web, Software & App Studio)",
       "draft_whatsapp_msg": "Hi Midtown Dental team! 👋 Loved seeing your 4.8★ reviews in Toronto, ON, Canada. I just ran a quick mobile audit on https://www.midtowndental.ca/ and spotted 2 simple fixes (slow website response time (2891 ms) causing 40%+ mobile visitors to bounce) that could noticeably boost your direct online bookings/orders. Would you like me to send over the free audit summary here?",
-      "email_sent": 1,
+      "email_sent": 2,
       "whatsapp_sent": 0,
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-17 12:12:46",
-      "updated_at": "2026-12-05 02:22:20",
+      "updated_at": "2026-12-24 18:16:14",
       "screenshot_desktop": "/screenshots/lead_61_midtown_dental_desktop.png",
       "screenshot_mobile": "/screenshots/lead_61_midtown_dental_mobile.png",
       "maps_screenshot": "",
@@ -16459,6 +16855,86 @@
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 682,
+      "business_name": "Bobby's Breakfast Cafe & Bar",
+      "category": "Brunch restaurant",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 416-533-3444",
+      "email": "bobbycafe@gmail.com",
+      "website": "https://bobbyscafeandbar.ca/",
+      "place_url": "https://www.google.com/maps/place/Bobby%27s+Breakfast+Cafe+%26+Bar/data=!4m7!3m6!1s0x882b3522ad4d462d:0xfc80e0a3442feff2!8m2!3d43.6547526!4d-79.421907!16s%2Fg%2F11ynzbr5_h!19sChIJLUZNrSI1K4gR8u8vRKPggPw",
+      "address": "810 College St, Toronto, ON M6G 1C8, Canada",
+      "rating": 4.7,
+      "reviews_count": 277,
+      "reviews_snippet": "Had such a lovely experience at Bobby’s Cafe & Bar! I ordered the California Bennie, while my aunt had the Scram Scram, and we also tried a latte and a cortado. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 58,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 58, \"load_time_ms\": 216, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Brunch restaurant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Checking your browser before accessing. Just a moment...\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/bobby-s-breakfast-cafe-bar-682.html\", \"instagram_url\": \"https://www.instagram.com/bobbyscafeandbar/\", \"facebook_url\": \"https://www.facebook.com/share/1DrkPGmAMb\", \"contact_form_url\": \"https://bobbyscafeandbar.ca/contact-us\", \"screenshot_url\": \"/screenshots/lead_682_bobby_s_breakfast_cafe_bar_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_682_bobby_s_breakfast_cafe_bar_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_682_bobby_s_breakfast_cafe_bar_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Bobby's Breakfast Cafe & Bar has a stellar 4.7‑star reputation but lacks a direct online booking and ordering system, leaving revenue potential untapped. The site also misses local SEO and instant chat, reducing conversion from curious visitors.\", \"issues_found\": [\"No direct commission‑free online ordering or instant booking workflow\", \"No instant WhatsApp or 24/7 AI Live Chat widget\", \"Weak Local SEO setup (Missing meta description or search‑optimized heading tags)\"], \"recommended_solutions\": [\"Implement a zero‑commission booking/ordering flow integrated into the site\", \"Add a WhatsApp or AI chat widget for instant lead capture\", \"Optimize on‑page SEO with meta descriptions and heading tags for local search\"], \"estimated_revenue_impact\": \"Adding a direct booking/ordering system can boost orders by up to 30% and improve conversion rates, while chat and SEO enhancements will attract more local traffic and reduce acquisition costs.\"}",
+      "draft_email_subject": "built an interactive preview for Bobby's Breakfast Cafe & Bar",
+      "draft_email_body": "Hi Bobby,\n\nI built a quick interactive preview for your cafe that shows how a commission‑free booking/ordering flow could work. It highlights your precision espresso and morning bake architecture, and it’s ready to go live.\n\nCheck it out here: https://ebadali007.github.io/lead-hunter/demos/bobby-s-breakfast-cafe-bar-682.html\n\nLet me know what you think!",
+      "draft_whatsapp_msg": "Hey Bobby! I just put together an interactive preview for your cafe: https://ebadali007.github.io/lead-hunter/demos/bobby-s-breakfast-cafe-bar-682.html. It shows a zero‑commission booking/ordering flow that could boost your 4.7‑star reputation into more sales. Let me know if you’d like to chat!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-24 18:21:25",
+      "updated_at": "2026-12-24 18:24:49",
+      "screenshot_desktop": "/screenshots/lead_682_bobby_s_breakfast_cafe_bar_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_682_bobby_s_breakfast_cafe_bar_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/bobbyscafeandbar/",
+      "facebook_url": "https://www.facebook.com/share/1DrkPGmAMb",
+      "contact_form_url": "https://bobbyscafeandbar.ca/contact-us",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bobby-s-breakfast-cafe-bar-682.html",
+      "draft_dm_msg": "Hi Bobby, I built a live demo that shows how a commission‑free booking/ordering flow could work for your cafe. Check it out: https://ebadali007.github.io/lead-hunter/demos/bobby-s-breakfast-cafe-bar-682.html",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 58,
+          "load_time_ms": 216,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Brunch restaurant",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Checking your browser before accessing. Just a moment..."
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/bobby-s-breakfast-cafe-bar-682.html",
+        "instagram_url": "https://www.instagram.com/bobbyscafeandbar/",
+        "facebook_url": "https://www.facebook.com/share/1DrkPGmAMb",
+        "contact_form_url": "https://bobbyscafeandbar.ca/contact-us",
+        "screenshot_url": "/screenshots/lead_682_bobby_s_breakfast_cafe_bar_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_682_bobby_s_breakfast_cafe_bar_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_682_bobby_s_breakfast_cafe_bar_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Bobby's Breakfast Cafe & Bar has a stellar 4.7‑star reputation but lacks a direct online booking and ordering system, leaving revenue potential untapped. The site also misses local SEO and instant chat, reducing conversion from curious visitors.",
+        "issues_found": [
+          "No direct commission‑free online ordering or instant booking workflow",
+          "No instant WhatsApp or 24/7 AI Live Chat widget",
+          "Weak Local SEO setup (Missing meta description or search‑optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Implement a zero‑commission booking/ordering flow integrated into the site",
+          "Add a WhatsApp or AI chat widget for instant lead capture",
+          "Optimize on‑page SEO with meta descriptions and heading tags for local search"
+        ],
+        "estimated_revenue_impact": "Adding a direct booking/ordering system can boost orders by up to 30% and improve conversion rates, while chat and SEO enhancements will attract more local traffic and reduce acquisition costs."
       }
     },
     {
@@ -23320,6 +23796,234 @@
         "recommended_solutions": [
           "Modernize UI/UX with a <1.5s mobile-first responsive layout",
           "Add integrated direct online booking / ordering system with automated alerts",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 684,
+      "business_name": "Pera Cafe",
+      "category": "Brunch restaurant",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 416-598-4411",
+      "email": "peracafeto@gmail.com",
+      "website": "https://www.peracafe.ca/",
+      "place_url": "https://www.google.com/maps/place/Pera+Cafe/data=!4m7!3m6!1s0x882b351de4f748a5:0xa317e76bf68c2bc2!8m2!3d43.6553844!4d-79.4020393!16s%2Fg%2F11t5rpr5cg!19sChIJpUj35B01K4gRwiuM9mvnF6M",
+      "address": "62 Nassau St, Toronto, ON M5T 1M2, Canada",
+      "rating": 4.6,
+      "reviews_count": 817,
+      "reviews_snippet": "I absolutely love Turkish food and genuinely believe it’s one of the best cuisines in the world. We’ve spent quite a bit of time in Turkey, and Pera Café is a place we keep coming back to for delicious, authentic Turkish food. This time, we",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 202, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"PERA CAFE | Experience Turkish Flavors Today\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/pera-cafe-684.html\", \"instagram_url\": \"https://www.instagram.com/peracafetoronto/\", \"facebook_url\": \"https://www.facebook.com/peracafetoronto\", \"contact_form_url\": \"https://www.peracafe.ca/contact\", \"screenshot_url\": \"/screenshots/lead_684_pera_cafe_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_684_pera_cafe_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_684_pera_cafe_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Pera Cafe’s site is fast and mobile‑friendly but lacks instant chat to capture walk‑in traffic. With 4.6★ reviews, adding a live chat widget could convert casual browsers into orders.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add an instant WhatsApp/AI chat widget for real‑time lead capture\", \"Integrate a zero‑commission booking/ordering flow with a pay‑only‑if‑you‑love‑it guarantee\", \"Enhance the interactive scroll‑telling experience to showcase Precision Espresso & Morning Bake Architecture\"], \"estimated_revenue_impact\": \"Adding instant chat and a zero‑commission booking flow can boost online orders by up to 15–20% within the first quarter.\"}",
+      "draft_email_subject": "built an interactive preview for Pera Cafe",
+      "draft_email_body": "Hey there! I built an interactive preview for Pera Cafe that showcases your Precision Espresso & Morning Bake Architecture. With 4.6★ reviews, adding a live chat widget can turn browsers into orders. Check out the demo: https://ebadali007.github.io/lead-hunter/demos/pera-cafe-684.html. Let’s talk about adding a zero‑commission booking flow—pay only if you love it.",
+      "draft_whatsapp_msg": "Hi! I just created a live preview for Pera Cafe that highlights your Turkish flavors and Precision Espresso. Take a look: https://ebadali007.github.io/lead-hunter/demos/pera-cafe-684.html. Let me know if you’d like to add instant chat to capture more orders.",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-24 18:21:25",
+      "updated_at": "2026-12-24 18:25:57",
+      "screenshot_desktop": "/screenshots/lead_684_pera_cafe_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_684_pera_cafe_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/peracafetoronto/",
+      "facebook_url": "https://www.facebook.com/peracafetoronto",
+      "contact_form_url": "https://www.peracafe.ca/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pera-cafe-684.html",
+      "draft_dm_msg": "Hey Pera Cafe, I built a custom scroll‑telling demo that showcases your menu and Precision Espresso. Check it out: https://ebadali007.github.io/lead-hunter/demos/pera-cafe-684.html – let’s chat about boosting online bookings.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 202,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "PERA CAFE | Experience Turkish Flavors Today"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pera-cafe-684.html",
+        "instagram_url": "https://www.instagram.com/peracafetoronto/",
+        "facebook_url": "https://www.facebook.com/peracafetoronto",
+        "contact_form_url": "https://www.peracafe.ca/contact",
+        "screenshot_url": "/screenshots/lead_684_pera_cafe_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_684_pera_cafe_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_684_pera_cafe_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Pera Cafe’s site is fast and mobile‑friendly but lacks instant chat to capture walk‑in traffic. With 4.6★ reviews, adding a live chat widget could convert casual browsers into orders.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add an instant WhatsApp/AI chat widget for real‑time lead capture",
+          "Integrate a zero‑commission booking/ordering flow with a pay‑only‑if‑you‑love‑it guarantee",
+          "Enhance the interactive scroll‑telling experience to showcase Precision Espresso & Morning Bake Architecture"
+        ],
+        "estimated_revenue_impact": "Adding instant chat and a zero‑commission booking flow can boost online orders by up to 15–20% within the first quarter."
+      }
+    },
+    {
+      "id": 683,
+      "business_name": "Cafe Landwer Front",
+      "category": "Cafe",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 437-562-8555",
+      "email": "kingsway@landwer.ca",
+      "website": "https://www.landwer.ca/branch/front/",
+      "place_url": "https://www.google.com/maps/place/Cafe+Landwer+Front/data=!4m7!3m6!1s0x89d4cb007ba1d149:0xee646708d6da400e!8m2!3d43.6475825!4d-79.3760727!16s%2Fg%2F11y55mqvpv!19sChIJSdGhewDL1IkRDkDa1ghnZO4",
+      "address": "33 Yonge St, Toronto, ON M5E 0A9, Canada",
+      "rating": 4.6,
+      "reviews_count": 2074,
+      "reviews_snippet": "Stopped by Cafe Landwer on Yonge Street tonight with Ozan looking after us in the dining room. We had a great spread to share, starting with a health smoothie, sinia shakshuka, and a veal schnitzel with truffle fries and parmesan schnitzel.",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 610, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Front & Yonge — Cafe Landwer Toronto\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/cafe-landwer-front-683.html\", \"instagram_url\": \"https://www.instagram.com/cafelandwercanada/\", \"facebook_url\": \"https://www.facebook.com/CafeLandwerTO\", \"contact_form_url\": \"https://www.landwer.ca/contact\", \"screenshot_url\": \"/screenshots/lead_683_cafe_landwer_front_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_683_cafe_landwer_front_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_683_cafe_landwer_front_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.landwer.ca/branch/front/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Upgrade to a bespoke Warm Artisan Patisserie & Roastery experience with <1.5s mobile load speed\", \"Add scroll-linked product storytelling + 0% commission online booking/ordering\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "custom interactive concept for Cafe Landwer Front",
+      "draft_email_body": "Hi Cafe Landwer Front team (quick note for the owner),\n\nLoved seeing your 4.6★ reputation (2074+ reviews) in Toronto, so I checked landwer.ca on mobile and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nRather than just listing issues, I crafted a bespoke Warm Artisan Patisserie & Roastery website concept tailored to Cafe Landwer Front's precision espresso & morning bake architecture—featuring an interactive scroll-driven product showcase and 1-tap direct booking:\nLive Interactive Preview: https://ebadali007.github.io/lead-hunter/demos/cafe-landwer-front-683.html\n\nWhen you scroll the opening showcase, the layers separate and reassemble smoothly—and every CTA goes straight to your inbox with 0% third-party fees. If you'd like to customize and launch it in 48 hours, pay only if you love it. Zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Cafe Landwer Front team! Saw your 4.6★ reviews in Toronto and noticed a quick mobile conversion gap on landwer.ca. I put together a custom interactive scrollytelling website preview for Cafe Landwer Front — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/cafe-landwer-front-683.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-24 18:21:25",
+      "updated_at": "2026-12-24 18:25:20",
+      "screenshot_desktop": "/screenshots/lead_683_cafe_landwer_front_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_683_cafe_landwer_front_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/cafelandwercanada/",
+      "facebook_url": "https://www.facebook.com/CafeLandwerTO",
+      "contact_form_url": "https://www.landwer.ca/contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cafe-landwer-front-683.html",
+      "draft_dm_msg": "Hey Cafe Landwer Front! Saw your 4.6★ reviews in Toronto and whipped up an interactive scrollytelling website concept for landwer.ca: 👉 https://ebadali007.github.io/lead-hunter/demos/cafe-landwer-front-683.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 610,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Front & Yonge — Cafe Landwer Toronto"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cafe-landwer-front-683.html",
+        "instagram_url": "https://www.instagram.com/cafelandwercanada/",
+        "facebook_url": "https://www.facebook.com/CafeLandwerTO",
+        "contact_form_url": "https://www.landwer.ca/contact",
+        "screenshot_url": "/screenshots/lead_683_cafe_landwer_front_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_683_cafe_landwer_front_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_683_cafe_landwer_front_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.landwer.ca/branch/front/) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Upgrade to a bespoke Warm Artisan Patisserie & Roastery experience with <1.5s mobile load speed",
+          "Add scroll-linked product storytelling + 0% commission online booking/ordering",
+          "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
+        ],
+        "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 677,
+      "business_name": "The Rec Room Roundhouse",
+      "category": "Restaurant",
+      "location": "Toronto, ON, Canada",
+      "phone": "+1 416-815-0086",
+      "email": "entertainment.toronto@therecroom.com",
+      "website": "https://www.therecroom.com/toronto-roundhouse?utm_source=google-my-business_TorontoRoundhouse&utm_medium=profile&utm_campaign=owned_media",
+      "place_url": "https://www.google.com/maps/place/The+Rec+Room+Roundhouse/data=!4m7!3m6!1s0x882b369d41c73089:0x25ec259c98dbb599!8m2!3d43.641242!4d-79.386781!16s%2Fg%2F11d_78cf18!19sChIJiTDHQZ02K4gRmbXbmJwl7CU",
+      "address": "255 Bremner Blvd, Toronto, ON M5V 3L9, Canada",
+      "rating": 4.0,
+      "reviews_count": 9392,
+      "reviews_snippet": "Had a great time at The Rec Room! It’s such a fun place to hang out, whether you’re going with friends or family. There’s a great variety of games and activities, the atmosphere is lively, and there’s always something to do. The staff were",
+      "has_website": 1,
+      "priority": "MEDIUM",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 71, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Arcade Games & Resto Bar | Best Food, Cocktails & Fun in Toronto\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/the-rec-room-roundhouse-677.html\", \"instagram_url\": \"https://www.instagram.com/therecroomca/\", \"facebook_url\": \"https://www.facebook.com/TheRecRoomCA\", \"contact_form_url\": \"https://www.therecroom.com/online-party-booking-terms-of-use\", \"screenshot_url\": \"/screenshots/lead_677_the_rec_room_roundhouse_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_677_the_rec_room_roundhouse_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_677_the_rec_room_roundhouse_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Website (https://www.therecroom.com/toronto-roundhouse?utm_source=google-my-business_TorontoRoundhouse&utm_medium=profile&utm_campaign=owned_media) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Upgrade to a bespoke Editorial Nocturne Gastronomy experience with <1.5s mobile load speed\", \"Add scroll-linked product storytelling + 0% commission online booking/ordering\", \"Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries\"], \"estimated_revenue_impact\": \"+30% to +45% increase in direct mobile inquiries & orders\"}",
+      "draft_email_subject": "custom interactive concept for The Rec Room Roundhouse",
+      "draft_email_body": "Hi The Rec Room Roundhouse team (quick note for the owner),\n\nLoved seeing your 4.0★ reputation (9392+ reviews) in Toronto, so I checked therecroom.com on mobile and noticed no instant whatsapp or 24/7 ai live chat widget to convert website visitors into leads.\n\nRather than just listing issues, I crafted a bespoke Editorial Nocturne Gastronomy website concept tailored to The Rec Room Roundhouse's signature tasting course & direct table engine—featuring an interactive scroll-driven product showcase and 1-tap direct booking:\nLive Interactive Preview: https://ebadali007.github.io/lead-hunter/demos/the-rec-room-roundhouse-677.html\n\nWhen you scroll the opening showcase, the layers separate and reassemble smoothly—and every CTA goes straight to your inbox with 0% third-party fees. If you'd like to customize and launch it in 48 hours, pay only if you love it. Zero pressure!\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi The Rec Room Roundhouse team! Saw your 4.0★ reviews in Toronto and noticed a quick mobile conversion gap on therecroom.com. I put together a custom interactive scrollytelling website preview for The Rec Room Roundhouse — check it out here: 👉 https://ebadali007.github.io/lead-hunter/demos/the-rec-room-roundhouse-677.html No strings attached, let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-24 18:21:25",
+      "updated_at": "2026-12-24 18:21:36",
+      "screenshot_desktop": "/screenshots/lead_677_the_rec_room_roundhouse_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_677_the_rec_room_roundhouse_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/therecroomca/",
+      "facebook_url": "https://www.facebook.com/TheRecRoomCA",
+      "contact_form_url": "https://www.therecroom.com/online-party-booking-terms-of-use",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-rec-room-roundhouse-677.html",
+      "draft_dm_msg": "Hey The Rec Room Roundhouse! Saw your 4.0★ reviews in Toronto and whipped up an interactive scrollytelling website concept for therecroom.com: 👉 https://ebadali007.github.io/lead-hunter/demos/the-rec-room-roundhouse-677.html — zero pressure, just wanted to share!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 71,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Arcade Games & Resto Bar | Best Food, Cocktails & Fun in Toronto"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/the-rec-room-roundhouse-677.html",
+        "instagram_url": "https://www.instagram.com/therecroomca/",
+        "facebook_url": "https://www.facebook.com/TheRecRoomCA",
+        "contact_form_url": "https://www.therecroom.com/online-party-booking-terms-of-use",
+        "screenshot_url": "/screenshots/lead_677_the_rec_room_roundhouse_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_677_the_rec_room_roundhouse_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_677_the_rec_room_roundhouse_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Website (https://www.therecroom.com/toronto-roundhouse?utm_source=google-my-business_TorontoRoundhouse&utm_medium=profile&utm_campaign=owned_media) is live, but our technical audit found 1 conversion bottlenecks including No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Upgrade to a bespoke Editorial Nocturne Gastronomy experience with <1.5s mobile load speed",
+          "Add scroll-linked product storytelling + 0% commission online booking/ordering",
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
@@ -47160,7 +47864,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-17 12:12:01",
-      "updated_at": "2026-12-20 09:54:48",
+      "updated_at": "2026-12-24 18:16:12",
       "screenshot_desktop": "/screenshots/lead_54_west_village_dental_clinic_desktop.png",
       "screenshot_mobile": "/screenshots/lead_54_west_village_dental_clinic_mobile.png",
       "maps_screenshot": "",
@@ -48744,7 +49448,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-17 12:12:33",
-      "updated_at": "2026-12-20 09:54:49",
+      "updated_at": "2026-12-24 18:16:13",
       "screenshot_desktop": "/screenshots/lead_59_yorkview_family_dental_clinic_desktop.png",
       "screenshot_mobile": "/screenshots/lead_59_yorkview_family_dental_clinic_mobile.png",
       "maps_screenshot": "",
@@ -49008,6 +49712,678 @@
   ],
   "logs": [
     {
+      "id": 6082,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Restaurants & Cafes' in 'Toronto, ON, Canada'. Dispatched 9 outreach messages. Daily emails: 35/60.",
+      "created_at": "2026-12-24 18:26:43"
+    },
+    {
+      "id": 6081,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'Fahrenheit Coffee' at info@untitled.tld",
+      "created_at": "2026-12-24 18:26:37"
+    },
+    {
+      "id": 6080,
+      "level": "INFO",
+      "module": "EMAIL",
+      "message": "[SAFE SIMULATED] info@untitled.tld (Bounce Guard: Demo/Unverified domain simulated to protect Gmail reputation)",
+      "created_at": "2026-12-24 18:26:37"
+    },
+    {
+      "id": 6079,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Fahrenheit Coffee' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/fahrenheit-coffee-685.html",
+      "created_at": "2026-12-24 18:26:37"
+    },
+    {
+      "id": 6078,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Fahrenheit Coffee' -> Desktop: screenshots/lead_685_fahrenheit_coffee_desktop.png | Mobile: screenshots/lead_685_fahrenheit_coffee_mobile.png",
+      "created_at": "2026-12-24 18:26:35"
+    },
+    {
+      "id": 6077,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Fahrenheit Coffee' (http://www.fahrenheitcoffee.com/) & capturing screenshots...",
+      "created_at": "2026-12-24 18:26:29"
+    },
+    {
+      "id": 6076,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Pera Cafe' at peracafeto@gmail.com",
+      "created_at": "2026-12-24 18:25:57"
+    },
+    {
+      "id": 6075,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to peracafeto@gmail.com",
+      "created_at": "2026-12-24 18:25:57"
+    },
+    {
+      "id": 6074,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Pera Cafe' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/pera-cafe-684.html",
+      "created_at": "2026-12-24 18:25:56"
+    },
+    {
+      "id": 6073,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Pera Cafe' -> Desktop: screenshots/lead_684_pera_cafe_desktop.png | Mobile: screenshots/lead_684_pera_cafe_mobile.png",
+      "created_at": "2026-12-24 18:25:54"
+    },
+    {
+      "id": 6072,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Pera Cafe' (https://www.peracafe.ca/) & capturing screenshots...",
+      "created_at": "2026-12-24 18:25:48"
+    },
+    {
+      "id": 6071,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Cafe Landwer Front' at kingsway@landwer.ca",
+      "created_at": "2026-12-24 18:25:20"
+    },
+    {
+      "id": 6070,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to kingsway@landwer.ca",
+      "created_at": "2026-12-24 18:25:20"
+    },
+    {
+      "id": 6069,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Cafe Landwer Front' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/cafe-landwer-front-683.html",
+      "created_at": "2026-12-24 18:25:19"
+    },
+    {
+      "id": 6068,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Cafe Landwer Front' -> Desktop: screenshots/lead_683_cafe_landwer_front_desktop.png | Mobile: screenshots/lead_683_cafe_landwer_front_mobile.png",
+      "created_at": "2026-12-24 18:25:16"
+    },
+    {
+      "id": 6067,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Cafe Landwer Front' (https://www.landwer.ca/branch/front/) & capturing screenshots...",
+      "created_at": "2026-12-24 18:25:09"
+    },
+    {
+      "id": 6066,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Bobby's Breakfast Cafe & Bar' at bobbycafe@gmail.com",
+      "created_at": "2026-12-24 18:24:49"
+    },
+    {
+      "id": 6065,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to bobbycafe@gmail.com",
+      "created_at": "2026-12-24 18:24:49"
+    },
+    {
+      "id": 6064,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Bobby's Breakfast Cafe & Bar' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/bobby-s-breakfast-cafe-bar-682.html",
+      "created_at": "2026-12-24 18:24:48"
+    },
+    {
+      "id": 6063,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Bobby's Breakfast Cafe & Bar' -> Desktop: screenshots/lead_682_bobby_s_breakfast_cafe_bar_desktop.png | Mobile: screenshots/lead_682_bobby_s_breakfast_cafe_bar_mobile.png",
+      "created_at": "2026-12-24 18:24:44"
+    },
+    {
+      "id": 6062,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Bobby's Breakfast Cafe & Bar' (https://bobbyscafeandbar.ca/) & capturing screenshots...",
+      "created_at": "2026-12-24 18:24:38"
+    },
+    {
+      "id": 6061,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Twilight Cafe & Bar (Midtown)' at example@mysite.com",
+      "created_at": "2026-12-24 18:24:04"
+    },
+    {
+      "id": 6060,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to example@mysite.com",
+      "created_at": "2026-12-24 18:24:04"
+    },
+    {
+      "id": 6059,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Twilight Cafe & Bar (Midtown)' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-midtown-681.html",
+      "created_at": "2026-12-24 18:24:03"
+    },
+    {
+      "id": 6058,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Twilight Cafe & Bar (Midtown)' -> Desktop: screenshots/lead_681_twilight_cafe_bar_midtown_desktop.png | Mobile: screenshots/lead_681_twilight_cafe_bar_midtown_mobile.png",
+      "created_at": "2026-12-24 18:24:01"
+    },
+    {
+      "id": 6057,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Twilight Cafe & Bar (Midtown)' (http://www.twilightcafe.ca/) & capturing screenshots...",
+      "created_at": "2026-12-24 18:23:55"
+    },
+    {
+      "id": 6056,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Twilight Cafe & Bar DT (Dundas)' at example@mysite.com",
+      "created_at": "2026-12-24 18:23:40"
+    },
+    {
+      "id": 6055,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to example@mysite.com",
+      "created_at": "2026-12-24 18:23:40"
+    },
+    {
+      "id": 6054,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Twilight Cafe & Bar DT (Dundas)' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/twilight-cafe-bar-dt-dundas-680.html",
+      "created_at": "2026-12-24 18:23:39"
+    },
+    {
+      "id": 6053,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Twilight Cafe & Bar DT (Dundas)' -> Desktop: screenshots/lead_680_twilight_cafe_bar_dt_dundas_desktop.png | Mobile: screenshots/lead_680_twilight_cafe_bar_dt_dundas_mobile.png",
+      "created_at": "2026-12-24 18:23:36"
+    },
+    {
+      "id": 6052,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Twilight Cafe & Bar DT (Dundas)' (http://twilightcafe.ca/) & capturing screenshots...",
+      "created_at": "2026-12-24 18:23:30"
+    },
+    {
+      "id": 6051,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Queen Mother Cafe' at queenmothercafe@gmail.com",
+      "created_at": "2026-12-24 18:22:55"
+    },
+    {
+      "id": 6050,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to queenmothercafe@gmail.com",
+      "created_at": "2026-12-24 18:22:55"
+    },
+    {
+      "id": 6049,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Queen Mother Cafe' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/queen-mother-cafe-679.html",
+      "created_at": "2026-12-24 18:22:54"
+    },
+    {
+      "id": 6048,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Queen Mother Cafe' -> Desktop: screenshots/lead_679_queen_mother_cafe_desktop.png | Mobile: screenshots/lead_679_queen_mother_cafe_mobile.png",
+      "created_at": "2026-12-24 18:22:51"
+    },
+    {
+      "id": 6047,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Queen Mother Cafe' (http://www.queenmothercafe.ca/) & capturing screenshots...",
+      "created_at": "2026-12-24 18:22:45"
+    },
+    {
+      "id": 6046,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Mooring Eats Shawarma' at infomooringeats@gmail.com",
+      "created_at": "2026-12-24 18:22:21"
+    },
+    {
+      "id": 6045,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to infomooringeats@gmail.com",
+      "created_at": "2026-12-24 18:22:21"
+    },
+    {
+      "id": 6044,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Mooring Eats Shawarma' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/mooring-eats-shawarma-678.html",
+      "created_at": "2026-12-24 18:22:20"
+    },
+    {
+      "id": 6043,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Mooring Eats Shawarma' -> Desktop: screenshots/lead_678_mooring_eats_shawarma_desktop.png | Mobile: screenshots/lead_678_mooring_eats_shawarma_mobile.png",
+      "created_at": "2026-12-24 18:22:17"
+    },
+    {
+      "id": 6042,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Mooring Eats Shawarma' (http://www.mooringeats.com/) & capturing screenshots...",
+      "created_at": "2026-12-24 18:22:10"
+    },
+    {
+      "id": 6041,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'The Rec Room Roundhouse' at entertainment.toronto@therecroom.com",
+      "created_at": "2026-12-24 18:21:36"
+    },
+    {
+      "id": 6040,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to entertainment.toronto@therecroom.com",
+      "created_at": "2026-12-24 18:21:36"
+    },
+    {
+      "id": 6039,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'The Rec Room Roundhouse' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/the-rec-room-roundhouse-677.html",
+      "created_at": "2026-12-24 18:21:35"
+    },
+    {
+      "id": 6038,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'The Rec Room Roundhouse' -> Desktop: screenshots/lead_677_the_rec_room_roundhouse_desktop.png | Mobile: screenshots/lead_677_the_rec_room_roundhouse_mobile.png",
+      "created_at": "2026-12-24 18:21:31"
+    },
+    {
+      "id": 6037,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'The Rec Room Roundhouse' (https://www.therecroom.com/toronto-roundhouse?utm_source=google-my-business_TorontoRoundhouse&utm_medium=profile&utm_campaign=owned_media) & capturing screenshots...",
+      "created_at": "2026-12-24 18:21:25"
+    },
+    {
+      "id": 6036,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Restaurants & Cafes' in 'Toronto, ON, Canada': Saved 9 new unique leads to database.",
+      "created_at": "2026-12-24 18:21:25"
+    },
+    {
+      "id": 6035,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 1 without IG).",
+      "created_at": "2026-12-24 18:21:25"
+    },
+    {
+      "id": 6034,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'The Arch Café/Bar' — no real client Instagram ID found.",
+      "created_at": "2026-12-24 18:21:25"
+    },
+    {
+      "id": 6033,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 24 new real businesses.",
+      "created_at": "2026-12-24 18:21:18"
+    },
+    {
+      "id": 6032,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Helena's Magic Kitchen | Polish restaurant | Phone: +1 647-348-2348 | Address: 109 McCaul St, Toronto, ON M5T 3K5, Canada | Rating: 4.7 (277 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-24 18:21:17"
+    },
+    {
+      "id": 6031,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Helena's Magic Kitchen' -> Google Maps listing screenshot saved: screenshots/helena_s_magic_kitchen_6a8255_maps.png",
+      "created_at": "2026-12-24 18:21:17"
+    },
+    {
+      "id": 6030,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped 'Green Café - The Corner @240' (blacklisted aggregator domain: www.instagram.com).",
+      "created_at": "2026-12-24 18:21:10"
+    },
+    {
+      "id": 6029,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: FILM CAFE | Cafe | Phone: +1 647-347-1913 | Address: 230 Augusta Ave, Toronto, ON M5T 2L6, Canada | Rating: 4.2 (1954 reviews) | Website: https://filmcafetoronto.com/",
+      "created_at": "2026-12-24 18:21:04"
+    },
+    {
+      "id": 6028,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Twilight Cafe & Bar (Yonge & Bloor) | Restaurant | Phone: +1 416-920-8886 | Address: 667 Yonge St, Toronto, ON M4Y 1Z9, Canada | Rating: 4.5 (736 reviews) | Website: https://twilightcafe.ca/",
+      "created_at": "2026-12-24 18:20:57"
+    },
+    {
+      "id": 6027,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: Cafe Our Hours | Coffee shop | Phone: +1 226-868-6705 | Address: 557 Church St, Toronto, ON M4Y 2E2, Canada | Rating: 4.7 (187 reviews) | Website: https://cafe-our-hours.square.site/",
+      "created_at": "2026-12-24 18:20:50"
+    },
+    {
+      "id": 6026,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: Cafe La_On | Coffee shop | Phone: N/A | Address: 453 Dundas St W Main Floor, Toronto, ON M5T 1G8, Canada | Rating: 4.7 (235 reviews) | Website: https://www.laonbake.com/",
+      "created_at": "2026-12-24 18:20:43"
+    },
+    {
+      "id": 6025,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Four Season Cafe&Bistro | Cha chaan teng (Hong Kong-style cafe) | Phone: +1 437-362-7481 | Address: 434 Dundas St W, Toronto, ON M5T 1G7, Canada | Rating: 4.5 (239 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-24 18:20:36"
+    },
+    {
+      "id": 6024,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Four Season Cafe&Bistro' -> Google Maps listing screenshot saved: screenshots/four_season_cafe_bistro_389562_maps.png",
+      "created_at": "2026-12-24 18:20:36"
+    },
+    {
+      "id": 6023,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: 7 West Cafe | Cafe | Phone: +1 416-928-9041 | Address: 7 Charles St W, Toronto, ON M4Y 1R4, Canada | Rating: 4.1 (3769 reviews) | Website: http://www.7westcafe.com/",
+      "created_at": "2026-12-24 18:20:30"
+    },
+    {
+      "id": 6022,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped 'HolmPei Cafe Bistro' (blacklisted aggregator domain: www.instagram.com).",
+      "created_at": "2026-12-24 18:20:22"
+    },
+    {
+      "id": 6021,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped duplicate (already in SQLite): 10 DEAN | Elm",
+      "created_at": "2026-12-24 18:20:16"
+    },
+    {
+      "id": 6020,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Evviva Breakfast and Lunch | Brunch restaurant | Phone: +1 416-206-7777 | Address: 56 Wellesley St W, Toronto, ON M5S 2S3, Canada | Rating: 4.7 (2614 reviews) | Website: http://www.evviva.ca/",
+      "created_at": "2026-12-24 18:20:16"
+    },
+    {
+      "id": 6019,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: FIKA Cafe | Cafe | Phone: N/A | Address: 28 Kensington Ave, Toronto, ON M5T 2J9, Canada | Rating: 4.6 (1505 reviews) | Website: http://www.fika.ca/",
+      "created_at": "2026-12-24 18:20:04"
+    },
+    {
+      "id": 6018,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Ohiru Cafe | Brunch restaurant | Phone: +1 416-964-3111 | Address: 370 College St, Toronto, ON M5T 1S6, Canada | Rating: 4.6 (767 reviews) | Website: https://ohiru.ca/",
+      "created_at": "2026-12-24 18:19:56"
+    },
+    {
+      "id": 6017,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped 'Mom's Recipes Cafe' (blacklisted aggregator domain: www.instagram.com).",
+      "created_at": "2026-12-24 18:19:50"
+    },
+    {
+      "id": 6016,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: City Cafe | Restaurant | Phone: +1 416-306-0505 | Address: 100 Queen St W, Toronto, ON M5G 1P5, Canada | Rating: 4.8 (31 reviews) | Website: https://citycafeandrestaurant.com/",
+      "created_at": "2026-12-24 18:19:44"
+    },
+    {
+      "id": 6015,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Cafe 85 | Breakfast restaurant | Phone: +1 416-591-0022 | Address: 695 Bay St., Toronto, ON M5G 0C3, Canada | Rating: 4.5 (1000 reviews) | Website: http://www.cafe85.ca/",
+      "created_at": "2026-12-24 18:19:36"
+    },
+    {
+      "id": 6014,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Berkeley Cafe | Sandwich shop | Phone: +1 416-825-0504 | Address: 262 The Esplanade, Toronto, ON M5A 4J6, Canada | Rating: 4.9 (481 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-24 18:19:29"
+    },
+    {
+      "id": 6013,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Berkeley Cafe' -> Google Maps listing screenshot saved: screenshots/berkeley_cafe_d149a2_maps.png",
+      "created_at": "2026-12-24 18:19:29"
+    },
+    {
+      "id": 6012,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Light Cafe | Cafe | Phone: +1 647-347-3883 | Address: 23 Baldwin St Fl Unit, Toronto, ON M5T 1L1, Canada | Rating: 4.3 (1551 reviews) | Website: https://www.lightcafe.ca/",
+      "created_at": "2026-12-24 18:19:22"
+    },
+    {
+      "id": 6011,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Fahrenheit Coffee | Cafe | Phone: +1 647-896-1774 | Address: 120 Lombard St, Toronto, ON M5C 3H5, Canada | Rating: 4.7 (1149 reviews) | Website: http://www.fahrenheitcoffee.com/",
+      "created_at": "2026-12-24 18:19:14"
+    },
+    {
+      "id": 6010,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: The Arch Café/Bar | Cafe | Phone: +1 416-927-7474 | Address: 293 Augusta Ave, Toronto, ON M5T 2M2, Canada | Rating: 4.6 (1161 reviews) | Website: http://www.thearch.ca/",
+      "created_at": "2026-12-24 18:19:07"
+    },
+    {
+      "id": 6009,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Pera Cafe | Brunch restaurant | Phone: +1 416-598-4411 | Address: 62 Nassau St, Toronto, ON M5T 1M2, Canada | Rating: 4.6 (817 reviews) | Website: https://www.peracafe.ca/",
+      "created_at": "2026-12-24 18:18:53"
+    },
+    {
+      "id": 6008,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped duplicate (already in SQLite): Cafe Landwer",
+      "created_at": "2026-12-24 18:18:47"
+    },
+    {
+      "id": 6007,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Cafe Landwer Front | Cafe | Phone: +1 437-562-8555 | Address: 33 Yonge St, Toronto, ON M5E 0A9, Canada | Rating: 4.6 (2074 reviews) | Website: https://www.landwer.ca/branch/front/",
+      "created_at": "2026-12-24 18:18:47"
+    },
+    {
+      "id": 6006,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped duplicate (already in SQLite): Café Boulud",
+      "created_at": "2026-12-24 18:18:42"
+    },
+    {
+      "id": 6005,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Bobby's Breakfast Cafe & Bar | Brunch restaurant | Phone: +1 416-533-3444 | Address: 810 College St, Toronto, ON M6G 1C8, Canada | Rating: 4.7 (277 reviews) | Website: https://bobbyscafeandbar.ca/",
+      "created_at": "2026-12-24 18:18:42"
+    },
+    {
+      "id": 6004,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Twilight Cafe & Bar (Midtown) | Restaurant | Phone: +1 416-932-8881 | Address: 2429 Yonge St, Toronto, ON M4P 2E7, Canada | Rating: 4.7 (557 reviews) | Website: http://www.twilightcafe.ca/",
+      "created_at": "2026-12-24 18:18:33"
+    },
+    {
+      "id": 6003,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Twilight Cafe & Bar DT (Dundas) | Cafe | Phone: +1 416-815-2233 | Address: 252 Victoria St, Toronto, ON M5B 1V8, Canada | Rating: 4.6 (1719 reviews) | Website: http://twilightcafe.ca/",
+      "created_at": "2026-12-24 18:18:26"
+    },
+    {
+      "id": 6002,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Queen Mother Cafe | Restaurant | Phone: +1 416-598-4719 | Address: 208 Queen St W, Toronto, ON M5V 1Z2, Canada | Rating: 4.4 (1969 reviews) | Website: http://www.queenmothercafe.ca/",
+      "created_at": "2026-12-24 18:18:20"
+    },
+    {
+      "id": 6001,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped duplicate (already in SQLite): The Dialog Cafe",
+      "created_at": "2026-12-24 18:18:13"
+    },
+    {
+      "id": 6000,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped duplicate (already in SQLite): Butter & Blue",
+      "created_at": "2026-12-24 18:18:13"
+    },
+    {
+      "id": 5999,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped duplicate (already in SQLite): Cafe Landwer",
+      "created_at": "2026-12-24 18:18:13"
+    },
+    {
+      "id": 5998,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Mooring Eats Shawarma | Mediterranean restaurant | Phone: +1 416-253-7171 | Address: 2481 Lake Shore Blvd W, Etobicoke, ON M8V 1C5, Canada | Rating: 4.7 (1490 reviews) | Website: http://www.mooringeats.com/",
+      "created_at": "2026-12-24 18:18:13"
+    },
+    {
+      "id": 5997,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: The Rec Room Roundhouse | Restaurant | Phone: +1 416-815-0086 | Address: 255 Bremner Blvd, Toronto, ON M5V 3L9, Canada | Rating: 4.0 (9392 reviews) | Website: https://www.therecroom.com/toronto-roundhouse?utm_source=google-my-business_TorontoRoundhouse&utm_medium=profile&utm_campaign=owned_media",
+      "created_at": "2026-12-24 18:18:07"
+    },
+    {
+      "id": 5996,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 74 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-24 18:17:59"
+    },
+    {
+      "id": 5995,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Restaurants & Cafes in Toronto, ON, Canada' (target 24 new leads)",
+      "created_at": "2026-12-24 18:16:14"
+    },
+    {
+      "id": 5994,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #61: 'Restaurants & Cafes' in 'Toronto, ON, Canada' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-24 18:16:14"
+    },
+    {
+      "id": 5993,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #1] Dispatched conversion sequence email to 'Midtown Dental' at info@midtowndental.ca",
+      "created_at": "2026-12-24 18:16:14"
+    },
+    {
+      "id": 5992,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@midtowndental.ca",
+      "created_at": "2026-12-24 18:16:14"
+    },
+    {
+      "id": 5991,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Yorkview Family Dental Clinic' at info@yorkviewdentaltoronto.com",
+      "created_at": "2026-12-24 18:16:13"
+    },
+    {
+      "id": 5990,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@yorkviewdentaltoronto.com",
+      "created_at": "2026-12-24 18:16:13"
+    },
+    {
+      "id": 5989,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'West Village Dental Clinic' at info@westvillagedental.ca",
+      "created_at": "2026-12-24 18:16:12"
+    },
+    {
+      "id": 5988,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@westvillagedental.ca",
+      "created_at": "2026-12-24 18:16:12"
+    },
+    {
+      "id": 5987,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 23/60 emails sent.",
+      "created_at": "2026-12-24 18:16:06"
+    },
+    {
       "id": 5986,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -49034,688 +50410,16 @@
       "module": "AUDITOR",
       "message": "Audit + Live Demo complete for 'North Sydney Dentistry | Cosmetique Dental' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/north-sydney-dentistry-cosmetique-dental-676.html",
       "created_at": "2026-12-24 11:22:52"
-    },
-    {
-      "id": 5982,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'North Sydney Dentistry | Cosmetique Dental' -> Desktop: screenshots/lead_676_north_sydney_dentistry_cosmetique_dental_desktop.png | Mobile: screenshots/lead_676_north_sydney_dentistry_cosmetique_dental_mobile.png",
-      "created_at": "2026-12-24 11:22:40"
-    },
-    {
-      "id": 5981,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'North Sydney Dentistry | Cosmetique Dental' (https://www.northsydneydentistry.com.au/?utm_source=google&utm_medium=organic&utm_campaign=gbp) & capturing screenshots...",
-      "created_at": "2026-12-24 11:22:28"
-    },
-    {
-      "id": 5980,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Cosmetique Dental' at fahdfaiyazalam1@gmail.com",
-      "created_at": "2026-12-24 11:21:57"
-    },
-    {
-      "id": 5979,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to fahdfaiyazalam1@gmail.com",
-      "created_at": "2026-12-24 11:21:57"
-    },
-    {
-      "id": 5978,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Cosmetique Dental' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/cosmetique-dental-675.html",
-      "created_at": "2026-12-24 11:21:56"
-    },
-    {
-      "id": 5977,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Cosmetique Dental' -> Desktop: screenshots/lead_675_cosmetique_dental_desktop.png | Mobile: screenshots/lead_675_cosmetique_dental_mobile.png",
-      "created_at": "2026-12-24 11:21:50"
-    },
-    {
-      "id": 5976,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Cosmetique Dental' (https://www.sydneycbddentistry.com.au/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile) & capturing screenshots...",
-      "created_at": "2026-12-24 11:21:37"
-    },
-    {
-      "id": 5975,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Pitt Street Dental Centre' at info@pittstdentalcentre.com.au",
-      "created_at": "2026-12-24 11:21:07"
-    },
-    {
-      "id": 5974,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@pittstdentalcentre.com.au",
-      "created_at": "2026-12-24 11:21:07"
-    },
-    {
-      "id": 5973,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Pitt Street Dental Centre' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/pitt-street-dental-centre-674.html",
-      "created_at": "2026-12-24 11:21:06"
-    },
-    {
-      "id": 5972,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Pitt Street Dental Centre' -> Desktop: screenshots/lead_674_pitt_street_dental_centre_desktop.png | Mobile: screenshots/lead_674_pitt_street_dental_centre_mobile.png",
-      "created_at": "2026-12-24 11:20:57"
-    },
-    {
-      "id": 5971,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Pitt Street Dental Centre' (https://pittstdentalcentre.com.au/) & capturing screenshots...",
-      "created_at": "2026-12-24 11:20:51"
-    },
-    {
-      "id": 5970,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'The Dentist at 70 Pitt Street' at info@thedentist.net.au",
-      "created_at": "2026-12-24 11:20:27"
-    },
-    {
-      "id": 5969,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@thedentist.net.au",
-      "created_at": "2026-12-24 11:20:27"
-    },
-    {
-      "id": 5968,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'The Dentist at 70 Pitt Street' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/the-dentist-at-70-pitt-street-673.html",
-      "created_at": "2026-12-24 11:20:26"
-    },
-    {
-      "id": 5967,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'The Dentist at 70 Pitt Street' -> Desktop: screenshots/lead_673_the_dentist_at_70_pitt_street_desktop.png | Mobile: screenshots/lead_673_the_dentist_at_70_pitt_street_mobile.png",
-      "created_at": "2026-12-24 11:20:12"
-    },
-    {
-      "id": 5966,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'The Dentist at 70 Pitt Street' (https://thedentist.net.au/) & capturing screenshots...",
-      "created_at": "2026-12-24 11:20:03"
-    },
-    {
-      "id": 5965,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Hyde Park Dental Care Sydney' at example@mysite.com",
-      "created_at": "2026-12-24 11:19:29"
-    },
-    {
-      "id": 5964,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to example@mysite.com",
-      "created_at": "2026-12-24 11:19:29"
-    },
-    {
-      "id": 5963,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Hyde Park Dental Care Sydney' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/hyde-park-dental-care-sydney-672.html",
-      "created_at": "2026-12-24 11:19:28"
-    },
-    {
-      "id": 5962,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Hyde Park Dental Care Sydney' -> Desktop: screenshots/lead_672_hyde_park_dental_care_sydney_desktop.png | Mobile: screenshots/lead_672_hyde_park_dental_care_sydney_mobile.png",
-      "created_at": "2026-12-24 11:19:25"
-    },
-    {
-      "id": 5961,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Hyde Park Dental Care Sydney' (https://www.hydeparkdentalcare.com.au/?utm_source=gmb) & capturing screenshots...",
-      "created_at": "2026-12-24 11:19:19"
-    },
-    {
-      "id": 5960,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Dental Lounge Sydney CBD' at smile@dentallounge.com.au",
-      "created_at": "2026-12-24 11:19:02"
-    },
-    {
-      "id": 5959,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to smile@dentallounge.com.au",
-      "created_at": "2026-12-24 11:19:02"
-    },
-    {
-      "id": 5958,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Dental Lounge Sydney CBD' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/dental-lounge-sydney-cbd-671.html",
-      "created_at": "2026-12-24 11:19:02"
-    },
-    {
-      "id": 5957,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Dental Lounge Sydney CBD' -> Desktop: screenshots/lead_671_dental_lounge_sydney_cbd_desktop.png | Mobile: screenshots/lead_671_dental_lounge_sydney_cbd_mobile.png",
-      "created_at": "2026-12-24 11:18:57"
-    },
-    {
-      "id": 5956,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Dental Lounge Sydney CBD' (https://dentallounge.com.au/book-now/?utm_source=google&utm_medium=organic&utm_campaign=gmb-profile-cbd&utm_content=link-in-bio) & capturing screenshots...",
-      "created_at": "2026-12-24 11:18:46"
-    },
-    {
-      "id": 5955,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'Sydney Cosmetic Dentist' at enquiries@sydneycosmeticdentist.com.au",
-      "created_at": "2026-12-24 11:18:23"
-    },
-    {
-      "id": 5954,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to enquiries@sydneycosmeticdentist.com.au",
-      "created_at": "2026-12-24 11:18:23"
-    },
-    {
-      "id": 5953,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Sydney Cosmetic Dentist' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/sydney-cosmetic-dentist-670.html",
-      "created_at": "2026-12-24 11:18:22"
-    },
-    {
-      "id": 5952,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Sydney Cosmetic Dentist' -> Desktop: screenshots/lead_670_sydney_cosmetic_dentist_desktop.png | Mobile: screenshots/lead_670_sydney_cosmetic_dentist_mobile.png",
-      "created_at": "2026-12-24 11:18:18"
-    },
-    {
-      "id": 5951,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Sydney Cosmetic Dentist' (https://sydneycosmeticdentist.com.au/?utm_source=GMB&utm_medium=organic) & capturing screenshots...",
-      "created_at": "2026-12-24 11:18:07"
-    },
-    {
-      "id": 5950,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'Spa Dental Sydney CBD' at ryde@spadental.com.au",
-      "created_at": "2026-12-24 11:17:39"
-    },
-    {
-      "id": 5949,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to ryde@spadental.com.au",
-      "created_at": "2026-12-24 11:17:39"
-    },
-    {
-      "id": 5948,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Spa Dental Sydney CBD' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/spa-dental-sydney-cbd-669.html",
-      "created_at": "2026-12-24 11:17:38"
-    },
-    {
-      "id": 5947,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Spa Dental Sydney CBD' -> Desktop: screenshots/lead_669_spa_dental_sydney_cbd_desktop.png | Mobile: screenshots/lead_669_spa_dental_sydney_cbd_mobile.png",
-      "created_at": "2026-12-24 11:17:36"
-    },
-    {
-      "id": 5946,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Spa Dental Sydney CBD' (https://www.spadentalsydneycbd.com.au/) & capturing screenshots...",
-      "created_at": "2026-12-24 11:17:31"
-    },
-    {
-      "id": 5945,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Dental Lodge | Cronulla Dentist' at info@dentallodge.com.au",
-      "created_at": "2026-12-24 11:17:13"
-    },
-    {
-      "id": 5944,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@dentallodge.com.au",
-      "created_at": "2026-12-24 11:17:13"
-    },
-    {
-      "id": 5943,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Dental Lodge | Cronulla Dentist' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/dental-lodge-cronulla-dentist-668.html",
-      "created_at": "2026-12-24 11:17:11"
-    },
-    {
-      "id": 5942,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Dental Lodge | Cronulla Dentist' -> Desktop: screenshots/lead_668_dental_lodge_cronulla_dentist_desktop.png | Mobile: screenshots/lead_668_dental_lodge_cronulla_dentist_mobile.png",
-      "created_at": "2026-12-24 11:16:52"
-    },
-    {
-      "id": 5941,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Dental Lodge | Cronulla Dentist' (http://www.dentallodge.com.au/) & capturing screenshots...",
-      "created_at": "2026-12-24 11:16:31"
-    },
-    {
-      "id": 5940,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Dental Care & Cosmetic Dentists' in 'Sydney, NSW, Australia': Saved 9 new unique leads to database.",
-      "created_at": "2026-12-24 11:16:31"
-    },
-    {
-      "id": 5939,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 2 without IG).",
-      "created_at": "2026-12-24 11:16:31"
-    },
-    {
-      "id": 5938,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Cosmetic Dental Sydney' — no real client Instagram ID found.",
-      "created_at": "2026-12-24 11:16:31"
-    },
-    {
-      "id": 5937,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Dental Boutique Sydney' — no real client Instagram ID found.",
-      "created_at": "2026-12-24 11:16:30"
-    },
-    {
-      "id": 5936,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 24 new real businesses.",
-      "created_at": "2026-12-24 11:16:29"
-    },
-    {
-      "id": 5935,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Dentistry Care | Dentist | Phone: +61 2 9742 7202 | Address: Shop 1/2-6 Bridge Rd, Stanmore NSW 2048, Australia | Rating: 5.0 (131 reviews) | Website: https://www.dentistrycare.com.au/",
-      "created_at": "2026-12-24 11:16:29"
-    },
-    {
-      "id": 5934,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: Macquarie Dental Sydney CBD | Dentist | Phone: +61 2 9223 9000 | Address: Suite 1, Level 6/229-231 Macquarie St, Sydney NSW 2000, Australia | Rating: 5.0 (261 reviews) | Website: https://macquariedental.com.au/",
-      "created_at": "2026-12-24 11:16:14"
-    },
-    {
-      "id": 5933,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Sydney CBD Dentist | Bridge Street | Dentist | Phone: +61 2 9247 5254 | Address: Level 1 Unit 102/4 Bridge St, Sydney NSW 2000, Australia | Rating: 4.9 (41 reviews) | Website: https://sydneycbd.dentist/",
-      "created_at": "2026-12-24 11:15:56"
-    },
-    {
-      "id": 5932,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: Surry Hills Dental Care | Dental clinic | Phone: +61 2 9319 6833 | Address: 1/571 Crown St, Surry Hills NSW 2010, Australia | Rating: 4.9 (155 reviews) | Website: http://surryhillsdentalcare.com.au/",
-      "created_at": "2026-12-24 11:15:46"
-    },
-    {
-      "id": 5931,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: CDC Dental | Dental clinic | Phone: +61 2 8103 4908 | Address: Level 4/12 O'Connell St, Sydney NSW 2000, Australia | Rating: 5.0 (99 reviews) | Website: https://www.cdcdental.com.au/?utm_source=GMB&utm_medium=organic",
-      "created_at": "2026-12-24 11:15:35"
-    },
-    {
-      "id": 5930,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Cosmetique Dental | Cosmetic dentist | Phone: +61 2 8090 1103 | Address: Ste 1202, Level 12/83 Mount St, North Sydney NSW 2060, Australia | Rating: 5.0 (33 reviews) | Website: https://cosmetiquedental.com.au/services/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile",
-      "created_at": "2026-12-24 11:15:29"
-    },
-    {
-      "id": 5929,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: Quay Dental Sydney CBD | Dentist | Phone: +61 2 9241 2038 | Address: 5, Level 1/10 Bridge St, Sydney NSW 2000, Australia | Rating: 4.7 (229 reviews) | Website: https://quaydental.com.au/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
-      "created_at": "2026-12-24 11:15:19"
-    },
-    {
-      "id": 5928,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Sydney Dental Aesthetics and Implants | Dental clinic | Phone: +61 2 9233 3301 | Address: 1202/14 Martin Pl, Sydney NSW 2000, Australia | Rating: 4.8 (88 reviews) | Website: https://www.sdai.com.au/",
-      "created_at": "2026-12-24 11:15:07"
-    },
-    {
-      "id": 5927,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Smile Concepts | Cosmetic dentist | Phone: +61 2 9267 7777 | Address: Ste 403, Level 4/307 Pitt St, Sydney NSW 2000, Australia | Rating: 4.8 (689 reviews) | Website: https://www.smileconcepts.com.au/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
-      "created_at": "2026-12-24 11:14:52"
-    },
-    {
-      "id": 5926,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Sydney Holistic Dental Centre | Dentist | Phone: +61 2 5944 5330 | Address: 17/111 Elizabeth St, Sydney NSW 2000, Australia | Rating: 4.6 (70 reviews) | Website: https://www.shdc.com.au/?utm_campaign=gmb&utm_medium=gmb&utm_source=google",
-      "created_at": "2026-12-24 11:14:37"
-    },
-    {
-      "id": 5925,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Boutique Dental Care - Chatswood | Dentist | Phone: +61 2 9054 5281 | Address: Ste 1, Ground Floor/781 Pacific Hwy, Chatswood NSW 2067, Australia | Rating: 4.9 (478 reviews) | Website: https://www.boutiquedentalcare.com.au/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
-      "created_at": "2026-12-24 11:14:30"
-    },
-    {
-      "id": 5924,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Sydney Road Dental Care | Dental clinic | Phone: +61 2 9977 2442 | Address: Suite 1/57 Sydney Rd, Manly NSW 2095, Australia | Rating: 4.9 (517 reviews) | Website: http://www.sydneyroaddentalcare.com.au/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
-      "created_at": "2026-12-24 11:14:05"
-    },
-    {
-      "id": 5923,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Paramount Dental Sydney | Dentist | Phone: +61 2 9131 8078 | Address: Suite 601/185 Elizabeth St, Sydney NSW 2000, Australia | Rating: 4.9 (755 reviews) | Website: https://www.paramountdentalsydney.com.au/",
-      "created_at": "2026-12-24 11:13:46"
-    },
-    {
-      "id": 5922,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: North Sydney Dentistry | Cosmetique Dental | Dental clinic | Phone: +61 2 8090 1108 | Address: Level 1, Suite 102/71 Walker St, North Sydney NSW 2060, Australia | Rating: 4.9 (462 reviews) | Website: https://www.northsydneydentistry.com.au/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
-      "created_at": "2026-12-24 11:13:40"
-    },
-    {
-      "id": 5921,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Cosmetic Dental Sydney | Dental clinic | Phone: +61 2 9588 3979 | Address: Ste 2/40-42 Montgomery St, Kogarah NSW 2217, Australia | Rating: 5.0 (45 reviews) | Website: https://cosmeticdentalsydney.com.au/?utm_source=local&utm_medium=organic&utm_campaign=gmb&utm_content=website",
-      "created_at": "2026-12-24 11:13:22"
-    },
-    {
-      "id": 5920,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Cosmetique Dental | Dentist | Phone: +61 2 8090 1105 | Address: Level 3, Suite 302/70 Pitt St, Sydney NSW 2000, Australia | Rating: 4.8 (137 reviews) | Website: https://www.sydneycbddentistry.com.au/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile",
-      "created_at": "2026-12-24 11:13:12"
-    },
-    {
-      "id": 5919,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Pitt Street Dental Centre | Dentist | Phone: +61 2 8000 1832 | Address: Level 2/70 Pitt St, Sydney NSW 2000, Australia | Rating: 4.9 (579 reviews) | Website: https://pittstdentalcentre.com.au/",
-      "created_at": "2026-12-24 11:13:01"
-    },
-    {
-      "id": 5918,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: The Dentist at 70 Pitt Street | Dentist | Phone: +61 2 9233 3399 | Address: 1/70 Pitt St, Sydney NSW 2000, Australia | Rating: 5.0 (162 reviews) | Website: https://thedentist.net.au/",
-      "created_at": "2026-12-24 11:12:52"
-    },
-    {
-      "id": 5917,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Hyde Park Dental Care Sydney | Dentist | Phone: +61 2 9267 9526 | Address: 227 Elizabeth St Suite 10, Lower Level, cnr Bathurst St, Sydney NSW 2000, Australia | Rating: 4.9 (134 reviews) | Website: https://www.hydeparkdentalcare.com.au/?utm_source=gmb",
-      "created_at": "2026-12-24 11:12:35"
-    },
-    {
-      "id": 5916,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Dental Lounge Sydney CBD | Dentist | Phone: +61 2 9247 8989 | Address: 2/151 Macquarie St, Sydney NSW 2000, Australia | Rating: 4.8 (175 reviews) | Website: https://dentallounge.com.au/book-now/?utm_source=google&utm_medium=organic&utm_campaign=gmb-profile-cbd&utm_content=link-in-bio",
-      "created_at": "2026-12-24 11:12:29"
-    },
-    {
-      "id": 5915,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Sydney Cosmetic Dentist | Dentist | Phone: +61 2 8999 3794 | Address: Eclipse Building, Unit 2/1 Adelaide St, Bondi Junction NSW 2022, Australia | Rating: 4.9 (107 reviews) | Website: https://sydneycosmeticdentist.com.au/?utm_source=GMB&utm_medium=organic",
-      "created_at": "2026-12-24 11:12:11"
-    },
-    {
-      "id": 5914,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Spa Dental Sydney CBD | Dental clinic | Phone: +61 2 9067 9558 | Address: Ste 2 Level 4/64 Castlereagh St, Sydney NSW 2000, Australia | Rating: 5.0 (595 reviews) | Website: https://www.spadentalsydneycbd.com.au/",
-      "created_at": "2026-12-24 11:11:59"
-    },
-    {
-      "id": 5913,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Dental Boutique Sydney | Cosmetic dentist | Phone: +61 1300 507 591 | Address: 1 Castlereagh St, Sydney NSW 2000, Australia | Rating: 5.0 (1467 reviews) | Website: https://dentalboutique.com.au/sydney/?utm_source=gmb&utm_medium=organic&utm_campaign=google-my-business-profile",
-      "created_at": "2026-12-24 11:11:51"
-    },
-    {
-      "id": 5912,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Dental Lodge | Cronulla Dentist | Dentist | Phone: +61 2 9524 1388 | Address: 7-8/20 Gerrale St, Cronulla NSW 2230, Australia | Rating: 5.0 (126 reviews) | Website: http://www.dentallodge.com.au/",
-      "created_at": "2026-12-24 11:11:46"
-    },
-    {
-      "id": 5911,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 75 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-24 11:11:21"
-    },
-    {
-      "id": 5910,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Dental Care & Cosmetic Dentists in Sydney, NSW, Australia' (target 24 new leads)",
-      "created_at": "2026-12-24 11:10:17"
-    },
-    {
-      "id": 5909,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #60: 'Dental Care & Cosmetic Dentists' in 'Sydney, NSW, Australia' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-24 11:10:17"
-    },
-    {
-      "id": 5908,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Nicky Oliver Hairdressing' at info@nickyoliver.com",
-      "created_at": "2026-12-24 11:10:17"
-    },
-    {
-      "id": 5907,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@nickyoliver.com",
-      "created_at": "2026-12-24 11:10:17"
-    },
-    {
-      "id": 5906,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Dalton Salon' at hello@daltonstreetsalon.com",
-      "created_at": "2026-12-24 11:10:16"
-    },
-    {
-      "id": 5905,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hello@daltonstreetsalon.com",
-      "created_at": "2026-12-24 11:10:16"
-    },
-    {
-      "id": 5904,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Melissa Timperley Hair Salon' at appointments@melissa-salons.com",
-      "created_at": "2026-12-24 11:10:15"
-    },
-    {
-      "id": 5903,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to appointments@melissa-salons.com",
-      "created_at": "2026-12-24 11:10:15"
-    },
-    {
-      "id": 5902,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 8/60 emails sent.",
-      "created_at": "2026-12-24 11:09:59"
-    },
-    {
-      "id": 5901,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Luxury Car Rental Agencies' in 'Dubai, UAE'. Dispatched 9 outreach messages. Daily emails: 53/60.",
-      "created_at": "2026-12-24 00:08:26"
-    },
-    {
-      "id": 5900,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'VIP Rent A Car' at info@vipcar.ae",
-      "created_at": "2026-12-24 00:08:22"
-    },
-    {
-      "id": 5899,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@vipcar.ae",
-      "created_at": "2026-12-24 00:08:22"
-    },
-    {
-      "id": 5898,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'VIP Rent A Car' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/vip-rent-a-car-667.html",
-      "created_at": "2026-12-24 00:08:21"
-    },
-    {
-      "id": 5897,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'VIP Rent A Car' -> Desktop: screenshots/lead_667_vip_rent_a_car_desktop.png | Mobile: screenshots/lead_667_vip_rent_a_car_mobile.png",
-      "created_at": "2026-12-24 00:08:10"
-    },
-    {
-      "id": 5896,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'VIP Rent A Car' (https://www.vipcarrental.ae/?utm_source=google&utm_medium=organic&utm_campaign=gmb) & capturing screenshots...",
-      "created_at": "2026-12-24 00:08:02"
-    },
-    {
-      "id": 5895,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'Luxury Supercars Rental LLC' at info@luxurysupercarsdubai.com",
-      "created_at": "2026-12-24 00:07:29"
-    },
-    {
-      "id": 5894,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@luxurysupercarsdubai.com",
-      "created_at": "2026-12-24 00:07:29"
-    },
-    {
-      "id": 5893,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Luxury Supercars Rental LLC' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/luxury-supercars-rental-llc-666.html",
-      "created_at": "2026-12-24 00:07:29"
-    },
-    {
-      "id": 5892,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Luxury Supercars Rental LLC' -> Desktop: screenshots/lead_666_luxury_supercars_rental_llc_desktop.png | Mobile: screenshots/lead_666_luxury_supercars_rental_llc_mobile.png",
-      "created_at": "2026-12-24 00:07:25"
-    },
-    {
-      "id": 5891,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Luxury Supercars Rental LLC' (https://luxurysupercarsdubai.com/) & capturing screenshots...",
-      "created_at": "2026-12-24 00:07:18"
-    },
-    {
-      "id": 5890,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'MKV Luxury Car Rental , Best Supercar Rental with Zero Deposit' at contact@mkvluxury.com",
-      "created_at": "2026-12-24 00:06:51"
-    },
-    {
-      "id": 5889,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to contact@mkvluxury.com",
-      "created_at": "2026-12-24 00:06:51"
-    },
-    {
-      "id": 5888,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'MKV Luxury Car Rental , Best Supercar Rental with Zero Deposit' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/mkv-luxury-car-rental-best-supercar-rental-wi-665.html",
-      "created_at": "2026-12-24 00:06:50"
-    },
-    {
-      "id": 5887,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'MKV Luxury Car Rental , Best Supercar Rental with Zero Deposit' -> Desktop: screenshots/lead_665_mkv_luxury_car_rental_best_supercar_rental_with_zero_deposit_desktop.png | Mobile: screenshots/lead_665_mkv_luxury_car_rental_best_supercar_rental_with_zero_deposit_mobile.png",
-      "created_at": "2026-12-24 00:06:47"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 60,
-    "current_city": "Sydney, NSW, Australia",
-    "current_category": "Dental Care & Cosmetic Dentists",
-    "total_cycles_completed": 60,
-    "last_run_at": "2026-12-24 11:23:07",
+    "rotation_index": 61,
+    "current_city": "Toronto, ON, Canada",
+    "current_category": "Restaurants & Cafes",
+    "total_cycles_completed": 61,
+    "last_run_at": "2026-12-24 18:26:43",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
