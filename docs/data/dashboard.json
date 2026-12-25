@@ -2,13 +2,13 @@
   "stats": {
     "date": "2026-12-25",
     "current_dow": 5,
-    "total_leads": 686,
-    "today_leads": 9,
-    "high_priority": 263,
+    "total_leads": 695,
+    "today_leads": 18,
+    "high_priority": 272,
     "hot_leads": 1,
-    "emails_today": 7,
+    "emails_today": 21,
     "daily_email_limit": 60,
-    "whatsapps_today": 2,
+    "whatsapps_today": 3,
     "daily_whatsapp_limit": 45,
     "replies_today": 0,
     "total_replies": 15,
@@ -18,7 +18,7 @@
       "2": 109,
       "3": 114,
       "4": 96,
-      "5": 97,
+      "5": 106,
       "6": 94
     },
     "outreach_dow": {
@@ -27,25 +27,25 @@
       "2": 110,
       "3": 160,
       "4": 147,
-      "5": 136,
+      "5": 151,
       "6": 156
     },
-    "lead_growth": "+1.0%",
-    "outreach_growth": "-7.5%",
+    "lead_growth": "+10.4%",
+    "outreach_growth": "+2.7%",
     "filter_counts": {
-      "all": 686,
-      "high_priority": 263,
+      "all": 695,
+      "high_priority": 272,
       "hot": 1,
-      "email_sent": 345,
-      "wa_sent": 150,
-      "high_score": 372
+      "email_sent": 353,
+      "wa_sent": 151,
+      "high_score": 378
     }
   },
   "state": {
     "is_running": true,
     "active_campaign": {
-      "location": "New York, NY, USA",
-      "category": "Dentists & Dental Clinics",
+      "location": "London, UK",
+      "category": "Hair & Beauty Salons",
       "status": "24/7 Cloud Engine Active"
     },
     "whatsapp_status": {
@@ -1059,6 +1059,241 @@
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 703,
+      "business_name": "London Ladies Hair & Beauty Clinic",
+      "category": "Beauty salon",
+      "location": "London, UK",
+      "phone": "+44 7577 479367",
+      "email": "londonladieshairandbeauty@gmail.com",
+      "website": "http://londonladieshairandbeautyclinic.mytreatwell.co.uk/",
+      "place_url": "https://www.google.com/maps/place/London+Ladies+Hair+%26+Beauty+Clinic/data=!4m7!3m6!1s0x48760f826274f9ff:0xf83f48f385b987da!8m2!3d51.5020952!4d-0.229106!16s%2Fg%2F11b64dkvd4!19sChIJ__l0YoIPdkgR2oe5hfNIP_g",
+      "address": "downstairs Nayala Hair salon, 98 Goldhawk Rd, London, am W12 8HD, United Kingdom",
+      "rating": 4.4,
+      "reviews_count": 1540,
+      "reviews_snippet": "I had such a lovely experience at London Ladies Hair & Beauty Clinic. I came in for a 30-minute massage, and from the moment I arrived, I felt so welcomed and comfortable. She was incredibly kind, friendly and accommodating throughout the …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 1022, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"London Ladies Hair & Beauty Clinic\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/london-ladies-hair-beauty-clinic-703.html\", \"instagram_url\": \"https://www.instagram.com/londonladieshairbeauty/\", \"facebook_url\": \"\", \"contact_form_url\": \"http://londonladieshairandbeautyclinic.mytreatwell.co.uk/#contact\", \"screenshot_url\": \"/screenshots/lead_703_london_ladies_hair_beauty_clinic_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_703_london_ladies_hair_beauty_clinic_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_703_london_ladies_hair_beauty_clinic_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"London Ladies Hair & Beauty Clinic’s site is functional but shows a ‘Not Secure’ warning due to missing HTTPS, eroding trust and limiting conversion potential.\", \"issues_found\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add an SSL certificate to secure the site and eliminate 'Not Secure' warnings\", \"Integrate a WhatsApp or AI live chat widget for instant lead capture\", \"Leverage the custom scrollytelling demo to showcase services and encourage bookings\"], \"estimated_revenue_impact\": \"Securing the site and adding instant chat will boost trust and reduce cart abandonment, potentially increasing bookings by 15‑20%.\"}",
+      "draft_email_subject": "built an interactive preview for London Ladies Hair & Beauty Clinic",
+      "draft_email_body": "Hi there! I built a custom interactive preview just for London Ladies Hair & Beauty Clinic—see https://ebadali007.github.io/lead-hunter/demos/london-ladies-hair-beauty-clinic-703.html. It showcases your services in a scroll‑telling format and includes a zero‑commission booking flow. Plus, it’s built on HTTPS so visitors feel safe. Let me know if you’d like to discuss how this can boost your bookings.",
+      "draft_whatsapp_msg": "Hey! I’ve created a live preview for your clinic: https://ebadali007.github.io/lead-hunter/demos/london-ladies-hair-beauty-clinic-703.html. It’s interactive, secure, and ready to drive more bookings. Let’s chat about it!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-25 11:24:57",
+      "updated_at": "2026-12-25 11:30:04",
+      "screenshot_desktop": "/screenshots/lead_703_london_ladies_hair_beauty_clinic_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_703_london_ladies_hair_beauty_clinic_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/londonladieshairbeauty/",
+      "facebook_url": "",
+      "contact_form_url": "http://londonladieshairandbeautyclinic.mytreatwell.co.uk/#contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/london-ladies-hair-beauty-clinic-703.html",
+      "draft_dm_msg": "Check out this custom preview I built for London Ladies Hair & Beauty Clinic: https://ebadali007.github.io/lead-hunter/demos/london-ladies-hair-beauty-clinic-703.html. It’s interactive, secure, and can boost your bookings.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 1022,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "London Ladies Hair & Beauty Clinic"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/london-ladies-hair-beauty-clinic-703.html",
+        "instagram_url": "https://www.instagram.com/londonladieshairbeauty/",
+        "facebook_url": "",
+        "contact_form_url": "http://londonladieshairandbeautyclinic.mytreatwell.co.uk/#contact",
+        "screenshot_url": "/screenshots/lead_703_london_ladies_hair_beauty_clinic_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_703_london_ladies_hair_beauty_clinic_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_703_london_ladies_hair_beauty_clinic_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "London Ladies Hair & Beauty Clinic’s site is functional but shows a ‘Not Secure’ warning due to missing HTTPS, eroding trust and limiting conversion potential.",
+        "issues_found": [
+          "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add an SSL certificate to secure the site and eliminate 'Not Secure' warnings",
+          "Integrate a WhatsApp or AI live chat widget for instant lead capture",
+          "Leverage the custom scrollytelling demo to showcase services and encourage bookings"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding instant chat will boost trust and reduce cart abandonment, potentially increasing bookings by 15‑20%."
+      }
+    },
+    {
+      "id": 700,
+      "business_name": "Massimo Giglio Hair Salon",
+      "category": "Hairdresser",
+      "location": "London, UK",
+      "phone": "+44 7570 192640",
+      "email": "maxgiglio76@gmail.com",
+      "website": "http://massimogiglio.com/",
+      "place_url": "https://www.google.com/maps/place/Massimo+Giglio+Hair+Salon/data=!4m7!3m6!1s0x487604ad42e8b911:0x53a897d83804e11!8m2!3d51.5137951!4d-0.1048916!16s%2Fg%2F11h1g8hb4!19sChIJEbnoQq0EdkgREU6Ag32JOgU",
+      "address": "4 Bride Ct, London EC4Y 8DU, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 186,
+      "reviews_snippet": "Amazing cut every time! I have been getting my hair cut by Massimo for over a year now and he never fails. I always get complimented on my bouncy layers weeks after my appointments. Thank you and see you again for the next cut in 2027! ⭐️",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 356, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Massimo Giglio | Best Rated Hairdresser in London | 4 Bride Court, London EC4Y 8DU, UK\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/massimo-giglio-hair-salon-700.html\", \"instagram_url\": \"https://www.instagram.com/massimogigliolondon/\", \"facebook_url\": \"https://www.facebook.com/websynergy.london\", \"contact_form_url\": \"https://www.massimogiglio.com/lookbook\", \"screenshot_url\": \"/screenshots/lead_700_massimo_giglio_hair_salon_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_700_massimo_giglio_hair_salon_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_700_massimo_giglio_hair_salon_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Massimo Giglio Hair Salon has a functional site but it’s not secure and lacks instant chat, which can erode trust and slow bookings. These gaps leave potential clients uncertain and reduce conversion rates.\", \"issues_found\": [\"Missing HTTPS/SSL security certificate (Not Secure warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads\"], \"recommended_solutions\": [\"Implement HTTPS/SSL to secure the site and build trust\", \"Add an instant WhatsApp or live chat widget for real‑time lead capture\", \"Optimize the booking flow with a zero‑commission, pay‑only‑if‑you‑love‑it model\"], \"estimated_revenue_impact\": \"Securing the site and adding instant chat will reduce bounce rates, increase trust, and boost online bookings—potentially adding 10‑15% more revenue per month.\"}",
+      "draft_email_subject": "built an interactive preview for massimo giglio hair salon",
+      "draft_email_body": "Hi Massimo, I built an interactive preview just for your salon that showcases your Bespoke Color Chemistry & Sculpted Finish. It highlights your 4.8★ Google reviews and fixes the 'Not Secure' warning with a secure booking flow. Check it out here: https://ebadali007.github.io/lead-hunter/demos/massimo-giglio-hair-salon-700.html. Let me know if you’d like to discuss a zero‑commission upgrade. Cheers, Zai",
+      "draft_whatsapp_msg": "Hey Massimo! I just created a live demo for your salon that showcases your Bespoke Color Chemistry & Sculpted Finish and secures the booking flow. Take a look: https://ebadali007.github.io/lead-hunter/demos/massimo-giglio-hair-salon-700.html. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-25 11:24:57",
+      "updated_at": "2026-12-25 11:28:17",
+      "screenshot_desktop": "/screenshots/lead_700_massimo_giglio_hair_salon_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_700_massimo_giglio_hair_salon_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/massimogigliolondon/",
+      "facebook_url": "https://www.facebook.com/websynergy.london",
+      "contact_form_url": "https://www.massimogiglio.com/lookbook",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/massimo-giglio-hair-salon-700.html",
+      "draft_dm_msg": "Hi Massimo, I built a custom interactive preview for your salon that highlights your Bespoke Color Chemistry & Sculpted Finish and secures bookings. Check it out: https://ebadali007.github.io/lead-hunter/demos/massimo-giglio-hair-salon-700.html",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 356,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Massimo Giglio | Best Rated Hairdresser in London | 4 Bride Court, London EC4Y 8DU, UK"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/massimo-giglio-hair-salon-700.html",
+        "instagram_url": "https://www.instagram.com/massimogigliolondon/",
+        "facebook_url": "https://www.facebook.com/websynergy.london",
+        "contact_form_url": "https://www.massimogiglio.com/lookbook",
+        "screenshot_url": "/screenshots/lead_700_massimo_giglio_hair_salon_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_700_massimo_giglio_hair_salon_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_700_massimo_giglio_hair_salon_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Massimo Giglio Hair Salon has a functional site but it’s not secure and lacks instant chat, which can erode trust and slow bookings. These gaps leave potential clients uncertain and reduce conversion rates.",
+        "issues_found": [
+          "Missing HTTPS/SSL security certificate (Not Secure warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Implement HTTPS/SSL to secure the site and build trust",
+          "Add an instant WhatsApp or live chat widget for real‑time lead capture",
+          "Optimize the booking flow with a zero‑commission, pay‑only‑if‑you‑love‑it model"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding instant chat will reduce bounce rates, increase trust, and boost online bookings—potentially adding 10‑15% more revenue per month."
+      }
+    },
+    {
+      "id": 697,
+      "business_name": "FOUR London",
+      "category": "Hairdresser",
+      "location": "London, UK",
+      "phone": "+44 20 7297 9600",
+      "email": "salon@fourlondon.com",
+      "website": "http://www.fourlondon.com/",
+      "place_url": "https://www.google.com/maps/place/FOUR+London/data=!4m7!3m6!1s0x4876052a9d60297f:0x65d1b6b523af39e!8m2!3d51.5135193!4d-0.1508549!16s%2Fg%2F1tf0743l!19sChIJfylgnSoFdkgRnvM6UmsbXQY",
+      "address": "73 Duke St, London W1K 5NP, United Kingdom",
+      "rating": 4.9,
+      "reviews_count": 713,
+      "reviews_snippet": "Highly recommend Gemma for a keratin smoothing treatment! I was visiting London from the US for a week and I had a wedding to attend. I'd been interested in getting a keratin treatment, and I thought this would be a great time to do it. The",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 73,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 420, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"FOUR London | Hair Colour Specialists in Mayfair | FOUR London, Duke Street, London, UK\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/four-london-697.html\", \"instagram_url\": \"https://www.instagram.com/fourlondon/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://www.fourlondon.com/contact\", \"screenshot_url\": \"/screenshots/lead_697_four_london_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_697_four_london_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_697_four_london_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"FOUR London’s site is missing HTTPS, exposing customers to security warnings, and lacks instant chat to capture walk‑in leads. With a 4.9★ reputation, a secure, chat‑enabled booking flow could turn browsers into booked appointments.\", \"issues_found\": [\"Missing HTTPS/SSL certificate (Not Secure warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads\", \"Potential trust barrier for international clients\"], \"recommended_solutions\": [\"Add an SSL certificate to secure the site and eliminate browser warnings\", \"Integrate a WhatsApp or AI live chat widget for instant lead capture\", \"Implement a zero‑commission booking flow with a pay‑only‑if‑you‑love‑it guarantee\"], \"estimated_revenue_impact\": \"Securing the site and adding instant chat will boost trust, likely increasing online bookings by 15–20% and converting more high‑value clients.\"}",
+      "draft_email_subject": "built an interactive preview for FOUR London",
+      "draft_email_body": "Hey Gemma,\n\nI built a live, interactive preview just for FOUR London that showcases your Bespoke Color Chemistry & Sculpted Finish. It’s fully secure, mobile‑friendly, and lets clients book or order with a zero‑commission, pay‑only‑if‑you‑love‑it flow.\n\nCheck it out: https://ebadali007.github.io/lead-hunter/demos/four-london-697.html\n\nBest,\nZai Ebad\nIndependent Web & App Developer\nWhatsApp: +92 329 3246454",
+      "draft_whatsapp_msg": "Hi Gemma, I’ve created a quick interactive demo for FOUR London that’s fully secure and lets clients book with a pay‑only‑if‑you‑love‑it guarantee. Take a look: https://ebadali007.github.io/lead-hunter/demos/four-london-697.html",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-25 11:24:57",
+      "updated_at": "2026-12-25 11:26:07",
+      "screenshot_desktop": "/screenshots/lead_697_four_london_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_697_four_london_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/fourlondon/",
+      "facebook_url": "",
+      "contact_form_url": "https://www.fourlondon.com/contact",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/four-london-697.html",
+      "draft_dm_msg": "Hey Gemma, check out this live preview I built for FOUR London – secure, mobile‑friendly, and with a zero‑commission booking flow. https://ebadali007.github.io/lead-hunter/demos/four-london-697.html",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 420,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "FOUR London | Hair Colour Specialists in Mayfair | FOUR London, Duke Street, London, UK"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/four-london-697.html",
+        "instagram_url": "https://www.instagram.com/fourlondon/",
+        "facebook_url": "",
+        "contact_form_url": "https://www.fourlondon.com/contact",
+        "screenshot_url": "/screenshots/lead_697_four_london_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_697_four_london_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_697_four_london_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "FOUR London’s site is missing HTTPS, exposing customers to security warnings, and lacks instant chat to capture walk‑in leads. With a 4.9★ reputation, a secure, chat‑enabled booking flow could turn browsers into booked appointments.",
+        "issues_found": [
+          "Missing HTTPS/SSL certificate (Not Secure warning)",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert visitors into leads",
+          "Potential trust barrier for international clients"
+        ],
+        "recommended_solutions": [
+          "Add an SSL certificate to secure the site and eliminate browser warnings",
+          "Integrate a WhatsApp or AI live chat widget for instant lead capture",
+          "Implement a zero‑commission booking flow with a pay‑only‑if‑you‑love‑it guarantee"
+        ],
+        "estimated_revenue_impact": "Securing the site and adding instant chat will boost trust, likely increasing online bookings by 15–20% and converting more high‑value clients."
       }
     },
     {
@@ -13919,7 +14154,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-17 12:03:13",
-      "updated_at": "2026-12-23 00:09:30",
+      "updated_at": "2026-12-25 11:19:37",
       "screenshot_desktop": "/screenshots/lead_48_lucie_desktop.png",
       "screenshot_mobile": "/screenshots/lead_48_lucie_mobile.png",
       "maps_screenshot": "",
@@ -14747,6 +14982,169 @@
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 699,
+      "business_name": "Baroque Hair & Nails",
+      "category": "Hairdresser",
+      "location": "London, UK",
+      "phone": "+44 20 7629 3940",
+      "email": "info@baroque-hairandnails.com",
+      "website": "https://www.baroque-hn.com/",
+      "place_url": "https://www.google.com/maps/place/Baroque+Hair+%26+Nails/data=!4m7!3m6!1s0x4876052a95c67503:0xa6ef7f2988d70a28!8m2!3d51.5136359!4d-0.1422605!16s%2Fg%2F1v6p8b1h!19sChIJA3XGlSoFdkgRKArXiCl_76Y",
+      "address": "4 Pollen St, London W1S 1ND, United Kingdom",
+      "rating": 4.9,
+      "reviews_count": 588,
+      "reviews_snippet": "My first digital perm experience was absolutely amazing, and I couldn’t be happier with the result! …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 38,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 38, \"load_time_ms\": 466, \"is_https\": true, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No direct commission-free online ordering or instant booking workflow found for Hairdresser\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"The page is temporarily unavailable\"}, \"buying_signal\": \"📱 SLOW / NON-MOBILE WEBSITE\", \"buying_signal_score\": 82, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/baroque-hair-nails-699.html\", \"instagram_url\": \"https://www.instagram.com/baroque_hair_and_nails/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://www.baroque-hn.com/contact-london/\", \"screenshot_url\": \"/screenshots/lead_699_baroque_hair_nails_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_699_baroque_hair_nails_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_699_baroque_hair_nails_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Baroque Hair & Nails enjoys stellar 4.9★ reviews, yet their site is non‑mobile and sluggish, lacking instant booking and chat features that turn browsers into clients. This digital gap is costing them potential revenue and a smooth customer journey.\", \"issues_found\": [\"Non‑mobile‑friendly design with slow load time\", \"No instant booking or commission‑free ordering workflow\", \"Missing WhatsApp or AI chat widget for lead capture\"], \"recommended_solutions\": [\"Implement responsive mobile design and optimize load times for a seamless experience\", \"Add a zero‑commission instant booking/ordering flow that converts visitors into appointments\", \"Integrate a WhatsApp or AI chat widget to capture leads 24/7\"], \"estimated_revenue_impact\": \"A mobile‑optimized, instant‑booking site can lift bookings by 30‑50%, turning casual browsers into paying clients.\"}",
+      "draft_email_subject": "built an interactive preview for Baroque Hair & Nails",
+      "draft_email_body": "Hey there! I just built a live interactive preview for Baroque Hair & Nails that showcases your Bespoke Color Chemistry & Sculpted Finish. It’s mobile‑friendly, loads in under 0.5s, and lets clients book instantly with a zero‑commission flow. Check it out: https://ebadali007.github.io/lead-hunter/demos/baroque-hair-nails-699.html. Let me know what you think!",
+      "draft_whatsapp_msg": "Hi! I’ve created a quick demo for Baroque Hair & Nails that shows how a mobile‑friendly site can boost bookings. Take a look: https://ebadali007.github.io/lead-hunter/demos/baroque-hair-nails-699.html. Let me know your thoughts!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-25 11:24:57",
+      "updated_at": "2026-12-25 11:27:45",
+      "screenshot_desktop": "/screenshots/lead_699_baroque_hair_nails_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_699_baroque_hair_nails_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/baroque_hair_and_nails/",
+      "facebook_url": "",
+      "contact_form_url": "https://www.baroque-hn.com/contact-london/",
+      "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+      "buying_signal_score": 82,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/baroque-hair-nails-699.html",
+      "draft_dm_msg": "Hey! Just built a live preview for Baroque Hair & Nails that turns browsers into booked clients. Check it: https://ebadali007.github.io/lead-hunter/demos/baroque-hair-nails-699.html.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 38,
+          "load_time_ms": 466,
+          "is_https": true,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+            "No direct commission-free online ordering or instant booking workflow found for Hairdresser",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "The page is temporarily unavailable"
+        },
+        "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+        "buying_signal_score": 82,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/baroque-hair-nails-699.html",
+        "instagram_url": "https://www.instagram.com/baroque_hair_and_nails/",
+        "facebook_url": "",
+        "contact_form_url": "https://www.baroque-hn.com/contact-london/",
+        "screenshot_url": "/screenshots/lead_699_baroque_hair_nails_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_699_baroque_hair_nails_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_699_baroque_hair_nails_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Baroque Hair & Nails enjoys stellar 4.9★ reviews, yet their site is non‑mobile and sluggish, lacking instant booking and chat features that turn browsers into clients. This digital gap is costing them potential revenue and a smooth customer journey.",
+        "issues_found": [
+          "Non‑mobile‑friendly design with slow load time",
+          "No instant booking or commission‑free ordering workflow",
+          "Missing WhatsApp or AI chat widget for lead capture"
+        ],
+        "recommended_solutions": [
+          "Implement responsive mobile design and optimize load times for a seamless experience",
+          "Add a zero‑commission instant booking/ordering flow that converts visitors into appointments",
+          "Integrate a WhatsApp or AI chat widget to capture leads 24/7"
+        ],
+        "estimated_revenue_impact": "A mobile‑optimized, instant‑booking site can lift bookings by 30‑50%, turning casual browsers into paying clients."
+      }
+    },
+    {
+      "id": 696,
+      "business_name": "NAYA Hair & Beauty ✂",
+      "category": "Hairdresser",
+      "location": "London, UK",
+      "phone": "+44 20 7376 3682",
+      "email": "",
+      "website": "https://www.nayahair.com/",
+      "place_url": "https://www.google.com/maps/place/NAYA+Hair+%26+Beauty+%E2%9C%82/data=!4m7!3m6!1s0x487605633d3e4dad:0xd8da763c112cb452!8m2!3d51.4845707!4d-0.1838034!16s%2Fg%2F1tk_nrml!19sChIJrU0-PWMFdkgRUrQsETx22tg",
+      "address": "260 Fulham Rd., London SW10 9EL, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 461,
+      "reviews_snippet": "I always love coming to Naya. There’s a lovely, personal approach from Kristina and the whole team. Tina in particular has really learned to understand my very thick and rebellious hair. She listens, cares and never rushes, and her …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 38,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 38, \"load_time_ms\": 474, \"is_https\": true, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No direct commission-free online ordering or instant booking workflow found for Hairdresser\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"The page is temporarily unavailable\"}, \"buying_signal\": \"📱 SLOW / NON-MOBILE WEBSITE\", \"buying_signal_score\": 82, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/naya-hair-beauty-696.html\", \"instagram_url\": \"https://www.instagram.com/nayahair_beauty/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://www.nayahair.com/elements/contact-form\", \"screenshot_url\": \"/screenshots/lead_696_naya_hair_beauty_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_696_naya_hair_beauty_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_696_naya_hair_beauty_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"NAYA Hair & Beauty’s site is not mobile‑friendly and lacks instant booking or chat, leaving potential clients frustrated. Their 4.8★ reputation is underutilized because visitors can’t easily book or engage online.\", \"issues_found\": [\"Not mobile-friendly (Missing responsive mobile viewport optimization)\", \"No direct commission-free online ordering or instant booking workflow found for Hairdresser\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"recommended_solutions\": [\"Implement a responsive mobile design with fast load times\", \"Add a zero‑commission booking and ordering system with a \\\"Pay only if you love it\\\" guarantee\", \"Integrate a 24/7 WhatsApp/AI chat widget and optimize local SEO meta tags\"], \"estimated_revenue_impact\": \"A mobile‑friendly booking flow can lift online appointments by 30‑40%, while instant chat boosts conversion rates by up to 20%.\"}",
+      "draft_email_subject": "built an interactive preview for NAYA Hair & Beauty ✂",
+      "draft_email_body": "Hi Kristina,\n\nI built a quick interactive preview for NAYA Hair & Beauty ✂ that showcases your bespoke color chemistry and sculpted finish. The demo shows a mobile‑friendly, instant booking flow that only charges when clients love the result. Check it out: https://ebadali007.github.io/lead-hunter/demos/naya-hair-beauty-696.html\n\nBest,\nZai Ebad",
+      "draft_whatsapp_msg": "Hey Kristina! I just put together a quick interactive preview for NAYA Hair & Beauty ✂ that shows off your bespoke color chemistry. Take a look: https://ebadali007.github.io/lead-hunter/demos/naya-hair-beauty-696.html",
+      "email_sent": 0,
+      "whatsapp_sent": 1,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-25 11:24:57",
+      "updated_at": "2026-12-25 11:25:44",
+      "screenshot_desktop": "/screenshots/lead_696_naya_hair_beauty_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_696_naya_hair_beauty_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/nayahair_beauty/",
+      "facebook_url": "",
+      "contact_form_url": "https://www.nayahair.com/elements/contact-form",
+      "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+      "buying_signal_score": 82,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/naya-hair-beauty-696.html",
+      "draft_dm_msg": "Kristina, see how a mobile‑friendly booking flow could boost your 4.8★ bookings: https://ebadali007.github.io/lead-hunter/demos/naya-hair-beauty-696.html",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 38,
+          "load_time_ms": 474,
+          "is_https": true,
+          "is_mobile_friendly": false,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+            "No direct commission-free online ordering or instant booking workflow found for Hairdresser",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "The page is temporarily unavailable"
+        },
+        "buying_signal": "📱 SLOW / NON-MOBILE WEBSITE",
+        "buying_signal_score": 82,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/naya-hair-beauty-696.html",
+        "instagram_url": "https://www.instagram.com/nayahair_beauty/",
+        "facebook_url": "",
+        "contact_form_url": "https://www.nayahair.com/elements/contact-form",
+        "screenshot_url": "/screenshots/lead_696_naya_hair_beauty_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_696_naya_hair_beauty_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_696_naya_hair_beauty_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "NAYA Hair & Beauty’s site is not mobile‑friendly and lacks instant booking or chat, leaving potential clients frustrated. Their 4.8★ reputation is underutilized because visitors can’t easily book or engage online.",
+        "issues_found": [
+          "Not mobile-friendly (Missing responsive mobile viewport optimization)",
+          "No direct commission-free online ordering or instant booking workflow found for Hairdresser",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+          "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+        ],
+        "recommended_solutions": [
+          "Implement a responsive mobile design with fast load times",
+          "Add a zero‑commission booking and ordering system with a \"Pay only if you love it\" guarantee",
+          "Integrate a 24/7 WhatsApp/AI chat widget and optimize local SEO meta tags"
+        ],
+        "estimated_revenue_impact": "A mobile‑friendly booking flow can lift online appointments by 30‑40%, while instant chat boosts conversion rates by up to 20%."
       }
     },
     {
@@ -17044,7 +17442,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-17 12:02:38",
-      "updated_at": "2026-12-23 00:09:29",
+      "updated_at": "2026-12-25 11:19:36",
       "screenshot_desktop": "/screenshots/lead_44_the_carbon_bar_desktop.png",
       "screenshot_mobile": "/screenshots/lead_44_the_carbon_bar_mobile.png",
       "maps_screenshot": "",
@@ -17089,6 +17487,85 @@
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 701,
+      "business_name": "Diva Hair Studio Diva London",
+      "category": "Hair salon",
+      "location": "London, UK",
+      "phone": "+44 7539 090247",
+      "email": "hi@typemade.mx",
+      "website": "https://divahairstudiolondon.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Diva+Hair+Studio+Diva+London/data=!4m7!3m6!1s0x487605ea8adec613:0x18a8dbc7ad37d39d!8m2!3d51.5090443!4d-0.1436958!16s%2Fg%2F11sdbl4vs5!19sChIJE8beiuoFdkgRndM3rcfbqBg",
+      "address": "14 Hay Hill, London W1S 4ND, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 414,
+      "reviews_snippet": "They did amazing job -- I'm so happy with my copper color. Will definitely be coming back :)",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 68,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 68, \"load_time_ms\": 100, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Hair salon\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Hair Salon in Mayfair, London | Diva Hair Studio\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/diva-hair-studio-diva-london-701.html\", \"instagram_url\": \"https://www.instagram.com/diva_hair_studio_london/\", \"facebook_url\": \"https://www.facebook.com/100211985520502\", \"contact_form_url\": \"https://divahairstudiolondon.co.uk/m/bookings\", \"screenshot_url\": \"/screenshots/lead_701_diva_hair_studio_diva_london_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_701_diva_hair_studio_diva_london_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_701_diva_hair_studio_diva_london_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Diva Hair Studio has a stellar 4.7★ reputation but lacks a direct, commission‑free online booking/ordering system, missing a critical conversion channel.\", \"issues_found\": [\"No direct commission‑free online booking/ordering workflow\", \"No instant WhatsApp or 24/7 AI Live Chat widget to capture leads\", \"Missing instant booking reduces potential revenue\"], \"recommended_solutions\": [\"Implement a zero‑commission booking/ordering flow that lets clients pay only if they love the result\", \"Add a WhatsApp/Live Chat widget for instant lead capture and support\", \"Optimize local SEO meta to boost visibility in London searches\"], \"estimated_revenue_impact\": \"Adding instant booking can lift bookings by 30‑40%, directly boosting revenue and client retention.\"}",
+      "draft_email_subject": "built an interactive preview for Diva Hair Studio Diva London",
+      "draft_email_body": "Hi,\nI built an interactive scroll‑telling preview just for Diva Hair Studio that showcases your Bespoke Color Chemistry & Sculpted Finish and adds a zero‑commission booking flow.\nCheck it out: https://ebadali007.github.io/lead-hunter/demos/diva-hair-studio-diva-london-701.html\nLet me know if you’d like to turn it into a live site.\nBest,\nZai",
+      "draft_whatsapp_msg": "Hey! I’ve made a quick interactive preview for your salon that lets clients book instantly and pay only if they love the result. Take a look: https://ebadali007.github.io/lead-hunter/demos/diva-hair-studio-diva-london-701.html. Let me know what you think!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-25 11:24:57",
+      "updated_at": "2026-12-25 11:28:59",
+      "screenshot_desktop": "/screenshots/lead_701_diva_hair_studio_diva_london_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_701_diva_hair_studio_diva_london_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/diva_hair_studio_london/",
+      "facebook_url": "https://www.facebook.com/100211985520502",
+      "contact_form_url": "https://divahairstudiolondon.co.uk/m/bookings",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/diva-hair-studio-diva-london-701.html",
+      "draft_dm_msg": "Just built a live demo for Diva Hair Studio that adds instant booking and showcases your Bespoke Color Chemistry. Check it: https://ebadali007.github.io/lead-hunter/demos/diva-hair-studio-diva-london-701.html",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 68,
+          "load_time_ms": 100,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Hair salon",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Hair Salon in Mayfair, London | Diva Hair Studio"
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/diva-hair-studio-diva-london-701.html",
+        "instagram_url": "https://www.instagram.com/diva_hair_studio_london/",
+        "facebook_url": "https://www.facebook.com/100211985520502",
+        "contact_form_url": "https://divahairstudiolondon.co.uk/m/bookings",
+        "screenshot_url": "/screenshots/lead_701_diva_hair_studio_diva_london_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_701_diva_hair_studio_diva_london_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_701_diva_hair_studio_diva_london_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Diva Hair Studio has a stellar 4.7★ reputation but lacks a direct, commission‑free online booking/ordering system, missing a critical conversion channel.",
+        "issues_found": [
+          "No direct commission‑free online booking/ordering workflow",
+          "No instant WhatsApp or 24/7 AI Live Chat widget to capture leads",
+          "Missing instant booking reduces potential revenue"
+        ],
+        "recommended_solutions": [
+          "Implement a zero‑commission booking/ordering flow that lets clients pay only if they love the result",
+          "Add a WhatsApp/Live Chat widget for instant lead capture and support",
+          "Optimize local SEO meta to boost visibility in London searches"
+        ],
+        "estimated_revenue_impact": "Adding instant booking can lift bookings by 30‑40%, directly boosting revenue and client retention."
       }
     },
     {
@@ -24190,6 +24667,234 @@
           "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries"
         ],
         "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders"
+      }
+    },
+    {
+      "id": 702,
+      "business_name": "MM Hair London 🎨 𝗕𝗮𝗹𝗮𝘆𝗮𝗴𝗲 📍Covent Garden",
+      "category": "Hair salon",
+      "location": "London, UK",
+      "phone": "",
+      "email": "mm@mmhairlondon.com",
+      "website": "https://www.mmhairlondon.com/",
+      "place_url": "https://www.google.com/maps/place/MM+Hair+London+%F0%9F%8E%A8+%F0%9D%97%95%F0%9D%97%AE%F0%9D%97%B9%F0%9D%97%AE%F0%9D%98%86%F0%9D%97%AE%F0%9D%97%B4%F0%9D%97%B2+%F0%9F%93%8DCovent+Garden/data=!4m7!3m6!1s0x48761d3da7ca6f03:0x2e08cf8b9a3f694e!8m2!3d51.5139713!4d-0.1228152!16s%2Fg%2F11fkvz88bx!19sChIJA2_Kpz0ddkgRTmk_movPCC4",
+      "address": "Long Acre, London WC2E 9JT, United Kingdom",
+      "rating": 5.0,
+      "reviews_count": 373,
+      "reviews_snippet": "Outstanding hair salon, as someone who has grown up in London and had several terrible and rushed hair cuts in different salons in London, they are absolutely un matched and should be a must go in London. I have excema so I am very careful",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 203, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"page_title\": \"Balayage Specialist London - Best Balayage London - MM Hair Salon London\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/mm-hair-london-covent-garden-702.html\", \"instagram_url\": \"https://www.instagram.com/mm_hairlondon/\", \"facebook_url\": \"https://www.facebook.com/p/MM-Hair-London-100049133692341\", \"contact_form_url\": \"https://mmhairlondon.com/contact-v1/\", \"screenshot_url\": \"/screenshots/lead_702_mm_hair_london_covent_garden_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_702_mm_hair_london_covent_garden_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_702_mm_hair_london_covent_garden_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"MM Hair London has a solid website but lacks a mobile loyalty app and automated AI retention, limiting repeat bookings. This gap hinders full monetization of your 5.0★ reputation and bespoke services.\", \"issues_found\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"recommended_solutions\": [\"Build native iOS/Android loyalty app with AI‑driven retention and upsell workflows\", \"Integrate AI‑personalized offers, reminders, and chat to boost repeat bookings\", \"Implement a zero‑commission interactive scroll‑telling booking flow for instant conversion\"], \"estimated_revenue_impact\": \"Boost repeat bookings by ~20% and upsell services through personalized loyalty offers, translating to higher revenue per client.\"}",
+      "draft_email_subject": "built an interactive preview for mm hair london 🎨 𝗕𝗮𝗹𝗮𝘆𝗮𝗴𝗲 📍covent garden",
+      "draft_email_body": "Hi there,\nI built an interactive scroll‑telling preview just for MM Hair London that showcases your Bespoke Color Chemistry & Sculpted Finish. It’s a zero‑commission booking flow – pay only if you love it. Check it out: https://ebadali007.github.io/lead-hunter/demos/mm-hair-london-covent-garden-702.html. Let me know if you’d like to turn this into a full‑fledged app that keeps clients coming back.",
+      "draft_whatsapp_msg": "Hey! I’ve created a live preview for MM Hair London that shows off your Bespoke Color Chemistry & Sculpted Finish. Take a look: https://ebadali007.github.io/lead-hunter/demos/mm-hair-london-covent-garden-702.html. Let me know if you want to add a loyalty app to keep clients booking again.",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-25 11:24:57",
+      "updated_at": "2026-12-25 11:29:31",
+      "screenshot_desktop": "/screenshots/lead_702_mm_hair_london_covent_garden_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_702_mm_hair_london_covent_garden_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/mm_hairlondon/",
+      "facebook_url": "https://www.facebook.com/p/MM-Hair-London-100049133692341",
+      "contact_form_url": "https://mmhairlondon.com/contact-v1/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/mm-hair-london-covent-garden-702.html",
+      "draft_dm_msg": "I built an interactive preview for MM Hair London showcasing your Bespoke Color Chemistry & Sculpted Finish. Check it out: https://ebadali007.github.io/lead-hunter/demos/mm-hair-london-covent-garden-702.html – let’s discuss adding a loyalty app.",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 203,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+          ],
+          "page_title": "Balayage Specialist London - Best Balayage London - MM Hair Salon London"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/mm-hair-london-covent-garden-702.html",
+        "instagram_url": "https://www.instagram.com/mm_hairlondon/",
+        "facebook_url": "https://www.facebook.com/p/MM-Hair-London-100049133692341",
+        "contact_form_url": "https://mmhairlondon.com/contact-v1/",
+        "screenshot_url": "/screenshots/lead_702_mm_hair_london_covent_garden_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_702_mm_hair_london_covent_garden_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_702_mm_hair_london_covent_garden_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "MM Hair London has a solid website but lacks a mobile loyalty app and automated AI retention, limiting repeat bookings. This gap hinders full monetization of your 5.0★ reputation and bespoke services.",
+        "issues_found": [
+          "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+        ],
+        "recommended_solutions": [
+          "Build native iOS/Android loyalty app with AI‑driven retention and upsell workflows",
+          "Integrate AI‑personalized offers, reminders, and chat to boost repeat bookings",
+          "Implement a zero‑commission interactive scroll‑telling booking flow for instant conversion"
+        ],
+        "estimated_revenue_impact": "Boost repeat bookings by ~20% and upsell services through personalized loyalty offers, translating to higher revenue per client."
+      }
+    },
+    {
+      "id": 698,
+      "business_name": "Live True London Soho ✂",
+      "category": "Hair salon",
+      "location": "London, UK",
+      "phone": "+44 20 4531 4743",
+      "email": "contact@livetruelondon.com",
+      "website": "https://livetruelondon.com/hair-salons/soho-hair-salon/",
+      "place_url": "https://www.google.com/maps/place/Live+True+London+Soho+%E2%9C%82/data=!4m7!3m6!1s0x487605a932ae3d75:0xd51a8a6c78cce195!8m2!3d51.5148597!4d-0.1351462!16s%2Fg%2F11r_mj4y14!19sChIJdT2uMqkFdkgRleHMeGyKGtU",
+      "address": "173 Wardour St, London W1F 8WT, United Kingdom",
+      "rating": 4.3,
+      "reviews_count": 1955,
+      "reviews_snippet": "I honestly cannot recommend Vivianne enough! She is amazing at what she does, so attentive, caring and passionate about making sure you leave happy. She has given both me and my aunt such wonderful care and incredible results. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 78,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 78, \"load_time_ms\": 2337, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"page_title\": \"Soho Hair Salon - Live True London Salons | Hairdressing Salon\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/live-true-london-soho-698.html\", \"instagram_url\": \"https://www.instagram.com/livetruelondon/\", \"facebook_url\": \"https://www.facebook.com/Livetruelondon\", \"contact_form_url\": \"https://livetruelondon.com/all-services/book-your-free-hair-consultation/\", \"screenshot_url\": \"/screenshots/lead_698_live_true_london_soho_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_698_live_true_london_soho_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_698_live_true_london_soho_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Live True London Soho has a solid website but lacks a mobile loyalty app and AI retention, limiting repeat bookings. Adding a dedicated app and AI‑driven engagement can turn browsers into loyal clients.\", \"issues_found\": [\"Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention\"], \"recommended_solutions\": [\"Build a native mobile loyalty app with AI‑driven retention workflows\", \"Optimize site speed to under 2 s and refine the booking flow\", \"Integrate an AI chatbot for personalized booking suggestions and upsells\"], \"estimated_revenue_impact\": \"Boost bookings by 15‑20% and lift average spend through a loyalty program.\"}",
+      "draft_email_subject": "built an interactive preview for Live True London Soho ✂",
+      "draft_email_body": "Hi Vivianne,\nI built an interactive preview just for Live True London Soho ✂ that showcases your Bespoke Color Chemistry & Sculpted Finish.\nIt’s a scroll‑teller that lets clients see the transformation before booking, and the checkout is 0% commission – pay only if you love it.\nWith your 4.3★ Google reviews, this can turn browsers into bookers and boost repeat visits.\nCheck it out here: https://ebadali007.github.io/lead-hunter/demos/live-true-london-soho-698.html\nLet me know what you think – happy to tweak it to match your brand.",
+      "draft_whatsapp_msg": "Hey Vivianne! I just put together a quick interactive demo for Live True London Soho ✂ – check it out: https://ebadali007.github.io/lead-hunter/demos/live-true-london-soho-698.html. Let me know if you’d like to add a loyalty app or tweak anything!",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-25 11:24:57",
+      "updated_at": "2026-12-25 11:27:03",
+      "screenshot_desktop": "/screenshots/lead_698_live_true_london_soho_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_698_live_true_london_soho_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/livetruelondon/",
+      "facebook_url": "https://www.facebook.com/Livetruelondon",
+      "contact_form_url": "https://livetruelondon.com/all-services/book-your-free-hair-consultation/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/live-true-london-soho-698.html",
+      "draft_dm_msg": "Hey Vivianne, I built a live scroll‑teller for Live True London Soho ✂ that showcases your Bespoke Color Chemistry & Sculpted Finish. Take a look: https://ebadali007.github.io/lead-hunter/demos/live-true-london-soho-698.html – happy to discuss a loyalty app!",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 78,
+          "load_time_ms": 2337,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+          ],
+          "page_title": "Soho Hair Salon - Live True London Salons | Hairdressing Salon"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/live-true-london-soho-698.html",
+        "instagram_url": "https://www.instagram.com/livetruelondon/",
+        "facebook_url": "https://www.facebook.com/Livetruelondon",
+        "contact_form_url": "https://livetruelondon.com/all-services/book-your-free-hair-consultation/",
+        "screenshot_url": "/screenshots/lead_698_live_true_london_soho_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_698_live_true_london_soho_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_698_live_true_london_soho_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Live True London Soho has a solid website but lacks a mobile loyalty app and AI retention, limiting repeat bookings. Adding a dedicated app and AI‑driven engagement can turn browsers into loyal clients.",
+        "issues_found": [
+          "Missing dedicated iOS/Android Mobile Loyalty App & automated AI customer retention"
+        ],
+        "recommended_solutions": [
+          "Build a native mobile loyalty app with AI‑driven retention workflows",
+          "Optimize site speed to under 2 s and refine the booking flow",
+          "Integrate an AI chatbot for personalized booking suggestions and upsells"
+        ],
+        "estimated_revenue_impact": "Boost bookings by 15‑20% and lift average spend through a loyalty program."
+      }
+    },
+    {
+      "id": 695,
+      "business_name": "Stylelounge Ltd",
+      "category": "Hair salon",
+      "location": "London, UK",
+      "phone": "+44 20 8870 3820",
+      "email": "eben@eyebytes.com",
+      "website": "https://styleloungestudio.com/",
+      "place_url": "https://www.google.com/maps/place/Stylelounge+Ltd/data=!4m7!3m6!1s0x48760f628b5c64b9:0x71a961dfa4585882!8m2!3d51.459977!4d-0.189121!16s%2Fg%2F1tf2rq6s!19sChIJuWRci2IPdkgRglhYpN9hqXE",
+      "address": "358 Old York Rd, London SW18 1SS, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 298,
+      "reviews_snippet": "I took my 11-year-old daughter to get her hair cut, and we couldn’t be happier with the result! 🥰 The haircut was absolutely lovely, and both my daughter and I were so pleased. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 149, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"StyleLounge - Hair Salon, Hair Salon, Nail Salon, Hairstyle\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/stylelounge-ltd-695.html\", \"instagram_url\": \"https://www.instagram.com/styleloungeuk/\", \"facebook_url\": \"https://www.facebook.com/styleloungeuk\", \"contact_form_url\": \"https://styleloungestudio.com/book-now-1\", \"screenshot_url\": \"/screenshots/lead_695_stylelounge_ltd_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_695_stylelounge_ltd_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_695_stylelounge_ltd_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Stylelounge Ltd has a solid online presence but is missing a real‑time chat solution that can instantly capture leads and convert visitors into bookings. Adding a WhatsApp/AI chat widget and a zero‑commission booking flow would close this conversion gap.\", \"issues_found\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"recommended_solutions\": [\"Add a WhatsApp/AI live chat widget for instant lead capture\", \"Integrate a zero‑commission booking flow with interactive scroll‑telling\", \"Optimize booking UX to reduce friction and increase conversion\"], \"estimated_revenue_impact\": \"Implementing instant chat and a frictionless booking flow can lift conversion rates by up to 30%, potentially adding dozens of new bookings per month.\"}",
+      "draft_email_subject": "built an interactive preview for Stylelounge Ltd",
+      "draft_email_body": "Hi there,\n\nI built a custom interactive preview just for Stylelounge Ltd that showcases your Bespoke Color Chemistry & Sculpted Finish in a scroll‑telling experience.\n\nIt includes a 0‑commission booking flow so you only pay when clients love it. Check it out here: https://ebadali007.github.io/lead-hunter/demos/stylelounge-ltd-695.html\n\nLet me know if you’d like to upgrade your site’s conversion power.",
+      "draft_whatsapp_msg": "Hey! I’ve created a live preview for Stylelounge Ltd that highlights your Bespoke Color Chemistry & Sculpted Finish. It’s interactive and includes a zero‑commission booking flow. Take a look: https://ebadali007.github.io/lead-hunter/demos/stylelounge-ltd-695.html",
+      "email_sent": 1,
+      "whatsapp_sent": 0,
+      "status": "CONTACTED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-25 11:24:57",
+      "updated_at": "2026-12-25 11:25:06",
+      "screenshot_desktop": "/screenshots/lead_695_stylelounge_ltd_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_695_stylelounge_ltd_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/styleloungeuk/",
+      "facebook_url": "https://www.facebook.com/styleloungeuk",
+      "contact_form_url": "https://styleloungestudio.com/book-now-1",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/stylelounge-ltd-695.html",
+      "draft_dm_msg": "I built an interactive preview for Stylelounge Ltd that showcases your Bespoke Color Chemistry & Sculpted Finish. It’s ready for you to test: https://ebadali007.github.io/lead-hunter/demos/stylelounge-ltd-695.html",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 149,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "StyleLounge - Hair Salon, Hair Salon, Nail Salon, Hairstyle"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/stylelounge-ltd-695.html",
+        "instagram_url": "https://www.instagram.com/styleloungeuk/",
+        "facebook_url": "https://www.facebook.com/styleloungeuk",
+        "contact_form_url": "https://styleloungestudio.com/book-now-1",
+        "screenshot_url": "/screenshots/lead_695_stylelounge_ltd_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_695_stylelounge_ltd_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_695_stylelounge_ltd_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Stylelounge Ltd has a solid online presence but is missing a real‑time chat solution that can instantly capture leads and convert visitors into bookings. Adding a WhatsApp/AI chat widget and a zero‑commission booking flow would close this conversion gap.",
+        "issues_found": [
+          "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+        ],
+        "recommended_solutions": [
+          "Add a WhatsApp/AI live chat widget for instant lead capture",
+          "Integrate a zero‑commission booking flow with interactive scroll‑telling",
+          "Optimize booking UX to reduce friction and increase conversion"
+        ],
+        "estimated_revenue_impact": "Implementing instant chat and a frictionless booking flow can lift conversion rates by up to 30%, potentially adding dozens of new bookings per month."
       }
     },
     {
@@ -40830,7 +41535,7 @@
       "status": "CONTACTED",
       "is_hot_lead": 0,
       "created_at": "2026-11-16 16:32:29",
-      "updated_at": "2026-12-23 00:09:28",
+      "updated_at": "2026-12-25 11:19:36",
       "screenshot_desktop": "/screenshots/lead_43_real_sports_bar_grill_desktop.png",
       "screenshot_mobile": "/screenshots/lead_43_real_sports_bar_grill_mobile.png",
       "maps_screenshot": "",
@@ -50409,6 +51114,664 @@
   ],
   "logs": [
     {
+      "id": 6275,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'Hair & Beauty Salons' in 'London, UK'. Dispatched 9 outreach messages. Daily emails: 19/60.",
+      "created_at": "2026-12-25 11:30:16"
+    },
+    {
+      "id": 6274,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 9/9] Email dispatched directly to 'London Ladies Hair & Beauty Clinic' at londonladieshairandbeauty@gmail.com",
+      "created_at": "2026-12-25 11:30:04"
+    },
+    {
+      "id": 6273,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to londonladieshairandbeauty@gmail.com",
+      "created_at": "2026-12-25 11:30:04"
+    },
+    {
+      "id": 6272,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'London Ladies Hair & Beauty Clinic' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/london-ladies-hair-beauty-clinic-703.html",
+      "created_at": "2026-12-25 11:30:04"
+    },
+    {
+      "id": 6271,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'London Ladies Hair & Beauty Clinic' -> Desktop: screenshots/lead_703_london_ladies_hair_beauty_clinic_desktop.png | Mobile: screenshots/lead_703_london_ladies_hair_beauty_clinic_mobile.png",
+      "created_at": "2026-12-25 11:29:58"
+    },
+    {
+      "id": 6270,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'London Ladies Hair & Beauty Clinic' (http://londonladieshairandbeautyclinic.mytreatwell.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-25 11:29:50"
+    },
+    {
+      "id": 6269,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 8/9] Email dispatched directly to 'MM Hair London 🎨 𝗕𝗮𝗹𝗮𝘆𝗮𝗴𝗲 📍Covent Garden' at mm@mmhairlondon.com",
+      "created_at": "2026-12-25 11:29:31"
+    },
+    {
+      "id": 6268,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to mm@mmhairlondon.com",
+      "created_at": "2026-12-25 11:29:31"
+    },
+    {
+      "id": 6267,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'MM Hair London 🎨 𝗕𝗮𝗹𝗮𝘆𝗮𝗴𝗲 📍Covent Garden' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/mm-hair-london-covent-garden-702.html",
+      "created_at": "2026-12-25 11:29:30"
+    },
+    {
+      "id": 6266,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'MM Hair London 🎨 𝗕𝗮𝗹𝗮𝘆𝗮𝗴𝗲 📍Covent Garden' -> Desktop: screenshots/lead_702_mm_hair_london_covent_garden_desktop.png | Mobile: screenshots/lead_702_mm_hair_london_covent_garden_mobile.png",
+      "created_at": "2026-12-25 11:29:27"
+    },
+    {
+      "id": 6265,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'MM Hair London 🎨 𝗕𝗮𝗹𝗮𝘆𝗮𝗴𝗲 📍Covent Garden' (https://www.mmhairlondon.com/) & capturing screenshots...",
+      "created_at": "2026-12-25 11:29:20"
+    },
+    {
+      "id": 6264,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Diva Hair Studio Diva London' at hi@typemade.mx",
+      "created_at": "2026-12-25 11:28:59"
+    },
+    {
+      "id": 6263,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to hi@typemade.mx",
+      "created_at": "2026-12-25 11:28:59"
+    },
+    {
+      "id": 6262,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Diva Hair Studio Diva London' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/diva-hair-studio-diva-london-701.html",
+      "created_at": "2026-12-25 11:28:58"
+    },
+    {
+      "id": 6261,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Diva Hair Studio Diva London' -> Desktop: screenshots/lead_701_diva_hair_studio_diva_london_desktop.png | Mobile: screenshots/lead_701_diva_hair_studio_diva_london_mobile.png",
+      "created_at": "2026-12-25 11:28:56"
+    },
+    {
+      "id": 6260,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Diva Hair Studio Diva London' (https://divahairstudiolondon.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-25 11:28:51"
+    },
+    {
+      "id": 6259,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Massimo Giglio Hair Salon' at maxgiglio76@gmail.com",
+      "created_at": "2026-12-25 11:28:17"
+    },
+    {
+      "id": 6258,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to maxgiglio76@gmail.com",
+      "created_at": "2026-12-25 11:28:17"
+    },
+    {
+      "id": 6257,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Massimo Giglio Hair Salon' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/massimo-giglio-hair-salon-700.html",
+      "created_at": "2026-12-25 11:28:16"
+    },
+    {
+      "id": 6256,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Massimo Giglio Hair Salon' -> Desktop: screenshots/lead_700_massimo_giglio_hair_salon_desktop.png | Mobile: screenshots/lead_700_massimo_giglio_hair_salon_mobile.png",
+      "created_at": "2026-12-25 11:28:13"
+    },
+    {
+      "id": 6255,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Massimo Giglio Hair Salon' (http://massimogiglio.com/) & capturing screenshots...",
+      "created_at": "2026-12-25 11:28:06"
+    },
+    {
+      "id": 6254,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'Baroque Hair & Nails' at info@baroque-hairandnails.com",
+      "created_at": "2026-12-25 11:27:45"
+    },
+    {
+      "id": 6253,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@baroque-hairandnails.com",
+      "created_at": "2026-12-25 11:27:45"
+    },
+    {
+      "id": 6252,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Baroque Hair & Nails' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/baroque-hair-nails-699.html",
+      "created_at": "2026-12-25 11:27:44"
+    },
+    {
+      "id": 6251,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Baroque Hair & Nails' -> Desktop: screenshots/lead_699_baroque_hair_nails_desktop.png | Mobile: screenshots/lead_699_baroque_hair_nails_mobile.png",
+      "created_at": "2026-12-25 11:27:32"
+    },
+    {
+      "id": 6250,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Baroque Hair & Nails' (https://www.baroque-hn.com/) & capturing screenshots...",
+      "created_at": "2026-12-25 11:27:25"
+    },
+    {
+      "id": 6249,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Live True London Soho ✂' at contact@livetruelondon.com",
+      "created_at": "2026-12-25 11:27:03"
+    },
+    {
+      "id": 6248,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to contact@livetruelondon.com",
+      "created_at": "2026-12-25 11:27:03"
+    },
+    {
+      "id": 6247,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Live True London Soho ✂' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/live-true-london-soho-698.html",
+      "created_at": "2026-12-25 11:27:02"
+    },
+    {
+      "id": 6246,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Live True London Soho ✂' -> Desktop: screenshots/lead_698_live_true_london_soho_desktop.png | Mobile: screenshots/lead_698_live_true_london_soho_mobile.png",
+      "created_at": "2026-12-25 11:26:50"
+    },
+    {
+      "id": 6245,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Live True London Soho ✂' (https://livetruelondon.com/hair-salons/soho-hair-salon/) & capturing screenshots...",
+      "created_at": "2026-12-25 11:26:35"
+    },
+    {
+      "id": 6244,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 3/9] Email dispatched directly to 'FOUR London' at salon@fourlondon.com",
+      "created_at": "2026-12-25 11:26:07"
+    },
+    {
+      "id": 6243,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to salon@fourlondon.com",
+      "created_at": "2026-12-25 11:26:07"
+    },
+    {
+      "id": 6242,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'FOUR London' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/four-london-697.html",
+      "created_at": "2026-12-25 11:26:06"
+    },
+    {
+      "id": 6241,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'FOUR London' -> Desktop: screenshots/lead_697_four_london_desktop.png | Mobile: screenshots/lead_697_four_london_mobile.png",
+      "created_at": "2026-12-25 11:26:05"
+    },
+    {
+      "id": 6240,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'FOUR London' (http://www.fourlondon.com/) & capturing screenshots...",
+      "created_at": "2026-12-25 11:25:59"
+    },
+    {
+      "id": 6239,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "📱 [OUTREACH 2/9] Contacted 'NAYA Hair & Beauty ✂' via WhatsApp/Phone at +44 20 7376 3682",
+      "created_at": "2026-12-25 11:25:44"
+    },
+    {
+      "id": 6238,
+      "level": "INFO",
+      "module": "WHATSAPP",
+      "message": "[SIMULATED WA] Prepared WhatsApp message for +44 20 7376 3682 (Connect WhatsApp QR on Dashboard for live sending)",
+      "created_at": "2026-12-25 11:25:44"
+    },
+    {
+      "id": 6237,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'NAYA Hair & Beauty ✂' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/naya-hair-beauty-696.html",
+      "created_at": "2026-12-25 11:25:44"
+    },
+    {
+      "id": 6236,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'NAYA Hair & Beauty ✂' -> Desktop: screenshots/lead_696_naya_hair_beauty_desktop.png | Mobile: screenshots/lead_696_naya_hair_beauty_mobile.png",
+      "created_at": "2026-12-25 11:25:38"
+    },
+    {
+      "id": 6235,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'NAYA Hair & Beauty ✂' (https://www.nayahair.com/) & capturing screenshots...",
+      "created_at": "2026-12-25 11:25:25"
+    },
+    {
+      "id": 6234,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Stylelounge Ltd' at eben@eyebytes.com",
+      "created_at": "2026-12-25 11:25:06"
+    },
+    {
+      "id": 6233,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to eben@eyebytes.com",
+      "created_at": "2026-12-25 11:25:06"
+    },
+    {
+      "id": 6232,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Stylelounge Ltd' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/stylelounge-ltd-695.html",
+      "created_at": "2026-12-25 11:25:05"
+    },
+    {
+      "id": 6231,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Stylelounge Ltd' -> Desktop: screenshots/lead_695_stylelounge_ltd_desktop.png | Mobile: screenshots/lead_695_stylelounge_ltd_mobile.png",
+      "created_at": "2026-12-25 11:25:03"
+    },
+    {
+      "id": 6230,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Stylelounge Ltd' (https://styleloungestudio.com/) & capturing screenshots...",
+      "created_at": "2026-12-25 11:24:57"
+    },
+    {
+      "id": 6229,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'Hair & Beauty Salons' in 'London, UK': Saved 9 new unique leads to database.",
+      "created_at": "2026-12-25 11:24:57"
+    },
+    {
+      "id": 6228,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 2 without IG).",
+      "created_at": "2026-12-25 11:24:57"
+    },
+    {
+      "id": 6227,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Salon House' — no real client Instagram ID found.",
+      "created_at": "2026-12-25 11:24:57"
+    },
+    {
+      "id": 6226,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "Skipped 'Jubilee Hair Salon Soho ✂' — no real client Instagram ID found.",
+      "created_at": "2026-12-25 11:24:51"
+    },
+    {
+      "id": 6225,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 24 new real businesses.",
+      "created_at": "2026-12-25 11:24:49"
+    },
+    {
+      "id": 6224,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #24: Freelance Hairdressers | Hairdresser | Phone: N/A | Address: 14 Hay Hill, London W1J 8NR, United Kingdom | Rating: 4.9 (109 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-25 11:24:49"
+    },
+    {
+      "id": 6223,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Freelance Hairdressers' -> Google Maps listing screenshot saved: screenshots/freelance_hairdressers_9620ef_maps.png",
+      "created_at": "2026-12-25 11:24:49"
+    },
+    {
+      "id": 6222,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #23: ORU London | Hairdresser | Phone: +44 20 7976 6565 | Address: 45 Horseferry Rd, London SW1P 2AA, United Kingdom | Rating: 4.8 (211 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-25 11:24:43"
+    },
+    {
+      "id": 6221,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'ORU London' -> Google Maps listing screenshot saved: screenshots/oru_london_25772e_maps.png",
+      "created_at": "2026-12-25 11:24:43"
+    },
+    {
+      "id": 6220,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #22: Samet Zili Hairdresser | Hairdresser | Phone: +44 7464 684420 | Address: 7 Artillery Row, London SW1P 1RH, United Kingdom | Rating: 4.8 (362 reviews) | Website: https://www.sametzili.co.uk/",
+      "created_at": "2026-12-25 11:24:38"
+    },
+    {
+      "id": 6219,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #21: Electric London | Hairdresser | Phone: N/A | Address: Electric Space Marylebone, 2b George St, London W1U 3QT, United Kingdom | Rating: 4.7 (92 reviews) | Website: https://www.electric-hair.com/electric-space",
+      "created_at": "2026-12-25 11:24:27"
+    },
+    {
+      "id": 6218,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #20: 3Thirty Curly Hair Salon London | Hair salon | Phone: +44 20 7033 1882 | Address: 330 Old St, London EC1V 9DR, United Kingdom | Rating: 4.6 (691 reviews) | Website: http://www.3thirty.co.uk/",
+      "created_at": "2026-12-25 11:24:19"
+    },
+    {
+      "id": 6217,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #19: Gusto Hairdressing Covent Garden | Hairdresser | Phone: +44 20 7836 9163 | Address: 224 Shaftesbury Ave, London WC2H 8EB, United Kingdom | Rating: 4.6 (1224 reviews) | Website: https://gustohair.com/contact/gusto-covent-garden/?utm_source=Google+Business+Listing&utm_medium=Listing&utm_campaign=GMB&utm_id=GMB+",
+      "created_at": "2026-12-25 11:24:10"
+    },
+    {
+      "id": 6216,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: Something Good London | Hairdresser | Phone: +44 20 8533 8343 | Address: 7 Morning Ln, London E9 6ND, United Kingdom | Rating: 4.8 (360 reviews) | Website: http://somethinggood.london/",
+      "created_at": "2026-12-25 11:23:58"
+    },
+    {
+      "id": 6215,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Hebe Hair Salon | Hair salon | Phone: +44 20 7836 7248 | Address: 10 Savoy Ct, London WC2R 0EU, United Kingdom | Rating: 4.7 (159 reviews) | Website: https://www.hebe.co.uk/",
+      "created_at": "2026-12-25 11:23:50"
+    },
+    {
+      "id": 6214,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: George Vallossian Knightsbridge | Hairdresser | Phone: +44 20 7581 9754 | Address: 16 Beauchamp Pl, London SW3 1NQ, United Kingdom | Rating: 4.9 (280 reviews) | Website: https://www.georgevallossian.com/knightsbridge-salon",
+      "created_at": "2026-12-25 11:23:24"
+    },
+    {
+      "id": 6213,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: sorbie at The House of Keune | Hair salon | Phone: +44 20 3474 5600 | Address: Unit 1, 100 - 101 Museum St, London WC1A 1PB, United Kingdom | Rating: 4.8 (192 reviews) | Website: http://www.sorbiehair.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=16247190462690612161",
+      "created_at": "2026-12-25 11:23:18"
+    },
+    {
+      "id": 6212,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Neville Hair and Beauty | Hair salon | Phone: +44 20 7235 3654 | Address: 5 Pont St, London SW1X 9EJ, United Kingdom | Rating: 4.7 (436 reviews) | Website: http://nevillehairandbeauty.net/",
+      "created_at": "2026-12-25 11:23:11"
+    },
+    {
+      "id": 6211,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: SK Hair & Beauty | Hairdresser | Phone: +44 20 7730 2196 | Address: 161 Ebury St, London SW1W 9QN, United Kingdom | Rating: 4.8 (51 reviews) | Website: https://www.skhairandbeauty.co.uk/",
+      "created_at": "2026-12-25 11:22:56"
+    },
+    {
+      "id": 6210,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped duplicate (already in SQLite): Gielly Green at Tower Bridge",
+      "created_at": "2026-12-25 11:22:46"
+    },
+    {
+      "id": 6209,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped duplicate (already in SQLite): Ena Salon",
+      "created_at": "2026-12-25 11:22:37"
+    },
+    {
+      "id": 6208,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Perfectress Hair & Beauty - Marylebone | Hairdresser | Phone: +44 20 3601 3444 | Address: 60A Crawford St, London W1H 4JS, United Kingdom | Rating: 5.0 (195 reviews) | Website: http://perfectresslondon.co.uk/",
+      "created_at": "2026-12-25 11:22:37"
+    },
+    {
+      "id": 6207,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: London Ladies Hair & Beauty Clinic | Beauty salon | Phone: +44 7577 479367 | Address: downstairs Nayala Hair salon, 98 Goldhawk Rd, London, am W12 8HD, United Kingdom | Rating: 4.4 (1540 reviews) | Website: http://londonladieshairandbeautyclinic.mytreatwell.co.uk/",
+      "created_at": "2026-12-25 11:22:27"
+    },
+    {
+      "id": 6206,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Salon House | Laser hair removal service | Phone: +44 20 7404 7067 | Address: 42 Gray's Inn Rd, London WC1X 8LR, United Kingdom | Rating: 4.8 (456 reviews) | Website: http://www.salonhouse.co.uk/",
+      "created_at": "2026-12-25 11:22:17"
+    },
+    {
+      "id": 6205,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: MM Hair London 🎨 𝗕𝗮𝗹𝗮𝘆𝗮𝗴𝗲 📍Covent Garden | Hair salon | Phone: N/A | Address: Long Acre, London WC2E 9JT, United Kingdom | Rating: 5.0 (373 reviews) | Website: https://www.mmhairlondon.com/",
+      "created_at": "2026-12-25 11:22:06"
+    },
+    {
+      "id": 6204,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Jubilee Hair Salon Soho ✂ | Hair salon | Phone: +44 7496 925470 | Address: 24 Litchfield St, London WC2H 9NJ, United Kingdom | Rating: 4.9 (232 reviews) | Website: https://www.jubileehairsalon.co.uk/",
+      "created_at": "2026-12-25 11:21:57"
+    },
+    {
+      "id": 6203,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Diva Hair Studio Diva London | Hair salon | Phone: +44 7539 090247 | Address: 14 Hay Hill, London W1S 4ND, United Kingdom | Rating: 4.7 (414 reviews) | Website: https://divahairstudiolondon.co.uk/",
+      "created_at": "2026-12-25 11:21:50"
+    },
+    {
+      "id": 6202,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Massimo Giglio Hair Salon | Hairdresser | Phone: +44 7570 192640 | Address: 4 Bride Ct, London EC4Y 8DU, United Kingdom | Rating: 4.8 (186 reviews) | Website: http://massimogiglio.com/",
+      "created_at": "2026-12-25 11:21:45"
+    },
+    {
+      "id": 6201,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Baroque Hair & Nails | Hairdresser | Phone: +44 20 7629 3940 | Address: 4 Pollen St, London W1S 1ND, United Kingdom | Rating: 4.9 (588 reviews) | Website: https://www.baroque-hn.com/",
+      "created_at": "2026-12-25 11:21:39"
+    },
+    {
+      "id": 6200,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Live True London Soho ✂ | Hair salon | Phone: +44 20 4531 4743 | Address: 173 Wardour St, London W1F 8WT, United Kingdom | Rating: 4.3 (1955 reviews) | Website: https://livetruelondon.com/hair-salons/soho-hair-salon/",
+      "created_at": "2026-12-25 11:21:20"
+    },
+    {
+      "id": 6199,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: FOUR London | Hairdresser | Phone: +44 20 7297 9600 | Address: 73 Duke St, London W1K 5NP, United Kingdom | Rating: 4.9 (713 reviews) | Website: http://www.fourlondon.com/",
+      "created_at": "2026-12-25 11:21:03"
+    },
+    {
+      "id": 6198,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped duplicate (already in SQLite): Shunji Hair & Makeup Covent Garden",
+      "created_at": "2026-12-25 11:20:59"
+    },
+    {
+      "id": 6197,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: NAYA Hair & Beauty ✂ | Hairdresser | Phone: +44 20 7376 3682 | Address: 260 Fulham Rd., London SW10 9EL, United Kingdom | Rating: 4.8 (461 reviews) | Website: https://www.nayahair.com/",
+      "created_at": "2026-12-25 11:20:59"
+    },
+    {
+      "id": 6196,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped duplicate (already in SQLite): Jubilee Hair Salon Covent Garden",
+      "created_at": "2026-12-25 11:20:49"
+    },
+    {
+      "id": 6195,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped duplicate (already in SQLite): Gielly Green",
+      "created_at": "2026-12-25 11:20:49"
+    },
+    {
+      "id": 6194,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped duplicate (already in SQLite): Beauty Club London",
+      "created_at": "2026-12-25 11:20:49"
+    },
+    {
+      "id": 6193,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Stylelounge Ltd | Hair salon | Phone: +44 20 8870 3820 | Address: 358 Old York Rd, London SW18 1SS, United Kingdom | Rating: 4.7 (298 reviews) | Website: https://styleloungestudio.com/",
+      "created_at": "2026-12-25 11:20:49"
+    },
+    {
+      "id": 6192,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped duplicate (already in SQLite): Hair Organics",
+      "created_at": "2026-12-25 11:20:43"
+    },
+    {
+      "id": 6191,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 77 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-25 11:20:43"
+    },
+    {
+      "id": 6190,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'Hair & Beauty Salons in London, UK' (target 24 new leads)",
+      "created_at": "2026-12-25 11:19:37"
+    },
+    {
+      "id": 6189,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #63: 'Hair & Beauty Salons' in 'London, UK' (Batch Goal: 9 leads).",
+      "created_at": "2026-12-25 11:19:37"
+    },
+    {
+      "id": 6188,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Lucie' at info@restaurantlucie.com",
+      "created_at": "2026-12-25 11:19:37"
+    },
+    {
+      "id": 6187,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@restaurantlucie.com",
+      "created_at": "2026-12-25 11:19:37"
+    },
+    {
+      "id": 6186,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'The Carbon Bar' at info@thecarbonbar.ca",
+      "created_at": "2026-12-25 11:19:36"
+    },
+    {
+      "id": 6185,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@thecarbonbar.ca",
+      "created_at": "2026-12-25 11:19:36"
+    },
+    {
+      "id": 6184,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Real Sports Bar & Grill' at info@realsports.ca",
+      "created_at": "2026-12-25 11:19:36"
+    },
+    {
+      "id": 6183,
+      "level": "SUCCESS",
+      "module": "EMAIL",
+      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@realsports.ca",
+      "created_at": "2026-12-25 11:19:36"
+    },
+    {
+      "id": 6182,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 7/60 emails sent.",
+      "created_at": "2026-12-25 11:19:23"
+    },
+    {
       "id": 6181,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -50449,674 +51812,16 @@
       "module": "AUDITOR",
       "message": "Auditing 'Perfect Dental Care' (http://www.perfectdentalny.com/) & capturing screenshots...",
       "created_at": "2026-12-25 00:05:17"
-    },
-    {
-      "id": 6175,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 8/9] Contacted 'Garden Dental Arts' via WhatsApp/Phone at (718) 230-3183",
-      "created_at": "2026-12-25 00:04:58"
-    },
-    {
-      "id": 6174,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (718) 230-3183 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-25 00:04:58"
-    },
-    {
-      "id": 6173,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Garden Dental Arts' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/garden-dental-arts-693.html",
-      "created_at": "2026-12-25 00:04:58"
-    },
-    {
-      "id": 6172,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Garden Dental Arts' -> Desktop: screenshots/lead_693_garden_dental_arts_desktop.png | Mobile: screenshots/lead_693_garden_dental_arts_mobile.png",
-      "created_at": "2026-12-25 00:04:56"
-    },
-    {
-      "id": 6171,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Garden Dental Arts' (https://www.gardendentalartsny.com/) & capturing screenshots...",
-      "created_at": "2026-12-25 00:04:48"
-    },
-    {
-      "id": 6170,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 7/9] Email dispatched directly to 'Village Dental NYC' at info@villagedentalnyc.com",
-      "created_at": "2026-12-25 00:04:24"
-    },
-    {
-      "id": 6169,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@villagedentalnyc.com",
-      "created_at": "2026-12-25 00:04:24"
-    },
-    {
-      "id": 6168,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Village Dental NYC' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/village-dental-nyc-692.html",
-      "created_at": "2026-12-25 00:04:22"
-    },
-    {
-      "id": 6167,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Village Dental NYC' -> Desktop: screenshots/lead_692_village_dental_nyc_desktop.png | Mobile: screenshots/lead_692_village_dental_nyc_mobile.png",
-      "created_at": "2026-12-25 00:04:14"
-    },
-    {
-      "id": 6166,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Village Dental NYC' (https://villagedentalnyc.com/) & capturing screenshots...",
-      "created_at": "2026-12-25 00:04:08"
-    },
-    {
-      "id": 6165,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 6/9] Email dispatched directly to 'Midtown Dental Group Fashion District' at fashiondistrict@midtowndentalgroup.com",
-      "created_at": "2026-12-25 00:03:43"
-    },
-    {
-      "id": 6164,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to fashiondistrict@midtowndentalgroup.com",
-      "created_at": "2026-12-25 00:03:43"
-    },
-    {
-      "id": 6163,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Midtown Dental Group Fashion District' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/midtown-dental-group-fashion-district-691.html",
-      "created_at": "2026-12-25 00:03:41"
-    },
-    {
-      "id": 6162,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Midtown Dental Group Fashion District' -> Desktop: screenshots/lead_691_midtown_dental_group_fashion_district_desktop.png | Mobile: screenshots/lead_691_midtown_dental_group_fashion_district_mobile.png",
-      "created_at": "2026-12-25 00:03:38"
-    },
-    {
-      "id": 6161,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Midtown Dental Group Fashion District' (http://www.midtowndentalgroup.com/) & capturing screenshots...",
-      "created_at": "2026-12-25 00:03:29"
-    },
-    {
-      "id": 6160,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 5/9] Email dispatched directly to 'City Dental Group NYC' at info@citydentalnyc.com",
-      "created_at": "2026-12-25 00:03:09"
-    },
-    {
-      "id": 6159,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@citydentalnyc.com",
-      "created_at": "2026-12-25 00:03:09"
-    },
-    {
-      "id": 6158,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'City Dental Group NYC' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/city-dental-group-nyc-690.html",
-      "created_at": "2026-12-25 00:03:08"
-    },
-    {
-      "id": 6157,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'City Dental Group NYC' -> Desktop: screenshots/lead_690_city_dental_group_nyc_desktop.png | Mobile: screenshots/lead_690_city_dental_group_nyc_mobile.png",
-      "created_at": "2026-12-25 00:02:59"
-    },
-    {
-      "id": 6156,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'City Dental Group NYC' (https://citydentalnyc.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp-listing) & capturing screenshots...",
-      "created_at": "2026-12-25 00:02:47"
-    },
-    {
-      "id": 6155,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 4/9] Email dispatched directly to 'Midtown Dental Care Associates' at smiles@midtowndentalcareassociates.com",
-      "created_at": "2026-12-25 00:02:23"
-    },
-    {
-      "id": 6154,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to smiles@midtowndentalcareassociates.com",
-      "created_at": "2026-12-25 00:02:23"
-    },
-    {
-      "id": 6153,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Midtown Dental Care Associates' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/midtown-dental-care-associates-689.html",
-      "created_at": "2026-12-25 00:02:22"
-    },
-    {
-      "id": 6152,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Midtown Dental Care Associates' -> Desktop: screenshots/lead_689_midtown_dental_care_associates_desktop.png | Mobile: screenshots/lead_689_midtown_dental_care_associates_mobile.png",
-      "created_at": "2026-12-25 00:02:18"
-    },
-    {
-      "id": 6151,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Midtown Dental Care Associates' (https://www.midtowndentalcareassociates.com/?utm_source=gmb&utm_medium=organic) & capturing screenshots...",
-      "created_at": "2026-12-25 00:02:12"
-    },
-    {
-      "id": 6150,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📱 [OUTREACH 3/9] Contacted 'Hudson Street Dental' via WhatsApp/Phone at (212) 359-0064",
-      "created_at": "2026-12-25 00:01:51"
-    },
-    {
-      "id": 6149,
-      "level": "INFO",
-      "module": "WHATSAPP",
-      "message": "[SIMULATED WA] Prepared WhatsApp message for (212) 359-0064 (Connect WhatsApp QR on Dashboard for live sending)",
-      "created_at": "2026-12-25 00:01:51"
-    },
-    {
-      "id": 6148,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Hudson Street Dental' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/hudson-street-dental-688.html",
-      "created_at": "2026-12-25 00:01:51"
-    },
-    {
-      "id": 6147,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Hudson Street Dental' -> Desktop: screenshots/lead_688_hudson_street_dental_desktop.png | Mobile: screenshots/lead_688_hudson_street_dental_mobile.png",
-      "created_at": "2026-12-25 00:01:48"
-    },
-    {
-      "id": 6146,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Hudson Street Dental' (https://www.mynyc-dentist.com/) & capturing screenshots...",
-      "created_at": "2026-12-25 00:01:40"
-    },
-    {
-      "id": 6145,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 2/9] Email dispatched directly to 'SoHo Dental Group NYC' at info@sohodentalgroup.com",
-      "created_at": "2026-12-25 00:01:18"
-    },
-    {
-      "id": 6144,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@sohodentalgroup.com",
-      "created_at": "2026-12-25 00:01:18"
-    },
-    {
-      "id": 6143,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'SoHo Dental Group NYC' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/soho-dental-group-nyc-687.html",
-      "created_at": "2026-12-25 00:01:16"
-    },
-    {
-      "id": 6142,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'SoHo Dental Group NYC' -> Desktop: screenshots/lead_687_soho_dental_group_nyc_desktop.png | Mobile: screenshots/lead_687_soho_dental_group_nyc_mobile.png",
-      "created_at": "2026-12-25 00:01:14"
-    },
-    {
-      "id": 6141,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'SoHo Dental Group NYC' (https://sohodentalgroup.com/?utm_campaign=gmb&utm_medium=organic&utm_source=gmb) & capturing screenshots...",
-      "created_at": "2026-12-25 00:01:08"
-    },
-    {
-      "id": 6140,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [OUTREACH 1/9] Email dispatched directly to 'Wall Street Dental Spa - Financial District' at info@wallstdentalspa.com",
-      "created_at": "2026-12-25 00:00:33"
-    },
-    {
-      "id": 6139,
-      "level": "INFO",
-      "module": "EMAIL",
-      "message": "[SAFE SIMULATED] info@wallstdentalspa.com (Bounce Guard: Demo/Unverified domain simulated to protect Gmail reputation)",
-      "created_at": "2026-12-25 00:00:33"
-    },
-    {
-      "id": 6138,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Wall Street Dental Spa - Financial District' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/wall-street-dental-spa-financial-district-686.html",
-      "created_at": "2026-12-25 00:00:33"
-    },
-    {
-      "id": 6137,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Wall Street Dental Spa - Financial District' -> Desktop: screenshots/lead_686_wall_street_dental_spa_financial_district_desktop.png | Mobile: screenshots/lead_686_wall_street_dental_spa_financial_district_mobile.png",
-      "created_at": "2026-12-25 00:00:29"
-    },
-    {
-      "id": 6136,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Wall Street Dental Spa - Financial District' (https://wallstdentalspanyc.com/) & capturing screenshots...",
-      "created_at": "2026-12-25 00:00:22"
-    },
-    {
-      "id": 6135,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'Dentists & Dental Clinics' in 'New York, NY, USA': Saved 9 new unique leads to database.",
-      "created_at": "2026-12-25 00:00:22"
-    },
-    {
-      "id": 6134,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Instagram Filter: Kept 9 leads with verified real @IG IDs (skipped 11 without IG).",
-      "created_at": "2026-12-25 00:00:22"
-    },
-    {
-      "id": 6133,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'CANAL DENTAL GROUP' — no real client Instagram ID found.",
-      "created_at": "2026-12-25 00:00:22"
-    },
-    {
-      "id": 6132,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Union Square Dental' — no real client Instagram ID found.",
-      "created_at": "2026-12-25 00:00:19"
-    },
-    {
-      "id": 6131,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Studio Smiles NYC' — no real client Instagram ID found.",
-      "created_at": "2026-12-25 00:00:05"
-    },
-    {
-      "id": 6130,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'NYC Dental Center' — no real client Instagram ID found.",
-      "created_at": "2026-12-25 00:00:03"
-    },
-    {
-      "id": 6129,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Sunny Dental Care' — no real client Instagram ID found.",
-      "created_at": "2026-12-24 23:59:59"
-    },
-    {
-      "id": 6128,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Smile Dental Studio' — no real client Instagram ID found.",
-      "created_at": "2026-12-24 23:59:58"
-    },
-    {
-      "id": 6127,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Tribeca Dental Care' — no real client Instagram ID found.",
-      "created_at": "2026-12-24 23:59:56"
-    },
-    {
-      "id": 6126,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Pearl Dental NYC' — no real client Instagram ID found.",
-      "created_at": "2026-12-24 23:59:55"
-    },
-    {
-      "id": 6125,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'New York Dental Office' — no real client Instagram ID found.",
-      "created_at": "2026-12-24 23:59:54"
-    },
-    {
-      "id": 6124,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Dr. Venkatesh Dental Care PC' — no real client Instagram ID found.",
-      "created_at": "2026-12-24 23:59:53"
-    },
-    {
-      "id": 6123,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "Skipped 'Prabha Krishnan, DDS, PC' — no real client Instagram ID found.",
-      "created_at": "2026-12-24 23:59:50"
-    },
-    {
-      "id": 6122,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 24 new real businesses.",
-      "created_at": "2026-12-24 23:59:43"
-    },
-    {
-      "id": 6121,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #24: Maiden Lane Dental | Dentist | Phone: (212) 509-4585 | Address: 80 Maiden Ln #702, New York, NY 10038 | Rating: 4.9 (570 reviews) | Website: https://maidenlanedental.com/",
-      "created_at": "2026-12-24 23:59:42"
-    },
-    {
-      "id": 6120,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped duplicate (already in SQLite): 172 NYC Dental",
-      "created_at": "2026-12-24 23:59:33"
-    },
-    {
-      "id": 6119,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #23: My NYC Dentist - 23rd Street Dental | Dentist | Phone: (212) 206-7215 | Address: 49 W 23rd St 12th Floor, New York, NY 10010 | Rating: 4.6 (185 reviews) | Website: https://www.mynyc-dentist.com/",
-      "created_at": "2026-12-24 23:59:33"
-    },
-    {
-      "id": 6118,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #22: Tribeca Dental Studio | Cosmetic dentist | Phone: (212) 561-5303 | Address: 54 Warren St, New York, NY 10007 | Rating: 4.7 (729 reviews) | Website: https://www.tribecadentalstudio.com/",
-      "created_at": "2026-12-24 23:59:27"
-    },
-    {
-      "id": 6117,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #21: NYC Dental of Upper East Side | Dentist | Phone: (212) 348-5492 | Address: 1317 3rd Ave 2nd Floor, New York, NY 10021 | Rating: 4.6 (338 reviews) | Website: https://nycdent.com/",
-      "created_at": "2026-12-24 23:59:20"
-    },
-    {
-      "id": 6116,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #20: Perfect Dental Care | Dental clinic | Phone: (212) 239-7027 | Address: 101 E 4th St, New York, NY 10003 | Rating: 4.4 (816 reviews) | Website: http://www.perfectdentalny.com/",
-      "created_at": "2026-12-24 23:59:05"
-    },
-    {
-      "id": 6115,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #19: Garden Dental Arts | Dentist | Phone: (718) 230-3183 | Address: 511 Clinton Ave, Brooklyn, NY 11238 | Rating: 4.8 (240 reviews) | Website: https://www.gardendentalartsny.com/",
-      "created_at": "2026-12-24 23:58:57"
-    },
-    {
-      "id": 6114,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #18: CANAL DENTAL GROUP | Dental clinic | Phone: (212) 966-3649 | Address: 196 Canal St floor 6, New York, NY 10013 | Rating: 5.0 (436 reviews) | Website: https://www.canaldentalgroup.com/",
-      "created_at": "2026-12-24 23:58:51"
-    },
-    {
-      "id": 6113,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #17: Union Square Dental | Dental clinic | Phone: (212) 675-7877 | Address: 29 W 19th St Apt 1, New York, NY 10011 | Rating: 4.0 (410 reviews) | Website: https://www.unionsquaredentalny.com/",
-      "created_at": "2026-12-24 23:58:37"
-    },
-    {
-      "id": 6112,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #16: Village Dental NYC | Dentist | Phone: (551) 203-9134 | Address: 77 E 12th St, New York, NY 10003 | Rating: 4.8 (480 reviews) | Website: https://villagedentalnyc.com/",
-      "created_at": "2026-12-24 23:58:18"
-    },
-    {
-      "id": 6111,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Studio Smiles NYC | Dentist | Phone: (646) 470-1376 | Address: 41 Park Ave #1C, New York, NY 10016 | Rating: 4.9 (634 reviews) | Website: http://www.studiosmilesnyc.com/",
-      "created_at": "2026-12-24 23:58:04"
-    },
-    {
-      "id": 6110,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped duplicate (already in SQLite): 209 NYC Dental",
-      "created_at": "2026-12-24 23:57:54"
-    },
-    {
-      "id": 6109,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Midtown Dental Group Fashion District | Dentist | Phone: (212) 730-4440 | Address: 241 W 37th St Ground Floor, New York, NY 10018 | Rating: 4.9 (775 reviews) | Website: http://www.midtowndentalgroup.com/",
-      "created_at": "2026-12-24 23:57:54"
-    },
-    {
-      "id": 6108,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped duplicate (already in SQLite): 212 Dental Care",
-      "created_at": "2026-12-24 23:57:43"
-    },
-    {
-      "id": 6107,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: City Dental Group NYC | Dentist | Phone: (212) 425-0505 | Address: 11 Broadway Lobby 4, New York, NY 10004 | Rating: 4.7 (325 reviews) | Website: https://citydentalnyc.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp-listing",
-      "created_at": "2026-12-24 23:57:43"
-    },
-    {
-      "id": 6106,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: NYC Dental Center | Dental clinic | Phone: (646) 861-3070 | Address: 216 E 39th St #1, New York, NY 10016 | Rating: 4.5 (274 reviews) | Website: https://weence.com/dentists/new-york-1/nyc-dental-center/",
-      "created_at": "2026-12-24 23:57:28"
-    },
-    {
-      "id": 6105,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Midtown Dental Care Associates | Dentist | Phone: (212) 685-4730 | Address: 12 E 41st St Ste 1100, New York, NY 10017 | Rating: 4.9 (581 reviews) | Website: https://www.midtowndentalcareassociates.com/?utm_source=gmb&utm_medium=organic",
-      "created_at": "2026-12-24 23:57:18"
-    },
-    {
-      "id": 6104,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Sunny Dental Care | Dentist | Phone: (646) 374-1238 | Address: 101 Lafayette St Fl 9, New York, NY 10013 | Rating: 4.9 (577 reviews) | Website: http://www.sunnydental.us/?utm_campaign=gmb&utm_medium=organic&utm_source=gmb",
-      "created_at": "2026-12-24 23:57:10"
-    },
-    {
-      "id": 6103,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Smile Dental Studio | Dental clinic | Phone: (646) 883-2086 | Address: 92 Chambers St, New York, NY 10007 | Rating: 4.9 (955 reviews) | Website: https://smiledentalstudio.nyc/",
-      "created_at": "2026-12-24 23:57:03"
-    },
-    {
-      "id": 6102,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Hudson Street Dental | Dentist | Phone: (212) 359-0064 | Address: 90 Vandam St, New York, NY 10013 | Rating: 4.9 (307 reviews) | Website: https://www.mynyc-dentist.com/",
-      "created_at": "2026-12-24 23:56:56"
-    },
-    {
-      "id": 6101,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: SoHo Dental Group NYC | Dentist | Phone: (212) 878-7646 | Address: 552 Broadway #505, New York, NY 10012 | Rating: 4.7 (558 reviews) | Website: https://sohodentalgroup.com/?utm_campaign=gmb&utm_medium=organic&utm_source=gmb",
-      "created_at": "2026-12-24 23:56:48"
-    },
-    {
-      "id": 6100,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Wall Street Dental Spa - Financial District | Cosmetic dentist | Phone: (646) 849-6916 | Address: 30 Wall St #720, New York, NY 10005 | Rating: 4.8 (1489 reviews) | Website: https://wallstdentalspanyc.com/",
-      "created_at": "2026-12-24 23:56:41"
-    },
-    {
-      "id": 6099,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Tribeca Dental Care | Dentist | Phone: (212) 431-4582 | Address: 402 Broadway, New York, NY 10013 | Rating: 4.8 (1174 reviews) | Website: https://tribecanydentistoffice.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
-      "created_at": "2026-12-24 23:56:32"
-    },
-    {
-      "id": 6098,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Pearl Dental NYC | Cosmetic dentist | Phone: (212) 344-9317 | Address: 233 Broadway Ste 1801, New York, NY 10279 | Rating: 4.9 (494 reviews) | Website: https://www.pearldentalnyc.com/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile&utm_content=profile_website",
-      "created_at": "2026-12-24 23:56:25"
-    },
-    {
-      "id": 6097,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped duplicate (already in SQLite): Sky Dental",
-      "created_at": "2026-12-24 23:56:19"
-    },
-    {
-      "id": 6096,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped duplicate (already in SQLite): Preferred Dental Care - Chelsea",
-      "created_at": "2026-12-24 23:56:19"
-    },
-    {
-      "id": 6095,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: New York Dental Office | Dentist | Phone: (212) 838-6226 | Address: 245 E 63rd St #110, New York, NY 10065 | Rating: 4.9 (482 reviews) | Website: https://www.newyorkdentaloffice.com/",
-      "created_at": "2026-12-24 23:56:19"
-    },
-    {
-      "id": 6094,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Dr. Venkatesh Dental Care PC | Dental implants periodontist | Phone: (516) 825-1261 | Address: 45 Rockaway Pkwy, Valley Stream, NY 11580 | Rating: 5.0 (91 reviews) | Website: https://nycdentalpro.com/",
-      "created_at": "2026-12-24 23:56:11"
-    },
-    {
-      "id": 6093,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Prabha Krishnan, DDS, PC | Periodontist | Phone: (718) 268-5777 | Address: 110-45 Queens Blvd Ste 108, Forest Hills, NY 11375 | Rating: 4.6 (118 reviews) | Website: http://www.yourgumspecialist.com/",
-      "created_at": "2026-12-24 23:56:03"
-    },
-    {
-      "id": 6092,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 77 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-24 23:55:50"
-    },
-    {
-      "id": 6091,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'Dentists & Dental Clinics in New York, NY, USA' (target 24 new leads)",
-      "created_at": "2026-12-24 23:54:34"
-    },
-    {
-      "id": 6090,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #62: 'Dentists & Dental Clinics' in 'New York, NY, USA' (Batch Goal: 9 leads).",
-      "created_at": "2026-12-24 23:54:34"
-    },
-    {
-      "id": 6089,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Alo' at info@alorestaurant.com",
-      "created_at": "2026-12-24 23:54:34"
-    },
-    {
-      "id": 6088,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@alorestaurant.com",
-      "created_at": "2026-12-24 23:54:34"
-    },
-    {
-      "id": 6087,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'KŌST' at info@kosttoronto.com",
-      "created_at": "2026-12-24 23:54:33"
-    },
-    {
-      "id": 6086,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@kosttoronto.com",
-      "created_at": "2026-12-24 23:54:33"
-    },
-    {
-      "id": 6085,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "📬 [FOLLOW-UP #2] Dispatched conversion sequence email to 'Byblos Downtown' at info@byblosdowntown.com",
-      "created_at": "2026-12-24 23:54:32"
-    },
-    {
-      "id": 6084,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "High-deliverability personal outreach email sent via Gmail SMTP to info@byblosdowntown.com",
-      "created_at": "2026-12-24 23:54:32"
-    },
-    {
-      "id": 6083,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started. Today's outreach progress: 38/60 emails sent.",
-      "created_at": "2026-12-24 23:54:12"
-    },
-    {
-      "id": 6082,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'Restaurants & Cafes' in 'Toronto, ON, Canada'. Dispatched 9 outreach messages. Daily emails: 35/60.",
-      "created_at": "2026-12-24 18:26:43"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 62,
-    "current_city": "New York, NY, USA",
-    "current_category": "Dentists & Dental Clinics",
-    "total_cycles_completed": 62,
-    "last_run_at": "2026-12-25 00:05:42",
+    "rotation_index": 63,
+    "current_city": "London, UK",
+    "current_category": "Hair & Beauty Salons",
+    "total_cycles_completed": 63,
+    "last_run_at": "2026-12-25 11:30:16",
     "is_enabled": 1,
     "daily_quota_target": 60
   }
