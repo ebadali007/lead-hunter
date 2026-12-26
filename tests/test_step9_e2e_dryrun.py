@@ -21,6 +21,10 @@ def isolated_env(tmp_path, monkeypatch):
     for mod in (ai_engine_mod, autopilot_mod, email_worker_mod, orchestrator_mod, auditor_mod, main_mod):
         monkeypatch.setattr(mod, "db", mgr, raising=False)
     monkeypatch.setattr(settings, "DRY_RUN", True)
+    monkeypatch.setattr(settings, "GEMINI_API_KEY", "")
+    monkeypatch.setattr(settings, "GROQ_API_KEY", "")
+    monkeypatch.setattr(settings, "SMTP_PASSWORD", "")
+    monkeypatch.setattr(settings, "SMTP_ACCOUNTS_JSON", "")
     monkeypatch.setattr(settings, "DAILY_EMAIL_LIMIT", 25)
     monkeypatch.setattr(settings, "LEAD_SCORE_THRESHOLD", 40)
     monkeypatch.setattr(settings, "GMAIL_ADDRESS", "outreach@customstudio.eu")
@@ -143,7 +147,7 @@ def test_e2e_dryrun_cycle_with_fake_city_sends_nothing(isolated_env, monkeypatch
     monkeypatch.setattr(
         ai_engine_mod.ai_engine,
         "review_email_grammar",
-        AsyncMock(side_effect=lambda lang, subj, body, **kw: {"subject": subj, "body": body}),
+        AsyncMock(side_effect=lambda email_body, **kw: email_body),
     )
 
     with (

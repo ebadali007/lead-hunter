@@ -2,15 +2,17 @@ name: 24/7 Autonomous Lead Hunter & Outreach
 
 on:
   schedule:
-    # Runs 5 times every day (04:00, 08:00, 12:00, 16:00, 20:00 UTC)
-    # 5 runs x 12 leads = 60 high-ticket cold outreach emails per day
-    - cron: '0 4,8,12,16,20 * * *'
+    # Mon-Fri aligned with European local send windows (09:30-12:00 & 14:00-16:30 across CET/CEST & UK/IE/PT)
+    - cron: '40 8 * * 1-5'
+    - cron: '35 9 * * 1-5'
+    - cron: '40 13 * * 1-5'
+    - cron: '10 14 * * 1-5'
   workflow_dispatch:
     inputs:
       batch_size:
         description: 'Number of businesses to hunt and pitch in this run'
         required: false
-        default: '12'
+        default: '5'
 
 permissions:
   contents: write
@@ -54,14 +56,19 @@ jobs:
           MY_PERSONAL_EMAIL: ${{ secrets.MY_PERSONAL_EMAIL }}
           AGENCY_OWNER_WHATSAPP: ${{ secrets.AGENCY_OWNER_WHATSAPP }}
           GH_REPO_TOKEN: ${{ secrets.GH_REPO_TOKEN }}
-          DAILY_EMAIL_LIMIT: "60"
+          DAILY_EMAIL_LIMIT: "25"
+          HARD_MAX_EMAIL_LIMIT: "40"
           AUTOPILOT_ENABLED: "true"
+          DRY_RUN: ${{ vars.DRY_RUN || 'true' }}
           SEND_LEAD_REPORTS_TO_OWNER: "false"
-          MIN_OUTREACH_DELAY_SECONDS: "30"
-          MAX_OUTREACH_DELAY_SECONDS: "75"
+          MIN_OUTREACH_DELAY_SECONDS: "180"
+          MAX_OUTREACH_DELAY_SECONDS: "540"
+          TARGET_COUNTRIES: "FR,ES,PT,PL,CZ,IT,BE,IE,UK"
+          EXCLUDED_EMAIL_COUNTRIES: "DE,AT,NL"
+          LEAD_SCORE_THRESHOLD: "40"
           HEADLESS_SCRAPER: "true"
         run: |
-          BATCH=${{ github.event.inputs.batch_size || 12 }}
+          BATCH=${{ github.event.inputs.batch_size || 5 }}
           python run_autopilot.py --cloud --batch $BATCH
 
       - name: Export GitHub Pages Live Viewer Data

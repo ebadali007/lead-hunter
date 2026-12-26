@@ -20,6 +20,10 @@ def test_db(tmp_path, monkeypatch):
     monkeypatch.setattr(settings, "DRY_RUN", True)
     monkeypatch.setattr(settings, "append_self_learning_insight", lambda _s: None)
     monkeypatch.setattr(settings, "GMAIL_ADDRESS", "zai@customstudio.eu")
+    monkeypatch.setattr(settings, "SMTP_USER", "zai@customstudio.eu")
+    monkeypatch.setattr(settings, "SENDER_EMAIL", "zai@customstudio.eu")
+    monkeypatch.setattr(settings, "SMTP_PASSWORD", "")
+    monkeypatch.setattr(settings, "SMTP_ACCOUNTS_JSON", "")
     monkeypatch.setattr(settings, "SENDER_NAME", "Zai Ebad")
     monkeypatch.setattr(settings, "AGENCY_NAME", "Zai Digital")
     email_worker_mod.email_worker.imap_auth_failed = False

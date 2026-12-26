@@ -39,10 +39,15 @@ async def lifespan(app: FastAPI):
     db.log_activity(
         "INFO",
         "SYSTEM",
-        f"Lead Hunter AI Automation System started on http://localhost:{settings.PORT}",
+        f"Lead Hunter AI Automation System started on http://localhost:{settings.PORT} (DRY_RUN={settings.DRY_RUN})",
     )
     await orchestrator.start_background_daemon()
-    yield
+    if settings.AUTOPILOT_ENABLED:
+        await autopilot.start_background_daemon(interval_minutes=90)
+    try:
+        yield
+    finally:
+        await autopilot.stop_background_daemon()
 
 
 app = FastAPI(

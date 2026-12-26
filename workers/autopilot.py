@@ -340,13 +340,10 @@ class AutoPilotEngine:
 
             # Safe Anti-Spam Jitter between live outreach sends (3-9 minutes configured)
             if idx < len(inserted_lead_ids) - 1 and dispatched_count > 0 and not settings.DRY_RUN:
-                if is_cloud:
-                    delay = random.randint(15, 35)
-                else:
-                    delay = random.randint(
-                        settings.MIN_OUTREACH_DELAY_SECONDS,
-                        settings.MAX_OUTREACH_DELAY_SECONDS,
-                    )
+                delay = random.randint(
+                    settings.MIN_OUTREACH_DELAY_SECONDS,
+                    settings.MAX_OUTREACH_DELAY_SECONDS,
+                )
                 await asyncio.sleep(delay)
 
         # 7. Final poll for any replies that arrived during outreach
@@ -378,18 +375,48 @@ class AutoPilotEngine:
             "daily_quota": daily_limit,
         }
 
-    async def run_daemon(self, interval_minutes: int = 120):
-        """Continuous background daemon loop for 24/7 autonomous hunting."""
+    async def start_background_daemon(self, interval_minutes: int = 90):
+        """Start background 24/7 AutoPilot task inside FastAPI lifespan if not already running."""
+        if getattr(self, "_daemon_task", None) and not self._daemon_task.done():
+            return
+        self._daemon_task = asyncio.create_task(
+            self.run_daemon(interval_minutes=interval_minutes, startup_delay_seconds=20)
+        )
+
+    async def stop_background_daemon(self):
+        self.is_running = False
+        task = getattr(self, "_daemon_task", None)
+        if task and not task.done():
+            task.cancel()
+
+    async def run_daemon(self, interval_minutes: int = 90, startup_delay_seconds: int = 0):
+        """Continuous background daemon loop for 24/7 autonomous hunting & follow-ups."""
         self.is_running = True
         db.log_activity("SUCCESS", "AUTOPILOT", f"24/7 AutoPilot Daemon started (Interval: {interval_minutes}m).")
+        if startup_delay_seconds > 0:
+            try:
+                await asyncio.sleep(startup_delay_seconds)
+            except asyncio.CancelledError:
+                self.is_running = False
+                return
         while self.is_running:
             try:
-                await self.run_cycle(batch_limit=12, is_cloud=False)
+                ap_state = db.get_autopilot_state()
+                if ap_state.get("is_enabled", 1):
+                    await self.run_cycle(batch_limit=6, is_cloud=False)
+                else:
+                    db.log_activity("INFO", "AUTOPILOT", "AutoPilot cycle skipped (paused in dashboard).")
+            except asyncio.CancelledError:
+                self.is_running = False
+                break
             except Exception as e:
                 db.log_activity("WARN", "AUTOPILOT", f"AutoPilot cycle warning: {e}")
 
-            # Sleep until next scheduled interval
-            await asyncio.sleep(interval_minutes * 60)
+            try:
+                await asyncio.sleep(max(60, interval_minutes * 60))
+            except asyncio.CancelledError:
+                self.is_running = False
+                break
 
 
 autopilot = AutoPilotEngine()
