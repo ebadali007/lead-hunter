@@ -1,0 +1,49 @@
+language_name: Spanish
+subject_initial: "web para {business}"
+subject_followup_1: "re: web para {business}"
+subject_followup_2: "re: web para {business}"
+observations:
+  no_website: "Actualmente no aparece ningún sitio web en su ficha de Google Maps en {city}."
+  social_only: "Su ficha de Google Maps en {city} enlaza solo a una red social o plataforma externa en lugar de una web propia."
+  http_only: "Su sitio web ({domain}) carga en HTTP sin certificado SSL y muestra el aviso «No es seguro» en Chrome."
+  unreachable: "Su sitio web ({domain}) no respondió al comprobarlo técnicamente."
+  missing_viewport: "Su sitio web ({domain}) no incluye etiqueta viewport móvil, por lo que no se adapta bien en teléfonos."
+  slow_load: "Su sitio web ({domain}) tardó {load_sec} segundos en responder durante la comprobación."
+initial_body: |
+  Hola equipo de {business},
+
+  Soy {sender_name}, desarrollador web en {agency_name}.
+
+  Vi su negocio en Google Maps en {city} ({rating} estrellas con {reviews} reseñas). {observation}
+
+  Creo páginas sencillas y rápidas para negocios locales para que los clientes vean servicios, horarios y contacto al instante.
+
+  ¿Le gustaría que le enviara un boceto de una página para {business}, sin compromiso?
+
+  Un saludo,
+  {sender_name}
+  {agency_name}
+followup_1_body: |
+  Hola equipo de {business},
+
+  Solo un breve seguimiento a mi mensaje anterior. Quienes buscan en Google Maps suelen comparar varios negocios antes de llamar, y una web clara ayuda a convertir esas visitas en llamadas directas.
+
+  ¿Le parece bien si le preparo un ejemplo de una página para {business}?
+
+  Un saludo,
+  {sender_name}
+  {agency_name}
+followup_2_body: |
+  Hola equipo de {business},
+
+  Entiendo que ahora mismo no sea prioridad mejorar su web, así que no volveré a escribirles. Les deseo mucho éxito esta semana.
+
+  {sender_name}
+whatsapp_opener: |
+  Hola equipo de {business}, soy {sender_name}. Vi su ficha en Google Maps en {city}. {observation} ¿Quiere que le muestre un boceto de una página para {business}?
+call_opener: |
+  Hola, soy {sender_name}. Vi {business} en Google Maps en {city} y noté que {observation_lower} ¿Podría hablar 30 segundos con el responsable?
+compliance_footer: |
+  --
+  {sender_name} | {agency_name} — Dirección pública obtenida de su ficha de Google Maps o sitio web.
+  Si no desea recibir más mensajes, responda STOP y no volveré a contactarle.

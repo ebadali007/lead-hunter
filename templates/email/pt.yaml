@@ -1,0 +1,49 @@
+language_name: Portuguese
+subject_initial: "site para {business}"
+subject_followup_1: "re: site para {business}"
+subject_followup_2: "re: site para {business}"
+observations:
+  no_website: "Atualmente não existe nenhum website associado à sua ficha no Google Maps em {city}."
+  social_only: "A sua ficha no Google Maps em {city} aponta apenas para uma rede social ou página de reservas em vez de um site próprio."
+  http_only: "O seu site ({domain}) ainda utiliza HTTP sem SSL e mostra o aviso 'Não seguro' no Chrome."
+  unreachable: "O seu site ({domain}) não respondeu durante a nossa verificação técnica."
+  missing_viewport: "O seu site ({domain}) não tem a etiqueta viewport para telemóvel, dificultando a leitura no smartphone."
+  slow_load: "O seu site ({domain}) demorou {load_sec} segundos a responder durante o teste."
+initial_body: |
+  Olá equipa da {business},
+
+  Sou {sender_name}, programador web na {agency_name}.
+
+  Vi o vosso perfil no Google Maps em {city} ({rating} estrelas em {reviews} avaliações). {observation}
+
+  Desenvolvo sites simples e rápidos para negócios locais apresentarem serviços, horários e contacto direto com clareza.
+
+  Gostaria que preparasse um modelo de uma página para a {business}, sem qualquer compromisso?
+
+  Com os melhores cumprimentos,
+  {sender_name}
+  {agency_name}
+followup_1_body: |
+  Olá equipa da {business},
+
+  Apenas um breve seguimento à minha mensagem anterior. Quem pesquisa no Google Maps costuma comparar dois ou três negócios antes de ligar, e uma página simples ajuda a transformar essas visitas em contactos.
+
+  Posso preparar um exemplo de uma página para a {business}?
+
+  Com os melhores cumprimentos,
+  {sender_name}
+  {agency_name}
+followup_2_body: |
+  Olá equipa da {business},
+
+  Caso atualizar a presença online não seja prioridade agora, não volto a incomodar. Desejo-vos uma excelente semana.
+
+  {sender_name}
+whatsapp_opener: |
+  Olá equipa da {business}, sou {sender_name}. Vi a vossa ficha no Google Maps em {city}. {observation} Gostaria de ver um modelo simples de uma página para a {business}?
+call_opener: |
+  Olá, sou {sender_name}. Vi a {business} no Google Maps em {city} e reparei que {observation_lower} O responsável está disponível 30 segundos?
+compliance_footer: |
+  --
+  {sender_name} | {agency_name} — Contacto público obtido através do Google Maps ou website da empresa.
+  Se não quiser receber mais mensagens, responda STOP e não voltarei a contactar.

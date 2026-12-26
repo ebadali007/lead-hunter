@@ -1,0 +1,49 @@
+language_name: Dutch
+subject_initial: "website voor {business}"
+subject_followup_1: "re: website voor {business}"
+subject_followup_2: "re: website voor {business}"
+observations:
+  no_website: "Er staat momenteel geen eigen website gekoppeld aan uw Google Maps-profiel in {city}."
+  social_only: "Uw Google Maps-profiel in {city} verwijst alleen naar een socialmedia- of boekingspagina in plaats van een eigen website."
+  http_only: "Uw website ({domain}) laadt nog via HTTP zonder SSL en toont 'Niet veilig' in Chrome."
+  unreachable: "Uw website ({domain}) reageerde niet tijdens onze technische controle."
+  missing_viewport: "Uw website ({domain}) mist een mobiele viewport-tag, waardoor pagina's op de telefoon niet goed schalen."
+  slow_load: "Uw website ({domain}) had {load_sec} seconden nodig om te reageren tijdens onze meting."
+initial_body: |
+  Beste team van {business},
+
+  Ik ben {sender_name}, webontwikkelaar bij {agency_name}.
+
+  Ik zag {business} op Google Maps in {city} ({rating} sterren uit {reviews} reviews). {observation}
+
+  Ik bouw snelle, overzichtelijke websites voor lokale bedrijven zodat klanten direct diensten, openingstijden en contactgegevens vinden.
+
+  Zou u vrijblijvend een eenvoudig voorbeeld van één pagina voor {business} willen bekijken?
+
+  Met vriendelijke groet,
+  {sender_name}
+  {agency_name}
+followup_1_body: |
+  Beste team van {business},
+
+  Een korte opvolging op mijn eerdere bericht. Klanten op Google Maps vergelijken vaak twee of drie bedrijven voordat ze bellen, en een duidelijke pagina helpt om bezoekers direct te laten bellen.
+
+  Zal ik een kort ontwerp van één pagina voor {business} toesturen?
+
+  Met vriendelijke groet,
+  {sender_name}
+  {agency_name}
+followup_2_body: |
+  Beste team van {business},
+
+  Als een nieuwe website nu geen prioriteit heeft, zal ik u niet verder mailen. Veel succes deze week gewenst.
+
+  {sender_name}
+whatsapp_opener: |
+  Hallo team van {business}, ik ben {sender_name}. Ik zag jullie profiel op Google Maps in {city}. {observation} Zal ik een eenvoudig ontwerp van één pagina voor {business} toesturen?
+call_opener: |
+  Hallo, met {sender_name}. Ik zag {business} op Google Maps in {city} en merkte op dat {observation_lower} Is de eigenaar 30 seconden beschikbaar?
+compliance_footer: |
+  --
+  {sender_name} | {agency_name} — Openbaar e-mailadres gevonden via uw Google Maps-profiel of website.
+  Wilt u geen berichten meer ontvangen? Antwoord STOP en ik neem geen contact meer op.

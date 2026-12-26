@@ -1,0 +1,49 @@
+language_name: French
+subject_initial: "site web pour {business}"
+subject_followup_1: "re: site web pour {business}"
+subject_followup_2: "re: site web pour {business}"
+observations:
+  no_website: "Aucun site internet n'est actuellement indiqué sur votre fiche Google Maps à {city}."
+  social_only: "Votre fiche Google Maps à {city} renvoie uniquement vers une page sociale ou de réservation plutôt que vers votre propre site."
+  http_only: "Votre site ({domain}) s'ouvre encore en HTTP non sécurisé et affiche « Non sécurisé » dans Chrome."
+  unreachable: "Votre site ({domain}) n'était pas accessible lors de notre vérification technique."
+  missing_viewport: "Votre site ({domain}) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone."
+  slow_load: "Votre site ({domain}) a mis {load_sec} secondes à répondre lors de notre test."
+initial_body: |
+  Bonjour l'équipe de {business},
+
+  Je suis {sender_name}, développeur web chez {agency_name}.
+
+  J'ai vu votre fiche Google Maps à {city} ({rating} étoiles sur {reviews} avis). {observation}
+
+  Je réalise des sites simples et rapides pour des entreprises locales afin de présenter clairement vos horaires, services et coordonnées.
+
+  Souhaitez-vous que je vous envoie une maquette d'une page pour {business}, sans aucun engagement ?
+
+  Cordialement,
+  {sender_name}
+  {agency_name}
+followup_1_body: |
+  Bonjour l'équipe de {business},
+
+  Je me permets une brève relance suite à mon message précédent. Beaucoup de clients locaux comparent deux ou trois établissements sur Google Maps avant d'appeler, et une page claire facilite cette prise de contact.
+
+  Puis-je vous préparer un aperçu sur une page pour {business} ?
+
+  Cordialement,
+  {sender_name}
+  {agency_name}
+followup_2_body: |
+  Bonjour l'équipe de {business},
+
+  Si la création ou la refonte de votre site n'est pas d'actualité, je ne vous importunerai plus. Bonne continuation à toute l'équipe.
+
+  {sender_name}
+whatsapp_opener: |
+  Bonjour {business}, je suis {sender_name}. J'ai vu votre fiche Google Maps à {city}. {observation} Souhaitez-vous recevoir une maquette simple pour {business} ?
+call_opener: |
+  Bonjour, je suis {sender_name}. J'ai vu {business} sur Google Maps à {city} et remarqué que : {observation_lower} Le gérant est-il disponible 30 secondes ?
+compliance_footer: |
+  --
+  {sender_name} | {agency_name} — Coordonnées trouvées publiquement sur votre fiche Google Maps ou site web.
+  Pour ne plus recevoir mes messages, répondez STOP et je ne vous écrirai plus.

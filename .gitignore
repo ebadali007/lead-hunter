@@ -25,3 +25,7 @@ desktop.ini
 *.log
 tmp/
 .temp/
+*.bak_*
+*.db-shm
+*.db-wal
+.pytest_cache/

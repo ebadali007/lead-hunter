@@ -61,6 +61,11 @@
             <span id="sidebar-hot-badge" class="hidden text-[10px] px-1.5 py-0.5 rounded-full bg-rose-500 text-white font-bold">0</span>
           </button>
 
+          <button onclick="switchWorkspace('channels')" id="nav-channels"
+            class="w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-[#9b51e0] transition block">
+            📞 Queue, Calls & Metrics
+          </button>
+
           <button onclick="switchWorkspace('eod')" id="nav-eod"
             class="w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-[#9b51e0] transition block">
             📊 EOD Reports
@@ -163,6 +168,20 @@
           </div>
         </div>
       </header>
+
+      <!-- IMAP AUTHENTICATION FAILURE RED WARNING BANNER -->
+      <div id="imap-error-banner" class="hidden rounded-2xl bg-rose-600 text-white p-4 shadow-lg border border-rose-400 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <span class="text-xl">🚨</span>
+          <div>
+            <div class="font-extrabold text-xs uppercase tracking-wider">Sending Paused — IMAP Auth Error</div>
+            <p id="imap-error-text" class="text-xs text-rose-50 font-semibold mt-0.5">Replies are NOT being read: regenerate the Gmail App Password</p>
+          </div>
+        </div>
+        <button onclick="switchWorkspace('settings')" class="px-3.5 py-1.5 rounded-xl bg-white text-rose-700 font-extrabold text-xs">
+          Fix Credentials →
+        </button>
+      </div>
 
       <!-- HOT LEAD ALERT BANNER (DYNAMIC) -->
       <div id="hot-lead-alert-container" class="hidden">
@@ -368,12 +387,19 @@
                 <span id="badge-total-leads-table" class="px-2 py-0.5 rounded-full bg-purple-100 text-purple-700 text-xs font-bold">0</span>
               </div>
 
-              <!-- Live Dynamic Search Box -->
-              <div class="relative w-full sm:w-72">
-                <input id="lead-search-input" type="text" oninput="handleLeadSearch(this.value)"
-                  placeholder="🔍 Live search leads by name, city, phone..."
-                  class="w-full pl-3 pr-8 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs font-semibold text-slate-800 focus:bg-white focus:border-purple-500 focus:ring-1 focus:ring-purple-500 outline-none transition" />
-                <button onclick="clearLeadSearch()" class="absolute right-2.5 top-2 text-slate-400 hover:text-slate-600 text-xs font-bold">✕</button>
+              <!-- Live Dynamic Search Box & Score Sort -->
+              <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+                <div class="relative w-full sm:w-64">
+                  <input id="lead-search-input" type="text" oninput="handleLeadSearch(this.value)"
+                    placeholder="🔍 Live search leads by name, city, phone..."
+                    class="w-full pl-3 pr-8 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs font-semibold text-slate-800 focus:bg-white focus:border-purple-500 focus:ring-1 focus:ring-purple-500 outline-none transition" />
+                  <button onclick="clearLeadSearch()" class="absolute right-2.5 top-2 text-slate-400 hover:text-slate-600 text-xs font-bold">✕</button>
+                </div>
+                <select id="lead-sort-select" onchange="handleLeadSortChange(this.value)"
+                  class="px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs font-bold text-slate-700">
+                  <option value="recent">Sort: Recent</option>
+                  <option value="lead_score">Sort: Lead Score ↓</option>
+                </select>
               </div>
 
               <!-- Action Icons (Add Lead, Follow-up, Export CSV) -->
@@ -986,6 +1012,65 @@
       </section>
 
       <!-- ==================================================================
+           VIEW 3.5: 📞 MANUAL QUEUE, CALL LIST & /metrics FUNNEL CARD
+           ================================================================== -->
+      <section id="view-channels" class="hidden space-y-6">
+        <!-- Funnel Metrics Card (/metrics) -->
+        <div class="geex-card p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-100">
+            <div>
+              <h2 class="text-base font-extrabold text-slate-800">📈 Conversion Funnel Metrics (<code class="text-purple-600">/metrics</code>)</h2>
+              <p class="text-xs text-slate-400">Sent, delivered, bounced, auto-replies, real human replies, interested, meetings &amp; clients per country and category</p>
+            </div>
+            <button onclick="loadChannelsAndMetrics()" class="px-3.5 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-700">
+              🔄 Refresh Metrics &amp; Lists
+            </button>
+          </div>
+          <div id="metrics-totals-row" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2.5 text-center"></div>
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs">
+            <div class="bg-[#f8f7fc] rounded-2xl p-3 overflow-x-auto">
+              <div class="font-extrabold text-slate-700 mb-2">By Country</div>
+              <table class="w-full text-left">
+                <thead><tr class="text-[11px] text-slate-400 border-b border-slate-200">
+                  <th class="py-1">Country</th><th>Sent</th><th>Deliv</th><th>Bnc</th><th>Auto</th><th>Human</th><th>Int</th><th>Mtg</th><th>Won</th>
+                </tr></thead>
+                <tbody id="metrics-country-tbody"></tbody>
+              </table>
+            </div>
+            <div class="bg-[#f8f7fc] rounded-2xl p-3 overflow-x-auto">
+              <div class="font-extrabold text-slate-700 mb-2">By Category</div>
+              <table class="w-full text-left">
+                <thead><tr class="text-[11px] text-slate-400 border-b border-slate-200">
+                  <th class="py-1">Category</th><th>Sent</th><th>Deliv</th><th>Bnc</th><th>Auto</th><th>Human</th><th>Int</th><th>Mtg</th><th>Won</th>
+                </tr></thead>
+                <tbody id="metrics-category-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+          <!-- Semi-Manual WhatsApp / Phone Outreach Queue -->
+          <div class="xl:col-span-6 geex-card p-6 space-y-4">
+            <div>
+              <h2 class="text-base font-extrabold text-slate-800">💬 Manual Outreach Queue (Semi-Manual Only)</h2>
+              <p class="text-xs text-slate-400">No-email &amp; MANUAL_ONLY leads (DE/AT/NL). Never auto-sent — copy script or open wa.me manually.</p>
+            </div>
+            <div id="manual-queue-container" class="space-y-3 max-h-[560px] overflow-y-auto pr-1 text-xs"></div>
+          </div>
+
+          <!-- Daily Top-20 High-Score Call List -->
+          <div class="xl:col-span-6 geex-card p-6 space-y-4">
+            <div>
+              <h2 class="text-base font-extrabold text-slate-800">📞 Daily Call List (Top 20 High-Score Leads)</h2>
+              <p class="text-xs text-slate-400">Highest-score leads with 3-line local-language opener and outcome tracking.</p>
+            </div>
+            <div id="call-list-container" class="space-y-3 max-h-[560px] overflow-y-auto pr-1 text-xs"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
            VIEW 4: 📊 END-OF-DAY (EOD) SUMMARY REPORTS (GEEX STYLE)
            ================================================================== -->
       <section id="view-eod" class="hidden">
@@ -1041,12 +1126,36 @@
               </div>
               <div class="grid grid-cols-2 gap-3">
                 <div>
-                  <label class="font-bold text-slate-600">Gmail Address</label>
+                  <label class="font-bold text-slate-600">Gmail / Primary Email</label>
                   <input id="env-GMAIL_ADDRESS" type="email" class="mt-1 w-full px-3 py-2 rounded-xl bg-[#f5f4fa] border border-slate-200" />
                 </div>
                 <div>
-                  <label class="font-bold text-slate-600">16-Digit App Password</label>
+                  <label class="font-bold text-slate-600">App / SMTP Password</label>
                   <input id="env-GMAIL_APP_PASSWORD" type="password" class="mt-1 w-full px-3 py-2 rounded-xl bg-[#f5f4fa] border border-slate-200" />
+                </div>
+              </div>
+              <div class="grid grid-cols-4 gap-2">
+                <div class="col-span-2">
+                  <label class="font-bold text-slate-600">SMTP Host</label>
+                  <input id="env-SMTP_HOST" type="text" placeholder="smtp.gmail.com" class="mt-1 w-full px-3 py-2 rounded-xl bg-[#f5f4fa] border border-slate-200" />
+                </div>
+                <div>
+                  <label class="font-bold text-slate-600">SMTP Port</label>
+                  <input id="env-SMTP_PORT" type="number" placeholder="587" class="mt-1 w-full px-3 py-2 rounded-xl bg-[#f5f4fa] border border-slate-200" />
+                </div>
+                <div>
+                  <label class="font-bold text-slate-600">DKIM Selector</label>
+                  <input id="env-DKIM_SELECTOR" type="text" placeholder="google" class="mt-1 w-full px-3 py-2 rounded-xl bg-[#f5f4fa] border border-slate-200" />
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="font-bold text-slate-600">Custom Sender Email (optional)</label>
+                  <input id="env-SENDER_EMAIL" type="email" placeholder="outreach@yourdomain.eu" class="mt-1 w-full px-3 py-2 rounded-xl bg-[#f5f4fa] border border-slate-200" />
+                </div>
+                <div>
+                  <label class="font-bold text-slate-600">SMTP User (if different)</label>
+                  <input id="env-SMTP_USER" type="text" class="mt-1 w-full px-3 py-2 rounded-xl bg-[#f5f4fa] border border-slate-200" />
                 </div>
               </div>
               <div class="grid grid-cols-2 gap-3">
@@ -1104,22 +1213,39 @@
                 <button onclick="saveEnvSettings()" class="flex-1 py-2.5 rounded-xl bg-[#9b51e0] text-white font-bold">
                   💾 Save .env Configuration
                 </button>
+                <button onclick="runPreflightChecks()" class="px-4 py-2.5 rounded-xl bg-indigo-600 text-white font-bold">
+                  🛫 Run Preflight
+                </button>
                 <button onclick="runLiveDiagnostics()" class="px-4 py-2.5 rounded-xl bg-emerald-500 text-white font-bold">
                   🧪 Test Live AI & Gmail
                 </button>
               </div>
+              <div id="preflight-result-box" class="hidden mt-3 p-3.5 rounded-xl bg-[#f8f7fc] border border-slate-200 text-xs space-y-1 font-mono text-slate-700"></div>
             </div>
           </div>
 
-          <div class="lg:col-span-6 geex-card p-6 flex flex-col justify-between">
+          <div class="lg:col-span-6 geex-card p-6 flex flex-col justify-between space-y-4">
             <div>
               <h2 class="text-base font-extrabold text-slate-800">🧠 Agency Knowledge Base (<code class="text-purple-600">agency_knowledge.txt</code>)</h2>
-              <textarea id="knowledge-textarea" rows="15"
+              <textarea id="knowledge-textarea" rows="12"
                 class="mt-3 w-full p-4 rounded-2xl bg-[#f8f7fc] border border-slate-200 text-xs font-mono text-slate-700"></textarea>
+              <button onclick="saveKnowledgeBase()" class="mt-3 w-full py-2.5 rounded-xl bg-emerald-500 text-white font-bold text-xs">
+                💾 Save agency_knowledge.txt
+              </button>
             </div>
-            <button onclick="saveKnowledgeBase()" class="mt-4 w-full py-2.5 rounded-xl bg-emerald-500 text-white font-bold text-xs">
-              💾 Save agency_knowledge.txt
-            </button>
+            <div class="pt-4 border-t border-slate-100 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <h3 class="text-sm font-extrabold text-slate-800">🛑 Suppression List (Opt-Outs & Bounces)</h3>
+                <a href="/api/suppression/export" class="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">
+                  📥 Export CSV
+                </a>
+              </div>
+              <textarea id="suppression-import-text" rows="3" placeholder="Paste opt-out emails or domains (one per line or comma-separated)..."
+                class="w-full p-3 rounded-xl bg-[#f8f7fc] border border-slate-200 text-xs font-mono text-slate-700"></textarea>
+              <button onclick="importSuppressionList()" class="w-full py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs">
+                ➕ Import to Suppression List
+              </button>
+            </div>
           </div>
         </div>
       </section>

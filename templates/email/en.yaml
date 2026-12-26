@@ -1,0 +1,49 @@
+language_name: English
+subject_initial: "website for {business}"
+subject_followup_1: "re: website for {business}"
+subject_followup_2: "re: website for {business}"
+observations:
+  no_website: "There is currently no website linked on your Google Maps listing in {city}."
+  social_only: "Your Google Maps listing in {city} links only to a social/booking page rather than your own website."
+  http_only: "Your website ({domain}) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome."
+  unreachable: "Your website ({domain}) did not respond when checked during our technical scan."
+  missing_viewport: "Your website ({domain}) is missing a mobile viewport configuration tag, so pages do not scale properly on phones."
+  slow_load: "Your website ({domain}) took {load_sec} seconds to respond during our scan."
+initial_body: |
+  Hi {business} team,
+
+  I am {sender_name}, a web developer at {agency_name}.
+
+  I noticed {business} on Google Maps in {city} ({rating} stars across {reviews} reviews). {observation}
+
+  I put together clean, fast-loading websites for local businesses so customers can see services, hours, and contact details without friction.
+
+  Would you like me to put together a simple 1-page mockup for {business} so you can see how it looks? No obligation.
+
+  Best,
+  {sender_name}
+  {agency_name}
+followup_1_body: |
+  Hi {business} team,
+
+  Quick follow-up on my note earlier this week. Local customers searching on Google Maps often compare two or three businesses before calling, and a clear single-page site helps turn those map views into direct calls.
+
+  Should I send over a 1-page concept for {business}?
+
+  Best,
+  {sender_name}
+  {agency_name}
+followup_2_body: |
+  Hi {business} team,
+
+  I will not trouble you further if updating your web presence is not on your radar right now. Wishing you a great rest of the week.
+
+  {sender_name}
+whatsapp_opener: |
+  Hi {business} team, I am {sender_name}. I saw your Google Maps listing in {city}. {observation} Would you like to see a quick 1-page mockup for {business}?
+call_opener: |
+  Hi, my name is {sender_name}. I saw {business} on Google Maps in {city} and noticed {observation_lower} Is the owner available for 30 seconds to ask if they'd like a 1-page website mockup?
+compliance_footer: |
+  --
+  {sender_name} | {agency_name} — Public address found via your Google Maps listing/website.
+  If you do not want to hear from me, reply STOP and I will not contact you again.

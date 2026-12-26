@@ -18,6 +18,7 @@ from config import settings
 from database import db
 from workers.ai_engine import ai_engine
 from workers.demo_generator import demo_generator
+from workers.lead_scoring import compute_lead_score, extract_domain
 from workers.maps_scraper import (
     DESKTOP_USER_AGENT,
     MOBILE_USER_AGENT,
@@ -100,7 +101,7 @@ class WebsiteAuditor:
         except Exception:
             pass
 
-        return clean_emails(emails)
+        return clean_emails(emails, business_domain=extract_domain(base_url), check_mx=True)
 
     async def capture_website_screenshots(
         self, lead: Dict[str, Any], tech_scan: Dict[str, Any]
@@ -485,10 +486,13 @@ class WebsiteAuditor:
         facebook_url = channels.get("facebook_url") or lead.get("facebook_url") or ""
         contact_form_url = channels.get("contact_form_url") or lead.get("contact_form_url") or ""
 
-        # Compute Buying Signal & Score
+        # Compute Buying Signal & Lead Quality Score
         buying_signal, buying_signal_score = compute_buying_signal(lead, tech_scan)
         lead["buying_signal"] = buying_signal
         lead["buying_signal_score"] = buying_signal_score
+        lead_score, lead_score_reasons = compute_lead_score(lead, tech_scan=tech_scan, check_mx=True)
+        lead["lead_score"] = lead_score
+        db.update_lead_score(lead_id, lead_score)
 
         # Generate Agency-Grade Niche Live Demo Website (docs/demos/<slug>.html -> 0 LLM cost!)
         demo_url, _demo_path = demo_generator.generate_demo_for_lead(lead)
@@ -503,6 +507,10 @@ class WebsiteAuditor:
             "technical_scan": tech_scan,
             "buying_signal": buying_signal,
             "buying_signal_score": buying_signal_score,
+            "lead_score": lead_score,
+            "lead_score_reasons": lead_score_reasons,
+            "verified_facts": ai_result.get("verified_facts", []),
+            "skip_outreach": bool(ai_result.get("skip_outreach", False)),
             "demo_url": demo_url,
             "instagram_url": instagram_url,
             "facebook_url": facebook_url,

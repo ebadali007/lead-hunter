@@ -6,78 +6,19 @@ from typing import Any, Dict, List, Optional
 from config import settings
 from database import db
 from workers.ai_engine import ai_engine
+from workers.compliance import can_cold_email
+from workers.deliverability import HARD_MAX_EMAILS_PER_MAILBOX, get_warmup_daily_cap
 from workers.email_worker import email_worker
 from workers.github_publisher import github_publisher
+from workers.global_presets import build_europe_rotation_targets
 from workers.maps_scraper import maps_scraper
 from workers.orchestrator import orchestrator
 from workers.website_auditor import website_auditor
 from workers.whatsapp_worker import whatsapp_worker
 
-# -----------------------------------------------------------------------------
-# 60+ CURATED HIGH-TICKET ROTATING WORLDWIDE TARGETS
-# The AutoPilot continuously cycles through these cities and commercial niches!
-# -----------------------------------------------------------------------------
+# Dynamically built European rotation targets (cities of ~100k-1M pop + local search terms)
 AUTOPILOT_ROTATING_TARGETS = [
-    ("Toronto, ON, Canada", "Restaurants & Cafes"),
-    ("New York, NY, USA", "Dentists & Dental Clinics"),
-    ("London, UK", "Hair & Beauty Salons"),
-    ("Dubai, UAE", "Real Estate Agencies"),
-    ("Miami, FL, USA", "Medical Spas & Aesthetic Clinics"),
-    ("Vancouver, BC, Canada", "HVAC & Plumbing Contractors"),
-    ("Sydney, NSW, Australia", "Law Firms & Attorneys"),
-    ("Chicago, IL, USA", "Bakeries & Cafes"),
-    ("Manchester, UK", "Restaurants & Bistros"),
-    ("Los Angeles, CA, USA", "Gyms & Fitness Centers"),
-    ("Melbourne, VIC, Australia", "Cosmetic Clinics & Dentists"),
-    ("Dallas, TX, USA", "Roofing & Construction Contractors"),
-    ("Montreal, QC, Canada", "Boutique Hotels & Restaurants"),
-    ("Birmingham, UK", "Auto Repair & Dealerships"),
-    ("Houston, TX, USA", "Accounting & Financial Services"),
-    ("Dubai, UAE", "Luxury Restaurants & Lounges"),
-    ("Seattle, WA, USA", "Coffee Shops & Roasters"),
-    ("Brisbane, QLD, Australia", "Veterinary Clinics"),
-    ("Edinburgh, Scotland, UK", "Pubs & Restaurants"),
-    ("Calgary, AB, Canada", "Landscaping & Tree Services"),
-    ("Austin, TX, USA", "Tech Startups & Software"),
-    ("San Francisco, CA, USA", "High-End Cafes & Bakeries"),
-    ("London, UK", "Private Medical Practices & Clinics"),
-    ("Boston, MA, USA", "Dental Specialists & Orthodontists"),
-    ("Toronto, ON, Canada", "Physiotherapy & Chiropractic Clinics"),
-    ("Phoenix, AZ, USA", "Solar & Electrical Contractors"),
-    ("Perth, WA, Australia", "Mining & Engineering Consultancies"),
-    ("Ottawa, ON, Canada", "Fine Dining & Restaurants"),
-    ("Atlanta, GA, USA", "Logistics & Freight Services"),
-    ("Las Vegas, NV, USA", "Event Planners & Venues"),
-    ("Liverpool, UK", "Fitness Studios & Personal Trainers"),
-    ("Denver, CO, USA", "Veterinary Hospitals"),
-    ("Abu Dhabi, UAE", "Interior Design & Architecture"),
-    ("San Diego, CA, USA", "Yacht & Boat Services"),
-    ("Leeds, UK", "Digital Agencies & Media Studios"),
-    ("Tampa, FL, USA", "Home Remodeling & Contractors"),
-    ("Glasgow, Scotland, UK", "Boutique Hotels & Inns"),
-    ("Nashville, TN, USA", "Music & Entertainment Venues"),
-    ("Edmonton, AB, Canada", "Auto Body & Collision Shops"),
-    ("Portland, OR, USA", "Artisan Bakeries & Roasters"),
-    ("Charlotte, NC, USA", "Commercial Cleaning & Janitorial"),
-    ("Adelaide, SA, Australia", "Wineries & Fine Dining"),
-    ("Bristol, UK", "Bicycle & Outdoor Sports Shops"),
-    ("Orlando, FL, USA", "Vacation Rental Property Managers"),
-    ("Philadelphia, PA, USA", "Italian Restaurants & Pizzerias"),
-    ("Mississauga, ON, Canada", "Dentists & Family Clinics"),
-    ("San Antonio, TX, USA", "Mexican Restaurants & Grills"),
-    ("Washington, DC, USA", "Lobbying & Consulting Firms"),
-    ("Salt Lake City, UT, USA", "Ski & Outdoor Gear Stores"),
-    ("Belfast, Northern Ireland, UK", "Seafood & Grill Restaurants"),
-    ("Gold Coast, QLD, Australia", "Surf & Beachwear Boutiques"),
-    ("Quebec City, QC, Canada", "French Bistros & Bakeries"),
-    ("Raleigh, NC, USA", "Dental Implants & Oral Surgery"),
-    ("Cardiff, Wales, UK", "Traditional Pubs & Inns"),
-    ("Victoria, BC, Canada", "Tea Rooms & Garden Cafes"),
-    ("Miami, FL, USA", "Nightclubs & Cocktail Lounges"),
-    ("London, UK", "Art Galleries & Custom Framing"),
-    ("Toronto, ON, Canada", "Halal Fine Dining & Steakhouses"),
-    ("Dubai, UAE", "Luxury Car Rental Agencies"),
-    ("Sydney, NSW, Australia", "Dental Care & Cosmetic Dentists"),
+    (t["location"], t["category"]) for t in build_europe_rotation_targets()
 ]
 
 
@@ -96,18 +37,28 @@ class AutoPilotEngine:
         self.is_running = False
 
     def get_next_target(self) -> Dict[str, Any]:
-        """Fetch the next target location and category from the rotation sequence."""
+        """Fetch the next target city & local-language category strictly from TARGET_COUNTRIES."""
+        targets = build_europe_rotation_targets()
+        if not targets:
+            targets = [{"location": "Lyon, France", "category": "dentiste", "country": "FR", "language": "fr"}]
         state = db.get_autopilot_state()
         rotation_idx = state.get("rotation_index", 0)
-        target = AUTOPILOT_ROTATING_TARGETS[rotation_idx % len(AUTOPILOT_ROTATING_TARGETS)]
+        target = targets[rotation_idx % len(targets)]
         return {
             "index": rotation_idx,
-            "location": target[0],
-            "category": target[1],
-            "total_available": len(AUTOPILOT_ROTATING_TARGETS),
+            "location": target["location"],
+            "category": target["category"],
+            "country": target["country"],
+            "language": target["language"],
+            "total_available": len(targets),
         }
 
-    async def run_cycle(self, batch_limit: int = 10, is_cloud: bool = False) -> Dict[str, Any]:
+    async def run_cycle(
+        self,
+        batch_limit: int = 10,
+        is_cloud: bool = False,
+        now_dt: Optional[datetime] = None,
+    ) -> Dict[str, Any]:
         """
         Execute one full autonomous cycle:
         1. Check daily email quota (target: 50-60/day).
@@ -119,14 +70,22 @@ class AutoPilotEngine:
         7. If deal won, alert owner immediately.
         """
         stats = db.get_dashboard_stats()
-        today = stats["date"]
-        emails_today = stats.get("emails_today", 0)
-        daily_limit = settings.DAILY_EMAIL_LIMIT  # 60
+        today = (now_dt or datetime.now()).strftime("%Y-%m-%d")
+        emails_today = db.get_today_outreach_counts(now_dt=now_dt).get("emails_today", 0)
+        warmup_start = db.get_warmup_start_date(now_dt=now_dt)
+        acct_count = max(1, len(settings.get_smtp_accounts()))
+        per_box_cap, warmup_day = get_warmup_daily_cap(
+            warmup_start,
+            configured_limit=min(settings.DAILY_EMAIL_LIMIT, HARD_MAX_EMAILS_PER_MAILBOX),
+            now_dt=now_dt,
+            hard_max=HARD_MAX_EMAILS_PER_MAILBOX,
+        )
+        daily_limit = per_box_cap * acct_count
 
         db.log_activity(
             "INFO",
             "AUTOPILOT",
-            f"⚡ AutoPilot Cycle started. Today's outreach progress: {emails_today}/{daily_limit} emails sent.",
+            f"⚡ AutoPilot Cycle started (Warm-up Day {warmup_day}). Today's outreach: {emails_today}/{daily_limit} emails.",
         )
 
         # 1. First, always poll for incoming client replies and handle objections
@@ -138,12 +97,35 @@ class AutoPilotEngine:
                 f"💬 AutoPilot handled {replies_handled} client reply(ies) autonomously with AI Sales Agent.",
             )
 
-        # 1.5. Autonomous Multi-Touch Follow-Up Engine (Day 3 & Day 6 Sequences)
+        # 1.2. Pause all automatic sending while IMAP is failing (prevent sending blind)
+        imap_state = db.get_imap_status()
+        if email_worker.imap_auth_failed or imap_state.get("imap_auth_failed"):
+            warn_msg = imap_state.get("imap_error_message") or "Replies are NOT being read: regenerate the Gmail App Password"
+            db.log_activity("ERROR", "AUTOPILOT", f"PAUSED: {warn_msg}")
+            return {
+                "ok": False,
+                "status": "PAUSED_IMAP_FAILURE",
+                "replies_handled": replies_handled,
+                "message": warn_msg,
+            }
+
+        # 1.3. Check 48h Deliverability Auto-Pause (consecutive SMTP failures / 550-554 block / >3% bounce)
+        pause_state = db.evaluate_outreach_health_and_maybe_pause(now_dt=now_dt)
+        if pause_state.get("paused"):
+            warn_msg = pause_state.get("reason") or "Outreach auto-paused for 48h deliverability protection"
+            return {
+                "ok": False,
+                "status": "PAUSED_DELIVERABILITY",
+                "replies_handled": replies_handled,
+                "message": warn_msg,
+            }
+
+        # 1.5. Autonomous Multi-Touch Follow-Up Engine (Day 4 & Day 10 Sequences, max 2 follow-ups)
         followup_sent = 0
         if emails_today < daily_limit:
-            due_followups = db.get_leads_needing_followup(min_hours=48, max_followups=2, limit=3)
+            due_followups = db.get_leads_needing_followup(max_followups=2, limit=3, now_dt=now_dt)
             for f_lead in due_followups:
-                step = int(f_lead.get("email_sent", 1))
+                step = int(f_lead.get("followup_count") or 0) + 1
                 f_pitch = await ai_engine.generate_followup_pitch(f_lead, step=step)
                 f_email = (f_lead.get("email") or "").strip()
                 if f_email:
@@ -153,21 +135,15 @@ class AutoPilotEngine:
                         subject=f_pitch["subject"],
                         body=f_pitch["body"],
                         is_reply=False,
+                        is_followup=True,
+                        now_dt=now_dt,
                     )
                     if res.get("ok"):
                         followup_sent += 1
-                        db.record_followup(
-                            lead_id=f_lead["id"],
-                            channel="EMAIL",
-                            recipient=f_email,
-                            subject=f_pitch["subject"],
-                            message_body=f_pitch["body"],
-                            delivery_status="SENT",
-                        )
                         db.log_activity(
                             "SUCCESS",
                             "AUTOPILOT",
-                            f"📬 [FOLLOW-UP #{step}] Dispatched conversion sequence email to '{f_lead.get('business_name')}' at {f_email}",
+                            f"📬 [FOLLOW-UP #{step}] Dispatched sequence email ({res.get('status')}) to '{f_lead.get('business_name')}' at {f_email}",
                         )
 
         # 2. Check if daily quota already achieved
@@ -214,9 +190,8 @@ class AutoPilotEngine:
             max_leads=needed_in_batch * 2 + 6,
         )
 
-        # Deduplicate & REQUIRE a verified REAL client Instagram ID for every hunted lead!
+        # Deduplicate & enrich social/contact channels (Instagram is optional enrichment, never required for EU B2B)
         new_leads_to_insert = []
-        skipped_no_ig = 0
         for item in scraped_raw:
             if len(new_leads_to_insert) >= needed_in_batch:
                 break
@@ -225,31 +200,30 @@ class AutoPilotEngine:
             web = (item.get("website") or "").strip()
             if not bname or bname.lower() in ("search", "google", "maps"):
                 continue
-            if db.is_duplicate_lead(bname, phone, web):
+            if db.is_duplicate_lead(bname, phone, web, email=item.get("email", "")):
                 continue
+
+            if target_info.get("country"):
+                item.setdefault("country", target_info["country"])
+            if target_info.get("language"):
+                item.setdefault("language", target_info["language"])
 
             ig_url = (item.get("instagram_url") or "").strip()
-            if not ig_url:
-                ch = await maps_scraper.find_real_instagram_id(bname, web, location)
-                ig_url = ch.get("instagram_url") or ""
-                if ig_url:
-                    item["instagram_url"] = ig_url
-                if ch.get("email") and not item.get("email"):
-                    item["email"] = ch["email"]
-                if ch.get("facebook_url") and not item.get("facebook_url"):
-                    item["facebook_url"] = ch["facebook_url"]
-                if ch.get("contact_form_url") and not item.get("contact_form_url"):
-                    item["contact_form_url"] = ch["contact_form_url"]
-
-            if not ig_url:
-                skipped_no_ig += 1
-                db.log_activity("INFO", "AUTOPILOT", f"Skipped '{bname}' — no real client Instagram ID found.")
-                continue
+            if not ig_url and web:
+                try:
+                    ch = await maps_scraper.extract_contact_channels(web)
+                    if ch.get("email") and not item.get("email"):
+                        item["email"] = ch["email"]
+                    if ch.get("instagram_url"):
+                        item["instagram_url"] = ch["instagram_url"]
+                    if ch.get("facebook_url") and not item.get("facebook_url"):
+                        item["facebook_url"] = ch["facebook_url"]
+                    if ch.get("contact_form_url") and not item.get("contact_form_url"):
+                        item["contact_form_url"] = ch["contact_form_url"]
+                except Exception:
+                    pass
 
             new_leads_to_insert.append(item)
-
-        if skipped_no_ig:
-            db.log_activity("INFO", "AUTOPILOT", f"Instagram Filter: Kept {len(new_leads_to_insert)} leads with verified real @IG IDs (skipped {skipped_no_ig} without IG).")
 
         inserted_lead_ids = []
         for lead_data in new_leads_to_insert[:needed_in_batch]:
@@ -276,7 +250,8 @@ class AutoPilotEngine:
 
             # Publish up to 2 High-Priority (No Website) leads per cycle as standalone PUBLIC GitHub repos (rate-limit safe)
             if (
-                repos_published_this_cycle < 2
+                not settings.DRY_RUN
+                and repos_published_this_cycle < 2
                 and not (audited_lead.get("website") or "").strip()
                 and int(audited_lead.get("buying_signal_score") or 0) >= 88
             ):
@@ -297,39 +272,74 @@ class AutoPilotEngine:
             lead_email = (audited_lead.get("email") or "").strip()
             lead_phone = (audited_lead.get("phone") or "").strip()
 
-            # Outreach Priority: Email 1st Choice, WhatsApp Fallback
-            if lead_email:
-                res = await email_worker.send_email(
-                    lead_id=lead_id,
-                    to_email=lead_email,
-                    subject=audited_lead.get("draft_email_subject", f"Quick idea for {lead['business_name']}"),
-                    body=audited_lead.get("draft_email_body", ""),
-                    is_reply=False,
+            # Skip lead if audit found ZERO verified facts (never fabricate claims)
+            rep_obj = audited_lead.get("audit_report") or {}
+            if rep_obj.get("skip_outreach") or not (audited_lead.get("draft_email_body") or "").strip():
+                db.log_activity(
+                    "INFO",
+                    "AUDITOR",
+                    f"Skipped '{lead['business_name']}': no verified audit facts found",
                 )
-                if res.get("ok"):
-                    dispatched_count += 1
-                    db.log_activity(
-                        "SUCCESS",
-                        "AUTOPILOT",
-                        f"✉️ [OUTREACH {dispatched_count}/{len(inserted_lead_ids)}] Email dispatched directly to '{lead['business_name']}' at {lead_email}",
-                    )
-            elif lead_phone:
-                res = await whatsapp_worker.send_whatsapp_message(
-                    lead_id=lead_id,
-                    phone=lead_phone,
-                    message=audited_lead.get("draft_whatsapp_msg", ""),
-                    is_reply=False,
-                )
-                if res.get("ok"):
-                    dispatched_count += 1
-                    db.log_activity(
-                        "INFO",
-                        "AUTOPILOT",
-                        f"📱 [OUTREACH {dispatched_count}/{len(inserted_lead_ids)}] Contacted '{lead['business_name']}' via WhatsApp/Phone at {lead_phone}",
-                    )
+                continue
 
-            # Safe Anti-Spam Jitter between outreach sends
-            if idx < len(inserted_lead_ids) - 1:
+            # Lead Quality Threshold Gate
+            lead_score = int(audited_lead.get("lead_score") or 0)
+            if lead_score < settings.LEAD_SCORE_THRESHOLD:
+                db.log_activity(
+                    "INFO",
+                    "SCORING",
+                    f"Skipped '{lead['business_name']}': lead_score ({lead_score}) < threshold ({settings.LEAD_SCORE_THRESHOLD})",
+                )
+                continue
+
+            # Outreach Priority: Compliance-gated Email 1st Choice; otherwise semi-manual queue (no WhatsApp auto-send)
+            if lead_email:
+                comp_ok, comp_reason = can_cold_email(audited_lead)
+                if not comp_ok:
+                    is_manual = comp_reason.startswith("MANUAL_ONLY")
+                    db.update_lead_compliance(
+                        lead_id=lead_id,
+                        compliance_status="MANUAL_ONLY" if is_manual else "BLOCKED",
+                        compliance_reason=comp_reason,
+                        set_manual_only=is_manual,
+                    )
+                    db.log_activity(
+                        "WARN",
+                        "COMPLIANCE",
+                        f"Skipped email for '{lead['business_name']}': {comp_reason}",
+                    )
+                else:
+                    res = await email_worker.send_email(
+                        lead_id=lead_id,
+                        to_email=lead_email,
+                        subject=audited_lead.get("draft_email_subject", f"Quick idea for {lead['business_name']}"),
+                        body=audited_lead.get("draft_email_body", ""),
+                        is_reply=False,
+                        is_followup=False,
+                        now_dt=now_dt,
+                    )
+                    if res.get("ok"):
+                        dispatched_count += 1
+                        db.log_activity(
+                            "SUCCESS",
+                            "AUTOPILOT",
+                            f"✉️ [OUTREACH {dispatched_count}/{len(inserted_lead_ids)}] Email dispatched ({res.get('status')}) to '{lead['business_name']}' at {lead_email}",
+                        )
+            elif lead_phone:
+                db.update_lead_compliance(
+                    lead_id=lead_id,
+                    compliance_status="MANUAL_ONLY",
+                    compliance_reason="MANUAL_ONLY: No email found; ready in semi-manual WhatsApp/call queue",
+                    set_manual_only=True,
+                )
+                db.log_activity(
+                    "INFO",
+                    "AUTOPILOT",
+                    f"📋 '{lead['business_name']}' queued for semi-manual phone/WhatsApp outreach ({lead_phone}).",
+                )
+
+            # Safe Anti-Spam Jitter between live outreach sends (3-9 minutes configured)
+            if idx < len(inserted_lead_ids) - 1 and dispatched_count > 0 and not settings.DRY_RUN:
                 if is_cloud:
                     delay = random.randint(15, 35)
                 else:

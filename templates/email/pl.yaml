@@ -1,0 +1,49 @@
+language_name: Polish
+subject_initial: "strona dla {business}"
+subject_followup_1: "re: strona dla {business}"
+subject_followup_2: "re: strona dla {business}"
+observations:
+  no_website: "Na Państwa wizytówce Google Maps w {city} nie ma obecnie podanego adresu strony internetowej."
+  social_only: "Wizytówka Google Maps w {city} kieruje wyłącznie do profilu społecznościowego zamiast własnej strony firmowej."
+  http_only: "Państwa strona ({domain}) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'."
+  unreachable: "Państwa strona ({domain}) nie odpowiadała podczas naszego sprawdzenia technicznego."
+  missing_viewport: "Na stronie ({domain}) brakuje znacznika viewport dla urządzeń mobilnych, przez co układ nie dopasowuje się do telefonu."
+  slow_load: "Państwa strona ({domain}) ładowała się {load_sec} s podczas sprawdzenia."
+initial_body: |
+  Dzień dobry zespole {business},
+
+  Nazywam się {sender_name}, jestem programistą webowym w {agency_name}.
+
+  Zauważyłem Państwa wizytówkę w Google Maps w {city} ({rating} gwiazdek przy {reviews} opiniach). {observation}
+
+  Tworzę proste i szybkie strony dla lokalnych firm, aby klienci mogli łatwo sprawdzić ofertę, godziny otwarcia i numer telefonu.
+
+  Czy mogę przygotować niezobowiązujący projekt jednej strony dla {business}?
+
+  Pozdrawiam,
+  {sender_name}
+  {agency_name}
+followup_1_body: |
+  Dzień dobry zespole {business},
+
+  Krótko wracam do mojej wcześniejszej wiadomości. Klienci w Google Maps często porównują kilka miejsc przed telefonem, a przejrzysta strona ułatwia szybki kontakt z Państwa firmą.
+
+  Czy przesłać prosty podgląd jednej strony dla {business}?
+
+  Pozdrawiam,
+  {sender_name}
+  {agency_name}
+followup_2_body: |
+  Dzień dobry zespole {business},
+
+  Jeśli temat strony nie jest teraz priorytetem, nie będę więcej przeszkadzać. Życzę spokojnego tygodnia i wielu klientów.
+
+  {sender_name}
+whatsapp_opener: |
+  Dzień dobry {business}, tu {sender_name}. Widziałem Państwa profil w Google Maps w {city}. {observation} Czy mogę pokazać prosty projekt strony dla {business}?
+call_opener: |
+  Dzień dobry, nazywam się {sender_name}. Widziałem {business} w Google Maps w {city} i zauważyłem, że {observation_lower} Czy mogę porozmawiać 30 sekund z właścicielem?
+compliance_footer: |
+  --
+  {sender_name} | {agency_name} — Publiczny adres z Państwa wizytówki Google Maps lub strony www.
+  Aby nie otrzymywać kolejnych wiadomości, proszę odpisać STOP.

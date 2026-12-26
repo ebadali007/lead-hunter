@@ -33,6 +33,15 @@ except ImportError:
 
 from config import settings
 from database import db
+from workers.lead_scoring import (
+    DISPOSABLE_EMAIL_DOMAINS,
+    REJECTED_EMAIL_DOMAINS,
+    REJECTED_EMAIL_PREFIXES,
+    extract_domain,
+    is_chain_hospital_gov_brand,
+    score_email_candidate,
+    validate_recipient_email,
+)
 
 
 DESKTOP_USER_AGENT = (
@@ -77,9 +86,8 @@ CORPORATE_CHAIN_BLOCKLIST = (
 CAPTCHA_MARKERS = ("unusual traffic", "/sorry/", "recaptcha", "not a robot")
 
 
-def is_corporate_chain(business_name: str) -> bool:
-    low = (business_name or "").strip().lower()
-    return any(chain in low for chain in CORPORATE_CHAIN_BLOCKLIST)
+def is_corporate_chain(business_name: str, website: str = "") -> bool:
+    return is_chain_hospital_gov_brand(business_name, website)
 
 
 INSTAGRAM_HANDLE_REGEX = re.compile(
@@ -198,28 +206,25 @@ def _email_quality_score(email_address: str) -> int:
     return 15
 
 
-def clean_emails(raw_emails: Set[str]) -> List[str]:
-    """Validate, de-duplicate & sort emails prioritizing decision-makers over gatekeepers."""
+def clean_emails(raw_emails: Set[str], business_domain: str = "", check_mx: bool = False) -> List[str]:
+    """Validate syntax, reject placeholder/disposable emails, optionally check MX, and rank owner/info first."""
     valid: List[str] = []
     for em in raw_emails:
         e = unquote_plus(em or "").strip().lower().strip(".,;:()<>[]\"'")
         if e.startswith("mailto:"):
             e = e[7:]
         e = e.split("?")[0]
-        if len(e) < 6 or len(e) > 80 or e.count("@") != 1:
+        if len(e) < 6 or len(e) > 100 or e.count("@") != 1:
             continue
-        if e.endswith(IGNORED_EMAIL_EXTENSIONS) or e.startswith(IGNORED_EMAIL_PREFIXES):
+        if re.search(r"\d{3,}x\d{3,}", e):
             continue
-        domain = e.split("@")[1]
-        if "." not in domain or any(bad == domain or domain.endswith("." + bad) for bad in IGNORED_EMAIL_DOMAINS):
-            continue
-        if re.search(r"\d{3,}x\d{3,}", e):  # image size patterns like logo@2x / 300x200
+        ok, _ = validate_recipient_email(e, check_mx=check_mx)
+        if not ok:
             continue
         if e not in valid:
             valid.append(e)
 
-    # Sort candidates by quality score descending (direct owners first)
-    valid.sort(key=_email_quality_score, reverse=True)
+    valid.sort(key=lambda addr: score_email_candidate(addr, business_domain=business_domain), reverse=True)
     return valid
 
 
@@ -357,14 +362,14 @@ class GoogleMapsScraper:
                     for tag in soup.select("[data-cfemail]"):
                         found.add(decode_cloudflare_email(tag.get("data-cfemail", "")))
 
-                    cleaned = clean_emails(found)
-                    if cleaned and _email_quality_score(cleaned[0]) >= 25 and result["instagram_url"]:
+                    cleaned = clean_emails(found, business_domain=extract_domain(url), check_mx=True)
+                    if cleaned and score_email_candidate(cleaned[0], business_domain=extract_domain(url)) >= 25 and result["instagram_url"]:
                         result["email"] = cleaned[0]
                         return result
                 except Exception:
                     continue
 
-        cleaned = clean_emails(found)
+        cleaned = clean_emails(found, business_domain=extract_domain(url), check_mx=True)
         result["email"] = cleaned[0] if cleaned else ""
         return result
 
@@ -797,6 +802,7 @@ class GoogleMapsScraper:
                     if db.is_duplicate_lead(
                         business_name=lead["business_name"], phone=lead["phone"],
                         website=lead["website"], place_url=lead["place_url"],
+                        email=lead.get("email", ""),
                     ):
                         db.log_activity("INFO", "SCRAPER", f"Skipped duplicate (already in SQLite): {lead['business_name']}")
                         continue

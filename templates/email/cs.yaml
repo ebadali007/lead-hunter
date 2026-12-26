@@ -1,0 +1,49 @@
+language_name: Czech
+subject_initial: "web pro {business}"
+subject_followup_1: "re: web pro {business}"
+subject_followup_2: "re: web pro {business}"
+observations:
+  no_website: "U vašeho profilu na Google Maps v {city} momentálně není uveden žádný web."
+  social_only: "Váš profil na Google Maps v {city} odkazuje pouze na sociální síť nebo rezervační portál místo vlastního webu."
+  http_only: "Váš web ({domain}) běží pouze na HTTP bez SSL a Chrome zobrazuje upozornění 'Nezabezpečeno'."
+  unreachable: "Váš web ({domain}) během technické kontroly neodpovídal."
+  missing_viewport: "Na webu ({domain}) chybí mobilní meta značka viewport, takže se stránka hůře čte na telefonu."
+  slow_load: "Váš web ({domain}) se během měření načítal {load_sec} sekundy."
+initial_body: |
+  Dobrý den týme {business},
+
+  jmenuji se {sender_name}, jsem webový vývojář ze studia {agency_name}.
+
+  Našel jsem váš profil na Google Maps v {city} ({rating} hvězdiček ze {reviews} recenzí). {observation}
+
+  Tvořím přehledné a rychlé weby pro místní firmy, aby zákazníci ihned viděli služby, otevírací dobu i přímý kontakt.
+
+  Měl byste zájem o nezávazný návrh jedné stránky pro {business}?
+
+  S pozdravem,
+  {sender_name}
+  {agency_name}
+followup_1_body: |
+  Dobrý den týme {business},
+
+  krátce navazuji na svůj předchozí e-mail. Lidé na Google Maps často porovnávají dvě až tři firmy před zavoláním a přehledný web pomáhá získat přímý kontakt.
+
+  Mohu vám nezávazně poslat jednostránkový náhled pro {business}?
+
+  S pozdravem,
+  {sender_name}
+  {agency_name}
+followup_2_body: |
+  Dobrý den týme {business},
+
+  pokud úprava webu není teď na pořadu dne, už vám nebudu psát. Přeji úspěšný týden celému týmu.
+
+  {sender_name}
+whatsapp_opener: |
+  Dobrý den {business}, tady {sender_name}. Viděl jsem váš profil na Google Maps v {city}. {observation} Mohu vám ukázat krátký návrh webu pro {business}?
+call_opener: |
+  Dobrý den, tady {sender_name}. Našel jsem {business} na Google Maps v {city} a všiml si, že {observation_lower} Měl by majitel 30 sekund?
+compliance_footer: |
+  --
+  {sender_name} | {agency_name} — Veřejný kontakt z vašeho profilu Google Maps nebo webu.
+  Pokud si nepřejete další zprávy, odpovězte STOP a již vás nebudu kontaktovat.
