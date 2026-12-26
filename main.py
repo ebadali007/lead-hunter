@@ -20,6 +20,7 @@ from pydantic import BaseModel
 from config import settings
 from database import db
 from workers.ai_engine import ai_engine
+from workers.email_templates import build_manual_scripts
 from workers.email_worker import email_worker
 from workers.global_presets import GLOBAL_CATEGORIES, GLOBAL_LOCATIONS, HOT_GLOBAL_PRESETS
 from workers.orchestrator import orchestrator
@@ -119,6 +120,21 @@ class LeadContactUpdateRequest(BaseModel):
     website: str = ""
 
 
+class SuppressionImportRequest(BaseModel):
+    entries: str
+    reason: str = "MANUAL_IMPORT"
+
+
+class ManualQueueActionRequest(BaseModel):
+    action: str  # contacted | replied
+    note: str = ""
+
+
+class CallResultRequest(BaseModel):
+    result: str  # no_answer | call_back | interested | not_interested
+    notes: str = ""
+
+
 class CustomerBookingRequest(BaseModel):
     lead_id: Optional[int] = 0
     business_name: str
@@ -158,12 +174,21 @@ async def get_dashboard_overview(
     status: Optional[str] = None,
     priority: Optional[str] = None,
     search: Optional[str] = None,
+    min_score: Optional[int] = None,
+    sort_by: Optional[str] = None,
 ):
     """Single aggregated endpoint for fast real-time Dashboard polling with dynamic search."""
     return {
         "stats": db.get_dashboard_stats(),
         "state": orchestrator.get_state(),
-        "leads": db.get_leads(status_filter=status, priority_filter=priority, search=search, limit=250),
+        "leads": db.get_leads(
+            status_filter=status,
+            priority_filter=priority,
+            search=search,
+            limit=250,
+            min_score=min_score,
+            sort_by=sort_by,
+        ),
         "logs": db.get_recent_logs(limit=70),
         "customer_requests": db.get_customer_requests(limit=30),
     }
@@ -393,6 +418,16 @@ async def api_get_settings():
             "GROQ_MODEL": settings.GROQ_MODEL,
             "GMAIL_ADDRESS": settings.GMAIL_ADDRESS,
             "GMAIL_APP_PASSWORD": settings.GMAIL_APP_PASSWORD,
+            "SMTP_HOST": settings.SMTP_HOST,
+            "SMTP_PORT": settings.SMTP_PORT,
+            "SMTP_USER": settings.SMTP_USER,
+            "SMTP_PASSWORD": settings.SMTP_PASSWORD,
+            "SENDER_EMAIL": settings.SENDER_EMAIL,
+            "IMAP_HOST": settings.IMAP_HOST,
+            "IMAP_PORT": settings.IMAP_PORT,
+            "DKIM_SELECTOR": settings.DKIM_SELECTOR,
+            "WARMUP_START_DATE": db.get_warmup_start_date(),
+            "DRY_RUN": str(settings.DRY_RUN).lower(),
             "SENDER_NAME": settings.SENDER_NAME,
             "AGENCY_NAME": settings.AGENCY_NAME,
             "AGENCY_OWNER_EMAIL": settings.AGENCY_OWNER_EMAIL,
@@ -538,6 +573,28 @@ async def api_customer_submit_order(req: CustomerBookingRequest):
     return {"ok": True, "booking": saved, "lead_id": lead_id}
 
 
+@app.get("/api/suppression")
+async def api_list_suppression():
+    return {"entries": db.get_suppression_list(limit=500)}
+
+
+@app.get("/api/suppression/export")
+async def api_export_suppression_csv():
+    csv_data = db.export_suppression_csv()
+    return StreamingResponse(
+        iter([csv_data]),
+        media_type="text/csv",
+        headers={"Content-Disposition": "attachment; filename=suppression_list.csv"},
+    )
+
+
+@app.post("/api/suppression/import")
+async def api_import_suppression(req: SuppressionImportRequest):
+    count = db.import_suppression_entries(req.entries, reason=req.reason)
+    db.log_activity("INFO", "COMPLIANCE", f"Imported {count} opt-out entry/entries into suppression_list.")
+    return {"ok": True, "imported": count}
+
+
 @app.get("/api/leads/export/csv")
 async def api_export_leads_csv():
     """Export all scraped leads, AI audit scores, and outreach statuses as a CSV file."""
@@ -595,39 +652,98 @@ async def api_export_leads_csv():
 
 @app.post("/api/outreach/followup")
 async def api_run_followup_sequence():
-    """Send a polite Follow-up #2 message to CONTACTED leads that have not replied yet."""
-    contacted_leads = db.get_leads(status_filter="CONTACTED", limit=15)
+    """Send polite Day-4 / Day-10 follow-up messages strictly obeying sequence caps and guards."""
+    due_leads = db.get_leads_needing_followup(max_followups=2, limit=15)
     sent_count = 0
-    for lead in contacted_leads:
-        bname = lead.get("business_name", "there")
-        followup_subj = f"Re: Quick idea for {bname}"
-        followup_body = (
-            f"Hi {bname} Team,\n\n"
-            f"Just floating this to the top of your inbox in case you missed my note earlier! "
-            f"I put together a quick 2-minute concept showing how {bname} can capture more direct mobile orders & bookings.\n\n"
-            f"Would you like me to share the preview link, or is there a good time for a quick 10-minute chat here: {settings.CALENDAR_BOOKING_LINK} ?\n\n"
-            f"Best,\n{settings.SENDER_NAME}"
-        )
+    for lead in due_leads:
+        step = int(lead.get("followup_count") or 0) + 1
+        f_pitch = await ai_engine.generate_followup_pitch(lead, step=step)
         if lead.get("email"):
             res = await email_worker.send_email(
                 lead_id=lead["id"],
                 to_email=lead["email"],
-                subject=followup_subj,
-                body=followup_body,
-                is_reply=True,
+                subject=f_pitch["subject"],
+                body=f_pitch["body"],
+                is_reply=False,
+                is_followup=True,
             )
             if res.get("ok"):
                 sent_count += 1
-                db.add_conversation_message(
-                    lead_id=lead["id"],
-                    channel="EMAIL",
-                    sender="AI_AGENT",
-                    sender_address=settings.GMAIL_ADDRESS,
-                    message_text=followup_body,
-                    detected_intent="FOLLOW_UP",
-                )
-    db.log_activity("SUCCESS", "EMAIL", f"Auto Follow-up Sequence sent to {sent_count} non-replied leads.")
+    db.log_activity("SUCCESS", "EMAIL", f"Auto Follow-up Sequence processed {sent_count} due leads.")
     return {"ok": True, "sent_count": sent_count}
+
+
+@app.get("/api/preflight")
+async def api_run_preflight():
+    """Verify SPF/DKIM/DMARC DNS records, SMTP/IMAP login, DRY_RUN flag, and warm-up cap."""
+    result = await email_worker.run_preflight_checks()
+    return result
+
+
+@app.post("/api/preflight/resume")
+async def api_resume_outreach_pause():
+    """Clear an active 48h deliverability pause once SMTP/DNS issues are resolved."""
+    db.clear_outreach_pause()
+    db.log_activity("INFO", "DELIVERABILITY", "Deliverability pause manually cleared via Dashboard.")
+    return {"ok": True}
+
+
+@app.get("/api/manual-queue")
+async def api_get_manual_queue(limit: int = 100):
+    """Semi-manual WhatsApp & phone outreach queue (MANUAL_ONLY or no-email leads)."""
+    rows = db.get_manual_outreach_queue(limit=limit)
+    items = []
+    for lead in rows:
+        scripts = build_manual_scripts(lead)
+        lead["whatsapp_message"] = scripts["whatsapp_message"]
+        lead["wa_me_url"] = scripts["wa_me_url"]
+        lead["call_opener"] = scripts["call_opener"]
+        lead["detected_language"] = scripts["language"]
+        items.append(lead)
+    return {"ok": True, "items": items}
+
+
+@app.post("/api/manual-queue/{lead_id}/mark")
+async def api_mark_manual_queue(lead_id: int, req: ManualQueueActionRequest):
+    act = (req.action or "").strip().lower()
+    if act not in ("contacted", "replied"):
+        raise HTTPException(status_code=400, detail="action must be 'contacted' or 'replied'")
+    ok = db.mark_manual_outreach(lead_id=lead_id, action=act, note=req.note)
+    if not ok:
+        raise HTTPException(status_code=404, detail="Lead not found")
+    db.log_activity("INFO", "MANUAL_QUEUE", f"Lead #{lead_id} marked '{act}' in manual outreach queue.")
+    return {"ok": True}
+
+
+@app.get("/api/call-list")
+async def api_get_call_list(limit: int = 20):
+    """Daily top-20 high-score call list with 3-line local-language opener."""
+    rows = db.get_daily_call_list(limit=min(max(1, limit), 50))
+    items = []
+    for lead in rows:
+        scripts = build_manual_scripts(lead)
+        lead["call_opener"] = scripts["call_opener"]
+        lead["whatsapp_message"] = scripts["whatsapp_message"]
+        lead["wa_me_url"] = scripts["wa_me_url"]
+        lead["detected_language"] = scripts["language"]
+        items.append(lead)
+    return {"ok": True, "items": items}
+
+
+@app.post("/api/call-list/{lead_id}/result")
+async def api_record_call_result(lead_id: int, req: CallResultRequest):
+    ok = db.record_call_result(lead_id=lead_id, result=req.result, notes=req.notes)
+    if not ok:
+        raise HTTPException(status_code=400, detail="Invalid call result or lead not found")
+    db.log_activity("INFO", "CALL_LIST", f"Lead #{lead_id} call result saved: {req.result or 'cleared'}")
+    return {"ok": True}
+
+
+@app.get("/metrics")
+@app.get("/api/metrics")
+async def api_get_funnel_metrics():
+    """Funnel metrics (sent, delivered, bounced, auto-replies, human replies, interested, meetings, clients) per country & category."""
+    return db.get_funnel_metrics()
 
 
 @app.post("/api/diagnostics")

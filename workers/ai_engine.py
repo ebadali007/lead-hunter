@@ -7,6 +7,153 @@ import httpx
 from config import settings
 from database import db
 from workers.creative_director import build_creative_direction
+from workers.email_templates import (
+    build_localized_cold_email,
+    build_localized_followup,
+    clean_subject_line,
+    extract_verified_facts,
+    get_lead_language,
+    load_email_template,
+    strip_urls,
+)
+
+
+_BOUNCE_TEXT_RE = re.compile(
+    r"(?:\b55[0-4]\b|\b5\.\d\.\d\b|address not found|user unknown|mailbox unavailable|"
+    r"no such user|undeliverable|delivery has failed|delivery status notification|"
+    r"recipient address rejected|domain does not exist|does not have a gmail account)",
+    re.IGNORECASE,
+)
+
+_AUTO_REPLY_PHRASES = (
+    "out of office", "auto-reply", "auto reply", "automatic reply", "autoreply",
+    "do not reply", "don't reply", "ne pas répondre", "ne pas repondre",
+    "no responder", "não responder", "nao responder", "non rispondere", "nie odpowiadaj",
+    "abwesenheitsnotiz", "automatische antwort", "réponse automatique", "reponse automatique",
+    "respuesta automática", "respuesta automatica", "resposta automática", "resposta automatica",
+    "risposta automatica", "automatisch antwoord", "automatyczna odpowiedź", "automatická odpověď",
+    "we received your request", "we have received your", "we received your message",
+    "thank you for inquiring", "thank you for contacting", "thank you for reaching out",
+    "thank you for your email", "thank you for your message",
+    "a member of our team will", "someone from our team will",
+    "will respond to you within", "will get back to you within", "will contact you within",
+    "our business hours are", "our dinner hours are", "is part of the verity group",
+    "currently away", "on annual leave", "on vacation", "i am out of the office",
+    "je suis absent", "estoy fuera de la oficina", "sono fuori ufficio",
+)
+
+_OPT_OUT_PHRASES = (
+    # EN
+    "unsubscribe", "remove me", "opt out", "opt-out", "not interested", "no thanks",
+    "no thank you", "do not contact", "don't contact", "please stop", "stop emailing",
+    "stop messaging", "stop contacting",
+    # FR
+    "désabonner", "desabonner", "désinscrire", "desinscrire", "pas intéressé", "pas interesse",
+    "non merci", "ne plus me contacter", "supprimer mon adresse",
+    # ES
+    "darse de baja", "cancelar suscripción", "cancelar suscripcion", "no me interesa",
+    "no gracias", "dejar de escribir", "no contactar",
+    # PT
+    "cancelar inscrição", "cancelar inscricao", "não tenho interesse", "nao tenho interesse",
+    "não obrigado", "nao obrigado", "não me contacte", "nao me contacte",
+    # PL
+    "wypisz", "usuń mnie", "usun mnie", "nie jestem zainteresowany", "nie jestem zainteresowana",
+    "nie dziękuję", "nie dziekuje", "proszę nie pisać", "prosze nie pisac",
+    # CS
+    "odhlásit", "odhlasit", "nemám zájem", "nemam zajem", "ne děkuji", "ne dekuji", "neposílejte",
+    # IT
+    "annulla iscrizione", "disiscriviti", "non interessato", "non sono interessato",
+    "no grazie", "non contattarmi",
+    # NL
+    "afmelden", "uitschrijven", "geen interesse", "nee bedankt", "niet meer mailen",
+    # DE
+    "abmelden", "abbestellen", "kein interesse", "nicht interessiert", "nein danke",
+    "nicht mehr kontaktieren",
+)
+
+
+def classify_incoming_reply(
+    incoming_message: str,
+    headers: Optional[Dict[str, Any]] = None,
+    business_name: str = "",
+    category: str = "",
+) -> Optional[Dict[str, Any]]:
+    """
+    Deterministic header + multilingual text pre-classifier for BOUNCE, AUTO_REPLY, and NOT_INTERESTED.
+    Runs BEFORE any LLM so automated responders and bounces never become HOT_LEAD or QUESTION.
+    """
+    hdrs = {str(k).lower(): str(v or "").strip() for k, v in (headers or {}).items()}
+    msg = (incoming_message or "").strip()
+    msg_lower = msg.lower()
+    subj_lower = hdrs.get("subject", "").lower()
+    combined_lower = f"{subj_lower}\n{msg_lower}"
+    from_lower = hdrs.get("from", "").lower()
+    ctype_lower = hdrs.get("content-type", "").lower()
+
+    # 1. Hard Bounce / DSN detection
+    if (
+        "mailer-daemon" in from_lower
+        or "postmaster@" in from_lower
+        or "delivery-status" in ctype_lower
+        or "multipart/report" in ctype_lower
+        or bool(hdrs.get("x-failed-recipients"))
+        or "delivery status notification" in subj_lower
+        or "undeliverable" in subj_lower
+        or bool(_BOUNCE_TEXT_RE.search(combined_lower))
+    ):
+        return {
+            "intent": "BOUNCE",
+            "should_send_reply": False,
+            "is_hard_bounce": True,
+            "reply_subject": f"Re: {business_name}".strip(),
+            "reply_message": "",
+            "learned_insight": f"Hard bounce detected for {business_name or 'recipient'}; email marked invalid & suppressed.",
+        }
+
+    # 2. Header-based Auto-Reply detection (RFC 3834 / Exchange / Gmail)
+    auto_submitted = hdrs.get("auto-submitted", "").lower()
+    x_autoreply = hdrs.get("x-autoreply", "").lower()
+    x_auto_suppress = hdrs.get("x-auto-response-suppress", "").lower()
+    precedence = hdrs.get("precedence", "").lower()
+    if (
+        (auto_submitted and auto_submitted != "no")
+        or (x_autoreply and x_autoreply not in ("no", "false", "0"))
+        or bool(x_auto_suppress)
+        or precedence in ("bulk", "auto_reply", "auto-reply", "junk", "list")
+    ):
+        return {
+            "intent": "AUTO_REPLY",
+            "should_send_reply": False,
+            "reply_subject": f"Re: {business_name}".strip(),
+            "reply_message": "",
+            "learned_insight": f"{business_name or 'Lead'} responded with an automated email header; suppressed AI reply.",
+        }
+
+    # 3. Text-based Auto-Reply / Out-of-Office / Corporate Receptionist bot
+    if any(phrase in combined_lower for phrase in _AUTO_REPLY_PHRASES):
+        return {
+            "intent": "AUTO_REPLY",
+            "should_send_reply": False,
+            "reply_subject": f"Re: {business_name}".strip(),
+            "reply_message": "",
+            "learned_insight": f"{business_name or 'Lead'} has an active auto-responder; no AI reply sent.",
+        }
+
+    # 4. Multilingual Opt-Out / NOT_INTERESTED (EN, FR, ES, PT, PL, CS, IT, NL, DE)
+    first_line = msg_lower.splitlines()[0].strip(" .!?,;:") if msg_lower else ""
+    is_standalone_stop = first_line in ("stop", "arretez", "arrêtez", "basta", "parar") or bool(
+        re.search(r"(?:^|\b)(?:reply\s+stop|stop\s+all|stop\b[.!]?$)", msg_lower)
+    )
+    if is_standalone_stop or any(phrase in msg_lower for phrase in _OPT_OUT_PHRASES):
+        return {
+            "intent": "NOT_INTERESTED",
+            "should_send_reply": False,
+            "reply_subject": f"Re: {business_name}".strip(),
+            "reply_message": "",
+            "learned_insight": f"{category or 'Prospect'} opted out / not interested; stopped sequence & marked do_not_contact.",
+        }
+
+    return None
 
 
 class AIEngine:
@@ -172,8 +319,48 @@ class AIEngine:
                     return None
         return None
 
+    async def review_email_grammar(
+        self,
+        email_body: str,
+        language: str,
+        business_name: str,
+        verified_fact_texts: List[str],
+    ) -> str:
+        """
+        Second AI review hook: verifies local-language grammar/naturalness, 50-90 word length,
+        zero URLs, and strictly verified facts only.
+        """
+        tpl = load_email_template(language)
+        lang_name = tpl.get("language_name", language)
+        review_prompt = f"""
+Review and polish this plain-text cold email written in {lang_name} for "{business_name}".
+
+STRICT RULES:
+1. Keep length between 50 and 90 words.
+2. Natural, polite, small-business {lang_name} tone (fix any awkward phrasing or grammar).
+3. State ONLY these verified facts (add ZERO invented claims like "checked on my phone", "10 minutes", "AI live chat", or fake percentages):
+{json.dumps(verified_fact_texts, ensure_ascii=False)}
+4. Include ZERO URLs/links, ZERO HTML, ZERO emojis.
+5. Sign off ONLY with:
+{settings.SENDER_NAME}
+{settings.AGENCY_NAME}
+
+EMAIL TO REVIEW:
+{email_body}
+
+Return ONLY the corrected plain-text email body (no JSON, no markdown code blocks).
+"""
+        reviewed = await self.generate(review_prompt, use_complex_model=False, temperature=0.2)
+        if not reviewed:
+            return email_body
+        cleaned = strip_urls(reviewed.strip().strip("`"))
+        word_count = len(cleaned.split())
+        if 40 <= word_count <= 105:
+            return cleaned
+        return email_body
+
     # -------------------------------------------------------------------------
-    # 1. AI AUDIT & HYPER-PERSONALIZED OUTREACH GENERATION
+    # 1. AI AUDIT & HYPER-PERSONALIZED OUTREACH GENERATION (HONEST, LOCAL-LANG)
     # -------------------------------------------------------------------------
     async def analyze_and_craft_outreach(
         self, lead: Dict[str, Any], technical_audit: Dict[str, Any]
@@ -183,71 +370,100 @@ class AIEngine:
         location = lead.get("location", "")
         rating = lead.get("rating", 0.0)
         reviews_count = lead.get("reviews_count", 0)
-        reviews_snippet = lead.get("reviews_snippet", "")
         website = lead.get("website", "")
-        website_domain = re.sub(r"^https?://(www\.)?", "", website).split("/")[0] if website else business_name
         has_website = bool(website)
-        demo_url = (lead.get("demo_url") or "").strip()
-        buying_signal = (lead.get("buying_signal") or "").strip()
-        cd = build_creative_direction(lead)
-        product_focus = cd["profile"]["product_name"]
-        aesthetic_label = cd["profile"]["aesthetic_label"]
 
-        knowledge = settings.get_knowledge_base()
+        lang = get_lead_language(lead)
+        tpl = load_email_template(lang)
+        lang_name = tpl.get("language_name", "English")
+        facts = extract_verified_facts(lead, technical_audit)
+
+        # If there are NO verified facts from the Maps listing or technical audit, skip this lead!
+        if not facts:
+            return {
+                "skip_outreach": True,
+                "priority": "LOW",
+                "audit_score": int(technical_audit.get("technical_score", 85)),
+                "verified_facts": [],
+                "summary": "No verified technical gaps or missing website found; skipping cold outreach.",
+                "issues_found": [],
+                "recommended_solutions": [],
+                "email_subject": "",
+                "email_body": "",
+                "whatsapp_message": "",
+                "dm_message": "",
+            }
+
+        fact_texts = [f["text"] for f in facts]
+        local_base = build_localized_cold_email(lead, technical_audit)
 
         prompt = f"""
-You are an Independent Creative Web & App Developer writing short, high-converting 2026 Value-First outreach messages (NO generic agency fluff!).
-Analyze this scraped business lead and return a strict JSON object.
+You are {settings.SENDER_NAME} at {settings.AGENCY_NAME}.
+Write a short, honest plain-text first cold email in {lang_name} ({lang}) for a local small business.
 
 LEAD DETAILS:
 - Business Name: {business_name}
 - Category: {category}
 - Location: {location}
 - Google Rating: {rating} stars ({reviews_count} reviews)
-- Customer Review Snippet: {reviews_snippet or "Strong local customer reputation"}
-- Website URL: {website or "NONE (NO WEBSITE)"}
-- Detected Buying Signal: {buying_signal or "Digital conversion upgrade"}
-- Bespoke Creative Direction Built: {aesthetic_label} ({product_focus})
-- LIVE CUSTOM SCROLLYTELLING DEMO WEBSITE BUILT FOR THEM: {demo_url or "Ready to share on request"}
+- Website: {website or "NONE"}
 
-TECHNICAL AUDIT METRICS:
-{json.dumps(technical_audit, indent=2)}
+ONLY VERIFIED FACTS YOU MAY STATE (DO NOT INVENT ANYTHING ELSE):
+{json.dumps(fact_texts, ensure_ascii=False)}
 
-INSTRUCTIONS (2026 VALUE-FIRST SPEC-DEMO STRATEGY):
-1. If the business has NO website, priority MUST be "HIGH_PRIORITY" and audit_score should be 15.
-2. Keep every message crisp (5-7 short readable lines), natural, and 100% human-sounding.
-3. VALUE-FIRST HOOK: Reference their specific craft/product ({product_focus}), their real {rating}★ Google reviews in {location}, and the exact gap found ({buying_signal or "mobile booking/ordering"}).
-4. Highlight the LIVE CUSTOM SCROLLYTELLING PREVIEW you already built specifically for {business_name} ({demo_url})—mentioning the interactive scroll showcase and direct 0%-commission booking/ordering flow with a zero-pressure "Pay only if you love it" angle.
-5. HIGH-OPEN SUBJECT LINE (lowercase, conversational):
-   * "built an interactive preview for {business_name}"
-   * "custom website concept for {business_name} ({location.split(',')[0].strip()})"
-6. Also write:
-   - "whatsapp_message": Ultra-short 2-3 sentence friendly WhatsApp message including {demo_url}
-   - "dm_message": Punchy 2-sentence Instagram DM / Facebook / Contact Form message including {demo_url}
-7. Sign off email cleanly as:
-   Best,
-   Zai Ebad
-   Independent Web & App Developer
-   WhatsApp: +92 329 3246454
+STRICT RULES:
+1. Write Email #1 in {lang_name}, 50-90 words total, PLAIN TEXT ONLY.
+2. Structure:
+   - Who I am (1 short line: {settings.SENDER_NAME} from {settings.AGENCY_NAME})
+   - One TRUE verified observation from the list above
+   - Offer a small free 1-page mockup (with no obligation)
+   - Easy yes/no question CTA
+3. FORBIDDEN:
+   - NO URLs or links anywhere in Email #1 (send links ONLY after they reply YES).
+   - NO fabricated claims ("I checked on my phone", "I spent 10 minutes", "AI live chat missing", fake % stats).
+   - Subject line MUST be short, lowercase, specific, NO emojis, NO ALL CAPS, NO "free"/"gratis"/"gratuit", NO "!!!".
+4. Sign off cleanly as:
+   {settings.SENDER_NAME}
+   {settings.AGENCY_NAME}
 
-RETURN ONLY VALID JSON WITH THIS EXACT SCHEMA:
+RETURN ONLY VALID JSON:
 {{
   "priority": "HIGH_PRIORITY" | "HIGH" | "MEDIUM" | "LOW",
   "audit_score": 0 to 100,
-  "summary": "2-sentence executive summary of their current digital gap",
-  "issues_found": ["issue 1", "issue 2", "issue 3"],
-  "recommended_solutions": ["solution 1", "solution 2", "solution 3"],
-  "estimated_revenue_impact": "Short statement of how our solution increases orders/bookings",
-  "email_subject": "Natural lowercase subject line for {business_name}",
-  "email_body": "Short 4-5 line plain-text email including their live demo URL",
-  "whatsapp_message": "Short 2-3 sentence WhatsApp message with live demo URL",
-  "dm_message": "Short 2-sentence Instagram/Facebook/Contact-Form DM with live demo URL"
+  "summary": "1-2 sentence factual audit summary",
+  "issues_found": {json.dumps(fact_texts, ensure_ascii=False)},
+  "recommended_solutions": ["Launch clean mobile-ready 1-page site", "Add direct contact & hours"],
+  "email_subject": "short lowercase subject in {lang_name}",
+  "email_body": "50-90 word plain-text email in {lang_name} with zero links",
+  "whatsapp_message": "Short 2-sentence WhatsApp opener in {lang_name} with zero links",
+  "dm_message": "Short 2-sentence message in {lang_name} with zero links"
 }}
 """
-        raw = await self.generate(prompt, use_complex_model=True, temperature=0.4)
+        raw = await self.generate(prompt, use_complex_model=True, temperature=0.3)
         parsed = self._extract_json(raw)
 
-        if parsed and "email_body" in parsed and "whatsapp_message" in parsed:
+        if parsed and "email_body" in parsed:
+            body_clean = strip_urls(parsed.get("email_body", ""))
+            word_cnt = len(body_clean.split())
+            if 40 <= word_cnt <= 105:
+                # Second AI call: per-language grammar & honesty review hook
+                reviewed_body = await self.review_email_grammar(
+                    email_body=body_clean,
+                    language=lang,
+                    business_name=business_name,
+                    verified_fact_texts=fact_texts,
+                )
+                parsed["email_body"] = reviewed_body
+            else:
+                parsed["email_body"] = local_base["body"]
+
+            parsed["email_subject"] = clean_subject_line(
+                parsed.get("email_subject", local_base["subject"]),
+                business_name,
+                lang,
+            )
+            parsed["verified_facts"] = facts
+            parsed["skip_outreach"] = False
             if not has_website:
                 parsed["priority"] = "HIGH_PRIORITY"
             return parsed
@@ -257,154 +473,51 @@ RETURN ONLY VALID JSON WITH THIS EXACT SCHEMA:
     def _fallback_audit_and_outreach(
         self, lead: Dict[str, Any], technical_audit: Dict[str, Any]
     ) -> Dict[str, Any]:
-        business_name = lead.get("business_name", "there")
-        category = lead.get("category", "Business")
-        location = lead.get("location", "your area")
-        city = location.split(",")[0].strip() or "your area"
-        rating = lead.get("rating") or 4.6
-        reviews_count = lead.get("reviews_count") or 35
-        website = (lead.get("website") or "").strip()
-        demo_url = (lead.get("demo_url") or "").strip()
-        cd = build_creative_direction(lead)
-        product_focus = cd["profile"]["product_name"]
-        aesthetic_label = cd["profile"]["aesthetic_label"]
-        demo_line = (
-            f"Live Interactive Preview: {demo_url}"
-            if demo_url
-            else "Mind if I send the live interactive preview link over?"
-        )
-        demo_short = f" 👉 {demo_url}" if demo_url else ""
+        local_res = build_localized_cold_email(lead, technical_audit)
+        if local_res.get("skip_outreach"):
+            return {
+                "skip_outreach": True,
+                "priority": "LOW",
+                "audit_score": int(technical_audit.get("technical_score", 85)),
+                "verified_facts": [],
+                "summary": "No verified technical gaps observed; skipping cold outreach.",
+                "issues_found": [],
+                "recommended_solutions": [],
+                "email_subject": "",
+                "email_body": "",
+                "whatsapp_message": "",
+                "dm_message": "",
+            }
 
-        if not website:
-            issues = [
-                "No official website linked on Google Maps listing",
-                "No direct commission-free online ordering or appointment booking system",
-                "Missing mobile web presence for customers searching on smartphones",
-            ]
-            solutions = [
-                f"Launch a bespoke {aesthetic_label} website for {business_name} in 48 hours",
-                "Integrate interactive scroll product storytelling + 0% commission booking/ordering",
-                "Optimize Local SEO to capture top Google Maps & organic search traffic",
-            ]
-            priority = "HIGH_PRIORITY"
-            score = 15
-            summary = f"{business_name} has a strong {rating}★ local reputation ({reviews_count} reviews) in {city}, but has no website or direct online booking/ordering system."
-            email_subject = f"built an interactive preview for {business_name} ({city})"
-            email_body = (
-                f"Hi {business_name} team (quick note for the owner),\n\n"
-                f"Saw your {rating}★ Google reviews ({reviews_count}+) in {city} and noticed there isn't an official website or direct booking link attached to your profile yet.\n\n"
-                f"Instead of sending a generic pitch, I designed a custom {aesthetic_label} concept around {business_name}'s {product_focus.lower()}—complete with an interactive scroll-driven showcase and 1-tap direct booking:\n"
-                f"{demo_line}\n\n"
-                f"Scroll through the top section to see the layers expand and reassemble. If you love how it feels, I can customize every detail and launch it on your domain in 48 hours (pay only if you love it). If not, no worries at all!\n\n"
-                f"Best,\n"
-                f"Zai Ebad\n"
-                f"Independent Web & App Developer\n"
-                f"WhatsApp: +92 329 3246454"
-            )
-            wa_msg = (
-                f"Hi {business_name} team! Saw your awesome {rating}★ reviews in {city} and noticed you don't have a website linked on Google yet. "
-                f"I put together a custom interactive scrollytelling website preview built around {business_name} — take a quick look:{demo_short} "
-                f"Zero obligation — let me know if you'd like me to launch it for you!"
-            )
-            dm_msg = (
-                f"Hey {business_name}! Love your {rating}★ reviews in {city}. I built a custom interactive website preview tailored to your brand:{demo_short} — scroll down to see the product showcase, let me know what you think!"
-            )
-        else:
-            issues = technical_audit.get("detected_issues") or [
-                "Slow mobile loading speed impacting visitor conversion",
-                "No direct interactive online ordering / instant appointment booking flow",
-                "Missing instant WhatsApp / AI lead capture widget on landing page",
-            ]
-            solutions = [
-                f"Upgrade to a bespoke {aesthetic_label} experience with <1.5s mobile load speed",
-                "Add scroll-linked product storytelling + 0% commission online booking/ordering",
-                "Add 24/7 AI chat & WhatsApp conversion widget to double customer inquiries",
-            ]
-            score = int(technical_audit.get("technical_score", 52))
-            priority = "HIGH" if score < 65 else "MEDIUM"
-            summary = f"Website ({website}) is live, but our technical audit found {len(issues)} conversion bottlenecks including {', '.join(issues[:2])}."
-            issue_highlight = issues[0].lower() if issues else "mobile loading speed"
-            clean_domain = website.replace("https://", "").replace("http://", "").split("/")[0].replace("www.", "")
-            email_subject = f"custom interactive concept for {business_name}"
-            email_body = (
-                f"Hi {business_name} team (quick note for the owner),\n\n"
-                f"Loved seeing your {rating}★ reputation ({reviews_count}+ reviews) in {city}, so I checked {clean_domain} on mobile and noticed {issue_highlight}.\n\n"
-                f"Rather than just listing issues, I crafted a bespoke {aesthetic_label} website concept tailored to {business_name}'s {product_focus.lower()}—featuring an interactive scroll-driven product showcase and 1-tap direct booking:\n"
-                f"{demo_line}\n\n"
-                f"When you scroll the opening showcase, the layers separate and reassemble smoothly—and every CTA goes straight to your inbox with 0% third-party fees. If you'd like to customize and launch it in 48 hours, pay only if you love it. Zero pressure!\n\n"
-                f"Best,\n"
-                f"Zai Ebad\n"
-                f"Independent Web & App Developer\n"
-                f"WhatsApp: +92 329 3246454"
-            )
-            wa_msg = (
-                f"Hi {business_name} team! Saw your {rating}★ reviews in {city} and noticed a quick mobile conversion gap on {clean_domain}. "
-                f"I put together a custom interactive scrollytelling website preview for {business_name} — check it out here:{demo_short} "
-                f"No strings attached, let me know what you think!"
-            )
-            dm_msg = (
-                f"Hey {business_name}! Saw your {rating}★ reviews in {city} and whipped up an interactive scrollytelling website concept for {clean_domain}:{demo_short} — zero pressure, just wanted to share!"
-            )
+        facts = local_res["verified_facts"]
+        fact_texts = [f["text"] for f in facts]
+        website = (lead.get("website") or "").strip()
+        score = int(technical_audit.get("technical_score", 15 if not website else 45))
+        priority = "HIGH_PRIORITY" if not website else ("HIGH" if score < 65 else "MEDIUM")
 
         return {
+            "skip_outreach": False,
+            "verified_facts": facts,
             "priority": priority,
             "audit_score": score,
-            "summary": summary,
-            "issues_found": issues,
-            "recommended_solutions": solutions,
-            "estimated_revenue_impact": "+30% to +45% increase in direct mobile inquiries & orders",
-            "email_subject": email_subject,
-            "email_body": email_body,
-            "whatsapp_message": wa_msg,
-            "dm_message": dm_msg,
+            "summary": "; ".join(fact_texts[:2]),
+            "issues_found": fact_texts,
+            "recommended_solutions": [
+                f"Create a clean 1-page mobile-ready website for {lead.get('business_name', 'the business')}",
+                "Display services, hours, and direct contact clearly",
+            ],
+            "estimated_revenue_impact": "Verified technical upgrade opportunity",
+            "email_subject": local_res["subject"],
+            "email_body": local_res["body"],
+            "whatsapp_message": local_res["whatsapp_message"],
+            "dm_message": local_res["whatsapp_message"],
         }
 
     async def generate_followup_pitch(
         self, lead: Dict[str, Any], step: int
     ) -> Dict[str, str]:
-        """
-        Generate high-converting autonomous follow-up email:
-        step == 1: Value Bump (Day 3)
-        step == 2: Polite Breakup (Day 6)
-        """
-        bname = lead.get("business_name", "there")
-        cat = lead.get("category", "business")
-        loc = lead.get("location", "")
-        web = lead.get("website", "")
-        rep = lead.get("audit_report") or {}
-        issues = rep.get("issues_found") or ["mobile loading speed and direct booking flow"]
-        issue = str(issues[0]).lower()
-
-        if step == 1:
-            clean_name = bname.strip()
-            subject = f"quick follow-up for {clean_name}"
-            body = (
-                f"Hi {clean_name} team,\n\n"
-                f"Following up briefly on my note from earlier this week—did you get a chance to see my message regarding {web or clean_name}?\n\n"
-                f"With so many local customers searching on their phones in {loc}, fixing {issue} typically creates a noticeable bump in direct inquiries and orders.\n\n"
-                f"I already have the free visual concept preview ready to share with your team. Would it be okay if I sent that link over?\n\n"
-                f"Best regards,\n"
-                f"Zai Ebad\n"
-                f"Independent Full-Stack Developer\n"
-                f"WhatsApp / Direct: +92 329 3246454 (03293246454)\n"
-                f"Email: zaiebad56@gmail.com"
-            )
-        else:
-            clean_name = bname.strip()
-            subject = f"closing out notes for {clean_name}"
-            body = (
-                f"Hi {clean_name} team,\n\n"
-                f"I assume you're heads-down running {clean_name} right now and upgrading the website or booking system isn't a priority at the moment—totally understand!\n\n"
-                f"I won't clutter your inbox with any more follow-ups. If you ever decide in the future that you'd like to revamp your web presence, launch a custom mobile app, or add direct online ordering, feel free to keep my contact information handy.\n\n"
-                f"Wishing you and the {clean_name} team continued success!\n\n"
-                f"Warm regards,\n"
-                f"Zai Ebad\n"
-                f"Independent Full-Stack Developer\n"
-                f"WhatsApp / Direct: +92 329 3246454 (03293246454)\n"
-                f"Email: zaiebad56@gmail.com"
-            )
-
-        return {"subject": subject, "body": body}
+        """Generate Day 4 (step 1) or Day 10 (step 2) honest local-language follow-up."""
+        return build_localized_followup(lead, step=step)
 
     # -------------------------------------------------------------------------
     # 2. 24/7 AUTONOMOUS AI SALES AGENT (REPLY + INTENT + SELF-LEARNING)
@@ -415,7 +528,18 @@ RETURN ONLY VALID JSON WITH THIS EXACT SCHEMA:
         incoming_message: str,
         channel: str,
         history: List[Dict[str, Any]],
+        headers: Optional[Dict[str, Any]] = None,
     ) -> Dict[str, Any]:
+        # Deterministic header + multilingual bounce/auto-reply/opt-out guard BEFORE LLM
+        pre = classify_incoming_reply(
+            incoming_message=incoming_message,
+            headers=headers,
+            business_name=lead.get("business_name", ""),
+            category=lead.get("category", ""),
+        )
+        if pre is not None:
+            return pre
+
         knowledge = settings.get_knowledge_base()
         formatted_history = "\n".join(
             [f"[{m.get('sender')} - {m.get('created_at')}]: {m.get('message_text')}" for m in history[-10:]]

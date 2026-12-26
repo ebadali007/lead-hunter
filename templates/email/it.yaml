@@ -1,0 +1,49 @@
+language_name: Italian
+subject_initial: "sito web per {business}"
+subject_followup_1: "re: sito web per {business}"
+subject_followup_2: "re: sito web per {business}"
+observations:
+  no_website: "Al momento non risulta alcun sito web collegato alla vostra scheda Google Maps a {city}."
+  social_only: "La vostra scheda Google Maps a {city} rimanda solo a una pagina social o portale invece di un sito vostro."
+  http_only: "Il vostro sito ({domain}) usa ancora HTTP senza certificato SSL e Chrome mostra l'avviso 'Non sicuro'."
+  unreachable: "Il vostro sito ({domain}) non risultava raggiungibile durante la verifica tecnica."
+  missing_viewport: "Il vostro sito ({domain}) non ha il tag viewport per dispositivi mobili e non si adatta bene sullo smartphone."
+  slow_load: "Il vostro sito ({domain}) ha impiegato {load_sec} secondi per rispondere durante il controllo."
+initial_body: |
+  Buongiorno team di {business},
+
+  sono {sender_name}, sviluppatore web presso {agency_name}.
+
+  Ho visto la vostra attività su Google Maps a {city} ({rating} stelle su {reviews} recensioni). {observation}
+
+  Realizzo siti semplici e veloci per attività locali, così i clienti trovano subito servizi, orari e contatti dal telefono.
+
+  Le farebbe piacere ricevere una bozza di una pagina per {business}, senza alcun impegno?
+
+  Cordiali saluti,
+  {sender_name}
+  {agency_name}
+followup_1_body: |
+  Buongiorno team di {business},
+
+  le scrivo un breve promemoria rispetto alla mia email precedente. Chi cerca su Google Maps confronta spesso due o tre attività prima di chiamare, e una pagina chiara facilita il contatto diretto.
+
+  Posso inviarle una semplice anteprima di una pagina per {business}?
+
+  Cordiali saluti,
+  {sender_name}
+  {agency_name}
+followup_2_body: |
+  Buongiorno team di {business},
+
+  se aggiornare il sito non è una priorità in questo periodo, non la disturberò oltre. Buon lavoro a tutto lo staff.
+
+  {sender_name}
+whatsapp_opener: |
+  Buongiorno {business}, sono {sender_name}. Ho visto la vostra scheda Google Maps a {city}. {observation} Posso mostrarvi una breve bozza di una pagina per {business}?
+call_opener: |
+  Buongiorno, sono {sender_name}. Ho visto {business} su Google Maps a {city} e ho notato che {observation_lower} Il titolare è disponibile 30 secondi?
+compliance_footer: |
+  --
+  {sender_name} | {agency_name} — Indirizzo pubblico trovato sulla vostra scheda Google Maps o sito web.
+  Se non desidera ricevere altre email, risponda STOP e non la contatterò più.

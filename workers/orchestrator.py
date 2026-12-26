@@ -47,8 +47,11 @@ class AutomationOrchestrator:
             "next_outreach_countdown": self.next_outreach_countdown,
             "hot_lead_alerts": self.hot_lead_alerts[-10:],
             "whatsapp_status": whatsapp_worker.get_status_dict(),
+            "imap_status": db.get_imap_status(),
+            "outreach_pause_status": db.get_outreach_pause_status(),
             "ai_configured": settings.is_gemini_configured() or settings.is_groq_configured(),
             "gmail_configured": settings.is_gmail_configured(),
+            "dry_run": settings.DRY_RUN,
         }
 
     # -------------------------------------------------------------------------
@@ -244,6 +247,7 @@ class AutomationOrchestrator:
                     phone=item.get("phone", ""),
                     website=item.get("website", ""),
                     place_url=item.get("place_url", ""),
+                    email=item.get("email", ""),
                 ):
                     lid = db.insert_lead(item)
                     inserted_lead_ids.append(lid)
@@ -301,18 +305,18 @@ class AutomationOrchestrator:
                             "OUTREACH",
                             f"Priority Channel Selected (EMAIL): Dispatched directly to client '{lead['business_name']}' at {lead_email}. All audit details & screenshots saved to Dashboard.",
                         )
-                    # PRIORITY 2: If no email found on website, contact via Phone / WhatsApp
+                    # PRIORITY 2: If no email found on website, place into semi-manual phone/WhatsApp queue (NO auto-send)
                     elif lead_phone:
-                        await whatsapp_worker.send_whatsapp_message(
+                        db.update_lead_compliance(
                             lead_id=lead_id,
-                            phone=lead_phone,
-                            message=audited_lead.get("draft_whatsapp_msg", ""),
-                            is_reply=False,
+                            compliance_status="MANUAL_ONLY",
+                            compliance_reason="MANUAL_ONLY: No email found; ready in semi-manual WhatsApp/call queue",
+                            set_manual_only=True,
                         )
                         db.log_activity(
                             "INFO",
                             "OUTREACH",
-                            f"Secondary Channel Selected (PHONE/WHATSAPP): No email on website for '{lead['business_name']}' -> Contacted via phone/WhatsApp {lead_phone}.",
+                            f"📋 No email for '{lead['business_name']}' -> queued for semi-manual WhatsApp/call outreach ({lead_phone}).",
                         )
                     else:
                         db.log_activity(
@@ -383,14 +387,15 @@ class AutomationOrchestrator:
         sender_address: str,
         message_text: str,
         external_msg_id: str = "",
+        headers: Optional[Dict[str, Any]] = None,
     ) -> Dict[str, Any]:
         """
         Process a single incoming client reply (from Gmail IMAP, WhatsApp Web, or Dashboard Simulator):
         1. Log client message in SQLite conversations
-        2. Run Gemini AI Sales Agent with agency_knowledge.txt + chat history
+        2. Run deterministic bounce/auto-reply/opt-out guard + AI Sales Agent
         3. Persist learned insight to agency_knowledge.txt
-        4. Send autonomous reply via Gmail SMTP or WhatsApp Web
-        5. Trigger HOT LEAD ALERT (Desktop + Dashboard) if client is interested in call/meeting
+        4. Send autonomous reply only for genuine human sales replies
+        5. Trigger HOT LEAD ALERT only for real HOT_LEAD / DEAL_WON (never AUTO_REPLY/BOUNCE)
         """
         lead_id = lead["id"]
         history = db.get_lead_conversation(lead_id)
@@ -400,6 +405,7 @@ class AutomationOrchestrator:
             incoming_message=message_text,
             channel=channel,
             history=history,
+            headers=headers,
         )
 
         intent = ai_decision.get("intent", "QUESTION").upper()
@@ -407,6 +413,8 @@ class AutomationOrchestrator:
         reply_text = ai_decision.get("reply_message", "")
         reply_subject = ai_decision.get("reply_subject", f"Re: {lead.get('business_name')}")
         should_send = bool(ai_decision.get("should_send_reply", True))
+        if intent in ("AUTO_REPLY", "BOUNCE", "NOT_INTERESTED"):
+            should_send = False
 
         # 1. Record client's incoming message
         db.add_conversation_message(
@@ -489,6 +497,7 @@ class AutomationOrchestrator:
                 sender_address=item["sender_email"],
                 message_text=item["message_text"],
                 external_msg_id=item["external_msg_id"],
+                headers=item.get("headers"),
             )
             processed += 1
 

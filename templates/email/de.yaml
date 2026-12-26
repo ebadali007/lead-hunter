@@ -1,0 +1,49 @@
+language_name: German
+subject_initial: "webseite für {business}"
+subject_followup_1: "re: webseite für {business}"
+subject_followup_2: "re: webseite für {business}"
+observations:
+  no_website: "In Ihrem Google-Maps-Eintrag in {city} ist aktuell keine eigene Webseite hinterlegt."
+  social_only: "Ihr Google-Maps-Eintrag in {city} verlinkt nur auf ein Social-Media-Profil statt auf eine eigene Webseite."
+  http_only: "Ihre Webseite ({domain}) läuft noch über unverschlüsseltes HTTP und zeigt in Chrome 'Nicht sicher' an."
+  unreachable: "Ihre Webseite ({domain}) war bei unserer technischen Prüfung nicht erreichbar."
+  missing_viewport: "Auf Ihrer Webseite ({domain}) fehlt das mobile Viewport-Tag, sodass Inhalte auf Smartphones schwer lesbar sind."
+  slow_load: "Ihre Webseite ({domain}) brauchte bei unserer Messung {load_sec} Sekunden zum Antworten."
+initial_body: |
+  Hallo Team von {business},
+
+  ich bin {sender_name}, Webentwickler bei {agency_name}.
+
+  Ich habe Ihren Eintrag auf Google Maps in {city} gesehen ({rating} Sterne bei {reviews} Bewertungen). {observation}
+
+  Ich erstelle schlichte, schnelle Webseiten für lokale Betriebe, damit Kunden Leistungen, Öffnungszeiten und Kontakt sofort finden.
+
+  Hätten Sie Interesse an einem unverbindlichen Entwurf einer Seite für {business}?
+
+  Freundliche Grüße,
+  {sender_name}
+  {agency_name}
+followup_1_body: |
+  Hallo Team von {business},
+
+  eine kurze Nachfrage zu meiner vorherigen Nachricht. Viele Kunden vergleichen auf Google Maps kurz zwei Betriebe vor dem Anruf – eine klare Seite erleichtert diesen Schritt.
+
+  Soll ich Ihnen einen einfachen Ein-Seiten-Entwurf für {business} zusenden?
+
+  Freundliche Grüße,
+  {sender_name}
+  {agency_name}
+followup_2_body: |
+  Hallo Team von {business},
+
+  falls das Thema Webseite aktuell nicht ansteht, melde ich mich nicht weiter. Alles Gute weiterhin für Ihr Team.
+
+  {sender_name}
+whatsapp_opener: |
+  Hallo {business}, ich bin {sender_name}. Ich habe Ihren Google-Maps-Eintrag in {city} gesehen. {observation} Möchten Sie unverbindlich einen kurzen Entwurf für {business} sehen?
+call_opener: |
+  Hallo, hier ist {sender_name}. Ich habe {business} auf Google Maps in {city} gesehen und bemerkt: {observation_lower} Hätte die Geschäftsführung kurz 30 Sekunden Zeit?
+compliance_footer: |
+  --
+  {sender_name} | {agency_name} — Öffentliche Adresse von Ihrem Google-Maps-Profil oder Ihrer Webseite.
+  Wenn Sie keine weiteren Nachrichten wünschen, antworten Sie einfach mit STOP.

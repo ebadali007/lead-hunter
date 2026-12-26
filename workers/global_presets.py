@@ -1,451 +1,371 @@
 """
-Comprehensive Global Hunting Presets:
-- Worldwide Countries & Commercial Cities (USA, Canada, UK, Australia, UAE, Europe, Asia, South Asia)
-- High-Converting Commercial Business Categories across 8 major industries
-- Curated High-Ticket Preset Combos
+European Local-Language Hunting Presets (Cities of ~100k-1M population + local search terms).
+
+Includes language codes per country and dynamic filtering by TARGET_COUNTRIES & TARGET_CATEGORIES.
 """
 
-GLOBAL_LOCATIONS = {
-    "US": {
-        "country": "United States",
-        "flag": "🇺🇸",
+from typing import Any, Dict, List, Optional, Tuple
+
+from config import settings
+
+
+EUROPE_COUNTRY_META: Dict[str, Dict[str, Any]] = {
+    "FR": {
+        "country": "France",
+        "flag": "🇫🇷",
+        "language": "fr",
         "cities": [
-            "New York, NY, USA",
-            "Los Angeles, CA, USA",
-            "Chicago, IL, USA",
-            "Houston, TX, USA",
-            "Miami, FL, USA",
-            "Dallas, TX, USA",
-            "Austin, TX, USA",
-            "San Francisco, CA, USA",
-            "Seattle, WA, USA",
-            "Boston, MA, USA",
-            "Atlanta, GA, USA",
-            "Las Vegas, NV, USA",
-            "Denver, CO, USA",
-            "San Diego, CA, USA",
-            "Phoenix, AZ, USA",
-            "Orlando, FL, USA",
-            "Philadelphia, PA, USA",
-            "Charlotte, NC, USA",
-            "Nashville, TN, USA",
-            "Tampa, FL, USA",
-            "Washington, DC, USA",
-            "San Antonio, TX, USA",
-            "Portland, OR, USA",
-            "Salt Lake City, UT, USA",
+            "Lyon, France",
+            "Toulouse, France",
+            "Nantes, France",
+            "Strasbourg, France",
+            "Montpellier, France",
+            "Bordeaux, France",
+            "Lille, France",
+            "Rennes, France",
+            "Nice, France",
         ],
+        "categories": {
+            "restaurants": "restaurant",
+            "dentists": "dentiste",
+            "hair salons": "salon de coiffure",
+            "plumbers": "plombier",
+            "electricians": "électricien",
+            "gyms": "salle de sport",
+            "hotels/b&bs": "hôtel",
+        },
     },
-    "CA": {
-        "country": "Canada",
-        "flag": "🇨🇦",
+    "ES": {
+        "country": "Spain",
+        "flag": "🇪🇸",
+        "language": "es",
         "cities": [
-            "Toronto, ON, Canada",
-            "Vancouver, BC, Canada",
-            "Montreal, QC, Canada",
-            "Calgary, AB, Canada",
-            "Ottawa, ON, Canada",
-            "Edmonton, AB, Canada",
-            "Mississauga, ON, Canada",
-            "Winnipeg, MB, Canada",
-            "Quebec City, QC, Canada",
-            "Victoria, BC, Canada",
-            "Hamilton, ON, Canada",
-            "Brampton, ON, Canada",
-            "Halifax, NS, Canada",
-            "Surrey, BC, Canada",
-            "London, ON, Canada",
-            "Markham, ON, Canada",
+            "Sevilla, Spain",
+            "Valencia, Spain",
+            "Málaga, Spain",
+            "Zaragoza, Spain",
+            "Bilbao, Spain",
+            "Murcia, Spain",
+            "Alicante, Spain",
+            "Córdoba, Spain",
         ],
+        "categories": {
+            "restaurants": "restaurante",
+            "dentists": "dentista",
+            "hair salons": "peluquería",
+            "plumbers": "fontanero",
+            "electricians": "electricista",
+            "gyms": "gimnasio",
+            "hotels/b&bs": "hotel",
+        },
+    },
+    "PT": {
+        "country": "Portugal",
+        "flag": "🇵🇹",
+        "language": "pt",
+        "cities": [
+            "Porto, Portugal",
+            "Braga, Portugal",
+            "Coimbra, Portugal",
+            "Funchal, Portugal",
+            "Setúbal, Portugal",
+            "Aveiro, Portugal",
+        ],
+        "categories": {
+            "restaurants": "restaurante",
+            "dentists": "dentista",
+            "hair salons": "salão de cabeleireiro",
+            "plumbers": "canalizador",
+            "electricians": "eletricista",
+            "gyms": "ginásio",
+            "hotels/b&bs": "hotel",
+        },
+    },
+    "PL": {
+        "country": "Poland",
+        "flag": "🇵🇱",
+        "language": "pl",
+        "cities": [
+            "Kraków, Poland",
+            "Wrocław, Poland",
+            "Poznań, Poland",
+            "Gdańsk, Poland",
+            "Łódź, Poland",
+            "Szczecin, Poland",
+            "Lublin, Poland",
+        ],
+        "categories": {
+            "restaurants": "restauracja",
+            "dentists": "dentysta",
+            "hair salons": "fryzjer",
+            "plumbers": "hydraulik",
+            "electricians": "elektryk",
+            "gyms": "siłownia",
+            "hotels/b&bs": "hotel",
+        },
+    },
+    "CZ": {
+        "country": "Czechia",
+        "flag": "🇨🇿",
+        "language": "cs",
+        "cities": [
+            "Brno, Czechia",
+            "Ostrava, Czechia",
+            "Plzeň, Czechia",
+            "Liberec, Czechia",
+            "Olomouc, Czechia",
+        ],
+        "categories": {
+            "restaurants": "restaurace",
+            "dentists": "zubař",
+            "hair salons": "kadeřnictví",
+            "plumbers": "instalatér",
+            "electricians": "elektrikář",
+            "gyms": "posilovna",
+            "hotels/b&bs": "hotel",
+        },
+    },
+    "IT": {
+        "country": "Italy",
+        "flag": "🇮🇹",
+        "language": "it",
+        "cities": [
+            "Bologna, Italy",
+            "Firenze, Italy",
+            "Torino, Italy",
+            "Verona, Italy",
+            "Padova, Italy",
+            "Bari, Italy",
+            "Genova, Italy",
+            "Palermo, Italy",
+        ],
+        "categories": {
+            "restaurants": "ristorante",
+            "dentists": "dentista",
+            "hair salons": "parrucchiere",
+            "plumbers": "idraulico",
+            "electricians": "elettricista",
+            "gyms": "palestra",
+            "hotels/b&bs": "hotel",
+        },
+    },
+    "BE": {
+        "country": "Belgium",
+        "flag": "🇧🇪",
+        "language": "fr",
+        "cities": [
+            "Antwerp, Belgium",
+            "Ghent, Belgium",
+            "Liège, Belgium",
+            "Charleroi, Belgium",
+            "Bruges, Belgium",
+            "Namur, Belgium",
+        ],
+        "categories": {
+            "restaurants": "restaurant",
+            "dentists": "dentiste",
+            "hair salons": "salon de coiffure",
+            "plumbers": "plombier",
+            "electricians": "électricien",
+            "gyms": "fitness",
+            "hotels/b&bs": "hôtel",
+        },
+    },
+    "IE": {
+        "country": "Ireland",
+        "flag": "🇮🇪",
+        "language": "en",
+        "cities": [
+            "Cork, Ireland",
+            "Galway, Ireland",
+            "Limerick, Ireland",
+            "Waterford, Ireland",
+        ],
+        "categories": {
+            "restaurants": "restaurant",
+            "dentists": "dentist",
+            "hair salons": "hair salon",
+            "plumbers": "plumber",
+            "electricians": "electrician",
+            "gyms": "gym",
+            "hotels/b&bs": "bed and breakfast",
+        },
     },
     "UK": {
         "country": "United Kingdom",
         "flag": "🇬🇧",
+        "language": "en",
         "cities": [
-            "London, UK",
-            "Manchester, UK",
-            "Birmingham, UK",
-            "Edinburgh, Scotland, UK",
-            "Glasgow, Scotland, UK",
-            "Leeds, UK",
-            "Liverpool, UK",
             "Bristol, UK",
-            "Newcastle upon Tyne, UK",
+            "Leeds, UK",
             "Sheffield, UK",
-            "Belfast, Northern Ireland, UK",
-            "Cardiff, Wales, UK",
+            "Liverpool, UK",
+            "Newcastle upon Tyne, UK",
+            "Cardiff, UK",
             "Nottingham, UK",
-            "Southampton, UK",
-            "Brighton, UK",
-            "Leicester, UK",
-            "Cambridge, UK",
-            "Oxford, UK",
+            "Edinburgh, UK",
+            "Glasgow, UK",
         ],
+        "categories": {
+            "restaurants": "restaurant",
+            "dentists": "dentist",
+            "hair salons": "hair salon",
+            "plumbers": "plumber",
+            "electricians": "electrician",
+            "gyms": "gym",
+            "hotels/b&bs": "bed and breakfast",
+        },
     },
-    "AU": {
-        "country": "Australia",
-        "flag": "🇦🇺",
-        "cities": [
-            "Sydney, NSW, Australia",
-            "Melbourne, VIC, Australia",
-            "Brisbane, QLD, Australia",
-            "Perth, WA, Australia",
-            "Adelaide, SA, Australia",
-            "Gold Coast, QLD, Australia",
-            "Canberra, ACT, Australia",
-            "Newcastle, NSW, Australia",
-            "Wollongong, NSW, Australia",
-            "Hobart, TAS, Australia",
-            "Geelong, VIC, Australia",
-            "Sunshine Coast, QLD, Australia",
-        ],
+    "DE": {
+        "country": "Germany (Manual Only)",
+        "flag": "🇩🇪",
+        "language": "de",
+        "cities": ["Hamburg, Germany", "Köln, Germany", "Leipzig, Germany", "Dresden, Germany"],
+        "categories": {
+            "restaurants": "Restaurant",
+            "dentists": "Zahnarzt",
+            "hair salons": "Friseur",
+            "plumbers": "Klempner",
+            "electricians": "Elektriker",
+            "gyms": "Fitnessstudio",
+            "hotels/b&bs": "Hotel",
+        },
     },
-    "AE": {
-        "country": "UAE & Gulf",
-        "flag": "🇦🇪",
-        "cities": [
-            "Dubai, UAE",
-            "Abu Dhabi, UAE",
-            "Sharjah, UAE",
-            "Ajman, UAE",
-            "Ras Al Khaimah, UAE",
-            "Riyadh, Saudi Arabia",
-            "Jeddah, Saudi Arabia",
-            "Dammam, Saudi Arabia",
-            "Doha, Qatar",
-            "Kuwait City, Kuwait",
-            "Manama, Bahrain",
-            "Muscat, Oman",
-        ],
+    "AT": {
+        "country": "Austria (Manual Only)",
+        "flag": "🇦🇹",
+        "language": "de",
+        "cities": ["Graz, Austria", "Linz, Austria", "Salzburg, Austria", "Innsbruck, Austria"],
+        "categories": {
+            "restaurants": "Restaurant",
+            "dentists": "Zahnarzt",
+            "hair salons": "Friseur",
+            "plumbers": "Installateur",
+            "electricians": "Elektriker",
+            "gyms": "Fitnessstudio",
+            "hotels/b&bs": "Hotel",
+        },
     },
-    "EU": {
-        "country": "Europe",
-        "flag": "🇪🇺",
-        "cities": [
-            "Berlin, Germany",
-            "Munich, Germany",
-            "Frankfurt, Germany",
-            "Hamburg, Germany",
-            "Paris, France",
-            "Lyon, France",
-            "Nice, France",
-            "Amsterdam, Netherlands",
-            "Rotterdam, Netherlands",
-            "Dublin, Ireland",
-            "Cork, Ireland",
-            "Madrid, Spain",
-            "Barcelona, Spain",
-            "Valencia, Spain",
-            "Rome, Italy",
-            "Milan, Italy",
-            "Florence, Italy",
-            "Zurich, Switzerland",
-            "Geneva, Switzerland",
-            "Vienna, Austria",
-            "Brussels, Belgium",
-            "Stockholm, Sweden",
-            "Oslo, Norway",
-            "Copenhagen, Denmark",
-            "Lisbon, Portugal",
-            "Porto, Portugal",
-            "Warsaw, Poland",
-            "Prague, Czech Republic",
-            "Budapest, Hungary",
-        ],
-    },
-    "APAC": {
-        "country": "Asia & Pacific",
-        "flag": "🌏",
-        "cities": [
-            "Singapore",
-            "Auckland, New Zealand",
-            "Wellington, New Zealand",
-            "Christchurch, New Zealand",
-            "Tokyo, Japan",
-            "Osaka, Japan",
-            "Kyoto, Japan",
-            "Kuala Lumpur, Malaysia",
-            "Penang, Malaysia",
-            "Bangkok, Thailand",
-            "Phuket, Thailand",
-            "Hong Kong",
-            "Seoul, South Korea",
-            "Taipei, Taiwan",
-        ],
-    },
-    "SA": {
-        "country": "South Asia",
-        "flag": "🇵🇰",
-        "cities": [
-            "Karachi, Pakistan",
-            "Lahore, Pakistan",
-            "Islamabad, Pakistan",
-            "Rawalpindi, Pakistan",
-            "Faisalabad, Pakistan",
-            "Multan, Pakistan",
-            "Peshawar, Pakistan",
-            "Mumbai, India",
-            "Delhi, India",
-            "Bangalore, India",
-            "Hyderabad, India",
-            "Chennai, India",
-            "Pune, India",
-            "Kolkata, India",
-            "Ahmedabad, India",
-            "Dhaka, Bangladesh",
-            "Colombo, Sri Lanka",
-        ],
-    },
-    "AFR": {
-        "country": "South Africa & Other",
-        "flag": "🇿🇦",
-        "cities": [
-            "Cape Town, South Africa",
-            "Johannesburg, South Africa",
-            "Durban, South Africa",
-            "Pretoria, South Africa",
-            "Nairobi, Kenya",
-            "Cairo, Egypt",
-        ],
+    "NL": {
+        "country": "Netherlands (Manual Only)",
+        "flag": "🇳🇱",
+        "language": "nl",
+        "cities": ["Rotterdam, Netherlands", "Utrecht, Netherlands", "Eindhoven, Netherlands", "Groningen, Netherlands"],
+        "categories": {
+            "restaurants": "restaurant",
+            "dentists": "tandarts",
+            "hair salons": "kapper",
+            "plumbers": "loodgieter",
+            "electricians": "elektricien",
+            "gyms": "sportschool",
+            "hotels/b&bs": "hotel",
+        },
     },
 }
 
-GLOBAL_CATEGORIES = {
-    "food_dining": {
-        "group": "Food, Dining & Hospitality",
-        "icon": "🍽️",
-        "niches": [
-            "Restaurants",
-            "Cafes",
-            "Coffee Shops",
-            "Bars & Pubs",
-            "Bakeries & Pastry Shops",
-            "Italian Restaurants & Pizzerias",
-            "Fine Dining Restaurants",
-            "Sushi & Japanese Restaurants",
-            "Mexican Restaurants",
-            "Steakhouses",
-            "Burger Restaurants",
-            "Food Trucks",
-            "Cocktail Lounges",
-            "Catering Services",
-            "Ice Cream & Dessert Parlors",
-            "Seafood Restaurants",
-            "Bistros & Grills",
-        ],
-    },
-    "health_medical": {
-        "group": "Health, Dental & Aesthetics",
-        "icon": "🏥",
-        "niches": [
-            "Dental Clinics",
-            "Cosmetic Dentists",
-            "Medical Spas (Med Spas)",
-            "Aesthetic Clinics",
-            "Plastic Surgeons",
-            "Dermatology Clinics",
-            "Chiropractic Clinics",
-            "Physiotherapy & Sports Rehab",
-            "Mental Health & Psychology Clinics",
-            "Optometry & Eye Clinics",
-            "Veterinary Clinics & Animal Hospitals",
-            "Orthodontic Clinics",
-            "Podiatry Clinics",
-            "Acupuncture & Wellness Clinics",
-        ],
-    },
-    "beauty_salons": {
-        "group": "Beauty, Salons & Personal Care",
-        "icon": "💇",
-        "niches": [
-            "Hair Salons",
-            "Barber Shops",
-            "Nail Salons & Spas",
-            "Day Spas & Massage Centers",
-            "Tattoo & Piercing Studios",
-            "Beauty Salons",
-            "Lash & Brow Studios",
-            "Laser Hair Removal Clinics",
-            "Makeup Artists & Studios",
-            "Tanning Salons",
-        ],
-    },
-    "home_services": {
-        "group": "Home Services, Trades & Contractors",
-        "icon": "🔨",
-        "niches": [
-            "Plumbing Companies",
-            "Electricians",
-            "HVAC & AC Repair Companies",
-            "Roofing Contractors",
-            "Landscaping & Lawn Care",
-            "Cleaning Companies (House & Office)",
-            "Painting Contractors",
-            "Pest Control Services",
-            "Solar Panel Installers",
-            "Locksmith Services",
-            "Remodeling & General Contractors",
-            "Flooring Contractors",
-            "Garage Door Repair Companies",
-            "Window Cleaning Services",
-            "Pool Cleaning & Maintenance",
-            "Tree Service Contractors",
-        ],
-    },
-    "automotive": {
-        "group": "Automotive & Transport",
-        "icon": "🚗",
-        "niches": [
-            "Auto Repair & Mechanics",
-            "Car Detailing & Car Wash",
-            "Auto Body & Collision Shops",
-            "Car Rental Agencies",
-            "Tire Shops & Alignment",
-            "Used Car Dealerships",
-            "Towing Services",
-            "Motorcycle Repair Shops",
-            "Oil Change Stations",
-            "Auto Glass Repair",
-        ],
-    },
-    "professional_legal": {
-        "group": "Professional, Legal & Real Estate",
-        "icon": "⚖️",
-        "niches": [
-            "Law Firms & Attorneys",
-            "Personal Injury Lawyers",
-            "Criminal Defense Lawyers",
-            "Family Law Attorneys",
-            "Real Estate Agencies & Realtors",
-            "Mortgage Brokers",
-            "Accounting & CPA Tax Firms",
-            "Insurance Agencies",
-            "Financial Advisors",
-            "Immigration Consultants",
-            "Marketing & Advertising Agencies",
-            "Notary Public Services",
-        ],
-    },
-    "retail_marts": {
-        "group": "Retail, Marts & Boutiques",
-        "icon": "🛍️",
-        "niches": [
-            "Clothing Boutiques",
-            "Jewelry Stores & Watch Repair",
-            "Pet Shops & Pet Groomers",
-            "Furniture Stores",
-            "Grocery Stores & Supermarkets",
-            "Electronics & Cell Phone Repair",
-            "Florists & Flower Shops",
-            "Hardware Stores",
-            "Bridal Shops",
-            "Optical & Eyewear Stores",
-            "Liquor & Wine Stores",
-        ],
-    },
-    "fitness_education": {
-        "group": "Fitness, Sports & Education",
-        "icon": "🏋️",
-        "niches": [
-            "Gyms & Fitness Centers",
-            "Yoga & Pilates Studios",
-            "Martial Arts & Boxing Gyms",
-            "CrossFit Gyms",
-            "Personal Training Studios",
-            "Driving Schools",
-            "Daycares & Childcare Centers",
-            "Dance Studios",
-            "Music Schools & Academies",
-            "Tutoring Centers",
-            "Swimming Schools",
-        ],
-    },
+
+def _normalize_cat_key(cat: str) -> str:
+    low = (cat or "").strip().lower()
+    if "dent" in low:
+        return "dentists"
+    if "hair" in low or "salon" in low:
+        return "hair salons"
+    if "plumb" in low:
+        return "plumbers"
+    if "electr" in low:
+        return "electricians"
+    if "gym" in low or "fit" in low:
+        return "gyms"
+    if "hotel" in low or "b&b" in low or "bed" in low:
+        return "hotels/b&bs"
+    return "restaurants"
+
+
+def build_europe_rotation_targets(
+    target_countries: Optional[str] = None,
+    target_categories: Optional[str] = None,
+) -> List[Dict[str, str]]:
+    """
+    Build interleaved European hunting targets restricted strictly to TARGET_COUNTRIES
+    and TARGET_CATEGORIES, using local-language search terms per country.
+    """
+    raw_countries = target_countries if target_countries is not None else settings.TARGET_COUNTRIES
+    raw_cats = target_categories if target_categories is not None else settings.TARGET_CATEGORIES
+
+    countries = [c.strip().upper() for c in (raw_countries or "").split(",") if c.strip()]
+    if not countries:
+        countries = ["FR", "ES", "PT", "PL", "CZ", "IT", "BE", "IE", "UK"]
+
+    cats = [c.strip() for c in (raw_cats or "").split(",") if c.strip()]
+    if not cats:
+        cats = ["restaurants", "dentists", "hair salons", "plumbers", "electricians", "gyms", "hotels/b&bs"]
+
+    per_country: List[List[Dict[str, str]]] = []
+    for cc in countries:
+        meta = EUROPE_COUNTRY_META.get(cc)
+        if not meta:
+            continue
+        c_list: List[Dict[str, str]] = []
+        for cat in cats:
+            cat_key = _normalize_cat_key(cat)
+            local_term = meta["categories"].get(cat_key, cat)
+            for city in meta["cities"]:
+                lang = meta["language"]
+                if cc == "BE" and any(fl in city.lower() for fl in ("antwerp", "ghent", "bruges")):
+                    lang = "nl"
+                    nl_map = EUROPE_COUNTRY_META["NL"]["categories"]
+                    local_term_city = nl_map.get(cat_key, local_term)
+                else:
+                    local_term_city = local_term
+                c_list.append(
+                    {
+                        "country": cc,
+                        "language": lang,
+                        "location": city,
+                        "category": local_term_city,
+                        "canonical_category": cat,
+                        "query": f"{local_term_city} {city.split(',')[0]}",
+                    }
+                )
+        if c_list:
+            per_country.append(c_list)
+
+    # Interleave across countries so rotation visits FR -> ES -> PT -> PL -> CZ -> IT -> BE -> IE -> UK
+    interleaved: List[Dict[str, str]] = []
+    max_len = max((len(lst) for lst in per_country), default=0)
+    for idx in range(max_len):
+        for lst in per_country:
+            if idx < len(lst):
+                interleaved.append(lst[idx])
+    return interleaved
+
+
+GLOBAL_LOCATIONS: Dict[str, Dict[str, Any]] = {
+    code: {
+        "country": meta["country"],
+        "flag": meta["flag"],
+        "language": meta["language"],
+        "cities": meta["cities"],
+    }
+    for code, meta in EUROPE_COUNTRY_META.items()
 }
 
-HOT_GLOBAL_PRESETS = [
-    {
-        "label": "🇺🇸 New York Restaurants",
-        "location": "New York, NY, USA",
-        "category": "Restaurants",
-    },
-    {
-        "label": "🇨🇦 Toronto Dental Clinics",
-        "location": "Toronto, ON, Canada",
-        "category": "Dental Clinics",
-    },
-    {
-        "label": "🇬🇧 London Law Firms",
-        "location": "London, UK",
-        "category": "Law Firms & Attorneys",
-    },
-    {
-        "label": "🇦🇪 Dubai Real Estate",
-        "location": "Dubai, UAE",
-        "category": "Real Estate Agencies & Realtors",
-    },
-    {
-        "label": "🇺🇸 Miami Med Spas",
-        "location": "Miami, FL, USA",
-        "category": "Medical Spas (Med Spas)",
-    },
-    {
-        "label": "🇦🇺 Sydney Auto Repair",
-        "location": "Sydney, NSW, Australia",
-        "category": "Auto Repair & Mechanics",
-    },
-    {
-        "label": "🇨🇦 Vancouver HVAC Repair",
-        "location": "Vancouver, BC, Canada",
-        "category": "HVAC & AC Repair Companies",
-    },
-    {
-        "label": "🇺🇸 Los Angeles Hair Salons",
-        "location": "Los Angeles, CA, USA",
-        "category": "Hair Salons",
-    },
-    {
-        "label": "🇬🇧 Manchester Plumbers",
-        "location": "Manchester, UK",
-        "category": "Plumbing Companies",
-    },
-    {
-        "label": "🇦🇪 Dubai Luxury Cafes",
-        "location": "Dubai, UAE",
-        "category": "Cafes",
-    },
-    {
-        "label": "🇺🇸 Austin Roofing Contractors",
-        "location": "Austin, TX, USA",
-        "category": "Roofing Contractors",
-    },
-    {
-        "label": "🇦🇺 Melbourne Chiropractic",
-        "location": "Melbourne, VIC, Australia",
-        "category": "Chiropractic Clinics",
-    },
-    {
-        "label": "🇪🇺 Paris Bakeries",
-        "location": "Paris, France",
-        "category": "Bakeries & Pastry Shops",
-    },
-    {
-        "label": "🇪🇺 Berlin Gyms",
-        "location": "Berlin, Germany",
-        "category": "Gyms & Fitness Centers",
-    },
-    {
-        "label": "🇸🇬 Singapore Aesthetic Clinics",
-        "location": "Singapore",
-        "category": "Aesthetic Clinics",
-    },
-    {
-        "label": "🇵🇰 Lahore Restaurants",
-        "location": "Lahore, Pakistan",
-        "category": "Restaurants",
-    },
-    {
-        "label": "🇮🇳 Mumbai Cosmetic Dentists",
-        "location": "Mumbai, India",
-        "category": "Cosmetic Dentists",
-    },
+GLOBAL_CATEGORIES: Dict[str, Dict[str, Any]] = {
+    "food_dining": {"group": "Restaurants & Cafes", "icon": "🍽️", "niches": ["restaurants"]},
+    "health_medical": {"group": "Dentists & Clinics", "icon": "🏥", "niches": ["dentists"]},
+    "beauty_salons": {"group": "Hair Salons & Barber", "icon": "💇", "niches": ["hair salons"]},
+    "home_services": {"group": "Plumbers & Electricians", "icon": "🔨", "niches": ["plumbers", "electricians"]},
+    "fitness_hospitality": {"group": "Gyms & Hotels/B&Bs", "icon": "🏨", "niches": ["gyms", "hotels/B&Bs"]},
+}
+
+HOT_GLOBAL_PRESETS: List[Dict[str, str]] = [
+    {"label": "🇫🇷 Lyon Dentists", "location": "Lyon, France", "category": "dentiste"},
+    {"label": "🇪🇸 Sevilla Restaurants", "location": "Sevilla, Spain", "category": "restaurante"},
+    {"label": "🇵🇹 Porto Hair Salons", "location": "Porto, Portugal", "category": "salão de cabeleireiro"},
+    {"label": "🇵🇱 Kraków Hair Salons", "location": "Kraków, Poland", "category": "fryzjer"},
+    {"label": "🇨🇿 Brno Plumbers", "location": "Brno, Czechia", "category": "instalatér"},
+    {"label": "🇮🇹 Bologna Restaurants", "location": "Bologna, Italy", "category": "ristorante"},
+    {"label": "🇧🇪 Ghent Electricians", "location": "Ghent, Belgium", "category": "elektricien"},
+    {"label": "🇮🇪 Cork Hotels/B&Bs", "location": "Cork, Ireland", "category": "bed and breakfast"},
+    {"label": "🇬🇧 Bristol Plumbers (Ltd)", "location": "Bristol, UK", "category": "plumber"},
 ]

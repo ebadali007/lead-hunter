@@ -158,6 +158,20 @@ class WhatsAppWorker:
                 )
                 return {"ok": False, "status": "LIMIT_REACHED", "error": "Daily WhatsApp limit reached"}
 
+        if settings.DRY_RUN:
+            db.log_activity("INFO", "WHATSAPP", f"WOULD SEND to {phone}: {message[:80]}")
+            if not is_reply and lead_id > 0:
+                db.record_outreach(
+                    lead_id=lead_id,
+                    channel="WHATSAPP",
+                    recipient=phone,
+                    subject="WhatsApp Direct",
+                    message_body=message,
+                    delivery_status="DRY_RUN",
+                    error_message="DRY_RUN=true",
+                )
+            return {"ok": True, "status": "DRY_RUN"}
+
         await self.refresh_status()
 
         if not self.is_connected or not self.page:

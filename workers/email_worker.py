@@ -13,11 +13,21 @@ from email.header import decode_header
 from email.mime.image import MIMEImage
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
-from email.utils import parseaddr
+from email.utils import formatdate, make_msgid, parseaddr
 from typing import Any, Dict, List, Optional, Tuple
 
 from config import settings
 from database import db
+from workers.compliance import can_cold_email
+from workers.deliverability import (
+    HARD_MAX_EMAILS_PER_MAILBOX,
+    check_dns_auth_records,
+    get_warmup_daily_cap,
+    is_permanent_smtp_error,
+    is_within_local_send_window,
+    select_smtp_account,
+)
+from workers.email_templates import build_compliance_footer
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -61,39 +71,79 @@ class _IPv4SMTP_SSL(smtplib.SMTP_SSL):
         return self.context.wrap_socket(sock, server_hostname=self._host)
 
 
-def _send_gmail_smtp(to_addrs: List[str], raw_message: str, timeout: int = 35) -> Tuple[bool, str]:
-    """Send MIME message via IPv4 SMTP_SSL (465) with STARTTLS (587) fallback."""
-    username = (settings.GMAIL_ADDRESS or "").strip()
-    app_password = (settings.GMAIL_APP_PASSWORD or "").replace(" ", "").strip()
+def _is_permanent_smtp_exc(exc: Exception) -> bool:
+    """Return True if an SMTP exception carries a permanent 5xx code."""
+    if isinstance(exc, smtplib.SMTPRecipientsRefused):
+        codes = [v[0] for v in (exc.recipients or {}).values() if isinstance(v, tuple) and v]
+        if any(500 <= int(c) < 600 for c in codes):
+            return True
+    code = getattr(exc, "smtp_code", None)
+    if isinstance(code, int) and 500 <= code < 600:
+        return True
+    return is_permanent_smtp_error(str(exc))
+
+
+def _send_gmail_smtp(
+    to_addrs: List[str],
+    raw_message: str,
+    timeout: int = 35,
+    account: Optional[Dict[str, Any]] = None,
+    max_retries: int = 2,
+    backoff_base: float = 1.5,
+) -> Tuple[bool, str]:
+    """
+    Send MIME message via custom SMTP or Gmail IPv4 SSL/STARTTLS with exponential backoff
+    (max 2 retries on transient connection drops). NEVER retries permanent 5xx errors.
+    """
+    acct = account or {}
+    host = (acct.get("host") or settings.SMTP_HOST or "smtp.gmail.com").strip()
+    port = int(acct.get("port") or settings.SMTP_PORT or 587)
+    username = (acct.get("user") or settings.SMTP_USER or settings.GMAIL_ADDRESS or "").strip()
+    app_password = (acct.get("password") or settings.SMTP_PASSWORD or settings.GMAIL_APP_PASSWORD or "").replace(" ", "").strip()
+    envelope_from = (acct.get("email") or settings.get_primary_sender_email() or username).strip()
+
     ctx = ssl.create_default_context()
-    transports = [
-        ("ssl_465", lambda: _IPv4SMTP_SSL(settings.SMTP_HOST, 465, timeout=timeout, context=ctx)),
-        ("starttls_587", lambda: _IPv4SMTP(settings.SMTP_HOST, settings.SMTP_PORT, timeout=timeout)),
-    ]
+    if port == 465:
+        transports = [
+            ("ssl_465", lambda: _IPv4SMTP_SSL(host, 465, timeout=timeout, context=ctx)),
+        ]
+        if "gmail.com" in host.lower():
+            transports.append(("starttls_587", lambda: _IPv4SMTP(host, 587, timeout=timeout)))
+    else:
+        transports = []
+        if "gmail.com" in host.lower():
+            transports.append(("ssl_465", lambda: _IPv4SMTP_SSL(host, 465, timeout=timeout, context=ctx)))
+        transports.append((f"starttls_{port}", lambda: _IPv4SMTP(host, port, timeout=timeout)))
+
     last_err = "SMTP dispatch failed"
-    for idx, (mode, factory) in enumerate(transports):
-        if idx > 0:
-            time.sleep(1.5)
-        stage = "connect"
-        try:
-            with factory() as server:
-                if mode == "starttls_587":
-                    stage = "ehlo_pre_tls"
-                    server.ehlo()
-                    stage = "starttls"
-                    server.starttls(context=ctx)
-                    stage = "ehlo_post_tls"
-                    server.ehlo()
-                else:
-                    stage = "ehlo"
-                    server.ehlo()
-                stage = "login"
-                server.login(username, app_password)
-                stage = "sendmail"
-                server.sendmail(username, to_addrs, raw_message)
-            return True, "SENT"
-        except Exception as exc:
-            last_err = f"{mode}@{stage}: {type(exc).__name__}: {exc}"
+    for attempt in range(max_retries + 1):
+        if attempt > 0:
+            time.sleep(backoff_base * (2 ** (attempt - 1)))
+        for idx, (mode, factory) in enumerate(transports):
+            if idx > 0:
+                time.sleep(0.5)
+            stage = "connect"
+            try:
+                with factory() as server:
+                    if mode.startswith("starttls"):
+                        stage = "ehlo_pre_tls"
+                        server.ehlo()
+                        stage = "starttls"
+                        server.starttls(context=ctx)
+                        stage = "ehlo_post_tls"
+                        server.ehlo()
+                    else:
+                        stage = "ehlo"
+                        server.ehlo()
+                    stage = "login"
+                    server.login(username, app_password)
+                    stage = "sendmail"
+                    server.sendmail(envelope_from, to_addrs, raw_message)
+                return True, "SENT"
+            except Exception as exc:
+                last_err = f"{mode}@{stage}: {type(exc).__name__}: {exc}"
+                if _is_permanent_smtp_exc(exc) or is_permanent_smtp_error(last_err):
+                    return False, last_err
     return False, last_err
 
 
@@ -103,6 +153,10 @@ class GmailWorker:
     - Outbound Cold Outreach with Professional HTML Audit Template + Embedded Website Screenshot (CID)
     - Inbound Client Reply Detection via Gmail IMAP (imap.gmail.com:993)
     """
+
+    def __init__(self):
+        self.imap_auth_failed: bool = False
+        self.imap_last_error: str = ""
 
     @staticmethod
     def _is_deliverable_domain(email_addr: str) -> bool:
@@ -124,10 +178,8 @@ class GmailWorker:
         lead: Optional[Dict[str, Any]] = None,
     ) -> str:
         """
-        Build an ultra-clean, text-first, high-deliverability email template:
-        - 100% human appearance (looks like it was typed directly in Apple Mail or Gmail)
-        - 0 spam triggers (no heavy gradient banners, no promotional buttons, no bloated tables)
-        - Maximizes primary inbox placement in Google Workspace & Microsoft 365
+        Build a clean text-first HTML representation (used only for conversational replies/preview,
+        reading sender identity from settings rather than hardcoded strings).
         """
         paragraphs = []
         for line in body_text.splitlines():
@@ -135,7 +187,6 @@ class GmailWorker:
             if not line_str:
                 continue
             escaped = html_lib.escape(line_str)
-            # Convert https:// URLs into clean clickable links for inbox usability
             linked = re.sub(
                 r"(https?://[^\s<]+)",
                 r'<a href="\1" style="color:#0f766e;font-weight:600;text-decoration:underline;">\1</a>',
@@ -146,13 +197,15 @@ class GmailWorker:
             )
 
         body_html = "".join(paragraphs)
-        has_sig = "zai ebad" in body_text.lower()
-        sig_block = "" if has_sig else """
+        sender_name = html_lib.escape(settings.SENDER_NAME)
+        agency_name = html_lib.escape(settings.AGENCY_NAME)
+        sender_email = html_lib.escape(settings.GMAIL_ADDRESS)
+        has_sig = (settings.SENDER_NAME or "").lower() in body_text.lower()
+        sig_block = "" if has_sig else f"""
     <div style="margin-top:24px;padding-top:14px;border-top:1px solid #e2e8f0;font-size:13px;color:#64748b;line-height:1.6;">
-      <strong style="color:#0f172a;font-size:14px;">Zai Ebad</strong><br/>
-      Independent Full-Stack Web & App Developer<br/>
-      WhatsApp / Direct: <a href="https://wa.me/923293246454" style="color:#0d9488;text-decoration:none;font-weight:600;">+92 329 3246454 (03293246454)</a><br/>
-      Email: <a href="mailto:zaiebad56@gmail.com" style="color:#6366f1;text-decoration:none;">zaiebad56@gmail.com</a>
+      <strong style="color:#0f172a;font-size:14px;">{sender_name}</strong><br/>
+      {agency_name}<br/>
+      <a href="mailto:{sender_email}" style="color:#6366f1;text-decoration:none;">{sender_email}</a>
     </div>"""
 
         return f"""<!DOCTYPE html>
@@ -161,7 +214,7 @@ class GmailWorker:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 </head>
-<body style="margin:0;padding:16px 8px;background-color:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1e293b;-webkit-font-smoothing:antialiased;">
+<body style="margin:0;padding:16px 8px;background-color:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1e293b;">
   <div style="max-width:620px;margin:0 auto;line-height:1.65;font-size:15px;color:#1e293b;">
     {body_html}
     {sig_block}
@@ -374,7 +427,7 @@ class GmailWorker:
         <strong style="color:#0f172a;font-size:14px;">{html_lib.escape(settings.SENDER_NAME)}</strong><br/>
         {html_lib.escape(settings.AGENCY_NAME)}<br/>
         📧 Direct Email: <a href="mailto:{html_lib.escape(settings.GMAIL_ADDRESS)}" style="color:#7c4dff;text-decoration:none;">{html_lib.escape(settings.GMAIL_ADDRESS)}</a><br/>
-        📱 WhatsApp / Direct Call: <a href="https://wa.me/923293246454" style="color:#059669;text-decoration:none;font-weight:600;">+92 329 3246454 (03293246454)</a><br/>
+        WhatsApp / Direct Call: <a href="https://wa.me/{re.sub(r'\\D', '', settings.AGENCY_OWNER_WHATSAPP or '')}" style="color:#059669;text-decoration:none;font-weight:600;">{html_lib.escape(settings.AGENCY_OWNER_WHATSAPP)}</a><br/>
         <span style="font-size:11px;color:#94a3b8;">Custom Websites • Commission-Free Online Ordering • iOS & Android Mobile Apps • AI Software</span>
       </div>
 
@@ -392,6 +445,7 @@ class GmailWorker:
         bypass_bounce_guard: bool = False,
         use_rich_audit_layout: bool = False,
         attach_screenshot: bool = False,
+        smtp_account: Optional[Dict[str, Any]] = None,
     ) -> Tuple[bool, str]:
         """
         High-Deliverability SMTP Engine:
@@ -423,8 +477,31 @@ class GmailWorker:
                 elif c2.exists() and c2.is_file():
                     screenshot_path = c2
 
-        # Format sender display name
-        sender_display = f"{settings.SENDER_NAME} <{settings.GMAIL_ADDRESS}>"
+        sender_addr = (
+            (smtp_account or {}).get("email")
+            or settings.get_primary_sender_email()
+            or settings.GMAIL_ADDRESS
+        ).strip()
+        sender_domain = sender_addr.split("@")[-1].strip() if "@" in sender_addr else "localhost"
+        sender_display = f"{settings.SENDER_NAME} <{sender_addr}>"
+
+        def _dispatch_raw(raw_str: str) -> Tuple[bool, str]:
+            if smtp_account is not None:
+                return _send_gmail_smtp([to_email], raw_str, timeout=30, account=smtp_account)
+            return _send_gmail_smtp([to_email], raw_str, timeout=30)
+
+        # Cold outreach MUST be plain-text only (no HTML template, no images, no tracking pixels)
+        if not use_rich_audit_layout and not attach_screenshot:
+            msg_plain = MIMEText(body, "plain", "utf-8")
+            msg_plain["From"] = sender_display
+            msg_plain["To"] = to_email
+            msg_plain["Subject"] = subject
+            msg_plain["Reply-To"] = sender_addr
+            msg_plain["Date"] = formatdate(localtime=True)
+            msg_plain["Message-ID"] = make_msgid(domain=sender_domain)
+            msg_plain["List-Unsubscribe"] = f"<mailto:{sender_addr}?subject=unsubscribe>"
+            ok, info = _dispatch_raw(msg_plain.as_string())
+            return ok, info
 
         if attach_screenshot and screenshot_path and screenshot_path.exists():
             msg_root = MIMEMultipart("related")
@@ -434,7 +511,10 @@ class GmailWorker:
         msg_root["From"] = sender_display
         msg_root["To"] = to_email
         msg_root["Subject"] = subject
-        msg_root["Reply-To"] = settings.GMAIL_ADDRESS
+        msg_root["Reply-To"] = sender_addr
+        msg_root["Date"] = formatdate(localtime=True)
+        msg_root["Message-ID"] = make_msgid(domain=sender_domain)
+        msg_root["List-Unsubscribe"] = f"<mailto:{sender_addr}?subject=unsubscribe>"
 
         # Plain-text version (always included)
         part_text = MIMEText(body, "plain", "utf-8")
@@ -476,7 +556,7 @@ class GmailWorker:
             msg_root.attach(part_text)
             msg_root.attach(part_html)
 
-        ok, info = _send_gmail_smtp([to_email], msg_root.as_string(), timeout=30)
+        ok, info = _dispatch_raw(msg_root.as_string())
         return ok, info
 
     async def send_email(
@@ -488,22 +568,142 @@ class GmailWorker:
         is_reply: bool = False,
         use_rich_audit_layout: bool = False,
         attach_screenshot: bool = False,
+        is_followup: bool = False,
+        now_dt: Optional[datetime] = None,
+        enforce_send_window: bool = True,
     ) -> Dict[str, Any]:
         """Send a high-deliverability outreach or autonomous reply email and log it in SQLite."""
         if not to_email or "@" not in to_email:
             return {"ok": False, "status": "SKIPPED", "error": "No valid email address"}
 
-        if not is_reply:
-            counts = db.get_today_outreach_counts()
-            if counts["emails_today"] >= settings.DAILY_EMAIL_LIMIT:
-                db.log_activity(
-                    "WARN",
-                    "EMAIL",
-                    f"Daily email limit ({settings.DAILY_EMAIL_LIMIT}) reached. Skipping email to {to_email}.",
-                )
-                return {"ok": False, "status": "LIMIT_REACHED", "error": "Daily email limit reached"}
+        # Hard duplicate / cooldown / do_not_contact / suppression safety net
+        guard_ok, guard_reason = db.check_email_send_guard(
+            lead_id=lead_id,
+            recipient_email=to_email,
+            is_reply=is_reply,
+            now_dt=now_dt,
+        )
+        if not guard_ok:
+            db.log_activity("WARN", "EMAIL", f"BLOCKED_DUPLICATE_GUARD for {to_email}: {guard_reason}")
+            return {"ok": False, "status": "BLOCKED_DUPLICATE_GUARD", "error": guard_reason}
 
-        lead_obj = db.get_lead_by_id(lead_id) if (lead_id > 0 and not is_reply) else None
+        lead_obj = db.get_lead_by_id(lead_id) if lead_id > 0 else None
+        selected_account: Optional[Dict[str, Any]] = None
+        sender_acct_email = (settings.get_primary_sender_email() or settings.GMAIL_ADDRESS or "").strip().lower()
+
+        if not is_reply:
+            imap_state = db.get_imap_status()
+            if self.imap_auth_failed or imap_state.get("imap_auth_failed"):
+                err_msg = (
+                    self.imap_last_error
+                    or imap_state.get("imap_error_message")
+                    or "Replies are NOT being read: regenerate the Gmail App Password"
+                )
+                db.log_activity("ERROR", "EMAIL", f"PAUSED_IMAP_FAILURE: {err_msg}")
+                return {"ok": False, "status": "PAUSED_IMAP_FAILURE", "error": err_msg}
+
+            # Compliance safeguard gate (FR/ES/PT/PL/CZ/IT/BE/IE B2B; UK Ltd only; DE/AT/NL MANUAL_ONLY)
+            check_target = dict(lead_obj) if lead_obj else {"email": to_email}
+            if not check_target.get("email"):
+                check_target["email"] = to_email
+            comp_ok, comp_reason = can_cold_email(check_target)
+            if not comp_ok:
+                is_manual = comp_reason.startswith("MANUAL_ONLY")
+                if lead_id > 0:
+                    db.update_lead_compliance(
+                        lead_id=lead_id,
+                        compliance_status="MANUAL_ONLY" if is_manual else "BLOCKED",
+                        compliance_reason=comp_reason,
+                        set_manual_only=is_manual,
+                    )
+                db.log_activity("WARN", "COMPLIANCE", f"Blocked cold email to {to_email}: {comp_reason}")
+                return {"ok": False, "status": "BLOCKED_COMPLIANCE", "error": comp_reason}
+            elif lead_id > 0:
+                db.update_lead_compliance(
+                    lead_id=lead_id,
+                    compliance_status="ALLOWED",
+                    compliance_reason=comp_reason,
+                    set_manual_only=False,
+                )
+
+            # 48h Deliverability Auto-Pause Gate
+            pause_state = db.evaluate_outreach_health_and_maybe_pause(now_dt=now_dt)
+            if pause_state.get("paused"):
+                return {
+                    "ok": False,
+                    "status": "PAUSED_DELIVERABILITY",
+                    "error": pause_state.get("reason") or "Outreach paused for deliverability protection",
+                }
+
+            # Mon-Fri Local Business Hours Window Gate (09:30-12:00 & 14:00-16:30)
+            if enforce_send_window:
+                win_ok, win_reason = is_within_local_send_window(
+                    check_target.get("country", ""), now_dt=now_dt
+                )
+                if not win_ok:
+                    db.log_activity("INFO", "DELIVERABILITY", f"Deferred {to_email}: {win_reason}")
+                    return {"ok": False, "status": "OUTSIDE_SEND_WINDOW", "error": win_reason}
+
+            # Warm-up ramp & per-mailbox daily cap check (supports multi-mailbox round-robin)
+            warmup_start = db.get_warmup_start_date(now_dt=now_dt)
+            accounts = settings.get_smtp_accounts()
+            if accounts:
+                counts_by_sender = db.get_today_email_counts_by_sender(now_dt=now_dt)
+                cursor = db.get_next_mailbox_index()
+                selected_account, next_cursor, sel_reason = select_smtp_account(
+                    accounts=accounts,
+                    counts_by_sender=counts_by_sender,
+                    rotation_cursor=cursor,
+                    fallback_limit=settings.DAILY_EMAIL_LIMIT,
+                    default_warmup_start=warmup_start,
+                    now_dt=now_dt,
+                )
+                if not selected_account:
+                    db.log_activity("WARN", "EMAIL", f"Mailbox warm-up/daily cap reached ({sel_reason}).")
+                    return {"ok": False, "status": "LIMIT_REACHED", "error": sel_reason}
+                sender_acct_email = (selected_account.get("email") or sender_acct_email).strip().lower()
+                db.set_next_mailbox_index(next_cursor)
+            else:
+                effective_cap, warmup_day = get_warmup_daily_cap(
+                    warmup_start,
+                    configured_limit=min(settings.DAILY_EMAIL_LIMIT, HARD_MAX_EMAILS_PER_MAILBOX),
+                    now_dt=now_dt,
+                    hard_max=HARD_MAX_EMAILS_PER_MAILBOX,
+                )
+                counts = db.get_today_outreach_counts(now_dt=now_dt)
+                if counts["emails_today"] >= effective_cap:
+                    db.log_activity(
+                        "WARN",
+                        "EMAIL",
+                        f"Daily/warm-up email cap ({effective_cap}, day {warmup_day}) reached. Skipping {to_email}.",
+                    )
+                    return {"ok": False, "status": "LIMIT_REACHED", "error": f"Daily cap {effective_cap} reached (warm-up day {warmup_day})"}
+
+            # Append localized 2-line transparency & opt-out footer on every cold email
+            if "stop" not in body.lower():
+                footer_txt = build_compliance_footer(check_target)
+                if footer_txt:
+                    body = f"{body.rstrip()}\n\n{footer_txt}"
+
+        # Global DRY_RUN safety gate: write nothing to SMTP
+        if settings.DRY_RUN:
+            db.log_activity("INFO", "EMAIL", f"WOULD SEND to {to_email}: {subject}")
+            if not is_reply and lead_id > 0:
+                db.record_outreach(
+                    lead_id=lead_id,
+                    channel="EMAIL",
+                    recipient=to_email,
+                    subject=subject,
+                    message_body=body,
+                    delivery_status="DRY_RUN",
+                    error_message="DRY_RUN=true (SMTP skipped)",
+                    is_followup=is_followup,
+                    now_dt=now_dt,
+                    sender_account=sender_acct_email,
+                )
+            return {"ok": True, "status": "DRY_RUN", "sender_account": sender_acct_email}
+
+        lead_obj = lead_obj if (lead_id > 0 and not is_reply) else None
 
         ok, info = await asyncio.to_thread(
             self._send_smtp_sync,
@@ -514,6 +714,7 @@ class GmailWorker:
             False,
             use_rich_audit_layout,
             attach_screenshot,
+            selected_account,
         )
 
         if ok:
@@ -525,19 +726,22 @@ class GmailWorker:
                     subject=subject,
                     message_body=body,
                     delivery_status="SENT",
+                    is_followup=is_followup,
+                    now_dt=now_dt,
+                    sender_account=sender_acct_email,
                 )
             db.log_activity(
                 "SUCCESS",
                 "EMAIL",
-                f"High-deliverability personal outreach email sent via Gmail SMTP to {to_email}",
+                f"Plain-text email sent via {sender_acct_email or 'SMTP'} to {to_email}",
             )
-            return {"ok": True, "status": "SENT"}
+            return {"ok": True, "status": "SENT", "sender_account": sender_acct_email}
 
         if info in ("GMAIL_NOT_CONFIGURED", "GMAIL_BOUNCE_GUARD_SIMULATED"):
             reason = (
-                "Bounce Guard: Demo/Unverified domain simulated to protect Gmail reputation"
+                "Bounce Guard: Demo/Unverified domain simulated to protect sender reputation"
                 if info == "GMAIL_BOUNCE_GUARD_SIMULATED"
-                else "Simulated (Configure Gmail App Password in .env)"
+                else "Simulated (Configure SMTP credentials in .env)"
             )
             if not is_reply and lead_id > 0:
                 db.record_outreach(
@@ -548,9 +752,12 @@ class GmailWorker:
                     message_body=body,
                     delivery_status="SIMULATED",
                     error_message=reason,
+                    is_followup=is_followup,
+                    now_dt=now_dt,
+                    sender_account=sender_acct_email,
                 )
             db.log_activity("INFO", "EMAIL", f"[SAFE SIMULATED] {to_email} ({reason})")
-            return {"ok": True, "status": "SIMULATED"}
+            return {"ok": True, "status": "SIMULATED", "sender_account": sender_acct_email}
 
         if not is_reply and lead_id > 0:
             db.record_outreach(
@@ -561,12 +768,19 @@ class GmailWorker:
                 message_body=body,
                 delivery_status="FAILED",
                 error_message=info,
+                is_followup=is_followup,
+                now_dt=now_dt,
+                sender_account=sender_acct_email,
             )
-        db.log_activity("ERROR", "EMAIL", f"Gmail SMTP error for {to_email}: {info}")
+            db.evaluate_outreach_health_and_maybe_pause(now_dt=now_dt)
+        db.log_activity("ERROR", "EMAIL", f"SMTP error for {to_email}: {info}")
         return {"ok": False, "status": "FAILED", "error": info}
 
     async def send_raw_notification_email(self, to_email: str, subject: str, body: str) -> bool:
         """Used for sending EOD Summary Reports or Hot Lead Alerts to the Agency Owner."""
+        if settings.DRY_RUN:
+            db.log_activity("INFO", "EMAIL", f"WOULD SEND to {to_email}: {subject}")
+            return True
         if not settings.is_gmail_configured() or not to_email:
             return False
         ok, _ = await asyncio.to_thread(self._send_smtp_sync, to_email, subject, body, None, True)
@@ -1027,16 +1241,43 @@ class GmailWorker:
         result = "\n".join(cleaned_lines).strip()
         return result or text.strip()
 
+    @staticmethod
+    def _extract_bounced_recipient(msg, body_text: str) -> str:
+        """Extract the original bounced recipient email from DSN headers or body."""
+        for hdr in ("X-Failed-Recipients", "Original-Recipient", "Final-Recipient"):
+            val = msg.get(hdr, "") or ""
+            m = re.search(r"[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}", val)
+            if m:
+                return m.group(0).strip().lower()
+        for m in re.findall(r"[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}", body_text or ""):
+            low = m.lower()
+            if not any(s in low for s in ("mailer-daemon", "postmaster", settings.GMAIL_ADDRESS.lower() or "___")):
+                return low
+        return ""
+
     def _fetch_imap_replies_sync(self) -> List[Dict[str, Any]]:
         if not settings.is_gmail_configured():
             return []
 
         replies: List[Dict[str, Any]] = []
-        app_password_clean = settings.GMAIL_APP_PASSWORD.replace(" ", "")
+        imap_user = (settings.IMAP_USER or settings.SMTP_USER or settings.GMAIL_ADDRESS or "").strip()
+        imap_password_clean = (
+            settings.IMAP_PASSWORD or settings.SMTP_PASSWORD or settings.GMAIL_APP_PASSWORD or ""
+        ).replace(" ", "")
+        own_addresses = {
+            a.get("email", "").lower() for a in settings.get_smtp_accounts() if a.get("email")
+        }
+        if settings.GMAIL_ADDRESS:
+            own_addresses.add(settings.GMAIL_ADDRESS.lower())
+        if imap_user:
+            own_addresses.add(imap_user.lower())
 
         try:
             mail = imaplib.IMAP4_SSL(settings.IMAP_HOST, settings.IMAP_PORT)
-            mail.login(settings.GMAIL_ADDRESS, app_password_clean)
+            mail.login(imap_user, imap_password_clean)
+            self.imap_auth_failed = False
+            self.imap_last_error = ""
+            db.set_imap_status(False, "")
             mail.select("INBOX")
 
             since_date = (datetime.now() - timedelta(days=3)).strftime("%d-%b-%Y")
@@ -1064,11 +1305,7 @@ class GmailWorker:
                 _, sender_email = parseaddr(from_header)
                 sender_email = (sender_email or "").strip().lower()
 
-                if not sender_email or sender_email == settings.GMAIL_ADDRESS.lower():
-                    continue
-
-                matched_lead = db.find_lead_by_contact(sender_email)
-                if not matched_lead:
+                if not sender_email or sender_email in own_addresses:
                     continue
 
                 subject = self._decode_mime_words(msg.get("Subject", ""))
@@ -1078,15 +1315,41 @@ class GmailWorker:
                     for part in msg.walk():
                         content_type = part.get_content_type()
                         content_disp = str(part.get("Content-Disposition"))
-                        if content_type == "text/plain" and "attachment" not in content_disp:
+                        if content_type in ("text/plain", "message/delivery-status") and "attachment" not in content_disp:
                             payload = part.get_payload(decode=True)
                             if payload:
-                                body_text = payload.decode(part.get_content_charset() or "utf-8", errors="ignore")
-                                break
+                                body_text += payload.decode(part.get_content_charset() or "utf-8", errors="ignore") + "\n"
                 else:
                     payload = msg.get_payload(decode=True)
                     if payload:
                         body_text = payload.decode(msg.get_content_charset() or "utf-8", errors="ignore")
+
+                headers_dict = {
+                    "From": from_header,
+                    "Subject": subject,
+                    "Auto-Submitted": msg.get("Auto-Submitted", ""),
+                    "X-Autoreply": msg.get("X-Autoreply", ""),
+                    "X-Auto-Response-Suppress": msg.get("X-Auto-Response-Suppress", ""),
+                    "Precedence": msg.get("Precedence", ""),
+                    "X-Failed-Recipients": msg.get("X-Failed-Recipients", ""),
+                    "Return-Path": msg.get("Return-Path", ""),
+                    "Content-Type": msg.get("Content-Type", ""),
+                }
+
+                is_bounce_sender = (
+                    "mailer-daemon" in sender_email
+                    or "postmaster@" in sender_email
+                    or bool(headers_dict["X-Failed-Recipients"])
+                    or "delivery-status" in headers_dict["Content-Type"].lower()
+                )
+                lookup_contact = (
+                    self._extract_bounced_recipient(msg, body_text)
+                    if is_bounce_sender
+                    else sender_email
+                )
+                matched_lead = db.find_lead_by_contact(lookup_contact)
+                if not matched_lead:
+                    continue
 
                 clean_reply = self._strip_quoted_reply(body_text)
                 if not clean_reply:
@@ -1095,21 +1358,138 @@ class GmailWorker:
                 replies.append(
                     {
                         "lead": matched_lead,
-                        "sender_email": sender_email,
+                        "sender_email": lookup_contact or sender_email,
                         "subject": subject,
                         "message_text": clean_reply,
+                        "headers": headers_dict,
                         "external_msg_id": msg_id or f"imap_{sender_email}_{len(clean_reply)}",
                     }
                 )
 
             mail.logout()
         except Exception as exc:
-            db.log_activity("WARN", "EMAIL", f"Gmail IMAP check warning: {exc}")
+            err_str = str(exc)
+            if "AUTHENTICATIONFAILED" in err_str.upper() or "INVALID CREDENTIALS" in err_str.upper():
+                warn_msg = "Replies are NOT being read: regenerate the Gmail App Password"
+                self.imap_auth_failed = True
+                self.imap_last_error = warn_msg
+                db.set_imap_status(True, warn_msg)
+                db.log_activity("ERROR", "EMAIL", warn_msg)
+            else:
+                db.log_activity("WARN", "EMAIL", f"Gmail IMAP check warning: {exc}")
 
         return replies
 
     async def check_incoming_replies(self) -> List[Dict[str, Any]]:
         return await asyncio.to_thread(self._fetch_imap_replies_sync)
+
+    def _run_preflight_sync(self, now_dt: Optional[datetime] = None) -> Dict[str, Any]:
+        accounts = settings.get_smtp_accounts()
+        primary_acct = accounts[0] if accounts else {}
+        sender_email = (
+            primary_acct.get("email")
+            or settings.get_primary_sender_email()
+            or settings.GMAIL_ADDRESS
+            or ""
+        ).strip()
+        sender_domain = sender_email.split("@")[-1].strip().lower() if "@" in sender_email else ""
+        dkim_sel = (primary_acct.get("dkim_selector") or settings.DKIM_SELECTOR or "").strip()
+
+        dns_status = check_dns_auth_records(sender_domain, dkim_selector=dkim_sel)
+
+        smtp_ok = False
+        smtp_error = ""
+        imap_ok = False
+        imap_error = ""
+
+        smtp_host = (primary_acct.get("host") or settings.SMTP_HOST or "smtp.gmail.com").strip()
+        smtp_port = int(primary_acct.get("port") or settings.SMTP_PORT or 587)
+        smtp_user = (primary_acct.get("user") or settings.SMTP_USER or settings.GMAIL_ADDRESS or "").strip()
+        smtp_pwd = (
+            primary_acct.get("password") or settings.SMTP_PASSWORD or settings.GMAIL_APP_PASSWORD or ""
+        ).replace(" ", "").strip()
+
+        if smtp_user and smtp_pwd and "xxxx" not in smtp_pwd:
+            ctx = ssl.create_default_context()
+            try:
+                if smtp_port == 465:
+                    with _IPv4SMTP_SSL(smtp_host, 465, timeout=12, context=ctx) as s:
+                        s.ehlo()
+                        s.login(smtp_user, smtp_pwd)
+                        smtp_ok = True
+                else:
+                    with _IPv4SMTP(smtp_host, smtp_port, timeout=12) as s:
+                        s.ehlo()
+                        s.starttls(context=ctx)
+                        s.ehlo()
+                        s.login(smtp_user, smtp_pwd)
+                        smtp_ok = True
+            except Exception as exc:
+                smtp_error = str(exc)
+
+            imap_host = (primary_acct.get("imap_host") or settings.IMAP_HOST or "imap.gmail.com").strip()
+            imap_port = int(primary_acct.get("imap_port") or settings.IMAP_PORT or 993)
+            imap_user = (settings.IMAP_USER or smtp_user).strip()
+            imap_pwd = (settings.IMAP_PASSWORD or smtp_pwd).replace(" ", "").strip()
+            try:
+                mail = imaplib.IMAP4_SSL(imap_host, imap_port)
+                mail.login(imap_user, imap_pwd)
+                mail.logout()
+                imap_ok = True
+                self.imap_auth_failed = False
+                self.imap_last_error = ""
+                db.set_imap_status(False, "")
+            except Exception as exc:
+                imap_error = str(exc)
+                if "AUTHENTICATIONFAILED" in imap_error.upper() or "INVALID CREDENTIALS" in imap_error.upper():
+                    warn = "Replies are NOT being read: regenerate the Gmail App Password"
+                    self.imap_auth_failed = True
+                    self.imap_last_error = warn
+                    db.set_imap_status(True, warn)
+
+        warmup_start = db.get_warmup_start_date(now_dt=now_dt)
+        effective_cap, warmup_day = get_warmup_daily_cap(
+            warmup_start,
+            configured_limit=min(settings.DAILY_EMAIL_LIMIT, HARD_MAX_EMAILS_PER_MAILBOX),
+            now_dt=now_dt,
+            hard_max=HARD_MAX_EMAILS_PER_MAILBOX,
+        )
+        counts = db.get_today_outreach_counts(now_dt=now_dt)
+        pause_state = db.evaluate_outreach_health_and_maybe_pause(now_dt=now_dt)
+        imap_state = db.get_imap_status()
+
+        return {
+            "ok": True,
+            "dry_run": settings.DRY_RUN,
+            "sender_email": sender_email,
+            "sender_domain": sender_domain,
+            "smtp_host": smtp_host,
+            "smtp_port": smtp_port,
+            "accounts_count": len(accounts),
+            "spf_ok": dns_status["spf_ok"],
+            "spf_record": dns_status["spf_record"],
+            "dkim_ok": dns_status["dkim_ok"],
+            "dkim_selector": dns_status["dkim_selector"],
+            "dmarc_ok": dns_status["dmarc_ok"],
+            "dmarc_record": dns_status["dmarc_record"],
+            "smtp_ok": smtp_ok,
+            "smtp_error": smtp_error,
+            "imap_ok": imap_ok,
+            "imap_error": imap_error,
+            "emails_today": counts["emails_today"],
+            "effective_daily_cap": effective_cap * max(1, len(accounts)),
+            "per_mailbox_cap": effective_cap,
+            "hard_max_per_mailbox": HARD_MAX_EMAILS_PER_MAILBOX,
+            "warmup_start_date": warmup_start,
+            "warmup_day": warmup_day,
+            "outreach_paused": pause_state.get("paused", False),
+            "pause_reason": pause_state.get("reason", ""),
+            "paused_until": pause_state.get("paused_until", ""),
+            "imap_auth_failed": imap_state.get("imap_auth_failed", False),
+        }
+
+    async def run_preflight_checks(self, now_dt: Optional[datetime] = None) -> Dict[str, Any]:
+        return await asyncio.to_thread(self._run_preflight_sync, now_dt)
 
 
 email_worker = GmailWorker()
