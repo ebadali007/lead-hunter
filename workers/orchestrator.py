@@ -57,18 +57,52 @@ class AutomationOrchestrator:
     # -------------------------------------------------------------------------
     # WINDOWS DESKTOP NOTIFICATION + DASHBOARD HOT LEAD ALERT
     # -------------------------------------------------------------------------
-    def trigger_hot_lead_alert(self, lead: Dict[str, Any], channel: str, client_message: str):
+    def _notify_owner_email_async(self, subject: str, body: str):
+        owner_email = settings.MY_PERSONAL_EMAIL or settings.GMAIL_ADDRESS
+        if not owner_email or not settings.is_gmail_configured():
+            return
+        try:
+            asyncio.create_task(
+                email_worker.send_raw_notification_email(owner_email, subject, body)
+            )
+        except Exception as e:
+            db.log_activity("WARN", "EMAIL", f"Owner alert email notice: {e}")
+
+    def trigger_reply_alert(self, lead: Dict[str, Any], channel: str, intent: str, client_message: str):
+        """Record dashboard banner & email notification for ANY genuine human reply."""
         alert_obj = {
             "id": int(datetime.now().timestamp() * 1000),
             "lead_id": lead["id"],
             "business_name": lead.get("business_name", "Client"),
             "channel": channel,
+            "intent": intent,
             "phone": lead.get("phone", ""),
             "email": lead.get("email", ""),
-            "client_message": client_message[:180],
+            "client_message": client_message[:240],
             "timestamp": datetime.now().strftime("%H:%M:%S"),
         }
         self.hot_lead_alerts.append(alert_obj)
+
+        bname = lead.get("business_name", "Client")
+        loc = lead.get("location", "")
+        phone = lead.get("phone", "N/A")
+        email_addr = lead.get("email", "N/A")
+        subject = f"📩 New Client Reply ({intent}): {bname} ({loc})"
+        body = (
+            f"New genuine reply received via {channel}!\n\n"
+            f"Business: {bname}\n"
+            f"Location: {loc}\n"
+            f"Category: {lead.get('category', '')}\n"
+            f"Email: {email_addr}\n"
+            f"Phone: {phone}\n"
+            f"Detected Intent: {intent}\n\n"
+            f"CLIENT MESSAGE:\n\"{client_message}\"\n\n"
+            f"Dashboard: https://ebadali007.github.io/lead-hunter/ (or http://localhost:8000)\n"
+        )
+        self._notify_owner_email_async(subject, body)
+
+    def trigger_hot_lead_alert(self, lead: Dict[str, Any], channel: str, client_message: str):
+        self.trigger_reply_alert(lead, channel, "HOT_LEAD", client_message)
 
         db.log_activity(
             "HOT_LEAD",
@@ -438,11 +472,13 @@ class AutomationOrchestrator:
         if learned_insight:
             settings.append_self_learning_insight(learned_insight)
 
-        # 3. If DEAL_WON or HOT_LEAD, trigger Alerts & Owner Email!
+        # 3. If DEAL_WON, HOT_LEAD, or genuine human reply, trigger Alerts & Owner Email!
         if intent == "DEAL_WON":
             self.trigger_deal_won_alert(lead, channel, message_text)
         elif intent == "HOT_LEAD":
             self.trigger_hot_lead_alert(lead, channel, message_text)
+        elif intent not in ("AUTO_REPLY", "BOUNCE", "NOT_INTERESTED"):
+            self.trigger_reply_alert(lead, channel, intent, message_text)
 
         # 4. Send Autonomous Reply if appropriate
         if should_send and reply_text:

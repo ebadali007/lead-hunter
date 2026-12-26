@@ -2,8 +2,8 @@ name: 24/7 AI Sales Agent (Replies & Deal Closer)
 
 on:
   schedule:
-    # Runs every 30 minutes 24/7 around the clock
-    - cron: '*/30 * * * *'
+    # Runs every 15 minutes 24/7 so replies & GitHub Pages dashboard stay dynamically updated
+    - cron: '*/15 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -50,9 +50,13 @@ jobs:
         run: |
           python run_autopilot.py --cloud --poll-only
 
-      - name: Persist Conversations & Won Deals to Repository
+      - name: Export Dynamic GitHub Pages Data
+        run: |
+          python scripts/export_static_data.py
+
+      - name: Persist Conversations & Dashboard Updates to Repository
         run: |
           git config --global user.name "Lead Hunter 24/7 Cloud Bot"
           git config --global user.email "bot@leadhunter.cloud"
-          git add lead_hunter.db agency_knowledge.txt || true
-          git diff --staged --quiet || (git commit -m "chore(cloud): save AI sales agent replies & closed deals [skip ci]" && git push)
+          git add lead_hunter.db docs/ agency_knowledge.txt || true
+          git diff --staged --quiet || (git commit -m "chore(cloud): save AI sales agent replies, live dashboard & closed deals [skip ci]" && git push)

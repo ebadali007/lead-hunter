@@ -3,13 +3,38 @@
 // ============================================================================
 
 let currentLeads = [];
+let staticDashboardData = null;
 let activeModalLeadId = null;
 let activeChatLeadId = null;
 let activeCustomerLeadId = null;
 let groupedConversations = [];
 let seenHotAlertIds = new Set();
+try {
+  const savedAlerts = JSON.parse(localStorage.getItem("lh_seen_alert_ids") || "[]");
+  if (Array.isArray(savedAlerts)) savedAlerts.forEach((id) => seenHotAlertIds.add(id));
+} catch (e) {}
 let currentStatusFilter = "ALL";
 let currentPriorityFilter = "ALL";
+
+const _API_BASE = (() => {
+  try {
+    const p = new URLSearchParams(window.location.search);
+    const fromParam = (p.get("api") || "").trim().replace(/\/+$/, "");
+    if (fromParam) {
+      localStorage.setItem("lh_api_base", fromParam);
+      return fromParam;
+    }
+    return (localStorage.getItem("lh_api_base") || "").trim().replace(/\/+$/, "");
+  } catch (e) {
+    return "";
+  }
+})();
+
+const IS_STATIC_PAGES =
+  !_API_BASE &&
+  (window.location.hostname.includes("github.io") ||
+    window.location.protocol === "file:" ||
+    window.location.pathname.includes("/docs"));
 
 document.addEventListener("DOMContentLoaded", () => {
   // Auto-open Customer Panel if visiting /customer or ?panel=customer
@@ -22,18 +47,18 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   refreshDashboard();
-  loadSettingsAndKnowledge();
+  if (!IS_STATIC_PAGES) loadSettingsAndKnowledge();
   loadGlobalPresets();
   refreshAutoPilotState();
-  setInterval(refreshDashboard, 2500);
-  setInterval(refreshAutoPilotState, 5000);
+  setInterval(refreshDashboard, IS_STATIC_PAGES ? 8000 : 2500);
+  setInterval(refreshAutoPilotState, IS_STATIC_PAGES ? 10000 : 5000);
 });
 
 // ----------------------------------------------------------------------------
 // WORKSPACE / PANEL SWITCHING (ADMIN vs CUSTOMER vs INBOX vs EOD vs SETTINGS)
 // ----------------------------------------------------------------------------
 function switchWorkspace(viewName) {
-  const views = ["admin", "customer", "chats", "eod", "settings"];
+  const views = ["admin", "customer", "chats", "channels", "eod", "settings"];
   views.forEach((v) => {
     const sec = document.getElementById(`view-${v}`);
     const navBtn = document.getElementById(`nav-${v}`);
@@ -70,6 +95,7 @@ function switchWorkspace(viewName) {
     const titles = {
       admin: ["Admin Command Center", "Welcome to Geex Modern Autonomous Lead Hunter Dashboard"],
       chats: ["24/7 AI Sales Inbox", "Autonomous Gmail IMAP, WhatsApp Web & Customer Portal Conversations"],
+      channels: ["Manual Queue, Call List & Metrics", "Semi-manual WhatsApp/phone scripts, top-20 daily call list & /metrics conversion funnel"],
       eod: ["End-of-Day Analytics", "Executive Daily Summary Reports & Outreach Delivery Logs"],
       settings: ["Knowledge Base & .env", "Configure Zero-Cost AI Keys, Gmail SMTP/IMAP & Agency Pricing Rules"],
     };
@@ -80,6 +106,7 @@ function switchWorkspace(viewName) {
   }
 
   if (viewName === "chats") loadConversations();
+  if (viewName === "channels") loadChannelsAndMetrics();
   if (viewName === "eod") loadEodReports();
   if (viewName === "settings") loadSettingsAndKnowledge();
 }
@@ -94,6 +121,12 @@ function openMorningHunterModal() {
 }
 
 let currentSearchQuery = "";
+let currentLeadSort = "recent";
+
+function handleLeadSortChange(val) {
+  currentLeadSort = val || "recent";
+  applyCurrentFiltersAndRender();
+}
 
 function setLeadFilter(statusVal, priorityVal, btnEl) {
   currentStatusFilter = statusVal;
@@ -129,7 +162,7 @@ function applyCurrentFiltersAndRender() {
     } else if (currentStatusFilter === "WA_SENT") {
       filtered = filtered.filter((l) => Boolean(l.whatsapp_sent));
     } else if (currentStatusFilter === "HIGH_SCORE") {
-      filtered = filtered.filter((l) => Number(l.audit_score || 0) >= 70);
+      filtered = filtered.filter((l) => Number(l.lead_score || 0) >= 40);
     } else if (currentStatusFilter === "HOT_LEAD") {
       filtered = filtered.filter((l) => Boolean(l.is_hot_lead) || l.status === "HOT_LEAD");
     } else {
@@ -168,17 +201,16 @@ function applyCurrentFiltersAndRender() {
     });
   }
 
+  if (currentLeadSort === "lead_score") {
+    filtered = [...filtered].sort((a, b) => Number(b.lead_score || 0) - Number(a.lead_score || 0));
+  }
+
   renderGeexLeadsList(filtered);
 }
 
 // ----------------------------------------------------------------------------
 // REAL-TIME DASHBOARD POLLING (SUPPORTS LOCALHOST, RENDER & GITHUB PAGES)
 // ----------------------------------------------------------------------------
-const IS_STATIC_PAGES =
-  window.location.hostname.includes("github.io") ||
-  window.location.protocol === "file:" ||
-  window.location.pathname.includes("/docs");
-
 async function refreshDashboard() {
   try {
     let data = null;
@@ -188,6 +220,7 @@ async function refreshDashboard() {
         const resp = await fetch("./data/dashboard.json?t=" + Date.now());
         if (resp.ok) {
           data = await resp.json();
+          staticDashboardData = data;
         }
       } catch (e) {
         console.warn("Static data fetch:", e);
@@ -197,7 +230,7 @@ async function refreshDashboard() {
     if (!data) {
       const searchParam = currentSearchQuery ? `&search=${encodeURIComponent(currentSearchQuery)}` : "";
       const resp = await fetch(
-        `/api/dashboard?status=${currentStatusFilter}&priority=${currentPriorityFilter}${searchParam}`
+        `${_API_BASE}/api/dashboard?status=${currentStatusFilter}&priority=${currentPriorityFilter}${searchParam}`
       );
       if (!resp.ok) return;
       data = await resp.json();
@@ -210,15 +243,24 @@ async function refreshDashboard() {
     applyCurrentFiltersAndRender();
     renderRecentAvatars(currentLeads);
 
-    if (IS_STATIC_PAGES && data.autopilot) {
-      updateStaticAutoPilotState(data.autopilot);
+    if (IS_STATIC_PAGES && data) {
+      updateStaticAutoPilotState(data.autopilot || {}, data.next_target, data.stats, data.generated_at);
+      if (data.conversations) {
+        renderConversationsPayload({ conversations: data.conversations });
+      }
+      if (data.metrics) renderFunnelMetrics(data.metrics);
+      if (data.manual_queue) renderManualQueue(data.manual_queue);
+      if (data.call_list) renderCallList(data.call_list);
+      if (data.daily_reports || data.outreach_logs) {
+        renderEodPayload({ reports: data.daily_reports || [], outreach_logs: data.outreach_logs || [] });
+      }
     }
   } catch (err) {
     console.warn("Poll notice:", err);
   }
 }
 
-function updateStaticAutoPilotState(autopilotState) {
+function updateStaticAutoPilotState(autopilotState, nextTarget, stats, generatedAt) {
   const curEl = document.getElementById("autopilot-cur-target");
   const nextEl = document.getElementById("autopilot-next-target");
   const doneEl = document.getElementById("autopilot-emails-done");
@@ -227,10 +269,20 @@ function updateStaticAutoPilotState(autopilotState) {
   const ping = document.getElementById("autopilot-dot-ping");
   const dot = document.getElementById("autopilot-dot");
 
-  if (curEl) curEl.textContent = `${autopilotState.current_city || "Global Rotation"} • ${autopilotState.current_category || "General"}`;
-  if (nextEl) nextEl.textContent = "Next 4-Hour Cloud AutoPilot Schedule";
+  if (curEl) {
+    const cCity = autopilotState.current_city || nextTarget?.location || "Lyon, France";
+    const cCat = autopilotState.current_category || nextTarget?.category || "restaurant";
+    curEl.textContent = `${cCity} • ${cCat}`;
+  }
+  if (nextEl) {
+    const nLoc = nextTarget?.location || "Next Rotating EU City";
+    const nCat = nextTarget?.category || "Next Niche";
+    nextEl.textContent = `${nLoc} • ${nCat}${generatedAt ? ` (Synced ${generatedAt})` : ""}`;
+  }
+  if (doneEl && stats) doneEl.textContent = stats.emails_today ?? 0;
+  if (targetEl && stats) targetEl.textContent = stats.daily_email_limit ?? 25;
   if (badge) {
-    badge.textContent = "ONLINE & 24/7 AUTONOMOUS (GITHUB ACTIONS)";
+    badge.textContent = "LIVE SYNC • GITHUB ACTIONS (EVERY 15M)";
     badge.className = "px-2 py-0.5 text-[10px] font-bold rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30";
   }
   if (ping) ping.style.display = "inline-flex";
@@ -381,15 +433,44 @@ function updateSystemState(state) {
     txtWa.textContent = state.whatsapp_status?.connected ? "WhatsApp: Active" : "WhatsApp QR";
   }
 
+  const imapBanner = document.getElementById("imap-error-banner");
+  const imapText = document.getElementById("imap-error-text");
+  if (imapBanner) {
+    if (state.imap_status?.imap_auth_failed) {
+      imapBanner.classList.remove("hidden");
+      if (imapText) {
+        imapText.textContent =
+          state.imap_status.imap_error_message ||
+          "Replies are NOT being read: regenerate the Gmail App Password";
+      }
+    } else if (state.outreach_pause_status?.paused) {
+      imapBanner.classList.remove("hidden");
+      if (imapText) {
+        imapText.textContent =
+          `${state.outreach_pause_status.reason} (Paused until ${state.outreach_pause_status.paused_until})`;
+      }
+    } else {
+      imapBanner.classList.add("hidden");
+    }
+  }
+
   const alerts = state.hot_lead_alerts || [];
   if (alerts.length > 0) {
     const latest = alerts[alerts.length - 1];
     if (!seenHotAlertIds.has(latest.id)) {
       seenHotAlertIds.add(latest.id);
+      try {
+        localStorage.setItem("lh_seen_alert_ids", JSON.stringify(Array.from(seenHotAlertIds).slice(-40)));
+      } catch (e) {}
       if (latest.is_deal_won) {
         showDealWonBanner(latest);
       } else {
         showHotLeadBanner(latest);
+      }
+      if ("Notification" in window && Notification.permission === "granted") {
+        new Notification(`New Client Reply: ${latest.business_name}`, {
+          body: latest.client_message || "Client replied!",
+        });
       }
     }
   }
@@ -426,8 +507,9 @@ function dismissHotLeadAlert() {
 }
 
 async function refreshAutoPilotState() {
+  if (IS_STATIC_PAGES) return;
   try {
-    const resp = await fetch("/api/autopilot/state");
+    const resp = await fetch(`${_API_BASE}/api/autopilot/state`);
     if (!resp.ok) return;
     const data = await resp.json();
     if (!data.ok) return;
@@ -538,8 +620,8 @@ function renderGeexLeadsList(leads) {
       const rightMetric = isHot
         ? `<span class="text-emerald-500 font-extrabold text-sm">🔥 HOT LEAD</span>`
         : isHigh
-        ? `<span class="text-rose-500 font-extrabold text-sm">No Website</span>`
-        : `<span class="text-emerald-500 font-extrabold text-sm">Score ${lead.audit_score}%</span>`;
+        ? `<span class="text-rose-500 font-extrabold text-sm">Lead ${lead.lead_score ?? 0}</span>`
+        : `<span class="text-emerald-500 font-extrabold text-sm">Lead ${lead.lead_score ?? 0}</span>`;
 
       const handleText = lead.email || lead.phone || lead.website || "Local Prospect";
       const demoUrl = lead.demo_url || (IS_STATIC_PAGES ? "" : `/preview/${lead.id}`);
@@ -566,6 +648,12 @@ function renderGeexLeadsList(leads) {
       const signalBadge = signalText
         ? `<span class="inline-block mt-1 px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-[10px] font-extrabold">${escapeHtml(signalText)}</span>`
         : "";
+      const countryLangBadge = lead.country
+        ? `<span class="inline-block mt-1 px-2 py-0.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-[10px] font-bold">${escapeHtml(lead.country)}/${escapeHtml(lead.language || "en")}</span>`
+        : "";
+      const compBadge = lead.compliance_reason && (lead.compliance_status === "BLOCKED" || lead.compliance_status === "MANUAL_ONLY")
+        ? `<span title="${escapeHtml(lead.compliance_reason)}" class="inline-block mt-1 px-2 py-0.5 rounded-full bg-rose-50 border border-rose-200 text-rose-700 text-[10px] font-bold">${escapeHtml(lead.compliance_status)}: ${escapeHtml(lead.compliance_reason.slice(0, 42))}</span>`
+        : "";
       const igBadge = igHandle
         ? `<a href="${escapeHtml(rawIg)}" target="_blank" class="inline-block mt-1 ml-1 px-2 py-0.5 rounded-full bg-pink-50 border border-pink-200 text-pink-700 hover:bg-pink-600 hover:text-white text-[10px] font-extrabold transition">📸 ${escapeHtml(igHandle)}</a>`
         : "";
@@ -582,7 +670,7 @@ function renderGeexLeadsList(leads) {
               <div class="text-[11px] text-slate-400 truncate">
                 ★ ${lead.rating || "4.7"} (${lead.reviews_count || 0}) • ${escapeHtml(lead.location)}
               </div>
-              <div class="flex items-center flex-wrap gap-1">${signalBadge}${igBadge}</div>
+              <div class="flex items-center flex-wrap gap-1">${countryLangBadge}${signalBadge}${igBadge}${compBadge}</div>
             </div>
           </div>
 
@@ -901,7 +989,11 @@ async function sendCustomerPortalChat() {
 // ----------------------------------------------------------------------------
 function renderLiveLogs(logs) {
   const box = document.getElementById("live-logs-box");
-  if (!box || !logs || logs.length === 0) return;
+  if (!box) return;
+  if (!logs || logs.length === 0) {
+    box.innerHTML = `<div class="text-slate-400">System ready — waiting for first European AutoPilot cycle...</div>`;
+    return;
+  }
 
   box.innerHTML = logs
     .map((item) => {
@@ -926,7 +1018,10 @@ let globalPresetsData = { locations: {}, categories: {}, hot_presets: [] };
 
 async function loadGlobalPresets() {
   try {
-    const resp = await fetch("/api/presets/locations-categories");
+    const url = IS_STATIC_PAGES
+      ? "./data/presets.json?t=" + Date.now()
+      : `${_API_BASE}/api/presets/locations-categories`;
+    const resp = await fetch(url);
     if (!resp.ok) return;
     globalPresetsData = await resp.json();
 
@@ -948,10 +1043,11 @@ async function loadGlobalPresets() {
     // Populate Country dropdown
     const countrySel = document.getElementById("select-country");
     if (countrySel && globalPresetsData.locations) {
-      countrySel.innerHTML = Object.keys(globalPresetsData.locations)
-        .map((k) => {
+      const countryKeys = Object.keys(globalPresetsData.locations);
+      countrySel.innerHTML = countryKeys
+        .map((k, idx) => {
           const loc = globalPresetsData.locations[k];
-          return `<option value="${k}" ${k === "CA" ? "selected" : ""}>${loc.flag} ${loc.country}</option>`;
+          return `<option value="${k}" ${idx === 0 ? "selected" : ""}>${loc.flag} ${loc.country}</option>`;
         })
         .join("") + `<option value="CUSTOM">🌐 Custom Location</option>`;
       onGlobalCountryChange();
@@ -1282,14 +1378,38 @@ async function simulateReplyFromModal() {
 // 24/7 AI INBOX, EOD, SETTINGS & HELPERS
 // ----------------------------------------------------------------------------
 async function loadConversations() {
-  const resp = await fetch("/api/conversations");
+  if (IS_STATIC_PAGES && staticDashboardData) {
+    renderConversationsPayload({ conversations: staticDashboardData.conversations || [] });
+    return;
+  }
+  const resp = await fetch(`${_API_BASE}/api/conversations`);
   if (!resp.ok) return;
   const data = await resp.json();
+  renderConversationsPayload(data);
+}
+
+function renderConversationsPayload(data) {
   groupedConversations = data.conversations || [];
 
+  const replyLeadCount = groupedConversations.filter((l) =>
+    (l.messages || []).some((m) => m.sender === "CLIENT" && !["AUTO_REPLY", "BOUNCE"].includes((m.detected_intent || "").toUpperCase()))
+  ).length;
+  const sidebarBadge = document.getElementById("sidebar-hot-badge");
+  if (sidebarBadge) {
+    if (replyLeadCount > 0) {
+      sidebarBadge.textContent = replyLeadCount;
+      sidebarBadge.classList.remove("hidden");
+    } else {
+      sidebarBadge.classList.add("hidden");
+    }
+  }
+
   const listEl = document.getElementById("chat-threads-list");
+  if (!listEl) return;
   if (groupedConversations.length === 0) {
     listEl.innerHTML = `<p class="text-xs text-slate-400 p-6 text-center">No conversations yet.</p>`;
+    const box = document.getElementById("chat-messages-box");
+    if (box) box.innerHTML = `<p class="text-xs text-slate-400 p-6 text-center">Waiting for first client reply...</p>`;
     return;
   }
 
@@ -1417,16 +1537,33 @@ function renderWaModal(wa) {
 }
 
 async function loadEodReports() {
-  const resp = await fetch("/api/eod-reports");
+  if (IS_STATIC_PAGES && staticDashboardData) {
+    renderEodPayload({
+      reports: staticDashboardData.daily_reports || [],
+      outreach_logs: staticDashboardData.outreach_logs || [],
+    });
+    return;
+  }
+  const resp = await fetch(`${_API_BASE}/api/eod-reports`);
   if (!resp.ok) return;
   const data = await resp.json();
-  if (data.reports?.length > 0) {
-    document.getElementById("eod-markdown-preview").textContent = data.reports[0].summary_markdown;
+  renderEodPayload(data);
+}
+
+function renderEodPayload(data) {
+  const prevEl = document.getElementById("eod-markdown-preview");
+  if (prevEl) {
+    prevEl.textContent =
+      data.reports?.length > 0
+        ? data.reports[0].summary_markdown
+        : "No EOD reports generated yet for the fresh European campaign.";
   }
   const listEl = document.getElementById("eod-outreach-list");
-  listEl.innerHTML = (data.outreach_logs || [])
-    .map(
-      (l) => `
+  if (!listEl) return;
+  listEl.innerHTML =
+    (data.outreach_logs || [])
+      .map(
+        (l) => `
       <div class="p-3 rounded-xl bg-white flex items-center justify-between">
         <div>
           <div class="font-bold text-slate-800">${escapeHtml(l.business_name || "Lead")} (${escapeHtml(l.channel)})</div>
@@ -1435,17 +1572,174 @@ async function loadEodReports() {
         <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-700">${escapeHtml(l.delivery_status)}</span>
       </div>
     `
-    )
-    .join("");
+      )
+      .join("") || `<div class="text-center text-slate-400 py-6">No outreach emails dispatched yet.</div>`;
 }
 
 async function generateEodNow() {
-  const resp = await fetch("/api/eod-reports/generate", { method: "POST" });
+  if (IS_STATIC_PAGES) return;
+  const resp = await fetch(`${_API_BASE}/api/eod-reports/generate`, { method: "POST" });
   const data = await resp.json();
   if (data.report?.summary_markdown) {
     document.getElementById("eod-markdown-preview").textContent = data.report.summary_markdown;
   }
   await loadEodReports();
+}
+
+async function loadChannelsAndMetrics() {
+  if (IS_STATIC_PAGES && staticDashboardData) {
+    if (staticDashboardData.metrics) renderFunnelMetrics(staticDashboardData.metrics);
+    renderManualQueue(staticDashboardData.manual_queue || []);
+    renderCallList(staticDashboardData.call_list || []);
+    return;
+  }
+  try {
+    const [mResp, mqResp, clResp] = await Promise.all([
+      fetch(`${_API_BASE}/metrics`),
+      fetch(`${_API_BASE}/api/manual-queue`),
+      fetch(`${_API_BASE}/api/call-list`),
+    ]);
+    if (mResp.ok) renderFunnelMetrics(await mResp.json());
+    if (mqResp.ok) renderManualQueue((await mqResp.json()).items || []);
+    if (clResp.ok) renderCallList((await clResp.json()).items || []);
+  } catch (e) {
+    console.debug("Channels/Metrics load notice:", e);
+  }
+}
+
+function renderFunnelMetrics(data) {
+  const t = data.totals || {};
+  const kpis = [
+    ["Sent", t.sent || 0],
+    ["Delivered", t.delivered || 0],
+    ["Bounced", t.bounced || 0],
+    ["Auto-Replies", t.auto_replies || 0],
+    ["Human Replies", t.human_replies || 0],
+    ["Interested", t.interested || 0],
+    ["Meetings", t.meetings || 0],
+    ["Clients", t.clients || 0],
+  ];
+  const totEl = document.getElementById("metrics-totals-row");
+  if (totEl) {
+    totEl.innerHTML = kpis
+      .map(
+        ([label, val]) => `
+        <div class="p-2.5 rounded-xl bg-[#f8f7fc] border border-slate-100">
+          <div class="text-[10px] font-bold text-slate-400 uppercase">${escHtml(label)}</div>
+          <div class="text-lg font-extrabold text-slate-800">${val}</div>
+        </div>`
+      )
+      .join("");
+  }
+  const renderRows = (rows, keyField) =>
+    (rows || [])
+      .map(
+        (r) => `<tr class="border-b border-slate-100">
+          <td class="py-1 font-bold text-slate-700">${escHtml(r[keyField])}</td>
+          <td>${r.sent}</td><td>${r.delivered}</td><td>${r.bounced}</td>
+          <td>${r.auto_replies}</td><td>${r.human_replies}</td>
+          <td class="font-bold text-emerald-600">${r.interested}</td>
+          <td>${r.meetings}</td>
+          <td class="font-bold text-purple-700">${r.clients}</td>
+        </tr>`
+      )
+      .join("") || `<tr><td colspan="9" class="py-3 text-center text-slate-400">No data yet</td></tr>`;
+
+  const cTbody = document.getElementById("metrics-country-tbody");
+  if (cTbody) cTbody.innerHTML = renderRows(data.by_country, "country");
+  const catTbody = document.getElementById("metrics-category-tbody");
+  if (catTbody) catTbody.innerHTML = renderRows(data.by_category, "category");
+}
+
+function renderManualQueue(items) {
+  const el = document.getElementById("manual-queue-container");
+  if (!el) return;
+  if (!items.length) {
+    el.innerHTML = `<div class="text-center text-slate-400 py-8">No manual-only or no-email leads queued right now.</div>`;
+    return;
+  }
+  el.innerHTML = items
+    .map(
+      (l) => `
+      <div class="p-3.5 rounded-xl bg-[#f8f7fc] border border-slate-200 space-y-2">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="font-extrabold text-slate-800">${escHtml(l.business_name)}</span>
+            <span class="ml-1.5 text-[10px] px-1.5 py-0.5 rounded bg-slate-200 text-slate-700 font-bold">${escHtml(l.country || "-")} / ${escHtml((l.detected_language || l.language || "en").toUpperCase())}</span>
+            <span class="ml-1 text-[10px] font-bold text-purple-700">Score ${l.lead_score ?? 0}</span>
+          </div>
+          <span class="text-[11px] font-mono text-slate-600">${escHtml(l.phone)}</span>
+        </div>
+        <textarea id="mq-msg-${l.id}" rows="3" class="w-full p-2 rounded-lg bg-white border border-slate-200 text-[11px] text-slate-700">${escHtml(l.whatsapp_message || "")}</textarea>
+        <div class="flex flex-wrap gap-1.5">
+          <button onclick="copyManualScript(${l.id})" class="px-2.5 py-1 rounded-lg bg-slate-200 hover:bg-slate-300 font-bold text-slate-700">📋 Copy message</button>
+          ${l.wa_me_url ? `<a href="${escHtml(l.wa_me_url)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-emerald-500 hover:bg-emerald-600 text-white font-bold">💬 Open wa.me</a>` : ""}
+          <button onclick="markManualQueue(${l.id}, 'contacted')" class="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white font-bold">✅ Mark contacted</button>
+          <button onclick="markManualQueue(${l.id}, 'replied')" class="px-2.5 py-1 rounded-lg bg-purple-600 hover:bg-purple-700 text-white font-bold">🗣️ Mark replied</button>
+        </div>
+      </div>`
+    )
+    .join("");
+}
+
+function copyManualScript(leadId) {
+  const ta = document.getElementById(`mq-msg-${leadId}`);
+  if (!ta) return;
+  navigator.clipboard?.writeText(ta.value);
+}
+
+async function markManualQueue(leadId, action) {
+  const note = document.getElementById(`mq-msg-${leadId}`)?.value || "";
+  await fetch(`/api/manual-queue/${leadId}/mark`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ action, note }),
+  });
+  loadChannelsAndMetrics();
+}
+
+function renderCallList(items) {
+  const el = document.getElementById("call-list-container");
+  if (!el) return;
+  if (!items.length) {
+    el.innerHTML = `<div class="text-center text-slate-400 py-8">No callable leads found yet.</div>`;
+    return;
+  }
+  el.innerHTML = items
+    .map(
+      (l) => `
+      <div class="p-3.5 rounded-xl bg-[#f8f7fc] border border-slate-200 space-y-2">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="font-extrabold text-slate-800">${escHtml(l.business_name)}</span>
+            <span class="ml-1 text-[10px] px-1.5 py-0.5 rounded bg-purple-100 text-purple-700 font-bold">Score ${l.lead_score ?? 0}</span>
+            <span class="ml-1 text-[10px] text-slate-500">${escHtml(l.country || "")} • ${escHtml(l.category || "")}</span>
+          </div>
+          <a href="tel:${escHtml(l.phone)}" class="text-xs font-mono font-bold text-indigo-700 underline">${escHtml(l.phone)}</a>
+        </div>
+        <div class="p-2 rounded-lg bg-white border border-slate-200 text-[11px] text-slate-700 whitespace-pre-line">${escHtml(l.call_opener || "")}</div>
+        <div class="flex items-center justify-between gap-2">
+          <label class="text-[11px] font-bold text-slate-500">Call Result:</label>
+          <select onchange="saveCallResult(${l.id}, this.value)" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-700">
+            <option value="" ${!l.call_result ? "selected" : ""}>-- Select Outcome --</option>
+            <option value="no_answer" ${l.call_result === "no_answer" ? "selected" : ""}>No answer</option>
+            <option value="call_back" ${l.call_result === "call_back" ? "selected" : ""}>Call back</option>
+            <option value="interested" ${l.call_result === "interested" ? "selected" : ""}>Interested (Hot Lead)</option>
+            <option value="not_interested" ${l.call_result === "not_interested" ? "selected" : ""}>Not interested (Opt-out)</option>
+          </select>
+        </div>
+      </div>`
+    )
+    .join("");
+}
+
+async function saveCallResult(leadId, result) {
+  await fetch(`/api/call-list/${leadId}/result`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ result, notes: "" }),
+  });
+  loadChannelsAndMetrics();
 }
 
 async function loadSettingsAndKnowledge() {
@@ -1468,6 +1762,11 @@ async function saveEnvSettings() {
     "GEMINI_FAST_MODEL",
     "GMAIL_ADDRESS",
     "GMAIL_APP_PASSWORD",
+    "SMTP_HOST",
+    "SMTP_PORT",
+    "SMTP_USER",
+    "SENDER_EMAIL",
+    "DKIM_SELECTOR",
     "MY_PERSONAL_EMAIL",
     "SEND_LEAD_REPORTS_TO_OWNER",
     "AGENCY_NAME",
@@ -1503,11 +1802,53 @@ async function saveKnowledgeBase() {
   alert("Updated agency_knowledge.txt!");
 }
 
+async function importSuppressionList() {
+  const el = document.getElementById("suppression-import-text");
+  const entries = (el?.value || "").trim();
+  if (!entries) return;
+  const resp = await fetch("/api/suppression/import", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ entries, reason: "MANUAL_IMPORT" }),
+  });
+  const data = await resp.json();
+  if (data.ok) {
+    if (el) el.value = "";
+    alert(`Imported ${data.imported || 0} entry/entries into suppression list.`);
+    refreshDashboard();
+  }
+}
+
 async function runFollowUpSequence() {
   const resp = await fetch("/api/outreach/followup", { method: "POST" });
   const data = await resp.json();
   await refreshDashboard();
   alert(`Follow-up #2 sent to ${data.sent_count || 0} leads!`);
+}
+
+async function runPreflightChecks() {
+  const box = document.getElementById("preflight-result-box");
+  if (box) {
+    box.classList.remove("hidden");
+    box.innerHTML = "Running SPF / DKIM / DMARC / SMTP / IMAP preflight...";
+  }
+  const resp = await fetch("/api/preflight");
+  const d = await resp.json();
+  if (!box) return;
+  const badge = (ok) => (ok ? '<span class="text-emerald-600 font-bold">OK</span>' : '<span class="text-rose-600 font-bold">FAIL</span>');
+  box.innerHTML = `
+    <div><b>Sender:</b> ${escHtml(d.sender_email || "unconfigured")} (${escHtml(d.sender_domain || "-")}) | <b>Accounts:</b> ${d.accounts_count || 0}</div>
+    <div><b>DRY_RUN:</b> ${d.dry_run ? '<span class="text-amber-600 font-bold">TRUE (Safe Mode)</span>' : '<span class="text-emerald-600 font-bold">FALSE (LIVE)</span>'} | <b>Today:</b> ${d.emails_today}/${d.effective_daily_cap} (Warm-up Day ${d.warmup_day}, start ${escHtml(d.warmup_start_date)})</div>
+    <div><b>DNS:</b> SPF ${badge(d.spf_ok)} | DKIM ${badge(d.dkim_ok)} (${escHtml(d.dkim_selector || "none")}) | DMARC ${badge(d.dmarc_ok)}</div>
+    <div><b>Login:</b> SMTP ${badge(d.smtp_ok)} | IMAP ${badge(d.imap_ok)}</div>
+    ${d.outreach_paused ? `<div class="text-rose-600 font-bold">🛑 ${escHtml(d.pause_reason)} (until ${escHtml(d.paused_until)}) <button onclick="resumeOutreachPause()" class="underline ml-2">Resume</button></div>` : ""}
+  `;
+}
+
+async function resumeOutreachPause() {
+  await fetch("/api/preflight/resume", { method: "POST" });
+  runPreflightChecks();
+  refreshDashboard();
 }
 
 async function runLiveDiagnostics() {
