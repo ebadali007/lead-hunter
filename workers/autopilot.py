@@ -167,8 +167,36 @@ class AutoPilotEngine:
                             f"📬 [FOLLOW-UP #{step}] Dispatched sequence email ({res.get('status')}) to '{f_lead.get('business_name')}' at {f_email}",
                         )
 
+        # 1.6. Dispatch initial outreach for already-AUDITED leads deferred earlier by OUTSIDE_SEND_WINDOW
+        pending_sent = 0
+        if emails_today + followup_sent < daily_limit:
+            pending_initial = db.get_pending_initial_outreach_leads(
+                min_score=settings.LEAD_SCORE_THRESHOLD,
+                limit=min(5, daily_limit - emails_today - followup_sent),
+            )
+            for p_lead in pending_initial:
+                p_email = (p_lead.get("email") or "").strip()
+                if not p_email:
+                    continue
+                res = await email_worker.send_email(
+                    lead_id=p_lead["id"],
+                    to_email=p_email,
+                    subject=p_lead.get("draft_email_subject") or f"site web pour {p_lead.get('business_name')}",
+                    body=p_lead.get("draft_email_body") or "",
+                    is_reply=False,
+                    is_followup=False,
+                    now_dt=now_dt,
+                )
+                if res.get("ok"):
+                    pending_sent += 1
+                    db.log_activity(
+                        "SUCCESS",
+                        "AUTOPILOT",
+                        f"✉️ [DEFERRED QUEUE] Email dispatched ({res.get('status')}) to '{p_lead.get('business_name')}' at {p_email}",
+                    )
+
         # 2. Check if daily quota already achieved
-        emails_today += followup_sent
+        emails_today += followup_sent + pending_sent
         if emails_today >= daily_limit:
             msg = f"Daily outreach goal of {daily_limit} emails already achieved for today ({today})! Standing by to handle replies."
             db.log_activity("SUCCESS", "AUTOPILOT", msg)
@@ -183,7 +211,7 @@ class AutoPilotEngine:
 
         # 3. Calculate how many leads to hunt in this batch
         remaining_quota = daily_limit - emails_today
-        needed_in_batch = min(max(1, batch_limit - followup_sent), remaining_quota)
+        needed_in_batch = min(max(1, batch_limit - followup_sent - pending_sent), remaining_quota)
 
         # 4. Pick next rotating target
         target_info = self.get_next_target()

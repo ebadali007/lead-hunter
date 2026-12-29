@@ -1157,6 +1157,42 @@ class DatabaseManager:
             ).fetchall()
             return [dict(r) for r in rows]
 
+    def get_pending_initial_outreach_leads(
+        self, min_score: int = 40, limit: int = 5
+    ) -> List[Dict[str, Any]]:
+        """
+        Return high-score AUDITED leads that have not yet received an initial email
+        (for example leads scraped outside Mon-Fri business hours).
+        """
+        with self.get_conn() as conn:
+            rows = conn.execute(
+                """
+                SELECT *
+                FROM leads
+                WHERE status = 'AUDITED'
+                  AND email_sent = 0
+                  AND do_not_contact = 0
+                  AND TRIM(COALESCE(email, '')) != ''
+                  AND lead_score >= ?
+                  AND compliance_status NOT IN ('MANUAL_ONLY', 'BLOCKED')
+                  AND TRIM(COALESCE(draft_email_body, '')) != ''
+                ORDER BY lead_score DESC, id ASC
+                LIMIT ?
+                """,
+                (int(min_score), int(limit)),
+            ).fetchall()
+            out: List[Dict[str, Any]] = []
+            for r in rows:
+                d = dict(r)
+                try:
+                    rep = json.loads(d.get("audit_report_json") or "{}")
+                except Exception:
+                    rep = {}
+                if not rep.get("skip_outreach"):
+                    d["audit_report"] = rep
+                    out.append(d)
+            return out
+
     def get_leads_needing_followup(
         self,
         min_hours: Optional[int] = None,

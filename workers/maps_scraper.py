@@ -210,9 +210,22 @@ def clean_emails(raw_emails: Set[str], business_domain: str = "", check_mx: bool
     """Validate syntax, reject placeholder/disposable emails, optionally check MX, and rank owner/info first."""
     valid: List[str] = []
     for em in raw_emails:
-        e = unquote_plus(em or "").strip().lower().strip(".,;:()<>[]\"'")
+        raw = unquote_plus(em or "")
+        raw = raw.replace("\\u003a", ":").replace("\\u003e", "").replace("&#58;", ":")
+        e = raw.strip().lower().strip(".,;:()<>[]\"'")
         if e.startswith("mailto:"):
             e = e[7:]
+        elif e.startswith("mailto") and "@" in e:
+            after_mailto = e[6:]
+            if any(
+                after_mailto.startswith(p)
+                for p in (
+                    "contact@", "info@", "bonjour@", "hello@", "hola@", "ciao@",
+                    "salut@", "sales@", "office@", "admin@", "booking@", "reservation@",
+                    "reservations@", "support@", "mail@", "direction@", "team@", "owner@",
+                )
+            ):
+                e = after_mailto
         e = e.split("?")[0]
         if len(e) < 6 or len(e) > 100 or e.count("@") != 1:
             continue
