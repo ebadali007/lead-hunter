@@ -24,12 +24,12 @@ class Settings:
 
         # AI Brain
         self.GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "").strip()
-        self.GEMINI_COMPLEX_MODEL: str = os.getenv("GEMINI_COMPLEX_MODEL", "gemini-3.8-flash").strip()
-        self.GEMINI_FAST_MODEL: str = os.getenv("GEMINI_FAST_MODEL", "gemini-3.5-flash-lite").strip()
-        self.GEMINI_FALLBACK_MODEL: str = os.getenv("GEMINI_FALLBACK_MODEL", "gemini-2.5-flash").strip()
+        self.GEMINI_COMPLEX_MODEL: str = os.getenv("GEMINI_COMPLEX_MODEL", "gemini-3-flash-preview").strip()
+        self.GEMINI_FAST_MODEL: str = os.getenv("GEMINI_FAST_MODEL", "gemini-3.1-flash-lite").strip()
+        self.GEMINI_FALLBACK_MODEL: str = os.getenv("GEMINI_FALLBACK_MODEL", "gemini-flash-lite-latest").strip()
 
         self.GROQ_API_KEY: str = os.getenv("GROQ_API_KEY", "").strip()
-        self.GROQ_MODEL: str = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile").strip()
+        self.GROQ_MODEL: str = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b").strip()
 
         # Email / SMTP / IMAP Automation (supports custom-domain SMTP/Workspace/Zoho & Gmail fallback)
         self.GMAIL_ADDRESS: str = os.getenv("GMAIL_ADDRESS", "").strip()

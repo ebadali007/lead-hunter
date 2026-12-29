@@ -35,6 +35,7 @@ class AutoPilotEngine:
 
     def __init__(self):
         self.is_running = False
+        self.cycle_in_progress: bool = False
 
     def get_next_target(self) -> Dict[str, Any]:
         """Fetch the next target city & local-language category strictly from TARGET_COUNTRIES."""
@@ -54,6 +55,26 @@ class AutoPilotEngine:
         }
 
     async def run_cycle(
+        self,
+        batch_limit: int = 10,
+        is_cloud: bool = False,
+        now_dt: Optional[datetime] = None,
+    ) -> Dict[str, Any]:
+        if self.cycle_in_progress:
+            return {
+                "ok": False,
+                "status": "ALREADY_RUNNING",
+                "message": "AutoPilot cycle is already in progress!",
+            }
+        self.cycle_in_progress = True
+        try:
+            return await self._run_cycle_impl(
+                batch_limit=batch_limit, is_cloud=is_cloud, now_dt=now_dt
+            )
+        finally:
+            self.cycle_in_progress = False
+
+    async def _run_cycle_impl(
         self,
         batch_limit: int = 10,
         is_cloud: bool = False,

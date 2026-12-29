@@ -248,18 +248,28 @@ def canonical_place_url(href: str) -> str:
 
 
 async def launch_browser(playwright, headless: bool = True):
-    """Launch installed Chrome, then Edge, then Playwright's bundled Chromium."""
+    """Launch Playwright bundled Chromium first, then Edge, then Chrome, verifying new_context() works."""
     launch_args = ["--disable-blink-features=AutomationControlled", "--no-sandbox", "--disable-dev-shm-usage"]
     last_error: Optional[Exception] = None
-    for channel in ("chrome", "msedge", None):
+    for channel in (None, "msedge", "chrome"):
+        browser = None
         try:
             if channel:
-                return await playwright.chromium.launch(channel=channel, headless=headless, args=launch_args)
-            return await playwright.chromium.launch(headless=headless, args=launch_args)
+                browser = await playwright.chromium.launch(channel=channel, headless=headless, args=launch_args)
+            else:
+                browser = await playwright.chromium.launch(headless=headless, args=launch_args)
+            probe = await browser.new_context()
+            await probe.close()
+            return browser
         except Exception as exc:
             last_error = exc
+            if browser is not None:
+                try:
+                    await browser.close()
+                except Exception:
+                    pass
             continue
-    raise RuntimeError(f"Could not launch Chrome/Edge/Chromium: {last_error}")
+    raise RuntimeError(f"Could not launch Chromium/Edge/Chrome: {last_error}")
 
 
 class GoogleMapsScraper:

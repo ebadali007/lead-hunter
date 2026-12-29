@@ -32,10 +32,10 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Set up Python 3.11
+      - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
           cache: 'pip'
 
       - name: Install System Dependencies & Python Libraries
@@ -59,7 +59,7 @@ jobs:
           DAILY_EMAIL_LIMIT: "25"
           HARD_MAX_EMAIL_LIMIT: "40"
           AUTOPILOT_ENABLED: "true"
-          DRY_RUN: ${{ vars.DRY_RUN || 'true' }}
+          DRY_RUN: ${{ vars.DRY_RUN || 'false' }}
           SEND_LEAD_REPORTS_TO_OWNER: "false"
           MIN_OUTREACH_DELAY_SECONDS: "180"
           MAX_OUTREACH_DELAY_SECONDS: "540"
@@ -80,4 +80,4 @@ jobs:
           git config --global user.name "Lead Hunter 24/7 Cloud Bot"
           git config --global user.email "bot@leadhunter.cloud"
           git add lead_hunter.db docs/ screenshots/ static/screenshots/ agency_knowledge.txt || true
-          git diff --staged --quiet || (git commit -m "chore(cloud): save autonomous leads, screenshots, docs & rotation state [skip ci]" && git push)
+          git diff --staged --quiet || (git commit -m "chore(cloud): save autonomous leads, screenshots, docs & rotation state [skip ci]" && git pull --rebase origin main && git push)

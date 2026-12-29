@@ -327,18 +327,25 @@ class AutomationOrchestrator:
 
                     # PRIORITY 1: If email exists, always choose Email first (Sent directly to client only)
                     if lead_email:
-                        await email_worker.send_email(
+                        send_res = await email_worker.send_email(
                             lead_id=lead_id,
                             to_email=lead_email,
                             subject=audited_lead.get("draft_email_subject", f"Quick idea for {lead['business_name']}"),
                             body=audited_lead.get("draft_email_body", ""),
                             is_reply=False,
                         )
-                        db.log_activity(
-                            "SUCCESS",
-                            "OUTREACH",
-                            f"Priority Channel Selected (EMAIL): Dispatched directly to client '{lead['business_name']}' at {lead_email}. All audit details & screenshots saved to Dashboard.",
-                        )
+                        if send_res.get("ok"):
+                            db.log_activity(
+                                "SUCCESS",
+                                "OUTREACH",
+                                f"Priority Channel Selected (EMAIL, {send_res.get('status')}): Dispatched directly to client '{lead['business_name']}' at {lead_email}. All audit details & screenshots saved to Dashboard.",
+                            )
+                        else:
+                            db.log_activity(
+                                "WARN",
+                                "OUTREACH",
+                                f"Email NOT sent for '{lead['business_name']}' ({lead_email}) -> {send_res.get('status')}: {send_res.get('error')}",
+                            )
                     # PRIORITY 2: If no email found on website, place into semi-manual phone/WhatsApp queue (NO auto-send)
                     elif lead_phone:
                         db.update_lead_compliance(

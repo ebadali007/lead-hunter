@@ -208,6 +208,7 @@ class GmailWorker:
       <a href="mailto:{sender_email}" style="color:#6366f1;text-decoration:none;">{sender_email}</a>
     </div>"""
 
+        wa_digits = re.sub(r"\D", "", settings.AGENCY_OWNER_WHATSAPP or "")
         return f"""<!DOCTYPE html>
 <html>
 <head>
@@ -324,6 +325,7 @@ class GmailWorker:
             ]
         )
 
+        wa_digits = re.sub(r"\D", "", settings.AGENCY_OWNER_WHATSAPP or "")
         return f"""<!DOCTYPE html>
 <html>
 <head>
@@ -427,7 +429,7 @@ class GmailWorker:
         <strong style="color:#0f172a;font-size:14px;">{html_lib.escape(settings.SENDER_NAME)}</strong><br/>
         {html_lib.escape(settings.AGENCY_NAME)}<br/>
         📧 Direct Email: <a href="mailto:{html_lib.escape(settings.GMAIL_ADDRESS)}" style="color:#7c4dff;text-decoration:none;">{html_lib.escape(settings.GMAIL_ADDRESS)}</a><br/>
-        WhatsApp / Direct Call: <a href="https://wa.me/{re.sub(r'\\D', '', settings.AGENCY_OWNER_WHATSAPP or '')}" style="color:#059669;text-decoration:none;font-weight:600;">{html_lib.escape(settings.AGENCY_OWNER_WHATSAPP)}</a><br/>
+        WhatsApp / Direct Call: <a href="https://wa.me/{wa_digits}" style="color:#059669;text-decoration:none;font-weight:600;">{html_lib.escape(settings.AGENCY_OWNER_WHATSAPP)}</a><br/>
         <span style="font-size:11px;color:#94a3b8;">Custom Websites • Commission-Free Online Ordering • iOS & Android Mobile Apps • AI Software</span>
       </div>
 
@@ -940,6 +942,7 @@ class GmailWorker:
             </div>
             """
 
+        wa_digits = re.sub(r"\D", "", settings.AGENCY_OWNER_WHATSAPP or "")
         return f"""<!DOCTYPE html>
 <html>
 <head>

@@ -503,7 +503,7 @@ async def api_toggle_autopilot():
 
 @app.post("/api/autopilot/run-now")
 async def api_run_autopilot_now():
-    if autopilot.is_running:
+    if autopilot.cycle_in_progress:
         return {"ok": False, "message": "AutoPilot cycle is already in progress!"}
     
     asyncio.create_task(autopilot.run_cycle(batch_limit=10, is_cloud=False))
@@ -762,19 +762,22 @@ async def api_run_diagnostics():
     gmail_error = ""
 
     if settings.is_gmail_configured():
-        pwd = settings.GMAIL_APP_PASSWORD.replace(" ", "")
+        smtp_user = (settings.SMTP_USER or settings.GMAIL_ADDRESS).strip()
+        smtp_pwd = (settings.SMTP_PASSWORD or settings.GMAIL_APP_PASSWORD).replace(" ", "")
+        imap_user = (settings.IMAP_USER or smtp_user).strip()
+        imap_pwd = (settings.IMAP_PASSWORD or smtp_pwd).replace(" ", "")
         try:
             with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT, timeout=12) as server:
                 server.ehlo()
                 server.starttls()
-                server.login(settings.GMAIL_ADDRESS, pwd)
+                server.login(smtp_user, smtp_pwd)
                 smtp_ok = True
         except Exception as exc:
             gmail_error = f"SMTP: {exc}"
 
         try:
             mail = imaplib.IMAP4_SSL(settings.IMAP_HOST, settings.IMAP_PORT)
-            mail.login(settings.GMAIL_ADDRESS, pwd)
+            mail.login(imap_user, imap_pwd)
             mail.logout()
             imap_ok = True
         except Exception as exc:

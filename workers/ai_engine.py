@@ -184,13 +184,14 @@ class AIEngine:
         if time.time() < self._gemini_cooldown_until:
             return None
 
-        # Quick check: standard Google AI Studio keys begin with 'AIza'
-        if not settings.GEMINI_API_KEY.startswith("AIza"):
-            self._gemini_cooldown_until = time.time() + 300
-            return None
-
-        candidates = [model_name]
-        for fallback in [settings.GEMINI_FALLBACK_MODEL, "gemini-2.5-flash", "gemini-2.0-flash"]:
+        candidates = []
+        for fallback in [
+            model_name,
+            settings.GEMINI_FALLBACK_MODEL,
+            "gemini-3-flash-preview",
+            "gemini-3.1-flash-lite",
+            "gemini-flash-lite-latest",
+        ]:
             if fallback and fallback not in candidates:
                 candidates.append(fallback)
 
@@ -212,9 +213,11 @@ class AIEngine:
                         candidates_list = data.get("candidates", [])
                         if candidates_list:
                             parts = candidates_list[0].get("content", {}).get("parts", [])
-                            if parts and "text" in parts[0]:
+                            non_thought = [p for p in parts if "text" in p and not p.get("thought")]
+                            chosen = non_thought[0] if non_thought else next((p for p in parts if "text" in p), None)
+                            if chosen:
                                 self.last_active_provider = f"Gemini ({candidate})"
-                                return parts[0]["text"]
+                                return chosen["text"]
                     elif resp.status_code in (400, 401, 403):
                         # Invalid API key or permission disabled; activate 5-min circuit breaker
                         self._gemini_cooldown_until = time.time() + 300
@@ -230,7 +233,7 @@ class AIEngine:
                     elif resp.status_code == 404:
                         continue
                 except Exception:
-                    break
+                    continue
 
         return None
 
@@ -240,16 +243,14 @@ class AIEngine:
         if not settings.is_groq_configured():
             return None
 
-        # Dynamic model routing on Groq:
-        # Complex Audit -> llama-3.3-70b-versatile
-        # Fast Sales Reply / Filtering -> llama-3.1-8b-instant (with 70b fallback)
+        # Dynamic model routing on Groq
         primary_groq = (
-            settings.GROQ_MODEL or "openai/gpt-oss-20b"
+            settings.GROQ_MODEL or "openai/gpt-oss-120b"
             if use_complex_model
             else "openai/gpt-oss-20b"
         )
         groq_candidates = []
-        for candidate in [primary_groq, "openai/gpt-oss-20b", "openai/gpt-oss-120b", "llama-3.3-70b-versatile"]:
+        for candidate in [primary_groq, "openai/gpt-oss-20b", "openai/gpt-oss-120b", "qwen/qwen3.8-27b"]:
             if candidate and candidate not in groq_candidates:
                 groq_candidates.append(candidate)
 

@@ -171,6 +171,14 @@ def export_pages_data():
             html_text = html_text.replace('src="/static/app.js"', 'src="./app.js"')
             html_text = html_text.replace('href="/static/', 'href="./')
             html_text = html_text.replace('src="/static/', 'src="./')
+            if (docs_dir / "motion-director.js").exists() and "motion-director.js" not in html_text:
+                motion_scripts = (
+                    '  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>\n'
+                    '  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>\n'
+                    '  <script src="./app.js"></script>\n'
+                    '  <script src="./motion-director.js"></script>'
+                )
+                html_text = html_text.replace('  <script src="./app.js"></script>', motion_scripts)
             (docs_dir / "index.html").write_text(html_text, encoding="utf-8")
 
         styles_css_src = static_dir / "styles.css"
