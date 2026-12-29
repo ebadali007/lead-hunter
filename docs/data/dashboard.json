@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 16:46:48 UTC",
+  "generated_at": "2026-12-29 17:30:52 UTC",
   "stats": {
     "date": "2026-12-29",
     "current_dow": 2,
@@ -1650,6 +1650,27 @@
   ],
   "logs": [
     {
+      "id": 170,
+      "level": "ERROR",
+      "module": "AUTOPILOT",
+      "message": "PAUSED: Replies are NOT being read: regenerate the Gmail App Password",
+      "created_at": "2026-12-29 17:30:52"
+    },
+    {
+      "id": 169,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Replies are NOT being read: regenerate the Gmail App Password",
+      "created_at": "2026-12-29 17:30:52"
+    },
+    {
+      "id": 168,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started (Warm-up Day 4). Today's outreach: 3/15 emails.",
+      "created_at": "2026-12-29 17:30:44"
+    },
+    {
       "id": 167,
       "level": "ERROR",
       "module": "AUTOPILOT",
@@ -2326,27 +2347,6 @@
       "level": "INFO",
       "module": "SCRAPER",
       "message": "Opening real Google Maps and searching: 'restaurante in Sevilla, Spain' (target 14 new leads)",
-      "created_at": "2026-12-29 13:42:26"
-    },
-    {
-      "id": 70,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #2: 'restaurante' in 'Sevilla, Spain' (Batch Goal: 4 leads).",
-      "created_at": "2026-12-29 13:42:26"
-    },
-    {
-      "id": 69,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "✉️ [DEFERRED QUEUE] Email dispatched (SENT) to 'Le Bouchon des Cordeliers' at contact@bouchondescordeliers.com",
-      "created_at": "2026-12-29 13:42:26"
-    },
-    {
-      "id": 68,
-      "level": "SUCCESS",
-      "module": "EMAIL",
-      "message": "Plain-text email sent via zaiebad56@gmail.com to contact@bouchondescordeliers.com",
       "created_at": "2026-12-29 13:42:26"
     }
   ],
