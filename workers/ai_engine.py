@@ -546,6 +546,10 @@ RETURN ONLY VALID JSON:
             [f"[{m.get('sender')} - {m.get('created_at')}]: {m.get('message_text')}" for m in history[-10:]]
         )
 
+        demo_url = (lead.get("demo_url") or "").strip()
+        lang_code = get_lead_language(lead)
+        lang_name = load_email_template(lang_code).get("language_name", "English")
+
         prompt = f"""
 You are the 24/7 Autonomous AI Sales Agent for "{settings.AGENCY_NAME}" (Founder: {settings.SENDER_NAME}).
 A prospect just replied to our outreach on {channel}.
@@ -553,7 +557,10 @@ A prospect just replied to our outreach on {channel}.
 PROSPECT DETAILS:
 - Business Name: {lead.get("business_name")}
 - Category: {lead.get("category")}
+- Location: {lead.get("location")}
+- Preferred Language: {lang_name} ({lang_code})
 - Website: {lead.get("website") or "No Website"}
+- Custom Live Demo URL (ONLY share now since they replied): {demo_url or "Not generated yet"}
 - Audit Report Summary: {lead.get("audit_report_json", "")[:600]}
 
 AGENCY KNOWLEDGE BASE & PRICING RULES:
@@ -576,10 +583,10 @@ YOUR TASK:
    - "OBJECTION": Real client says they are busy, already have a developer, or budget is tight (handle gracefully, explain 0% commission & free interactive preview to overcome objection).
    - "AUTO_REPLY": Automated bot/system responder, office hours info, confirmation receipt, or out-of-office notice. Set should_send_reply to FALSE so we do not spam their auto-responder bot.
    - "NOT_INTERESTED": Client explicitly asks to unsubscribe, stop messaging, or says firmly not interested.
-2. Write a natural, warm, human-style reply in fluent, professional English suitable for {channel} signed by {settings.SENDER_NAME}.
-   - If intent is "DEAL_WON", express genuine excitement, confirm that our team is preparing their project kickoff roadmap immediately, and provide next steps or ask for any specific brand assets/preferences.
+2. Write a natural, warm, human-style reply in {lang_name} ({lang_code}) suitable for {channel} signed by {settings.SENDER_NAME}.
+   - If intent is "DEAL_WON", express genuine excitement, confirm that our team is preparing their project kickoff roadmap immediately, and ask for any specific brand assets/preferences.
    - If intent is "AUTO_REPLY" or "NOT_INTERESTED", set should_send_reply to false.
-   - If intent is "HOT_LEAD" or they ask for pricing/call, include transparent ballpark pricing from the Knowledge Base AND ask what day/time works best for a quick 10-minute Google Meet or phone call.
+   - If intent is "HOT_LEAD" or "QUESTION" and Custom Live Demo URL is present ({demo_url}), INCLUDE that exact demo link cleanly in the reply so they can view their tailored concept right away, give a realistic European SMB price range (e.g. €450–€950), and ask what day/time works best for a quick 10-minute call.
 3. Formulate 1 short "learned_insight" about what worked or what this business segment cares about so our AI system self-learns over time.
 
 RETURN ONLY VALID JSON:
@@ -594,6 +601,13 @@ RETURN ONLY VALID JSON:
         raw = await self.generate(prompt, use_complex_model=False, temperature=0.35)
         parsed = self._extract_json(raw)
         if parsed and "reply_message" in parsed:
+            if (
+                demo_url
+                and parsed.get("should_send_reply")
+                and str(parsed.get("intent", "")).upper() in ("HOT_LEAD", "QUESTION", "OBJECTION")
+                and demo_url not in parsed["reply_message"]
+            ):
+                parsed["reply_message"] = f"{parsed['reply_message'].rstrip()}\n\nPreview concept: {demo_url}"
             return parsed
 
         msg_lower = incoming_message.lower()
@@ -676,12 +690,14 @@ RETURN ONLY VALID JSON:
             ]
         )
         intent = "HOT_LEAD" if is_hot else "QUESTION"
+        demo_line = f"Here is the 1-page preview concept I prepared for {lead.get('business_name')}: {demo_url}\n\n" if demo_url else ""
         reply_text = (
             f"Thanks so much for getting back to me, {lead.get('business_name')} team!\n\n"
-            f"For a custom mobile-ready website & commission-free online ordering/booking setup tailored to {lead.get('business_name')}, "
-            f"our packages typically range from $399 to $999 (one-time investment, delivered in 5–10 days with 45 days of free support).\n\n"
-            f"I'd love to walk you through the live concept preview on a quick 10-minute Google Meet or phone call. "
-            f"What day and time works best for you this week? Just reply with a time that suits you and I'll send the invite right over!\n\n"
+            f"{demo_line}"
+            f"For a custom mobile-ready website & online booking/ordering setup tailored to {lead.get('business_name')}, "
+            f"our packages typically range from €450 to €950 (one-time investment, delivered in 5–10 days with full support).\n\n"
+            f"Would you like to walk through it on a quick 10-minute Google Meet or phone call this week? "
+            f"Just reply with a day/time that suits you!\n\n"
             f"Best regards,\n{settings.SENDER_NAME}\n{settings.AGENCY_NAME}"
         )
         return {

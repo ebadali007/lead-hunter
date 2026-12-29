@@ -130,3 +130,27 @@ def test_ai_review_hook_strips_links_and_uses_verified_facts(monkeypatch):
     assert "!" not in res["email_subject"]
     assert res["email_subject"] == res["email_subject"].lower()
     assert 50 <= len(res["email_body"].split()) <= 90
+
+
+def test_sales_reply_shares_demo_url_only_after_yes(monkeypatch):
+    monkeypatch.setattr(ai_engine_mod.ai_engine, "generate", AsyncMock(return_value=""))
+    monkeypatch.setattr(settings, "GEMINI_API_KEY", "")
+    monkeypatch.setattr(settings, "GROQ_API_KEY", "")
+    demo = "https://ebadali007.github.io/lead-hunter/demos/bistro-lyon-1.html"
+    reply = asyncio.run(
+        ai_engine_mod.ai_engine.generate_sales_reply(
+            lead={
+                "business_name": "Bistro Lyon",
+                "category": "Restaurant",
+                "location": "Lyon, France",
+                "language": "fr",
+                "demo_url": demo,
+            },
+            incoming_message="Yes please send me the preview!",
+            channel="EMAIL",
+            history=[],
+        )
+    )
+    assert reply["intent"] == "HOT_LEAD"
+    assert reply["should_send_reply"] is True
+    assert demo in reply["reply_message"]

@@ -172,9 +172,11 @@ class AutoPilotEngine:
         if emails_today + followup_sent < daily_limit:
             pending_initial = db.get_pending_initial_outreach_leads(
                 min_score=settings.LEAD_SCORE_THRESHOLD,
-                limit=min(5, daily_limit - emails_today - followup_sent),
+                limit=15,
             )
             for p_lead in pending_initial:
+                if emails_today + followup_sent + pending_sent >= daily_limit:
+                    break
                 p_email = (p_lead.get("email") or "").strip()
                 if not p_email:
                     continue
@@ -232,12 +234,33 @@ class AutoPilotEngine:
             current_category=category,
         )
 
-        # 5. Scrape real Google Maps listings (fetch extra so we can strictly require REAL Instagram IDs!)
+        # 5. Scrape real Google Maps listings (self-heal with 1 fallback EU city/category if empty)
         scraped_raw = await maps_scraper.scrape_google_maps(
             location=location,
             category=category,
-            max_leads=needed_in_batch * 2 + 6,
+            max_leads=needed_in_batch * 2 + 8,
         )
+        if not scraped_raw:
+            fb_target = self.get_next_target()
+            db.log_activity(
+                "INFO",
+                "AUTOPILOT",
+                f"🔄 Target '{category}' in '{location}' returned 0 listings; self-healing to fallback '{fb_target['category']}' in '{fb_target['location']}'.",
+            )
+            cur_idx = fb_target["index"]
+            location = fb_target["location"]
+            category = fb_target["category"]
+            target_info = fb_target
+            db.update_autopilot_state(
+                rotation_index=cur_idx + 1,
+                current_city=location,
+                current_category=category,
+            )
+            scraped_raw = await maps_scraper.scrape_google_maps(
+                location=location,
+                category=category,
+                max_leads=needed_in_batch * 2 + 8,
+            )
 
         # Deduplicate & enrich social/contact channels (Instagram is optional enrichment, never required for EU B2B)
         new_leads_to_insert = []
