@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30 03:48:51 UTC",
+  "generated_at": "2026-12-29 18:57:05 UTC",
   "stats": {
-    "date": "2026-12-30",
-    "current_dow": 3,
-    "total_leads": 16,
-    "today_leads": 0,
-    "high_priority": 10,
+    "date": "2026-12-29",
+    "current_dow": 2,
+    "total_leads": 22,
+    "today_leads": 22,
+    "high_priority": 14,
     "hot_leads": 0,
-    "emails_today": 0,
+    "emails_today": 3,
     "daily_email_limit": 15,
     "whatsapps_today": 0,
     "daily_whatsapp_limit": 20,
@@ -16,7 +16,7 @@
     "leads_dow": {
       "0": 0,
       "1": 0,
-      "2": 16,
+      "2": 22,
       "3": 0,
       "4": 0,
       "5": 0,
@@ -31,23 +31,23 @@
       "5": 0,
       "6": 0
     },
-    "lead_growth": "-100.0%",
-    "outreach_growth": "-100.0%",
+    "lead_growth": "+100%",
+    "outreach_growth": "+30%",
     "filter_counts": {
-      "all": 16,
-      "high_priority": 10,
+      "all": 22,
+      "high_priority": 14,
       "hot": 0,
       "email_sent": 3,
       "wa_sent": 0,
-      "high_score": 8
+      "high_score": 10
     },
-    "warmup_day": 5
+    "warmup_day": 4
   },
   "state": {
     "campaign_running": false,
     "current_stage": "24/7 Cloud AutoPilot Active",
-    "current_location": "Porto, Portugal",
-    "current_category": "restaurante",
+    "current_location": "Brno, Czechia",
+    "current_category": "restaurace",
     "next_outreach_countdown": 0,
     "hot_lead_alerts": [],
     "whatsapp_status": {
@@ -55,17 +55,611 @@
       "status_text": "Semi-Manual wa.me Queue Active"
     },
     "imap_status": {
-      "imap_auth_failed": true,
-      "imap_error_message": "Replies are NOT being read: regenerate the Gmail App Password"
+      "imap_auth_failed": false,
+      "imap_error_message": ""
     },
     "outreach_pause_status": {
       "paused": false,
       "paused_until": "",
       "reason": ""
     },
-    "dry_run": true
+    "dry_run": false
   },
   "leads": [
+    {
+      "id": 22,
+      "business_name": "Czarna Kaczka / Black Duck",
+      "category": "Polish restaurant",
+      "location": "Kraków, Poland",
+      "phone": "+48 500 195 149",
+      "email": "info@czarnakaczka.pl",
+      "website": "https://czarnakaczka.pl/",
+      "place_url": "https://www.google.com/maps/place/Czarna+Kaczka+%2F+Black+Duck/data=!4m7!3m6!1s0x47165b12fc614ad5:0xea6b7382b5e99952!8m2!3d50.0582485!4d19.9391763!16s%2Fg%2F11b6d83nfz!19sChIJ1Uph_BJbFkcRUpnptYJza-o",
+      "address": "Poselska 22, 31-002 Kraków, Poland",
+      "rating": 4.7,
+      "reviews_count": 9776,
+      "reviews_snippet": "I really wanted to try traditional Polish roast duck while visiting Krakow. I originally had another restaurant in mind, but it was quite expensive, so I decided to try this place instead as the prices were more reasonable. …",
+      "has_website": 1,
+      "priority": "LOW",
+      "audit_score": 83,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 83, \"load_time_ms\": 2183, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Czarna Kaczka The Black Duck - Polish restaurant near Main Square in Krakow\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"lead_score\": -30, \"lead_score_reasons\": [\"-50 modern website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [], \"skip_outreach\": true, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/czarna-kaczka-black-duck-22.html\", \"instagram_url\": \"https://www.instagram.com/czarna_kaczka_the_black_duck/\", \"facebook_url\": \"https://www.facebook.com/CzarnaKaczka\", \"contact_form_url\": \"https://czarnakaczka.pl/en/contact-us/\", \"screenshot_url\": \"/screenshots/lead_22_czarna_kaczka_black_duck_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_22_czarna_kaczka_black_duck_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_22_czarna_kaczka_black_duck_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"No verified technical gaps or missing website found; skipping cold outreach.\", \"issues_found\": [], \"recommended_solutions\": [], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "",
+      "draft_email_body": "",
+      "draft_whatsapp_msg": "",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-29 16:10:12",
+      "updated_at": "2026-12-29 16:13:04",
+      "screenshot_desktop": "/screenshots/lead_22_czarna_kaczka_black_duck_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_22_czarna_kaczka_black_duck_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/czarna_kaczka_the_black_duck/",
+      "facebook_url": "https://www.facebook.com/CzarnaKaczka",
+      "contact_form_url": "https://czarnakaczka.pl/en/contact-us/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/czarna-kaczka-black-duck-22.html",
+      "draft_dm_msg": "",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "PL",
+      "language": "pl",
+      "compliance_status": "",
+      "compliance_reason": "",
+      "lead_score": -30,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 83,
+          "load_time_ms": 2183,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Czarna Kaczka The Black Duck - Polish restaurant near Main Square in Krakow"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "lead_score": -30,
+        "lead_score_reasons": [
+          "-50 modern website",
+          "+10 has phone",
+          "+10 valid email"
+        ],
+        "verified_facts": [],
+        "skip_outreach": true,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/czarna-kaczka-black-duck-22.html",
+        "instagram_url": "https://www.instagram.com/czarna_kaczka_the_black_duck/",
+        "facebook_url": "https://www.facebook.com/CzarnaKaczka",
+        "contact_form_url": "https://czarnakaczka.pl/en/contact-us/",
+        "screenshot_url": "/screenshots/lead_22_czarna_kaczka_black_duck_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_22_czarna_kaczka_black_duck_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_22_czarna_kaczka_black_duck_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "No verified technical gaps or missing website found; skipping cold outreach.",
+        "issues_found": [],
+        "recommended_solutions": [],
+        "estimated_revenue_impact": "+35% to +45% increase in direct online orders & bookings"
+      }
+    },
+    {
+      "id": 21,
+      "business_name": "Starka | Restaurant & Vodkas",
+      "category": "Polish restaurant",
+      "location": "Kraków, Poland",
+      "phone": "+48 690 419 543",
+      "email": "starkabooking@gmail.com",
+      "website": "https://starka-restauracja.pl/",
+      "place_url": "https://www.google.com/maps/place/Starka+%7C+Restaurant+%26+Vodkas/data=!4m7!3m6!1s0x47165b6a3da0a2b9:0x56d7c5f16a0c11d4!8m2!3d50.0506783!4d19.9443417!16s%2Fg%2F1tfmm3js!19sChIJuaKgPWpbFkcR1BEMavHF11Y",
+      "address": "Józefa 14, 31-056 Kraków, Poland",
+      "rating": 4.7,
+      "reviews_count": 9946,
+      "reviews_snippet": "We had a wonderful dinner at Restauracja Starka! The food was absolutely delicious, the atmosphere was cozy and charming, and the service was great! Our waiter Punu was really friendly, and made us feel very welcome throughout the evening.",
+      "has_website": 1,
+      "priority": "LOW",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 1172, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Restauracja Starka - Kuchnia polska na Kazimierzu, Kraków\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"lead_score\": -30, \"lead_score_reasons\": [\"-50 modern website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [], \"skip_outreach\": true, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/starka-restaurant-vodkas-21.html\", \"instagram_url\": \"https://www.instagram.com/starka_restaurant/\", \"facebook_url\": \"https://www.facebook.com/starkaaaaa\", \"contact_form_url\": \"https://starka-restauracja.pl/home#contact\", \"screenshot_url\": \"/screenshots/lead_21_starka_restaurant_vodkas_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_21_starka_restaurant_vodkas_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_21_starka_restaurant_vodkas_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"No verified technical gaps or missing website found; skipping cold outreach.\", \"issues_found\": [], \"recommended_solutions\": [], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "",
+      "draft_email_body": "",
+      "draft_whatsapp_msg": "",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-29 16:10:12",
+      "updated_at": "2026-12-29 16:12:39",
+      "screenshot_desktop": "/screenshots/lead_21_starka_restaurant_vodkas_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_21_starka_restaurant_vodkas_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/starka_restaurant/",
+      "facebook_url": "https://www.facebook.com/starkaaaaa",
+      "contact_form_url": "https://starka-restauracja.pl/home#contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/starka-restaurant-vodkas-21.html",
+      "draft_dm_msg": "",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "PL",
+      "language": "pl",
+      "compliance_status": "",
+      "compliance_reason": "",
+      "lead_score": -30,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 1172,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Restauracja Starka - Kuchnia polska na Kazimierzu, Kraków"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "lead_score": -30,
+        "lead_score_reasons": [
+          "-50 modern website",
+          "+10 has phone",
+          "+10 valid email"
+        ],
+        "verified_facts": [],
+        "skip_outreach": true,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/starka-restaurant-vodkas-21.html",
+        "instagram_url": "https://www.instagram.com/starka_restaurant/",
+        "facebook_url": "https://www.facebook.com/starkaaaaa",
+        "contact_form_url": "https://starka-restauracja.pl/home#contact",
+        "screenshot_url": "/screenshots/lead_21_starka_restaurant_vodkas_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_21_starka_restaurant_vodkas_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_21_starka_restaurant_vodkas_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "No verified technical gaps or missing website found; skipping cold outreach.",
+        "issues_found": [],
+        "recommended_solutions": [],
+        "estimated_revenue_impact": "+35% to +45% increase in direct online orders & bookings"
+      }
+    },
+    {
+      "id": 20,
+      "business_name": "Restauracja Smakołyki",
+      "category": "Polish restaurant",
+      "location": "Kraków, Poland",
+      "phone": "+48 12 430 30 99",
+      "email": "restauracja@smakolyki.eu",
+      "website": "http://www.smakolyki.eu/",
+      "place_url": "https://www.google.com/maps/place/Restauracja+Smako%C5%82yki/data=!4m7!3m6!1s0x47165b0c144e1eff:0xe7cea63f24f58df8!8m2!3d50.0614836!4d19.931728!16s%2Fg%2F1wbrwj2_!19sChIJ_x5OFAxbFkcR-I31JD-mzuc",
+      "address": "Floriana Straszewskiego 28, 31-113 Kraków, Poland",
+      "rating": 4.6,
+      "reviews_count": 10096,
+      "reviews_snippet": "We were a little hesitant about trying traditional Polish cuisine, but there was absolutely no reason to be! Everything was delicious. I honestly have no idea if it tasted exactly as traditional Polish food should, but I don’t really care –",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 45,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 58, \"load_time_ms\": 3353, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (3353 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Smakołyki — polska kuchnia domowa w centrum Krakowa\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"lead_score\": 45, \"lead_score_reasons\": [\"+25 outdated/http/slow/non-mobile website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [{\"key\": \"http_only\", \"text\": \"Państwa strona (smakolyki.eu) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"}], \"skip_outreach\": false, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/restauracja-smako-yki-20.html\", \"instagram_url\": \"https://www.instagram.com/smakolykikrakow/\", \"facebook_url\": \"https://www.facebook.com/Smakolyki\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_20_restauracja_smako_yki_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_20_restauracja_smako_yki_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_20_restauracja_smako_yki_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Restauracja Smakołyki has an impressive 10,000+ reviews, but their website is currently insecure (HTTP), which triggers browser warnings for potential customers.\", \"issues_found\": [\"Państwa strona (smakolyki.eu) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"], \"recommended_solutions\": [\"Launch clean mobile-ready 1-page site\", \"Add direct contact & hours\"], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "strona restauracji smakolyki",
+      "draft_email_body": "Dzień dobry,\n\nNazywam się Ebad Zai i prowadzę Ebad Zai Web Studio.\n\nZauważyłem, że Państwa strona smakolyki.eu działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako Niezabezpieczona. Może to budzić niepokój u gości przeglądających menu.\n\nChciałbym przygotować dla Państwa bezpłatny projekt nowej, bezpiecznej strony głównej, aby pokazać, jak mogłaby wyglądać. Nie wiąże się to z żadnym zobowiązaniem. Czy byłoby to dla Państwa interesujące? Chętnie odpowiem na wszelkie pytania.\n\nEbad Zai\nEbad Zai Web Studio",
+      "draft_whatsapp_msg": "Dzień dobry, tu Ebad Zai z Ebad Zai Web Studio. Zauważyłem, że Państwa strona wyświetla się jako niezabezpieczona, co może zniechęcać gości. Czy mogę przygotować dla Państwa bezpłatny projekt nowej wersji witryny?",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-29 16:10:12",
+      "updated_at": "2026-12-29 23:52:24",
+      "screenshot_desktop": "/screenshots/lead_20_restauracja_smako_yki_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_20_restauracja_smako_yki_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/smakolykikrakow/",
+      "facebook_url": "https://www.facebook.com/Smakolyki",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/restauracja-smako-yki-20.html",
+      "draft_dm_msg": "Dzień dobry, nazywam się Ebad Zai. Zauważyłem błąd bezpieczeństwa na stronie smakolyki.eu i chciałbym przygotować dla Państwa darmowy projekt poprawionej witryny. Czy są Państwo zainteresowani?",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "PL",
+      "language": "pl",
+      "compliance_status": "ALLOWED",
+      "compliance_reason": "ALLOWED_B2B (PL)",
+      "lead_score": 45,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 58,
+          "load_time_ms": 3353,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "Slow website response time (3353 ms) causing 40%+ mobile visitors to bounce",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Smakołyki — polska kuchnia domowa w centrum Krakowa"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "lead_score": 45,
+        "lead_score_reasons": [
+          "+25 outdated/http/slow/non-mobile website",
+          "+10 has phone",
+          "+10 valid email"
+        ],
+        "verified_facts": [
+          {
+            "key": "http_only",
+            "text": "Państwa strona (smakolyki.eu) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'."
+          }
+        ],
+        "skip_outreach": false,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/restauracja-smako-yki-20.html",
+        "instagram_url": "https://www.instagram.com/smakolykikrakow/",
+        "facebook_url": "https://www.facebook.com/Smakolyki",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_20_restauracja_smako_yki_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_20_restauracja_smako_yki_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_20_restauracja_smako_yki_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Restauracja Smakołyki has an impressive 10,000+ reviews, but their website is currently insecure (HTTP), which triggers browser warnings for potential customers.",
+        "issues_found": [
+          "Państwa strona (smakolyki.eu) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'."
+        ],
+        "recommended_solutions": [
+          "Launch clean mobile-ready 1-page site",
+          "Add direct contact & hours"
+        ],
+        "estimated_revenue_impact": "+35% to +45% increase in direct online orders & bookings"
+      }
+    },
+    {
+      "id": 19,
+      "business_name": "Morskie Oko",
+      "category": "Polish restaurant",
+      "location": "Kraków, Poland",
+      "phone": "+48 12 431 24 23",
+      "email": "morskieoko@morskieoko.krakow.pl",
+      "website": "http://www.morskieoko.krakow.pl/",
+      "place_url": "https://www.google.com/maps/place/Morskie+Oko/data=!4m7!3m6!1s0x47165be55ed9d1df:0x31ba189e5de31515!8m2!3d50.0637414!4d19.9362482!16s%2Fg%2F11b6ygwqdp!19sChIJ39HZXuVbFkcRFRXjXZ4YujE",
+      "address": "plac Szczepański 8, 31-011 Kraków, Poland",
+      "rating": 4.6,
+      "reviews_count": 13496,
+      "reviews_snippet": "Me and my wife had the most amazing time here. The restaurant is so amazingly decorated and is real value for money. The server i had was amazing he was so polite, attentive and gave excellent recommendations for wine pairing and meals. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 45,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 1265, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Home - Morskie Oko | Tradycja i klasyka Polskiej kuchni\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"lead_score\": 45, \"lead_score_reasons\": [\"+25 outdated/http/slow/non-mobile website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [{\"key\": \"http_only\", \"text\": \"Państwa strona (morskieoko.krakow.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"}], \"skip_outreach\": false, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/morskie-oko-19.html\", \"instagram_url\": \"https://www.instagram.com/morskie_oko_restauracja/\", \"facebook_url\": \"https://www.facebook.com/profile.php\", \"contact_form_url\": \"https://www.morskieoko.krakow.pl/en/contact/\", \"screenshot_url\": \"/screenshots/lead_19_morskie_oko_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_19_morskie_oko_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_19_morskie_oko_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Morskie Oko has an excellent reputation with over 13,000 reviews, but the website is currently insecure (HTTP), which triggers browser warnings for potential customers.\", \"issues_found\": [\"Państwa strona (morskieoko.krakow.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"], \"recommended_solutions\": [\"Implement SSL encryption (HTTPS)\", \"Launch a modern mobile-responsive design\", \"Improve technical security to match brand reputation\"], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "strona restauracji morskie oko",
+      "draft_email_body": "Dzień dobry,\n\nNazywam się Ebad Zai i prowadzę Ebad Zai Web Studio.\n\nZauważyłem, że Państwa strona morskieoko.krakow.pl działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako Niezabezpieczona. Może to budzić niepokój u klientów odwiedzających Państwa witrynę.\n\nChciałbym przygotować dla Państwa bezpłatny projekt nowej, bezpiecznej strony głównej, aby pokazać, jak mogłaby wyglądać jej nowoczesna wersja. Nie wiąże się to z żadnymi zobowiązaniami.\n\nCzy byłoby to dla Państwa interesujące?\n\nEbad Zai\nEbad Zai Web Studio",
+      "draft_whatsapp_msg": "Dzień dobry, tu Ebad Zai z Ebad Zai Web Studio. Zauważyłem, że strona restauracji Morskie Oko jest oznaczana jako niezabezpieczona przez brak certyfikatu SSL. Czy mogę przygotować dla Państwa bezpłatny projekt nowej wersji strony?",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-29 16:10:12",
+      "updated_at": "2026-12-29 23:52:24",
+      "screenshot_desktop": "/screenshots/lead_19_morskie_oko_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_19_morskie_oko_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/morskie_oko_restauracja/",
+      "facebook_url": "https://www.facebook.com/profile.php",
+      "contact_form_url": "https://www.morskieoko.krakow.pl/en/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/morskie-oko-19.html",
+      "draft_dm_msg": "Dzień dobry, nazywam się Ebad Zai. Państwa strona internetowa jest obecnie oznaczana jako niezabezpieczona w przeglądarkach. Czy mogę przesłać bezpłatny projekt nowej, bezpiecznej strony głównej dla Morskie Oko?",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "PL",
+      "language": "pl",
+      "compliance_status": "ALLOWED",
+      "compliance_reason": "ALLOWED_B2B (PL)",
+      "lead_score": 45,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 1265,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Home - Morskie Oko | Tradycja i klasyka Polskiej kuchni"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "lead_score": 45,
+        "lead_score_reasons": [
+          "+25 outdated/http/slow/non-mobile website",
+          "+10 has phone",
+          "+10 valid email"
+        ],
+        "verified_facts": [
+          {
+            "key": "http_only",
+            "text": "Państwa strona (morskieoko.krakow.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'."
+          }
+        ],
+        "skip_outreach": false,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/morskie-oko-19.html",
+        "instagram_url": "https://www.instagram.com/morskie_oko_restauracja/",
+        "facebook_url": "https://www.facebook.com/profile.php",
+        "contact_form_url": "https://www.morskieoko.krakow.pl/en/contact/",
+        "screenshot_url": "/screenshots/lead_19_morskie_oko_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_19_morskie_oko_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_19_morskie_oko_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Morskie Oko has an excellent reputation with over 13,000 reviews, but the website is currently insecure (HTTP), which triggers browser warnings for potential customers.",
+        "issues_found": [
+          "Państwa strona (morskieoko.krakow.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'."
+        ],
+        "recommended_solutions": [
+          "Implement SSL encryption (HTTPS)",
+          "Launch a modern mobile-responsive design",
+          "Improve technical security to match brand reputation"
+        ],
+        "estimated_revenue_impact": "+35% to +45% increase in direct online orders & bookings"
+      }
+    },
+    {
+      "id": 18,
+      "business_name": "Pierwszy Stopień Restaurant",
+      "category": "Polish restaurant",
+      "location": "Kraków, Poland",
+      "phone": "+48 577 767 670",
+      "email": "info@pierwszystopien.pl",
+      "website": "http://pierwszystopien.pl/",
+      "place_url": "https://www.google.com/maps/place/Pierwszy+Stopie%C5%84+Restaurant/data=!4m7!3m6!1s0x47165b69879f1c63:0x17cd26b2cd069a6b!8m2!3d50.0499925!4d19.9425796!16s%2Fg%2F11fy_djgmw!19sChIJYxyfh2lbFkcRa5oGzbImzRc",
+      "address": "Krakowska 17, 31-062 Kraków, Poland",
+      "rating": 4.7,
+      "reviews_count": 4628,
+      "reviews_snippet": "It was my first time here, and I had only the beef tartare and duck breast, both of which were delicious and well presented.\nI like the interior; it’s cozy and stylish. The service was quick and friendly. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 65,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 38, \"load_time_ms\": 2654, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (2654 ms) causing 40%+ mobile visitors to bounce\", \"No direct commission-free online ordering or instant booking workflow found for Polish restaurant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Restauracja w Krakowie - Pierwszy Stopień\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"lead_score\": 45, \"lead_score_reasons\": [\"+25 outdated/http/slow/non-mobile website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [{\"key\": \"http_only\", \"text\": \"Państwa strona (pierwszystopien.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"}], \"skip_outreach\": false, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/pierwszy-stopie-restaurant-18.html\", \"instagram_url\": \"https://www.instagram.com/pierwszystopien/\", \"facebook_url\": \"https://facebook.com/tojestpierwszystopien\", \"contact_form_url\": \"https://pierwszystopien.pl/en/contact/\", \"screenshot_url\": \"/screenshots/lead_18_pierwszy_stopie_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_18_pierwszy_stopie_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_18_pierwszy_stopie_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"The restaurant has an excellent reputation (4.7 stars), but the website lacks an SSL certificate, causing 'Not Secure' warnings that can deter potential diners.\", \"issues_found\": [\"Państwa strona (pierwszystopien.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"], \"recommended_solutions\": [\"Launch clean mobile-ready 1-page site\", \"Add direct contact & hours\"], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "strona pierwszy stopień - bezpieczeństwo",
+      "draft_email_body": "Dzień dobry,\n\nNazywam się Ebad Zai i prowadzę Ebad Zai Web Studio.\n\nZauważyłem, że Państwa strona pierwszystopien.pl działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako Niezabezpieczona. Może to negatywnie wpływać na zaufanie gości odwiedzających witrynę.\n\nChciałbym przygotować dla Państwa bezpłatny projekt strony, który rozwiąże ten problem. Nie wiąże się to z żadnymi zobowiązaniami. Czy byłaby możliwość przesłania go do wglądu w przyszłym tygodniu?\n\nZ poważaniem,\n\nEbad Zai\nEbad Zai Web Studio",
+      "draft_whatsapp_msg": "Dzień dobry, zauważyłem, że strona restauracji wyświetla się w Chrome jako niezabezpieczona. Czy mogę przygotować dla Państwa bezpłatny projekt nowej wersji strony do wglądu?",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-29 16:10:12",
+      "updated_at": "2026-12-29 23:52:24",
+      "screenshot_desktop": "/screenshots/lead_18_pierwszy_stopie_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_18_pierwszy_stopie_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/pierwszystopien/",
+      "facebook_url": "https://facebook.com/tojestpierwszystopien",
+      "contact_form_url": "https://pierwszystopien.pl/en/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pierwszy-stopie-restaurant-18.html",
+      "draft_dm_msg": "Dzień dobry, Państwa strona działa obecnie bez certyfikatu bezpieczeństwa. Chętnie przygotuję bezpłatny mockup nowej strony, aby to naprawić – czy są Państwo zainteresowani?",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "PL",
+      "language": "pl",
+      "compliance_status": "ALLOWED",
+      "compliance_reason": "ALLOWED_B2B (PL)",
+      "lead_score": 45,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 38,
+          "load_time_ms": 2654,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "Slow website response time (2654 ms) causing 40%+ mobile visitors to bounce",
+            "No direct commission-free online ordering or instant booking workflow found for Polish restaurant",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Restauracja w Krakowie - Pierwszy Stopień"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "lead_score": 45,
+        "lead_score_reasons": [
+          "+25 outdated/http/slow/non-mobile website",
+          "+10 has phone",
+          "+10 valid email"
+        ],
+        "verified_facts": [
+          {
+            "key": "http_only",
+            "text": "Państwa strona (pierwszystopien.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'."
+          }
+        ],
+        "skip_outreach": false,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pierwszy-stopie-restaurant-18.html",
+        "instagram_url": "https://www.instagram.com/pierwszystopien/",
+        "facebook_url": "https://facebook.com/tojestpierwszystopien",
+        "contact_form_url": "https://pierwszystopien.pl/en/contact/",
+        "screenshot_url": "/screenshots/lead_18_pierwszy_stopie_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_18_pierwszy_stopie_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_18_pierwszy_stopie_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "The restaurant has an excellent reputation (4.7 stars), but the website lacks an SSL certificate, causing 'Not Secure' warnings that can deter potential diners.",
+        "issues_found": [
+          "Państwa strona (pierwszystopien.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'."
+        ],
+        "recommended_solutions": [
+          "Launch clean mobile-ready 1-page site",
+          "Add direct contact & hours"
+        ],
+        "estimated_revenue_impact": "+35% to +45% increase in direct online orders & bookings"
+      }
+    },
+    {
+      "id": 17,
+      "business_name": "Młyn Jacka Hotel & Spa",
+      "category": "restauracja",
+      "location": "Kraków, Poland",
+      "phone": "+48 33 873 40 80",
+      "email": "recepcja@hotelmj.pl",
+      "website": "http://hotelmj.pl/",
+      "place_url": "https://www.google.com/maps/place/M%C5%82yn+Jacka+Hotel+%26+Spa/data=!4m7!3m6!1s0x4716862a60a55555:0x830fa92d19c588bb!8m2!3d49.85328!4d19.509443!16s%2Fg%2F11bbrm403d!19sChIJVVWlYCqGFkcRu4jFGS2pD4M",
+      "address": "Zakopiańska 64, 34-100 Jaroszowice, Poland",
+      "rating": 4.7,
+      "reviews_count": 3383,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 65,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 85, \"load_time_ms\": 1098, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\"], \"page_title\": \"Najlepszy 4* hotel w Małopolsce | Młyn Jacka Hotel & SPA ****\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"lead_score\": 45, \"lead_score_reasons\": [\"+25 outdated/http/slow/non-mobile website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [{\"key\": \"http_only\", \"text\": \"Państwa strona (hotelmj.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"}], \"skip_outreach\": false, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/m-yn-jacka-hotel-spa-17.html\", \"instagram_url\": \"https://www.instagram.com/mlynjacka/\", \"facebook_url\": \"https://www.facebook.com/hotelmlynjacka\", \"contact_form_url\": \"https://hotelmj.pl/\", \"screenshot_url\": \"/screenshots/lead_17_m_yn_jacka_hotel_spa_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_17_m_yn_jacka_hotel_spa_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_17_m_yn_jacka_hotel_spa_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"The website for Młyn Jacka Hotel & Spa lacks SSL encryption, causing security warnings in browsers that may deter restaurant guests.\", \"issues_found\": [\"Państwa strona (hotelmj.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"], \"recommended_solutions\": [\"Launch clean mobile-ready 1-page site\", \"Add direct contact & hours\"], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "bezpieczeństwo strony hotelmj.pl",
+      "draft_email_body": "Dzień dobry,\n\nNazywam się Ebad Zai i prowadzę Ebad Zai Web Studio. Zauważyłem, że Państwa strona działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako Niezabezpieczona. Może to budzić niepokój u gości odwiedzających Państwa witrynę.\n\nChciałbym przygotować dla Państwa bezpłatny projekt nowej, bezpiecznej strony głównej, aby pokazać, jak mogłaby ona wyglądać w nowoczesnym wydaniu. Propozycja ta nie wiąże się z żadnym zobowiązaniem.\n\nCzy byłoby to dla Państwa interesujące?\n\nEbad Zai\nEbad Zai Web Studio",
+      "draft_whatsapp_msg": "Dzień dobry, nazywam się Ebad Zai. Zauważyłem, że strona Państwa restauracji jest oznaczona jako niezabezpieczona, co może zniechęcać gości.",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-29 16:10:12",
+      "updated_at": "2026-12-29 23:52:24",
+      "screenshot_desktop": "/screenshots/lead_17_m_yn_jacka_hotel_spa_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_17_m_yn_jacka_hotel_spa_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/mlynjacka/",
+      "facebook_url": "https://www.facebook.com/hotelmlynjacka",
+      "contact_form_url": "https://hotelmj.pl/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/m-yn-jacka-hotel-spa-17.html",
+      "draft_dm_msg": "Dzień dobry, nazywam się Ebad Zai. Czy mogę przygotować dla Państwa bezpłatny projekt nowej strony, aby rozwiązać problem z brakiem certyfikatu bezpieczeństwa?",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "PL",
+      "language": "pl",
+      "compliance_status": "ALLOWED",
+      "compliance_reason": "ALLOWED_B2B (PL)",
+      "lead_score": 45,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 85,
+          "load_time_ms": 1098,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": true,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)"
+          ],
+          "page_title": "Najlepszy 4* hotel w Małopolsce | Młyn Jacka Hotel & SPA ****"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "lead_score": 45,
+        "lead_score_reasons": [
+          "+25 outdated/http/slow/non-mobile website",
+          "+10 has phone",
+          "+10 valid email"
+        ],
+        "verified_facts": [
+          {
+            "key": "http_only",
+            "text": "Państwa strona (hotelmj.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'."
+          }
+        ],
+        "skip_outreach": false,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/m-yn-jacka-hotel-spa-17.html",
+        "instagram_url": "https://www.instagram.com/mlynjacka/",
+        "facebook_url": "https://www.facebook.com/hotelmlynjacka",
+        "contact_form_url": "https://hotelmj.pl/",
+        "screenshot_url": "/screenshots/lead_17_m_yn_jacka_hotel_spa_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_17_m_yn_jacka_hotel_spa_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_17_m_yn_jacka_hotel_spa_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "The website for Młyn Jacka Hotel & Spa lacks SSL encryption, causing security warnings in browsers that may deter restaurant guests.",
+        "issues_found": [
+          "Państwa strona (hotelmj.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'."
+        ],
+        "recommended_solutions": [
+          "Launch clean mobile-ready 1-page site",
+          "Add direct contact & hours"
+        ],
+        "estimated_revenue_impact": "+35% to +45% increase in direct online orders & bookings"
+      }
+    },
     {
       "id": 16,
       "business_name": "Almada Terrace",
@@ -1650,109 +2244,501 @@
   ],
   "logs": [
     {
+      "id": 235,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Valoria Brno - Restaurant & Catering | Fine dining restaurant | Phone: +420 543 250 462 | Address: Bohunická 292/2, 619 00 Brno-jih, Czechia | Rating: 4.7 (905 reviews) | Website: https://www.valoria.cz/",
+      "created_at": "2026-12-29 23:54:11"
+    },
+    {
+      "id": 234,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Borgo Agnese | Mediterranean restaurant | Phone: +420 515 537 500 | Address: Kopečná 980, 602 00 Střed, Czechia | Rating: 4.7 (1515 reviews) | Website: http://www.borgoagnese.cz/",
+      "created_at": "2026-12-29 23:53:56"
+    },
+    {
+      "id": 233,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Hotel Atlantis, a.s. | restaurace | Phone: +420 725 543 300 | Address: Brána 177, 664 34 Rozdrojovice-Kuřim, Czechia | Rating: 4.3 (1182 reviews) | Website: https://www.hotel-atlantis.cz/",
+      "created_at": "2026-12-29 23:53:45"
+    },
+    {
+      "id": 232,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Sushi Sky | Sushi restaurant | Phone: +420 777 995 954 | Address: Zvonařka, 602 00 Brno-střed, Czechia | Rating: 4.7 (240 reviews) | Website: https://sushisky.cz/",
+      "created_at": "2026-12-29 23:53:33"
+    },
+    {
+      "id": 231,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 56 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-29 23:53:21"
+    },
+    {
+      "id": 230,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'restaurace in Brno, Czechia' (target 18 new leads)",
+      "created_at": "2026-12-29 23:52:24"
+    },
+    {
+      "id": 229,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #5: 'restaurace' in 'Brno, Czechia' (Batch Goal: 6 leads).",
+      "created_at": "2026-12-29 23:52:24"
+    },
+    {
+      "id": 228,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred restauracja@smakolyki.eu: OUTSIDE_SEND_WINDOW (Europe/Warsaw Tue 19:52)",
+      "created_at": "2026-12-29 23:52:24"
+    },
+    {
+      "id": 227,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred morskieoko@morskieoko.krakow.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Tue 19:52)",
+      "created_at": "2026-12-29 23:52:24"
+    },
+    {
+      "id": 226,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred info@pierwszystopien.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Tue 19:52)",
+      "created_at": "2026-12-29 23:52:24"
+    },
+    {
+      "id": 225,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred recepcja@hotelmj.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Tue 19:52)",
+      "created_at": "2026-12-29 23:52:24"
+    },
+    {
+      "id": 224,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started (Warm-up Day 4). Today's outreach: 3/15 emails.",
+      "created_at": "2026-12-29 23:52:15"
+    },
+    {
+      "id": 223,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "24/7 AutoPilot Daemon started (Interval: 90m).",
+      "created_at": "2026-12-29 23:51:55"
+    },
+    {
+      "id": 222,
+      "level": "INFO",
+      "module": "SALES_AGENT",
+      "message": "24/7 Autonomous AI Sales Agent active (Checking Gmail IMAP & WhatsApp every 5 mins).",
+      "created_at": "2026-12-29 23:51:55"
+    },
+    {
+      "id": 221,
+      "level": "INFO",
+      "module": "SYSTEM",
+      "message": "Lead Hunter AI Automation System started on http://localhost:8000 (DRY_RUN=False)",
+      "created_at": "2026-12-29 23:51:55"
+    },
+    {
+      "id": 220,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'restauracja' in 'Kraków, Poland'. Dispatched 0 outreach messages. Daily emails: 3/15.",
+      "created_at": "2026-12-29 16:13:11"
+    },
+    {
+      "id": 219,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Skipped 'Czarna Kaczka / Black Duck': no verified audit facts found",
+      "created_at": "2026-12-29 16:13:04"
+    },
+    {
+      "id": 218,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Czarna Kaczka / Black Duck' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/czarna-kaczka-black-duck-22.html",
+      "created_at": "2026-12-29 16:13:04"
+    },
+    {
+      "id": 217,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Czarna Kaczka / Black Duck' -> Desktop: screenshots/lead_22_czarna_kaczka_black_duck_desktop.png | Mobile: screenshots/lead_22_czarna_kaczka_black_duck_mobile.png",
+      "created_at": "2026-12-29 16:12:57"
+    },
+    {
+      "id": 216,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Czarna Kaczka / Black Duck' (https://czarnakaczka.pl/) & capturing screenshots...",
+      "created_at": "2026-12-29 16:12:39"
+    },
+    {
+      "id": 215,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Skipped 'Starka | Restaurant & Vodkas': no verified audit facts found",
+      "created_at": "2026-12-29 16:12:39"
+    },
+    {
+      "id": 214,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Starka | Restaurant & Vodkas' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/starka-restaurant-vodkas-21.html",
+      "created_at": "2026-12-29 16:12:39"
+    },
+    {
+      "id": 213,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Starka | Restaurant & Vodkas' -> Desktop: screenshots/lead_21_starka_restaurant_vodkas_desktop.png | Mobile: screenshots/lead_21_starka_restaurant_vodkas_mobile.png",
+      "created_at": "2026-12-29 16:12:36"
+    },
+    {
+      "id": 212,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Starka | Restaurant & Vodkas' (https://starka-restauracja.pl/) & capturing screenshots...",
+      "created_at": "2026-12-29 16:12:25"
+    },
+    {
+      "id": 211,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred restauracja@smakolyki.eu: OUTSIDE_SEND_WINDOW (Europe/Warsaw Tue 12:12)",
+      "created_at": "2026-12-29 16:12:25"
+    },
+    {
+      "id": 210,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Restauracja Smakołyki' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/restauracja-smako-yki-20.html",
+      "created_at": "2026-12-29 16:12:25"
+    },
+    {
+      "id": 209,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Restauracja Smakołyki' -> Desktop: screenshots/lead_20_restauracja_smako_yki_desktop.png | Mobile: screenshots/lead_20_restauracja_smako_yki_mobile.png",
+      "created_at": "2026-12-29 16:12:08"
+    },
+    {
+      "id": 208,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Restauracja Smakołyki' (http://www.smakolyki.eu/) & capturing screenshots...",
+      "created_at": "2026-12-29 16:11:54"
+    },
+    {
+      "id": 207,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred morskieoko@morskieoko.krakow.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Tue 12:11)",
+      "created_at": "2026-12-29 16:11:54"
+    },
+    {
+      "id": 206,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Morskie Oko' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/morskie-oko-19.html",
+      "created_at": "2026-12-29 16:11:54"
+    },
+    {
+      "id": 205,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Morskie Oko' -> Desktop: screenshots/lead_19_morskie_oko_desktop.png | Mobile: screenshots/lead_19_morskie_oko_mobile.png",
+      "created_at": "2026-12-29 16:11:38"
+    },
+    {
+      "id": 204,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Morskie Oko' (http://www.morskieoko.krakow.pl/) & capturing screenshots...",
+      "created_at": "2026-12-29 16:11:12"
+    },
+    {
+      "id": 203,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred info@pierwszystopien.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Tue 12:11)",
+      "created_at": "2026-12-29 16:11:12"
+    },
+    {
+      "id": 202,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Pierwszy Stopień Restaurant' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/pierwszy-stopie-restaurant-18.html",
+      "created_at": "2026-12-29 16:11:12"
+    },
+    {
+      "id": 201,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Pierwszy Stopień Restaurant' -> Desktop: screenshots/lead_18_pierwszy_stopie_restaurant_desktop.png | Mobile: screenshots/lead_18_pierwszy_stopie_restaurant_mobile.png",
+      "created_at": "2026-12-29 16:10:57"
+    },
+    {
+      "id": 200,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Pierwszy Stopień Restaurant' (http://pierwszystopien.pl/) & capturing screenshots...",
+      "created_at": "2026-12-29 16:10:44"
+    },
+    {
+      "id": 199,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred recepcja@hotelmj.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Tue 12:10)",
+      "created_at": "2026-12-29 16:10:44"
+    },
+    {
+      "id": 198,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Młyn Jacka Hotel & Spa' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/m-yn-jacka-hotel-spa-17.html",
+      "created_at": "2026-12-29 16:10:44"
+    },
+    {
+      "id": 197,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Młyn Jacka Hotel & Spa' -> Desktop: screenshots/lead_17_m_yn_jacka_hotel_spa_desktop.png | Mobile: screenshots/lead_17_m_yn_jacka_hotel_spa_mobile.png",
+      "created_at": "2026-12-29 16:10:28"
+    },
+    {
+      "id": 196,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Młyn Jacka Hotel & Spa' (http://hotelmj.pl/) & capturing screenshots...",
+      "created_at": "2026-12-29 16:10:12"
+    },
+    {
+      "id": 195,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'restauracja' in 'Kraków, Poland': Saved 6 new unique leads to database.",
+      "created_at": "2026-12-29 16:10:12"
+    },
+    {
+      "id": 194,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 18 new real businesses.",
+      "created_at": "2026-12-29 16:10:12"
+    },
+    {
+      "id": 193,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: Kogel Mogel | Polish restaurant | Phone: +48 533 333 436 | Address: Sienna 12, 31-041 Kraków, Poland | Rating: 4.5 (3973 reviews) | Website: http://www.kogel-mogel.pl/",
+      "created_at": "2026-12-29 16:10:12"
+    },
+    {
+      "id": 192,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Salta Resto | Restaurant | Phone: +48 534 133 333 | Address: Miodowa 19/1, 31-055 Kraków, Poland | Rating: 4.7 (2449 reviews) | Website: https://saltaresto.pl/",
+      "created_at": "2026-12-29 16:08:26"
+    },
+    {
+      "id": 191,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: Pod Baranem | Polish restaurant | Phone: +48 12 429 40 22 | Address: Świętej Gertrudy 21, 31-048 Kraków, Poland | Rating: 4.6 (3119 reviews) | Website: http://www.podbaranem.com/",
+      "created_at": "2026-12-29 16:08:07"
+    },
+    {
+      "id": 190,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Zalewajka / Kuchnia Polska / Restaurant | Polish restaurant | Phone: +48 533 339 229 | Address: Wąska 2, 31-057 Kraków, Poland | Rating: 4.6 (2633 reviews) | Website: http://www.zalewajka.com/",
+      "created_at": "2026-12-29 16:06:59"
+    },
+    {
+      "id": 189,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Gąska Restaurant | Polish restaurant | Phone: +48 604 957 571 | Address: Bolesława Limanowskiego 1, 30-551 Kraków, Poland | Rating: 4.6 (3912 reviews) | Website: http://www.gaskarestauracja.pl/",
+      "created_at": "2026-12-29 16:05:33"
+    },
+    {
+      "id": 188,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Kluska na Placu | Polish restaurant | Phone: +48 798 845 715 | Address: plac Szczepański 7, 31-011 Kraków, Poland | Rating: 4.7 (3101 reviews) | Website: https://www.kluskanaplacu.pl/",
+      "created_at": "2026-12-29 16:03:47"
+    },
+    {
+      "id": 187,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: Restauracja Polonia | Polish restaurant | Phone: +48 12 422 12 33 | Address: Pawia 2, Basztowa 25, 31-154 Kraków, Poland | Rating: 4.7 (1123 reviews) | Website: http://hotel-polonia.com.pl/hotel-polonia/restauracja",
+      "created_at": "2026-12-29 16:03:24"
+    },
+    {
+      "id": 186,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Amarylis Restaurant | Modern European restaurant | Phone: +48 12 433 33 06 | Address: Józefa Dietla 60, 30-039 Kraków, Poland | Rating: 4.8 (742 reviews) | Website: https://www.amarylisrestaurant.pl/",
+      "created_at": "2026-12-29 16:02:58"
+    },
+    {
+      "id": 185,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: Restauracja Kapłony i Szczeżuje à la carte | Restaurant | Phone: +48 784 036 208 | Address: Izaaka 7, 31-057 Kraków, Poland | Rating: 4.8 (1222 reviews) | Website: https://kaplonyiszczezuje.pl/",
+      "created_at": "2026-12-29 16:02:43"
+    },
+    {
+      "id": 184,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped 'Smak' (blacklisted aggregator domain: www.facebook.com).",
+      "created_at": "2026-12-29 16:00:57"
+    },
+    {
+      "id": 183,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped 'Sioux' (blacklisted aggregator domain: www.facebook.com).",
+      "created_at": "2026-12-29 16:00:50"
+    },
+    {
+      "id": 182,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Szalone Widelce | Family restaurant | Phone: +48 12 422 23 46 | Address: Szpitalna 40, 31-024 Kraków, Poland | Rating: 4.6 (11349 reviews) | Website: http://szalonewidelce.pl/",
+      "created_at": "2026-12-29 16:00:42"
+    },
+    {
+      "id": 181,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Kuchnia u Doroty | Polish restaurant | Phone: +48 517 945 338 | Address: Augustiańska 4, 31-064 Kraków, Poland | Rating: 4.6 (12192 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
+      "created_at": "2026-12-29 16:00:24"
+    },
+    {
+      "id": 180,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "No website for 'Kuchnia u Doroty' -> Google Maps listing screenshot saved: screenshots/kuchnia_u_doroty_ac0998_maps.png",
+      "created_at": "2026-12-29 16:00:24"
+    },
+    {
       "id": 179,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Replies are NOT being read: regenerate the Gmail App Password",
-      "created_at": "2026-12-30 03:48:51"
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Pod Wawelem Kompania Kuflowa | Polish restaurant | Phone: +48 12 421 23 36 | Address: Świętej Gertrudy 26/29, 31-048 Kraków, Poland | Rating: 4.5 (36960 reviews) | Website: http://www.podwawelem.eu/",
+      "created_at": "2026-12-29 16:00:16"
     },
     {
       "id": 178,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Replies are NOT being read: regenerate the Gmail App Password",
-      "created_at": "2026-12-29 23:44:19"
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Czarna Kaczka / Black Duck | Polish restaurant | Phone: +48 500 195 149 | Address: Poselska 22, 31-002 Kraków, Poland | Rating: 4.7 (9776 reviews) | Website: https://czarnakaczka.pl/",
+      "created_at": "2026-12-29 16:00:01"
     },
     {
       "id": 177,
-      "level": "ERROR",
-      "module": "AUTOPILOT",
-      "message": "PAUSED: Replies are NOT being read: regenerate the Gmail App Password",
-      "created_at": "2026-12-29 21:11:56"
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Starka | Restaurant & Vodkas | Polish restaurant | Phone: +48 690 419 543 | Address: Józefa 14, 31-056 Kraków, Poland | Rating: 4.7 (9946 reviews) | Website: https://starka-restauracja.pl/",
+      "created_at": "2026-12-29 15:59:35"
     },
     {
       "id": 176,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Replies are NOT being read: regenerate the Gmail App Password",
-      "created_at": "2026-12-29 21:11:56"
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Restauracja Smakołyki | Polish restaurant | Phone: +48 12 430 30 99 | Address: Floriana Straszewskiego 28, 31-113 Kraków, Poland | Rating: 4.6 (10096 reviews) | Website: http://www.smakolyki.eu/",
+      "created_at": "2026-12-29 15:59:24"
     },
     {
       "id": 175,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started (Warm-up Day 4). Today's outreach: 3/15 emails.",
-      "created_at": "2026-12-29 21:11:56"
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: Morskie Oko | Polish restaurant | Phone: +48 12 431 24 23 | Address: plac Szczepański 8, 31-011 Kraków, Poland | Rating: 4.6 (13496 reviews) | Website: http://www.morskieoko.krakow.pl/",
+      "created_at": "2026-12-29 15:59:07"
     },
     {
       "id": 174,
-      "level": "ERROR",
-      "module": "AUTOPILOT",
-      "message": "PAUSED: Replies are NOT being read: regenerate the Gmail App Password",
-      "created_at": "2026-12-29 20:57:53"
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: Pierwszy Stopień Restaurant | Polish restaurant | Phone: +48 577 767 670 | Address: Krakowska 17, 31-062 Kraków, Poland | Rating: 4.7 (4628 reviews) | Website: http://pierwszystopien.pl/",
+      "created_at": "2026-12-29 15:58:47"
     },
     {
       "id": 173,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Replies are NOT being read: regenerate the Gmail App Password",
-      "created_at": "2026-12-29 20:57:53"
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Skipped 'Szara Gęś w Kuchni Restaurant' (large corporate franchise/chain — focusing on independent owners).",
+      "created_at": "2026-12-29 15:58:34"
     },
     {
       "id": 172,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started (Warm-up Day 4). Today's outreach: 3/15 emails.",
-      "created_at": "2026-12-29 20:57:51"
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Młyn Jacka Hotel & Spa | restauracja | Phone: +48 33 873 40 80 | Address: Zakopiańska 64, 34-100 Jaroszowice, Poland | Rating: 4.7 (3383 reviews) | Website: http://hotelmj.pl/",
+      "created_at": "2026-12-29 15:58:28"
     },
     {
       "id": 171,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Replies are NOT being read: regenerate the Gmail App Password",
-      "created_at": "2026-12-29 18:06:31"
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 56 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-29 15:57:53"
     },
     {
       "id": 170,
-      "level": "ERROR",
-      "module": "AUTOPILOT",
-      "message": "PAUSED: Replies are NOT being read: regenerate the Gmail App Password",
-      "created_at": "2026-12-29 17:30:52"
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'restauracja in Kraków, Poland' (target 18 new leads)",
+      "created_at": "2026-12-29 15:56:55"
     },
     {
       "id": 169,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Replies are NOT being read: regenerate the Gmail App Password",
-      "created_at": "2026-12-29 17:30:52"
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #4: 'restauracja' in 'Kraków, Poland' (Batch Goal: 6 leads).",
+      "created_at": "2026-12-29 15:56:55"
     },
     {
       "id": 168,
       "level": "INFO",
       "module": "AUTOPILOT",
       "message": "⚡ AutoPilot Cycle started (Warm-up Day 4). Today's outreach: 3/15 emails.",
-      "created_at": "2026-12-29 17:30:44"
+      "created_at": "2026-12-29 15:56:29"
     },
     {
       "id": 167,
-      "level": "ERROR",
+      "level": "SUCCESS",
       "module": "AUTOPILOT",
-      "message": "PAUSED: Replies are NOT being read: regenerate the Gmail App Password",
-      "created_at": "2026-12-29 16:46:48"
+      "message": "24/7 AutoPilot Daemon started (Interval: 90m).",
+      "created_at": "2026-12-29 15:56:09"
     },
     {
       "id": 166,
-      "level": "ERROR",
-      "module": "EMAIL",
-      "message": "Replies are NOT being read: regenerate the Gmail App Password",
-      "created_at": "2026-12-29 16:46:48"
+      "level": "INFO",
+      "module": "SALES_AGENT",
+      "message": "24/7 Autonomous AI Sales Agent active (Checking Gmail IMAP & WhatsApp every 5 mins).",
+      "created_at": "2026-12-29 15:56:09"
     },
     {
       "id": 165,
       "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started (Warm-up Day 4). Today's outreach: 3/15 emails.",
-      "created_at": "2026-12-29 16:46:48"
+      "module": "SYSTEM",
+      "message": "Lead Hunter AI Automation System started on http://localhost:8000 (DRY_RUN=False)",
+      "created_at": "2026-12-29 15:56:09"
     },
     {
       "id": 164,
@@ -1956,412 +2942,20 @@
       "module": "SCRAPER",
       "message": "REAL BUSINESS #16: Meia-Nau | Restaurant | Phone: N/A | Address: Porto São Bento, Praça de Almeida Garrett, 4000-069 Porto, Portugal | Rating: 4.8 (158 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
       "created_at": "2026-12-29 15:26:03"
-    },
-    {
-      "id": 135,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Meia-Nau' -> Google Maps listing screenshot saved: screenshots/meia_nau_3794cd_maps.png",
-      "created_at": "2026-12-29 15:26:03"
-    },
-    {
-      "id": 134,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #15: Uma Marisqueira (Ze Bota) - A Seafood Resturant | Restaurant | Phone: +351 920 057 820 | Address: Tv. do Carmo 16, 4050-165 Porto, Portugal | Rating: 4.7 (4381 reviews) | Website: https://umarella.org/uma-marisqueira-ze-bota",
-      "created_at": "2026-12-29 15:25:55"
-    },
-    {
-      "id": 133,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Bacalhau | Portuguese restaurant | Phone: +351 960 378 883 | Address: Muro dos Bacalhoeiros 154, 4050-080 Porto, Portugal | Rating: 4.6 (5072 reviews) | Website: https://www.bacalhau-restaurante.pt/",
-      "created_at": "2026-12-29 15:25:40"
-    },
-    {
-      "id": 132,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Muro do Bacalhau | Portuguese restaurant | Phone: +351 22 010 1186 | Address: Cais da Estiva 122, 4050-080 Porto, Portugal | Rating: 4.6 (4355 reviews) | Website: https://www.murodobacalhau.pt/",
-      "created_at": "2026-12-29 15:25:26"
-    },
-    {
-      "id": 131,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Casa Viúva | Portuguese restaurant | Phone: N/A | Address: R. do Actor João Guedes 17, 4050-526 Porto, Portugal | Rating: 4.8 (1739 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-29 15:25:10"
-    },
-    {
-      "id": 130,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Casa Viúva' -> Google Maps listing screenshot saved: screenshots/casa_vi_va_bbbe22_maps.png",
-      "created_at": "2026-12-29 15:25:10"
-    },
-    {
-      "id": 129,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Culto ao Bacalhau | Portuguese restaurant | Phone: +351 910 729 138 | Address: Piso Galeria, R. Formosa 322 Lj R8, 4000-248 Porto, Portugal | Rating: 4.7 (1889 reviews) | Website: http://www.cultoaobacalhau.pt/",
-      "created_at": "2026-12-29 15:25:01"
-    },
-    {
-      "id": 128,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Augusto | Portuguese restaurant | Phone: +351 22 502 0750 | Address: R. da Constituição 1064, 4200-202 Porto, Portugal | Rating: 4.7 (2790 reviews) | Website: http://www.augustorestaurante.com/",
-      "created_at": "2026-12-29 15:24:47"
-    },
-    {
-      "id": 127,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Muu Steakhouse | Steak house | Phone: +351 914 784 032 | Address: Rua do Almada 149A, 4050-037 Porto, Portugal | Rating: 4.9 (4123 reviews) | Website: http://www.muusteakhouse.com/",
-      "created_at": "2026-12-29 15:24:28"
-    },
-    {
-      "id": 126,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Bulha Porto - Cozinha Tradicional Portuguesa | Restaurant | Phone: +351 22 208 1035 | Address: R. de Santa Catarina 577, 4000-226 Porto, Portugal | Rating: 4.6 (3890 reviews) | Website: https://bulhaporto.localo.site/",
-      "created_at": "2026-12-29 15:24:14"
-    },
-    {
-      "id": 125,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Abadia do Porto | Restaurant | Phone: +351 22 200 8757 | Address: R. do Ateneu Comercial do Porto 22, 4000-380 Porto, Portugal | Rating: 4.5 (5812 reviews) | Website: http://www.abadiadoporto.com/",
-      "created_at": "2026-12-29 15:24:04"
-    },
-    {
-      "id": 124,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Almada Terrace | Restaurant | Phone: +351 917 621 196 | Address: Rua do Almada 362, 4050-038 Porto, Portugal | Rating: 4.8 (1730 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-29 15:22:46"
-    },
-    {
-      "id": 123,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Almada Terrace' -> Google Maps listing screenshot saved: screenshots/almada_terrace_8079fa_maps.png",
-      "created_at": "2026-12-29 15:22:46"
-    },
-    {
-      "id": 122,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Ribeira Square | Restaurant | Phone: N/A | Address: Praça Ribeira 16, 4050-513 Porto, Portugal | Rating: 4.7 (3336 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-29 15:22:37"
-    },
-    {
-      "id": 121,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Ribeira Square' -> Google Maps listing screenshot saved: screenshots/ribeira_square_e300e4_maps.png",
-      "created_at": "2026-12-29 15:22:37"
-    },
-    {
-      "id": 120,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped 'Dama Pé de Cabra' (blacklisted aggregator domain: www.instagram.com).",
-      "created_at": "2026-12-29 15:22:26"
-    },
-    {
-      "id": 119,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Bota & Bira | Restaurant | Phone: +351 960 244 918 | Address: R. do Comércio do Porto 191, 4050-253 Porto, Portugal | Rating: 4.8 (2526 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-29 15:22:18"
-    },
-    {
-      "id": 118,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Bota & Bira' -> Google Maps listing screenshot saved: screenshots/bota_bira_e151e9_maps.png",
-      "created_at": "2026-12-29 15:22:18"
-    },
-    {
-      "id": 117,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: The Door | Restaurant | Phone: +351 964 963 136 | Address: Rua do Almada 335, 4050-038 Porto, Portugal | Rating: 4.8 (2551 reviews) | Website: https://thedoor.rest/",
-      "created_at": "2026-12-29 15:22:08"
-    },
-    {
-      "id": 116,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Cúmplice Steakhouse & Bar | Meat dish restaurant | Phone: +351 913 355 235 | Address: R. de Passos Manuel 225 r/c, 4000-385 Porto, Portugal | Rating: 4.9 (2578 reviews) | Website: http://www.cumplicesteakhouse.com/",
-      "created_at": "2026-12-29 15:21:56"
-    },
-    {
-      "id": 115,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Mercado - Food & Drinks | Restaurant | Phone: +351 22 406 5155 | Address: R. França Júnior 15, 4450-718 Matosinhos, Portugal | Rating: 4.6 (1020 reviews) | Website: https://mercadofooddrinks.com/en/mercado-comida-en/",
-      "created_at": "2026-12-29 15:20:54"
-    },
-    {
-      "id": 114,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 56 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-29 15:20:44"
-    },
-    {
-      "id": 113,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'restaurante in Porto, Portugal' (target 18 new leads)",
-      "created_at": "2026-12-29 15:19:43"
-    },
-    {
-      "id": 112,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #3: 'restaurante' in 'Porto, Portugal' (Batch Goal: 6 leads).",
-      "created_at": "2026-12-29 15:19:43"
-    },
-    {
-      "id": 111,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started (Warm-up Day 4). Today's outreach: 2/15 emails.",
-      "created_at": "2026-12-29 15:19:36"
-    },
-    {
-      "id": 110,
-      "level": "WARN",
-      "module": "EMAIL",
-      "message": "Gmail IMAP check warning: [Errno 11001] getaddrinfo failed",
-      "created_at": "2026-12-29 14:42:32"
-    },
-    {
-      "id": 109,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'restaurante' in 'Sevilla, Spain'. Dispatched 0 outreach messages. Daily emails: 2/15.",
-      "created_at": "2026-12-29 13:49:36"
-    },
-    {
-      "id": 108,
-      "level": "SUCCESS",
-      "module": "GITHUB",
-      "message": "Published public portfolio repo https://github.com/ebadali007/la-bartola-web -> Live: https://ebadali007.github.io/la-bartola-web/",
-      "created_at": "2026-12-29 13:49:27"
-    },
-    {
-      "id": 107,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'La Bartola' -> 🔥 NO WEBSITE (HIGH BUYING INTENT) | Demo: https://ebadali007.github.io/lead-hunter/demos/la-bartola-10.html",
-      "created_at": "2026-12-29 13:49:11"
-    },
-    {
-      "id": 106,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'La Bartola' (NO WEBSITE) & capturing screenshots...",
-      "created_at": "2026-12-29 13:49:01"
-    },
-    {
-      "id": 105,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "📋 'Bar Alfalfa' queued for semi-manual phone/WhatsApp outreach (+34 954 22 23 44).",
-      "created_at": "2026-12-29 13:49:01"
-    },
-    {
-      "id": 104,
-      "level": "SUCCESS",
-      "module": "GITHUB",
-      "message": "Published public portfolio repo https://github.com/ebadali007/bar-alfalfa-web -> Live: https://ebadali007.github.io/bar-alfalfa-web/",
-      "created_at": "2026-12-29 13:49:01"
-    },
-    {
-      "id": 103,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Bar Alfalfa' -> 🔥 NO WEBSITE (HIGH BUYING INTENT) | Demo: https://ebadali007.github.io/lead-hunter/demos/bar-alfalfa-9.html",
-      "created_at": "2026-12-29 13:48:44"
-    },
-    {
-      "id": 102,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Bar Alfalfa' (NO WEBSITE) & capturing screenshots...",
-      "created_at": "2026-12-29 13:48:36"
-    },
-    {
-      "id": 101,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Skipped 'Espacio Eslava': no verified audit facts found",
-      "created_at": "2026-12-29 13:48:36"
-    },
-    {
-      "id": 100,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Espacio Eslava' -> 📱 SLOW / NON-MOBILE WEBSITE | Demo: https://ebadali007.github.io/lead-hunter/demos/espacio-eslava-8.html",
-      "created_at": "2026-12-29 13:48:36"
-    },
-    {
-      "id": 99,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Espacio Eslava' -> Desktop: screenshots/lead_8_espacio_eslava_desktop.png | Mobile: screenshots/lead_8_espacio_eslava_mobile.png",
-      "created_at": "2026-12-29 13:48:35"
-    },
-    {
-      "id": 98,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Espacio Eslava' (https://espacioeslava.com/) & capturing screenshots...",
-      "created_at": "2026-12-29 13:48:22"
-    },
-    {
-      "id": 97,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Skipped 'Restaurante El Paseíllo': no verified audit facts found",
-      "created_at": "2026-12-29 13:48:22"
-    },
-    {
-      "id": 96,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Restaurante El Paseíllo' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/restaurante-el-pase-llo-7.html",
-      "created_at": "2026-12-29 13:48:22"
-    },
-    {
-      "id": 95,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Restaurante El Paseíllo' -> Desktop: screenshots/lead_7_restaurante_el_pase_llo_desktop.png | Mobile: screenshots/lead_7_restaurante_el_pase_llo_mobile.png",
-      "created_at": "2026-12-29 13:48:19"
-    },
-    {
-      "id": 94,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Restaurante El Paseíllo' (https://elpaseillosevilla.com/) & capturing screenshots...",
-      "created_at": "2026-12-29 13:48:08"
-    },
-    {
-      "id": 93,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'restaurante' in 'Sevilla, Spain': Saved 4 new unique leads to database.",
-      "created_at": "2026-12-29 13:48:08"
-    },
-    {
-      "id": 92,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 14 new real businesses.",
-      "created_at": "2026-12-29 13:48:08"
-    },
-    {
-      "id": 91,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Petit Comité Sevilla | Spanish restaurant | Phone: +34 954 22 95 95 | Address: C. Dos de Mayo, 30, Casco Antiguo, 41001 Sevilla, Spain | Rating: 4.5 (2537 reviews) | Website: http://www.petitcomitesevilla.es/",
-      "created_at": "2026-12-29 13:48:07"
-    },
-    {
-      "id": 90,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: Chicuelo Bodeguita & Tapas | Tapas restaurant | Phone: +34 954 96 64 18 | Address: C. Santo Tomás, 9, Casco Antiguo, 41004 Sevilla, Spain | Rating: 4.7 (5549 reviews) | Website: https://bodeguitachicuelo.com/",
-      "created_at": "2026-12-29 13:47:52"
-    },
-    {
-      "id": 89,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: BACAO | Restaurant | Phone: +34 954 22 26 06 | Address: C. de Placentines, 9, Casco Antiguo, 41004 Sevilla, Spain | Rating: 4.7 (3073 reviews) | Website: http://www.bacao.es/",
-      "created_at": "2026-12-29 13:47:27"
-    },
-    {
-      "id": 88,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: La Malvaloca | Tapas restaurant | Phone: +34 955 62 81 81 | Address: Pl. de la Encarnación, 20, Casco Antiguo, 41003 Sevilla, Spain | Rating: 4.6 (7915 reviews) | Website: https://www.lamalvaloca.es/",
-      "created_at": "2026-12-29 13:47:07"
-    },
-    {
-      "id": 87,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: Petra | Tapas bar | Phone: +34 672 82 37 50 | Address: C. Alfalfa, 5, Casco Antiguo, 41004 Sevilla, Spain | Rating: 4.7 (2643 reviews) | Website: http://www.restaurante-petra.com/",
-      "created_at": "2026-12-29 13:46:49"
-    },
-    {
-      "id": 86,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: El Traga | Restaurant | Phone: +34 691 88 54 27 | Address: C. Águilas, 6, Casco Antiguo, 41004 Sevilla, Spain | Rating: 4.6 (3498 reviews) | Website: http://eltraga.com/",
-      "created_at": "2026-12-29 13:46:28"
-    },
-    {
-      "id": 85,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Gusto | Mediterranean restaurant | Phone: +34 954 50 09 23 | Address: C. Alemanes, 23, Casco Antiguo, 41004 Sevilla, Spain | Rating: 4.4 (6566 reviews) | Website: https://www.gustosevilla.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-website",
-      "created_at": "2026-12-29 13:46:09"
-    },
-    {
-      "id": 84,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: MALQUERER Restaurante | Restaurant | Phone: +34 622 27 73 36 | Address: C. Reinoso, 8, Casco Antiguo, 41004 Sevilla, Spain | Rating: 4.7 (2836 reviews) | Website: https://www.malquerer.com/",
-      "created_at": "2026-12-29 13:45:39"
-    },
-    {
-      "id": 83,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: Casa Manolo León | Andalusian restaurant | Phone: +34 954 37 37 35 | Address: C/ Guadalquivir, 8, Casco Antiguo, 41002 Sevilla, Spain | Rating: 4.4 (5048 reviews) | Website: http://www.manololeon.com/",
-      "created_at": "2026-12-29 13:45:28"
-    },
-    {
-      "id": 82,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped 'Bodega Santa Cruz Las Columnas' (blacklisted aggregator domain: facebook.com).",
-      "created_at": "2026-12-29 13:44:37"
-    },
-    {
-      "id": 81,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: El Rinconcillo | Andalusian restaurant | Phone: +34 954 22 31 83 | Address: C. Gerona, 40, Casco Antiguo, 41003 Sevilla, Spain | Rating: 4.3 (15326 reviews) | Website: http://www.elrinconcillo.es/",
-      "created_at": "2026-12-29 13:44:31"
-    },
-    {
-      "id": 80,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped 'El Sella' (blacklisted aggregator domain: www.facebook.com).",
-      "created_at": "2026-12-29 13:44:14"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 3,
-    "current_city": "Porto, Portugal",
-    "current_category": "restaurante",
-    "total_cycles_completed": 3,
-    "last_run_at": "2026-12-29 15:44:18",
+    "rotation_index": 5,
+    "current_city": "Brno, Czechia",
+    "current_category": "restaurace",
+    "total_cycles_completed": 4,
+    "last_run_at": "2026-12-29 23:52:24",
     "is_enabled": 1,
     "daily_quota_target": 25,
-    "imap_auth_failed": 1,
-    "imap_error_message": "Replies are NOT being read: regenerate the Gmail App Password",
+    "imap_auth_failed": 0,
+    "imap_error_message": "",
     "warmup_start_date": "2026-12-26",
     "outreach_paused_until": "",
     "pause_reason": "",
@@ -2369,11 +2963,11 @@
     "health_check_since": "2026-12-26 19:34:11"
   },
   "next_target": {
-    "index": 3,
-    "location": "Kraków, Poland",
-    "category": "restauracja",
-    "country": "PL",
-    "language": "pl",
+    "index": 5,
+    "location": "Bologna, Italy",
+    "category": "ristorante",
+    "country": "IT",
+    "language": "it",
     "total_available": 434
   },
   "conversations": [
@@ -2579,7 +3173,7 @@
   "metrics": {
     "ok": true,
     "totals": {
-      "leads": 16,
+      "leads": 22,
       "sent": 3,
       "dry_run_sent": 0,
       "delivered": 3,
@@ -2597,6 +3191,19 @@
         "sent": 2,
         "dry_run_sent": 0,
         "delivered": 2,
+        "bounced": 0,
+        "auto_replies": 0,
+        "human_replies": 0,
+        "interested": 0,
+        "meetings": 0,
+        "clients": 0
+      },
+      {
+        "country": "PL",
+        "leads": 6,
+        "sent": 0,
+        "dry_run_sent": 0,
+        "delivered": 0,
         "bounced": 0,
         "auto_replies": 0,
         "human_replies": 0,
@@ -2632,6 +3239,19 @@
       }
     ],
     "by_category": [
+      {
+        "category": "Polish restaurant",
+        "leads": 5,
+        "sent": 0,
+        "dry_run_sent": 0,
+        "delivered": 0,
+        "bounced": 0,
+        "auto_replies": 0,
+        "human_replies": 0,
+        "interested": 0,
+        "meetings": 0,
+        "clients": 0
+      },
       {
         "category": "Restaurant",
         "leads": 5,
@@ -2737,6 +3357,19 @@
         "clients": 0
       },
       {
+        "category": "restauracja",
+        "leads": 1,
+        "sent": 0,
+        "dry_run_sent": 0,
+        "delivered": 0,
+        "bounced": 0,
+        "auto_replies": 0,
+        "human_replies": 0,
+        "interested": 0,
+        "meetings": 0,
+        "clients": 0
+      },
+      {
         "category": "restaurante",
         "leads": 1,
         "sent": 0,
@@ -2805,7 +3438,7 @@
       "manual_contacted_at": "",
       "whatsapp_message": "Olá, sou o Ebad Zai. Notei que o Almada Terrace não tem um site no Google Maps e gostaria de enviar um rascunho de uma página para vocês. Teria interesse?",
       "wa_me_url": "https://wa.me/351917621196?text=Ol%C3%A1%2C%20sou%20o%20Ebad%20Zai.%20Notei%20que%20o%20Almada%20Terrace%20n%C3%A3o%20tem%20um%20site%20no%20Google%20Maps%20e%20gostaria%20de%20enviar%20um%20rascunho%20de%20uma%20p%C3%A1gina%20para%20voc%C3%AAs.%20Teria%20interesse%3F",
-      "call_opener": "Olá, sou Zai Ebad.\nVi a Almada Terrace no Google Maps em Porto e reparei que atualmente não existe nenhum website associado à sua ficha no Google Maps em Porto.\nO responsável está disponível 30 segundos?",
+      "call_opener": "Olá, sou Ebad Zai.\nVi a Almada Terrace no Google Maps em Porto e reparei que atualmente não existe nenhum website associado à sua ficha no Google Maps em Porto.\nO responsável está disponível 30 segundos?",
       "detected_language": "pt"
     },
     {
@@ -2861,7 +3494,7 @@
       "manual_contacted_at": "",
       "whatsapp_message": "Olá, sou o Ebad Zai. Notei que o Bota & Bira ainda não tem um site no Google Maps e gostaria de vos enviar um rascunho gratuito de como poderia ficar.",
       "wa_me_url": "https://wa.me/351960244918?text=Ol%C3%A1%2C%20sou%20o%20Ebad%20Zai.%20Notei%20que%20o%20Bota%20%26%20Bira%20ainda%20n%C3%A3o%20tem%20um%20site%20no%20Google%20Maps%20e%20gostaria%20de%20vos%20enviar%20um%20rascunho%20gratuito%20de%20como%20poderia%20ficar.",
-      "call_opener": "Olá, sou Zai Ebad.\nVi a Bota & Bira no Google Maps em Porto e reparei que atualmente não existe nenhum website associado à sua ficha no Google Maps em Porto.\nO responsável está disponível 30 segundos?",
+      "call_opener": "Olá, sou Ebad Zai.\nVi a Bota & Bira no Google Maps em Porto e reparei que atualmente não existe nenhum website associado à sua ficha no Google Maps em Porto.\nO responsável está disponível 30 segundos?",
       "detected_language": "pt"
     },
     {
@@ -2917,7 +3550,7 @@
       "manual_contacted_at": "",
       "whatsapp_message": "Hola, soy Ebad Zai. He visto que Bar Alfalfa no tiene web en Google y me gustaría enviarles un boceto gratuito de una página para su negocio. ¿Les interesa?",
       "wa_me_url": "https://wa.me/34954222344?text=Hola%2C%20soy%20Ebad%20Zai.%20He%20visto%20que%20Bar%20Alfalfa%20no%20tiene%20web%20en%20Google%20y%20me%20gustar%C3%ADa%20enviarles%20un%20boceto%20gratuito%20de%20una%20p%C3%A1gina%20para%20su%20negocio.%20%C2%BFLes%20interesa%3F",
-      "call_opener": "Hola, soy Zai Ebad.\nVi Bar Alfalfa en Google Maps en Sevilla y noté que actualmente no aparece ningún sitio web en su ficha de Google Maps en Sevilla.\n¿Podría hablar 30 segundos con el responsable?",
+      "call_opener": "Hola, soy Ebad Zai.\nVi Bar Alfalfa en Google Maps en Sevilla y noté que actualmente no aparece ningún sitio web en su ficha de Google Maps en Sevilla.\n¿Podría hablar 30 segundos con el responsable?",
       "detected_language": "es"
     },
     {
@@ -2973,7 +3606,7 @@
       "manual_contacted_at": "",
       "whatsapp_message": "Bonjour, c'est Ebad Zai. J'ai remarqué que Café Luna n'a pas de site web sur Google Maps et je propose de vous créer une maquette gratuite d'une page pour voir le potentiel.",
       "wa_me_url": "https://wa.me/33472167742?text=Bonjour%2C%20c%27est%20Ebad%20Zai.%20J%27ai%20remarqu%C3%A9%20que%20Caf%C3%A9%20Luna%20n%27a%20pas%20de%20site%20web%20sur%20Google%20Maps%20et%20je%20propose%20de%20vous%20cr%C3%A9er%20une%20maquette%20gratuite%20d%27une%20page%20pour%20voir%20le%20potentiel.",
-      "call_opener": "Bonjour, je suis Zai Ebad.\nJ'ai vu Café Luna sur Google Maps à Lyon et remarqué que : aucun site internet n'est actuellement indiqué sur votre fiche Google Maps à Lyon.\nLe gérant est-il disponible 30 secondes ?",
+      "call_opener": "Bonjour, je suis Ebad Zai.\nJ'ai vu Café Luna sur Google Maps à Lyon et remarqué que : aucun site internet n'est actuellement indiqué sur votre fiche Google Maps à Lyon.\nLe gérant est-il disponible 30 secondes ?",
       "detected_language": "fr"
     },
     {
@@ -3029,7 +3662,7 @@
       "manual_contacted_at": "",
       "whatsapp_message": "Olá, sou o Ebad Zai. Notei que o site do Mercado tem problemas de leitura no telemóvel e gostava de ajudar. Posso enviar um mockup gratuito de como o site poderia ficar?",
       "wa_me_url": "https://wa.me/351224065155?text=Ol%C3%A1%2C%20sou%20o%20Ebad%20Zai.%20Notei%20que%20o%20site%20do%20Mercado%20tem%20problemas%20de%20leitura%20no%20telem%C3%B3vel%20e%20gostava%20de%20ajudar.%20Posso%20enviar%20um%20mockup%20gratuito%20de%20como%20o%20site%20poderia%20ficar%3F",
-      "call_opener": "Olá, sou Zai Ebad.\nVi a Mercado - Food & Drinks no Google Maps em Porto e reparei que o seu site (mercadofooddrinks.com) não tem a etiqueta viewport para telemóvel, dificultando a leitura no smartphone.\nO responsável está disponível 30 segundos?",
+      "call_opener": "Olá, sou Ebad Zai.\nVi a Mercado - Food & Drinks no Google Maps em Porto e reparei que o seu site (mercadofooddrinks.com) não tem a etiqueta viewport para telemóvel, dificultando a leitura no smartphone.\nO responsável está disponível 30 segundos?",
       "detected_language": "pt"
     },
     {
@@ -3083,9 +3716,9 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "whatsapp_message": "Bonjour ART Restaurant Lyon, je suis Zai Ebad. J'ai vu votre fiche Google Maps à Lyon. Votre site (art-restaurant.fr) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone. Souhaitez-vous recevoir une maquette simple pour ART Restaurant Lyon ?",
-      "wa_me_url": "https://wa.me/33951547968?text=Bonjour%20ART%20Restaurant%20Lyon%2C%20je%20suis%20Zai%20Ebad.%20J%27ai%20vu%20votre%20fiche%20Google%20Maps%20%C3%A0%20Lyon.%20Votre%20site%20%28art-restaurant.fr%29%20ne%20poss%C3%A8de%20pas%20de%20balise%20viewport%20mobile%2C%20ce%20qui%20rend%20la%20lecture%20difficile%20sur%20t%C3%A9l%C3%A9phone.%20Souhaitez-vous%20recevoir%20une%20maquette%20simple%20pour%20ART%20Restaurant%20Lyon%20%3F",
-      "call_opener": "Bonjour, je suis Zai Ebad.\nJ'ai vu ART Restaurant Lyon sur Google Maps à Lyon et remarqué que : votre site (art-restaurant.fr) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone.\nLe gérant est-il disponible 30 secondes ?",
+      "whatsapp_message": "Bonjour ART Restaurant Lyon, je suis Ebad Zai. J'ai vu votre fiche Google Maps à Lyon. Votre site (art-restaurant.fr) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone. Souhaitez-vous recevoir une maquette simple pour ART Restaurant Lyon ?",
+      "wa_me_url": "https://wa.me/33951547968?text=Bonjour%20ART%20Restaurant%20Lyon%2C%20je%20suis%20Ebad%20Zai.%20J%27ai%20vu%20votre%20fiche%20Google%20Maps%20%C3%A0%20Lyon.%20Votre%20site%20%28art-restaurant.fr%29%20ne%20poss%C3%A8de%20pas%20de%20balise%20viewport%20mobile%2C%20ce%20qui%20rend%20la%20lecture%20difficile%20sur%20t%C3%A9l%C3%A9phone.%20Souhaitez-vous%20recevoir%20une%20maquette%20simple%20pour%20ART%20Restaurant%20Lyon%20%3F",
+      "call_opener": "Bonjour, je suis Ebad Zai.\nJ'ai vu ART Restaurant Lyon sur Google Maps à Lyon et remarqué que : votre site (art-restaurant.fr) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone.\nLe gérant est-il disponible 30 secondes ?",
       "detected_language": "fr"
     },
     {
@@ -3139,9 +3772,9 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "whatsapp_message": "Bonjour BeauCoCo Lyon, je suis Zai Ebad. J'ai vu votre fiche Google Maps à Lyon. Votre site (restaurant-beaucoco.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone. Souhaitez-vous recevoir une maquette simple pour BeauCoCo Lyon ?",
-      "wa_me_url": "https://wa.me/33422780090?text=Bonjour%20BeauCoCo%20Lyon%2C%20je%20suis%20Zai%20Ebad.%20J%27ai%20vu%20votre%20fiche%20Google%20Maps%20%C3%A0%20Lyon.%20Votre%20site%20%28restaurant-beaucoco.com%29%20ne%20poss%C3%A8de%20pas%20de%20balise%20viewport%20mobile%2C%20ce%20qui%20rend%20la%20lecture%20difficile%20sur%20t%C3%A9l%C3%A9phone.%20Souhaitez-vous%20recevoir%20une%20maquette%20simple%20pour%20BeauCoCo%20Lyon%20%3F",
-      "call_opener": "Bonjour, je suis Zai Ebad.\nJ'ai vu BeauCoCo Lyon sur Google Maps à Lyon et remarqué que : votre site (restaurant-beaucoco.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone.\nLe gérant est-il disponible 30 secondes ?",
+      "whatsapp_message": "Bonjour BeauCoCo Lyon, je suis Ebad Zai. J'ai vu votre fiche Google Maps à Lyon. Votre site (restaurant-beaucoco.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone. Souhaitez-vous recevoir une maquette simple pour BeauCoCo Lyon ?",
+      "wa_me_url": "https://wa.me/33422780090?text=Bonjour%20BeauCoCo%20Lyon%2C%20je%20suis%20Ebad%20Zai.%20J%27ai%20vu%20votre%20fiche%20Google%20Maps%20%C3%A0%20Lyon.%20Votre%20site%20%28restaurant-beaucoco.com%29%20ne%20poss%C3%A8de%20pas%20de%20balise%20viewport%20mobile%2C%20ce%20qui%20rend%20la%20lecture%20difficile%20sur%20t%C3%A9l%C3%A9phone.%20Souhaitez-vous%20recevoir%20une%20maquette%20simple%20pour%20BeauCoCo%20Lyon%20%3F",
+      "call_opener": "Bonjour, je suis Ebad Zai.\nJ'ai vu BeauCoCo Lyon sur Google Maps à Lyon et remarqué que : votre site (restaurant-beaucoco.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone.\nLe gérant est-il disponible 30 secondes ?",
       "detected_language": "fr"
     }
   ],
@@ -3197,7 +3830,7 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Olá, sou Zai Ebad.\nVi a Almada Terrace no Google Maps em Porto e reparei que atualmente não existe nenhum website associado à sua ficha no Google Maps em Porto.\nO responsável está disponível 30 segundos?",
+      "call_opener": "Olá, sou Ebad Zai.\nVi a Almada Terrace no Google Maps em Porto e reparei que atualmente não existe nenhum website associado à sua ficha no Google Maps em Porto.\nO responsável está disponível 30 segundos?",
       "whatsapp_message": "Olá, sou o Ebad Zai. Notei que o Almada Terrace não tem um site no Google Maps e gostaria de enviar um rascunho de uma página para vocês. Teria interesse?",
       "wa_me_url": "https://wa.me/351917621196?text=Ol%C3%A1%2C%20sou%20o%20Ebad%20Zai.%20Notei%20que%20o%20Almada%20Terrace%20n%C3%A3o%20tem%20um%20site%20no%20Google%20Maps%20e%20gostaria%20de%20enviar%20um%20rascunho%20de%20uma%20p%C3%A1gina%20para%20voc%C3%AAs.%20Teria%20interesse%3F",
       "detected_language": "pt"
@@ -3253,7 +3886,7 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Olá, sou Zai Ebad.\nVi a Bota & Bira no Google Maps em Porto e reparei que atualmente não existe nenhum website associado à sua ficha no Google Maps em Porto.\nO responsável está disponível 30 segundos?",
+      "call_opener": "Olá, sou Ebad Zai.\nVi a Bota & Bira no Google Maps em Porto e reparei que atualmente não existe nenhum website associado à sua ficha no Google Maps em Porto.\nO responsável está disponível 30 segundos?",
       "whatsapp_message": "Olá, sou o Ebad Zai. Notei que o Bota & Bira ainda não tem um site no Google Maps e gostaria de vos enviar um rascunho gratuito de como poderia ficar.",
       "wa_me_url": "https://wa.me/351960244918?text=Ol%C3%A1%2C%20sou%20o%20Ebad%20Zai.%20Notei%20que%20o%20Bota%20%26%20Bira%20ainda%20n%C3%A3o%20tem%20um%20site%20no%20Google%20Maps%20e%20gostaria%20de%20vos%20enviar%20um%20rascunho%20gratuito%20de%20como%20poderia%20ficar.",
       "detected_language": "pt"
@@ -3309,7 +3942,7 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Hola, soy Zai Ebad.\nVi Bar Alfalfa en Google Maps en Sevilla y noté que actualmente no aparece ningún sitio web en su ficha de Google Maps en Sevilla.\n¿Podría hablar 30 segundos con el responsable?",
+      "call_opener": "Hola, soy Ebad Zai.\nVi Bar Alfalfa en Google Maps en Sevilla y noté que actualmente no aparece ningún sitio web en su ficha de Google Maps en Sevilla.\n¿Podría hablar 30 segundos con el responsable?",
       "whatsapp_message": "Hola, soy Ebad Zai. He visto que Bar Alfalfa no tiene web en Google y me gustaría enviarles un boceto gratuito de una página para su negocio. ¿Les interesa?",
       "wa_me_url": "https://wa.me/34954222344?text=Hola%2C%20soy%20Ebad%20Zai.%20He%20visto%20que%20Bar%20Alfalfa%20no%20tiene%20web%20en%20Google%20y%20me%20gustar%C3%ADa%20enviarles%20un%20boceto%20gratuito%20de%20una%20p%C3%A1gina%20para%20su%20negocio.%20%C2%BFLes%20interesa%3F",
       "detected_language": "es"
@@ -3365,10 +3998,234 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Bonjour, je suis Zai Ebad.\nJ'ai vu Café Luna sur Google Maps à Lyon et remarqué que : aucun site internet n'est actuellement indiqué sur votre fiche Google Maps à Lyon.\nLe gérant est-il disponible 30 secondes ?",
+      "call_opener": "Bonjour, je suis Ebad Zai.\nJ'ai vu Café Luna sur Google Maps à Lyon et remarqué que : aucun site internet n'est actuellement indiqué sur votre fiche Google Maps à Lyon.\nLe gérant est-il disponible 30 secondes ?",
       "whatsapp_message": "Bonjour, c'est Ebad Zai. J'ai remarqué que Café Luna n'a pas de site web sur Google Maps et je propose de vous créer une maquette gratuite d'une page pour voir le potentiel.",
       "wa_me_url": "https://wa.me/33472167742?text=Bonjour%2C%20c%27est%20Ebad%20Zai.%20J%27ai%20remarqu%C3%A9%20que%20Caf%C3%A9%20Luna%20n%27a%20pas%20de%20site%20web%20sur%20Google%20Maps%20et%20je%20propose%20de%20vous%20cr%C3%A9er%20une%20maquette%20gratuite%20d%27une%20page%20pour%20voir%20le%20potentiel.",
       "detected_language": "fr"
+    },
+    {
+      "id": 20,
+      "business_name": "Restauracja Smakołyki",
+      "category": "Polish restaurant",
+      "location": "Kraków, Poland",
+      "phone": "+48 12 430 30 99",
+      "email": "restauracja@smakolyki.eu",
+      "website": "http://www.smakolyki.eu/",
+      "place_url": "https://www.google.com/maps/place/Restauracja+Smako%C5%82yki/data=!4m7!3m6!1s0x47165b0c144e1eff:0xe7cea63f24f58df8!8m2!3d50.0614836!4d19.931728!16s%2Fg%2F1wbrwj2_!19sChIJ_x5OFAxbFkcR-I31JD-mzuc",
+      "address": "Floriana Straszewskiego 28, 31-113 Kraków, Poland",
+      "rating": 4.6,
+      "reviews_count": 10096,
+      "reviews_snippet": "We were a little hesitant about trying traditional Polish cuisine, but there was absolutely no reason to be! Everything was delicious. I honestly have no idea if it tasted exactly as traditional Polish food should, but I don’t really care –",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 45,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 58, \"load_time_ms\": 3353, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (3353 ms) causing 40%+ mobile visitors to bounce\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Smakołyki — polska kuchnia domowa w centrum Krakowa\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"lead_score\": 45, \"lead_score_reasons\": [\"+25 outdated/http/slow/non-mobile website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [{\"key\": \"http_only\", \"text\": \"Państwa strona (smakolyki.eu) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"}], \"skip_outreach\": false, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/restauracja-smako-yki-20.html\", \"instagram_url\": \"https://www.instagram.com/smakolykikrakow/\", \"facebook_url\": \"https://www.facebook.com/Smakolyki\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_20_restauracja_smako_yki_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_20_restauracja_smako_yki_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_20_restauracja_smako_yki_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Restauracja Smakołyki has an impressive 10,000+ reviews, but their website is currently insecure (HTTP), which triggers browser warnings for potential customers.\", \"issues_found\": [\"Państwa strona (smakolyki.eu) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"], \"recommended_solutions\": [\"Launch clean mobile-ready 1-page site\", \"Add direct contact & hours\"], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "strona restauracji smakolyki",
+      "draft_email_body": "Dzień dobry,\n\nNazywam się Ebad Zai i prowadzę Ebad Zai Web Studio.\n\nZauważyłem, że Państwa strona smakolyki.eu działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako Niezabezpieczona. Może to budzić niepokój u gości przeglądających menu.\n\nChciałbym przygotować dla Państwa bezpłatny projekt nowej, bezpiecznej strony głównej, aby pokazać, jak mogłaby wyglądać. Nie wiąże się to z żadnym zobowiązaniem. Czy byłoby to dla Państwa interesujące? Chętnie odpowiem na wszelkie pytania.\n\nEbad Zai\nEbad Zai Web Studio",
+      "draft_whatsapp_msg": "Dzień dobry, tu Ebad Zai z Ebad Zai Web Studio. Zauważyłem, że Państwa strona wyświetla się jako niezabezpieczona, co może zniechęcać gości. Czy mogę przygotować dla Państwa bezpłatny projekt nowej wersji witryny?",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-29 16:10:12",
+      "updated_at": "2026-12-29 23:52:24",
+      "screenshot_desktop": "/screenshots/lead_20_restauracja_smako_yki_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_20_restauracja_smako_yki_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/smakolykikrakow/",
+      "facebook_url": "https://www.facebook.com/Smakolyki",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/restauracja-smako-yki-20.html",
+      "draft_dm_msg": "Dzień dobry, nazywam się Ebad Zai. Zauważyłem błąd bezpieczeństwa na stronie smakolyki.eu i chciałbym przygotować dla Państwa darmowy projekt poprawionej witryny. Czy są Państwo zainteresowani?",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "PL",
+      "language": "pl",
+      "compliance_status": "ALLOWED",
+      "compliance_reason": "ALLOWED_B2B (PL)",
+      "lead_score": 45,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "call_opener": "Dzień dobry, nazywam się Ebad Zai.\nWidziałem Restauracja Smakołyki w Google Maps w Kraków i zauważyłem, że państwa strona (smakolyki.eu) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\nCzy mogę porozmawiać 30 sekund z właścicielem?",
+      "whatsapp_message": "Dzień dobry, tu Ebad Zai z Ebad Zai Web Studio. Zauważyłem, że Państwa strona wyświetla się jako niezabezpieczona, co może zniechęcać gości. Czy mogę przygotować dla Państwa bezpłatny projekt nowej wersji witryny?",
+      "wa_me_url": "https://wa.me/48124303099?text=Dzie%C5%84%20dobry%2C%20tu%20Ebad%20Zai%20z%20Ebad%20Zai%20Web%20Studio.%20Zauwa%C5%BCy%C5%82em%2C%20%C5%BCe%20Pa%C5%84stwa%20strona%20wy%C5%9Bwietla%20si%C4%99%20jako%20niezabezpieczona%2C%20co%20mo%C5%BCe%20zniech%C4%99ca%C4%87%20go%C5%9Bci.%20Czy%20mog%C4%99%20przygotowa%C4%87%20dla%20Pa%C5%84stwa%20bezp%C5%82atny%20projekt%20nowej%20wersji%20witryny%3F",
+      "detected_language": "pl"
+    },
+    {
+      "id": 19,
+      "business_name": "Morskie Oko",
+      "category": "Polish restaurant",
+      "location": "Kraków, Poland",
+      "phone": "+48 12 431 24 23",
+      "email": "morskieoko@morskieoko.krakow.pl",
+      "website": "http://www.morskieoko.krakow.pl/",
+      "place_url": "https://www.google.com/maps/place/Morskie+Oko/data=!4m7!3m6!1s0x47165be55ed9d1df:0x31ba189e5de31515!8m2!3d50.0637414!4d19.9362482!16s%2Fg%2F11b6ygwqdp!19sChIJ39HZXuVbFkcRFRXjXZ4YujE",
+      "address": "plac Szczepański 8, 31-011 Kraków, Poland",
+      "rating": 4.6,
+      "reviews_count": 13496,
+      "reviews_snippet": "Me and my wife had the most amazing time here. The restaurant is so amazingly decorated and is real value for money. The server i had was amazing he was so polite, attentive and gave excellent recommendations for wine pairing and meals. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 45,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 1265, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Home - Morskie Oko | Tradycja i klasyka Polskiej kuchni\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"lead_score\": 45, \"lead_score_reasons\": [\"+25 outdated/http/slow/non-mobile website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [{\"key\": \"http_only\", \"text\": \"Państwa strona (morskieoko.krakow.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"}], \"skip_outreach\": false, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/morskie-oko-19.html\", \"instagram_url\": \"https://www.instagram.com/morskie_oko_restauracja/\", \"facebook_url\": \"https://www.facebook.com/profile.php\", \"contact_form_url\": \"https://www.morskieoko.krakow.pl/en/contact/\", \"screenshot_url\": \"/screenshots/lead_19_morskie_oko_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_19_morskie_oko_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_19_morskie_oko_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Morskie Oko has an excellent reputation with over 13,000 reviews, but the website is currently insecure (HTTP), which triggers browser warnings for potential customers.\", \"issues_found\": [\"Państwa strona (morskieoko.krakow.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"], \"recommended_solutions\": [\"Implement SSL encryption (HTTPS)\", \"Launch a modern mobile-responsive design\", \"Improve technical security to match brand reputation\"], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "strona restauracji morskie oko",
+      "draft_email_body": "Dzień dobry,\n\nNazywam się Ebad Zai i prowadzę Ebad Zai Web Studio.\n\nZauważyłem, że Państwa strona morskieoko.krakow.pl działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako Niezabezpieczona. Może to budzić niepokój u klientów odwiedzających Państwa witrynę.\n\nChciałbym przygotować dla Państwa bezpłatny projekt nowej, bezpiecznej strony głównej, aby pokazać, jak mogłaby wyglądać jej nowoczesna wersja. Nie wiąże się to z żadnymi zobowiązaniami.\n\nCzy byłoby to dla Państwa interesujące?\n\nEbad Zai\nEbad Zai Web Studio",
+      "draft_whatsapp_msg": "Dzień dobry, tu Ebad Zai z Ebad Zai Web Studio. Zauważyłem, że strona restauracji Morskie Oko jest oznaczana jako niezabezpieczona przez brak certyfikatu SSL. Czy mogę przygotować dla Państwa bezpłatny projekt nowej wersji strony?",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-29 16:10:12",
+      "updated_at": "2026-12-29 23:52:24",
+      "screenshot_desktop": "/screenshots/lead_19_morskie_oko_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_19_morskie_oko_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/morskie_oko_restauracja/",
+      "facebook_url": "https://www.facebook.com/profile.php",
+      "contact_form_url": "https://www.morskieoko.krakow.pl/en/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/morskie-oko-19.html",
+      "draft_dm_msg": "Dzień dobry, nazywam się Ebad Zai. Państwa strona internetowa jest obecnie oznaczana jako niezabezpieczona w przeglądarkach. Czy mogę przesłać bezpłatny projekt nowej, bezpiecznej strony głównej dla Morskie Oko?",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "PL",
+      "language": "pl",
+      "compliance_status": "ALLOWED",
+      "compliance_reason": "ALLOWED_B2B (PL)",
+      "lead_score": 45,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "call_opener": "Dzień dobry, nazywam się Ebad Zai.\nWidziałem Morskie Oko w Google Maps w Kraków i zauważyłem, że państwa strona (morskieoko.krakow.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\nCzy mogę porozmawiać 30 sekund z właścicielem?",
+      "whatsapp_message": "Dzień dobry, tu Ebad Zai z Ebad Zai Web Studio. Zauważyłem, że strona restauracji Morskie Oko jest oznaczana jako niezabezpieczona przez brak certyfikatu SSL. Czy mogę przygotować dla Państwa bezpłatny projekt nowej wersji strony?",
+      "wa_me_url": "https://wa.me/48124312423?text=Dzie%C5%84%20dobry%2C%20tu%20Ebad%20Zai%20z%20Ebad%20Zai%20Web%20Studio.%20Zauwa%C5%BCy%C5%82em%2C%20%C5%BCe%20strona%20restauracji%20Morskie%20Oko%20jest%20oznaczana%20jako%20niezabezpieczona%20przez%20brak%20certyfikatu%20SSL.%20Czy%20mog%C4%99%20przygotowa%C4%87%20dla%20Pa%C5%84stwa%20bezp%C5%82atny%20projekt%20nowej%20wersji%20strony%3F",
+      "detected_language": "pl"
+    },
+    {
+      "id": 18,
+      "business_name": "Pierwszy Stopień Restaurant",
+      "category": "Polish restaurant",
+      "location": "Kraków, Poland",
+      "phone": "+48 577 767 670",
+      "email": "info@pierwszystopien.pl",
+      "website": "http://pierwszystopien.pl/",
+      "place_url": "https://www.google.com/maps/place/Pierwszy+Stopie%C5%84+Restaurant/data=!4m7!3m6!1s0x47165b69879f1c63:0x17cd26b2cd069a6b!8m2!3d50.0499925!4d19.9425796!16s%2Fg%2F11fy_djgmw!19sChIJYxyfh2lbFkcRa5oGzbImzRc",
+      "address": "Krakowska 17, 31-062 Kraków, Poland",
+      "rating": 4.7,
+      "reviews_count": 4628,
+      "reviews_snippet": "It was my first time here, and I had only the beef tartare and duck breast, both of which were delicious and well presented.\nI like the interior; it’s cozy and stylish. The service was quick and friendly. …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 65,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 38, \"load_time_ms\": 2654, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"Slow website response time (2654 ms) causing 40%+ mobile visitors to bounce\", \"No direct commission-free online ordering or instant booking workflow found for Polish restaurant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Restauracja w Krakowie - Pierwszy Stopień\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"lead_score\": 45, \"lead_score_reasons\": [\"+25 outdated/http/slow/non-mobile website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [{\"key\": \"http_only\", \"text\": \"Państwa strona (pierwszystopien.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"}], \"skip_outreach\": false, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/pierwszy-stopie-restaurant-18.html\", \"instagram_url\": \"https://www.instagram.com/pierwszystopien/\", \"facebook_url\": \"https://facebook.com/tojestpierwszystopien\", \"contact_form_url\": \"https://pierwszystopien.pl/en/contact/\", \"screenshot_url\": \"/screenshots/lead_18_pierwszy_stopie_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_18_pierwszy_stopie_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_18_pierwszy_stopie_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"The restaurant has an excellent reputation (4.7 stars), but the website lacks an SSL certificate, causing 'Not Secure' warnings that can deter potential diners.\", \"issues_found\": [\"Państwa strona (pierwszystopien.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"], \"recommended_solutions\": [\"Launch clean mobile-ready 1-page site\", \"Add direct contact & hours\"], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "strona pierwszy stopień - bezpieczeństwo",
+      "draft_email_body": "Dzień dobry,\n\nNazywam się Ebad Zai i prowadzę Ebad Zai Web Studio.\n\nZauważyłem, że Państwa strona pierwszystopien.pl działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako Niezabezpieczona. Może to negatywnie wpływać na zaufanie gości odwiedzających witrynę.\n\nChciałbym przygotować dla Państwa bezpłatny projekt strony, który rozwiąże ten problem. Nie wiąże się to z żadnymi zobowiązaniami. Czy byłaby możliwość przesłania go do wglądu w przyszłym tygodniu?\n\nZ poważaniem,\n\nEbad Zai\nEbad Zai Web Studio",
+      "draft_whatsapp_msg": "Dzień dobry, zauważyłem, że strona restauracji wyświetla się w Chrome jako niezabezpieczona. Czy mogę przygotować dla Państwa bezpłatny projekt nowej wersji strony do wglądu?",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-29 16:10:12",
+      "updated_at": "2026-12-29 23:52:24",
+      "screenshot_desktop": "/screenshots/lead_18_pierwszy_stopie_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_18_pierwszy_stopie_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/pierwszystopien/",
+      "facebook_url": "https://facebook.com/tojestpierwszystopien",
+      "contact_form_url": "https://pierwszystopien.pl/en/contact/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pierwszy-stopie-restaurant-18.html",
+      "draft_dm_msg": "Dzień dobry, Państwa strona działa obecnie bez certyfikatu bezpieczeństwa. Chętnie przygotuję bezpłatny mockup nowej strony, aby to naprawić – czy są Państwo zainteresowani?",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "PL",
+      "language": "pl",
+      "compliance_status": "ALLOWED",
+      "compliance_reason": "ALLOWED_B2B (PL)",
+      "lead_score": 45,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "call_opener": "Dzień dobry, nazywam się Ebad Zai.\nWidziałem Pierwszy Stopień Restaurant w Google Maps w Kraków i zauważyłem, że państwa strona (pierwszystopien.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\nCzy mogę porozmawiać 30 sekund z właścicielem?",
+      "whatsapp_message": "Dzień dobry, zauważyłem, że strona restauracji wyświetla się w Chrome jako niezabezpieczona. Czy mogę przygotować dla Państwa bezpłatny projekt nowej wersji strony do wglądu?",
+      "wa_me_url": "https://wa.me/48577767670?text=Dzie%C5%84%20dobry%2C%20zauwa%C5%BCy%C5%82em%2C%20%C5%BCe%20strona%20restauracji%20wy%C5%9Bwietla%20si%C4%99%20w%20Chrome%20jako%20niezabezpieczona.%20Czy%20mog%C4%99%20przygotowa%C4%87%20dla%20Pa%C5%84stwa%20bezp%C5%82atny%20projekt%20nowej%20wersji%20strony%20do%20wgl%C4%85du%3F",
+      "detected_language": "pl"
+    },
+    {
+      "id": 17,
+      "business_name": "Młyn Jacka Hotel & Spa",
+      "category": "restauracja",
+      "location": "Kraków, Poland",
+      "phone": "+48 33 873 40 80",
+      "email": "recepcja@hotelmj.pl",
+      "website": "http://hotelmj.pl/",
+      "place_url": "https://www.google.com/maps/place/M%C5%82yn+Jacka+Hotel+%26+Spa/data=!4m7!3m6!1s0x4716862a60a55555:0x830fa92d19c588bb!8m2!3d49.85328!4d19.509443!16s%2Fg%2F11bbrm403d!19sChIJVVWlYCqGFkcRu4jFGS2pD4M",
+      "address": "Zakopiańska 64, 34-100 Jaroszowice, Poland",
+      "rating": 4.7,
+      "reviews_count": 3383,
+      "reviews_snippet": "",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 65,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 85, \"load_time_ms\": 1098, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": true, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\"], \"page_title\": \"Najlepszy 4* hotel w Małopolsce | Młyn Jacka Hotel & SPA ****\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"lead_score\": 45, \"lead_score_reasons\": [\"+25 outdated/http/slow/non-mobile website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [{\"key\": \"http_only\", \"text\": \"Państwa strona (hotelmj.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"}], \"skip_outreach\": false, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/m-yn-jacka-hotel-spa-17.html\", \"instagram_url\": \"https://www.instagram.com/mlynjacka/\", \"facebook_url\": \"https://www.facebook.com/hotelmlynjacka\", \"contact_form_url\": \"https://hotelmj.pl/\", \"screenshot_url\": \"/screenshots/lead_17_m_yn_jacka_hotel_spa_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_17_m_yn_jacka_hotel_spa_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_17_m_yn_jacka_hotel_spa_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"The website for Młyn Jacka Hotel & Spa lacks SSL encryption, causing security warnings in browsers that may deter restaurant guests.\", \"issues_found\": [\"Państwa strona (hotelmj.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\"], \"recommended_solutions\": [\"Launch clean mobile-ready 1-page site\", \"Add direct contact & hours\"], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "bezpieczeństwo strony hotelmj.pl",
+      "draft_email_body": "Dzień dobry,\n\nNazywam się Ebad Zai i prowadzę Ebad Zai Web Studio. Zauważyłem, że Państwa strona działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako Niezabezpieczona. Może to budzić niepokój u gości odwiedzających Państwa witrynę.\n\nChciałbym przygotować dla Państwa bezpłatny projekt nowej, bezpiecznej strony głównej, aby pokazać, jak mogłaby ona wyglądać w nowoczesnym wydaniu. Propozycja ta nie wiąże się z żadnym zobowiązaniem.\n\nCzy byłoby to dla Państwa interesujące?\n\nEbad Zai\nEbad Zai Web Studio",
+      "draft_whatsapp_msg": "Dzień dobry, nazywam się Ebad Zai. Zauważyłem, że strona Państwa restauracji jest oznaczona jako niezabezpieczona, co może zniechęcać gości.",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-29 16:10:12",
+      "updated_at": "2026-12-29 23:52:24",
+      "screenshot_desktop": "/screenshots/lead_17_m_yn_jacka_hotel_spa_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_17_m_yn_jacka_hotel_spa_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/mlynjacka/",
+      "facebook_url": "https://www.facebook.com/hotelmlynjacka",
+      "contact_form_url": "https://hotelmj.pl/",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/m-yn-jacka-hotel-spa-17.html",
+      "draft_dm_msg": "Dzień dobry, nazywam się Ebad Zai. Czy mogę przygotować dla Państwa bezpłatny projekt nowej strony, aby rozwiązać problem z brakiem certyfikatu bezpieczeństwa?",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "PL",
+      "language": "pl",
+      "compliance_status": "ALLOWED",
+      "compliance_reason": "ALLOWED_B2B (PL)",
+      "lead_score": 45,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "call_opener": "Dzień dobry, nazywam się Ebad Zai.\nWidziałem Młyn Jacka Hotel & Spa w Google Maps w Kraków i zauważyłem, że państwa strona (hotelmj.pl) działa w nieszyfrowanym protokole HTTP i przeglądarka Chrome oznacza ją jako 'Niezabezpieczona'.\nCzy mogę porozmawiać 30 sekund z właścicielem?",
+      "whatsapp_message": "Dzień dobry, nazywam się Ebad Zai. Zauważyłem, że strona Państwa restauracji jest oznaczona jako niezabezpieczona, co może zniechęcać gości.",
+      "wa_me_url": "https://wa.me/48338734080?text=Dzie%C5%84%20dobry%2C%20nazywam%20si%C4%99%20Ebad%20Zai.%20Zauwa%C5%BCy%C5%82em%2C%20%C5%BCe%20strona%20Pa%C5%84stwa%20restauracji%20jest%20oznaczona%20jako%20niezabezpieczona%2C%20co%20mo%C5%BCe%20zniech%C4%99ca%C4%87%20go%C5%9Bci.",
+      "detected_language": "pl"
     },
     {
       "id": 12,
@@ -3421,7 +4278,7 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Olá, sou Zai Ebad.\nVi a Cúmplice Steakhouse & Bar no Google Maps em Porto e reparei que o seu site (cumplicesteakhouse.com) ainda utiliza HTTP sem SSL e mostra o aviso 'Não seguro' no Chrome.\nO responsável está disponível 30 segundos?",
+      "call_opener": "Olá, sou Ebad Zai.\nVi a Cúmplice Steakhouse & Bar no Google Maps em Porto e reparei que o seu site (cumplicesteakhouse.com) ainda utiliza HTTP sem SSL e mostra o aviso 'Não seguro' no Chrome.\nO responsável está disponível 30 segundos?",
       "whatsapp_message": "Olá, sou o Ebad Zai. Notei que o site da Cúmplice Steakhouse mostra um aviso de insegurança no Chrome e gostaria de ajudar a resolver isso com uma nova proposta visual.",
       "wa_me_url": "https://wa.me/351913355235?text=Ol%C3%A1%2C%20sou%20o%20Ebad%20Zai.%20Notei%20que%20o%20site%20da%20C%C3%BAmplice%20Steakhouse%20mostra%20um%20aviso%20de%20inseguran%C3%A7a%20no%20Chrome%20e%20gostaria%20de%20ajudar%20a%20resolver%20isso%20com%20uma%20nova%20proposta%20visual.",
       "detected_language": "pt"
@@ -3477,7 +4334,7 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Bonjour, je suis Zai Ebad.\nJ'ai vu Le Bouchon des Cordeliers sur Google Maps à Lyon et remarqué que : votre site (bouchondescordeliers.com) s'ouvre encore en HTTP non sécurisé et affiche « Non sécurisé » dans Chrome.\nLe gérant est-il disponible 30 secondes ?",
+      "call_opener": "Bonjour, je suis Ebad Zai.\nJ'ai vu Le Bouchon des Cordeliers sur Google Maps à Lyon et remarqué que : votre site (bouchondescordeliers.com) s'ouvre encore en HTTP non sécurisé et affiche « Non sécurisé » dans Chrome.\nLe gérant est-il disponible 30 secondes ?",
       "whatsapp_message": "Bonjour, c'est Ebad Zai de Ebad Zai Web Studio. J'ai remarqué que votre site s'affiche comme non sécurisé sur Chrome et je souhaitais vous proposer une solution simple pour corriger cela.",
       "wa_me_url": "https://wa.me/33478033353?text=Bonjour%2C%20c%27est%20Ebad%20Zai%20de%20Ebad%20Zai%20Web%20Studio.%20J%27ai%20remarqu%C3%A9%20que%20votre%20site%20s%27affiche%20comme%20non%20s%C3%A9curis%C3%A9%20sur%20Chrome%20et%20je%20souhaitais%20vous%20proposer%20une%20solution%20simple%20pour%20corriger%20cela.",
       "detected_language": "fr"
@@ -3533,7 +4390,7 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Bonjour, je suis Zai Ebad.\nJ'ai vu Le Bœuf d'Argent sur Google Maps à Lyon et remarqué que : votre site (restaurant-leboeufdargent.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone.\nLe gérant est-il disponible 30 secondes ?",
+      "call_opener": "Bonjour, je suis Ebad Zai.\nJ'ai vu Le Bœuf d'Argent sur Google Maps à Lyon et remarqué que : votre site (restaurant-leboeufdargent.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone.\nLe gérant est-il disponible 30 secondes ?",
       "whatsapp_message": "Bonjour, c'est Ebad Zai de Ebad Zai Web Studio. Votre site (restaurant-leboeufdargent.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone. Souhaitez-vous que je vous prepare une maquette gratuite d'une page pour voir ce que cela donnerait ?",
       "wa_me_url": "https://wa.me/33478381120?text=Bonjour%2C%20c%27est%20Ebad%20Zai%20de%20Ebad%20Zai%20Web%20Studio.%20Votre%20site%20%28restaurant-leboeufdargent.com%29%20ne%20poss%C3%A8de%20pas%20de%20balise%20viewport%20mobile%2C%20ce%20qui%20rend%20la%20lecture%20difficile%20sur%20t%C3%A9l%C3%A9phone.%20Souhaitez-vous%20que%20je%20vous%20prepare%20une%20maquette%20gratuite%20d%27une%20page%20pour%20voir%20ce%20que%20cela%20donnerait%20%3F",
       "detected_language": "fr"
@@ -3589,7 +4446,7 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Olá, sou Zai Ebad.\nVi a Mercado - Food & Drinks no Google Maps em Porto e reparei que o seu site (mercadofooddrinks.com) não tem a etiqueta viewport para telemóvel, dificultando a leitura no smartphone.\nO responsável está disponível 30 segundos?",
+      "call_opener": "Olá, sou Ebad Zai.\nVi a Mercado - Food & Drinks no Google Maps em Porto e reparei que o seu site (mercadofooddrinks.com) não tem a etiqueta viewport para telemóvel, dificultando a leitura no smartphone.\nO responsável está disponível 30 segundos?",
       "whatsapp_message": "Olá, sou o Ebad Zai. Notei que o site do Mercado tem problemas de leitura no telemóvel e gostava de ajudar. Posso enviar um mockup gratuito de como o site poderia ficar?",
       "wa_me_url": "https://wa.me/351224065155?text=Ol%C3%A1%2C%20sou%20o%20Ebad%20Zai.%20Notei%20que%20o%20site%20do%20Mercado%20tem%20problemas%20de%20leitura%20no%20telem%C3%B3vel%20e%20gostava%20de%20ajudar.%20Posso%20enviar%20um%20mockup%20gratuito%20de%20como%20o%20site%20poderia%20ficar%3F",
       "detected_language": "pt"
@@ -3645,9 +4502,9 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Hola, soy Zai Ebad.\nVi Espacio Eslava en Google Maps en Sevilla y noté que su sitio web (espacioeslava.com) no incluye etiqueta viewport móvil, por lo que no se adapta bien en teléfonos.\n¿Podría hablar 30 segundos con el responsable?",
-      "whatsapp_message": "Hola equipo de Espacio Eslava, soy Zai Ebad. Vi su ficha en Google Maps en Sevilla. Su sitio web (espacioeslava.com) no incluye etiqueta viewport móvil, por lo que no se adapta bien en teléfonos. ¿Quiere que le muestre un boceto de una página para Espacio Eslava?",
-      "wa_me_url": "https://wa.me/34954906568?text=Hola%20equipo%20de%20Espacio%20Eslava%2C%20soy%20Zai%20Ebad.%20Vi%20su%20ficha%20en%20Google%20Maps%20en%20Sevilla.%20Su%20sitio%20web%20%28espacioeslava.com%29%20no%20incluye%20etiqueta%20viewport%20m%C3%B3vil%2C%20por%20lo%20que%20no%20se%20adapta%20bien%20en%20tel%C3%A9fonos.%20%C2%BFQuiere%20que%20le%20muestre%20un%20boceto%20de%20una%20p%C3%A1gina%20para%20Espacio%20Eslava%3F",
+      "call_opener": "Hola, soy Ebad Zai.\nVi Espacio Eslava en Google Maps en Sevilla y noté que su sitio web (espacioeslava.com) no incluye etiqueta viewport móvil, por lo que no se adapta bien en teléfonos.\n¿Podría hablar 30 segundos con el responsable?",
+      "whatsapp_message": "Hola equipo de Espacio Eslava, soy Ebad Zai. Vi su ficha en Google Maps en Sevilla. Su sitio web (espacioeslava.com) no incluye etiqueta viewport móvil, por lo que no se adapta bien en teléfonos. ¿Quiere que le muestre un boceto de una página para Espacio Eslava?",
+      "wa_me_url": "https://wa.me/34954906568?text=Hola%20equipo%20de%20Espacio%20Eslava%2C%20soy%20Ebad%20Zai.%20Vi%20su%20ficha%20en%20Google%20Maps%20en%20Sevilla.%20Su%20sitio%20web%20%28espacioeslava.com%29%20no%20incluye%20etiqueta%20viewport%20m%C3%B3vil%2C%20por%20lo%20que%20no%20se%20adapta%20bien%20en%20tel%C3%A9fonos.%20%C2%BFQuiere%20que%20le%20muestre%20un%20boceto%20de%20una%20p%C3%A1gina%20para%20Espacio%20Eslava%3F",
       "detected_language": "es"
     },
     {
@@ -3701,9 +4558,9 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Hola, soy Zai Ebad.\nVi Restaurante El Paseíllo en Google Maps en Sevilla y noté que su sitio web (elpaseillosevilla.com) no incluye etiqueta viewport móvil, por lo que no se adapta bien en teléfonos.\n¿Podría hablar 30 segundos con el responsable?",
-      "whatsapp_message": "Hola equipo de Restaurante El Paseíllo, soy Zai Ebad. Vi su ficha en Google Maps en Sevilla. Su sitio web (elpaseillosevilla.com) no incluye etiqueta viewport móvil, por lo que no se adapta bien en teléfonos. ¿Quiere que le muestre un boceto de una página para Restaurante El Paseíllo?",
-      "wa_me_url": "https://wa.me/34955386662?text=Hola%20equipo%20de%20Restaurante%20El%20Pase%C3%ADllo%2C%20soy%20Zai%20Ebad.%20Vi%20su%20ficha%20en%20Google%20Maps%20en%20Sevilla.%20Su%20sitio%20web%20%28elpaseillosevilla.com%29%20no%20incluye%20etiqueta%20viewport%20m%C3%B3vil%2C%20por%20lo%20que%20no%20se%20adapta%20bien%20en%20tel%C3%A9fonos.%20%C2%BFQuiere%20que%20le%20muestre%20un%20boceto%20de%20una%20p%C3%A1gina%20para%20Restaurante%20El%20Pase%C3%ADllo%3F",
+      "call_opener": "Hola, soy Ebad Zai.\nVi Restaurante El Paseíllo en Google Maps en Sevilla y noté que su sitio web (elpaseillosevilla.com) no incluye etiqueta viewport móvil, por lo que no se adapta bien en teléfonos.\n¿Podría hablar 30 segundos con el responsable?",
+      "whatsapp_message": "Hola equipo de Restaurante El Paseíllo, soy Ebad Zai. Vi su ficha en Google Maps en Sevilla. Su sitio web (elpaseillosevilla.com) no incluye etiqueta viewport móvil, por lo que no se adapta bien en teléfonos. ¿Quiere que le muestre un boceto de una página para Restaurante El Paseíllo?",
+      "wa_me_url": "https://wa.me/34955386662?text=Hola%20equipo%20de%20Restaurante%20El%20Pase%C3%ADllo%2C%20soy%20Ebad%20Zai.%20Vi%20su%20ficha%20en%20Google%20Maps%20en%20Sevilla.%20Su%20sitio%20web%20%28elpaseillosevilla.com%29%20no%20incluye%20etiqueta%20viewport%20m%C3%B3vil%2C%20por%20lo%20que%20no%20se%20adapta%20bien%20en%20tel%C3%A9fonos.%20%C2%BFQuiere%20que%20le%20muestre%20un%20boceto%20de%20una%20p%C3%A1gina%20para%20Restaurante%20El%20Pase%C3%ADllo%3F",
       "detected_language": "es"
     },
     {
@@ -3757,9 +4614,9 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Bonjour, je suis Zai Ebad.\nJ'ai vu Carmelo sur Google Maps à Lyon et remarqué que : votre site (bigmammagroup.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone.\nLe gérant est-il disponible 30 secondes ?",
-      "whatsapp_message": "Bonjour Carmelo, je suis Zai Ebad. J'ai vu votre fiche Google Maps à Lyon. Votre site (bigmammagroup.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone. Souhaitez-vous recevoir une maquette simple pour Carmelo ?",
-      "wa_me_url": "https://wa.me/33973034388?text=Bonjour%20Carmelo%2C%20je%20suis%20Zai%20Ebad.%20J%27ai%20vu%20votre%20fiche%20Google%20Maps%20%C3%A0%20Lyon.%20Votre%20site%20%28bigmammagroup.com%29%20ne%20poss%C3%A8de%20pas%20de%20balise%20viewport%20mobile%2C%20ce%20qui%20rend%20la%20lecture%20difficile%20sur%20t%C3%A9l%C3%A9phone.%20Souhaitez-vous%20recevoir%20une%20maquette%20simple%20pour%20Carmelo%20%3F",
+      "call_opener": "Bonjour, je suis Ebad Zai.\nJ'ai vu Carmelo sur Google Maps à Lyon et remarqué que : votre site (bigmammagroup.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone.\nLe gérant est-il disponible 30 secondes ?",
+      "whatsapp_message": "Bonjour Carmelo, je suis Ebad Zai. J'ai vu votre fiche Google Maps à Lyon. Votre site (bigmammagroup.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone. Souhaitez-vous recevoir une maquette simple pour Carmelo ?",
+      "wa_me_url": "https://wa.me/33973034388?text=Bonjour%20Carmelo%2C%20je%20suis%20Ebad%20Zai.%20J%27ai%20vu%20votre%20fiche%20Google%20Maps%20%C3%A0%20Lyon.%20Votre%20site%20%28bigmammagroup.com%29%20ne%20poss%C3%A8de%20pas%20de%20balise%20viewport%20mobile%2C%20ce%20qui%20rend%20la%20lecture%20difficile%20sur%20t%C3%A9l%C3%A9phone.%20Souhaitez-vous%20recevoir%20une%20maquette%20simple%20pour%20Carmelo%20%3F",
       "detected_language": "fr"
     },
     {
@@ -3813,10 +4670,122 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Bonjour, je suis Zai Ebad.\nJ'ai vu ART Restaurant Lyon sur Google Maps à Lyon et remarqué que : votre site (art-restaurant.fr) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone.\nLe gérant est-il disponible 30 secondes ?",
-      "whatsapp_message": "Bonjour ART Restaurant Lyon, je suis Zai Ebad. J'ai vu votre fiche Google Maps à Lyon. Votre site (art-restaurant.fr) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone. Souhaitez-vous recevoir une maquette simple pour ART Restaurant Lyon ?",
-      "wa_me_url": "https://wa.me/33951547968?text=Bonjour%20ART%20Restaurant%20Lyon%2C%20je%20suis%20Zai%20Ebad.%20J%27ai%20vu%20votre%20fiche%20Google%20Maps%20%C3%A0%20Lyon.%20Votre%20site%20%28art-restaurant.fr%29%20ne%20poss%C3%A8de%20pas%20de%20balise%20viewport%20mobile%2C%20ce%20qui%20rend%20la%20lecture%20difficile%20sur%20t%C3%A9l%C3%A9phone.%20Souhaitez-vous%20recevoir%20une%20maquette%20simple%20pour%20ART%20Restaurant%20Lyon%20%3F",
+      "call_opener": "Bonjour, je suis Ebad Zai.\nJ'ai vu ART Restaurant Lyon sur Google Maps à Lyon et remarqué que : votre site (art-restaurant.fr) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone.\nLe gérant est-il disponible 30 secondes ?",
+      "whatsapp_message": "Bonjour ART Restaurant Lyon, je suis Ebad Zai. J'ai vu votre fiche Google Maps à Lyon. Votre site (art-restaurant.fr) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone. Souhaitez-vous recevoir une maquette simple pour ART Restaurant Lyon ?",
+      "wa_me_url": "https://wa.me/33951547968?text=Bonjour%20ART%20Restaurant%20Lyon%2C%20je%20suis%20Ebad%20Zai.%20J%27ai%20vu%20votre%20fiche%20Google%20Maps%20%C3%A0%20Lyon.%20Votre%20site%20%28art-restaurant.fr%29%20ne%20poss%C3%A8de%20pas%20de%20balise%20viewport%20mobile%2C%20ce%20qui%20rend%20la%20lecture%20difficile%20sur%20t%C3%A9l%C3%A9phone.%20Souhaitez-vous%20recevoir%20une%20maquette%20simple%20pour%20ART%20Restaurant%20Lyon%20%3F",
       "detected_language": "fr"
+    },
+    {
+      "id": 22,
+      "business_name": "Czarna Kaczka / Black Duck",
+      "category": "Polish restaurant",
+      "location": "Kraków, Poland",
+      "phone": "+48 500 195 149",
+      "email": "info@czarnakaczka.pl",
+      "website": "https://czarnakaczka.pl/",
+      "place_url": "https://www.google.com/maps/place/Czarna+Kaczka+%2F+Black+Duck/data=!4m7!3m6!1s0x47165b12fc614ad5:0xea6b7382b5e99952!8m2!3d50.0582485!4d19.9391763!16s%2Fg%2F11b6d83nfz!19sChIJ1Uph_BJbFkcRUpnptYJza-o",
+      "address": "Poselska 22, 31-002 Kraków, Poland",
+      "rating": 4.7,
+      "reviews_count": 9776,
+      "reviews_snippet": "I really wanted to try traditional Polish roast duck while visiting Krakow. I originally had another restaurant in mind, but it was quite expensive, so I decided to try this place instead as the prices were more reasonable. …",
+      "has_website": 1,
+      "priority": "LOW",
+      "audit_score": 83,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 83, \"load_time_ms\": 2183, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Czarna Kaczka The Black Duck - Polish restaurant near Main Square in Krakow\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"lead_score\": -30, \"lead_score_reasons\": [\"-50 modern website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [], \"skip_outreach\": true, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/czarna-kaczka-black-duck-22.html\", \"instagram_url\": \"https://www.instagram.com/czarna_kaczka_the_black_duck/\", \"facebook_url\": \"https://www.facebook.com/CzarnaKaczka\", \"contact_form_url\": \"https://czarnakaczka.pl/en/contact-us/\", \"screenshot_url\": \"/screenshots/lead_22_czarna_kaczka_black_duck_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_22_czarna_kaczka_black_duck_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_22_czarna_kaczka_black_duck_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"No verified technical gaps or missing website found; skipping cold outreach.\", \"issues_found\": [], \"recommended_solutions\": [], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "",
+      "draft_email_body": "",
+      "draft_whatsapp_msg": "",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-29 16:10:12",
+      "updated_at": "2026-12-29 16:13:04",
+      "screenshot_desktop": "/screenshots/lead_22_czarna_kaczka_black_duck_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_22_czarna_kaczka_black_duck_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/czarna_kaczka_the_black_duck/",
+      "facebook_url": "https://www.facebook.com/CzarnaKaczka",
+      "contact_form_url": "https://czarnakaczka.pl/en/contact-us/",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/czarna-kaczka-black-duck-22.html",
+      "draft_dm_msg": "",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "PL",
+      "language": "pl",
+      "compliance_status": "",
+      "compliance_reason": "",
+      "lead_score": -30,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "call_opener": "Dzień dobry, nazywam się Ebad Zai.\nWidziałem Czarna Kaczka / Black Duck w Google Maps w Kraków i zauważyłem, że na stronie (czarnakaczka.pl) brakuje znacznika viewport dla urządzeń mobilnych, przez co układ nie dopasowuje się do telefonu.\nCzy mogę porozmawiać 30 sekund z właścicielem?",
+      "whatsapp_message": "Dzień dobry Czarna Kaczka / Black Duck, tu Ebad Zai. Widziałem Państwa profil w Google Maps w Kraków. Na stronie (czarnakaczka.pl) brakuje znacznika viewport dla urządzeń mobilnych, przez co układ nie dopasowuje się do telefonu. Czy mogę pokazać prosty projekt strony dla Czarna Kaczka / Black Duck?",
+      "wa_me_url": "https://wa.me/48500195149?text=Dzie%C5%84%20dobry%20Czarna%20Kaczka%20/%20Black%20Duck%2C%20tu%20Ebad%20Zai.%20Widzia%C5%82em%20Pa%C5%84stwa%20profil%20w%20Google%20Maps%20w%20Krak%C3%B3w.%20Na%20stronie%20%28czarnakaczka.pl%29%20brakuje%20znacznika%20viewport%20dla%20urz%C4%85dze%C5%84%20mobilnych%2C%20przez%20co%20uk%C5%82ad%20nie%20dopasowuje%20si%C4%99%20do%20telefonu.%20Czy%20mog%C4%99%20pokaza%C4%87%20prosty%20projekt%20strony%20dla%20Czarna%20Kaczka%20/%20Black%20Duck%3F",
+      "detected_language": "pl"
+    },
+    {
+      "id": 21,
+      "business_name": "Starka | Restaurant & Vodkas",
+      "category": "Polish restaurant",
+      "location": "Kraków, Poland",
+      "phone": "+48 690 419 543",
+      "email": "starkabooking@gmail.com",
+      "website": "https://starka-restauracja.pl/",
+      "place_url": "https://www.google.com/maps/place/Starka+%7C+Restaurant+%26+Vodkas/data=!4m7!3m6!1s0x47165b6a3da0a2b9:0x56d7c5f16a0c11d4!8m2!3d50.0506783!4d19.9443417!16s%2Fg%2F1tfmm3js!19sChIJuaKgPWpbFkcR1BEMavHF11Y",
+      "address": "Józefa 14, 31-056 Kraków, Poland",
+      "rating": 4.7,
+      "reviews_count": 9946,
+      "reviews_snippet": "We had a wonderful dinner at Restauracja Starka! The food was absolutely delicious, the atmosphere was cozy and charming, and the service was great! Our waiter Punu was really friendly, and made us feel very welcome throughout the evening.",
+      "has_website": 1,
+      "priority": "LOW",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 1172, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Restauracja Starka - Kuchnia polska na Kazimierzu, Kraków\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"lead_score\": -30, \"lead_score_reasons\": [\"-50 modern website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [], \"skip_outreach\": true, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/starka-restaurant-vodkas-21.html\", \"instagram_url\": \"https://www.instagram.com/starka_restaurant/\", \"facebook_url\": \"https://www.facebook.com/starkaaaaa\", \"contact_form_url\": \"https://starka-restauracja.pl/home#contact\", \"screenshot_url\": \"/screenshots/lead_21_starka_restaurant_vodkas_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_21_starka_restaurant_vodkas_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_21_starka_restaurant_vodkas_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"No verified technical gaps or missing website found; skipping cold outreach.\", \"issues_found\": [], \"recommended_solutions\": [], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "",
+      "draft_email_body": "",
+      "draft_whatsapp_msg": "",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-29 16:10:12",
+      "updated_at": "2026-12-29 16:12:39",
+      "screenshot_desktop": "/screenshots/lead_21_starka_restaurant_vodkas_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_21_starka_restaurant_vodkas_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/starka_restaurant/",
+      "facebook_url": "https://www.facebook.com/starkaaaaa",
+      "contact_form_url": "https://starka-restauracja.pl/home#contact",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/starka-restaurant-vodkas-21.html",
+      "draft_dm_msg": "",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "PL",
+      "language": "pl",
+      "compliance_status": "",
+      "compliance_reason": "",
+      "lead_score": -30,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "call_opener": "Dzień dobry, nazywam się Ebad Zai.\nWidziałem Starka | Restaurant & Vodkas w Google Maps w Kraków i zauważyłem, że na stronie (starka-restauracja.pl) brakuje znacznika viewport dla urządzeń mobilnych, przez co układ nie dopasowuje się do telefonu.\nCzy mogę porozmawiać 30 sekund z właścicielem?",
+      "whatsapp_message": "Dzień dobry Starka | Restaurant & Vodkas, tu Ebad Zai. Widziałem Państwa profil w Google Maps w Kraków. Na stronie (starka-restauracja.pl) brakuje znacznika viewport dla urządzeń mobilnych, przez co układ nie dopasowuje się do telefonu. Czy mogę pokazać prosty projekt strony dla Starka | Restaurant & Vodkas?",
+      "wa_me_url": "https://wa.me/48690419543?text=Dzie%C5%84%20dobry%20Starka%20%7C%20Restaurant%20%26%20Vodkas%2C%20tu%20Ebad%20Zai.%20Widzia%C5%82em%20Pa%C5%84stwa%20profil%20w%20Google%20Maps%20w%20Krak%C3%B3w.%20Na%20stronie%20%28starka-restauracja.pl%29%20brakuje%20znacznika%20viewport%20dla%20urz%C4%85dze%C5%84%20mobilnych%2C%20przez%20co%20uk%C5%82ad%20nie%20dopasowuje%20si%C4%99%20do%20telefonu.%20Czy%20mog%C4%99%20pokaza%C4%87%20prosty%20projekt%20strony%20dla%20Starka%20%7C%20Restaurant%20%26%20Vodkas%3F",
+      "detected_language": "pl"
     },
     {
       "id": 13,
@@ -3869,9 +4838,9 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Olá, sou Zai Ebad.\nVi a The Door no Google Maps em Porto e reparei que o seu site (thedoor.rest) não tem a etiqueta viewport para telemóvel, dificultando a leitura no smartphone.\nO responsável está disponível 30 segundos?",
-      "whatsapp_message": "Olá equipa da The Door, sou Zai Ebad. Vi a vossa ficha no Google Maps em Porto. O seu site (thedoor.rest) não tem a etiqueta viewport para telemóvel, dificultando a leitura no smartphone. Gostaria de ver um modelo simples de uma página para a The Door?",
-      "wa_me_url": "https://wa.me/351964963136?text=Ol%C3%A1%20equipa%20da%20The%20Door%2C%20sou%20Zai%20Ebad.%20Vi%20a%20vossa%20ficha%20no%20Google%20Maps%20em%20Porto.%20O%20seu%20site%20%28thedoor.rest%29%20n%C3%A3o%20tem%20a%20etiqueta%20viewport%20para%20telem%C3%B3vel%2C%20dificultando%20a%20leitura%20no%20smartphone.%20Gostaria%20de%20ver%20um%20modelo%20simples%20de%20uma%20p%C3%A1gina%20para%20a%20The%20Door%3F",
+      "call_opener": "Olá, sou Ebad Zai.\nVi a The Door no Google Maps em Porto e reparei que o seu site (thedoor.rest) não tem a etiqueta viewport para telemóvel, dificultando a leitura no smartphone.\nO responsável está disponível 30 segundos?",
+      "whatsapp_message": "Olá equipa da The Door, sou Ebad Zai. Vi a vossa ficha no Google Maps em Porto. O seu site (thedoor.rest) não tem a etiqueta viewport para telemóvel, dificultando a leitura no smartphone. Gostaria de ver um modelo simples de uma página para a The Door?",
+      "wa_me_url": "https://wa.me/351964963136?text=Ol%C3%A1%20equipa%20da%20The%20Door%2C%20sou%20Ebad%20Zai.%20Vi%20a%20vossa%20ficha%20no%20Google%20Maps%20em%20Porto.%20O%20seu%20site%20%28thedoor.rest%29%20n%C3%A3o%20tem%20a%20etiqueta%20viewport%20para%20telem%C3%B3vel%2C%20dificultando%20a%20leitura%20no%20smartphone.%20Gostaria%20de%20ver%20um%20modelo%20simples%20de%20uma%20p%C3%A1gina%20para%20a%20The%20Door%3F",
       "detected_language": "pt"
     },
     {
@@ -3925,9 +4894,9 @@
       "last_called_at": "",
       "manual_contacted": 0,
       "manual_contacted_at": "",
-      "call_opener": "Bonjour, je suis Zai Ebad.\nJ'ai vu BeauCoCo Lyon sur Google Maps à Lyon et remarqué que : votre site (restaurant-beaucoco.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone.\nLe gérant est-il disponible 30 secondes ?",
-      "whatsapp_message": "Bonjour BeauCoCo Lyon, je suis Zai Ebad. J'ai vu votre fiche Google Maps à Lyon. Votre site (restaurant-beaucoco.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone. Souhaitez-vous recevoir une maquette simple pour BeauCoCo Lyon ?",
-      "wa_me_url": "https://wa.me/33422780090?text=Bonjour%20BeauCoCo%20Lyon%2C%20je%20suis%20Zai%20Ebad.%20J%27ai%20vu%20votre%20fiche%20Google%20Maps%20%C3%A0%20Lyon.%20Votre%20site%20%28restaurant-beaucoco.com%29%20ne%20poss%C3%A8de%20pas%20de%20balise%20viewport%20mobile%2C%20ce%20qui%20rend%20la%20lecture%20difficile%20sur%20t%C3%A9l%C3%A9phone.%20Souhaitez-vous%20recevoir%20une%20maquette%20simple%20pour%20BeauCoCo%20Lyon%20%3F",
+      "call_opener": "Bonjour, je suis Ebad Zai.\nJ'ai vu BeauCoCo Lyon sur Google Maps à Lyon et remarqué que : votre site (restaurant-beaucoco.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone.\nLe gérant est-il disponible 30 secondes ?",
+      "whatsapp_message": "Bonjour BeauCoCo Lyon, je suis Ebad Zai. J'ai vu votre fiche Google Maps à Lyon. Votre site (restaurant-beaucoco.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone. Souhaitez-vous recevoir une maquette simple pour BeauCoCo Lyon ?",
+      "wa_me_url": "https://wa.me/33422780090?text=Bonjour%20BeauCoCo%20Lyon%2C%20je%20suis%20Ebad%20Zai.%20J%27ai%20vu%20votre%20fiche%20Google%20Maps%20%C3%A0%20Lyon.%20Votre%20site%20%28restaurant-beaucoco.com%29%20ne%20poss%C3%A8de%20pas%20de%20balise%20viewport%20mobile%2C%20ce%20qui%20rend%20la%20lecture%20difficile%20sur%20t%C3%A9l%C3%A9phone.%20Souhaitez-vous%20recevoir%20une%20maquette%20simple%20pour%20BeauCoCo%20Lyon%20%3F",
       "detected_language": "fr"
     }
   ],
