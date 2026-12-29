@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 20:57:53 UTC",
+  "generated_at": "2026-12-29 21:11:56 UTC",
   "stats": {
     "date": "2026-12-29",
     "current_dow": 2,
@@ -1650,6 +1650,27 @@
   ],
   "logs": [
     {
+      "id": 177,
+      "level": "ERROR",
+      "module": "AUTOPILOT",
+      "message": "PAUSED: Replies are NOT being read: regenerate the Gmail App Password",
+      "created_at": "2026-12-29 21:11:56"
+    },
+    {
+      "id": 176,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Replies are NOT being read: regenerate the Gmail App Password",
+      "created_at": "2026-12-29 21:11:56"
+    },
+    {
+      "id": 175,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started (Warm-up Day 4). Today's outreach: 3/15 emails.",
+      "created_at": "2026-12-29 21:11:56"
+    },
+    {
       "id": 174,
       "level": "ERROR",
       "module": "AUTOPILOT",
@@ -2327,27 +2348,6 @@
       "module": "SCRAPER",
       "message": "No website for 'La Bartola' -> Google Maps listing screenshot saved: screenshots/la_bartola_da6a2c_maps.png",
       "created_at": "2026-12-29 13:44:06"
-    },
-    {
-      "id": 77,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: Bar Alfalfa | Bar | Phone: +34 954 22 23 44 | Address: C. Candilejo, 1, Casco Antiguo, 41004 Sevilla, Spain | Rating: 4.6 (8331 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-29 13:43:57"
-    },
-    {
-      "id": 76,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'Bar Alfalfa' -> Google Maps listing screenshot saved: screenshots/bar_alfalfa_bc1a75_maps.png",
-      "created_at": "2026-12-29 13:43:57"
-    },
-    {
-      "id": 75,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped 'El Librero Tapas Y Quesos' (blacklisted aggregator domain: www.instagram.com).",
-      "created_at": "2026-12-29 13:43:47"
     }
   ],
   "customer_requests": [],
