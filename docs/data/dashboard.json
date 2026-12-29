@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 21:11:56 UTC",
+  "generated_at": "2026-12-29 23:44:19 UTC",
   "stats": {
     "date": "2026-12-29",
     "current_dow": 2,
@@ -1650,6 +1650,13 @@
   ],
   "logs": [
     {
+      "id": 178,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Replies are NOT being read: regenerate the Gmail App Password",
+      "created_at": "2026-12-29 23:44:19"
+    },
+    {
       "id": 177,
       "level": "ERROR",
       "module": "AUTOPILOT",
@@ -2340,13 +2347,6 @@
       "level": "SUCCESS",
       "module": "SCRAPER",
       "message": "REAL BUSINESS #4: La Bartola | Bar & grill | Phone: N/A | Address: C. San José, 15, Casco Antiguo, 41004 Sevilla, Spain | Rating: 4.5 (6808 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-29 13:44:06"
-    },
-    {
-      "id": 78,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "No website for 'La Bartola' -> Google Maps listing screenshot saved: screenshots/la_bartola_da6a2c_maps.png",
       "created_at": "2026-12-29 13:44:06"
     }
   ],
