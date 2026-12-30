@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29 23:44:19 UTC",
+  "generated_at": "2026-12-30 03:48:51 UTC",
   "stats": {
-    "date": "2026-12-29",
-    "current_dow": 2,
+    "date": "2026-12-30",
+    "current_dow": 3,
     "total_leads": 16,
-    "today_leads": 16,
+    "today_leads": 0,
     "high_priority": 10,
     "hot_leads": 0,
-    "emails_today": 3,
+    "emails_today": 0,
     "daily_email_limit": 15,
     "whatsapps_today": 0,
     "daily_whatsapp_limit": 20,
@@ -31,8 +31,8 @@
       "5": 0,
       "6": 0
     },
-    "lead_growth": "+100%",
-    "outreach_growth": "+30%",
+    "lead_growth": "-100.0%",
+    "outreach_growth": "-100.0%",
     "filter_counts": {
       "all": 16,
       "high_priority": 10,
@@ -41,7 +41,7 @@
       "wa_sent": 0,
       "high_score": 8
     },
-    "warmup_day": 4
+    "warmup_day": 5
   },
   "state": {
     "campaign_running": false,
@@ -1650,6 +1650,13 @@
   ],
   "logs": [
     {
+      "id": 179,
+      "level": "ERROR",
+      "module": "EMAIL",
+      "message": "Replies are NOT being read: regenerate the Gmail App Password",
+      "created_at": "2026-12-30 03:48:51"
+    },
+    {
       "id": 178,
       "level": "ERROR",
       "module": "EMAIL",
@@ -2341,13 +2348,6 @@
       "module": "SCRAPER",
       "message": "Skipped 'El Sella' (blacklisted aggregator domain: www.facebook.com).",
       "created_at": "2026-12-29 13:44:14"
-    },
-    {
-      "id": 79,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: La Bartola | Bar & grill | Phone: N/A | Address: C. San José, 15, Casco Antiguo, 41004 Sevilla, Spain | Rating: 4.5 (6808 reviews) | Website: NO WEBSITE (HIGH PRIORITY)",
-      "created_at": "2026-12-29 13:44:06"
     }
   ],
   "customer_requests": [],
