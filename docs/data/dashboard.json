@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30 18:45:35 UTC",
+  "generated_at": "2026-12-30 20:34:08 UTC",
   "stats": {
     "date": "2026-12-30",
     "current_dow": 3,
-    "total_leads": 36,
-    "today_leads": 14,
-    "high_priority": 22,
+    "total_leads": 41,
+    "today_leads": 19,
+    "high_priority": 24,
     "hot_leads": 0,
     "emails_today": 0,
     "daily_email_limit": 15,
@@ -17,7 +17,7 @@
       "0": 0,
       "1": 0,
       "2": 22,
-      "3": 14,
+      "3": 19,
       "4": 0,
       "5": 0,
       "6": 0
@@ -31,22 +31,22 @@
       "5": 0,
       "6": 0
     },
-    "lead_growth": "-36.4%",
+    "lead_growth": "-13.6%",
     "outreach_growth": "-100.0%",
     "filter_counts": {
-      "all": 36,
-      "high_priority": 22,
+      "all": 41,
+      "high_priority": 24,
       "hot": 0,
       "email_sent": 3,
       "wa_sent": 0,
-      "high_score": 13
+      "high_score": 15
     },
     "warmup_day": 5
   },
   "state": {
     "campaign_running": false,
     "current_stage": "24/7 Cloud AutoPilot Active",
-    "current_location": "Cork, Ireland",
+    "current_location": "Bristol, UK",
     "current_category": "restaurant",
     "next_outreach_countdown": 0,
     "hot_lead_alerts": [],
@@ -66,6 +66,484 @@
     "dry_run": true
   },
   "leads": [
+    {
+      "id": 41,
+      "business_name": "Cappadocia Bristol",
+      "category": "Turkish restaurant",
+      "location": "Bristol, UK",
+      "phone": "+44 7795 029592",
+      "email": "info@capparestaurant.co.uk",
+      "website": "https://cappabristol.co.uk/",
+      "place_url": "https://www.google.com/maps/place/Cappadocia+Bristol/data=!4m7!3m6!1s0x48718f0002fd9cfb:0xd20d99a375a83985!8m2!3d51.4533055!4d-2.5944424!16s%2Fg%2F11vwh06j7l!19sChIJ-5z9AgCPcUgRhTmodaOZDdI",
+      "address": "30-34 Baldwin St, Bristol BS1 1NR, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 2205,
+      "reviews_snippet": "⭐⭐⭐⭐⭐ An Absolutely Outstanding Dining Experience!\n\nWe had the most amazing dinner at Cappadocia Bristol! From start to finish, …",
+      "has_website": 1,
+      "priority": "LOW",
+      "audit_score": 58,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 58, \"load_time_ms\": 312, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"No direct commission-free online ordering or instant booking workflow found for Turkish restaurant\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"One moment, please...\"}, \"buying_signal\": \"🛒 MISSING DIRECT ONLINE BOOKING/ORDERING\", \"buying_signal_score\": 76, \"lead_score\": 20, \"lead_score_reasons\": [\"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [], \"skip_outreach\": true, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/cappadocia-bristol-41.html\", \"instagram_url\": \"https://www.instagram.com/cappadocia_bristol/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://cappabristol.co.uk/contact\", \"screenshot_url\": \"/screenshots/lead_41_cappadocia_bristol_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_41_cappadocia_bristol_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_41_cappadocia_bristol_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"No verified technical gaps or missing website found; skipping cold outreach.\", \"issues_found\": [], \"recommended_solutions\": [], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "",
+      "draft_email_body": "",
+      "draft_whatsapp_msg": "",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-30 20:33:12",
+      "updated_at": "2026-12-30 20:34:07",
+      "screenshot_desktop": "/screenshots/lead_41_cappadocia_bristol_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_41_cappadocia_bristol_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/cappadocia_bristol/",
+      "facebook_url": "",
+      "contact_form_url": "https://cappabristol.co.uk/contact",
+      "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+      "buying_signal_score": 76,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cappadocia-bristol-41.html",
+      "draft_dm_msg": "",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "UK",
+      "language": "en",
+      "compliance_status": "",
+      "compliance_reason": "",
+      "lead_score": 20,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 58,
+          "load_time_ms": 312,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": false,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "No direct commission-free online ordering or instant booking workflow found for Turkish restaurant",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "One moment, please..."
+        },
+        "buying_signal": "🛒 MISSING DIRECT ONLINE BOOKING/ORDERING",
+        "buying_signal_score": 76,
+        "lead_score": 20,
+        "lead_score_reasons": [
+          "+10 has phone",
+          "+10 valid email"
+        ],
+        "verified_facts": [],
+        "skip_outreach": true,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cappadocia-bristol-41.html",
+        "instagram_url": "https://www.instagram.com/cappadocia_bristol/",
+        "facebook_url": "",
+        "contact_form_url": "https://cappabristol.co.uk/contact",
+        "screenshot_url": "/screenshots/lead_41_cappadocia_bristol_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_41_cappadocia_bristol_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_41_cappadocia_bristol_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "No verified technical gaps or missing website found; skipping cold outreach.",
+        "issues_found": [],
+        "recommended_solutions": [],
+        "estimated_revenue_impact": "+35% to +45% increase in direct online orders & bookings"
+      }
+    },
+    {
+      "id": 40,
+      "business_name": "Nadu",
+      "category": "Sri Lankan restaurant",
+      "location": "Bristol, UK",
+      "phone": "+44 117 944 6045",
+      "email": "info@nadubristol.com",
+      "website": "https://www.nadubristol.com/",
+      "place_url": "https://www.google.com/maps/place/Nadu/data=!4m7!3m6!1s0x48718f511c920863:0xeb385939a6822e84!8m2!3d51.4629598!4d-2.5901246!16s%2Fg%2F11lkdh7j05!19sChIJYwiSHFGPcUgRhC6CpjlZOOs",
+      "address": "77-79 Stokes Croft, Bristol BS1 3RD, United Kingdom",
+      "rating": 4.7,
+      "reviews_count": 971,
+      "reviews_snippet": "A new favorite!\n\nTwice my partner and I have been here, and each time we are left with the same …",
+      "has_website": 1,
+      "priority": "LOW",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 67, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Nadu | Sri Lankan & Tamil Restaurant and Rum Bar, Stokes Croft, Bristol\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"lead_score\": -30, \"lead_score_reasons\": [\"-50 modern website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [], \"skip_outreach\": true, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/nadu-40.html\", \"instagram_url\": \"https://www.instagram.com/nadubristol/\", \"facebook_url\": \"\", \"contact_form_url\": \"https://www.nadubristol.com/#visit\", \"screenshot_url\": \"/screenshots/lead_40_nadu_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_40_nadu_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_40_nadu_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"No verified technical gaps or missing website found; skipping cold outreach.\", \"issues_found\": [], \"recommended_solutions\": [], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "",
+      "draft_email_body": "",
+      "draft_whatsapp_msg": "",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-30 20:33:12",
+      "updated_at": "2026-12-30 20:33:59",
+      "screenshot_desktop": "/screenshots/lead_40_nadu_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_40_nadu_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/nadubristol/",
+      "facebook_url": "",
+      "contact_form_url": "https://www.nadubristol.com/#visit",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/nadu-40.html",
+      "draft_dm_msg": "",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "UK",
+      "language": "en",
+      "compliance_status": "",
+      "compliance_reason": "",
+      "lead_score": -30,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 67,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Nadu | Sri Lankan & Tamil Restaurant and Rum Bar, Stokes Croft, Bristol"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "lead_score": -30,
+        "lead_score_reasons": [
+          "-50 modern website",
+          "+10 has phone",
+          "+10 valid email"
+        ],
+        "verified_facts": [],
+        "skip_outreach": true,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/nadu-40.html",
+        "instagram_url": "https://www.instagram.com/nadubristol/",
+        "facebook_url": "",
+        "contact_form_url": "https://www.nadubristol.com/#visit",
+        "screenshot_url": "/screenshots/lead_40_nadu_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_40_nadu_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_40_nadu_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "No verified technical gaps or missing website found; skipping cold outreach.",
+        "issues_found": [],
+        "recommended_solutions": [],
+        "estimated_revenue_impact": "+35% to +45% increase in direct online orders & bookings"
+      }
+    },
+    {
+      "id": 39,
+      "business_name": "MUSE Brasserie - Bristol",
+      "category": "Restaurant",
+      "location": "Bristol, UK",
+      "phone": "+44 117 239 2596",
+      "email": "",
+      "website": "http://www.musebrasserie.com/",
+      "place_url": "https://www.google.com/maps/place/MUSE+Brasserie+-+Bristol/data=!4m7!3m6!1s0x48718d1e4cf97739:0x1bd5d4b04b9e6f75!8m2!3d51.4504495!4d-2.5963417!16s%2Fg%2F11qbr8jz51!19sChIJOXf5TB6NcUgRdW-eS7DU1Rs",
+      "address": "37-41 Prince St, Bristol BS1 4PS, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 556,
+      "reviews_snippet": "We chose this restaurant for celebrating birthday for my wife with friends and we weren't disappointed.\nFood was absolutely amazing even fussy teenagers loved it. Staff was also amazing. Even without mentioning the occasion, team gave us li",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 260, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Muse Brasserie – #1 French Fusion Restaurant in Cotswolds & Bristol\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"lead_score\": 35, \"lead_score_reasons\": [\"+25 outdated/http/slow/non-mobile website\", \"+10 has phone\"], \"verified_facts\": [{\"key\": \"http_only\", \"text\": \"Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\"}], \"skip_outreach\": false, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/muse-brasserie-bristol-39.html\", \"instagram_url\": \"\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_39_muse_brasserie_bristol_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_39_muse_brasserie_bristol_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_39_muse_brasserie_bristol_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\", \"issues_found\": [\"Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\"], \"recommended_solutions\": [\"Create a clean 1-page mobile-ready website for MUSE Brasserie - Bristol\", \"Display services, hours, and direct contact clearly\"], \"estimated_revenue_impact\": \"Verified technical upgrade opportunity\"}",
+      "draft_email_subject": "website for muse brasserie - bristol",
+      "draft_email_body": "Hi MUSE Brasserie - Bristol team,\n\nI am Zai Ebad, a web developer at Zai Ebad Digital.\n\nI noticed MUSE Brasserie - Bristol on Google Maps in Bristol (4.8 stars across 556 reviews). Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\n\nI put together clean, fast-loading websites for local businesses so customers can see services, hours, and contact details without friction.\n\nWould you like me to put together a simple 1-page mockup for MUSE Brasserie - Bristol so you can see how it looks? No obligation.\n\nBest,\nZai Ebad\nZai Ebad Digital",
+      "draft_whatsapp_msg": "Hi MUSE Brasserie - Bristol team, I am Zai Ebad. I saw your Google Maps listing in Bristol. Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome. Would you like to see a quick 1-page mockup for MUSE Brasserie - Bristol?",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-30 20:33:12",
+      "updated_at": "2026-12-30 20:33:54",
+      "screenshot_desktop": "/screenshots/lead_39_muse_brasserie_bristol_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_39_muse_brasserie_bristol_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/muse-brasserie-bristol-39.html",
+      "draft_dm_msg": "Hi MUSE Brasserie - Bristol team, I am Zai Ebad. I saw your Google Maps listing in Bristol. Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome. Would you like to see a quick 1-page mockup for MUSE Brasserie - Bristol?",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "UK",
+      "language": "en",
+      "compliance_status": "",
+      "compliance_reason": "",
+      "lead_score": 35,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 63,
+          "load_time_ms": 260,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": false,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads",
+            "Weak Local SEO setup (Missing meta description or search-optimized heading tags)"
+          ],
+          "page_title": "Muse Brasserie – #1 French Fusion Restaurant in Cotswolds & Bristol"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "lead_score": 35,
+        "lead_score_reasons": [
+          "+25 outdated/http/slow/non-mobile website",
+          "+10 has phone"
+        ],
+        "verified_facts": [
+          {
+            "key": "http_only",
+            "text": "Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome."
+          }
+        ],
+        "skip_outreach": false,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/muse-brasserie-bristol-39.html",
+        "instagram_url": "",
+        "facebook_url": "",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_39_muse_brasserie_bristol_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_39_muse_brasserie_bristol_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_39_muse_brasserie_bristol_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.",
+        "issues_found": [
+          "Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome."
+        ],
+        "recommended_solutions": [
+          "Create a clean 1-page mobile-ready website for MUSE Brasserie - Bristol",
+          "Display services, hours, and direct contact clearly"
+        ],
+        "estimated_revenue_impact": "Verified technical upgrade opportunity"
+      }
+    },
+    {
+      "id": 38,
+      "business_name": "COR Restaurant",
+      "category": "Restaurant",
+      "location": "Bristol, UK",
+      "phone": "+44 117 911 2986",
+      "email": "manager@correstaurant.com",
+      "website": "https://www.correstaurant.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=16091342054931883883",
+      "place_url": "https://www.google.com/maps/place/COR+Restaurant/data=!4m7!3m6!1s0x48718d7b3a2df32d:0x1f204159efaa4f9b!8m2!3d51.4406223!4d-2.6050093!16s%2Fg%2F11s75r_zkp!19sChIJLfMtOnuNcUgRm0-q71lBIB8",
+      "address": "81 North St, Bedminster, Bristol BS3 1ES, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 674,
+      "reviews_snippet": "Amazing restaurant and incredible value for Michelin quality food! We went for their 3 course lunch menu deal and it was delicious. The service staff were also very friendly and helpful. It's quite a small place so sensible to book in advan",
+      "has_website": 1,
+      "priority": "LOW",
+      "audit_score": 88,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 88, \"load_time_ms\": 74, \"is_https\": true, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"COR Restaurant Bristol | England\"}, \"buying_signal\": \"✨ UPGRADE OPPORTUNITY\", \"buying_signal_score\": 65, \"lead_score\": -30, \"lead_score_reasons\": [\"-50 modern website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [], \"skip_outreach\": true, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/cor-restaurant-38.html\", \"instagram_url\": \"https://www.instagram.com/correstaurant/\", \"facebook_url\": \"https://www.facebook.com/profile.php\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_38_cor_restaurant_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_38_cor_restaurant_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_38_cor_restaurant_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"No verified technical gaps or missing website found; skipping cold outreach.\", \"issues_found\": [], \"recommended_solutions\": [], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "",
+      "draft_email_body": "",
+      "draft_whatsapp_msg": "",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-30 20:33:12",
+      "updated_at": "2026-12-30 20:33:32",
+      "screenshot_desktop": "/screenshots/lead_38_cor_restaurant_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_38_cor_restaurant_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/correstaurant/",
+      "facebook_url": "https://www.facebook.com/profile.php",
+      "contact_form_url": "",
+      "buying_signal": "✨ UPGRADE OPPORTUNITY",
+      "buying_signal_score": 65,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cor-restaurant-38.html",
+      "draft_dm_msg": "",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "UK",
+      "language": "en",
+      "compliance_status": "",
+      "compliance_reason": "",
+      "lead_score": -30,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 88,
+          "load_time_ms": 74,
+          "is_https": true,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "COR Restaurant Bristol | England"
+        },
+        "buying_signal": "✨ UPGRADE OPPORTUNITY",
+        "buying_signal_score": 65,
+        "lead_score": -30,
+        "lead_score_reasons": [
+          "-50 modern website",
+          "+10 has phone",
+          "+10 valid email"
+        ],
+        "verified_facts": [],
+        "skip_outreach": true,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/cor-restaurant-38.html",
+        "instagram_url": "https://www.instagram.com/correstaurant/",
+        "facebook_url": "https://www.facebook.com/profile.php",
+        "contact_form_url": "",
+        "screenshot_url": "/screenshots/lead_38_cor_restaurant_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_38_cor_restaurant_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_38_cor_restaurant_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "No verified technical gaps or missing website found; skipping cold outreach.",
+        "issues_found": [],
+        "recommended_solutions": [],
+        "estimated_revenue_impact": "+35% to +45% increase in direct online orders & bookings"
+      }
+    },
+    {
+      "id": 37,
+      "business_name": "Pasture",
+      "category": "Steak house",
+      "location": "Bristol, UK",
+      "phone": "+44 7741 193445",
+      "email": "bristolevents@pasturerestaurant.com",
+      "website": "http://www.pasturerestaurant.com/",
+      "place_url": "https://www.google.com/maps/place/Pasture/data=!4m7!3m6!1s0x48718e7eaba71a03:0x7bd0a229c6663d08!8m2!3d51.449527!4d-2.589383!16s%2Fg%2F11f3jr0rrq!19sChIJAxqnq36OcUgRCD1mximi0Hs",
+      "address": "2 Portwall Ln, Redcliffe, Bristol BS1 6NB, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 4098,
+      "reviews_snippet": "I had lunch today with my wife to celebrate her job promotion, we ordered 2 t.bone steaks (1 med and 1med rare) both cooked to perfection!\nThe side sauces were lovely and so the fries, to complete the picture we had a …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 45,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 266, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Pasture Restaurant - Fire, Meat, Music\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"lead_score\": 45, \"lead_score_reasons\": [\"+25 outdated/http/slow/non-mobile website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [{\"key\": \"http_only\", \"text\": \"Your website (pasturerestaurant.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\"}], \"skip_outreach\": false, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/pasture-37.html\", \"instagram_url\": \"https://www.instagram.com/buttercliffe_farm/\", \"facebook_url\": \"\", \"contact_form_url\": \"http://www.pasturerestaurant.com/contact-us\", \"screenshot_url\": \"/screenshots/lead_37_pasture_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_37_pasture_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_37_pasture_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Pasture has an excellent reputation with over 4,000 reviews, but the website lacks an SSL certificate, triggering 'Not secure' warnings for visitors.\", \"issues_found\": [\"Your website (pasturerestaurant.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\"], \"recommended_solutions\": [\"Launch clean mobile-ready 1-page site\", \"Add direct contact & hours\"], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "pasture website security",
+      "draft_email_body": "Hi there,\n\nI am Zai Ebad from Zai Ebad Digital.\n\nI noticed that your website, pasturerestaurant.com, currently loads over unencrypted HTTP and shows a Not secure warning in Chrome. For a restaurant like Pasture, this can sometimes turn away potential diners.\n\nI would like to create a modern one-page mockup for you to see how a secure, updated version could look. There is no obligation at all.\n\nWould you be open to seeing it?\n\nZai Ebad\nZai Ebad Digital",
+      "draft_whatsapp_msg": "Hi, I'm Zai from Zai Ebad Digital. I noticed Pasture's website shows a \"Not secure\" warning in Chrome and wanted to offer a quick mockup of a secure version—would you like to see it?",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-30 20:33:12",
+      "updated_at": "2026-12-30 20:33:26",
+      "screenshot_desktop": "/screenshots/lead_37_pasture_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_37_pasture_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/buttercliffe_farm/",
+      "facebook_url": "",
+      "contact_form_url": "http://www.pasturerestaurant.com/contact-us",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pasture-37.html",
+      "draft_dm_msg": "Hi, I'm Zai from Zai Ebad Digital. I noticed your website is currently unencrypted; would you be open to seeing a 1-page mockup of a secure version for Pasture?",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "UK",
+      "language": "en",
+      "compliance_status": "BLOCKED",
+      "compliance_reason": "BLOCKED_UK_SOLE_TRADER: UK outreach restricted to Ltd/Limited/LLP/PLC companies",
+      "lead_score": 45,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "audit_report": {
+        "technical_scan": {
+          "has_website": true,
+          "reachable": true,
+          "technical_score": 73,
+          "load_time_ms": 266,
+          "is_https": false,
+          "is_mobile_friendly": true,
+          "has_online_ordering_or_booking": true,
+          "has_whatsapp_or_chat_widget": false,
+          "has_seo_meta": true,
+          "detected_issues": [
+            "Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)",
+            "No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads"
+          ],
+          "page_title": "Pasture Restaurant - Fire, Meat, Music"
+        },
+        "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+        "buying_signal_score": 86,
+        "lead_score": 45,
+        "lead_score_reasons": [
+          "+25 outdated/http/slow/non-mobile website",
+          "+10 has phone",
+          "+10 valid email"
+        ],
+        "verified_facts": [
+          {
+            "key": "http_only",
+            "text": "Your website (pasturerestaurant.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome."
+          }
+        ],
+        "skip_outreach": false,
+        "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pasture-37.html",
+        "instagram_url": "https://www.instagram.com/buttercliffe_farm/",
+        "facebook_url": "",
+        "contact_form_url": "http://www.pasturerestaurant.com/contact-us",
+        "screenshot_url": "/screenshots/lead_37_pasture_desktop.png",
+        "screenshot_desktop_url": "/screenshots/lead_37_pasture_desktop.png",
+        "screenshot_mobile_url": "/screenshots/lead_37_pasture_mobile.png",
+        "maps_screenshot_url": "",
+        "summary": "Pasture has an excellent reputation with over 4,000 reviews, but the website lacks an SSL certificate, triggering 'Not secure' warnings for visitors.",
+        "issues_found": [
+          "Your website (pasturerestaurant.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome."
+        ],
+        "recommended_solutions": [
+          "Launch clean mobile-ready 1-page site",
+          "Add direct contact & hours"
+        ],
+        "estimated_revenue_impact": "+35% to +45% increase in direct online orders & bookings"
+      }
+    },
     {
       "id": 36,
       "business_name": "Elbow Lane Brew and Smoke House",
@@ -91,7 +569,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 17:29:10",
-      "updated_at": "2026-12-30 17:30:45",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_36_elbow_lane_brew_and_smoke_house_desktop.png",
       "screenshot_mobile": "/screenshots/lead_36_elbow_lane_brew_and_smoke_house_mobile.png",
       "maps_screenshot": "",
@@ -293,7 +771,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 17:29:10",
-      "updated_at": "2026-12-30 17:30:21",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_34_the_glass_curtain_desktop.png",
       "screenshot_mobile": "/screenshots/lead_34_the_glass_curtain_mobile.png",
       "maps_screenshot": "",
@@ -395,7 +873,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 17:29:10",
-      "updated_at": "2026-12-30 17:30:02",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_33_the_spitjack_desktop.png",
       "screenshot_mobile": "/screenshots/lead_33_the_spitjack_mobile.png",
       "maps_screenshot": "",
@@ -499,7 +977,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 17:29:10",
-      "updated_at": "2026-12-30 17:29:43",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_32_market_lane_desktop.png",
       "screenshot_mobile": "/screenshots/lead_32_market_lane_mobile.png",
       "maps_screenshot": "",
@@ -700,7 +1178,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 06:28:29",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_30_meat_factory_desktop.png",
       "screenshot_mobile": "/screenshots/lead_30_meat_factory_mobile.png",
       "maps_screenshot": "",
@@ -895,7 +1373,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 00:03:47",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_28_al_sangiovese_restaurant_desktop.png",
       "screenshot_mobile": "/screenshots/lead_28_al_sangiovese_restaurant_mobile.png",
       "maps_screenshot": "",
@@ -998,7 +1476,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 00:03:47",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_27_ristorante_mamima_desktop.png",
       "screenshot_mobile": "/screenshots/lead_27_ristorante_mamima_mobile.png",
       "maps_screenshot": "",
@@ -1192,7 +1670,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 00:03:47",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_25_sfoglia_rina_desktop.png",
       "screenshot_mobile": "/screenshots/lead_25_sfoglia_rina_mobile.png",
       "maps_screenshot": "",
@@ -1661,7 +2139,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-29 16:10:12",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_20_restauracja_smako_yki_desktop.png",
       "screenshot_mobile": "/screenshots/lead_20_restauracja_smako_yki_mobile.png",
       "maps_screenshot": "",
@@ -1764,7 +2242,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-29 16:10:12",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_19_morskie_oko_desktop.png",
       "screenshot_mobile": "/screenshots/lead_19_morskie_oko_mobile.png",
       "maps_screenshot": "",
@@ -1868,7 +2346,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-29 16:10:12",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_18_pierwszy_stopie_restaurant_desktop.png",
       "screenshot_mobile": "/screenshots/lead_18_pierwszy_stopie_restaurant_mobile.png",
       "maps_screenshot": "",
@@ -1972,7 +2450,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-29 16:10:12",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_17_m_yn_jacka_hotel_spa_desktop.png",
       "screenshot_mobile": "/screenshots/lead_17_m_yn_jacka_hotel_spa_mobile.png",
       "maps_screenshot": "",
@@ -3632,6 +4110,419 @@
   ],
   "logs": [
     {
+      "id": 449,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "🏁 AutoPilot Cycle completed for 'restaurant' in 'Bristol, UK'. Dispatched 0 outreach messages. Daily emails: 0/15.",
+      "created_at": "2026-12-30 20:34:08"
+    },
+    {
+      "id": 448,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Skipped 'Cappadocia Bristol': no verified audit facts found",
+      "created_at": "2026-12-30 20:34:07"
+    },
+    {
+      "id": 447,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Cappadocia Bristol' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/cappadocia-bristol-41.html",
+      "created_at": "2026-12-30 20:34:07"
+    },
+    {
+      "id": 446,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Cappadocia Bristol' -> Desktop: screenshots/lead_41_cappadocia_bristol_desktop.png | Mobile: screenshots/lead_41_cappadocia_bristol_mobile.png",
+      "created_at": "2026-12-30 20:34:06"
+    },
+    {
+      "id": 445,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Discovered LIVE Instagram ID for 'Cappadocia Bristol': https://www.instagram.com/cappadocia_bristol/",
+      "created_at": "2026-12-30 20:34:03"
+    },
+    {
+      "id": 444,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Discovered website email for 'Cappadocia Bristol': info@capparestaurant.co.uk",
+      "created_at": "2026-12-30 20:34:03"
+    },
+    {
+      "id": 443,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Cappadocia Bristol' (https://cappabristol.co.uk/) & capturing screenshots...",
+      "created_at": "2026-12-30 20:33:59"
+    },
+    {
+      "id": 442,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Skipped 'Nadu': no verified audit facts found",
+      "created_at": "2026-12-30 20:33:59"
+    },
+    {
+      "id": 441,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Nadu' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/nadu-40.html",
+      "created_at": "2026-12-30 20:33:59"
+    },
+    {
+      "id": 440,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Nadu' -> Desktop: screenshots/lead_40_nadu_desktop.png | Mobile: screenshots/lead_40_nadu_mobile.png",
+      "created_at": "2026-12-30 20:33:59"
+    },
+    {
+      "id": 439,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Nadu' (https://www.nadubristol.com/) & capturing screenshots...",
+      "created_at": "2026-12-30 20:33:54"
+    },
+    {
+      "id": 438,
+      "level": "INFO",
+      "module": "SCORING",
+      "message": "Skipped 'MUSE Brasserie - Bristol': lead_score (35) < threshold (40)",
+      "created_at": "2026-12-30 20:33:54"
+    },
+    {
+      "id": 437,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'MUSE Brasserie - Bristol' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/muse-brasserie-bristol-39.html",
+      "created_at": "2026-12-30 20:33:54"
+    },
+    {
+      "id": 436,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'MUSE Brasserie - Bristol' -> Desktop: screenshots/lead_39_muse_brasserie_bristol_desktop.png | Mobile: screenshots/lead_39_muse_brasserie_bristol_mobile.png",
+      "created_at": "2026-12-30 20:33:43"
+    },
+    {
+      "id": 435,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'MUSE Brasserie - Bristol' (http://www.musebrasserie.com/) & capturing screenshots...",
+      "created_at": "2026-12-30 20:33:32"
+    },
+    {
+      "id": 434,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Skipped 'COR Restaurant': no verified audit facts found",
+      "created_at": "2026-12-30 20:33:32"
+    },
+    {
+      "id": 433,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'COR Restaurant' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/cor-restaurant-38.html",
+      "created_at": "2026-12-30 20:33:32"
+    },
+    {
+      "id": 432,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'COR Restaurant' -> Desktop: screenshots/lead_38_cor_restaurant_desktop.png | Mobile: screenshots/lead_38_cor_restaurant_mobile.png",
+      "created_at": "2026-12-30 20:33:31"
+    },
+    {
+      "id": 431,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'COR Restaurant' (https://www.correstaurant.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=16091342054931883883) & capturing screenshots...",
+      "created_at": "2026-12-30 20:33:26"
+    },
+    {
+      "id": 430,
+      "level": "WARN",
+      "module": "COMPLIANCE",
+      "message": "Skipped email for 'Pasture': BLOCKED_UK_SOLE_TRADER: UK outreach restricted to Ltd/Limited/LLP/PLC companies",
+      "created_at": "2026-12-30 20:33:26"
+    },
+    {
+      "id": 429,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Audit + Live Demo complete for 'Pasture' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/pasture-37.html",
+      "created_at": "2026-12-30 20:33:26"
+    },
+    {
+      "id": 428,
+      "level": "SUCCESS",
+      "module": "AUDITOR",
+      "message": "Live Website Screenshots captured for 'Pasture' -> Desktop: screenshots/lead_37_pasture_desktop.png | Mobile: screenshots/lead_37_pasture_mobile.png",
+      "created_at": "2026-12-30 20:33:19"
+    },
+    {
+      "id": 427,
+      "level": "INFO",
+      "module": "AUDITOR",
+      "message": "Auditing 'Pasture' (http://www.pasturerestaurant.com/) & capturing screenshots...",
+      "created_at": "2026-12-30 20:33:12"
+    },
+    {
+      "id": 426,
+      "level": "SUCCESS",
+      "module": "AUTOPILOT",
+      "message": "Target 'restaurant' in 'Bristol, UK': Saved 5 new unique leads to database.",
+      "created_at": "2026-12-30 20:33:12"
+    },
+    {
+      "id": 425,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Google Maps scraping finished: 18 new real businesses.",
+      "created_at": "2026-12-30 20:33:09"
+    },
+    {
+      "id": 424,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #18: Bravas | Tapas bar | Phone: +44 117 329 6887 | Address: 7 Cotham Hill, Redland, Bristol BS6 6LD, United Kingdom | Rating: 4.7 (1552 reviews) | Website: http://www.bravas.co.uk/",
+      "created_at": "2026-12-30 20:33:08"
+    },
+    {
+      "id": 423,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #17: Botanist Bristol | Gastropub | Phone: +44 117 927 7333 | Address: 20a Berkeley Square, Bristol BS8 1HP, United Kingdom | Rating: 4.6 (2675 reviews) | Website: https://www.thebotanistbristol.co.uk/?utm_source=google&utm_medium=organic&utm_campaign=gmb-homepage",
+      "created_at": "2026-12-30 20:31:24"
+    },
+    {
+      "id": 422,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #16: The River Grille | British restaurant | Phone: +44 117 923 0333 | Address: The Bristol Hotel, Prince St, Bristol BS1 4QF, United Kingdom | Rating: 4.6 (671 reviews) | Website: http://www.sevenrooms.com/reservations/therivergrille",
+      "created_at": "2026-12-30 20:31:18"
+    },
+    {
+      "id": 421,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #15: Cow & Sow (Queen Square) | Restaurant | Phone: +44 117 472 5555 | Address: 63 Queen Square, Bristol BS1 4JZ, United Kingdom | Rating: 4.7 (1822 reviews) | Website: https://thecowandsow.co.uk/queen-square/?utm_campaign=gmb&utm_medium=organic&utm_source=local",
+      "created_at": "2026-12-30 20:31:11"
+    },
+    {
+      "id": 420,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #14: Harbour Hub Bristol | Restaurant | Phone: +44 117 452 3933 | Address: Unit 1-3, lower ground floor lime, Purifier House, Lime Kiln Rd, Bristol BS1 5AU, United Kingdom | Rating: 4.7 (569 reviews) | Website: https://www.harbourhubbristol.co.uk/",
+      "created_at": "2026-12-30 20:31:05"
+    },
+    {
+      "id": 419,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #13: Flat Iron Bristol | Steak house | Phone: N/A | Address: 30 Clare St, Bristol BS1 1YH, United Kingdom | Rating: 4.8 (1304 reviews) | Website: https://flatironsteak.co.uk/restaurant/bristol/",
+      "created_at": "2026-12-30 20:30:50"
+    },
+    {
+      "id": 418,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #12: RAGU Restaurant Bristol | Italian restaurant | Phone: +44 117 911 0218 | Address: Unit 25, cargo 2, Museum St, Bristol BS1 6ZA, United Kingdom | Rating: 4.8 (361 reviews) | Website: http://www.ragurestaurant.com/",
+      "created_at": "2026-12-30 20:30:35"
+    },
+    {
+      "id": 417,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #11: Mugshot Restaurants Bristol | Steak house | Phone: +44 117 203 2652 | Address: 18 St Nicholas St, Exchange Ave, Bristol BS1 1UB, United Kingdom | Rating: 4.7 (981 reviews) | Website: https://www.mugshotrestaurants.com/",
+      "created_at": "2026-12-30 20:30:29"
+    },
+    {
+      "id": 416,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #10: The Chef's Table | Fine dining restaurant | Phone: +44 117 930 0776 | Address: 1a Avon Cres, Bristol BS1 6XQ, United Kingdom | Rating: 4.7 (476 reviews) | Website: http://chefstable.restaurant/",
+      "created_at": "2026-12-30 20:30:22"
+    },
+    {
+      "id": 415,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #9: Lapin Restaurant Bristol | Modern French restaurant | Phone: +44 117 408 4997 | Address: Unit 14, Cargo 2, Museum St, Bristol BS1 6ZA, United Kingdom | Rating: 4.8 (254 reviews) | Website: http://lapinbristol.co.uk/",
+      "created_at": "2026-12-30 20:30:16"
+    },
+    {
+      "id": 414,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #8: Wilson's Restaurant | Bistro | Phone: +44 117 973 4157 | Address: 24 Chandos Rd, Redland, Bristol BS6 6PF, United Kingdom | Rating: 4.8 (770 reviews) | Website: http://www.wilsonsbristol.co.uk/",
+      "created_at": "2026-12-30 20:30:07"
+    },
+    {
+      "id": 413,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #7: Muiño | Tapas restaurant | Phone: +44 117 907 7112 | Address: 32 Cotham Hill, Redland, Bristol BS6 6LA, United Kingdom | Rating: 4.8 (646 reviews) | Website: http://www.muinobristol.com/",
+      "created_at": "2026-12-30 20:30:02"
+    },
+    {
+      "id": 412,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #6: Turtle Bay Bristol Broad Quay | Caribbean restaurant | Phone: +44 117 929 0209 | Address: 8 Broad Quay, Bristol BS1 4DA, United Kingdom | Rating: 4.7 (12006 reviews) | Website: https://turtlebay.co.uk/restaurants/bristol-broad-quay",
+      "created_at": "2026-12-30 20:29:56"
+    },
+    {
+      "id": 411,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #5: Cappadocia Bristol | Turkish restaurant | Phone: +44 7795 029592 | Address: 30-34 Baldwin St, Bristol BS1 1NR, United Kingdom | Rating: 4.7 (2205 reviews) | Website: https://cappabristol.co.uk/",
+      "created_at": "2026-12-30 20:29:38"
+    },
+    {
+      "id": 410,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #4: Nadu | Sri Lankan restaurant | Phone: +44 117 944 6045 | Address: 77-79 Stokes Croft, Bristol BS1 3RD, United Kingdom | Rating: 4.7 (971 reviews) | Website: https://www.nadubristol.com/",
+      "created_at": "2026-12-30 20:29:31"
+    },
+    {
+      "id": 409,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #3: MUSE Brasserie - Bristol | Restaurant | Phone: +44 117 239 2596 | Address: 37-41 Prince St, Bristol BS1 4PS, United Kingdom | Rating: 4.8 (556 reviews) | Website: http://www.musebrasserie.com/",
+      "created_at": "2026-12-30 20:29:25"
+    },
+    {
+      "id": 408,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #2: COR Restaurant | Restaurant | Phone: +44 117 911 2986 | Address: 81 North St, Bedminster, Bristol BS3 1ES, United Kingdom | Rating: 4.8 (674 reviews) | Website: https://www.correstaurant.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=16091342054931883883",
+      "created_at": "2026-12-30 20:29:15"
+    },
+    {
+      "id": 407,
+      "level": "SUCCESS",
+      "module": "SCRAPER",
+      "message": "REAL BUSINESS #1: Pasture | Steak house | Phone: +44 7741 193445 | Address: 2 Portwall Ln, Redcliffe, Bristol BS1 6NB, United Kingdom | Rating: 4.8 (4098 reviews) | Website: http://www.pasturerestaurant.com/",
+      "created_at": "2026-12-30 20:29:09"
+    },
+    {
+      "id": 406,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Collected 58 real Google Maps listing links from the sidebar.",
+      "created_at": "2026-12-30 20:29:03"
+    },
+    {
+      "id": 405,
+      "level": "INFO",
+      "module": "SCRAPER",
+      "message": "Opening real Google Maps and searching: 'restaurant in Bristol, UK' (target 18 new leads)",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 404,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "🌍 Auto-Rotating to Target #9: 'restaurant' in 'Bristol, UK' (Batch Goal: 5 leads).",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 403,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred info@elbowlane.ie: OUTSIDE_SEND_WINDOW (Europe/Dublin Wed 20:27)",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 402,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred manager@theglasscurtain.ie: OUTSIDE_SEND_WINDOW (Europe/Dublin Wed 20:27)",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 401,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred cork@thespitjack.com: OUTSIDE_SEND_WINDOW (Europe/Dublin Wed 20:27)",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 400,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred info@marketlane.ie: OUTSIDE_SEND_WINDOW (Europe/Dublin Wed 20:27)",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 399,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred brussel@meat-factory.be: OUTSIDE_SEND_WINDOW (Europe/Brussels Wed 21:27)",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 398,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred info@alsangiovese.com: OUTSIDE_SEND_WINDOW (Europe/Rome Wed 21:27)",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 397,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred info@mamima.it: OUTSIDE_SEND_WINDOW (Europe/Rome Wed 21:27)",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 396,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred info@sfogliarina.it: OUTSIDE_SEND_WINDOW (Europe/Rome Wed 21:27)",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 395,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred restauracja@smakolyki.eu: OUTSIDE_SEND_WINDOW (Europe/Warsaw Wed 21:27)",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 394,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred morskieoko@morskieoko.krakow.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Wed 21:27)",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 393,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred info@pierwszystopien.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Wed 21:27)",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 392,
+      "level": "INFO",
+      "module": "DELIVERABILITY",
+      "message": "Deferred recepcja@hotelmj.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Wed 21:27)",
+      "created_at": "2026-12-30 20:27:56"
+    },
+    {
+      "id": 391,
+      "level": "INFO",
+      "module": "AUTOPILOT",
+      "message": "⚡ AutoPilot Cycle started (Warm-up Day 5). Today's outreach: 0/15 emails.",
+      "created_at": "2026-12-30 20:27:52"
+    },
+    {
       "id": 390,
       "level": "SUCCESS",
       "module": "AUTOPILOT",
@@ -3917,429 +4808,16 @@
       "module": "SCRAPER",
       "message": "REAL BUSINESS #5: Elbow Lane Brew and Smoke House | Irish restaurant | Phone: +353 21 239 0479 | Address: 4 Oliver Plunkett St, Centre, Cork, T12 YH24, Ireland | Rating: 4.8 (1452 reviews) | Website: http://elbowlane.ie/",
       "created_at": "2026-12-30 17:27:39"
-    },
-    {
-      "id": 349,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Greenes Restaurant | Modern European restaurant | Phone: +353 21 455 2279 | Address: Greenes Restaurant, 48 MacCurtain Street, Victorian Quarter, Cork, T23 F6EK, Ireland | Rating: 4.6 (920 reviews) | Website: https://greenesrestaurant.com/?utm_source=googlemybusiness&utm_medium=organic",
-      "created_at": "2026-12-30 17:27:31"
-    },
-    {
-      "id": 348,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: The Glass Curtain | Irish restaurant | Phone: +353 21 451 8659 | Address: Thompson House, MacCurtain Street, Victorian Quarter, Cork, Ireland | Rating: 4.8 (527 reviews) | Website: http://theglasscurtain.ie/",
-      "created_at": "2026-12-30 17:27:24"
-    },
-    {
-      "id": 347,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: The SpitJack | Brunch restaurant | Phone: +353 21 239 0613 | Address: 34 Washington St, Centre, Cork, T12 RY96, Ireland | Rating: 4.6 (3375 reviews) | Website: http://www.thespitjack.com/",
-      "created_at": "2026-12-30 17:27:18"
-    },
-    {
-      "id": 346,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: Market Lane | Irish restaurant | Phone: +353 21 427 4710 | Address: 5-6 Oliver Plunkett St, Centre, Cork, T12 T959, Ireland | Rating: 4.6 (4586 reviews) | Website: http://www.marketlane.ie/",
-      "created_at": "2026-12-30 17:27:10"
-    },
-    {
-      "id": 345,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 58 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-30 17:27:02"
-    },
-    {
-      "id": 344,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'restaurant in Cork, Ireland' (target 18 new leads)",
-      "created_at": "2026-12-30 17:26:17"
-    },
-    {
-      "id": 343,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #8: 'restaurant' in 'Cork, Ireland' (Batch Goal: 5 leads).",
-      "created_at": "2026-12-30 17:26:17"
-    },
-    {
-      "id": 342,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred brussel@meat-factory.be: OUTSIDE_SEND_WINDOW (Europe/Brussels Wed 18:26)",
-      "created_at": "2026-12-30 17:26:17"
-    },
-    {
-      "id": 341,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred info@alsangiovese.com: OUTSIDE_SEND_WINDOW (Europe/Rome Wed 18:26)",
-      "created_at": "2026-12-30 17:26:17"
-    },
-    {
-      "id": 340,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred info@mamima.it: OUTSIDE_SEND_WINDOW (Europe/Rome Wed 18:26)",
-      "created_at": "2026-12-30 17:26:17"
-    },
-    {
-      "id": 339,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred info@sfogliarina.it: OUTSIDE_SEND_WINDOW (Europe/Rome Wed 18:26)",
-      "created_at": "2026-12-30 17:26:17"
-    },
-    {
-      "id": 338,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred restauracja@smakolyki.eu: OUTSIDE_SEND_WINDOW (Europe/Warsaw Wed 18:26)",
-      "created_at": "2026-12-30 17:26:17"
-    },
-    {
-      "id": 337,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred morskieoko@morskieoko.krakow.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Wed 18:26)",
-      "created_at": "2026-12-30 17:26:17"
-    },
-    {
-      "id": 336,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred info@pierwszystopien.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Wed 18:26)",
-      "created_at": "2026-12-30 17:26:17"
-    },
-    {
-      "id": 335,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred recepcja@hotelmj.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Wed 18:26)",
-      "created_at": "2026-12-30 17:26:17"
-    },
-    {
-      "id": 334,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started (Warm-up Day 5). Today's outreach: 0/15 emails.",
-      "created_at": "2026-12-30 17:26:15"
-    },
-    {
-      "id": 333,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'restaurant' in 'Antwerp, Belgium'. Dispatched 0 outreach messages. Daily emails: 0/15.",
-      "created_at": "2026-12-30 06:29:33"
-    },
-    {
-      "id": 332,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Skipped 'De Peerdestal | Restaurant Antwerpen': no verified audit facts found",
-      "created_at": "2026-12-30 06:29:21"
-    },
-    {
-      "id": 331,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'De Peerdestal | Restaurant Antwerpen' -> ✨ UPGRADE OPPORTUNITY | Demo: https://ebadali007.github.io/lead-hunter/demos/de-peerdestal-restaurant-antwerpen-31.html",
-      "created_at": "2026-12-30 06:29:21"
-    },
-    {
-      "id": 330,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'De Peerdestal | Restaurant Antwerpen' -> Desktop: screenshots/lead_31_de_peerdestal_restaurant_antwerpen_desktop.png | Mobile: screenshots/lead_31_de_peerdestal_restaurant_antwerpen_mobile.png",
-      "created_at": "2026-12-30 06:29:19"
-    },
-    {
-      "id": 329,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'De Peerdestal | Restaurant Antwerpen' (https://depeerdestal.be/) & capturing screenshots...",
-      "created_at": "2026-12-30 06:29:11"
-    },
-    {
-      "id": 328,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred brussel@meat-factory.be: OUTSIDE_SEND_WINDOW (Europe/Brussels Wed 07:29)",
-      "created_at": "2026-12-30 06:29:11"
-    },
-    {
-      "id": 327,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'Meat Factory' -> 🔓 NOT SECURE (NO SSL / HTTP) | Demo: https://ebadali007.github.io/lead-hunter/demos/meat-factory-30.html",
-      "created_at": "2026-12-30 06:29:11"
-    },
-    {
-      "id": 326,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'Meat Factory' -> Desktop: screenshots/lead_30_meat_factory_desktop.png | Mobile: screenshots/lead_30_meat_factory_mobile.png",
-      "created_at": "2026-12-30 06:28:57"
-    },
-    {
-      "id": 325,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'Meat Factory' (http://meat-factory.be/) & capturing screenshots...",
-      "created_at": "2026-12-30 06:28:47"
-    },
-    {
-      "id": 324,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Skipped 'De Pottekijker': no verified audit facts found",
-      "created_at": "2026-12-30 06:28:47"
-    },
-    {
-      "id": 323,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Audit + Live Demo complete for 'De Pottekijker' -> 🛒 MISSING DIRECT ONLINE BOOKING/ORDERING | Demo: https://ebadali007.github.io/lead-hunter/demos/de-pottekijker-29.html",
-      "created_at": "2026-12-30 06:28:47"
-    },
-    {
-      "id": 322,
-      "level": "SUCCESS",
-      "module": "AUDITOR",
-      "message": "Live Website Screenshots captured for 'De Pottekijker' -> Desktop: screenshots/lead_29_de_pottekijker_desktop.png | Mobile: screenshots/lead_29_de_pottekijker_mobile.png",
-      "created_at": "2026-12-30 06:28:39"
-    },
-    {
-      "id": 321,
-      "level": "INFO",
-      "module": "AUDITOR",
-      "message": "Auditing 'De Pottekijker' (https://www.depottekijker.be/) & capturing screenshots...",
-      "created_at": "2026-12-30 06:28:29"
-    },
-    {
-      "id": 320,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "Target 'restaurant' in 'Antwerp, Belgium': Saved 3 new unique leads to database.",
-      "created_at": "2026-12-30 06:28:29"
-    },
-    {
-      "id": 319,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Google Maps scraping finished: 14 new real businesses.",
-      "created_at": "2026-12-30 06:28:22"
-    },
-    {
-      "id": 318,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #14: Satay, Antwerp | Southeast Asian restaurant | Phone: +32 3 435 87 90 | Address: Wijngaardbrug 8, 2000 Antwerpen, Belgium | Rating: 4.7 (1180 reviews) | Website: https://satay.be/",
-      "created_at": "2026-12-30 06:28:22"
-    },
-    {
-      "id": 317,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #13: RESTO de Reddende Engel | French restaurant | Phone: +32 3 233 66 30 | Address: Torfbrug 3, 2000 Antwerpen, Belgium | Rating: 4.6 (249 reviews) | Website: https://www.de-reddende-engel.be/",
-      "created_at": "2026-12-30 06:28:13"
-    },
-    {
-      "id": 316,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #12: Saffron Antwerp Indian Dining | Restaurant | Phone: +32 488 53 44 31 | Address: inside Empire shopping Center, Appelmansstraat 25/26 48, 2018 Antwerpen, Belgium | Rating: 4.9 (39 reviews) | Website: https://www.saffronantwerp.be/",
-      "created_at": "2026-12-30 06:28:00"
-    },
-    {
-      "id": 315,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #11: Chicon | Belgian restaurant | Phone: +32 3 322 97 91 | Address: Kaasrui 6, 2000 Antwerpen, Belgium | Rating: 4.8 (1573 reviews) | Website: http://www.chicon.be/",
-      "created_at": "2026-12-30 06:27:52"
-    },
-    {
-      "id": 314,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Skipped 'Jam.' (blacklisted aggregator domain: m.facebook.com).",
-      "created_at": "2026-12-30 06:27:39"
-    },
-    {
-      "id": 313,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #10: The Jane | Fine dining restaurant | Phone: +32 3 808 44 65 | Address: Limastraat 5, 2000 Antwerpen, Belgium | Rating: 4.6 (1587 reviews) | Website: https://www.thejaneantwerp.com/",
-      "created_at": "2026-12-30 06:27:34"
-    },
-    {
-      "id": 312,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #9: Restaurant Jacob | Belgian restaurant | Phone: +32 3 337 72 71 | Address: Sint-Jacobsmarkt 89, 2000 Antwerpen, Belgium | Rating: 4.4 (644 reviews) | Website: http://restaurantjacob.be/",
-      "created_at": "2026-12-30 06:27:25"
-    },
-    {
-      "id": 311,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #8: Hoffy's Restaurant & Take Away | Kosher restaurant | Phone: +32 3 234 35 35 | Address: Lange Kievitstraat 52, 2018 Antwerpen, Belgium | Rating: 4.8 (2426 reviews) | Website: https://hoffys.be/",
-      "created_at": "2026-12-30 06:27:17"
-    },
-    {
-      "id": 310,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #7: Restaurant Fons | Belgian restaurant | Phone: +32 3 707 11 29 | Address: Nieuwstad 12, 2000 Antwerpen, Belgium | Rating: 4.6 (501 reviews) | Website: https://www.fonsantwerp.be/",
-      "created_at": "2026-12-30 06:27:08"
-    },
-    {
-      "id": 309,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #6: 't Fornuis | Fine dining restaurant | Phone: +32 3 233 62 70 | Address: Leeuwenstraat 1, 2000 Antwerpen, Belgium | Rating: 4.7 (320 reviews) | Website: https://fornuis.be/",
-      "created_at": "2026-12-30 06:27:01"
-    },
-    {
-      "id": 308,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #5: Le Oui | Modern French restaurant | Phone: +32 456 82 06 40 | Address: Hendrik Conscienceplein 11, 2000 Antwerpen, Belgium | Rating: 4.9 (347 reviews) | Website: https://www.leoui.be/",
-      "created_at": "2026-12-30 06:26:52"
-    },
-    {
-      "id": 307,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #4: Bistro Ernest | Bistro | Phone: +32 3 226 23 35 | Address: Hoogstraat 54, 2000 Antwerpen, Belgium | Rating: 4.7 (781 reviews) | Website: http://www.ernestbistro.be/",
-      "created_at": "2026-12-30 06:26:45"
-    },
-    {
-      "id": 306,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #3: De Peerdestal | Restaurant Antwerpen | Restaurant | Phone: +32 3 231 95 03 | Address: Wijngaardstraat 8, 2000 Antwerpen, Belgium | Rating: 4.4 (1861 reviews) | Website: https://depeerdestal.be/",
-      "created_at": "2026-12-30 06:26:33"
-    },
-    {
-      "id": 305,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #2: Meat Factory | Meat dish restaurant | Phone: +32 3 336 74 45 | Address: Grote Markt 28, 2000 Antwerpen, Belgium | Rating: 4.7 (3539 reviews) | Website: http://meat-factory.be/",
-      "created_at": "2026-12-30 06:26:24"
-    },
-    {
-      "id": 304,
-      "level": "SUCCESS",
-      "module": "SCRAPER",
-      "message": "REAL BUSINESS #1: De Pottekijker | Belgian restaurant | Phone: +32 3 225 21 97 | Address: Kaasrui 5, 2000 Antwerpen, Belgium | Rating: 4.6 (1684 reviews) | Website: https://www.depottekijker.be/",
-      "created_at": "2026-12-30 06:26:12"
-    },
-    {
-      "id": 303,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Collected 42 real Google Maps listing links from the sidebar.",
-      "created_at": "2026-12-30 06:25:58"
-    },
-    {
-      "id": 302,
-      "level": "INFO",
-      "module": "SCRAPER",
-      "message": "Opening real Google Maps and searching: 'restaurant in Antwerp, Belgium' (target 14 new leads)",
-      "created_at": "2026-12-30 06:25:21"
-    },
-    {
-      "id": 301,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "🌍 Auto-Rotating to Target #7: 'restaurant' in 'Antwerp, Belgium' (Batch Goal: 3 leads).",
-      "created_at": "2026-12-30 06:25:21"
-    },
-    {
-      "id": 300,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred info@alsangiovese.com: OUTSIDE_SEND_WINDOW (Europe/Rome Wed 07:25)",
-      "created_at": "2026-12-30 06:25:21"
-    },
-    {
-      "id": 299,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred info@mamima.it: OUTSIDE_SEND_WINDOW (Europe/Rome Wed 07:25)",
-      "created_at": "2026-12-30 06:25:21"
-    },
-    {
-      "id": 298,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred info@sfogliarina.it: OUTSIDE_SEND_WINDOW (Europe/Rome Wed 07:25)",
-      "created_at": "2026-12-30 06:25:21"
-    },
-    {
-      "id": 297,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred restauracja@smakolyki.eu: OUTSIDE_SEND_WINDOW (Europe/Warsaw Wed 07:25)",
-      "created_at": "2026-12-30 06:25:21"
-    },
-    {
-      "id": 296,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred morskieoko@morskieoko.krakow.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Wed 07:25)",
-      "created_at": "2026-12-30 06:25:21"
-    },
-    {
-      "id": 295,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred info@pierwszystopien.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Wed 07:25)",
-      "created_at": "2026-12-30 06:25:21"
-    },
-    {
-      "id": 294,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred recepcja@hotelmj.pl: OUTSIDE_SEND_WINDOW (Europe/Warsaw Wed 07:25)",
-      "created_at": "2026-12-30 06:25:21"
-    },
-    {
-      "id": 293,
-      "level": "INFO",
-      "module": "AUTOPILOT",
-      "message": "⚡ AutoPilot Cycle started (Warm-up Day 5). Today's outreach: 0/15 emails.",
-      "created_at": "2026-12-30 06:25:19"
-    },
-    {
-      "id": 292,
-      "level": "SUCCESS",
-      "module": "AUTOPILOT",
-      "message": "🏁 AutoPilot Cycle completed for 'ristorante' in 'Bologna, Italy'. Dispatched 0 outreach messages. Daily emails: 3/15.",
-      "created_at": "2026-12-30 00:05:58"
-    },
-    {
-      "id": 291,
-      "level": "INFO",
-      "module": "DELIVERABILITY",
-      "message": "Deferred info@alsangiovese.com: OUTSIDE_SEND_WINDOW (Europe/Rome Tue 20:05)",
-      "created_at": "2026-12-30 00:05:53"
     }
   ],
   "customer_requests": [],
   "autopilot": {
     "id": 1,
-    "rotation_index": 8,
-    "current_city": "Cork, Ireland",
+    "rotation_index": 9,
+    "current_city": "Bristol, UK",
     "current_category": "restaurant",
-    "total_cycles_completed": 7,
-    "last_run_at": "2026-12-30 17:32:17",
+    "total_cycles_completed": 8,
+    "last_run_at": "2026-12-30 20:34:08",
     "is_enabled": 1,
     "daily_quota_target": 25,
     "imap_auth_failed": 0,
@@ -4351,11 +4829,11 @@
     "health_check_since": "2026-12-26 19:34:11"
   },
   "next_target": {
-    "index": 8,
-    "location": "Bristol, UK",
+    "index": 9,
+    "location": "Toulouse, France",
     "category": "restaurant",
-    "country": "UK",
-    "language": "en",
+    "country": "FR",
+    "language": "fr",
     "total_available": 434
   },
   "conversations": [
@@ -4561,7 +5039,7 @@
   "metrics": {
     "ok": true,
     "totals": {
-      "leads": 36,
+      "leads": 41,
       "sent": 3,
       "dry_run_sent": 0,
       "delivered": 3,
@@ -4639,6 +5117,19 @@
         "clients": 0
       },
       {
+        "country": "UK",
+        "leads": 5,
+        "sent": 0,
+        "dry_run_sent": 0,
+        "delivered": 0,
+        "bounced": 0,
+        "auto_replies": 0,
+        "human_replies": 0,
+        "interested": 0,
+        "meetings": 0,
+        "clients": 0
+      },
+      {
         "country": "ES",
         "leads": 4,
         "sent": 0,
@@ -4668,7 +5159,7 @@
     "by_category": [
       {
         "category": "Restaurant",
-        "leads": 10,
+        "leads": 12,
         "sent": 0,
         "dry_run_sent": 0,
         "delivered": 0,
@@ -4837,6 +5328,45 @@
       },
       {
         "category": "Spanish restaurant",
+        "leads": 1,
+        "sent": 0,
+        "dry_run_sent": 0,
+        "delivered": 0,
+        "bounced": 0,
+        "auto_replies": 0,
+        "human_replies": 0,
+        "interested": 0,
+        "meetings": 0,
+        "clients": 0
+      },
+      {
+        "category": "Sri Lankan restaurant",
+        "leads": 1,
+        "sent": 0,
+        "dry_run_sent": 0,
+        "delivered": 0,
+        "bounced": 0,
+        "auto_replies": 0,
+        "human_replies": 0,
+        "interested": 0,
+        "meetings": 0,
+        "clients": 0
+      },
+      {
+        "category": "Steak house",
+        "leads": 1,
+        "sent": 0,
+        "dry_run_sent": 0,
+        "delivered": 0,
+        "bounced": 0,
+        "auto_replies": 0,
+        "human_replies": 0,
+        "interested": 0,
+        "meetings": 0,
+        "clients": 0
+      },
+      {
+        "category": "Turkish restaurant",
         "leads": 1,
         "sent": 0,
         "dry_run_sent": 0,
@@ -5100,6 +5630,62 @@
       "wa_me_url": "https://wa.me/33472167742?text=Bonjour%2C%20c%27est%20Ebad%20Zai.%20J%27ai%20remarqu%C3%A9%20que%20Caf%C3%A9%20Luna%20n%27a%20pas%20de%20site%20web%20sur%20Google%20Maps%20et%20je%20propose%20de%20vous%20cr%C3%A9er%20une%20maquette%20gratuite%20d%27une%20page%20pour%20voir%20le%20potentiel.",
       "call_opener": "Bonjour, je suis Zai Ebad.\nJ'ai vu Café Luna sur Google Maps à Lyon et remarqué que : aucun site internet n'est actuellement indiqué sur votre fiche Google Maps à Lyon.\nLe gérant est-il disponible 30 secondes ?",
       "detected_language": "fr"
+    },
+    {
+      "id": 39,
+      "business_name": "MUSE Brasserie - Bristol",
+      "category": "Restaurant",
+      "location": "Bristol, UK",
+      "phone": "+44 117 239 2596",
+      "email": "",
+      "website": "http://www.musebrasserie.com/",
+      "place_url": "https://www.google.com/maps/place/MUSE+Brasserie+-+Bristol/data=!4m7!3m6!1s0x48718d1e4cf97739:0x1bd5d4b04b9e6f75!8m2!3d51.4504495!4d-2.5963417!16s%2Fg%2F11qbr8jz51!19sChIJOXf5TB6NcUgRdW-eS7DU1Rs",
+      "address": "37-41 Prince St, Bristol BS1 4PS, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 556,
+      "reviews_snippet": "We chose this restaurant for celebrating birthday for my wife with friends and we weren't disappointed.\nFood was absolutely amazing even fussy teenagers loved it. Staff was also amazing. Even without mentioning the occasion, team gave us li",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 63,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 63, \"load_time_ms\": 260, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\", \"Weak Local SEO setup (Missing meta description or search-optimized heading tags)\"], \"page_title\": \"Muse Brasserie – #1 French Fusion Restaurant in Cotswolds & Bristol\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"lead_score\": 35, \"lead_score_reasons\": [\"+25 outdated/http/slow/non-mobile website\", \"+10 has phone\"], \"verified_facts\": [{\"key\": \"http_only\", \"text\": \"Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\"}], \"skip_outreach\": false, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/muse-brasserie-bristol-39.html\", \"instagram_url\": \"\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_39_muse_brasserie_bristol_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_39_muse_brasserie_bristol_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_39_muse_brasserie_bristol_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\", \"issues_found\": [\"Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\"], \"recommended_solutions\": [\"Create a clean 1-page mobile-ready website for MUSE Brasserie - Bristol\", \"Display services, hours, and direct contact clearly\"], \"estimated_revenue_impact\": \"Verified technical upgrade opportunity\"}",
+      "draft_email_subject": "website for muse brasserie - bristol",
+      "draft_email_body": "Hi MUSE Brasserie - Bristol team,\n\nI am Zai Ebad, a web developer at Zai Ebad Digital.\n\nI noticed MUSE Brasserie - Bristol on Google Maps in Bristol (4.8 stars across 556 reviews). Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\n\nI put together clean, fast-loading websites for local businesses so customers can see services, hours, and contact details without friction.\n\nWould you like me to put together a simple 1-page mockup for MUSE Brasserie - Bristol so you can see how it looks? No obligation.\n\nBest,\nZai Ebad\nZai Ebad Digital",
+      "draft_whatsapp_msg": "Hi MUSE Brasserie - Bristol team, I am Zai Ebad. I saw your Google Maps listing in Bristol. Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome. Would you like to see a quick 1-page mockup for MUSE Brasserie - Bristol?",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-30 20:33:12",
+      "updated_at": "2026-12-30 20:33:54",
+      "screenshot_desktop": "/screenshots/lead_39_muse_brasserie_bristol_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_39_muse_brasserie_bristol_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "",
+      "facebook_url": "",
+      "contact_form_url": "",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/muse-brasserie-bristol-39.html",
+      "draft_dm_msg": "Hi MUSE Brasserie - Bristol team, I am Zai Ebad. I saw your Google Maps listing in Bristol. Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome. Would you like to see a quick 1-page mockup for MUSE Brasserie - Bristol?",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "UK",
+      "language": "en",
+      "compliance_status": "",
+      "compliance_reason": "",
+      "lead_score": 35,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "whatsapp_message": "Hi MUSE Brasserie - Bristol team, I am Zai Ebad. I saw your Google Maps listing in Bristol. Your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome. Would you like to see a quick 1-page mockup for MUSE Brasserie - Bristol?",
+      "wa_me_url": "https://wa.me/441172392596?text=Hi%20MUSE%20Brasserie%20-%20Bristol%20team%2C%20I%20am%20Zai%20Ebad.%20I%20saw%20your%20Google%20Maps%20listing%20in%20Bristol.%20Your%20website%20%28musebrasserie.com%29%20currently%20loads%20over%20unencrypted%20HTTP%20and%20shows%20%27Not%20secure%27%20in%20Chrome.%20Would%20you%20like%20to%20see%20a%20quick%201-page%20mockup%20for%20MUSE%20Brasserie%20-%20Bristol%3F",
+      "call_opener": "Hi, my name is Zai Ebad.\nI saw MUSE Brasserie - Bristol on Google Maps in Bristol and noticed your website (musebrasserie.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\nIs the owner available for 30 seconds to ask if they'd like a 1-page website mockup?",
+      "detected_language": "en"
     },
     {
       "id": 11,
@@ -5496,6 +6082,62 @@
       "detected_language": "fr"
     },
     {
+      "id": 37,
+      "business_name": "Pasture",
+      "category": "Steak house",
+      "location": "Bristol, UK",
+      "phone": "+44 7741 193445",
+      "email": "bristolevents@pasturerestaurant.com",
+      "website": "http://www.pasturerestaurant.com/",
+      "place_url": "https://www.google.com/maps/place/Pasture/data=!4m7!3m6!1s0x48718e7eaba71a03:0x7bd0a229c6663d08!8m2!3d51.449527!4d-2.589383!16s%2Fg%2F11f3jr0rrq!19sChIJAxqnq36OcUgRCD1mximi0Hs",
+      "address": "2 Portwall Ln, Redcliffe, Bristol BS1 6NB, United Kingdom",
+      "rating": 4.8,
+      "reviews_count": 4098,
+      "reviews_snippet": "I had lunch today with my wife to celebrate her job promotion, we ordered 2 t.bone steaks (1 med and 1med rare) both cooked to perfection!\nThe side sauces were lovely and so the fries, to complete the picture we had a …",
+      "has_website": 1,
+      "priority": "HIGH",
+      "audit_score": 45,
+      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": true, \"technical_score\": 73, \"load_time_ms\": 266, \"is_https\": false, \"is_mobile_friendly\": true, \"has_online_ordering_or_booking\": true, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": true, \"detected_issues\": [\"Website is not secure (Missing HTTPS/SSL security certificate — browsers show 'Not Secure' warning)\", \"No instant WhatsApp or 24/7 AI Live Chat widget to convert website visitors into leads\"], \"page_title\": \"Pasture Restaurant - Fire, Meat, Music\"}, \"buying_signal\": \"🔓 NOT SECURE (NO SSL / HTTP)\", \"buying_signal_score\": 86, \"lead_score\": 45, \"lead_score_reasons\": [\"+25 outdated/http/slow/non-mobile website\", \"+10 has phone\", \"+10 valid email\"], \"verified_facts\": [{\"key\": \"http_only\", \"text\": \"Your website (pasturerestaurant.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\"}], \"skip_outreach\": false, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/pasture-37.html\", \"instagram_url\": \"https://www.instagram.com/buttercliffe_farm/\", \"facebook_url\": \"\", \"contact_form_url\": \"http://www.pasturerestaurant.com/contact-us\", \"screenshot_url\": \"/screenshots/lead_37_pasture_desktop.png\", \"screenshot_desktop_url\": \"/screenshots/lead_37_pasture_desktop.png\", \"screenshot_mobile_url\": \"/screenshots/lead_37_pasture_mobile.png\", \"maps_screenshot_url\": \"\", \"summary\": \"Pasture has an excellent reputation with over 4,000 reviews, but the website lacks an SSL certificate, triggering 'Not secure' warnings for visitors.\", \"issues_found\": [\"Your website (pasturerestaurant.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\"], \"recommended_solutions\": [\"Launch clean mobile-ready 1-page site\", \"Add direct contact & hours\"], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
+      "draft_email_subject": "pasture website security",
+      "draft_email_body": "Hi there,\n\nI am Zai Ebad from Zai Ebad Digital.\n\nI noticed that your website, pasturerestaurant.com, currently loads over unencrypted HTTP and shows a Not secure warning in Chrome. For a restaurant like Pasture, this can sometimes turn away potential diners.\n\nI would like to create a modern one-page mockup for you to see how a secure, updated version could look. There is no obligation at all.\n\nWould you be open to seeing it?\n\nZai Ebad\nZai Ebad Digital",
+      "draft_whatsapp_msg": "Hi, I'm Zai from Zai Ebad Digital. I noticed Pasture's website shows a \"Not secure\" warning in Chrome and wanted to offer a quick mockup of a secure version—would you like to see it?",
+      "email_sent": 0,
+      "whatsapp_sent": 0,
+      "status": "AUDITED",
+      "is_hot_lead": 0,
+      "created_at": "2026-12-30 20:33:12",
+      "updated_at": "2026-12-30 20:33:26",
+      "screenshot_desktop": "/screenshots/lead_37_pasture_desktop.png",
+      "screenshot_mobile": "/screenshots/lead_37_pasture_mobile.png",
+      "maps_screenshot": "",
+      "owner_report_sent": 0,
+      "owner_report_sent_at": "",
+      "instagram_url": "https://www.instagram.com/buttercliffe_farm/",
+      "facebook_url": "",
+      "contact_form_url": "http://www.pasturerestaurant.com/contact-us",
+      "buying_signal": "🔓 NOT SECURE (NO SSL / HTTP)",
+      "buying_signal_score": 86,
+      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/pasture-37.html",
+      "draft_dm_msg": "Hi, I'm Zai from Zai Ebad Digital. I noticed your website is currently unencrypted; would you be open to seeing a 1-page mockup of a secure version for Pasture?",
+      "followup_count": 0,
+      "last_emailed_at": "",
+      "do_not_contact": 0,
+      "country": "UK",
+      "language": "en",
+      "compliance_status": "BLOCKED",
+      "compliance_reason": "BLOCKED_UK_SOLE_TRADER: UK outreach restricted to Ltd/Limited/LLP/PLC companies",
+      "lead_score": 45,
+      "call_result": "",
+      "call_notes": "",
+      "last_called_at": "",
+      "manual_contacted": 0,
+      "manual_contacted_at": "",
+      "call_opener": "Hi, my name is Zai Ebad.\nI saw Pasture on Google Maps in Bristol and noticed your website (pasturerestaurant.com) currently loads over unencrypted HTTP and shows 'Not secure' in Chrome.\nIs the owner available for 30 seconds to ask if they'd like a 1-page website mockup?",
+      "whatsapp_message": "Hi, I'm Zai from Zai Ebad Digital. I noticed Pasture's website shows a \"Not secure\" warning in Chrome and wanted to offer a quick mockup of a secure version—would you like to see it?",
+      "wa_me_url": "https://wa.me/447741193445?text=Hi%2C%20I%27m%20Zai%20from%20Zai%20Ebad%20Digital.%20I%20noticed%20Pasture%27s%20website%20shows%20a%20%22Not%20secure%22%20warning%20in%20Chrome%20and%20wanted%20to%20offer%20a%20quick%20mockup%20of%20a%20secure%20version%E2%80%94would%20you%20like%20to%20see%20it%3F",
+      "detected_language": "en"
+    },
+    {
       "id": 36,
       "business_name": "Elbow Lane Brew and Smoke House",
       "category": "Irish restaurant",
@@ -5520,7 +6162,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 17:29:10",
-      "updated_at": "2026-12-30 17:30:45",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_36_elbow_lane_brew_and_smoke_house_desktop.png",
       "screenshot_mobile": "/screenshots/lead_36_elbow_lane_brew_and_smoke_house_mobile.png",
       "maps_screenshot": "",
@@ -5576,7 +6218,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 17:29:10",
-      "updated_at": "2026-12-30 17:30:21",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_34_the_glass_curtain_desktop.png",
       "screenshot_mobile": "/screenshots/lead_34_the_glass_curtain_mobile.png",
       "maps_screenshot": "",
@@ -5632,7 +6274,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 17:29:10",
-      "updated_at": "2026-12-30 17:30:02",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_33_the_spitjack_desktop.png",
       "screenshot_mobile": "/screenshots/lead_33_the_spitjack_mobile.png",
       "maps_screenshot": "",
@@ -5688,7 +6330,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 17:29:10",
-      "updated_at": "2026-12-30 17:29:43",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_32_market_lane_desktop.png",
       "screenshot_mobile": "/screenshots/lead_32_market_lane_mobile.png",
       "maps_screenshot": "",
@@ -5744,7 +6386,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 06:28:29",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_30_meat_factory_desktop.png",
       "screenshot_mobile": "/screenshots/lead_30_meat_factory_mobile.png",
       "maps_screenshot": "",
@@ -5800,7 +6442,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 00:03:47",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_28_al_sangiovese_restaurant_desktop.png",
       "screenshot_mobile": "/screenshots/lead_28_al_sangiovese_restaurant_mobile.png",
       "maps_screenshot": "",
@@ -5856,7 +6498,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 00:03:47",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_27_ristorante_mamima_desktop.png",
       "screenshot_mobile": "/screenshots/lead_27_ristorante_mamima_mobile.png",
       "maps_screenshot": "",
@@ -5912,7 +6554,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-30 00:03:47",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_25_sfoglia_rina_desktop.png",
       "screenshot_mobile": "/screenshots/lead_25_sfoglia_rina_mobile.png",
       "maps_screenshot": "",
@@ -5968,7 +6610,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-29 16:10:12",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_20_restauracja_smako_yki_desktop.png",
       "screenshot_mobile": "/screenshots/lead_20_restauracja_smako_yki_mobile.png",
       "maps_screenshot": "",
@@ -6024,7 +6666,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-29 16:10:12",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_19_morskie_oko_desktop.png",
       "screenshot_mobile": "/screenshots/lead_19_morskie_oko_mobile.png",
       "maps_screenshot": "",
@@ -6080,7 +6722,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-29 16:10:12",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_18_pierwszy_stopie_restaurant_desktop.png",
       "screenshot_mobile": "/screenshots/lead_18_pierwszy_stopie_restaurant_mobile.png",
       "maps_screenshot": "",
@@ -6136,7 +6778,7 @@
       "status": "AUDITED",
       "is_hot_lead": 0,
       "created_at": "2026-12-29 16:10:12",
-      "updated_at": "2026-12-30 17:26:17",
+      "updated_at": "2026-12-30 20:27:56",
       "screenshot_desktop": "/screenshots/lead_17_m_yn_jacka_hotel_spa_desktop.png",
       "screenshot_mobile": "/screenshots/lead_17_m_yn_jacka_hotel_spa_mobile.png",
       "maps_screenshot": "",
@@ -6334,62 +6976,6 @@
       "whatsapp_message": "Bonjour, c'est Ebad Zai de Ebad Zai Web Studio. Votre site (restaurant-leboeufdargent.com) ne possède pas de balise viewport mobile, ce qui rend la lecture difficile sur téléphone. Souhaitez-vous que je vous prepare une maquette gratuite d'une page pour voir ce que cela donnerait ?",
       "wa_me_url": "https://wa.me/33478381120?text=Bonjour%2C%20c%27est%20Ebad%20Zai%20de%20Ebad%20Zai%20Web%20Studio.%20Votre%20site%20%28restaurant-leboeufdargent.com%29%20ne%20poss%C3%A8de%20pas%20de%20balise%20viewport%20mobile%2C%20ce%20qui%20rend%20la%20lecture%20difficile%20sur%20t%C3%A9l%C3%A9phone.%20Souhaitez-vous%20que%20je%20vous%20prepare%20une%20maquette%20gratuite%20d%27une%20page%20pour%20voir%20ce%20que%20cela%20donnerait%20%3F",
       "detected_language": "fr"
-    },
-    {
-      "id": 11,
-      "business_name": "Mercado - Food & Drinks",
-      "category": "Restaurant",
-      "location": "Porto, Portugal",
-      "phone": "+351 22 406 5155",
-      "email": "",
-      "website": "https://mercadofooddrinks.com/en/mercado-comida-en/",
-      "place_url": "https://www.google.com/maps/place/Mercado+-+Food+%26+Drinks/data=!4m7!3m6!1s0xd246f2e1c01d8b1:0xbd4393ebd8e78ef0!8m2!3d41.187076!4d-8.693296!16s%2Fg%2F11csr1j_gc!19sChIJsdgBHC5vJA0R8I7n2OuTQ70",
-      "address": "R. França Júnior 15, 4450-718 Matosinhos, Portugal",
-      "rating": 4.6,
-      "reviews_count": 1020,
-      "reviews_snippet": "Waited more than an hour the moment you seat on table for the food. Waitress seem to be very busy, more sure if due to this long wait,when the fish was serve, few bite into it, the taste become bland and thereafter fish taste very dry. Has",
-      "has_website": 1,
-      "priority": "HIGH",
-      "audit_score": 45,
-      "audit_report_json": "{\"technical_scan\": {\"has_website\": true, \"reachable\": false, \"technical_score\": 25, \"load_time_ms\": 0, \"is_https\": true, \"is_mobile_friendly\": false, \"has_online_ordering_or_booking\": false, \"has_whatsapp_or_chat_widget\": false, \"has_seo_meta\": false, \"detected_issues\": [\"Website is broken, offline, or failing to load ([Errno 11002] getaddrinfo failed)\", \"Visitors clicking from Google Maps hit an error page\", \"Missing working online ordering or appointment booking system\"], \"page_title\": \"Unreachable Website\"}, \"buying_signal\": \"🚨 BROKEN / DOWN WEBSITE\", \"buying_signal_score\": 94, \"lead_score\": 35, \"lead_score_reasons\": [\"+25 outdated/http/slow/non-mobile website\", \"+10 has phone\"], \"verified_facts\": [{\"key\": \"unreachable\", \"text\": \"O seu site (mercadofooddrinks.com) não respondeu durante a nossa verificação técnica.\"}, {\"key\": \"missing_viewport\", \"text\": \"O seu site (mercadofooddrinks.com) não tem a etiqueta viewport para telemóvel, dificultando a leitura no smartphone.\"}], \"skip_outreach\": false, \"demo_url\": \"https://ebadali007.github.io/lead-hunter/demos/mercado-food-drinks-11.html\", \"instagram_url\": \"\", \"facebook_url\": \"\", \"contact_form_url\": \"\", \"screenshot_url\": \"/screenshots/lead_11_mercado_food_drinks_maps.png\", \"screenshot_desktop_url\": \"\", \"screenshot_mobile_url\": \"\", \"maps_screenshot_url\": \"/screenshots/lead_11_mercado_food_drinks_maps.png\", \"summary\": \"Mercado has a strong reputation with over 1000 reviews, but the website lacks mobile optimization (viewport tag) and failed technical response checks.\", \"issues_found\": [\"O seu site (mercadofooddrinks.com) não respondeu durante a nossa verificação técnica.\", \"O seu site (mercadofooddrinks.com) não tem a etiqueta viewport para telemóvel, dificultando a leitura no smartphone.\"], \"recommended_solutions\": [\"Launch clean mobile-ready 1-page site\", \"Add direct contact & hours\"], \"estimated_revenue_impact\": \"+35% to +45% increase in direct online orders & bookings\"}",
-      "draft_email_subject": "site do mercado",
-      "draft_email_body": "Olá, sou o Ebad Zai, da Ebad Zai Web Studio.\n\nDurante a nossa verificação técnica, notámos que o seu site não respondeu. Além disso, o site não possui a etiqueta viewport para telemóvel, o que dificulta a leitura e a navegação dos seus clientes em smartphones.\n\nGostaria de criar um mockup gratuito de uma página para o seu restaurante, sem qualquer compromisso, para apresentar uma solução mais moderna. Faz sentido enviar-lhe esta proposta?\n\nEbad Zai\nEbad Zai Web Studio",
-      "draft_whatsapp_msg": "Olá, sou o Ebad Zai. Notei que o site do Mercado tem problemas de leitura no telemóvel e gostava de ajudar. Posso enviar um mockup gratuito de como o site poderia ficar?",
-      "email_sent": 0,
-      "whatsapp_sent": 0,
-      "status": "AUDITED",
-      "is_hot_lead": 0,
-      "created_at": "2026-12-29 15:27:24",
-      "updated_at": "2026-12-29 15:27:35",
-      "screenshot_desktop": "",
-      "screenshot_mobile": "",
-      "maps_screenshot": "/screenshots/lead_11_mercado_food_drinks_maps.png",
-      "owner_report_sent": 0,
-      "owner_report_sent_at": "",
-      "instagram_url": "",
-      "facebook_url": "",
-      "contact_form_url": "",
-      "buying_signal": "🚨 BROKEN / DOWN WEBSITE",
-      "buying_signal_score": 94,
-      "demo_url": "https://ebadali007.github.io/lead-hunter/demos/mercado-food-drinks-11.html",
-      "draft_dm_msg": "Olá! Sou o Ebad Zai e reparei que o vosso site não está otimizado para telemóveis. Posso criar um mockup gratuito com uma solução moderna para o Mercado?",
-      "followup_count": 0,
-      "last_emailed_at": "",
-      "do_not_contact": 0,
-      "country": "PT",
-      "language": "pt",
-      "compliance_status": "",
-      "compliance_reason": "",
-      "lead_score": 35,
-      "call_result": "",
-      "call_notes": "",
-      "last_called_at": "",
-      "manual_contacted": 0,
-      "manual_contacted_at": "",
-      "call_opener": "Olá, sou Zai Ebad.\nVi a Mercado - Food & Drinks no Google Maps em Porto e reparei que o seu site (mercadofooddrinks.com) não tem a etiqueta viewport para telemóvel, dificultando a leitura no smartphone.\nO responsável está disponível 30 segundos?",
-      "whatsapp_message": "Olá, sou o Ebad Zai. Notei que o site do Mercado tem problemas de leitura no telemóvel e gostava de ajudar. Posso enviar um mockup gratuito de como o site poderia ficar?",
-      "wa_me_url": "https://wa.me/351224065155?text=Ol%C3%A1%2C%20sou%20o%20Ebad%20Zai.%20Notei%20que%20o%20site%20do%20Mercado%20tem%20problemas%20de%20leitura%20no%20telem%C3%B3vel%20e%20gostava%20de%20ajudar.%20Posso%20enviar%20um%20mockup%20gratuito%20de%20como%20o%20site%20poderia%20ficar%3F",
-      "detected_language": "pt"
     }
   ],
   "daily_reports": [],
