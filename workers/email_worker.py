@@ -13,7 +13,7 @@ from email.header import decode_header
 from email.mime.image import MIMEImage
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
-from email.utils import formatdate, make_msgid, parseaddr
+from email.utils import formatdate, make_msgid, parseaddr, parsedate_to_datetime
 from typing import Any, Dict, List, Optional, Tuple
 
 from config import settings
@@ -1258,6 +1258,93 @@ class GmailWorker:
                 return low
         return ""
 
+    def _sync_sent_mail_from_imap(self, mail) -> None:
+        """
+        Sync outgoing cold emails sent from another runner (Cloud vs Local) via IMAP Sent Mail
+        so Local and Cloud never double-email the same business. Safe no-op on error.
+        """
+        try:
+            selected_sent = False
+            for folder in ('"[Gmail]/Sent Mail"', '"[Google Mail]/Sent Mail"', "Sent", '"Sent Items"'):
+                try:
+                    st, _ = mail.select(folder, readonly=True)
+                    if st == "OK":
+                        selected_sent = True
+                        break
+                except Exception:
+                    continue
+            if not selected_sent:
+                return
+
+            since_date = (datetime.now() - timedelta(days=14)).strftime("%d-%b-%Y")
+            st, data = mail.search(None, f'(SINCE "{since_date}")')
+            if st != "OK" or not data or not data[0]:
+                return
+
+            msg_ids = data[0].split()[-60:]
+            sent_by_recipient: Dict[str, List[Tuple[datetime, str]]] = {}
+            for mid in msg_ids:
+                res, hdr_data = mail.fetch(mid, "(BODY.PEEK[HEADER.FIELDS (TO DATE SUBJECT)])")
+                if res != "OK" or not hdr_data or not isinstance(hdr_data[0], tuple):
+                    continue
+                hdr_bytes = hdr_data[0][1]
+                if not isinstance(hdr_bytes, bytes):
+                    continue
+                parsed_hdr = email.message_from_bytes(hdr_bytes)
+                to_raw = self._decode_mime_words(parsed_hdr.get("To", ""))
+                _, to_addr = parseaddr(to_raw)
+                to_addr = (to_addr or "").strip().lower()
+                if not to_addr or "@" not in to_addr:
+                    continue
+                subj_raw = self._decode_mime_words(parsed_hdr.get("Subject", ""))
+                if subj_raw.strip().lower().startswith(("re:", "fw:", "fwd:", "aw:", "odp:", "rép:")):
+                    continue
+                msg_dt = datetime.now()
+                try:
+                    if parsed_hdr.get("Date"):
+                        pdt = parsedate_to_datetime(parsed_hdr.get("Date"))
+                        if pdt is not None:
+                            msg_dt = pdt.astimezone().replace(tzinfo=None) if pdt.tzinfo else pdt
+                except Exception:
+                    pass
+                sent_by_recipient.setdefault(to_addr, []).append((msg_dt, subj_raw))
+
+            for rec_email, items in sent_by_recipient.items():
+                lead = db.find_lead_by_contact(rec_email)
+                if not lead:
+                    continue
+                items.sort(key=lambda x: x[0])
+                with db.get_conn() as conn:
+                    existing_rows = conn.execute(
+                        """
+                        SELECT sent_date, subject FROM outreach_logs
+                        WHERE LOWER(recipient) = ? AND channel = 'EMAIL'
+                          AND delivery_status IN ('SENT', 'SIMULATED', 'DRY_RUN')
+                        """,
+                        (rec_email,),
+                    ).fetchall()
+                    existing_dates = {r["sent_date"] for r in existing_rows}
+                    existing_cnt = len(existing_rows)
+                for idx, (dt_item, subj_item) in enumerate(items):
+                    date_str = dt_item.strftime("%Y-%m-%d")
+                    if date_str in existing_dates:
+                        continue
+                    db.record_outreach(
+                        lead_id=lead["id"],
+                        channel="EMAIL",
+                        recipient=rec_email,
+                        subject=subj_item,
+                        message_body="[Synced from Gmail Sent Mail]",
+                        delivery_status="SENT",
+                        error_message="Synced cross-runner send from IMAP Sent Mail",
+                        is_followup=((existing_cnt + idx) >= 1),
+                        now_dt=dt_item,
+                    )
+                    existing_dates.add(date_str)
+                    existing_cnt += 1
+        except Exception:
+            pass
+
     def _fetch_imap_replies_sync(self) -> List[Dict[str, Any]]:
         if not settings.is_gmail_configured():
             return []
@@ -1281,6 +1368,7 @@ class GmailWorker:
             self.imap_auth_failed = False
             self.imap_last_error = ""
             db.set_imap_status(False, "")
+            self._sync_sent_mail_from_imap(mail)
             mail.select("INBOX")
 
             since_date = (datetime.now() - timedelta(days=3)).strftime("%d-%b-%Y")

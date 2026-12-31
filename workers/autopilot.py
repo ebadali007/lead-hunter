@@ -11,6 +11,7 @@ from workers.deliverability import HARD_MAX_EMAILS_PER_MAILBOX, get_warmup_daily
 from workers.email_worker import email_worker
 from workers.github_publisher import github_publisher
 from workers.global_presets import build_europe_rotation_targets
+from workers.lead_scoring import compute_lead_score, is_social_or_directory_url
 from workers.maps_scraper import maps_scraper
 from workers.orchestrator import orchestrator
 from workers.website_auditor import website_auditor
@@ -53,6 +54,118 @@ class AutoPilotEngine:
             "language": target["language"],
             "total_available": len(targets),
         }
+
+    @staticmethod
+    def _pre_score_scraped_candidate(item: Dict[str, Any]) -> Tuple[int, int]:
+        """Rank scraped Maps businesses before insertion so high-need SMBs beat modern HTTPS giants."""
+        base_score, _ = compute_lead_score(item, check_mx=False)
+        website = (item.get("website") or "").strip().lower()
+        reviews = int(item.get("reviews_count") or 0)
+        if website.startswith("https://") and not is_social_or_directory_url(website) and reviews > 300:
+            base_score -= 15
+        has_email = 1 if (item.get("email") or "").strip() else 0
+        return (base_score + (5 if has_email else 0), has_email)
+
+    async def _wait_before_next_live_send(self, live_sends_so_far: int):
+        """Space live outbound emails by 3-9 minutes per deliverability rules."""
+        if live_sends_so_far <= 0 or settings.DRY_RUN:
+            return
+        delay = random.randint(
+            settings.MIN_OUTREACH_DELAY_SECONDS,
+            settings.MAX_OUTREACH_DELAY_SECONDS,
+        )
+        await asyncio.sleep(delay)
+
+    async def _scrape_and_rank_candidates(
+        self,
+        needed_in_batch: int,
+    ) -> Tuple[List[Dict[str, Any]], int, str, str, Dict[str, Any]]:
+        """Scrape next rotating EU target (with 1 empty fallback), dedupe, and prioritize high-need leads."""
+        target_info = self.get_next_target()
+        location = target_info["location"]
+        category = target_info["category"]
+        cur_idx = target_info["index"]
+
+        db.log_activity(
+            "INFO",
+            "AUTOPILOT",
+            f"🌍 Auto-Rotating to Target #{cur_idx + 1}: '{category}' in '{location}' (Batch Goal: {needed_in_batch} leads).",
+        )
+        db.update_autopilot_state(
+            rotation_index=cur_idx + 1,
+            current_city=location,
+            current_category=category,
+        )
+
+        max_scrape = max(14, needed_in_batch * 3 + 3)
+        scraped_raw = await maps_scraper.scrape_google_maps(
+            location=location,
+            category=category,
+            max_leads=max_scrape,
+        )
+        if not scraped_raw:
+            fb_target = self.get_next_target()
+            db.log_activity(
+                "INFO",
+                "AUTOPILOT",
+                f"🔄 Target '{category}' in '{location}' returned 0 listings; self-healing to fallback '{fb_target['category']}' in '{fb_target['location']}'.",
+            )
+            cur_idx = fb_target["index"]
+            location = fb_target["location"]
+            category = fb_target["category"]
+            target_info = fb_target
+            db.update_autopilot_state(
+                rotation_index=cur_idx + 1,
+                current_city=location,
+                current_category=category,
+            )
+            scraped_raw = await maps_scraper.scrape_google_maps(
+                location=location,
+                category=category,
+                max_leads=max_scrape,
+            )
+
+        unique_candidates: List[Dict[str, Any]] = []
+        seen_names = set()
+        for item in scraped_raw:
+            bname = (item.get("business_name") or "").strip()
+            phone = (item.get("phone") or "").strip()
+            web = (item.get("website") or "").strip()
+            if not bname or bname.lower() in ("search", "google", "maps"):
+                continue
+            low_name = bname.lower()
+            if low_name in seen_names:
+                continue
+            if db.is_duplicate_lead(bname, phone, web, email=item.get("email", "")):
+                continue
+            seen_names.add(low_name)
+            if target_info.get("country"):
+                item.setdefault("country", target_info["country"])
+            if target_info.get("language"):
+                item.setdefault("language", target_info["language"])
+            unique_candidates.append(item)
+
+        unique_candidates.sort(key=self._pre_score_scraped_candidate, reverse=True)
+        selected = unique_candidates[:needed_in_batch]
+
+        for item in selected:
+            web = (item.get("website") or "").strip()
+            ig_url = (item.get("instagram_url") or "").strip()
+            if web and (not ig_url or not item.get("email")):
+                try:
+                    ch = await maps_scraper.extract_contact_channels(web)
+                    if ch.get("email") and not item.get("email"):
+                        item["email"] = ch["email"]
+                    if ch.get("instagram_url") and not ig_url:
+                        item["instagram_url"] = ch["instagram_url"]
+                    if ch.get("facebook_url") and not item.get("facebook_url"):
+                        item["facebook_url"] = ch["facebook_url"]
+                    if ch.get("contact_form_url") and not item.get("contact_form_url"):
+                        item["contact_form_url"] = ch["contact_form_url"]
+                except Exception:
+                    pass
+
+        return selected, cur_idx, location, category, target_info
 
     async def run_cycle(
         self,
@@ -141,15 +254,22 @@ class AutoPilotEngine:
                 "message": warn_msg,
             }
 
+        # Keep single GitHub Actions run safely within its timeout budget when spacing live sends
+        max_live_sends_this_run = 4 if (is_cloud and not settings.DRY_RUN) else daily_limit
+        sends_this_cycle = 0
+
         # 1.5. Autonomous Multi-Touch Follow-Up Engine (Day 4 & Day 10 Sequences, max 2 follow-ups)
         followup_sent = 0
-        if emails_today < daily_limit:
-            due_followups = db.get_leads_needing_followup(max_followups=2, limit=3, now_dt=now_dt)
+        if emails_today < daily_limit and sends_this_cycle < max_live_sends_this_run:
+            due_followups = db.get_leads_needing_followup(max_followups=2, limit=4, now_dt=now_dt)
             for f_lead in due_followups:
+                if emails_today + sends_this_cycle >= daily_limit or sends_this_cycle >= max_live_sends_this_run:
+                    break
                 step = int(f_lead.get("followup_count") or 0) + 1
                 f_pitch = await ai_engine.generate_followup_pitch(f_lead, step=step)
                 f_email = (f_lead.get("email") or "").strip()
                 if f_email:
+                    await self._wait_before_next_live_send(sends_this_cycle)
                     res = await email_worker.send_email(
                         lead_id=f_lead["id"],
                         to_email=f_email,
@@ -161,6 +281,7 @@ class AutoPilotEngine:
                     )
                     if res.get("ok"):
                         followup_sent += 1
+                        sends_this_cycle += 1
                         db.log_activity(
                             "SUCCESS",
                             "AUTOPILOT",
@@ -169,17 +290,18 @@ class AutoPilotEngine:
 
         # 1.6. Dispatch initial outreach for already-AUDITED leads deferred earlier by OUTSIDE_SEND_WINDOW
         pending_sent = 0
-        if emails_today + followup_sent < daily_limit:
+        if emails_today + sends_this_cycle < daily_limit and sends_this_cycle < max_live_sends_this_run:
             pending_initial = db.get_pending_initial_outreach_leads(
                 min_score=settings.LEAD_SCORE_THRESHOLD,
-                limit=15,
+                limit=25,
             )
             for p_lead in pending_initial:
-                if emails_today + followup_sent + pending_sent >= daily_limit:
+                if emails_today + sends_this_cycle >= daily_limit or sends_this_cycle >= max_live_sends_this_run:
                     break
                 p_email = (p_lead.get("email") or "").strip()
                 if not p_email:
                     continue
+                await self._wait_before_next_live_send(sends_this_cycle)
                 res = await email_worker.send_email(
                     lead_id=p_lead["id"],
                     to_email=p_email,
@@ -191,6 +313,7 @@ class AutoPilotEngine:
                 )
                 if res.get("ok"):
                     pending_sent += 1
+                    sends_this_cycle += 1
                     db.log_activity(
                         "SUCCESS",
                         "AUTOPILOT",
@@ -213,210 +336,151 @@ class AutoPilotEngine:
 
         # 3. Calculate how many leads to hunt in this batch
         remaining_quota = daily_limit - emails_today
-        needed_in_batch = min(max(1, batch_limit - followup_sent - pending_sent), remaining_quota)
+        needed_in_batch = min(max(1, batch_limit), remaining_quota)
 
-        # 4. Pick next rotating target
-        target_info = self.get_next_target()
-        location = target_info["location"]
-        category = target_info["category"]
-        cur_idx = target_info["index"]
+        # 4-5. Pick next target, scrape & pre-score high-need EU candidates (self-heal once if 0 actionable)
+        dispatched_count = 0
+        repos_published_this_cycle = 0
+        inserted_lead_ids: List[int] = []
+        cur_idx = 0
+        location = ""
+        category = ""
 
-        db.log_activity(
-            "INFO",
-            "AUTOPILOT",
-            f"🌍 Auto-Rotating to Target #{cur_idx + 1}: '{category}' in '{location}' (Batch Goal: {needed_in_batch} leads).",
-        )
+        for target_attempt in range(2):
+            new_leads_to_insert, cur_idx, location, category, _ = await self._scrape_and_rank_candidates(
+                needed_in_batch=needed_in_batch
+            )
+            batch_ids: List[int] = []
+            for lead_data in new_leads_to_insert[:needed_in_batch]:
+                lid = db.insert_lead(lead_data)
+                if lid > 0:
+                    batch_ids.append(lid)
+                    inserted_lead_ids.append(lid)
 
-        # Advance rotation index for the next run
-        db.update_autopilot_state(
-            rotation_index=cur_idx + 1,
-            current_city=location,
-            current_category=category,
-        )
+            db.log_activity(
+                "SUCCESS",
+                "AUTOPILOT",
+                f"Target '{category}' in '{location}': Saved {len(batch_ids)} prioritized unique leads to database.",
+            )
 
-        # 5. Scrape real Google Maps listings (self-heal with 1 fallback EU city/category if empty)
-        scraped_raw = await maps_scraper.scrape_google_maps(
-            location=location,
-            category=category,
-            max_leads=needed_in_batch * 2 + 8,
-        )
-        if not scraped_raw:
-            fb_target = self.get_next_target()
+            # 6. Audit websites, generate live interactive demos, and dispatch personalized outreach
+            high_need_in_batch = 0
+            for lead_id in batch_ids:
+                lead = db.get_lead_by_id(lead_id)
+                if not lead:
+                    continue
+
+                audited_lead = await website_auditor.audit_lead_and_prepare_outreach(lead)
+
+                if (
+                    not settings.DRY_RUN
+                    and repos_published_this_cycle < 2
+                    and not (audited_lead.get("website") or "").strip()
+                    and int(audited_lead.get("buying_signal_score") or 0) >= 88
+                ):
+                    try:
+                        pub = await asyncio.to_thread(github_publisher.publish_website_repo, audited_lead)
+                        if pub.get("ok") and pub.get("live_url"):
+                            repos_published_this_cycle += 1
+                            db.update_lead_enrichment(lead_id=lead_id, demo_url=pub["live_url"])
+                            audited_lead = db.get_lead_by_id(lead_id) or audited_lead
+                            db.log_activity(
+                                "SUCCESS",
+                                "GITHUB",
+                                f"Published public portfolio repo {pub['repo_url']} -> Live: {pub['live_url']}",
+                            )
+                    except Exception as pub_exc:
+                        db.log_activity("WARN", "GITHUB", f"Repo publish skipped: {pub_exc}")
+
+                lead_email = (audited_lead.get("email") or "").strip()
+                lead_phone = (audited_lead.get("phone") or "").strip()
+
+                rep_obj = audited_lead.get("audit_report") or {}
+                if rep_obj.get("skip_outreach") or not (audited_lead.get("draft_email_body") or "").strip():
+                    db.log_activity(
+                        "INFO",
+                        "AUDITOR",
+                        f"Skipped '{lead['business_name']}': no verified audit facts found",
+                    )
+                    continue
+
+                lead_score = int(audited_lead.get("lead_score") or 0)
+                if lead_score < settings.LEAD_SCORE_THRESHOLD:
+                    db.log_activity(
+                        "INFO",
+                        "SCORING",
+                        f"Skipped '{lead['business_name']}': lead_score ({lead_score}) < threshold ({settings.LEAD_SCORE_THRESHOLD})",
+                    )
+                    continue
+
+                high_need_in_batch += 1
+
+                if lead_email:
+                    comp_ok, comp_reason = can_cold_email(audited_lead)
+                    if not comp_ok:
+                        is_manual = comp_reason.startswith("MANUAL_ONLY")
+                        db.update_lead_compliance(
+                            lead_id=lead_id,
+                            compliance_status="MANUAL_ONLY" if is_manual else "BLOCKED",
+                            compliance_reason=comp_reason,
+                            set_manual_only=is_manual,
+                        )
+                        db.log_activity(
+                            "WARN",
+                            "COMPLIANCE",
+                            f"Skipped email for '{lead['business_name']}': {comp_reason}",
+                        )
+                    elif sends_this_cycle >= max_live_sends_this_run or (emails_today + dispatched_count) >= daily_limit:
+                        db.update_lead_compliance(
+                            lead_id=lead_id,
+                            compliance_status="ALLOWED",
+                            compliance_reason=comp_reason,
+                            set_manual_only=False,
+                        )
+                        db.log_activity(
+                            "INFO",
+                            "DELIVERABILITY",
+                            f"Queued '{lead['business_name']}' ({lead_email}) for next run batch cap.",
+                        )
+                    else:
+                        await self._wait_before_next_live_send(sends_this_cycle)
+                        res = await email_worker.send_email(
+                            lead_id=lead_id,
+                            to_email=lead_email,
+                            subject=audited_lead.get("draft_email_subject", f"Quick idea for {lead['business_name']}"),
+                            body=audited_lead.get("draft_email_body", ""),
+                            is_reply=False,
+                            is_followup=False,
+                            now_dt=now_dt,
+                        )
+                        if res.get("ok"):
+                            dispatched_count += 1
+                            sends_this_cycle += 1
+                            db.log_activity(
+                                "SUCCESS",
+                                "AUTOPILOT",
+                                f"✉️ [OUTREACH {dispatched_count}/{len(batch_ids)}] Email dispatched ({res.get('status')}) to '{lead['business_name']}' at {lead_email}",
+                            )
+                elif lead_phone:
+                    db.update_lead_compliance(
+                        lead_id=lead_id,
+                        compliance_status="MANUAL_ONLY",
+                        compliance_reason="MANUAL_ONLY: No email found; ready in semi-manual WhatsApp/call queue",
+                        set_manual_only=True,
+                    )
+                    db.log_activity(
+                        "INFO",
+                        "AUTOPILOT",
+                        f"📋 '{lead['business_name']}' queued for semi-manual phone/WhatsApp outreach ({lead_phone}).",
+                    )
+
+            if high_need_in_batch > 0 or target_attempt >= 1 or sends_this_cycle > 0:
+                break
             db.log_activity(
                 "INFO",
                 "AUTOPILOT",
-                f"🔄 Target '{category}' in '{location}' returned 0 listings; self-healing to fallback '{fb_target['category']}' in '{fb_target['location']}'.",
+                f"🔄 Batch '{category}' in '{location}' had 0 actionable high-score leads; self-healing to next EU target.",
             )
-            cur_idx = fb_target["index"]
-            location = fb_target["location"]
-            category = fb_target["category"]
-            target_info = fb_target
-            db.update_autopilot_state(
-                rotation_index=cur_idx + 1,
-                current_city=location,
-                current_category=category,
-            )
-            scraped_raw = await maps_scraper.scrape_google_maps(
-                location=location,
-                category=category,
-                max_leads=needed_in_batch * 2 + 8,
-            )
-
-        # Deduplicate & enrich social/contact channels (Instagram is optional enrichment, never required for EU B2B)
-        new_leads_to_insert = []
-        for item in scraped_raw:
-            if len(new_leads_to_insert) >= needed_in_batch:
-                break
-            bname = (item.get("business_name") or "").strip()
-            phone = (item.get("phone") or "").strip()
-            web = (item.get("website") or "").strip()
-            if not bname or bname.lower() in ("search", "google", "maps"):
-                continue
-            if db.is_duplicate_lead(bname, phone, web, email=item.get("email", "")):
-                continue
-
-            if target_info.get("country"):
-                item.setdefault("country", target_info["country"])
-            if target_info.get("language"):
-                item.setdefault("language", target_info["language"])
-
-            ig_url = (item.get("instagram_url") or "").strip()
-            if not ig_url and web:
-                try:
-                    ch = await maps_scraper.extract_contact_channels(web)
-                    if ch.get("email") and not item.get("email"):
-                        item["email"] = ch["email"]
-                    if ch.get("instagram_url"):
-                        item["instagram_url"] = ch["instagram_url"]
-                    if ch.get("facebook_url") and not item.get("facebook_url"):
-                        item["facebook_url"] = ch["facebook_url"]
-                    if ch.get("contact_form_url") and not item.get("contact_form_url"):
-                        item["contact_form_url"] = ch["contact_form_url"]
-                except Exception:
-                    pass
-
-            new_leads_to_insert.append(item)
-
-        inserted_lead_ids = []
-        for lead_data in new_leads_to_insert[:needed_in_batch]:
-            lid = db.insert_lead(lead_data)
-            if lid > 0:
-                inserted_lead_ids.append(lid)
-
-        db.log_activity(
-            "SUCCESS",
-            "AUTOPILOT",
-            f"Target '{category}' in '{location}': Saved {len(inserted_lead_ids)} new unique leads to database.",
-        )
-
-        # 6. Audit websites and dispatch personalized outreach
-        dispatched_count = 0
-        repos_published_this_cycle = 0
-        for idx, lead_id in enumerate(inserted_lead_ids):
-            lead = db.get_lead_by_id(lead_id)
-            if not lead:
-                continue
-
-            # Dual Viewport Website Audit & Screenshots
-            audited_lead = await website_auditor.audit_lead_and_prepare_outreach(lead)
-
-            # Publish up to 2 High-Priority (No Website) leads per cycle as standalone PUBLIC GitHub repos (rate-limit safe)
-            if (
-                not settings.DRY_RUN
-                and repos_published_this_cycle < 2
-                and not (audited_lead.get("website") or "").strip()
-                and int(audited_lead.get("buying_signal_score") or 0) >= 88
-            ):
-                try:
-                    pub = await asyncio.to_thread(github_publisher.publish_website_repo, audited_lead)
-                    if pub.get("ok") and pub.get("live_url"):
-                        repos_published_this_cycle += 1
-                        db.update_lead_enrichment(lead_id=lead_id, demo_url=pub["live_url"])
-                        audited_lead = db.get_lead_by_id(lead_id) or audited_lead
-                        db.log_activity(
-                            "SUCCESS",
-                            "GITHUB",
-                            f"Published public portfolio repo {pub['repo_url']} -> Live: {pub['live_url']}",
-                        )
-                except Exception as pub_exc:
-                    db.log_activity("WARN", "GITHUB", f"Repo publish skipped: {pub_exc}")
-
-            lead_email = (audited_lead.get("email") or "").strip()
-            lead_phone = (audited_lead.get("phone") or "").strip()
-
-            # Skip lead if audit found ZERO verified facts (never fabricate claims)
-            rep_obj = audited_lead.get("audit_report") or {}
-            if rep_obj.get("skip_outreach") or not (audited_lead.get("draft_email_body") or "").strip():
-                db.log_activity(
-                    "INFO",
-                    "AUDITOR",
-                    f"Skipped '{lead['business_name']}': no verified audit facts found",
-                )
-                continue
-
-            # Lead Quality Threshold Gate
-            lead_score = int(audited_lead.get("lead_score") or 0)
-            if lead_score < settings.LEAD_SCORE_THRESHOLD:
-                db.log_activity(
-                    "INFO",
-                    "SCORING",
-                    f"Skipped '{lead['business_name']}': lead_score ({lead_score}) < threshold ({settings.LEAD_SCORE_THRESHOLD})",
-                )
-                continue
-
-            # Outreach Priority: Compliance-gated Email 1st Choice; otherwise semi-manual queue (no WhatsApp auto-send)
-            if lead_email:
-                comp_ok, comp_reason = can_cold_email(audited_lead)
-                if not comp_ok:
-                    is_manual = comp_reason.startswith("MANUAL_ONLY")
-                    db.update_lead_compliance(
-                        lead_id=lead_id,
-                        compliance_status="MANUAL_ONLY" if is_manual else "BLOCKED",
-                        compliance_reason=comp_reason,
-                        set_manual_only=is_manual,
-                    )
-                    db.log_activity(
-                        "WARN",
-                        "COMPLIANCE",
-                        f"Skipped email for '{lead['business_name']}': {comp_reason}",
-                    )
-                else:
-                    res = await email_worker.send_email(
-                        lead_id=lead_id,
-                        to_email=lead_email,
-                        subject=audited_lead.get("draft_email_subject", f"Quick idea for {lead['business_name']}"),
-                        body=audited_lead.get("draft_email_body", ""),
-                        is_reply=False,
-                        is_followup=False,
-                        now_dt=now_dt,
-                    )
-                    if res.get("ok"):
-                        dispatched_count += 1
-                        db.log_activity(
-                            "SUCCESS",
-                            "AUTOPILOT",
-                            f"✉️ [OUTREACH {dispatched_count}/{len(inserted_lead_ids)}] Email dispatched ({res.get('status')}) to '{lead['business_name']}' at {lead_email}",
-                        )
-            elif lead_phone:
-                db.update_lead_compliance(
-                    lead_id=lead_id,
-                    compliance_status="MANUAL_ONLY",
-                    compliance_reason="MANUAL_ONLY: No email found; ready in semi-manual WhatsApp/call queue",
-                    set_manual_only=True,
-                )
-                db.log_activity(
-                    "INFO",
-                    "AUTOPILOT",
-                    f"📋 '{lead['business_name']}' queued for semi-manual phone/WhatsApp outreach ({lead_phone}).",
-                )
-
-            # Safe Anti-Spam Jitter between live outreach sends (3-9 minutes configured)
-            if idx < len(inserted_lead_ids) - 1 and dispatched_count > 0 and not settings.DRY_RUN:
-                delay = random.randint(
-                    settings.MIN_OUTREACH_DELAY_SECONDS,
-                    settings.MAX_OUTREACH_DELAY_SECONDS,
-                )
-                await asyncio.sleep(delay)
 
         # 7. Final poll for any replies that arrived during outreach
         replies_handled_post = await orchestrator.poll_all_replies_once()

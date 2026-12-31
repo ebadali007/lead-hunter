@@ -19,10 +19,15 @@ jobs:
     timeout-minutes: 15
 
     steps:
-      - name: Checkout Repository
+      - name: Checkout Latest Main
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
+
+      - name: Sync Latest origin/main State
+        run: |
+          git pull --rebase origin main || true
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
@@ -59,4 +64,14 @@ jobs:
           git config --global user.name "Lead Hunter 24/7 Cloud Bot"
           git config --global user.email "bot@leadhunter.cloud"
           git add lead_hunter.db docs/ agency_knowledge.txt || true
-          git diff --staged --quiet || (git commit -m "chore(cloud): save AI sales agent replies, live dashboard & closed deals [skip ci]" && git pull --rebase origin main && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(cloud): save AI sales agent replies, live dashboard & closed deals [skip ci]"
+            for attempt in 1 2 3; do
+              if git push; then
+                break
+              fi
+              echo "Push attempt $attempt conflicted; pulling latest origin/main and retrying..."
+              git pull --rebase origin main || (git rebase --abort || true)
+              git push && break || sleep 3
+            done
+          fi

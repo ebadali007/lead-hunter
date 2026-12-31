@@ -39,6 +39,7 @@ from workers.lead_scoring import (
     REJECTED_EMAIL_PREFIXES,
     extract_domain,
     is_chain_hospital_gov_brand,
+    is_social_or_directory_url,
     score_email_candidate,
     validate_recipient_email,
 )
@@ -304,6 +305,14 @@ class GoogleMapsScraper:
         url = website_url.strip()
         if not url.startswith(("http://", "https://")):
             url = "https://" + url
+
+        if is_social_or_directory_url(url):
+            low_u = url.lower()
+            if "instagram.com/" in low_u:
+                result["instagram_url"] = normalize_instagram_url(url)
+            elif "facebook.com/" in low_u or "fb.com/" in low_u:
+                result["facebook_url"] = url.split("?")[0].rstrip("/")
+            return result
 
         domain = urlparse(url).netloc.lower()
         if any(bad in domain for bad in IGNORED_EMAIL_DOMAINS):
@@ -661,9 +670,11 @@ class GoogleMapsScraper:
         if "google.com/url" in website:
             website = parse_qs(urlparse(website).query).get("q", [website])[0]
 
+        is_social_only = False
         if website:
             web_domain = urlparse(website).netloc.lower()
-            if any(bad in web_domain for bad in IGNORED_EMAIL_DOMAINS):
+            is_social_only = is_social_or_directory_url(website)
+            if not is_social_only and any(bad in web_domain for bad in IGNORED_EMAIL_DOMAINS):
                 db.log_activity("INFO", "SCRAPER", f"Skipped '{name}' (blacklisted aggregator domain: {web_domain}).")
                 return None
 
@@ -739,8 +750,18 @@ class GoogleMapsScraper:
             "maps_screenshot": "",
         }
 
-        # No website => save a screenshot of the real Google Maps listing as audit evidence
-        if not website:
+        # Also capture social-only URLs or screenshot Maps listing when business has no standalone site
+        if is_social_only:
+            low_w = website.lower()
+            if "instagram.com/" in low_w and not extracted_ig:
+                extracted_ig = normalize_instagram_url(website)
+            if ("facebook.com/" in low_w or "fb.com/" in low_w) and not extracted_fb:
+                extracted_fb = website.split("?")[0].rstrip("/")
+            lead["instagram_url"] = extracted_ig
+            lead["facebook_url"] = extracted_fb
+
+        # No standalone website => save a screenshot of the real Google Maps listing as audit evidence
+        if not website or is_social_only:
             suffix = hashlib.md5(place_url.encode("utf-8")).hexdigest()[:6]
             file_name = f"{make_slug(name, suffix)}_maps.png"
             out_path = settings.SCREENSHOTS_DIR / file_name
